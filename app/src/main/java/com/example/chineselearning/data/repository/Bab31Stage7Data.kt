@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 31 - Stage 7: Peduli & Hubungan
+ * Kosakata: 关心 (guānxīn), 关系 (guānxì)
+ */
+
+val bab31Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u31_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关心",
+        targetPinyin = "guānxīn",
+        targetTranslation = "peduli / memperhatikan",
+        correctAnswer = "peduli / memperhatikan",
+        audioToSpeak = "关心",
+        pictureOptions = listOf(
+                        PictureOption("u31_s7_p1_p1_1", "peduli / memperhatikan", "", R.drawable.art_rel_care, true),
+            PictureOption("u31_s7_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u31_s7_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关系",
+        targetPinyin = "guānxì",
+        targetTranslation = "hubungan",
+        correctAnswer = "hubungan",
+        audioToSpeak = "关系",
+        pictureOptions = listOf(
+                        PictureOption("u31_s7_p1_p2_1", "hubungan", "", R.drawable.art_two_friends, true),
+            PictureOption("u31_s7_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u31_s7_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u31_s7_p1_q3_1", "关心", "guānxīn", "peduli / memperhatikan"),
+            MatchPairItem("u31_s7_p1_q3_2", "关系", "guānxì", "hubungan"),
+            MatchPairItem("u31_s7_p1_q3_3", "爱人", "àiren", "pasangan hidup"),
+            MatchPairItem("u31_s7_p1_q3_4", "夫妻", "fūqī", "suami istri")
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peduli / memperhatikan",
+        sentenceWithBlank = "关心 (________)",
+        targetHanzi = "关心",
+        targetPinyin = "guānxīn",
+        correctAnswer = "guanxin",
+        keyboardKeys = listOf("g", "u", "a", "n", "x", "i", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关心"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hubungan",
+        sentenceWithBlank = "关系 (________)",
+        targetHanzi = "关系",
+        targetPinyin = "guānxì",
+        correctAnswer = "guanxi",
+        keyboardKeys = listOf("g", "u", "a", "n", "x", "i", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关系"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "谢谢 你 一直 关心 我",
+        targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        targetTranslation = "Terima kasih selalu peduli pada saya.",
+        options = listOf(
+            "Terima kasih selalu peduli pada saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Terima kasih selalu peduli pada saya.",
+        audioToSpeak = "谢谢你一直关心我。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 关系 非常 好",
+        targetPinyin = "Wǒmen guānxì fēicháng hǎo",
+        targetTranslation = "Hubungan kami sangat akrab.",
+        options = listOf(
+            "Hubungan kami sangat akrab.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hubungan kami sangat akrab.",
+        audioToSpeak = "我们关系非常好。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "谢谢 你 一直 关心 我",
+        targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        targetTranslation = "Terima kasih selalu peduli pada saya.",
+        sentenceWithBlank = "Terima kasih selalu peduli pada saya. (arti 关心 = ________)",
+        options = listOf("peduli", "pasangan hidup", "suami istri", "menikah"),
+        correctAnswer = "peduli",
+        audioToSpeak = "谢谢你一直关心我。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Terima kasih selalu peduli pada saya.",
+        targetHanzi = "谢谢 你 一直 关心 我",
+        targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "一直:yìzhí", "关心:guānxīn", "我:wǒ"),
+        correctAnswer = "谢谢,你,一直,关心,我",
+        illustrationRes = 0,
+        audioToSpeak = "谢谢你一直关心我。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hubungan kami sangat akrab.",
+        targetHanzi = "我们 关系 非常 好",
+        targetPinyin = "Wǒmen guānxì fēicháng hǎo",
+        wordChips = listOf("我们:Wǒmen", "关系:guānxì", "非常:fēicháng", "好:hǎo"),
+        correctAnswer = "我们,关系,非常,好",
+        audioToSpeak = "我们关系非常好。"
+    )
+)
+
+val bab31Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u31_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关心",
+        targetPinyin = "guānxīn",
+        targetTranslation = "peduli / memperhatikan",
+        correctAnswer = "peduli / memperhatikan",
+        audioToSpeak = "关心",
+        pictureOptions = listOf(
+                        PictureOption("u31_s7_p2_p1_1", "peduli / memperhatikan", "", R.drawable.art_rel_care, true),
+            PictureOption("u31_s7_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u31_s7_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关系",
+        targetPinyin = "guānxì",
+        targetTranslation = "hubungan",
+        correctAnswer = "hubungan",
+        audioToSpeak = "关系",
+        pictureOptions = listOf(
+                        PictureOption("u31_s7_p2_p2_1", "hubungan", "", R.drawable.art_two_friends, true),
+            PictureOption("u31_s7_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u31_s7_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u31_s7_p2_q3_1", "关心", "guānxīn", "peduli / memperhatikan"),
+            MatchPairItem("u31_s7_p2_q3_2", "关系", "guānxì", "hubungan"),
+            MatchPairItem("u31_s7_p2_q3_3", "爱人", "àiren", "pasangan hidup"),
+            MatchPairItem("u31_s7_p2_q3_4", "夫妻", "fūqī", "suami istri")
+        )
+    ),
+    Exercise(
+        id = "u31_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peduli / memperhatikan",
+        sentenceWithBlank = "关心 (________)",
+        targetHanzi = "关心",
+        targetPinyin = "guānxīn",
+        correctAnswer = "guanxin",
+        keyboardKeys = listOf("g", "u", "a", "n", "x", "i", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关心"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hubungan",
+        sentenceWithBlank = "关系 (________)",
+        targetHanzi = "关系",
+        targetPinyin = "guānxì",
+        correctAnswer = "guanxi",
+        keyboardKeys = listOf("g", "u", "a", "n", "x", "i", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关系"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "父母每天 打电话 关心 我在 外地的 生活",
+        targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
+        targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
+        options = listOf(
+            "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
+        audioToSpeak = "父母每天打电话关心我在外地的生活。"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "真诚沟通 能让 朋友 之间的 关系更 紧密",
+        targetPinyin = "Zhēnchénggōutōng néngràng péngyou zhījiānde guānxìgèng jǐnmì",
+        targetTranslation = "Komunikasi tulus membuat hubungan antar teman semakin erat.",
+        options = listOf(
+            "Komunikasi tulus membuat hubungan antar teman semakin erat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Komunikasi tulus membuat hubungan antar teman semakin erat.",
+        audioToSpeak = "真诚沟通能让朋友之间的关系更紧密。"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "父母每天 打电话 关心 我在 外地的 生活",
+        targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
+        targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
+        sentenceWithBlank = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan. (arti 关心 = ________)",
+        options = listOf("peduli", "pasangan hidup", "suami istri", "menikah"),
+        correctAnswer = "peduli",
+        audioToSpeak = "父母每天打电话关心我在外地的生活。"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
+        targetHanzi = "父母每天 打电话 关心 我在 外地的 生活",
+        targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
+        wordChips = listOf("父母每天:Fùmǔměitiān", "打电话:dǎdiànhuà", "关心:guānxīn", "我在:wǒzài", "外地的:wàidìde", "生活:shēnghuó"),
+        correctAnswer = "父母每天,打电话,关心,我在,外地的,生活",
+        illustrationRes = 0,
+        audioToSpeak = "父母每天打电话关心我在外地的生活。"
+    ),
+    Exercise(
+        id = "u31_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Komunikasi tulus membuat hubungan antar teman semakin erat.",
+        targetHanzi = "真诚沟通 能让 朋友 之间的 关系更 紧密",
+        targetPinyin = "Zhēnchénggōutōng néngràng péngyou zhījiānde guānxìgèng jǐnmì",
+        wordChips = listOf("真诚沟通:Zhēnchénggōutōng", "能让:néngràng", "朋友:péngyou", "之间的:zhījiānde", "关系更:guānxìgèng", "紧密:jǐnmì"),
+        correctAnswer = "真诚沟通,能让,朋友,之间的,关系更,紧密",
+        audioToSpeak = "真诚沟通能让朋友之间的关系更紧密。"
+    )
+)

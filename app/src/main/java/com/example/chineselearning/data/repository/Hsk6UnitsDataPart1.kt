@@ -11,8 +11,12 @@ import com.example.chineselearning.data.model.Word
  * HaloHanzi New HSK 6 Units — Part 1 (Bab 186 - Bab 230).
  */
 val hsk6UnitsPart1: List<UnitCourse> by lazy {
+    hsk6UnitsPart1A() + hsk6UnitsPart1B()
+}
+
+private fun hsk6UnitsPart1A(): List<UnitCourse> {
     val stories = LearningRepository.stories
-    listOf(
+    return listOf(
         // BAB 186: Dinamika Batin, Perasaan Halus & Gejolak Emosi
         UnitCourse(
             id = "unit_186",
@@ -2674,7 +2678,13 @@ val hsk6UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab207Stage7Part2Exercises
                 )
             )
-        ),
+        )
+    )
+}
+
+private fun hsk6UnitsPart1B(): List<UnitCourse> {
+    val stories = LearningRepository.stories
+    return listOf(
         // BAB 208: Patologi, Gangguan Kesehatan & Kondisi Klinis
         UnitCourse(
             id = "unit_208",

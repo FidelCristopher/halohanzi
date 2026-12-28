@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 273 - Stage 5: Panggilan, Rupa & Awal Bulan
+ * Kosakata: 称呼 (chēnghu), 模样 (múyàng), 上旬 (shàngxún)
+ */
+
+val bab273Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u273_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "称呼",
+        targetPinyin = "chēnghu",
+        targetTranslation = "sapaan / memanggil",
+        correctAnswer = "sapaan / memanggil",
+        audioToSpeak = "称呼",
+        pictureOptions = listOf(
+                        PictureOption("u273_s5_p1_p1_1", "sapaan / memanggil", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u273_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u273_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "模样",
+        targetPinyin = "múyàng",
+        targetTranslation = "penampilan / rupa",
+        correctAnswer = "penampilan / rupa",
+        audioToSpeak = "模样",
+        pictureOptions = listOf(
+                        PictureOption("u273_s5_p1_p2_1", "penampilan / rupa", "", R.drawable.art_body_face, true),
+            PictureOption("u273_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u273_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s5_p1_q3_1", "称呼", "chēnghu", "sapaan / memanggil"),
+            MatchPairItem("u273_s5_p1_q3_2", "模样", "múyàng", "penampilan / rupa"),
+            MatchPairItem("u273_s5_p1_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s5_p1_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sapaan / memanggil",
+        sentenceWithBlank = "称呼 (________)",
+        targetHanzi = "称呼",
+        targetPinyin = "chēnghu",
+        correctAnswer = "chenghu",
+        keyboardKeys = listOf("c", "h", "e", "n", "g", "u", "a", "i", "o", "b", "d", "j"),
+        audioToSpeak = "称呼"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "penampilan / rupa",
+        sentenceWithBlank = "模样 (________)",
+        targetHanzi = "模样",
+        targetPinyin = "múyàng",
+        correctAnswer = "muyang",
+        keyboardKeys = listOf("m", "u", "y", "a", "n", "g", "e", "i", "o", "b", "d", "h"),
+        audioToSpeak = "模样"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "您好 请问 我 应该 怎么 称呼 您 呢",
+        targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        options = listOf(
+            "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        audioToSpeak = "您好请问我应该怎么称呼您呢。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "十年 没见 老家 已经 变了 全新的 模样",
+        targetPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
+        targetTranslation = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+        options = listOf(
+            "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+        audioToSpeak = "十年没见老家已经变了全新的模样。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "您好 请问 我 应该 怎么 称呼 您 呢",
+        targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        sentenceWithBlank = "Halo permisi, bagaimana saya sebaiknya menyapa Anda? (arti 称呼 = ________)",
+        options = listOf("sapaan", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "sapaan",
+        audioToSpeak = "您好请问我应该怎么称呼您呢。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        targetHanzi = "您好 请问 我 应该 怎么 称呼 您 呢",
+        targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        wordChips = listOf("您好:Nínhǎo", "请问:qǐngwèn", "我:wǒ", "应该:yīnggāi", "怎么:zěnme", "称呼:chēnghu", "您:nín", "呢:ne"),
+        correctAnswer = "您好,请问,我,应该,怎么,称呼,您,呢",
+        illustrationRes = 0,
+        audioToSpeak = "您好请问我应该怎么称呼您呢。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+        targetHanzi = "十年 没见 老家 已经 变了 全新的 模样",
+        targetPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
+        wordChips = listOf("十年:Shínián", "没见:méijiàn", "老家:lǎojiā", "已经:yǐjīng", "变了:biànle", "全新的:quánxīnde", "模样:múyàng"),
+        correctAnswer = "十年,没见,老家,已经,变了,全新的,模样",
+        audioToSpeak = "十年没见老家已经变了全新的模样。"
+    )
+)
+
+val bab273Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u273_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "模样",
+        targetPinyin = "múyàng",
+        targetTranslation = "penampilan / rupa",
+        correctAnswer = "penampilan / rupa",
+        audioToSpeak = "模样",
+        pictureOptions = listOf(
+                        PictureOption("u273_s5_p2_p1_1", "penampilan / rupa", "", R.drawable.art_body_face, true),
+            PictureOption("u273_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u273_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上旬",
+        targetPinyin = "shàngxún",
+        targetTranslation = "awal bulan (tgl 1-10)",
+        correctAnswer = "awal bulan (tgl 1-10)",
+        audioToSpeak = "上旬",
+        pictureOptions = listOf(
+                        PictureOption("u273_s5_p2_p2_1", "awal bulan (tgl 1-10)", "", R.drawable.art_sun_morning, true),
+            PictureOption("u273_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u273_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s5_p2_q3_1", "模样", "múyàng", "penampilan / rupa"),
+            MatchPairItem("u273_s5_p2_q3_2", "上旬", "shàngxún", "awal bulan (tgl 1-10)"),
+            MatchPairItem("u273_s5_p2_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s5_p2_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "penampilan / rupa",
+        sentenceWithBlank = "模样 (________)",
+        targetHanzi = "模样",
+        targetPinyin = "múyàng",
+        correctAnswer = "muyang",
+        keyboardKeys = listOf("m", "u", "y", "a", "n", "g", "e", "i", "o", "b", "d", "h"),
+        audioToSpeak = "模样"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "awal bulan (tgl 1-10)",
+        sentenceWithBlank = "上旬 (________)",
+        targetHanzi = "上旬",
+        targetPinyin = "shàngxún",
+        correctAnswer = "shangxun",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "x", "u", "e", "i", "o", "b", "d"),
+        audioToSpeak = "上旬"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新 学期 预计 在 九月 上旬 正式 开学",
+        targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
+        targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
+        options = listOf(
+            "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
+        audioToSpeak = "新学期预计在九月上旬正式开学。"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小猫 睡着时 乖巧的 模样 真是 太 可爱 了",
+        targetPinyin = "Xiǎomāo shuìzháoshí guāiqiǎode múyàng zhēnshì tài kě'ài le",
+        targetTranslation = "Rupa anak kucing yang tenang saat tertidur sungguh sangat lucu.",
+        options = listOf(
+            "Rupa anak kucing yang tenang saat tertidur sungguh sangat lucu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rupa anak kucing yang tenang saat tertidur sungguh sangat lucu.",
+        audioToSpeak = "小猫睡着时乖巧的模样真是太可爱了。"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "新 学期 预计 在 九月 上旬 正式 开学",
+        targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
+        targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
+        sentenceWithBlank = "Semester baru diperkirakan resmi dimulai pada awal bulan September. (arti 模样 = ________)",
+        options = listOf("penampilan", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "penampilan",
+        audioToSpeak = "新学期预计在九月上旬正式开学。"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
+        targetHanzi = "新 学期 预计 在 九月 上旬 正式 开学",
+        targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
+        wordChips = listOf("新:Xīn", "学期:xuéqī", "预计:yùjì", "在:zài", "九月:jiǔyuè", "上旬:shàngxún", "正式:zhèngshì", "开学:kāixué"),
+        correctAnswer = "新,学期,预计,在,九月,上旬,正式,开学",
+        illustrationRes = 0,
+        audioToSpeak = "新学期预计在九月上旬正式开学。"
+    ),
+    Exercise(
+        id = "u273_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Rupa anak kucing yang tenang saat tertidur sungguh sangat lucu.",
+        targetHanzi = "小猫 睡着时 乖巧的 模样 真是 太 可爱 了",
+        targetPinyin = "Xiǎomāo shuìzháoshí guāiqiǎode múyàng zhēnshì tài kě'ài le",
+        wordChips = listOf("小猫:Xiǎomāo", "睡着时:shuìzháoshí", "乖巧的:guāiqiǎode", "模样:múyàng", "真是:zhēnshì", "太:tài", "可爱:kě'ài", "了:le"),
+        correctAnswer = "小猫,睡着时,乖巧的,模样,真是,太,可爱,了",
+        audioToSpeak = "小猫睡着时乖巧的模样真是太可爱了。"
+    )
+)

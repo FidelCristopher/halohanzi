@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 23 - Stage 3: Tiket Pesawat & Terbang
+ * Kosakata: 机票 (jīpiào), 飞 (fēi)
+ */
 
 val bab23Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (酒店 -> hotel / penginapan)
     Exercise(
         id = "u23_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "酒店",
-        targetPinyin = "jiǔdiàn",
-        targetTranslation = "hotel / penginapan",
-        correctAnswer = "hotel / penginapan",
-        audioToSpeak = "酒店",
+        targetHanzi = "机票",
+        targetPinyin = "jīpiào",
+        targetTranslation = "tiket pesawat",
+        correctAnswer = "tiket pesawat",
+        audioToSpeak = "机票",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p1_opt1", "hotel", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u23_s3_p1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u23_s3_p1_opt3", "wisata", "", R.drawable.art_tour_travel, false),
-            PictureOption("u23_s3_p1_opt4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
+                        PictureOption("u23_s3_p1_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true),
+            PictureOption("u23_s3_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u23_s3_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kami tinggal di sebuah hotel besar di tepi laut.)
     Exercise(
         id = "u23_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kami tinggal di hotel tepi laut.",
-        targetHanzi = "我们 住 在 海边 的 酒店。",
-        targetPinyin = "Wǒmen zhù zài hǎibiān de jiǔdiàn.",
-        wordChips = listOf("我们:wǒmen", "住:zhù", "在:zài", "海边:hǎibiān", "的:de", "酒店。:jiǔdiàn.", "学校:xuéxiào"),
-        correctAnswer = "我们,住,在,海边,的,酒店。",
-        audioToSpeak = "我们住在海边的酒店。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "飞",
+        targetPinyin = "fēi",
+        targetTranslation = "terbang",
+        correctAnswer = "terbang",
+        audioToSpeak = "飞",
+        pictureOptions = listOf(
+                        PictureOption("u23_s3_p1_p2_1", "terbang", "", R.drawable.art_nature_bird, true),
+            PictureOption("u23_s3_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u23_s3_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Hotel & Bersiap)
     Exercise(
         id = "u23_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u23_s3_p1_m1", "酒店", "jiǔdiàn", "hotel"),
-            MatchPairItem("u23_s3_p1_m2", "准备", "zhǔnbèi", "bersiap / menyiapkan"),
-            MatchPairItem("u23_s3_p1_m3", "住酒店", "zhù jiǔdiàn", "menginap di hotel"),
-            MatchPairItem("u23_s3_p1_m4", "准备好", "zhǔnbèi hǎo", "sudah siap")
+            MatchPairItem("u23_s3_p1_q3_1", "机票", "jīpiào", "tiket pesawat"),
+            MatchPairItem("u23_s3_p1_q3_2", "飞", "fēi", "terbang"),
+            MatchPairItem("u23_s3_p1_q3_3", "旅游", "lǚyóu", "berwisata"),
+            MatchPairItem("u23_s3_p1_q3_4", "外国", "wàiguó", "luar negeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (hotel -> jiǔdiàn)
     Exercise(
         id = "u23_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "hotel / penginapan",
-        sentenceWithBlank = "酒店 (________)",
-        targetHanzi = "酒店",
-        targetPinyin = "jiǔdiàn",
-        correctAnswer = "jiudian",
-        keyboardKeys = listOf("j", "i", "u", "d", "a", "n", "e", "o", "b", "g", "h", "l"),
-        audioToSpeak = "酒店"
+        targetTranslation = "tiket pesawat",
+        sentenceWithBlank = "机票 (________)",
+        targetHanzi = "机票",
+        targetPinyin = "jīpiào",
+        correctAnswer = "jipiao",
+        keyboardKeys = listOf("j", "i", "p", "a", "o", "e", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "机票"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u23_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya sudah siap berangkat berwisata.",
-        targetHanzi = "我 已经 准备 好 去 旅游 了。",
-        targetPinyin = "Wǒ yǐjīng zhǔnbèi hǎo qù lǚyóu le.",
-        wordChips = listOf("我:wǒ", "已经:yǐjīng", "准备:zhǔnbèi", "好:hǎo", "去:qù", "旅游:lǚyóu", "了。:le."),
-        correctAnswer = "我,已经,准备,好,去,旅游,了。",
-        illustrationRes = 0,
-        audioToSpeak = "我已经准备好去旅游了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terbang",
+        sentenceWithBlank = "飞 (________)",
+        targetHanzi = "飞",
+        targetPinyin = "fēi",
+        correctAnswer = "fei",
+        keyboardKeys = listOf("f", "e", "i", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "飞"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u23_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 准备 什么时候 去 中国？",
-        targetPinyin = "Nǐ zhǔnbèi shénmeshíhou qù Zhōngguó?",
-        targetTranslation = "Kamu berencana kapan pergi ke Tiongkok?",
-        correctAnswer = "Nǐ zhǔnbèi shénmeshíhou qù Zhōngguó?\n你 准备 什么时候 去 中国？",
+        targetHanzi = "我 买好 往返 机票 了",
+        targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
         options = listOf(
-            "Nǐ zhǔnbèi shénmeshíhou qù Zhōngguó?\n你 准备 什么时候 去 中国？",
-            "Nǐ yǐjīng qù Zhōngguó le ma?\n你 已经 去 中国 了 吗？",
-            "Tā zhǔnbèi shénmeshíhou qù Zhōngguó?\n他 准备 什么时候 去 中国？"
+            "Saya sudah membeli tiket pesawat pulang-pergi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你准备什么时候去中国？"
+        correctAnswer = "Saya sudah membeli tiket pesawat pulang-pergi.",
+        audioToSpeak = "我买好往返机票了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (酒店 -> penginapan)
     Exercise(
         id = "u23_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "酒店",
-        targetPinyin = "jiǔdiàn",
-        targetTranslation = "penginapan",
-        correctAnswer = "penginapan",
-        audioToSpeak = "酒店",
-        pictureOptions = listOf(
-            PictureOption("u23_s3_p1_opt7_1", "hotel", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u23_s3_p1_opt7_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u23_s3_p1_opt7_3", "wisata", "", R.drawable.art_tour_travel, false),
-            PictureOption("u23_s3_p1_opt7_4", "paspor", "", R.drawable.art_tour_passport, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "飞机 准时 起 飞 了",
+        targetPinyin = "Fēijī zhǔnshí qǐ fēi le",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        options = listOf(
+            "Pesawat lepas landas tepat waktu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pesawat lepas landas tepat waktu.",
+        audioToSpeak = "飞机准时起飞了。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (mempersiapkan -> zhǔnbèi)
     Exercise(
         id = "u23_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mempersiapkan / bersiap",
-        sentenceWithBlank = "准备 (________)",
-        targetHanzi = "准备",
-        targetPinyin = "zhǔnbèi",
-        correctAnswer = "zhunbei",
-        keyboardKeys = listOf("z", "h", "u", "n", "b", "e", "i", "a", "o", "d", "g", "j"),
-        audioToSpeak = "准备"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 买好 往返 机票 了",
+        targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
+        sentenceWithBlank = "Saya sudah membeli tiket pesawat pulang-pergi. (arti 机票 = ________)",
+        options = listOf("tiket pesawat", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        correctAnswer = "tiket pesawat",
+        audioToSpeak = "我买好往返机票了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Hotel ini pelayanannya sangat baik.)
     Exercise(
         id = "u23_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hotel ini sangat bagus.",
-        targetHanzi = "这家 酒店 很 好。",
-        targetPinyin = "Zhè jiā jiǔdiàn hěn hǎo.",
-        wordChips = listOf("这家:zhè jiā", "酒店:jiǔdiàn", "很:hěn", "好。:hǎo.", "大:dà"),
-        correctAnswer = "这家,酒店,很,好。",
-        audioToSpeak = "这家酒店很好。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
+        targetHanzi = "我 买好 往返 机票 了",
+        targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        wordChips = listOf("我:Wǒ", "买好:mǎihǎo", "往返:wǎngfǎn", "机票:jīpiào", "了:le"),
+        correctAnswer = "我,买好,往返,机票,了",
+        illustrationRes = 0,
+        audioToSpeak = "我买好往返机票了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Hotel)
     Exercise(
-        id = "u23_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u23_s3_p1_m10_1", "酒店", "jiǔdiàn", "hotel"),
-            MatchPairItem("u23_s3_p1_m10_2", "准备", "zhǔnbèi", "bersiap-siap"),
-            MatchPairItem("u23_s3_p1_m10_3", "大酒店", "dà jiǔdiàn", "hotel besar"),
-            MatchPairItem("u23_s3_p1_m10_4", "什么时候", "shénmeshíhou", "kapan")
-        )
+        id = "u23_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        targetHanzi = "飞机 准时 起 飞 了",
+        targetPinyin = "Fēijī zhǔnshí qǐ fēi le",
+        wordChips = listOf("飞机:Fēijī", "准时:zhǔnshí", "起:qǐ", "飞:fēi", "了:le"),
+        correctAnswer = "飞机,准时,起,飞,了",
+        audioToSpeak = "飞机准时起飞了。"
     )
 )
 
 val bab23Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (过年 -> merayakan Tahun Baru Imlek)
     Exercise(
         id = "u23_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "过年",
-        targetPinyin = "guònián",
-        targetTranslation = "merayakan Imlek",
-        correctAnswer = "merayakan Imlek",
-        audioToSpeak = "过年",
+        targetHanzi = "机票",
+        targetPinyin = "jīpiào",
+        targetTranslation = "tiket pesawat",
+        correctAnswer = "tiket pesawat",
+        audioToSpeak = "机票",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p2_opt1", "merayakan Imlek", "", R.drawable.art_tour_travel, true),
-            PictureOption("u23_s3_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u23_s3_p2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u23_s3_p2_opt4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
+                        PictureOption("u23_s3_p2_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true),
+            PictureOption("u23_s3_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u23_s3_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saat merayakan tahun baru seluruh keluarga berkumpul.)
     Exercise(
         id = "u23_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saat Imlek sekeluarga kumpul.",
-        targetHanzi = "过年 全家 团聚 在 一起。",
-        targetPinyin = "Guònián quánjiā tuánjù zài yìqǐ.",
-        wordChips = listOf("过年:guònián", "全家:quánjiā", "团聚:tuánjù", "在:zài", "一起。:yìqǐ.", "出去:chūqù"),
-        correctAnswer = "过年,全家,团聚,在,一起。",
-        audioToSpeak = "过年全家团聚在一起。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "飞",
+        targetPinyin = "fēi",
+        targetTranslation = "terbang",
+        correctAnswer = "terbang",
+        audioToSpeak = "飞",
+        pictureOptions = listOf(
+                        PictureOption("u23_s3_p2_p2_1", "terbang", "", R.drawable.art_nature_bird, true),
+            PictureOption("u23_s3_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u23_s3_p2_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Merayakan Imlek & Waktu)
     Exercise(
-        id = "u23_s3_p2_m3",
+        id = "u23_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u23_s3_p2_m1", "过年", "guònián", "merayakan Imlek"),
-            MatchPairItem("u23_s3_p2_m2", "过", "guò", "melewati waktu"),
-            MatchPairItem("u23_s3_p2_m3", "全家", "quánjiā", "sekeluarga"),
-            MatchPairItem("u23_s3_p2_m4", "很高兴", "hěn gāoxìng", "sangat senang")
+            MatchPairItem("u23_s3_p2_q3_1", "机票", "jīpiào", "tiket pesawat"),
+            MatchPairItem("u23_s3_p2_q3_2", "飞", "fēi", "terbang"),
+            MatchPairItem("u23_s3_p2_q3_3", "旅游", "lǚyóu", "berwisata"),
+            MatchPairItem("u23_s3_p2_q3_4", "外国", "wàiguó", "luar negeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (merayakan Imlek -> guònián)
     Exercise(
         id = "u23_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "merayakan Tahun Baru Imlek",
-        sentenceWithBlank = "过年 (________)",
-        targetHanzi = "过年",
-        targetPinyin = "guònián",
-        correctAnswer = "guonian",
-        keyboardKeys = listOf("g", "u", "o", "n", "i", "a", "e", "b", "d", "h", "j", "l"),
-        audioToSpeak = "过年"
+        targetTranslation = "tiket pesawat",
+        sentenceWithBlank = "机票 (________)",
+        targetHanzi = "机票",
+        targetPinyin = "jīpiào",
+        correctAnswer = "jipiao",
+        keyboardKeys = listOf("j", "i", "p", "a", "o", "e", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "机票"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u23_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Hari ini saya lalui dengan sangat gembira.",
-        targetHanzi = "今天 我 过 得 很 开心。",
-        targetPinyin = "Jīntiān wǒ guò de hěn kāixīn.",
-        wordChips = listOf("今天:jīntiān", "我:wǒ", "过:guò", "得:de", "很:hěn", "开心。:kāixīn.", "累:lèi"),
-        correctAnswer = "今天,我,过,得,很,开心。",
-        illustrationRes = 0,
-        audioToSpeak = "今天我过得很开心。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terbang",
+        sentenceWithBlank = "飞 (________)",
+        targetHanzi = "飞",
+        targetPinyin = "fēi",
+        correctAnswer = "fei",
+        keyboardKeys = listOf("f", "e", "i", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "飞"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u23_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "过年 好！ 祝 您 新年 快乐！",
-        targetPinyin = "Guònián hǎo! Zhù nín xīnnián kuàilè!",
-        targetTranslation = "Selamat tahun baru! Mendoakan Anda selamat tahun baru!",
-        correctAnswer = "Guònián hǎo! Zhù nín xīnnián kuàilè!\n过年 好！ 祝 您 新年 快乐！",
+        targetHanzi = "提前 一个 月订 机票会 便宜 不少",
+        targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
+        targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
         options = listOf(
-            "Guònián hǎo! Zhù nín xīnnián kuàilè!\n过年 好！ 祝 您 新年 快乐！",
-            "Shēngrì kuàilè! Zhù nín shēntǐ jiànkāng!\n生日 快乐！ 祝 您 身体 健康！",
-            "Guònián hǎo! Zhù nǐ shēngrì kuàilè!\n过年 好！ 祝 你 生日 快乐！"
+            "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "过年好！祝您新年快乐！"
+        correctAnswer = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
+        audioToSpeak = "提前一个月订机票会便宜不少。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (过 -> melewati hari)
     Exercise(
         id = "u23_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "过",
-        targetPinyin = "guò",
-        targetTranslation = "melewati hari",
-        correctAnswer = "melewati hari",
-        audioToSpeak = "过",
-        pictureOptions = listOf(
-            PictureOption("u23_s3_p2_opt7_1", "melewati hari", "", R.drawable.art_tour_travel, true),
-            PictureOption("u23_s3_p2_opt7_2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u23_s3_p2_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u23_s3_p2_opt7_4", "bandara", "", R.drawable.art_tour_airport, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "从 雅加达 飞北京 大约 需要七 小时",
+        targetPinyin = "Cóng Yǎjiādá fēiBěijīng dàyuē xūyàoqī xiǎoshí",
+        targetTranslation = "Terbang dari Jakarta ke Beijing butuh sekitar tujuh jam.",
+        options = listOf(
+            "Terbang dari Jakarta ke Beijing butuh sekitar tujuh jam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Terbang dari Jakarta ke Beijing butuh sekitar tujuh jam.",
+        audioToSpeak = "从雅加达飞北京大约需要七小时。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (melewati hari -> guò)
     Exercise(
         id = "u23_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "melewati / menghabiskan waktu",
-        sentenceWithBlank = "过 (________)",
-        targetHanzi = "过",
-        targetPinyin = "guò",
-        correctAnswer = "guo",
-        keyboardKeys = listOf("g", "u", "o", "a", "e", "i", "b", "d", "h", "j", "l", "m"),
-        audioToSpeak = "过"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "提前 一个 月订 机票会 便宜 不少",
+        targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
+        targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
+        sentenceWithBlank = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah. (arti 机票 = ________)",
+        options = listOf("tiket pesawat", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        correctAnswer = "tiket pesawat",
+        audioToSpeak = "提前一个月订机票会便宜不少。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kalian bagaimana merayakan tahun baru?)
     Exercise(
         id = "u23_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kalian merayakan Imlek bagaimana?",
-        targetHanzi = "你们 怎么 过年？",
-        targetPinyin = "Nǐmen zěnme guònián?",
-        wordChips = listOf("你们:nǐmen", "怎么:zěnme", "过年？:guònián?", "吃饭:chīfàn"),
-        correctAnswer = "你们,怎么,过年？",
-        audioToSpeak = "你们怎么过年？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
+        targetHanzi = "提前 一个 月订 机票会 便宜 不少",
+        targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
+        wordChips = listOf("提前:Tíqián", "一个:yígè", "月订:yuèdìng", "机票会:jīpiàohuì", "便宜:piányi", "不少:bùshǎo"),
+        correctAnswer = "提前,一个,月订,机票会,便宜,不少",
+        illustrationRes = 0,
+        audioToSpeak = "提前一个月订机票会便宜不少。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Perayaan Imlek)
     Exercise(
-        id = "u23_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u23_s3_p2_m10_1", "过年", "guònián", "merayakan Imlek"),
-            MatchPairItem("u23_s3_p2_m10_2", "过生日", "guò shēngrì", "merayakan ultah"),
-            MatchPairItem("u23_s3_p2_m10_3", "过得好", "guò de hǎo", "hidup bahagia"),
-            MatchPairItem("u23_s3_p2_m10_4", "很开心", "hěn kāixīn", "sangat gembira")
-        )
+        id = "u23_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Terbang dari Jakarta ke Beijing butuh sekitar tujuh jam.",
+        targetHanzi = "从 雅加达 飞北京 大约 需要七 小时",
+        targetPinyin = "Cóng Yǎjiādá fēiBěijīng dàyuē xūyàoqī xiǎoshí",
+        wordChips = listOf("从:Cóng", "雅加达:Yǎjiādá", "飞北京:fēiBěijīng", "大约:dàyuē", "需要七:xūyàoqī", "小时:xiǎoshí"),
+        correctAnswer = "从,雅加达,飞北京,大约,需要七,小时",
+        audioToSpeak = "从雅加达飞北京大约需要七小时。"
     )
 )

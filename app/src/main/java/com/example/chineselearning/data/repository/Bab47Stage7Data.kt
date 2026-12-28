@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 47 - Stage 7: Sudah Lama & Sering Dijumpai
+ * Kosakata: 好久 (hǎojiǔ), 常见 (chángjiàn)
+ */
+
+val bab47Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u47_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好久",
+        targetPinyin = "hǎojiǔ",
+        targetTranslation = "sudah lama",
+        correctAnswer = "sudah lama",
+        audioToSpeak = "好久",
+        pictureOptions = listOf(
+                        PictureOption("u47_s7_p1_p1_1", "sudah lama", "", R.drawable.art_time_clock, true),
+            PictureOption("u47_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u47_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常见",
+        targetPinyin = "chángjiàn",
+        targetTranslation = "sering dijumpai / umum",
+        correctAnswer = "sering dijumpai / umum",
+        audioToSpeak = "常见",
+        pictureOptions = listOf(
+                        PictureOption("u47_s7_p1_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u47_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u47_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u47_s7_p1_q3_1", "好久", "hǎojiǔ", "sudah lama"),
+            MatchPairItem("u47_s7_p1_q3_2", "常见", "chángjiàn", "sering dijumpai / umum"),
+            MatchPairItem("u47_s7_p1_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s7_p1_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sudah lama",
+        sentenceWithBlank = "好久 (________)",
+        targetHanzi = "好久",
+        targetPinyin = "hǎojiǔ",
+        correctAnswer = "haojiu",
+        keyboardKeys = listOf("h", "a", "o", "j", "i", "u", "e", "b", "d", "g", "l", "m"),
+        audioToSpeak = "好久"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sering dijumpai / umum",
+        sentenceWithBlank = "常见 (________)",
+        targetHanzi = "常见",
+        targetPinyin = "chángjiàn",
+        correctAnswer = "changjian",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "常见"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "好久 不见 你 最近 怎么样",
+        targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        options = listOf(
+            "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        audioToSpeak = "好久不见你最近怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这种 乐器在 民间 很 常见",
+        targetPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
+        targetTranslation = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+        options = listOf(
+            "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+        audioToSpeak = "这种乐器在民间很常见。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "好久 不见 你 最近 怎么样",
+        targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        sentenceWithBlank = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan? (arti 好久 = ________)",
+        options = listOf("sudah lama", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "sudah lama",
+        audioToSpeak = "好久不见你最近怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        targetHanzi = "好久 不见 你 最近 怎么样",
+        targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        wordChips = listOf("好久:Hǎojiǔ", "不见:bújiàn", "你:nǐ", "最近:zuìjìn", "怎么样:zěnmeyàng"),
+        correctAnswer = "好久,不见,你,最近,怎么样",
+        illustrationRes = 0,
+        audioToSpeak = "好久不见你最近怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+        targetHanzi = "这种 乐器在 民间 很 常见",
+        targetPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
+        wordChips = listOf("这种:Zhèzhǒng", "乐器在:yuèqìzài", "民间:mínjiān", "很:hěn", "常见:chángjiàn"),
+        correctAnswer = "这种,乐器在,民间,很,常见",
+        audioToSpeak = "这种乐器在民间很常见。"
+    )
+)
+
+val bab47Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u47_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好久",
+        targetPinyin = "hǎojiǔ",
+        targetTranslation = "sudah lama",
+        correctAnswer = "sudah lama",
+        audioToSpeak = "好久",
+        pictureOptions = listOf(
+                        PictureOption("u47_s7_p2_p1_1", "sudah lama", "", R.drawable.art_time_clock, true),
+            PictureOption("u47_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u47_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常见",
+        targetPinyin = "chángjiàn",
+        targetTranslation = "sering dijumpai / umum",
+        correctAnswer = "sering dijumpai / umum",
+        audioToSpeak = "常见",
+        pictureOptions = listOf(
+                        PictureOption("u47_s7_p2_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u47_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u47_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u47_s7_p2_q3_1", "好久", "hǎojiǔ", "sudah lama"),
+            MatchPairItem("u47_s7_p2_q3_2", "常见", "chángjiàn", "sering dijumpai / umum"),
+            MatchPairItem("u47_s7_p2_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s7_p2_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
+        )
+    ),
+    Exercise(
+        id = "u47_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sudah lama",
+        sentenceWithBlank = "好久 (________)",
+        targetHanzi = "好久",
+        targetPinyin = "hǎojiǔ",
+        correctAnswer = "haojiu",
+        keyboardKeys = listOf("h", "a", "o", "j", "i", "u", "e", "b", "d", "g", "l", "m"),
+        audioToSpeak = "好久"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sering dijumpai / umum",
+        sentenceWithBlank = "常见 (________)",
+        targetHanzi = "常见",
+        targetPinyin = "chángjiàn",
+        correctAnswer = "changjian",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "常见"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "咱们好久没 一起看 演出了这 周末去 剧场 怎么样",
+        targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
+        targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
+        options = listOf(
+            "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
+        audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "感冒和 过敏是换季 期间最 常见 的两种 身体不适",
+        targetPinyin = "Gǎnmàohé guòmǐnshìhuànjì qījiānzuì chángjiàn deliǎngzhǒng shēntǐbúshì",
+        targetTranslation = "Flu dan alergi adalah dua keluhan kesehatan paling umum saat pergantian musim.",
+        options = listOf(
+            "Flu dan alergi adalah dua keluhan kesehatan paling umum saat pergantian musim.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Flu dan alergi adalah dua keluhan kesehatan paling umum saat pergantian musim.",
+        audioToSpeak = "感冒和过敏是换季期间最常见的两种身体不适。"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "咱们好久没 一起看 演出了这 周末去 剧场 怎么样",
+        targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
+        targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
+        sentenceWithBlank = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk? (arti 好久 = ________)",
+        options = listOf("sudah lama", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "sudah lama",
+        audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
+        targetHanzi = "咱们好久没 一起看 演出了这 周末去 剧场 怎么样",
+        targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
+        wordChips = listOf("咱们好久没:Zánmenhǎojiǔméi", "一起看:yìqǐkàn", "演出了这:yǎnchūlezhè", "周末去:zhōumòqù", "剧场:jùchǎng", "怎么样:zěnmeyàng"),
+        correctAnswer = "咱们好久没,一起看,演出了这,周末去,剧场,怎么样",
+        illustrationRes = 0,
+        audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Flu dan alergi adalah dua keluhan kesehatan paling umum saat pergantian musim.",
+        targetHanzi = "感冒和 过敏是换季 期间最 常见 的两种 身体不适",
+        targetPinyin = "Gǎnmàohé guòmǐnshìhuànjì qījiānzuì chángjiàn deliǎngzhǒng shēntǐbúshì",
+        wordChips = listOf("感冒和:Gǎnmàohé", "过敏是换季:guòmǐnshìhuànjì", "期间最:qījiānzuì", "常见:chángjiàn", "的两种:deliǎngzhǒng", "身体不适:shēntǐbúshì"),
+        correctAnswer = "感冒和,过敏是换季,期间最,常见,的两种,身体不适",
+        audioToSpeak = "感冒和过敏是换季期间最常见的两种身体不适。"
+    )
+)

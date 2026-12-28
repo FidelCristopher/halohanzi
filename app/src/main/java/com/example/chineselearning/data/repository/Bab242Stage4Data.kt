@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 242 - Stage 4: Pinjaman, Transfer & Sisa
+ * Kosakata: 贷款 (dàikuǎn), 汇款 (huìkuǎn), 剩余 (shèngyú)
+ */
+
+val bab242Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u242_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "贷款",
+        targetPinyin = "dàikuǎn",
+        targetTranslation = "pinjaman / kredit",
+        correctAnswer = "pinjaman / kredit",
+        audioToSpeak = "贷款",
+        pictureOptions = listOf(
+                        PictureOption("u242_s4_p1_p1_1", "pinjaman / kredit", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u242_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u242_s4_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "汇款",
+        targetPinyin = "huìkuǎn",
+        targetTranslation = "mengirim uang / transfer",
+        correctAnswer = "mengirim uang / transfer",
+        audioToSpeak = "汇款",
+        pictureOptions = listOf(
+                        PictureOption("u242_s4_p1_p2_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u242_s4_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u242_s4_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u242_s4_p1_q3_1", "贷款", "dàikuǎn", "pinjaman / kredit"),
+            MatchPairItem("u242_s4_p1_q3_2", "汇款", "huìkuǎn", "mengirim uang / transfer"),
+            MatchPairItem("u242_s4_p1_q3_3", "谈判", "tánpàn", "bernegosiasi"),
+            MatchPairItem("u242_s4_p1_q3_4", "谈论", "tánlùn", "membicarakan / berdiskusi")
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pinjaman / kredit",
+        sentenceWithBlank = "贷款 (________)",
+        targetHanzi = "贷款",
+        targetPinyin = "dàikuǎn",
+        correctAnswer = "daikuan",
+        keyboardKeys = listOf("d", "a", "i", "k", "u", "n", "e", "o", "b", "g", "h", "j"),
+        audioToSpeak = "贷款"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengirim uang / transfer",
+        sentenceWithBlank = "汇款 (________)",
+        targetHanzi = "汇款",
+        targetPinyin = "huìkuǎn",
+        correctAnswer = "huikuan",
+        keyboardKeys = listOf("h", "u", "i", "k", "a", "n", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "汇款"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他们 夫妻 申请 了 银行 贷款 买 新房",
+        targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        options = listOf(
+            "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        audioToSpeak = "他们夫妻申请了银行贷款买新房。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "通过 手机 银行 汇款 几秒钟 就 到账",
+        targetPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
+        targetTranslation = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+        options = listOf(
+            "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+        audioToSpeak = "通过手机银行汇款几秒钟就到账。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他们 夫妻 申请 了 银行 贷款 买 新房",
+        targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        sentenceWithBlank = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru. (arti 贷款 = ________)",
+        options = listOf("pinjaman", "bernegosiasi", "membicarakan", "wawancara"),
+        correctAnswer = "pinjaman",
+        audioToSpeak = "他们夫妻申请了银行贷款买新房。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        targetHanzi = "他们 夫妻 申请 了 银行 贷款 买 新房",
+        targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        wordChips = listOf("他们:Tāmen", "夫妻:fūqī", "申请:shēnqǐng", "了:le", "银行:yínháng", "贷款:dàikuǎn", "买:mǎi", "新房:xīnfáng"),
+        correctAnswer = "他们,夫妻,申请,了,银行,贷款,买,新房",
+        illustrationRes = 0,
+        audioToSpeak = "他们夫妻申请了银行贷款买新房。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+        targetHanzi = "通过 手机 银行 汇款 几秒钟 就 到账",
+        targetPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
+        wordChips = listOf("通过:Tōngguò", "手机:shǒujī", "银行:yínháng", "汇款:huìkuǎn", "几秒钟:jǐmiǎozhōng", "就:jiù", "到账:dàozhàng"),
+        correctAnswer = "通过,手机,银行,汇款,几秒钟,就,到账",
+        audioToSpeak = "通过手机银行汇款几秒钟就到账。"
+    )
+)
+
+val bab242Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u242_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "汇款",
+        targetPinyin = "huìkuǎn",
+        targetTranslation = "mengirim uang / transfer",
+        correctAnswer = "mengirim uang / transfer",
+        audioToSpeak = "汇款",
+        pictureOptions = listOf(
+                        PictureOption("u242_s4_p2_p1_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u242_s4_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u242_s4_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "剩余",
+        targetPinyin = "shèngyú",
+        targetTranslation = "tersisa / sisa",
+        correctAnswer = "tersisa / sisa",
+        audioToSpeak = "剩余",
+        pictureOptions = listOf(
+                        PictureOption("u242_s4_p2_p2_1", "tersisa / sisa", "", R.drawable.art_two_friends, true),
+            PictureOption("u242_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u242_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u242_s4_p2_q3_1", "汇款", "huìkuǎn", "mengirim uang / transfer"),
+            MatchPairItem("u242_s4_p2_q3_2", "剩余", "shèngyú", "tersisa / sisa"),
+            MatchPairItem("u242_s4_p2_q3_3", "谈判", "tánpàn", "bernegosiasi"),
+            MatchPairItem("u242_s4_p2_q3_4", "谈论", "tánlùn", "membicarakan / berdiskusi")
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengirim uang / transfer",
+        sentenceWithBlank = "汇款 (________)",
+        targetHanzi = "汇款",
+        targetPinyin = "huìkuǎn",
+        correctAnswer = "huikuan",
+        keyboardKeys = listOf("h", "u", "i", "k", "a", "n", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "汇款"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tersisa / sisa",
+        sentenceWithBlank = "剩余 (________)",
+        targetHanzi = "剩余",
+        targetPinyin = "shèngyú",
+        correctAnswer = "shengyu",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "y", "u", "a", "i", "o", "b", "d"),
+        audioToSpeak = "剩余"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "距离 考试 结束 还有 剩余 十 分钟",
+        targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
+        targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
+        options = listOf(
+            "Menjelang ujian selesai masih tersisa sepuluh menit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menjelang ujian selesai masih tersisa sepuluh menit.",
+        audioToSpeak = "距离考试结束还有剩余十分钟。"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "剩余 的 饭菜 请 放进 冰箱 保鲜",
+        targetPinyin = "Shèngyú de fàncài qǐng fàngjìn bīngxiāng bǎoxiān",
+        targetTranslation = "Sisa makanan tolong masukkan ke kulkas agar tetap segar.",
+        options = listOf(
+            "Sisa makanan tolong masukkan ke kulkas agar tetap segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sisa makanan tolong masukkan ke kulkas agar tetap segar.",
+        audioToSpeak = "剩余的饭菜请放进冰箱保鲜。"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "距离 考试 结束 还有 剩余 十 分钟",
+        targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
+        targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
+        sentenceWithBlank = "Menjelang ujian selesai masih tersisa sepuluh menit. (arti 汇款 = ________)",
+        options = listOf("mengirim uang", "bernegosiasi", "membicarakan", "wawancara"),
+        correctAnswer = "mengirim uang",
+        audioToSpeak = "距离考试结束还有剩余十分钟。"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
+        targetHanzi = "距离 考试 结束 还有 剩余 十 分钟",
+        targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
+        wordChips = listOf("距离:Jùlí", "考试:kǎoshì", "结束:jiéshù", "还有:háiyǒu", "剩余:shèngyú", "十:shí", "分钟:fēnzhōng"),
+        correctAnswer = "距离,考试,结束,还有,剩余,十,分钟",
+        illustrationRes = 0,
+        audioToSpeak = "距离考试结束还有剩余十分钟。"
+    ),
+    Exercise(
+        id = "u242_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sisa makanan tolong masukkan ke kulkas agar tetap segar.",
+        targetHanzi = "剩余 的 饭菜 请 放进 冰箱 保鲜",
+        targetPinyin = "Shèngyú de fàncài qǐng fàngjìn bīngxiāng bǎoxiān",
+        wordChips = listOf("剩余:Shèngyú", "的:de", "饭菜:fàncài", "请:qǐng", "放进:fàngjìn", "冰箱:bīngxiāng", "保鲜:bǎoxiān"),
+        correctAnswer = "剩余,的,饭菜,请,放进,冰箱,保鲜",
+        audioToSpeak = "剩余的饭菜请放进冰箱保鲜。"
+    )
+)

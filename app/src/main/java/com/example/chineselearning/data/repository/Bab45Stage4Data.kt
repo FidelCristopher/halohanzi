@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 45 - Stage 4: Tua, Muda & Sangat/Khusus
+ * Kosakata: 老 (lǎo), 年轻 (niánqīng), 特别 (tèbié)
+ */
 
 val bab45Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (发生 -> terjadi)
     Exercise(
         id = "u45_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "发生",
-        targetPinyin = "fāshēng",
-        targetTranslation = "terjadi",
-        correctAnswer = "terjadi",
-        audioToSpeak = "发生",
+        targetHanzi = "老",
+        targetPinyin = "lǎo",
+        targetTranslation = "tua / lanjut usia",
+        correctAnswer = "tua / lanjut usia",
+        audioToSpeak = "老",
         pictureOptions = listOf(
-            PictureOption("u45_s4_p1_opt1", "terjadi", "", R.drawable.ic_place_hospital, true),
-            PictureOption("u45_s4_p1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u45_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u45_s4_p1_p1_1", "tua / lanjut usia", "", R.drawable.art_gram_future, true),
+            PictureOption("u45_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u45_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di depan RS terjadi kecelakaan.)
     Exercise(
         id = "u45_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di depan gerbang rumah sakit terjadi kecelakaan.",
-        targetHanzi = "医院 门口 发生 了 一 起 车祸 。",
-        targetPinyin = "Yīyuàn ménkǒu fāshēng le yì qǐ chēhuò .",
-        wordChips = listOf("医院:Yīyuàn", "门口:ménkǒu", "发生:fāshēng", "了:le", "一:yì", "起:qǐ", "车祸:chēhuò", "。:."),
-        correctAnswer = "医院,门口,发生,了,一,起,车祸,。",
-        audioToSpeak = "医院门口发生了一起轻微碰撞的交通事故。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "年轻",
+        targetPinyin = "niánqīng",
+        targetTranslation = "muda / belia",
+        correctAnswer = "muda / belia",
+        audioToSpeak = "年轻",
+        pictureOptions = listOf(
+                        PictureOption("u45_s4_p1_p2_1", "muda / belia", "", R.drawable.art_shop_mall, true),
+            PictureOption("u45_s4_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u45_s4_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Terjadi & Menemukan Gejala)
     Exercise(
         id = "u45_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u45_s4_p1_m1", "发生", "fāshēng", "terjadi"),
-            MatchPairItem("u45_s4_p1_m2", "发现", "fāxiàn", "menemukan"),
-            MatchPairItem("u45_s4_p1_m3", "车祸", "chēhuò", "kecelakaan"),
-            MatchPairItem("u45_s4_p1_m4", "问题", "wèntí", "masalah")
+            MatchPairItem("u45_s4_p1_q3_1", "老", "lǎo", "tua / lanjut usia"),
+            MatchPairItem("u45_s4_p1_q3_2", "年轻", "niánqīng", "muda / belia"),
+            MatchPairItem("u45_s4_p1_q3_3", "病人", "bìngrén", "pasien / orang sakit"),
+            MatchPairItem("u45_s4_p1_q3_4", "住院", "zhùyuàn", "rawat inap")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (terjadi -> fāshēng)
     Exercise(
         id = "u45_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "terjadi",
-        sentenceWithBlank = "发生 (________)",
-        targetHanzi = "发生",
-        targetPinyin = "fāshēng",
-        correctAnswer = "fasheng",
-        keyboardKeys = listOf("f", "a", "s", "h", "e", "n", "g", "i", "o", "u", "b", "d"),
-        audioToSpeak = "发生"
+        targetTranslation = "tua / lanjut usia",
+        sentenceWithBlank = "老 (________)",
+        targetHanzi = "老",
+        targetPinyin = "lǎo",
+        correctAnswer = "lao",
+        keyboardKeys = listOf("l", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "老"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u45_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saat periksa dokter menyadari masalah tensi darah.",
-        targetHanzi = "检查 时 医生 发现 了 血压 问题 。",
-        targetPinyin = "Jiǎnchá shí yīshēng fāxiàn le xuèyā wèntí .",
-        wordChips = listOf("检查:Jiǎnchá", "时:shí", "医生:yīshēng", "发现:fāxiàn", "了:le", "血压:xuèyā", "问题:wèntí", "。:."),
-        correctAnswer = "检查,时,医生,发现,了,血压,问题,。",
-        illustrationRes = 0,
-        audioToSpeak = "体检时医生早期发现了他血压偏高的问题。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "muda / belia",
+        sentenceWithBlank = "年轻 (________)",
+        targetHanzi = "年轻",
+        targetPinyin = "niánqīng",
+        correctAnswer = "nianqing",
+        keyboardKeys = listOf("n", "i", "a", "q", "g", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "年轻"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u45_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 发现 他 最近 确实 变 瘦 了 。",
-        targetPinyin = "Wǒmen fāxiàn tā zuìjìn quèshí biàn shòu le .",
-        targetTranslation = "Kami menyadari dia akhir-akhir ini memang kurusan.",
-        correctAnswer = "Wǒmen fāxiàn tā zuìjìn quèshí biàn shòu le .\n我们 发现 他 最近 确实 变 瘦 了 。",
+        targetHanzi = "奶奶 心态 依然 很 年轻",
+        targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        targetTranslation = "Semangat nenek tetap sangat muda.",
         options = listOf(
-            "Wǒmen fāxiàn tā zuìjìn quèshí biàn shòu le .\n我们 发现 他 最近 确实 变 瘦 了 。",
-            "Dàjiā fāxiàn tā zuìjìn quèshí biàn pàng le .\n大家 发现 她 最近 确实 变 胖 了 。",
-            "Lǎoshī fāxiàn tā zuìjìn quèshí biàn qiáng le .\n老师 发现 他 最近 确实 变 强 了 。"
+            "Semangat nenek tetap sangat muda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我们发现他最近确实变瘦了。"
+        correctAnswer = "Semangat nenek tetap sangat muda.",
+        audioToSpeak = "奶奶心态依然很年轻。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (发现 -> menemukan / menyadari)
     Exercise(
         id = "u45_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "发现",
-        targetPinyin = "fāxiàn",
-        targetTranslation = "menyadari",
-        correctAnswer = "menyadari",
-        audioToSpeak = "发现",
-        pictureOptions = listOf(
-            PictureOption("u45_s4_p1_opt7_1", "menyadari", "", R.drawable.art_person_dokter, true),
-            PictureOption("u45_s4_p1_opt7_2", "rumah sakit", "", R.drawable.ic_place_hospital, false),
-            PictureOption("u45_s4_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u45_s4_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 天气 特别 凉爽 舒服",
+        targetPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
+        targetTranslation = "Cuaca hari ini sangat sejuk dan nyaman.",
+        options = listOf(
+            "Cuaca hari ini sangat sejuk dan nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Cuaca hari ini sangat sejuk dan nyaman.",
+        audioToSpeak = "今天天气特别凉爽舒服。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (menemukan -> fāxiàn)
     Exercise(
         id = "u45_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menemukan / menyadari",
-        sentenceWithBlank = "发现 (________)",
-        targetHanzi = "发现",
-        targetPinyin = "fāxiàn",
-        correctAnswer = "faxian",
-        keyboardKeys = listOf("f", "a", "x", "i", "n", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "发现"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "奶奶 心态 依然 很 年轻",
+        targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        targetTranslation = "Semangat nenek tetap sangat muda.",
+        sentenceWithBlank = "Semangat nenek tetap sangat muda. (arti 老 = ________)",
+        options = listOf("tua", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        correctAnswer = "tua",
+        audioToSpeak = "奶奶心态依然很年轻。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tadi di ruang rawat terjadi apa?)
     Exercise(
         id = "u45_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tadi di dalam ruang rawat sebenarnya terjadi apa?",
-        targetHanzi = "刚才 病房 里 到底 发生 了 什么 ？",
-        targetPinyin = "Gāngcái bìngfáng lǐ dàodǐ fāshēng le shénme ?",
-        wordChips = listOf("刚才:Gāngcái", "病房:bìngfáng", "里:lǐ", "到底:dàodǐ", "发生:fāshēng", "了:le", "什么:shénme", "？:?"),
-        correctAnswer = "刚才,病房,里,到底,发生,了,什么,？",
-        audioToSpeak = "刚才病房里到底发生了什么？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semangat nenek tetap sangat muda.",
+        targetHanzi = "奶奶 心态 依然 很 年轻",
+        targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        wordChips = listOf("奶奶:Nǎinai", "心态:xīntài", "依然:yīrán", "很:hěn", "年轻:niánqīng"),
+        correctAnswer = "奶奶,心态,依然,很,年轻",
+        illustrationRes = 0,
+        audioToSpeak = "奶奶心态依然很年轻。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Terjadi & Sadar)
     Exercise(
-        id = "u45_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u45_s4_p1_m10_1", "发生", "fāshēng", "terjadi"),
-            MatchPairItem("u45_s4_p1_m10_2", "发现", "fāxiàn", "menyadari"),
-            MatchPairItem("u45_s4_p1_m3", "血压", "xuèyā", "tensi darah"),
-            MatchPairItem("u45_s4_p1_m4", "病房", "bìngfáng", "kamar rawat")
-        )
+        id = "u45_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Cuaca hari ini sangat sejuk dan nyaman.",
+        targetHanzi = "今天 天气 特别 凉爽 舒服",
+        targetPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
+        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "特别:tèbié", "凉爽:liángshuǎng", "舒服:shūfu"),
+        correctAnswer = "今天,天气,特别,凉爽,舒服",
+        audioToSpeak = "今天天气特别凉爽舒服。"
     )
 )
 
 val bab45Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (担心 -> cemas / khawatir)
     Exercise(
         id = "u45_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "担心",
-        targetPinyin = "dānxīn",
-        targetTranslation = "khawatir",
-        correctAnswer = "khawatir",
-        audioToSpeak = "担心",
+        targetHanzi = "年轻",
+        targetPinyin = "niánqīng",
+        targetTranslation = "muda / belia",
+        correctAnswer = "muda / belia",
+        audioToSpeak = "年轻",
         pictureOptions = listOf(
-            PictureOption("u45_s4_p2_opt1", "khawatir", "", R.drawable.ic_med_sick, true),
-            PictureOption("u45_s4_p2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u45_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u45_s4_p2_p1_1", "muda / belia", "", R.drawable.art_shop_mall, true),
+            PictureOption("u45_s4_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u45_s4_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Keluarga di luar cemas mengkhawatirkan pasien.)
     Exercise(
         id = "u45_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Keluarga di luar pintu cemas mengkhawatirkan pasien.",
-        targetHanzi = "家属 在 门 外 担心 着 病人 。",
-        targetPinyin = "Jiāshǔ zài mén wài dānxīn zhe bìngrén .",
-        wordChips = listOf("家属:Jiāshǔ", "在:zài", "门:mén", "外:wài", "担心:dānxīn", "着:zhe", "病人:bìngrén", "。:."),
-        correctAnswer = "家属,在,门,外,担心,着,病人,。",
-        audioToSpeak = "家属在门外担心着病人。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特别",
+        targetPinyin = "tèbié",
+        targetTranslation = "khusus / sangat",
+        correctAnswer = "khusus / sangat",
+        audioToSpeak = "特别",
+        pictureOptions = listOf(
+                        PictureOption("u45_s4_p2_p2_1", "khusus / sangat", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u45_s4_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u45_s4_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Khawatir & Tenang)
     Exercise(
         id = "u45_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u45_s4_p2_m1", "担心", "dānxīn", "khawatir / cemas"),
-            MatchPairItem("u45_s4_p2_m2", "放心", "fàngxīn", "tenang / lega"),
-            MatchPairItem("u45_s4_p2_m3", "正常", "zhèngcháng", "normal"),
-            MatchPairItem("u45_s4_p2_m4", "结果", "jiéguǒ", "hasil")
+            MatchPairItem("u45_s4_p2_q3_1", "年轻", "niánqīng", "muda / belia"),
+            MatchPairItem("u45_s4_p2_q3_2", "特别", "tèbié", "khusus / sangat"),
+            MatchPairItem("u45_s4_p2_q3_3", "病人", "bìngrén", "pasien / orang sakit"),
+            MatchPairItem("u45_s4_p2_q3_4", "住院", "zhùyuàn", "rawat inap")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (khawatir -> dānxīn)
     Exercise(
         id = "u45_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "khawatir",
-        sentenceWithBlank = "担心 (________)",
-        targetHanzi = "担心",
-        targetPinyin = "dānxīn",
-        correctAnswer = "danxin",
-        keyboardKeys = listOf("d", "a", "n", "x", "i", "e", "o", "u", "b", "g", "h", "j"),
-        audioToSpeak = "担心"
+        targetTranslation = "muda / belia",
+        sentenceWithBlank = "年轻 (________)",
+        targetHanzi = "年轻",
+        targetPinyin = "niánqīng",
+        correctAnswer = "nianqing",
+        keyboardKeys = listOf("n", "i", "a", "q", "g", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "年轻"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u45_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Periksa normal, keluarga akhirnya bisa tenang.",
-        targetHanzi = "检查 正常 ， 家人 终于 可以 放心 了 。",
-        targetPinyin = "Jiǎnchá zhèngcháng , jiārén zhōngyú kěyǐ fàngxīn le .",
-        wordChips = listOf("检查:Jiǎnchá", "正常:zhèngcháng", "，:,", "家人:jiārén", "终于:zhōngyú", "可以:kěyǐ", "放心:fàngxīn", "了:le", "。:."),
-        correctAnswer = "检查,正常,，,家人,终于,可以,放心,了,。",
-        illustrationRes = 0,
-        audioToSpeak = "检查结果一切正常，病人家属这下终于可以彻底放心了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "khusus / sangat",
+        sentenceWithBlank = "特别 (________)",
+        targetHanzi = "特别",
+        targetPinyin = "tèbié",
+        correctAnswer = "tebie",
+        keyboardKeys = listOf("t", "e", "b", "i", "a", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "特别"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u45_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "医生 说 病 不 重 ， 请 大家 放心 。",
-        targetPinyin = "Yīshēng shuō bìng bú zhòng , qǐng dàjiā fàngxīn .",
-        targetTranslation = "Dokter berkata sakit tidak parah, tolong tenanglah.",
-        correctAnswer = "Yīshēng shuō bìng bú zhòng , qǐng dàjiā fàngxīn .\n医生 说 病 不 重 ， 请 大家 放心 。",
+        targetHanzi = "无论年轻 还是 年老都 应该养成 每天散步 的好习惯",
+        targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
+        targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
         options = listOf(
-            "Yīshēng shuō bìng bú zhòng , qǐng dàjiā fàngxīn .\n医生 说 病 不 重 ， 请 大家 放心 。",
-            "Hùshi shuō shāng bú tòng , qǐng dàjiā ānxiē .\n护士 说 伤 不 痛 ， 请 大家 安歇 。",
-            "Zhuānjiā shuō zhèng bù jí , qǐng dàjiā dìngxīn .\n专家 说 症 不 急 ， 请 大家 定心 。"
+            "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "医生说病不重，请大家放心。"
+        correctAnswer = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
+        audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (放心 -> merasa tenang)
     Exercise(
         id = "u45_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "放心",
-        targetPinyin = "fàngxīn",
-        targetTranslation = "tenang lega",
-        correctAnswer = "tenang lega",
-        audioToSpeak = "放心",
-        pictureOptions = listOf(
-            PictureOption("u45_s4_p2_opt7_1", "tenang lega", "", R.drawable.art_med_healthy, true),
-            PictureOption("u45_s4_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u45_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这道药膳 鸡汤味道 特别鲜美很 适合 术后补 身体",
+        targetPinyin = "Zhèdàoyàoshàn jītāngwèidào tèbiéxiānměihěn shìhé shùhòubǔ shēntǐ",
+        targetTranslation = "Sup ayam herbal ini rasanya sangat lezat, cocok memulihkan tubuh pasca operasi.",
+        options = listOf(
+            "Sup ayam herbal ini rasanya sangat lezat, cocok memulihkan tubuh pasca operasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sup ayam herbal ini rasanya sangat lezat, cocok memulihkan tubuh pasca operasi.",
+        audioToSpeak = "这道药膳鸡汤味道特别鲜美很适合术后补身体。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tenang -> fàngxīn)
     Exercise(
         id = "u45_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tenang / lega",
-        sentenceWithBlank = "放心 (________)",
-        targetHanzi = "放心",
-        targetPinyin = "fàngxīn",
-        correctAnswer = "fangxin",
-        keyboardKeys = listOf("f", "a", "n", "g", "x", "i", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "放心"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "无论年轻 还是 年老都 应该养成 每天散步 的好习惯",
+        targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
+        targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
+        sentenceWithBlank = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari. (arti 年轻 = ________)",
+        options = listOf("muda", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        correctAnswer = "muda",
+        audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kamu jangan cemas, obat ini manjur.)
     Exercise(
         id = "u45_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu jangan khawatir, obat ini sangat berkhasiat.",
-        targetHanzi = "你 别 担心 ， 这个 药 很 管用 。",
-        targetPinyin = "Nǐ bié dānxīn , zhège yào hěn guǎnyòng .",
-        wordChips = listOf("你:Nǐ", "别:bié", "担心:dānxīn", "，:,", "这个:zhège", "药:yào", "很:hěn", "管用:guǎnyòng", "。:."),
-        correctAnswer = "你,别,担心,，,这个,药,很,管用,。",
-        audioToSpeak = "你别担心，这个药很管用。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
+        targetHanzi = "无论年轻 还是 年老都 应该养成 每天散步 的好习惯",
+        targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
+        wordChips = listOf("无论年轻:Wúlùnniánqīng", "还是:háishì", "年老都:niánlǎodōu", "应该养成:yīnggāiyǎngchéng", "每天散步:měitiānsànbù", "的好习惯:dehǎoxíguàn"),
+        correctAnswer = "无论年轻,还是,年老都,应该养成,每天散步,的好习惯",
+        illustrationRes = 0,
+        audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Cemas & Lega)
     Exercise(
-        id = "u45_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u45_s4_p2_m10_1", "担心", "dānxīn", "khawatir"),
-            MatchPairItem("u45_s4_p2_m10_2", "放心", "fàngxīn", "lega tenang"),
-            MatchPairItem("u45_s4_p2_m3", "药", "yào", "obat"),
-            MatchPairItem("u45_s4_p2_m4", "家人", "jiārén", "keluarga")
-        )
+        id = "u45_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sup ayam herbal ini rasanya sangat lezat, cocok memulihkan tubuh pasca operasi.",
+        targetHanzi = "这道药膳 鸡汤味道 特别鲜美很 适合 术后补 身体",
+        targetPinyin = "Zhèdàoyàoshàn jītāngwèidào tèbiéxiānměihěn shìhé shùhòubǔ shēntǐ",
+        wordChips = listOf("这道药膳:Zhèdàoyàoshàn", "鸡汤味道:jītāngwèidào", "特别鲜美很:tèbiéxiānměihěn", "适合:shìhé", "术后补:shùhòubǔ", "身体:shēntǐ"),
+        correctAnswer = "这道药膳,鸡汤味道,特别鲜美很,适合,术后补,身体",
+        audioToSpeak = "这道药膳鸡汤味道特别鲜美很适合术后补身体。"
     )
 )

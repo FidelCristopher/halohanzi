@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 245 - Stage 6: Mengikuti, Canggung & Waduk
+ * Kosakata: 跟随 (gēnsuí), 尴尬 (gāngà), 水库 (shuǐkù)
+ */
+
+val bab245Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u245_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "跟随",
+        targetPinyin = "gēnsuí",
+        targetTranslation = "mengikuti",
+        correctAnswer = "mengikuti",
+        audioToSpeak = "跟随",
+        pictureOptions = listOf(
+                        PictureOption("u245_s6_p1_p1_1", "mengikuti", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s6_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u245_s6_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尴尬",
+        targetPinyin = "gāngà",
+        targetTranslation = "canggung / kikuk",
+        correctAnswer = "canggung / kikuk",
+        audioToSpeak = "尴尬",
+        pictureOptions = listOf(
+                        PictureOption("u245_s6_p1_p2_1", "canggung / kikuk", "", R.drawable.art_edu_study, true),
+            PictureOption("u245_s6_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u245_s6_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s6_p1_q3_1", "跟随", "gēnsuí", "mengikuti"),
+            MatchPairItem("u245_s6_p1_q3_2", "尴尬", "gāngà", "canggung / kikuk"),
+            MatchPairItem("u245_s6_p1_q3_3", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s6_p1_q3_4", "储存", "chǔcún", "menyimpan persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengikuti",
+        sentenceWithBlank = "跟随 (________)",
+        targetHanzi = "跟随",
+        targetPinyin = "gēnsuí",
+        correctAnswer = "gensui",
+        keyboardKeys = listOf("g", "e", "n", "s", "u", "i", "a", "o", "b", "d", "h", "j"),
+        audioToSpeak = "跟随"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "canggung / kikuk",
+        sentenceWithBlank = "尴尬 (________)",
+        targetHanzi = "尴尬",
+        targetPinyin = "gāngà",
+        correctAnswer = "ganga",
+        keyboardKeys = listOf("g", "a", "n", "e", "i", "o", "u", "b", "d", "h", "j", "l"),
+        audioToSpeak = "尴尬"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 各位 游客 紧紧 跟随 导游 不要 掉队",
+        targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        options = listOf(
+            "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "叫错 别人 的 名字 真是 太 尴尬 了",
+        targetPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
+        targetTranslation = "Salah memanggil nama orang lain sungguh sangat canggung.",
+        options = listOf(
+            "Salah memanggil nama orang lain sungguh sangat canggung.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Salah memanggil nama orang lain sungguh sangat canggung.",
+        audioToSpeak = "叫错别人的名字真是太尴尬了。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 各位 游客 紧紧 跟随 导游 不要 掉队",
+        targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        sentenceWithBlank = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal. (arti 跟随 = ________)",
+        options = listOf("mengikuti", "gudang", "menyimpan persediaan", "menyimpan data"),
+        correctAnswer = "mengikuti",
+        audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        targetHanzi = "请 各位 游客 紧紧 跟随 导游 不要 掉队",
+        targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        wordChips = listOf("请:Qǐng", "各位:gèwèi", "游客:yóukè", "紧紧:jǐnjǐn", "跟随:gēnsuí", "导游:dǎoyóu", "不要:búyào", "掉队:diàoduì"),
+        correctAnswer = "请,各位,游客,紧紧,跟随,导游,不要,掉队",
+        illustrationRes = 0,
+        audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Salah memanggil nama orang lain sungguh sangat canggung.",
+        targetHanzi = "叫错 别人 的 名字 真是 太 尴尬 了",
+        targetPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
+        wordChips = listOf("叫错:Jiàocuò", "别人:biérén", "的:de", "名字:míngzi", "真是:zhēnshì", "太:tài", "尴尬:gāngà", "了:le"),
+        correctAnswer = "叫错,别人,的,名字,真是,太,尴尬,了",
+        audioToSpeak = "叫错别人的名字真是太尴尬了。"
+    )
+)
+
+val bab245Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u245_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尴尬",
+        targetPinyin = "gāngà",
+        targetTranslation = "canggung / kikuk",
+        correctAnswer = "canggung / kikuk",
+        audioToSpeak = "尴尬",
+        pictureOptions = listOf(
+                        PictureOption("u245_s6_p2_p1_1", "canggung / kikuk", "", R.drawable.art_tour_travel, true),
+            PictureOption("u245_s6_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u245_s6_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "水库",
+        targetPinyin = "shuǐkù",
+        targetTranslation = "waduk / bendungan",
+        correctAnswer = "waduk / bendungan",
+        audioToSpeak = "水库",
+        pictureOptions = listOf(
+                        PictureOption("u245_s6_p2_p2_1", "waduk / bendungan", "", R.drawable.art_food_water, true),
+            PictureOption("u245_s6_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u245_s6_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s6_p2_q3_1", "尴尬", "gāngà", "canggung / kikuk"),
+            MatchPairItem("u245_s6_p2_q3_2", "水库", "shuǐkù", "waduk / bendungan"),
+            MatchPairItem("u245_s6_p2_q3_3", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s6_p2_q3_4", "储存", "chǔcún", "menyimpan persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "canggung / kikuk",
+        sentenceWithBlank = "尴尬 (________)",
+        targetHanzi = "尴尬",
+        targetPinyin = "gāngà",
+        correctAnswer = "ganga",
+        keyboardKeys = listOf("g", "a", "n", "e", "i", "o", "u", "b", "d", "h", "j", "l"),
+        audioToSpeak = "尴尬"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "waduk / bendungan",
+        sentenceWithBlank = "水库 (________)",
+        targetHanzi = "水库",
+        targetPinyin = "shuǐkù",
+        correctAnswer = "shuiku",
+        keyboardKeys = listOf("s", "h", "u", "i", "k", "a", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "水库"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 很多 市民 喜欢 去 水库 边 钓鱼",
+        targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
+        targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
+        options = listOf(
+            "Akhir pekan banyak warga suka memancing di tepi waduk.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan banyak warga suka memancing di tepi waduk.",
+        audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小狗 每天 都 跟随 主人 去 公园 散步",
+        targetPinyin = "Xiǎogǒu měitiān dōu gēnsuí zhǔrén qù gōngyuán sànbù",
+        targetTranslation = "Anak anjing setiap hari mengikuti pemiliknya berjalan-jalan di taman.",
+        options = listOf(
+            "Anak anjing setiap hari mengikuti pemiliknya berjalan-jalan di taman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak anjing setiap hari mengikuti pemiliknya berjalan-jalan di taman.",
+        audioToSpeak = "小狗每天都跟随主人去公园散步。"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "周末 很多 市民 喜欢 去 水库 边 钓鱼",
+        targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
+        targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
+        sentenceWithBlank = "Akhir pekan banyak warga suka memancing di tepi waduk. (arti 尴尬 = ________)",
+        options = listOf("canggung", "gudang", "menyimpan persediaan", "menyimpan data"),
+        correctAnswer = "canggung",
+        audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
+        targetHanzi = "周末 很多 市民 喜欢 去 水库 边 钓鱼",
+        targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
+        wordChips = listOf("周末:Zhōumò", "很多:hěnduō", "市民:shìmín", "喜欢:xǐhuan", "去:qù", "水库:shuǐkù", "边:biān", "钓鱼:diàoyú"),
+        correctAnswer = "周末,很多,市民,喜欢,去,水库,边,钓鱼",
+        illustrationRes = 0,
+        audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"
+    ),
+    Exercise(
+        id = "u245_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anak anjing setiap hari mengikuti pemiliknya berjalan-jalan di taman.",
+        targetHanzi = "小狗 每天 都 跟随 主人 去 公园 散步",
+        targetPinyin = "Xiǎogǒu měitiān dōu gēnsuí zhǔrén qù gōngyuán sànbù",
+        wordChips = listOf("小狗:Xiǎogǒu", "每天:měitiān", "都:dōu", "跟随:gēnsuí", "主人:zhǔrén", "去:qù", "公园:gōngyuán", "散步:sànbù"),
+        correctAnswer = "小狗,每天,都,跟随,主人,去,公园,散步",
+        audioToSpeak = "小狗每天都跟随主人去公园散步。"
+    )
+)

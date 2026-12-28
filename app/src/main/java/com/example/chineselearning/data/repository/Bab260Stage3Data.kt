@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 260 - Stage 3: Reruntuhan, Jejak & Asal Muasal
+ * Kosakata: 遗址 (yízhǐ), 痕迹 (hénjì), 由来 (yóulái)
+ */
+
+val bab260Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u260_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "遗址",
+        targetPinyin = "yízhǐ",
+        targetTranslation = "situs reruntuhan kuno",
+        correctAnswer = "situs reruntuhan kuno",
+        audioToSpeak = "遗址",
+        pictureOptions = listOf(
+                        PictureOption("u260_s3_p1_p1_1", "situs reruntuhan kuno", "", R.drawable.art_digi_internet, true),
+            PictureOption("u260_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u260_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "痕迹",
+        targetPinyin = "hénjì",
+        targetTranslation = "jejak / bekas",
+        correctAnswer = "jejak / bekas",
+        audioToSpeak = "痕迹",
+        pictureOptions = listOf(
+                        PictureOption("u260_s3_p1_p2_1", "jejak / bekas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u260_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s3_p1_q3_1", "遗址", "yízhǐ", "situs reruntuhan kuno"),
+            MatchPairItem("u260_s3_p1_q3_2", "痕迹", "hénjì", "jejak / bekas"),
+            MatchPairItem("u260_s3_p1_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s3_p1_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "situs reruntuhan kuno",
+        sentenceWithBlank = "遗址 (________)",
+        targetHanzi = "遗址",
+        targetPinyin = "yízhǐ",
+        correctAnswer = "yizhi",
+        keyboardKeys = listOf("y", "i", "z", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "遗址"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jejak / bekas",
+        sentenceWithBlank = "痕迹 (________)",
+        targetHanzi = "痕迹",
+        targetPinyin = "hénjì",
+        correctAnswer = "henji",
+        keyboardKeys = listOf("h", "e", "n", "j", "i", "a", "o", "u", "b", "d", "g", "l"),
+        audioToSpeak = "痕迹"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这处 古城 遗址 见证 了 千年前 的 繁华",
+        targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        options = listOf(
+            "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        audioToSpeak = "这处古城遗址见证了千年前的繁华。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "雪地 上 留着 一串 小动物 走过 的 痕迹",
+        targetPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
+        targetTranslation = "Di atas salju tertinggal jejak langkah hewan kecil.",
+        options = listOf(
+            "Di atas salju tertinggal jejak langkah hewan kecil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di atas salju tertinggal jejak langkah hewan kecil.",
+        audioToSpeak = "雪地上留着一串小动物走过的痕迹。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这处 古城 遗址 见证 了 千年前 的 繁华",
+        targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        sentenceWithBlank = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu. (arti 遗址 = ________)",
+        options = listOf("situs reruntuhan kuno", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "situs reruntuhan kuno",
+        audioToSpeak = "这处古城遗址见证了千年前的繁华。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        targetHanzi = "这处 古城 遗址 见证 了 千年前 的 繁华",
+        targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        wordChips = listOf("这处:Zhèchù", "古城:gǔchéng", "遗址:yízhǐ", "见证:jiànzhèng", "了:le", "千年前:qiānniánqián", "的:de", "繁华:fánhuá"),
+        correctAnswer = "这处,古城,遗址,见证,了,千年前,的,繁华",
+        illustrationRes = 0,
+        audioToSpeak = "这处古城遗址见证了千年前的繁华。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di atas salju tertinggal jejak langkah hewan kecil.",
+        targetHanzi = "雪地 上 留着 一串 小动物 走过 的 痕迹",
+        targetPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
+        wordChips = listOf("雪地:Xuědì", "上:shàng", "留着:liúzhe", "一串:yíchuàn", "小动物:xiǎodòngwù", "走过:zǒuguò", "的:de", "痕迹:hénjì"),
+        correctAnswer = "雪地,上,留着,一串,小动物,走过,的,痕迹",
+        audioToSpeak = "雪地上留着一串小动物走过的痕迹。"
+    )
+)
+
+val bab260Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u260_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "痕迹",
+        targetPinyin = "hénjì",
+        targetTranslation = "jejak / bekas",
+        correctAnswer = "jejak / bekas",
+        audioToSpeak = "痕迹",
+        pictureOptions = listOf(
+                        PictureOption("u260_s3_p2_p1_1", "jejak / bekas", "", R.drawable.art_edu_study, true),
+            PictureOption("u260_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u260_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "由来",
+        targetPinyin = "yóulái",
+        targetTranslation = "asal mula / sejarah",
+        correctAnswer = "asal mula / sejarah",
+        audioToSpeak = "由来",
+        pictureOptions = listOf(
+                        PictureOption("u260_s3_p2_p2_1", "asal mula / sejarah", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u260_s3_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u260_s3_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s3_p2_q3_1", "痕迹", "hénjì", "jejak / bekas"),
+            MatchPairItem("u260_s3_p2_q3_2", "由来", "yóulái", "asal mula / sejarah"),
+            MatchPairItem("u260_s3_p2_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s3_p2_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jejak / bekas",
+        sentenceWithBlank = "痕迹 (________)",
+        targetHanzi = "痕迹",
+        targetPinyin = "hénjì",
+        correctAnswer = "henji",
+        keyboardKeys = listOf("h", "e", "n", "j", "i", "a", "o", "u", "b", "d", "g", "l"),
+        audioToSpeak = "痕迹"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "asal mula / sejarah",
+        sentenceWithBlank = "由来 (________)",
+        targetHanzi = "由来",
+        targetPinyin = "yóulái",
+        correctAnswer = "youlai",
+        keyboardKeys = listOf("y", "o", "u", "l", "a", "i", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "由来"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 知道 端午节 吃 粽子 的 由来 吗",
+        targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
+        targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
+        options = listOf(
+            "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
+        audioToSpeak = "你知道端午节吃粽子的由来吗。"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老师 给 我们 讲了 这个 地名 的 由来",
+        targetPinyin = "Lǎoshī gěi wǒmen jiǎngle zhège dìmíng de yóulái",
+        targetTranslation = "Guru menceritakan asal mula nama tempat ini kepada kami.",
+        options = listOf(
+            "Guru menceritakan asal mula nama tempat ini kepada kami.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Guru menceritakan asal mula nama tempat ini kepada kami.",
+        audioToSpeak = "老师给我们讲了这个地名的由来。"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 知道 端午节 吃 粽子 的 由来 吗",
+        targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
+        targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
+        sentenceWithBlank = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga? (arti 痕迹 = ________)",
+        options = listOf("jejak", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "jejak",
+        audioToSpeak = "你知道端午节吃粽子的由来吗。"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
+        targetHanzi = "你 知道 端午节 吃 粽子 的 由来 吗",
+        targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
+        wordChips = listOf("你:Nǐ", "知道:zhīdào", "端午节:Duānwǔjié", "吃:chī", "粽子:zòngzi", "的:de", "由来:yóulái", "吗:ma"),
+        correctAnswer = "你,知道,端午节,吃,粽子,的,由来,吗",
+        illustrationRes = 0,
+        audioToSpeak = "你知道端午节吃粽子的由来吗。"
+    ),
+    Exercise(
+        id = "u260_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Guru menceritakan asal mula nama tempat ini kepada kami.",
+        targetHanzi = "老师 给 我们 讲了 这个 地名 的 由来",
+        targetPinyin = "Lǎoshī gěi wǒmen jiǎngle zhège dìmíng de yóulái",
+        wordChips = listOf("老师:Lǎoshī", "给:gěi", "我们:wǒmen", "讲了:jiǎngle", "这个:zhège", "地名:dìmíng", "的:de", "由来:yóulái"),
+        correctAnswer = "老师,给,我们,讲了,这个,地名,的,由来",
+        audioToSpeak = "老师给我们讲了这个地名的由来。"
+    )
+)

@@ -1,15 +1,31 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 29 - Stage 2: Mengapa & Meskipun
+ * Kosakata: 为什么 (wèishénme), 虽然 (suīrán)
+ */
 
 val bab29Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (虽然 -> meskipun / walaupun)
     Exercise(
         id = "u29_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "为什么",
+        targetPinyin = "wèishénme",
+        targetTranslation = "mengapa / kenapa",
+        correctAnswer = "mengapa / kenapa",
+        audioToSpeak = "为什么",
+        pictureOptions = listOf(
+                        PictureOption("u29_s2_p1_p1_1", "mengapa / kenapa", "", R.drawable.art_log_question, true),
+            PictureOption("u29_s2_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s2_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u29_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "虽然",
@@ -18,43 +34,37 @@ val bab29Stage2Part1Exercises = listOf(
         correctAnswer = "meskipun / walaupun",
         audioToSpeak = "虽然",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p1_opt1", "pertentangan", "", R.drawable.ic_log_contrast_switch, true),
-            PictureOption("u29_s2_p1_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p1_opt3", "tanya kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p1_opt4", "sopan", "", R.drawable.art_etq_bow, false)
+                        PictureOption("u29_s2_p1_p2_1", "meskipun / walaupun", "", R.drawable.art_edu_study, true),
+            PictureOption("u29_s2_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u29_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Meskipun bahasa Mandarin sulit, tetapi dia belajar dengan riang.)
-    Exercise(
-        id = "u29_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Meskipun Mandarin sulit, tapi senang belajarnya.",
-        targetHanzi = "虽然 汉语 难， 但是 很 快乐。",
-        targetPinyin = "Suīrán Hànyǔ nán, dànshì hěn kuàilè.",
-        wordChips = listOf("虽然:suīrán", "汉语:Hànyǔ", "难，:nán,", "但是:dànshì", "很:hěn", "快乐。:kuàilè.", "所以:suǒyǐ"),
-        correctAnswer = "虽然,汉语,难，,但是,很,快乐。",
-        audioToSpeak = "虽然汉语难，但是很快乐。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Walaupun & Tetapi)
     Exercise(
         id = "u29_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u29_s2_p1_m1", "虽然", "suīrán", "meskipun"),
-            MatchPairItem("u29_s2_p1_m2", "但是", "dànshì", "tetapi / namun"),
-            MatchPairItem("u29_s2_p1_m3", "虽然难", "suīrán nán", "walau sulit"),
-            MatchPairItem("u29_s2_p1_m4", "太贵了", "tài guì le", "terlalu mahal")
+            MatchPairItem("u29_s2_p1_q3_1", "为什么", "wèishénme", "mengapa / kenapa"),
+            MatchPairItem("u29_s2_p1_q3_2", "虽然", "suīrán", "meskipun / walaupun"),
+            MatchPairItem("u29_s2_p1_q3_3", "因为", "yīnwèi", "karena"),
+            MatchPairItem("u29_s2_p1_q3_4", "所以", "suǒyǐ", "maka / jadi")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (meskipun -> suīrán)
     Exercise(
         id = "u29_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengapa / kenapa",
+        sentenceWithBlank = "为什么 (________)",
+        targetHanzi = "为什么",
+        targetPinyin = "wèishénme",
+        correctAnswer = "weishenme",
+        keyboardKeys = listOf("w", "e", "i", "s", "h", "n", "m", "a", "o", "u", "b", "d"),
+        audioToSpeak = "为什么"
+    ),
+    Exercise(
+        id = "u29_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "meskipun / walaupun",
@@ -65,245 +75,207 @@ val bab29Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("s", "u", "i", "r", "a", "n", "e", "o", "b", "d", "g", "h"),
         audioToSpeak = "虽然"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u29_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pakaian ini sangat indah, tetapi terlalu mahal.",
-        targetHanzi = "衣服 很 美， 但是 太 贵 了。",
-        targetPinyin = "Yīfu hěn měi, dànshì tài guì le.",
-        wordChips = listOf("衣服:yīfu", "很:hěn", "美，:měi,", "但是:dànshì", "太:tài", "贵:guì", "了。:le.", "便宜:piányi"),
-        correctAnswer = "衣服,很,美，,但是,太,贵,了。",
-        illustrationRes = 0,
-        audioToSpeak = "衣服很美，但是太贵了。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u29_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 虽然 小， 但是 很 懂事。",
-        targetPinyin = "Tā suīrán xiǎo, dànshì hěn dǒngshì.",
-        targetTranslation = "Meskipun dia masih kecil, tetapi sangat bijaksana.",
-        correctAnswer = "Tā suīrán xiǎo, dànshì hěn dǒngshì.\n他 虽然 小， 但是 很 懂事。",
+        targetHanzi = "你 为什么 喜欢 中文",
+        targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
         options = listOf(
-            "Tā suīrán xiǎo, dànshì hěn dǒngshì.\n他 虽然 小， 但是 很 懂事。",
-            "Yīnwèi tā xiǎo, suǒyǐ hěn dǒngshì.\n因为 他 小， 所以 很 懂事。",
-            "Tā suīrán dà, dànshì bù dǒngshì.\n他 虽然 大， 但是 不 懂事。"
+            "Mengapa kamu suka bahasa Mandarin?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他虽然小，但是很懂事。"
+        correctAnswer = "Mengapa kamu suka bahasa Mandarin?",
+        audioToSpeak = "你为什么喜欢中文。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (但是 -> tetapi / switch)
     Exercise(
         id = "u29_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "但是",
-        targetPinyin = "dànshì",
-        targetTranslation = "tetapi / namun",
-        correctAnswer = "tetapi / namun",
-        audioToSpeak = "但是",
-        pictureOptions = listOf(
-            PictureOption("u29_s2_p1_opt7_1", "tetapi", "", R.drawable.ic_log_contrast_switch, true),
-            PictureOption("u29_s2_p1_opt7_2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p1_opt7_3", "pertanyaan", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p1_opt7_4", "salam", "", R.drawable.art_etq_bow, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "虽然 很 累 但是 开心",
+        targetPinyin = "Suīrán hěn lèi dànshì kāixīn",
+        targetTranslation = "Meskipun lelah tetapi senang.",
+        options = listOf(
+            "Meskipun lelah tetapi senang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meskipun lelah tetapi senang.",
+        audioToSpeak = "虽然很累但是开心。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tetapi -> dànshì)
     Exercise(
         id = "u29_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tetapi / namun",
-        sentenceWithBlank = "但是 (________)",
-        targetHanzi = "但是",
-        targetPinyin = "dànshì",
-        correctAnswer = "danshi",
-        keyboardKeys = listOf("d", "a", "n", "s", "h", "i", "e", "o", "u", "b", "g", "j"),
-        audioToSpeak = "但是"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 为什么 喜欢 中文",
+        targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
+        sentenceWithBlank = "Mengapa kamu suka bahasa Mandarin? (arti 为什么 = ________)",
+        options = listOf("mengapa", "karena", "maka", "meskipun"),
+        correctAnswer = "mengapa",
+        audioToSpeak = "你为什么喜欢中文。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Meskipun di luar dingin, di dalam rumah hangat.)
     Exercise(
         id = "u29_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Walau luar dingin, dalam rumah hangat.",
-        targetHanzi = "虽然 外面 冷， 但是 屋里 暖和。",
-        targetPinyin = "Suīrán wàimiàn lěng, dànshì wūlǐ nuǎnhuo.",
-        wordChips = listOf("虽然:suīrán", "外面:wàimiàn", "冷，:lěng,", "但是:dànshì", "屋里:wūlǐ", "暖和。:nuǎnhuo.", "热:rè"),
-        correctAnswer = "虽然,外面,冷，,但是,屋里,暖和。",
-        audioToSpeak = "虽然外面冷，但是屋里暖和。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
+        targetHanzi = "你 为什么 喜欢 中文",
+        targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        wordChips = listOf("你:Nǐ", "为什么:wèishénme", "喜欢:xǐhuan", "中文:Zhōngwén"),
+        correctAnswer = "你,为什么,喜欢,中文",
+        illustrationRes = 0,
+        audioToSpeak = "你为什么喜欢中文。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Hubungan Transisi)
     Exercise(
-        id = "u29_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u29_s2_p1_m10_1", "虽然", "suīrán", "kendati"),
-            MatchPairItem("u29_s2_p1_m10_2", "但是", "dànshì", "namun"),
-            MatchPairItem("u29_s2_p1_m10_3", "屋里暖和", "wūlǐ nuǎnhuo", "dalam rumah hangat"),
-            MatchPairItem("u29_s2_p1_m10_4", "外面很冷", "wàimiàn hěn lěng", "di luar dingin")
-        )
+        id = "u29_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meskipun lelah tetapi senang.",
+        targetHanzi = "虽然 很 累 但是 开心",
+        targetPinyin = "Suīrán hěn lèi dànshì kāixīn",
+        wordChips = listOf("虽然:Suīrán", "很:hěn", "累:lèi", "但是:dànshì", "开心:kāixīn"),
+        correctAnswer = "虽然,很,累,但是,开心",
+        audioToSpeak = "虽然很累但是开心。"
     )
 )
 
 val bab29Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (但 -> tetapi ringkas)
     Exercise(
         id = "u29_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "但",
-        targetPinyin = "dàn",
-        targetTranslation = "tetapi (ringkas)",
-        correctAnswer = "tetapi (ringkas)",
-        audioToSpeak = "但",
+        targetHanzi = "为什么",
+        targetPinyin = "wèishénme",
+        targetTranslation = "mengapa / kenapa",
+        correctAnswer = "mengapa / kenapa",
+        audioToSpeak = "为什么",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p2_opt1", "tetapi", "", R.drawable.ic_log_contrast_switch, true),
-            PictureOption("u29_s2_p2_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p2_opt3", "kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+                        PictureOption("u29_s2_p2_p1_1", "mengapa / kenapa", "", R.drawable.art_log_question, true),
+            PictureOption("u29_s2_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u29_s2_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya meskipun lelah, tapi di hati sangat senang.)
     Exercise(
         id = "u29_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya walau lelah, tapi hati senang.",
-        targetHanzi = "我 虽然 累， 但 心里 高兴。",
-        targetPinyin = "Wǒ suīrán lèi, dàn xīnlǐ gāoxìng.",
-        wordChips = listOf("我:wǒ", "虽然:suīrán", "累，:lèi,", "但:dàn", "心里:xīnlǐ", "高兴。:gāoxìng.", "难过:nánguò"),
-        correctAnswer = "我,虽然,累，,但,心里,高兴。",
-        audioToSpeak = "我虽然累，但心里高兴。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "虽然",
+        targetPinyin = "suīrán",
+        targetTranslation = "meskipun / walaupun",
+        correctAnswer = "meskipun / walaupun",
+        audioToSpeak = "虽然",
+        pictureOptions = listOf(
+                        PictureOption("u29_s2_p2_p2_1", "meskipun / walaupun", "", R.drawable.art_two_friends, true),
+            PictureOption("u29_s2_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u29_s2_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kontras Ringkas 但)
     Exercise(
-        id = "u29_s2_p2_m3",
+        id = "u29_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u29_s2_p2_m1", "但", "dàn", "tapi"),
-            MatchPairItem("u29_s2_p2_m2", "虽然", "suīrán", "walaupun"),
-            MatchPairItem("u29_s2_p2_m3", "心里高兴", "xīnlǐ gāoxìng", "hati senang"),
-            MatchPairItem("u29_s2_p2_m4", "身体累", "shēntǐ lèi", "badan lelah")
+            MatchPairItem("u29_s2_p2_q3_1", "为什么", "wèishénme", "mengapa / kenapa"),
+            MatchPairItem("u29_s2_p2_q3_2", "虽然", "suīrán", "meskipun / walaupun"),
+            MatchPairItem("u29_s2_p2_q3_3", "因为", "yīnwèi", "karena"),
+            MatchPairItem("u29_s2_p2_q3_4", "所以", "suǒyǐ", "maka / jadi")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tapi ringkas -> dàn)
     Exercise(
         id = "u29_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tetapi / namun",
-        sentenceWithBlank = "但 (________)",
-        targetHanzi = "但",
-        targetPinyin = "dàn",
-        correctAnswer = "dan",
-        keyboardKeys = listOf("d", "a", "n", "e", "i", "o", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "但"
+        targetTranslation = "mengapa / kenapa",
+        sentenceWithBlank = "为什么 (________)",
+        targetHanzi = "为什么",
+        targetPinyin = "wèishénme",
+        correctAnswer = "weishenme",
+        keyboardKeys = listOf("w", "e", "i", "s", "h", "n", "m", "a", "o", "u", "b", "d"),
+        audioToSpeak = "为什么"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u29_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya sangat ingin pergi, tapi tidak ada waktu.",
-        targetHanzi = "我 很 想 去， 但 没 时间。",
-        targetPinyin = "Wǒ hěn xiǎng qù, dàn méi shíjiān.",
-        wordChips = listOf("我:wǒ", "很:hěn", "想:xiǎng", "去，:qù,", "但:dàn", "没:méi", "时间。:shíjiān.", "有:yǒu"),
-        correctAnswer = "我,很,想,去，,但,没,时间。",
-        illustrationRes = 0,
-        audioToSpeak = "我很想去，但没时间。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "meskipun / walaupun",
+        sentenceWithBlank = "虽然 (________)",
+        targetHanzi = "虽然",
+        targetPinyin = "suīrán",
+        correctAnswer = "suiran",
+        keyboardKeys = listOf("s", "u", "i", "r", "a", "n", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "虽然"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u29_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 题 很 难， 但 我 懂 了。",
-        targetPinyin = "Zhè tí hěn nán, dàn wǒ dǒng le.",
-        targetTranslation = "Soal ini sangat sulit, tapi saya sudah mengerti.",
-        correctAnswer = "Zhè tí hěn nán, dàn wǒ dǒng le.\n这 题 很 难， 但 我 懂 了。",
+        targetHanzi = "请问 今天 路上 为什么 这么 堵车",
+        targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
+        targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
         options = listOf(
-            "Zhè tí hěn nán, dàn wǒ dǒng le.\n这 题 很 难， 但 我 懂 了。",
-            "Zhè tí hěn róngyì, wǒ dǒng le.\n这 题 很 容易， 我 懂 了。",
-            "Zhè tí hěn nán, wǒ bù dǒng.\n这 题 很 难， 我 不 懂。"
+            "Permisi, kenapa hari ini jalanan macet sekali?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这题很难，但我懂了。"
+        correctAnswer = "Permisi, kenapa hari ini jalanan macet sekali?",
+        audioToSpeak = "请问今天路上为什么这么堵车。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (但是 -> peralihan kontras)
     Exercise(
         id = "u29_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "但是",
-        targetPinyin = "dànshì",
-        targetTranslation = "tetapi",
-        correctAnswer = "tetapi",
-        audioToSpeak = "但是",
-        pictureOptions = listOf(
-            PictureOption("u29_s2_p2_opt7_1", "kontras tapi", "", R.drawable.ic_log_contrast_switch, true),
-            PictureOption("u29_s2_p2_opt7_2", "sebab akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p2_opt7_3", "tanya kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p2_opt7_4", "hadiah", "", R.drawable.art_etq_gift, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "虽然 天气 有点儿 热但 公园里 很凉快",
+        targetPinyin = "Suīrán tiānqì yǒudiǎnr rèdàn gōngyuánlǐ hěnliángkuai",
+        targetTranslation = "Meskipun cuaca agak panas, di dalam taman cukup sejuk.",
+        options = listOf(
+            "Meskipun cuaca agak panas, di dalam taman cukup sejuk.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meskipun cuaca agak panas, di dalam taman cukup sejuk.",
+        audioToSpeak = "虽然天气有点儿热但公园里很凉快。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sangat sulit -> hěnnán)
     Exercise(
         id = "u29_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sangat sulit",
-        sentenceWithBlank = "很难 (________)",
-        targetHanzi = "很难",
-        targetPinyin = "hěnnán",
-        correctAnswer = "hennan",
-        keyboardKeys = listOf("h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j", "l"),
-        audioToSpeak = "很难"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请问 今天 路上 为什么 这么 堵车",
+        targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
+        targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
+        sentenceWithBlank = "Permisi, kenapa hari ini jalanan macet sekali? (arti 为什么 = ________)",
+        options = listOf("mengapa", "karena", "maka", "meskipun"),
+        correctAnswer = "mengapa",
+        audioToSpeak = "请问今天路上为什么这么堵车。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Masakan ini enak tapi agak mahal.)
     Exercise(
         id = "u29_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Masakan ini enak tapi agak mahal.",
-        targetHanzi = "菜 好吃， 但 有点 贵。",
-        targetPinyin = "Cài hǎochī, dàn yǒudiǎn guì.",
-        wordChips = listOf("菜:cài", "好吃，:hǎochī,", "但:dàn", "有点:yǒudiǎn", "贵。:guì.", "便宜:piányi"),
-        correctAnswer = "菜,好吃，,但,有点,贵。",
-        audioToSpeak = "菜好吃，但有点贵。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
+        targetHanzi = "请问 今天 路上 为什么 这么 堵车",
+        targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
+        wordChips = listOf("请问:Qǐngwèn", "今天:jīntiān", "路上:lùshàng", "为什么:wèishénme", "这么:zhème", "堵车:dǔchē"),
+        correctAnswer = "请问,今天,路上,为什么,这么,堵车",
+        illustrationRes = 0,
+        audioToSpeak = "请问今天路上为什么这么堵车。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kontras Sifat)
     Exercise(
-        id = "u29_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u29_s2_p2_m10_1", "但有点贵", "dàn yǒudiǎn guì", "tapi agak mahal"),
-            MatchPairItem("u29_s2_p2_m10_2", "但没时间", "dàn méi shíjiān", "tapi tak ada waktu"),
-            MatchPairItem("u29_s2_p2_m3", "菜好吃", "cài hǎochī", "masakan sedap"),
-            MatchPairItem("u29_s2_p2_m4", "我很想", "wǒ hěn xiǎng", "saya ingin")
-        )
+        id = "u29_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meskipun cuaca agak panas, di dalam taman cukup sejuk.",
+        targetHanzi = "虽然 天气 有点儿 热但 公园里 很凉快",
+        targetPinyin = "Suīrán tiānqì yǒudiǎnr rèdàn gōngyuánlǐ hěnliángkuai",
+        wordChips = listOf("虽然:Suīrán", "天气:tiānqì", "有点儿:yǒudiǎnr", "热但:rèdàn", "公园里:gōngyuánlǐ", "很凉快:hěnliángkuai"),
+        correctAnswer = "虽然,天气,有点儿,热但,公园里,很凉快",
+        audioToSpeak = "虽然天气有点儿热但公园里很凉快。"
     )
 )

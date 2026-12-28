@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 233 - Stage 3: Ujian, Jujur & Tenang Mantap
+ * Kosakata: 考验 (kǎoyàn), 老实 (lǎoshi), 踏实 (tāshi)
+ */
+
+val bab233Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u233_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "考验",
+        targetPinyin = "kǎoyàn",
+        targetTranslation = "menguji / ujian",
+        correctAnswer = "menguji / ujian",
+        audioToSpeak = "考验",
+        pictureOptions = listOf(
+                        PictureOption("u233_s3_p1_p1_1", "menguji / ujian", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u233_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u233_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老实",
+        targetPinyin = "lǎoshi",
+        targetTranslation = "jujur / lugu",
+        correctAnswer = "jujur / lugu",
+        audioToSpeak = "老实",
+        pictureOptions = listOf(
+                        PictureOption("u233_s3_p1_p2_1", "jujur / lugu", "", R.drawable.art_edu_study, true),
+            PictureOption("u233_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u233_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s3_p1_q3_1", "考验", "kǎoyàn", "menguji / ujian"),
+            MatchPairItem("u233_s3_p1_q3_2", "老实", "lǎoshi", "jujur / lugu"),
+            MatchPairItem("u233_s3_p1_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s3_p1_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menguji / ujian",
+        sentenceWithBlank = "考验 (________)",
+        targetHanzi = "考验",
+        targetPinyin = "kǎoyàn",
+        correctAnswer = "kaoyan",
+        keyboardKeys = listOf("k", "a", "o", "y", "n", "e", "i", "u", "b", "d", "g", "h"),
+        audioToSpeak = "考验"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jujur / lugu",
+        sentenceWithBlank = "老实 (________)",
+        targetHanzi = "老实",
+        targetPinyin = "lǎoshi",
+        correctAnswer = "laoshi",
+        keyboardKeys = listOf("l", "a", "o", "s", "h", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "老实"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这次 任务 是 对 团队 的 重大 考验",
+        targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
+        options = listOf(
+            "Tugas kali ini adalah ujian besar bagi tim.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tugas kali ini adalah ujian besar bagi tim.",
+        audioToSpeak = "这次任务是对团队的重大考验。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 为人 非常 老实 大家 都 信任 他",
+        targetPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
+        targetTranslation = "Dia orangnya sangat jujur, semua orang memercayainya.",
+        options = listOf(
+            "Dia orangnya sangat jujur, semua orang memercayainya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia orangnya sangat jujur, semua orang memercayainya.",
+        audioToSpeak = "他为人非常老实大家都信任他。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这次 任务 是 对 团队 的 重大 考验",
+        targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
+        sentenceWithBlank = "Tugas kali ini adalah ujian besar bagi tim. (arti 考验 = ________)",
+        options = listOf("menguji", "mengukur", "akurat dan tepat", "memeriksa"),
+        correctAnswer = "menguji",
+        audioToSpeak = "这次任务是对团队的重大考验。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
+        targetHanzi = "这次 任务 是 对 团队 的 重大 考验",
+        targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        wordChips = listOf("这次:Zhècì", "任务:rènwu", "是:shì", "对:duì", "团队:tuánduì", "的:de", "重大:zhòngdà", "考验:kǎoyàn"),
+        correctAnswer = "这次,任务,是,对,团队,的,重大,考验",
+        illustrationRes = 0,
+        audioToSpeak = "这次任务是对团队的重大考验。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia orangnya sangat jujur, semua orang memercayainya.",
+        targetHanzi = "他 为人 非常 老实 大家 都 信任 他",
+        targetPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
+        wordChips = listOf("他:Tā", "为人:wéirén", "非常:fēicháng", "老实:lǎoshi", "大家:dàjiā", "都:dōu", "信任:xìnrèn", "他:tā"),
+        correctAnswer = "他,为人,非常,老实,大家,都,信任,他",
+        audioToSpeak = "他为人非常老实大家都信任他。"
+    )
+)
+
+val bab233Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u233_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老实",
+        targetPinyin = "lǎoshi",
+        targetTranslation = "jujur / lugu",
+        correctAnswer = "jujur / lugu",
+        audioToSpeak = "老实",
+        pictureOptions = listOf(
+                        PictureOption("u233_s3_p2_p1_1", "jujur / lugu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u233_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u233_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "踏实",
+        targetPinyin = "tāshi",
+        targetTranslation = "mantap / tenang",
+        correctAnswer = "mantap / tenang",
+        audioToSpeak = "踏实",
+        pictureOptions = listOf(
+                        PictureOption("u233_s3_p2_p2_1", "mantap / tenang", "", R.drawable.art_two_friends, true),
+            PictureOption("u233_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u233_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s3_p2_q3_1", "老实", "lǎoshi", "jujur / lugu"),
+            MatchPairItem("u233_s3_p2_q3_2", "踏实", "tāshi", "mantap / tenang"),
+            MatchPairItem("u233_s3_p2_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s3_p2_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jujur / lugu",
+        sentenceWithBlank = "老实 (________)",
+        targetHanzi = "老实",
+        targetPinyin = "lǎoshi",
+        correctAnswer = "laoshi",
+        keyboardKeys = listOf("l", "a", "o", "s", "h", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "老实"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mantap / tenang",
+        sentenceWithBlank = "踏实 (________)",
+        targetHanzi = "踏实",
+        targetPinyin = "tāshi",
+        correctAnswer = "tashi",
+        keyboardKeys = listOf("t", "a", "s", "h", "i", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "踏实"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "把 工作 做 完 心里 才 觉得 踏实",
+        targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
+        targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
+        options = listOf(
+            "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
+        audioToSpeak = "把工作做完心里才觉得踏实。"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "时间 会 考验 我们 之间 的 友谊",
+        targetPinyin = "Shíjiān huì kǎoyàn wǒmen zhījiān de yǒuyì",
+        targetTranslation = "Waktu akan menguji persahabatan di antara kita.",
+        options = listOf(
+            "Waktu akan menguji persahabatan di antara kita.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Waktu akan menguji persahabatan di antara kita.",
+        audioToSpeak = "时间会考验我们之间的友谊。"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "把 工作 做 完 心里 才 觉得 踏实",
+        targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
+        targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
+        sentenceWithBlank = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap. (arti 老实 = ________)",
+        options = listOf("jujur", "mengukur", "menguji", "akurat dan tepat"),
+        correctAnswer = "jujur",
+        audioToSpeak = "把工作做完心里才觉得踏实。"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
+        targetHanzi = "把 工作 做 完 心里 才 觉得 踏实",
+        targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
+        wordChips = listOf("把:Bǎ", "工作:gōngzuò", "做:zuò", "完:wán", "心里:xīnlǐ", "才:cái", "觉得:juéde", "踏实:tāshi"),
+        correctAnswer = "把,工作,做,完,心里,才,觉得,踏实",
+        illustrationRes = 0,
+        audioToSpeak = "把工作做完心里才觉得踏实。"
+    ),
+    Exercise(
+        id = "u233_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Waktu akan menguji persahabatan di antara kita.",
+        targetHanzi = "时间 会 考验 我们 之间 的 友谊",
+        targetPinyin = "Shíjiān huì kǎoyàn wǒmen zhījiān de yǒuyì",
+        wordChips = listOf("时间:Shíjiān", "会:huì", "考验:kǎoyàn", "我们:wǒmen", "之间:zhījiān", "的:de", "友谊:yǒuyì"),
+        correctAnswer = "时间,会,考验,我们,之间,的,友谊",
+        audioToSpeak = "时间会考验我们之间的友谊。"
+    )
+)

@@ -1,105 +1,16 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 27 - Stage 1: Hobi & Melukis
+ * Kosakata: 爱好 (àihào), 画 (huà)
+ */
 
 val bab27Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (画 -> melukis / menggambar)
     Exercise(
         id = "u27_s1_p1_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "画",
-        targetPinyin = "huà",
-        targetTranslation = "menggambar / melukis",
-        correctAnswer = "menggambar / melukis",
-        audioToSpeak = "画",
-        pictureOptions = listOf(
-            PictureOption("u27_s1_p1_opt1", "melukis", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u27_s1_p1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s1_p1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s1_p1_opt4", "internet", "", R.drawable.art_digi_internet, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Hobi saya di waktu luang adalah melukis.)
-    Exercise(
-        id = "u27_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hobi saya adalah melukis.",
-        targetHanzi = "我 的 爱好 是 画画。",
-        targetPinyin = "Wǒ de àihào shì huàhuà.",
-        wordChips = listOf("我:wǒ", "的:de", "爱好:àihào", "是:shì", "画画。:huàhuà.", "唱歌:chànggē"),
-        correctAnswer = "我,的,爱好,是,画画。",
-        audioToSpeak = "我的爱好是画画。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Hobi & Melukis)
-    Exercise(
-        id = "u27_s1_p1_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u27_s1_p1_m1", "爱好", "àihào", "hobi / kegemaran"),
-            MatchPairItem("u27_s1_p1_m2", "画", "huà", "melukis / gambar"),
-            MatchPairItem("u27_s1_p1_m3", "画画", "huàhuà", "menggambar"),
-            MatchPairItem("u27_s1_p1_m4", "真可爱", "zhēn kě'ài", "lucu sekali")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (hobi -> àihào)
-    Exercise(
-        id = "u27_s1_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "hobi / kegemaran",
-        sentenceWithBlank = "爱好 (________)",
-        targetHanzi = "爱好",
-        targetPinyin = "àihào",
-        correctAnswer = "aihao",
-        keyboardKeys = listOf("a", "i", "h", "o", "e", "u", "b", "d", "g", "j", "l", "m"),
-        audioToSpeak = "爱好"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u27_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kucing kecil yang digambar adik perempuan sungguh lucu.",
-        targetHanzi = "妹妹 画 的 小猫 真 可爱。",
-        targetPinyin = "Mèimei huà de xiǎomāo zhēn kě'ài.",
-        wordChips = listOf("妹妹:mèimei", "画:huà", "的:de", "小猫:xiǎomāo", "真:zhēn", "可爱。:kě'ài.", "小狗:xiǎogǒu"),
-        correctAnswer = "妹妹,画,的,小猫,真,可爱。",
-        illustrationRes = 0,
-        audioToSpeak = "妹妹画的小猫真可爱。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u27_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 有 什么 业余 爱好？",
-        targetPinyin = "Nǐ yǒu shénme yèyú àihào?",
-        targetTranslation = "Kamu punya hobi apa di waktu luang?",
-        correctAnswer = "Nǐ yǒu shénme yèyú àihào?\n你 有 什么 业余 爱好？",
-        options = listOf(
-            "Nǐ yǒu shénme yèyú àihào?\n你 有 什么 业余 爱好？",
-            "Nǐ xǐhuan shénme yùndòng?\n你 喜欢 什么 运动？",
-            "Tā yǒu shénme yèyú àihào?\n他 有 什么 业余 爱好？"
-        ),
-        audioToSpeak = "你有什么业余爱好？"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (爱好 -> hobi seni)
-    Exercise(
-        id = "u27_s1_p1_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "爱好",
@@ -108,19 +19,55 @@ val bab27Stage1Part1Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s1_p1_opt7_1", "hobi", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u27_s1_p1_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s1_p1_opt7_3", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u27_s1_p1_opt7_4", "foto", "", R.drawable.art_digi_camera, false)
+                        PictureOption("u27_s1_p1_p1_1", "hobi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u27_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u27_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (melukis/gambar -> huà)
     Exercise(
-        id = "u27_s1_p1_q8",
+        id = "u27_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "画",
+        targetPinyin = "huà",
+        targetTranslation = "melukis / lukisan",
+        correctAnswer = "melukis / lukisan",
+        audioToSpeak = "画",
+        pictureOptions = listOf(
+                        PictureOption("u27_s1_p1_p2_1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u27_s1_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u27_s1_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+        )
+    ),
+    Exercise(
+        id = "u27_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u27_s1_p1_q3_1", "爱好", "àihào", "hobi"),
+            MatchPairItem("u27_s1_p1_q3_2", "画", "huà", "melukis / lukisan"),
+            MatchPairItem("u27_s1_p1_q3_3", "花", "huā", "bunga"),
+            MatchPairItem("u27_s1_p1_q3_4", "鸟", "niǎo", "burung")
+        )
+    ),
+    Exercise(
+        id = "u27_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menggambar / lukisan",
+        targetTranslation = "hobi",
+        sentenceWithBlank = "爱好 (________)",
+        targetHanzi = "爱好",
+        targetPinyin = "àihào",
+        correctAnswer = "aihao",
+        keyboardKeys = listOf("a", "i", "h", "o", "e", "u", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "爱好"
+    ),
+    Exercise(
+        id = "u27_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melukis / lukisan",
         sentenceWithBlank = "画 (________)",
         targetHanzi = "画",
         targetPinyin = "huà",
@@ -128,182 +75,207 @@ val bab27Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
         audioToSpeak = "画"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia melukis pemandangan gunung dengan sangat indah.)
+    Exercise(
+        id = "u27_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你的 业余 爱好 是 什么",
+        targetPinyin = "Nǐde yèyú àihào shì shénme",
+        targetTranslation = "Apa hobimu di waktu luang?",
+        options = listOf(
+            "Apa hobimu di waktu luang?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apa hobimu di waktu luang?",
+        audioToSpeak = "你的业余爱好是什么。"
+    ),
+    Exercise(
+        id = "u27_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 幅 画 真 好看",
+        targetPinyin = "Zhè fú huà zhēn hǎokàn",
+        targetTranslation = "Lukisan ini benar-benar bagus.",
+        options = listOf(
+            "Lukisan ini benar-benar bagus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Lukisan ini benar-benar bagus.",
+        audioToSpeak = "这幅画真好看。"
+    ),
+    Exercise(
+        id = "u27_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你的 业余 爱好 是 什么",
+        targetPinyin = "Nǐde yèyú àihào shì shénme",
+        targetTranslation = "Apa hobimu di waktu luang?",
+        sentenceWithBlank = "Apa hobimu di waktu luang? (arti 爱好 = ________)",
+        options = listOf("hobi", "melukis", "bunga", "burung"),
+        correctAnswer = "hobi",
+        audioToSpeak = "你的业余爱好是什么。"
+    ),
     Exercise(
         id = "u27_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia melukis sangat bagus.",
-        targetHanzi = "他 画 得 很 好看。",
-        targetPinyin = "Tā huà de hěn hǎokàn.",
-        wordChips = listOf("他:tā", "画:huà", "得:de", "很:hěn", "好看。:hǎokàn.", "快:kuài"),
-        correctAnswer = "他,画,得,很,好看。",
-        audioToSpeak = "他画得很好看。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Apa hobimu di waktu luang?",
+        targetHanzi = "你的 业余 爱好 是 什么",
+        targetPinyin = "Nǐde yèyú àihào shì shénme",
+        wordChips = listOf("你的:Nǐde", "业余:yèyú", "爱好:àihào", "是:shì", "什么:shénme"),
+        correctAnswer = "你的,业余,爱好,是,什么",
+        illustrationRes = 0,
+        audioToSpeak = "你的业余爱好是什么。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Hobi Seni)
     Exercise(
-        id = "u27_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u27_s1_p1_m10_1", "爱好", "àihào", "kegemaran"),
-            MatchPairItem("u27_s1_p1_m10_2", "画画儿", "huàhuàr", "melukis gambar"),
-            MatchPairItem("u27_s1_p1_m10_3", "一幅画", "yì fú huà", "sebuah lukisan"),
-            MatchPairItem("u27_s1_p1_m10_4", "真好看", "zhēn hǎokàn", "sangat elok")
-        )
+        id = "u27_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Lukisan ini benar-benar bagus.",
+        targetHanzi = "这 幅 画 真 好看",
+        targetPinyin = "Zhè fú huà zhēn hǎokàn",
+        wordChips = listOf("这:Zhè", "幅:fú", "画:huà", "真:zhēn", "好看:hǎokàn"),
+        correctAnswer = "这,幅,画,真,好看",
+        audioToSpeak = "这幅画真好看。"
     )
 )
 
 val bab27Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (画画 -> menggambar lukisan)
     Exercise(
         id = "u27_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "画画",
-        targetPinyin = "huàhuà",
-        targetTranslation = "menggambar",
-        correctAnswer = "menggambar",
-        audioToSpeak = "画画",
+        targetHanzi = "爱好",
+        targetPinyin = "àihào",
+        targetTranslation = "hobi",
+        correctAnswer = "hobi",
+        audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s1_p2_opt1", "menggambar", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u27_s1_p2_opt2", "internet", "", R.drawable.art_digi_internet, false),
-            PictureOption("u27_s1_p2_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s1_p2_opt4", "musik", "", R.drawable.art_digi_music_sing, false)
+                        PictureOption("u27_s1_p2_p1_1", "hobi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u27_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u27_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya suka menggambar lukisan tradisional Tiongkok.)
     Exercise(
         id = "u27_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya suka melukis lukisan Cina.",
-        targetHanzi = "我 喜欢 画 中国画。",
-        targetPinyin = "Wǒ xǐhuan huà Zhōngguóhuà.",
-        wordChips = listOf("我:wǒ", "喜欢:xǐhuan", "画:huà", "中国画。:Zhōngguóhuà.", "油画:yóuhuà"),
-        correctAnswer = "我,喜欢,画,中国画。",
-        audioToSpeak = "我喜欢画中国画。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Lukisan & Gambar)
-    Exercise(
-        id = "u27_s1_p2_m3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u27_s1_p2_m1", "画画", "huàhuà", "menggambar"),
-            MatchPairItem("u27_s1_p2_m2", "中国画", "Zhōngguóhuà", "lukisan Cina"),
-            MatchPairItem("u27_s1_p2_m3", "学画画", "xué huàhuà", "belajar melukis"),
-            MatchPairItem("u27_s1_p2_m4", "很美丽", "hěn měilì", "sangat indah")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (menggambar -> huàhuà)
-    Exercise(
-        id = "u27_s1_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menggambar / melukis",
-        sentenceWithBlank = "画画 (________)",
-        targetHanzi = "画画",
-        targetPinyin = "huàhuà",
-        correctAnswer = "huahua",
-        keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
-        audioToSpeak = "画画"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u27_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Lukisan ini digambar oleh ayah saya.",
-        targetHanzi = "这 幅 画 是 爸爸 画 的。",
-        targetPinyin = "Zhè fú huà shì bàba huà de.",
-        wordChips = listOf("这:zhè", "幅:fú", "画:huà", "是:shì", "爸爸:bàba", "画:huà", "的。:de.", "妈妈:māma"),
-        correctAnswer = "这,幅,画,是,爸爸,画,的。",
-        illustrationRes = 0,
-        audioToSpeak = "这幅画是爸爸画的。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u27_s1_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "墙 上 挂 着 一 幅 漂亮 的 画。",
-        targetPinyin = "Qiáng shang guà zhe yì fú piàoliang de huà.",
-        targetTranslation = "Di dinding tergantung sebuah lukisan yang indah.",
-        correctAnswer = "Qiáng shang guà zhe yì fú piàoliang de huà.\n墙 上 挂 着 一 幅 漂亮 的 画。",
-        options = listOf(
-            "Qiáng shang guà zhe yì fú piàoliang de huà.\n墙 上 挂 着 一 幅 漂亮 的 画。",
-            "Zhuōzi shang fàng zhe yì fú huà.\n桌子 上 放 着 一 幅 画。",
-            "Qiáng shang guà zhe yí kuài shǒubiǎo.\n墙 上 挂 着 一 块 手表。"
-        ),
-        audioToSpeak = "墙上挂着一幅漂亮的画。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (画 -> lukisan)
-    Exercise(
-        id = "u27_s1_p2_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "画",
         targetPinyin = "huà",
-        targetTranslation = "lukisan",
-        correctAnswer = "lukisan",
+        targetTranslation = "melukis / lukisan",
+        correctAnswer = "melukis / lukisan",
         audioToSpeak = "画",
         pictureOptions = listOf(
-            PictureOption("u27_s1_p2_opt7_1", "lukisan", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u27_s1_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s1_p2_opt7_3", "foto", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s1_p2_opt7_4", "internet", "", R.drawable.art_digi_internet, false)
+                        PictureOption("u27_s1_p2_p2_1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u27_s1_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u27_s1_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sebuah lukisan -> yífú)
     Exercise(
-        id = "u27_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sebuah (penggolong lukisan)",
-        sentenceWithBlank = "一幅 (________)",
-        targetHanzi = "一幅",
-        targetPinyin = "yìfú",
-        correctAnswer = "yifu",
-        keyboardKeys = listOf("y", "i", "f", "u", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "一幅"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Kakak perempuan sedang melukis bunga di taman.)
-    Exercise(
-        id = "u27_s1_p2_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kakak melukis bunga di taman.",
-        targetHanzi = "姐姐 在 花园 画 花。",
-        targetPinyin = "Jiějie zài huāyuán huà huā.",
-        wordChips = listOf("姐姐:jiějie", "在:zài", "花园:huāyuán", "画:huà", "花。:huā.", "看:kàn"),
-        correctAnswer = "姐姐,在,花园,画,花。",
-        audioToSpeak = "姐姐在花园画花。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Melukis Alam)
-    Exercise(
-        id = "u27_s1_p2_m10",
+        id = "u27_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u27_s1_p2_m10_1", "画花", "huà huā", "melukis bunga"),
-            MatchPairItem("u27_s1_p2_m10_2", "挂在墙上", "guà zài qiáng shang", "gantung di tembok"),
-            MatchPairItem("u27_s1_p2_m10_3", "爸爸画的", "bàba huà de", "lukisan ayah"),
-            MatchPairItem("u27_s1_p2_m10_4", "真漂亮", "zhēn piàoliang", "sungguh cantik")
+            MatchPairItem("u27_s1_p2_q3_1", "爱好", "àihào", "hobi"),
+            MatchPairItem("u27_s1_p2_q3_2", "画", "huà", "melukis / lukisan"),
+            MatchPairItem("u27_s1_p2_q3_3", "花", "huā", "bunga"),
+            MatchPairItem("u27_s1_p2_q3_4", "鸟", "niǎo", "burung")
         )
+    ),
+    Exercise(
+        id = "u27_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hobi",
+        sentenceWithBlank = "爱好 (________)",
+        targetHanzi = "爱好",
+        targetPinyin = "àihào",
+        correctAnswer = "aihao",
+        keyboardKeys = listOf("a", "i", "h", "o", "e", "u", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "爱好"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melukis / lukisan",
+        sentenceWithBlank = "画 (________)",
+        targetHanzi = "画",
+        targetPinyin = "huà",
+        correctAnswer = "hua",
+        keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "画"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我的 爱好 是听 音乐和 户外 摄影",
+        targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
+        targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
+        options = listOf(
+            "Hobi saya adalah mendengarkan musik dan fotografi alam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
+        audioToSpeak = "我的爱好是听音乐和户外摄影。"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妹妹用 彩色 铅笔 画了 一座小 房子",
+        targetPinyin = "Mèimeiyòng cǎisè qiānbǐ huàle yízuòxiǎo fángzi",
+        targetTranslation = "Adik menggambar sebuah rumah kecil dengan pensil warna.",
+        options = listOf(
+            "Adik menggambar sebuah rumah kecil dengan pensil warna.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Adik menggambar sebuah rumah kecil dengan pensil warna.",
+        audioToSpeak = "妹妹用彩色铅笔画了一座小房子。"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我的 爱好 是听 音乐和 户外 摄影",
+        targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
+        targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
+        sentenceWithBlank = "Hobi saya adalah mendengarkan musik dan fotografi alam. (arti 爱好 = ________)",
+        options = listOf("hobi", "melukis", "bunga", "burung"),
+        correctAnswer = "hobi",
+        audioToSpeak = "我的爱好是听音乐和户外摄影。"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
+        targetHanzi = "我的 爱好 是听 音乐和 户外 摄影",
+        targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
+        wordChips = listOf("我的:Wǒde", "爱好:àihào", "是听:shìtīng", "音乐和:yīnyuèhé", "户外:hùwài", "摄影:shèyǐng"),
+        correctAnswer = "我的,爱好,是听,音乐和,户外,摄影",
+        illustrationRes = 0,
+        audioToSpeak = "我的爱好是听音乐和户外摄影。"
+    ),
+    Exercise(
+        id = "u27_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Adik menggambar sebuah rumah kecil dengan pensil warna.",
+        targetHanzi = "妹妹用 彩色 铅笔 画了 一座小 房子",
+        targetPinyin = "Mèimeiyòng cǎisè qiānbǐ huàle yízuòxiǎo fángzi",
+        wordChips = listOf("妹妹用:Mèimeiyòng", "彩色:cǎisè", "铅笔:qiānbǐ", "画了:huàle", "一座小:yízuòxiǎo", "房子:fángzi"),
+        correctAnswer = "妹妹用,彩色,铅笔,画了,一座小,房子",
+        audioToSpeak = "妹妹用彩色铅笔画了一座小房子。"
     )
 )

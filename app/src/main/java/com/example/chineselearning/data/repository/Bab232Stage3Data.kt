@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 232 - Stage 3: Sintesis, Produksi & Menambahkan
+ * Kosakata: 合成 (héchéng), 生成 (shēngchéng), 添加 (tiānjiā)
+ */
+
+val bab232Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u232_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "合成",
+        targetPinyin = "héchéng",
+        targetTranslation = "menyusun / sintesis",
+        correctAnswer = "menyusun / sintesis",
+        audioToSpeak = "合成",
+        pictureOptions = listOf(
+                        PictureOption("u232_s3_p1_p1_1", "menyusun / sintesis", "", R.drawable.art_two_friends, true),
+            PictureOption("u232_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u232_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生成",
+        targetPinyin = "shēngchéng",
+        targetTranslation = "menghasilkan",
+        correctAnswer = "menghasilkan",
+        audioToSpeak = "生成",
+        pictureOptions = listOf(
+                        PictureOption("u232_s3_p1_p2_1", "menghasilkan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u232_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u232_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u232_s3_p1_q3_1", "合成", "héchéng", "menyusun / sintesis"),
+            MatchPairItem("u232_s3_p1_q3_2", "生成", "shēngchéng", "menghasilkan"),
+            MatchPairItem("u232_s3_p1_q3_3", "材质", "cáizhì", "bahan dan tekstur"),
+            MatchPairItem("u232_s3_p1_q3_4", "原材料", "yuáncáiliào", "bahan mentah")
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyusun / sintesis",
+        sentenceWithBlank = "合成 (________)",
+        targetHanzi = "合成",
+        targetPinyin = "héchéng",
+        correctAnswer = "hecheng",
+        keyboardKeys = listOf("h", "e", "c", "n", "g", "a", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "合成"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menghasilkan",
+        sentenceWithBlank = "生成 (________)",
+        targetHanzi = "生成",
+        targetPinyin = "shēngchéng",
+        correctAnswer = "shengcheng",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "c", "a", "i", "o", "u", "b", "d"),
+        audioToSpeak = "生成"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 种 新 材料 是 人工 合成 的",
+        targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
+        options = listOf(
+            "Bahan baru ini dibuat secara sintesis buatan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bahan baru ini dibuat secara sintesis buatan.",
+        audioToSpeak = "这种新材料是人工合成的。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "软件 可以 自动 生成 详细 的 报告",
+        targetPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
+        targetTranslation = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+        options = listOf(
+            "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+        audioToSpeak = "软件可以自动生成详细的报告。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 种 新 材料 是 人工 合成 的",
+        targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
+        sentenceWithBlank = "Bahan baru ini dibuat secara sintesis buatan. (arti 合成 = ________)",
+        options = listOf("menyusun", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        correctAnswer = "menyusun",
+        audioToSpeak = "这种新材料是人工合成的。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
+        targetHanzi = "这 种 新 材料 是 人工 合成 的",
+        targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        wordChips = listOf("这:Zhè", "种:zhǒng", "新:xīn", "材料:cáiliào", "是:shì", "人工:réngōng", "合成:héchéng", "的:de"),
+        correctAnswer = "这,种,新,材料,是,人工,合成,的",
+        illustrationRes = 0,
+        audioToSpeak = "这种新材料是人工合成的。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+        targetHanzi = "软件 可以 自动 生成 详细 的 报告",
+        targetPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
+        wordChips = listOf("软件:Ruǎnjiàn", "可以:kěyǐ", "自动:zìdòng", "生成:shēngchéng", "详细:xiángxì", "的:de", "报告:bàogào"),
+        correctAnswer = "软件,可以,自动,生成,详细,的,报告",
+        audioToSpeak = "软件可以自动生成详细的报告。"
+    )
+)
+
+val bab232Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u232_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生成",
+        targetPinyin = "shēngchéng",
+        targetTranslation = "menghasilkan",
+        correctAnswer = "menghasilkan",
+        audioToSpeak = "生成",
+        pictureOptions = listOf(
+                        PictureOption("u232_s3_p2_p1_1", "menghasilkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u232_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u232_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "添加",
+        targetPinyin = "tiānjiā",
+        targetTranslation = "menambahkan",
+        correctAnswer = "menambahkan",
+        audioToSpeak = "添加",
+        pictureOptions = listOf(
+                        PictureOption("u232_s3_p2_p2_1", "menambahkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u232_s3_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u232_s3_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u232_s3_p2_q3_1", "生成", "shēngchéng", "menghasilkan"),
+            MatchPairItem("u232_s3_p2_q3_2", "添加", "tiānjiā", "menambahkan"),
+            MatchPairItem("u232_s3_p2_q3_3", "材质", "cáizhì", "bahan dan tekstur"),
+            MatchPairItem("u232_s3_p2_q3_4", "原材料", "yuáncáiliào", "bahan mentah")
+        )
+    ),
+    Exercise(
+        id = "u232_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menghasilkan",
+        sentenceWithBlank = "生成 (________)",
+        targetHanzi = "生成",
+        targetPinyin = "shēngchéng",
+        correctAnswer = "shengcheng",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "c", "a", "i", "o", "u", "b", "d"),
+        audioToSpeak = "生成"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menambahkan",
+        sentenceWithBlank = "添加 (________)",
+        targetHanzi = "添加",
+        targetPinyin = "tiānjiā",
+        correctAnswer = "tianjia",
+        keyboardKeys = listOf("t", "i", "a", "n", "j", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "添加"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 不要 在 饮料 里 添加 太多 糖",
+        targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
+        targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
+        options = listOf(
+            "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
+        audioToSpeak = "请不要在饮料里添加太多糖。"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "系统 几 秒钟 就 生成 了 订单",
+        targetPinyin = "Xìtǒng jǐ miǎozhōng jiù shēngchéng le dìngdān",
+        targetTranslation = "Sistem menghasilkan pesanan hanya dalam beberapa detik.",
+        options = listOf(
+            "Sistem menghasilkan pesanan hanya dalam beberapa detik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sistem menghasilkan pesanan hanya dalam beberapa detik.",
+        audioToSpeak = "系统几秒钟就生成了订单。"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 不要 在 饮料 里 添加 太多 糖",
+        targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
+        targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
+        sentenceWithBlank = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman. (arti 生成 = ________)",
+        options = listOf("menghasilkan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        correctAnswer = "menghasilkan",
+        audioToSpeak = "请不要在饮料里添加太多糖。"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
+        targetHanzi = "请 不要 在 饮料 里 添加 太多 糖",
+        targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
+        wordChips = listOf("请:Qǐng", "不要:búyào", "在:zài", "饮料:yǐnliào", "里:lǐ", "添加:tiānjiā", "太多:tàiduō", "糖:táng"),
+        correctAnswer = "请,不要,在,饮料,里,添加,太多,糖",
+        illustrationRes = 0,
+        audioToSpeak = "请不要在饮料里添加太多糖。"
+    ),
+    Exercise(
+        id = "u232_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sistem menghasilkan pesanan hanya dalam beberapa detik.",
+        targetHanzi = "系统 几 秒钟 就 生成 了 订单",
+        targetPinyin = "Xìtǒng jǐ miǎozhōng jiù shēngchéng le dìngdān",
+        wordChips = listOf("系统:Xìtǒng", "几:jǐ", "秒钟:miǎozhōng", "就:jiù", "生成:shēngchéng", "了:le", "订单:dìngdān"),
+        correctAnswer = "系统,几,秒钟,就,生成,了,订单",
+        audioToSpeak = "系统几秒钟就生成了订单。"
+    )
+)

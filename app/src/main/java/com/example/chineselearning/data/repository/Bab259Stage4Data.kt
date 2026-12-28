@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 259 - Stage 4: Klub, Seluncur Es & Biliar
+ * Kosakata: 俱乐部 (jùlèbù), 滑冰 (huábīng), 台球 (táiqiú)
+ */
+
+val bab259Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u259_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "俱乐部",
+        targetPinyin = "jùlèbù",
+        targetTranslation = "klub / komunitas",
+        correctAnswer = "klub / komunitas",
+        audioToSpeak = "俱乐部",
+        pictureOptions = listOf(
+                        PictureOption("u259_s4_p1_p1_1", "klub / komunitas", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u259_s4_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u259_s4_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "滑冰",
+        targetPinyin = "huábīng",
+        targetTranslation = "bermain seluncur es",
+        correctAnswer = "bermain seluncur es",
+        audioToSpeak = "滑冰",
+        pictureOptions = listOf(
+                        PictureOption("u259_s4_p1_p2_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u259_s4_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u259_s4_p1_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s4_p1_q3_1", "俱乐部", "jùlèbù", "klub / komunitas"),
+            MatchPairItem("u259_s4_p1_q3_2", "滑冰", "huábīng", "bermain seluncur es"),
+            MatchPairItem("u259_s4_p1_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s4_p1_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "klub / komunitas",
+        sentenceWithBlank = "俱乐部 (________)",
+        targetHanzi = "俱乐部",
+        targetPinyin = "jùlèbù",
+        correctAnswer = "julebu",
+        keyboardKeys = listOf("j", "u", "l", "e", "b", "a", "i", "o", "d", "g", "h", "m"),
+        audioToSpeak = "俱乐部"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bermain seluncur es",
+        sentenceWithBlank = "滑冰 (________)",
+        targetHanzi = "滑冰",
+        targetPinyin = "huábīng",
+        correctAnswer = "huabing",
+        keyboardKeys = listOf("h", "u", "a", "b", "i", "n", "g", "e", "o", "d", "j", "l"),
+        audioToSpeak = "滑冰"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 加入了 公司 的 羽毛球 俱乐部 每周 打球",
+        targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        options = listOf(
+            "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "冬天 我最 喜欢 和 朋友 去 滑冰场 滑冰",
+        targetPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
+        targetTranslation = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+        options = listOf(
+            "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+        audioToSpeak = "冬天我最喜欢和朋友去滑冰场滑冰。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 加入了 公司 的 羽毛球 俱乐部 每周 打球",
+        targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        sentenceWithBlank = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu. (arti 俱乐部 = ________)",
+        options = listOf("klub", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "klub",
+        audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        targetHanzi = "我 加入了 公司 的 羽毛球 俱乐部 每周 打球",
+        targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        wordChips = listOf("我:Wǒ", "加入了:jiārùle", "公司:gōngsī", "的:de", "羽毛球:yǔmáoqiú", "俱乐部:jùlèbù", "每周:měizhōu", "打球:dǎqiú"),
+        correctAnswer = "我,加入了,公司,的,羽毛球,俱乐部,每周,打球",
+        illustrationRes = 0,
+        audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+        targetHanzi = "冬天 我最 喜欢 和 朋友 去 滑冰场 滑冰",
+        targetPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
+        wordChips = listOf("冬天:Dōngtiān", "我最:wǒzuì", "喜欢:xǐhuan", "和:hé", "朋友:péngyou", "去:qù", "滑冰场:huábīngchǎng", "滑冰:huábīng"),
+        correctAnswer = "冬天,我最,喜欢,和,朋友,去,滑冰场,滑冰",
+        audioToSpeak = "冬天我最喜欢和朋友去滑冰场滑冰。"
+    )
+)
+
+val bab259Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u259_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "滑冰",
+        targetPinyin = "huábīng",
+        targetTranslation = "bermain seluncur es",
+        correctAnswer = "bermain seluncur es",
+        audioToSpeak = "滑冰",
+        pictureOptions = listOf(
+                        PictureOption("u259_s4_p2_p1_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u259_s4_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u259_s4_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "台球",
+        targetPinyin = "táiqiú",
+        targetTranslation = "biliar",
+        correctAnswer = "biliar",
+        audioToSpeak = "台球",
+        pictureOptions = listOf(
+                        PictureOption("u259_s4_p2_p2_1", "biliar", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u259_s4_p2_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u259_s4_p2_p2_3", "roti", "", R.drawable.art_food_bread, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s4_p2_q3_1", "滑冰", "huábīng", "bermain seluncur es"),
+            MatchPairItem("u259_s4_p2_q3_2", "台球", "táiqiú", "biliar"),
+            MatchPairItem("u259_s4_p2_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s4_p2_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bermain seluncur es",
+        sentenceWithBlank = "滑冰 (________)",
+        targetHanzi = "滑冰",
+        targetPinyin = "huábīng",
+        correctAnswer = "huabing",
+        keyboardKeys = listOf("h", "u", "a", "b", "i", "n", "g", "e", "o", "d", "j", "l"),
+        audioToSpeak = "滑冰"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "biliar",
+        sentenceWithBlank = "台球 (________)",
+        targetHanzi = "台球",
+        targetPinyin = "táiqiú",
+        correctAnswer = "taiqiu",
+        keyboardKeys = listOf("t", "a", "i", "q", "u", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "台球"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下班后 我们 偶尔 去 附近 打 一会儿 台球",
+        targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
+        targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
+        options = listOf(
+            "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
+        audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 读书 俱乐部 每月 都会 组织 线下 分享",
+        targetPinyin = "Zhège dúshū jùlèbù měiyuè dōuhuì zǔzhī xiànxià fēnxiǎng",
+        targetTranslation = "Klub buku ini setiap bulan mengadakan sesi berbagi tatap muka.",
+        options = listOf(
+            "Klub buku ini setiap bulan mengadakan sesi berbagi tatap muka.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Klub buku ini setiap bulan mengadakan sesi berbagi tatap muka.",
+        audioToSpeak = "这个读书俱乐部每月都会组织线下分享。"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下班后 我们 偶尔 去 附近 打 一会儿 台球",
+        targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
+        targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
+        sentenceWithBlank = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini. (arti 滑冰 = ________)",
+        options = listOf("bermain seluncur es", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "bermain seluncur es",
+        audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
+        targetHanzi = "下班后 我们 偶尔 去 附近 打 一会儿 台球",
+        targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
+        wordChips = listOf("下班后:Xiàbānhòu", "我们:wǒmen", "偶尔:ǒu'ěr", "去:qù", "附近:fùjìn", "打:dǎ", "一会儿:yíhuìr", "台球:táiqiú"),
+        correctAnswer = "下班后,我们,偶尔,去,附近,打,一会儿,台球",
+        illustrationRes = 0,
+        audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"
+    ),
+    Exercise(
+        id = "u259_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Klub buku ini setiap bulan mengadakan sesi berbagi tatap muka.",
+        targetHanzi = "这个 读书 俱乐部 每月 都会 组织 线下 分享",
+        targetPinyin = "Zhège dúshū jùlèbù měiyuè dōuhuì zǔzhī xiànxià fēnxiǎng",
+        wordChips = listOf("这个:Zhège", "读书:dúshū", "俱乐部:jùlèbù", "每月:měiyuè", "都会:dōuhuì", "组织:zǔzhī", "线下:xiànxià", "分享:fēnxiǎng"),
+        correctAnswer = "这个,读书,俱乐部,每月,都会,组织,线下,分享",
+        audioToSpeak = "这个读书俱乐部每月都会组织线下分享。"
+    )
+)

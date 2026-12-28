@@ -1,63 +1,61 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 29 - Stage 1: Karena & Maka
+ * Kosakata: 因为 (yīnwèi), 所以 (suǒyǐ)
+ */
 
 val bab29Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (因为 -> karena / sebab)
     Exercise(
         id = "u29_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "因为",
         targetPinyin = "yīnwèi",
-        targetTranslation = "karena / sebab",
-        correctAnswer = "karena / sebab",
+        targetTranslation = "karena",
+        correctAnswer = "karena",
         audioToSpeak = "因为",
         pictureOptions = listOf(
-            PictureOption("u29_s1_p1_opt1", "sebab-akibat", "", R.drawable.ic_log_cause_effect, true),
-            PictureOption("u29_s1_p1_opt2", "pertentangan", "", R.drawable.ic_log_contrast_switch, false),
-            PictureOption("u29_s1_p1_opt3", "mengapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s1_p1_opt4", "sopan", "", R.drawable.art_etq_bow, false)
+                        PictureOption("u29_s1_p1_p1_1", "karena", "", R.drawable.art_two_friends, true),
+            PictureOption("u29_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u29_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Karena jatuh sakit, maka dia tidak datang masuk kelas.)
     Exercise(
         id = "u29_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Karena sakit, maka dia tidak masuk.",
-        targetHanzi = "因为 生病， 所以 他 没 来。",
-        targetPinyin = "Yīnwèi shēngbìng, suǒyǐ tā méi lái.",
-        wordChips = listOf("因为:yīnwèi", "生病，:shēngbìng,", "所以:suǒyǐ", "他:tā", "没:méi", "来。:lái.", "虽然:suīrán"),
-        correctAnswer = "因为,生病，,所以,他,没,来。",
-        audioToSpeak = "因为生病，所以他没来。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "所以",
+        targetPinyin = "suǒyǐ",
+        targetTranslation = "maka / jadi",
+        correctAnswer = "maka / jadi",
+        audioToSpeak = "所以",
+        pictureOptions = listOf(
+                        PictureOption("u29_s1_p1_p2_1", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u29_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sebab & Akibat)
     Exercise(
         id = "u29_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u29_s1_p1_m1", "因为", "yīnwèi", "karena"),
-            MatchPairItem("u29_s1_p1_m2", "所以", "suǒyǐ", "maka / oleh karena itu"),
-            MatchPairItem("u29_s1_p1_m3", "因为下雨", "yīnwèi xiàyǔ", "karena hujan"),
-            MatchPairItem("u29_s1_p1_m4", "没来", "méi lái", "tidak datang")
+            MatchPairItem("u29_s1_p1_q3_1", "因为", "yīnwèi", "karena"),
+            MatchPairItem("u29_s1_p1_q3_2", "所以", "suǒyǐ", "maka / jadi"),
+            MatchPairItem("u29_s1_p1_q3_3", "为什么", "wèishénme", "mengapa / kenapa"),
+            MatchPairItem("u29_s1_p1_q3_4", "虽然", "suīrán", "meskipun / walaupun")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (karena -> yīnwèi)
     Exercise(
         id = "u29_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "karena / sebab",
+        targetTranslation = "karena",
         sentenceWithBlank = "因为 (________)",
         targetHanzi = "因为",
         targetPinyin = "yīnwèi",
@@ -65,62 +63,11 @@ val bab29Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "i", "n", "w", "e", "a", "o", "u", "b", "d", "g", "h"),
         audioToSpeak = "因为"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u29_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Karena turun hujan, maka kami tidak pergi keluar.",
-        targetHanzi = "因为 下雨， 所以 我们 没 出去。",
-        targetPinyin = "Yīnwèi xiàyǔ, suǒyǐ wǒmen méi chūqù.",
-        wordChips = listOf("因为:yīnwèi", "下雨，:xiàyǔ,", "所以:suǒyǐ", "我们:wǒmen", "没:méi", "出去。:chūqù.", "但是:dànshì"),
-        correctAnswer = "因为,下雨，,所以,我们,没,出去。",
-        illustrationRes = 0,
-        audioToSpeak = "因为下雨，所以我们没出去。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u29_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "因为 喜欢， 所以 我 买 了。",
-        targetPinyin = "Yīnwèi xǐhuan, suǒyǐ wǒ mǎi le.",
-        targetTranslation = "Karena suka, maka saya membelinya.",
-        correctAnswer = "Yīnwèi xǐhuan, suǒyǐ wǒ mǎi le.\n因为 喜欢， 所以 我 买 了。",
-        options = listOf(
-            "Yīnwèi xǐhuan, suǒyǐ wǒ mǎi le.\n因为 喜欢， 所以 我 买 了。",
-            "Suīrán xǐhuan, dànshì wǒ méi mǎi.\n虽然 喜欢， 但是 我 没 买。",
-            "Yīnwèi tài guì, suǒyǐ wǒ méi mǎi.\n因为 太 贵， 所以 我 没 买。"
-        ),
-        audioToSpeak = "因为喜欢，所以我买了。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (所以 -> oleh karena itu)
-    Exercise(
-        id = "u29_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "所以",
-        targetPinyin = "suǒyǐ",
-        targetTranslation = "oleh karena itu",
-        correctAnswer = "oleh karena itu",
-        audioToSpeak = "所以",
-        pictureOptions = listOf(
-            PictureOption("u29_s1_p1_opt7_1", "maka", "", R.drawable.ic_log_cause_effect, true),
-            PictureOption("u29_s1_p1_opt7_2", "tetapi", "", R.drawable.ic_log_contrast_switch, false),
-            PictureOption("u29_s1_p1_opt7_3", "tanya kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s1_p1_opt7_4", "hadiah", "", R.drawable.art_etq_gift, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (maka/oleh karena itu -> suǒyǐ)
-    Exercise(
-        id = "u29_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "maka / oleh karena itu",
+        targetTranslation = "maka / jadi",
         sentenceWithBlank = "所以 (________)",
         targetHanzi = "所以",
         targetPinyin = "suǒyǐ",
@@ -128,182 +75,207 @@ val bab29Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("s", "u", "o", "y", "i", "a", "e", "b", "d", "g", "h", "j"),
         audioToSpeak = "所以"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Karena dia sangat lelah, maka tidur lebih awal.)
+    Exercise(
+        id = "u29_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "因为 下雨 所以 没 去",
+        targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        targetTranslation = "Karena hujan jadi tidak jadi pergi.",
+        options = listOf(
+            "Karena hujan jadi tidak jadi pergi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Karena hujan jadi tidak jadi pergi.",
+        audioToSpeak = "因为下雨所以没去。"
+    ),
+    Exercise(
+        id = "u29_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "所以 我们 要 早点 出发",
+        targetPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
+        targetTranslation = "Jadi kita harus berangkat lebih awal.",
+        options = listOf(
+            "Jadi kita harus berangkat lebih awal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jadi kita harus berangkat lebih awal.",
+        audioToSpeak = "所以我们要早点出发。"
+    ),
+    Exercise(
+        id = "u29_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "因为 下雨 所以 没 去",
+        targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        targetTranslation = "Karena hujan jadi tidak jadi pergi.",
+        sentenceWithBlank = "Karena hujan jadi tidak jadi pergi. (arti 因为 = ________)",
+        options = listOf("karena", "maka", "mengapa", "meskipun"),
+        correctAnswer = "karena",
+        audioToSpeak = "因为下雨所以没去。"
+    ),
     Exercise(
         id = "u29_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Karena lelah, maka tidur cepat.",
-        targetHanzi = "因为 太 累， 所以 睡 得 早。",
-        targetPinyin = "Yīnwèi tài lèi, suǒyǐ shuì de zǎo.",
-        wordChips = listOf("因为:yīnwèi", "太:tài", "累，:lèi,", "所以:suǒyǐ", "睡:shuì", "得:de", "早。:zǎo.", "晚:wǎn"),
-        correctAnswer = "因为,太,累，,所以,睡,得,早。",
-        audioToSpeak = "因为太累，所以睡得早。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Karena hujan jadi tidak jadi pergi.",
+        targetHanzi = "因为 下雨 所以 没 去",
+        targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        wordChips = listOf("因为:Yīnwèi", "下雨:xiàyǔ", "所以:suǒyǐ", "没:méi", "去:qù"),
+        correctAnswer = "因为,下雨,所以,没,去",
+        illustrationRes = 0,
+        audioToSpeak = "因为下雨所以没去。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Pasangan Sebab-Akibat)
     Exercise(
-        id = "u29_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u29_s1_p1_m10_1", "因为", "yīnwèi", "sebab"),
-            MatchPairItem("u29_s1_p1_m10_2", "所以", "suǒyǐ", "maka"),
-            MatchPairItem("u29_s1_p1_m10_3", "因为想吃", "yīnwèi xiǎng chī", "karena mau makan"),
-            MatchPairItem("u29_s1_p1_m10_4", "所以做饭", "suǒyǐ zuòfàn", "maka memasak")
-        )
+        id = "u29_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jadi kita harus berangkat lebih awal.",
+        targetHanzi = "所以 我们 要 早点 出发",
+        targetPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
+        wordChips = listOf("所以:Suǒyǐ", "我们:wǒmen", "要:yào", "早点:zǎodiǎn", "出发:chūfā"),
+        correctAnswer = "所以,我们,要,早点,出发",
+        audioToSpeak = "所以我们要早点出发。"
     )
 )
 
 val bab29Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (为什么 -> mengapa / kenapa)
     Exercise(
         id = "u29_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "为什么",
-        targetPinyin = "wèishénme",
-        targetTranslation = "mengapa / kenapa",
-        correctAnswer = "mengapa / kenapa",
-        audioToSpeak = "为什么",
+        targetHanzi = "因为",
+        targetPinyin = "yīnwèi",
+        targetTranslation = "karena",
+        correctAnswer = "karena",
+        audioToSpeak = "因为",
         pictureOptions = listOf(
-            PictureOption("u29_s1_p2_opt1", "mengapa", "", R.drawable.art_log_question, true),
-            PictureOption("u29_s1_p2_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s1_p2_opt3", "pertentangan", "", R.drawable.ic_log_contrast_switch, false),
-            PictureOption("u29_s1_p2_opt4", "sopan santun", "", R.drawable.art_etq_bow, false)
+                        PictureOption("u29_s1_p2_p1_1", "karena", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u29_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Mengapa hari ini kamu datang begitu terlambat?)
     Exercise(
         id = "u29_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kenapa kamu datang begitu terlambat?",
-        targetHanzi = "你 为什么 来 得 这么 晚？",
-        targetPinyin = "Nǐ wèishénme lái de zhème wǎn?",
-        wordChips = listOf("你:nǐ", "为什么:wèishénme", "来:lái", "得:de", "这么:zhème", "晚？:wǎn?", "早:zǎo"),
-        correctAnswer = "你,为什么,来,得,这么,晚？",
-        audioToSpeak = "你为什么来得这么晚？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "所以",
+        targetPinyin = "suǒyǐ",
+        targetTranslation = "maka / jadi",
+        correctAnswer = "maka / jadi",
+        audioToSpeak = "所以",
+        pictureOptions = listOf(
+                        PictureOption("u29_s1_p2_p2_1", "maka / jadi", "", R.drawable.art_edu_study, true),
+            PictureOption("u29_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u29_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menanyakan Alasan)
     Exercise(
-        id = "u29_s1_p2_m3",
+        id = "u29_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u29_s1_p2_m1", "为什么", "wèishénme", "mengapa"),
-            MatchPairItem("u29_s1_p2_m2", "怎么了", "zěnme le", "ada apa"),
-            MatchPairItem("u29_s1_p2_m3", "学中文", "xué Zhōngwén", "belajar Mandarin"),
-            MatchPairItem("u29_s1_p2_m4", "因为喜欢", "yīnwèi xǐhuan", "karena suka")
+            MatchPairItem("u29_s1_p2_q3_1", "因为", "yīnwèi", "karena"),
+            MatchPairItem("u29_s1_p2_q3_2", "所以", "suǒyǐ", "maka / jadi"),
+            MatchPairItem("u29_s1_p2_q3_3", "为什么", "wèishénme", "mengapa / kenapa"),
+            MatchPairItem("u29_s1_p2_q3_4", "虽然", "suīrán", "meskipun / walaupun")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mengapa -> wèishénme)
     Exercise(
         id = "u29_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengapa / kenapa",
-        sentenceWithBlank = "为什么 (________)",
-        targetHanzi = "为什么",
-        targetPinyin = "wèishénme",
-        correctAnswer = "weishenme",
-        keyboardKeys = listOf("w", "e", "i", "s", "h", "n", "m", "a", "o", "u", "b", "d"),
-        audioToSpeak = "为什么"
+        targetTranslation = "karena",
+        sentenceWithBlank = "因为 (________)",
+        targetHanzi = "因为",
+        targetPinyin = "yīnwèi",
+        correctAnswer = "yinwei",
+        keyboardKeys = listOf("y", "i", "n", "w", "e", "a", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "因为"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u29_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kenapa kamu tidak meminum obat?",
-        targetHanzi = "你 为什么 不 吃 药？",
-        targetPinyin = "Nǐ wèishénme bù chī yào?",
-        wordChips = listOf("你:nǐ", "为什么:wèishénme", "不:bù", "吃:chī", "药？:yào?", "饭:fàn"),
-        correctAnswer = "你,为什么,不,吃,药？",
-        illustrationRes = 0,
-        audioToSpeak = "你为什么不吃药？"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "maka / jadi",
+        sentenceWithBlank = "所以 (________)",
+        targetHanzi = "所以",
+        targetPinyin = "suǒyǐ",
+        correctAnswer = "suoyi",
+        keyboardKeys = listOf("s", "u", "o", "y", "i", "a", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "所以"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u29_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 为什么 想 学 汉语？",
-        targetPinyin = "Nǐ wèishénme xiǎng xué Hànyǔ?",
-        targetTranslation = "Mengapa kamu ingin belajar bahasa Mandarin?",
-        correctAnswer = "Nǐ wèishénme xiǎng xué Hànyǔ?\n你 为什么 想 学 汉语？",
+        targetHanzi = "因为坚持 每天练习 所以 中文 进步 很快",
+        targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
+        targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
         options = listOf(
-            "Nǐ wèishénme xiǎng xué Hànyǔ?\n你 为什么 想 学 汉语？",
-            "Nǐ zài nǎlǐ xué Hànyǔ?\n你 在 哪里 学 汉语？",
-            "Tā wèishénme xiǎng xué Hànyǔ?\n他 为什么 想 学 汉语？"
+            "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你为什么想学汉语？"
+        correctAnswer = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
+        audioToSpeak = "因为坚持每天练习所以中文进步很快。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (为什么 -> tanda tanya kenapa)
     Exercise(
         id = "u29_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "为什么",
-        targetPinyin = "wèishénme",
-        targetTranslation = "kenapa",
-        correctAnswer = "kenapa",
-        audioToSpeak = "为什么",
-        pictureOptions = listOf(
-            PictureOption("u29_s1_p2_opt7_1", "kenapa", "", R.drawable.art_log_question, true),
-            PictureOption("u29_s1_p2_opt7_2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s1_p2_opt7_3", "pertentangan", "", R.drawable.ic_log_contrast_switch, false),
-            PictureOption("u29_s1_p2_opt7_4", "bow", "", R.drawable.art_etq_bow, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "因为 明天有 会议所以 今晚 早点 休息",
+        targetPinyin = "Yīnwèi míngtiānyǒu huìyìsuǒyǐ jīnwǎn zǎodiǎn xiūxi",
+        targetTranslation = "Karena besok ada rapat, malam ini istirahat lebih awal.",
+        options = listOf(
+            "Karena besok ada rapat, malam ini istirahat lebih awal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Karena besok ada rapat, malam ini istirahat lebih awal.",
+        audioToSpeak = "因为明天有会议所以今晚早点休息。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (mengapa -> wèishénme)
     Exercise(
         id = "u29_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengapa",
-        sentenceWithBlank = "为什么 (________)",
-        targetHanzi = "为什么",
-        targetPinyin = "wèishénme",
-        correctAnswer = "weishenme",
-        keyboardKeys = listOf("w", "e", "i", "s", "h", "n", "m", "a", "o", "u", "b", "d"),
-        audioToSpeak = "为什么"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "因为坚持 每天练习 所以 中文 进步 很快",
+        targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
+        targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
+        sentenceWithBlank = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat. (arti 因为 = ________)",
+        options = listOf("karena", "maka", "mengapa", "meskipun"),
+        correctAnswer = "karena",
+        audioToSpeak = "因为坚持每天练习所以中文进步很快。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mengapa hari ini di toko tidak ada orang?)
     Exercise(
         id = "u29_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kenapa di toko tidak ada orang?",
-        targetHanzi = "商店 为什么 没有 人？",
-        targetPinyin = "Shāngdiàn wèishénme méiyǒu rén?",
-        wordChips = listOf("商店:shāngdiàn", "为什么:wèishénme", "没有:méiyǒu", "人？:rén?", "很多:hěn duō"),
-        correctAnswer = "商店,为什么,没有,人？",
-        audioToSpeak = "商店为什么没有人？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
+        targetHanzi = "因为坚持 每天练习 所以 中文 进步 很快",
+        targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
+        wordChips = listOf("因为坚持:Yīnwèijiānchí", "每天练习:měitiānliànxí", "所以:suǒyǐ", "中文:Zhōngwén", "进步:jìnbù", "很快:hěnkuài"),
+        correctAnswer = "因为坚持,每天练习,所以,中文,进步,很快",
+        illustrationRes = 0,
+        audioToSpeak = "因为坚持每天练习所以中文进步很快。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Pertanyaan Alasan)
     Exercise(
-        id = "u29_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u29_s1_p2_m10_1", "为什么", "wèishénme", "kenapa"),
-            MatchPairItem("u29_s1_p2_m10_2", "没有去", "méiyǒu qù", "tidak pergi"),
-            MatchPairItem("u29_s1_p2_m10_3", "为什么笑", "wèishénme xiào", "kenapa tertawa"),
-            MatchPairItem("u29_s1_p2_m10_4", "迟到了", "chídào le", "terlambat")
-        )
+        id = "u29_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Karena besok ada rapat, malam ini istirahat lebih awal.",
+        targetHanzi = "因为 明天有 会议所以 今晚 早点 休息",
+        targetPinyin = "Yīnwèi míngtiānyǒu huìyìsuǒyǐ jīnwǎn zǎodiǎn xiūxi",
+        wordChips = listOf("因为:Yīnwèi", "明天有:míngtiānyǒu", "会议所以:huìyìsuǒyǐ", "今晚:jīnwǎn", "早点:zǎodiǎn", "休息:xiūxi"),
+        correctAnswer = "因为,明天有,会议所以,今晚,早点,休息",
+        audioToSpeak = "因为明天有会议所以今晚早点休息。"
     )
 )

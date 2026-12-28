@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 249 - Stage 6: Mengancingkan, Memutar & Menuntun
+ * Kosakata: 扣 (kòu), 扭 (niǔ), 牵 (qiān)
+ */
+
+val bab249Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u249_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扣",
+        targetPinyin = "kòu",
+        targetTranslation = "mengancingkan / memotong",
+        correctAnswer = "mengancingkan / memotong",
+        audioToSpeak = "扣",
+        pictureOptions = listOf(
+                        PictureOption("u249_s6_p1_p1_1", "mengancingkan / memotong", "", R.drawable.art_two_friends, true),
+            PictureOption("u249_s6_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u249_s6_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扭",
+        targetPinyin = "niǔ",
+        targetTranslation = "memutar / terkilir",
+        correctAnswer = "memutar / terkilir",
+        audioToSpeak = "扭",
+        pictureOptions = listOf(
+                        PictureOption("u249_s6_p1_p2_1", "memutar / terkilir", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u249_s6_p1_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u249_s6_p1_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u249_s6_p1_q3_1", "扣", "kòu", "mengancingkan / memotong"),
+            MatchPairItem("u249_s6_p1_q3_2", "扭", "niǔ", "memutar / terkilir"),
+            MatchPairItem("u249_s6_p1_q3_3", "外交", "wàijiāo", "diplomasi"),
+            MatchPairItem("u249_s6_p1_q3_4", "海内外", "hǎinèiwài", "dalam dan luar negeri")
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengancingkan / memotong",
+        sentenceWithBlank = "扣 (________)",
+        targetHanzi = "扣",
+        targetPinyin = "kòu",
+        correctAnswer = "kou",
+        keyboardKeys = listOf("k", "o", "u", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "扣"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memutar / terkilir",
+        sentenceWithBlank = "扭 (________)",
+        targetHanzi = "扭",
+        targetPinyin = "niǔ",
+        correctAnswer = "niu",
+        keyboardKeys = listOf("n", "i", "u", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "扭"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外面 起风 了快 把 外套 扣子 扣 好",
+        targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        options = listOf(
+            "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        audioToSpeak = "外面起风了快把外套扣子扣好。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "打球 时 不小心 把 脚踝 扭 伤 了",
+        targetPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
+        targetTranslation = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+        options = listOf(
+            "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+        audioToSpeak = "打球时不小心把脚踝扭伤了。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "外面 起风 了快 把 外套 扣子 扣 好",
+        targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        sentenceWithBlank = "Di luar berangin, cepat kancingkan jaketmu dengan baik. (arti 扣 = ________)",
+        options = listOf("mengancingkan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        correctAnswer = "mengancingkan",
+        audioToSpeak = "外面起风了快把外套扣子扣好。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        targetHanzi = "外面 起风 了快 把 外套 扣子 扣 好",
+        targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        wordChips = listOf("外面:Wàimiàn", "起风:qǐfēng", "了快:lekuài", "把:bǎ", "外套:wàitào", "扣子:kòuzi", "扣:kòu", "好:hǎo"),
+        correctAnswer = "外面,起风,了快,把,外套,扣子,扣,好",
+        illustrationRes = 0,
+        audioToSpeak = "外面起风了快把外套扣子扣好。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+        targetHanzi = "打球 时 不小心 把 脚踝 扭 伤 了",
+        targetPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
+        wordChips = listOf("打球:Dǎqiú", "时:shí", "不小心:bùxiǎoxīn", "把:bǎ", "脚踝:jiǎohuái", "扭:niǔ", "伤:shāng", "了:le"),
+        correctAnswer = "打球,时,不小心,把,脚踝,扭,伤,了",
+        audioToSpeak = "打球时不小心把脚踝扭伤了。"
+    )
+)
+
+val bab249Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u249_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扭",
+        targetPinyin = "niǔ",
+        targetTranslation = "memutar / terkilir",
+        correctAnswer = "memutar / terkilir",
+        audioToSpeak = "扭",
+        pictureOptions = listOf(
+                        PictureOption("u249_s6_p2_p1_1", "memutar / terkilir", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u249_s6_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u249_s6_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牵",
+        targetPinyin = "qiān",
+        targetTranslation = "menggandeng / menuntun",
+        correctAnswer = "menggandeng / menuntun",
+        audioToSpeak = "牵",
+        pictureOptions = listOf(
+                        PictureOption("u249_s6_p2_p2_1", "menggandeng / menuntun", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u249_s6_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u249_s6_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u249_s6_p2_q3_1", "扭", "niǔ", "memutar / terkilir"),
+            MatchPairItem("u249_s6_p2_q3_2", "牵", "qiān", "menggandeng / menuntun"),
+            MatchPairItem("u249_s6_p2_q3_3", "外交", "wàijiāo", "diplomasi"),
+            MatchPairItem("u249_s6_p2_q3_4", "海内外", "hǎinèiwài", "dalam dan luar negeri")
+        )
+    ),
+    Exercise(
+        id = "u249_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memutar / terkilir",
+        sentenceWithBlank = "扭 (________)",
+        targetHanzi = "扭",
+        targetPinyin = "niǔ",
+        correctAnswer = "niu",
+        keyboardKeys = listOf("n", "i", "u", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "扭"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggandeng / menuntun",
+        sentenceWithBlank = "牵 (________)",
+        targetHanzi = "牵",
+        targetPinyin = "qiān",
+        correctAnswer = "qian",
+        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "牵"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈 牵 着 孩子 的 小手 过 马路",
+        targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
+        targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
+        options = listOf(
+            "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
+        audioToSpeak = "妈妈牵着孩子的小手过马路。"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 轻轻 扭 开 瓶盖 别 用力 过猛",
+        targetPinyin = "Qǐng qīngqīng niǔ kāi pínggài bié yònglì guòměng",
+        targetTranslation = "Tolong putar buka tutup botol pelan-pelan, jangan terlalu keras.",
+        options = listOf(
+            "Tolong putar buka tutup botol pelan-pelan, jangan terlalu keras.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong putar buka tutup botol pelan-pelan, jangan terlalu keras.",
+        audioToSpeak = "请轻轻扭开瓶盖别用力过猛。"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妈妈 牵 着 孩子 的 小手 过 马路",
+        targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
+        targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
+        sentenceWithBlank = "Ibu menggandeng tangan kecil anaknya menyeberang jalan. (arti 扭 = ________)",
+        options = listOf("memutar", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        correctAnswer = "memutar",
+        audioToSpeak = "妈妈牵着孩子的小手过马路。"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
+        targetHanzi = "妈妈 牵 着 孩子 的 小手 过 马路",
+        targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
+        wordChips = listOf("妈妈:Māma", "牵:qiān", "着:zhe", "孩子:háizi", "的:de", "小手:xiǎoshǒu", "过:guò", "马路:mǎlù"),
+        correctAnswer = "妈妈,牵,着,孩子,的,小手,过,马路",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈牵着孩子的小手过马路。"
+    ),
+    Exercise(
+        id = "u249_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong putar buka tutup botol pelan-pelan, jangan terlalu keras.",
+        targetHanzi = "请 轻轻 扭 开 瓶盖 别 用力 过猛",
+        targetPinyin = "Qǐng qīngqīng niǔ kāi pínggài bié yònglì guòměng",
+        wordChips = listOf("请:Qǐng", "轻轻:qīngqīng", "扭:niǔ", "开:kāi", "瓶盖:pínggài", "别:bié", "用力:yònglì", "过猛:guòměng"),
+        correctAnswer = "请,轻轻,扭,开,瓶盖,别,用力,过猛",
+        audioToSpeak = "请轻轻扭开瓶盖别用力过猛。"
+    )
+)

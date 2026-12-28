@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 267 - Stage 7: Membongkar & Mengalihkan Hak
+ * Kosakata: 拆除 (chāichú), 转让 (zhuǎnràng)
+ */
+
+val bab267Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u267_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拆除",
+        targetPinyin = "chāichú",
+        targetTranslation = "membongkar",
+        correctAnswer = "membongkar",
+        audioToSpeak = "拆除",
+        pictureOptions = listOf(
+                        PictureOption("u267_s7_p1_p1_1", "membongkar", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s7_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u267_s7_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "转让",
+        targetPinyin = "zhuǎnràng",
+        targetTranslation = "mengalihkan / oper kontrak",
+        correctAnswer = "mengalihkan / oper kontrak",
+        audioToSpeak = "转让",
+        pictureOptions = listOf(
+                        PictureOption("u267_s7_p1_p2_1", "mengalihkan / oper kontrak", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u267_s7_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u267_s7_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s7_p1_q3_1", "拆除", "chāichú", "membongkar"),
+            MatchPairItem("u267_s7_p1_q3_2", "转让", "zhuǎnràng", "mengalihkan / oper kontrak"),
+            MatchPairItem("u267_s7_p1_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s7_p1_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membongkar",
+        sentenceWithBlank = "拆除 (________)",
+        targetHanzi = "拆除",
+        targetPinyin = "chāichú",
+        correctAnswer = "chaichu",
+        keyboardKeys = listOf("c", "h", "a", "i", "u", "e", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "拆除"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengalihkan / oper kontrak",
+        sentenceWithBlank = "转让 (________)",
+        targetHanzi = "转让",
+        targetPinyin = "zhuǎnràng",
+        correctAnswer = "zhuanrang",
+        keyboardKeys = listOf("z", "h", "u", "a", "n", "r", "g", "e", "i", "o", "b", "d"),
+        audioToSpeak = "转让"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "那座 破旧的 老仓库 上个月 已经 拆除 了",
+        targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        options = listOf(
+            "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 因为 搬去 外地 打算 转让 这家 咖啡馆",
+        targetPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
+        targetTranslation = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+        options = listOf(
+            "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+        audioToSpeak = "他因为搬去外地打算转让这家咖啡馆。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "那座 破旧的 老仓库 上个月 已经 拆除 了",
+        targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        sentenceWithBlank = "Gudang tua yang rusak itu bulan lalu sudah dibongkar. (arti 拆除 = ________)",
+        options = listOf("membongkar", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "membongkar",
+        audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        targetHanzi = "那座 破旧的 老仓库 上个月 已经 拆除 了",
+        targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        wordChips = listOf("那座:Nàzuò", "破旧的:pòjiùde", "老仓库:lǎocāngkù", "上个月:shànggèyuè", "已经:yǐjīng", "拆除:chāichú", "了:le"),
+        correctAnswer = "那座,破旧的,老仓库,上个月,已经,拆除,了",
+        illustrationRes = 0,
+        audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+        targetHanzi = "他 因为 搬去 外地 打算 转让 这家 咖啡馆",
+        targetPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
+        wordChips = listOf("他:Tā", "因为:yīnwèi", "搬去:bānqù", "外地:wàidì", "打算:dǎsuàn", "转让:zhuǎnràng", "这家:zhèjiā", "咖啡馆:kāfēiguǎn"),
+        correctAnswer = "他,因为,搬去,外地,打算,转让,这家,咖啡馆",
+        audioToSpeak = "他因为搬去外地打算转让这家咖啡馆。"
+    )
+)
+
+val bab267Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u267_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拆除",
+        targetPinyin = "chāichú",
+        targetTranslation = "membongkar",
+        correctAnswer = "membongkar",
+        audioToSpeak = "拆除",
+        pictureOptions = listOf(
+                        PictureOption("u267_s7_p2_p1_1", "membongkar", "", R.drawable.art_two_friends, true),
+            PictureOption("u267_s7_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u267_s7_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "转让",
+        targetPinyin = "zhuǎnràng",
+        targetTranslation = "mengalihkan / oper kontrak",
+        correctAnswer = "mengalihkan / oper kontrak",
+        audioToSpeak = "转让",
+        pictureOptions = listOf(
+                        PictureOption("u267_s7_p2_p2_1", "mengalihkan / oper kontrak", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u267_s7_p2_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u267_s7_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s7_p2_q3_1", "拆除", "chāichú", "membongkar"),
+            MatchPairItem("u267_s7_p2_q3_2", "转让", "zhuǎnràng", "mengalihkan / oper kontrak"),
+            MatchPairItem("u267_s7_p2_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s7_p2_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membongkar",
+        sentenceWithBlank = "拆除 (________)",
+        targetHanzi = "拆除",
+        targetPinyin = "chāichú",
+        correctAnswer = "chaichu",
+        keyboardKeys = listOf("c", "h", "a", "i", "u", "e", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "拆除"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengalihkan / oper kontrak",
+        sentenceWithBlank = "转让 (________)",
+        targetHanzi = "转让",
+        targetPinyin = "zhuǎnràng",
+        correctAnswer = "zhuanrang",
+        keyboardKeys = listOf("z", "h", "u", "a", "n", "r", "g", "e", "i", "o", "b", "d"),
+        audioToSpeak = "转让"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我有 两张 音乐会 门票 临时 去不了 想 转让",
+        targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
+        targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
+        options = listOf(
+            "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
+        audioToSpeak = "我有两张音乐会门票临时去不了想转让。"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "拆除外墙 脚手架 后 新 大楼 显得 格外 气派",
+        targetPinyin = "Chāichúwàiqiáng jiǎoshǒujià hòu xīn dàlóu xiǎnde géwài qìpài",
+        targetTranslation = "Setelah perancah dinding luar dibongkar, gedung baru tampak megah.",
+        options = listOf(
+            "Setelah perancah dinding luar dibongkar, gedung baru tampak megah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah perancah dinding luar dibongkar, gedung baru tampak megah.",
+        audioToSpeak = "拆除外墙脚手架后新大楼显得格外气派。"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我有 两张 音乐会 门票 临时 去不了 想 转让",
+        targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
+        targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
+        sentenceWithBlank = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper. (arti 拆除 = ________)",
+        options = listOf("membongkar", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "membongkar",
+        audioToSpeak = "我有两张音乐会门票临时去不了想转让。"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
+        targetHanzi = "我有 两张 音乐会 门票 临时 去不了 想 转让",
+        targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
+        wordChips = listOf("我有:Wǒyǒu", "两张:liǎngzhāng", "音乐会:yīnyuèhuì", "门票:ménpiào", "临时:línshí", "去不了:qùbùliǎo", "想:xiǎng", "转让:zhuǎnràng"),
+        correctAnswer = "我有,两张,音乐会,门票,临时,去不了,想,转让",
+        illustrationRes = 0,
+        audioToSpeak = "我有两张音乐会门票临时去不了想转让。"
+    ),
+    Exercise(
+        id = "u267_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah perancah dinding luar dibongkar, gedung baru tampak megah.",
+        targetHanzi = "拆除外墙 脚手架 后 新 大楼 显得 格外 气派",
+        targetPinyin = "Chāichúwàiqiáng jiǎoshǒujià hòu xīn dàlóu xiǎnde géwài qìpài",
+        wordChips = listOf("拆除外墙:Chāichúwàiqiáng", "脚手架:jiǎoshǒujià", "后:hòu", "新:xīn", "大楼:dàlóu", "显得:xiǎnde", "格外:géwài", "气派:qìpài"),
+        correctAnswer = "拆除外墙,脚手架,后,新,大楼,显得,格外,气派",
+        audioToSpeak = "拆除外墙脚手架后新大楼显得格外气派。"
+    )
+)

@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 47 - Stage 4: Menggemari, Mengobrol & Ngobrol Santai
+ * Kosakata: 喜爱 (xǐài), 聊 (liáo), 聊天儿 (liáotiānr)
+ */
 
 val bab47Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (名人 -> tokoh terkenal)
     Exercise(
         id = "u47_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "名人",
-        targetPinyin = "míngrén",
-        targetTranslation = "tokoh terkenal",
-        correctAnswer = "tokoh terkenal",
-        audioToSpeak = "名人",
+        targetHanzi = "喜爱",
+        targetPinyin = "xǐài",
+        targetTranslation = "menggemari",
+        correctAnswer = "menggemari",
+        audioToSpeak = "喜爱",
         pictureOptions = listOf(
-            PictureOption("u47_s4_p1_opt1", "tokoh terkenal", "", R.drawable.art_person_guru, true),
-            PictureOption("u47_s4_p1_opt2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u47_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u47_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u47_s4_p1_p1_1", "menggemari", "", R.drawable.art_rel_couple, true),
+            PictureOption("u47_s4_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u47_s4_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Jam ke-3 pagi ini adalah seni musik.)
     Exercise(
         id = "u47_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Jam ke-3 pagi hari adalah pelajaran seni musik.",
-        targetHanzi = "上午 第三 节 是 音乐 艺术 课 。",
-        targetPinyin = "Shàngwǔ dìsān jié shì yīnyuè yìshù kè .",
-        wordChips = listOf("上午:Shàngwǔ", "第三:dìsān", "节:jié", "是:shì", "音乐:yīnyuè", "艺术:yìshù", "课:kè", "。:."),
-        correctAnswer = "上午,第三,节,是,音乐,艺术,课,。",
-        audioToSpeak = "上午第三节是大家最喜爱的中国传统历史文化课。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聊",
+        targetPinyin = "liáo",
+        targetTranslation = "mengobrol / berbincang",
+        correctAnswer = "mengobrol / berbincang",
+        audioToSpeak = "聊",
+        pictureOptions = listOf(
+                        PictureOption("u47_s4_p1_p2_1", "mengobrol / berbincang", "", R.drawable.art_body_mouth, true),
+            PictureOption("u47_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u47_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sesi Jam & Tokoh Masyhur)
     Exercise(
         id = "u47_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u47_s4_p1_m1", "节", "jié", "sesi / jam pelajaran"),
-            MatchPairItem("u47_s4_p1_m2", "名人", "míngrén", "tokoh masyhur"),
-            MatchPairItem("u47_s4_p1_m3", "艺术", "yìshù", "seni estetika"),
-            MatchPairItem("u47_s4_p1_m4", "事迹", "shìjì", "kisah teladan")
+            MatchPairItem("u47_s4_p1_q3_1", "喜爱", "xǐài", "menggemari"),
+            MatchPairItem("u47_s4_p1_q3_2", "聊", "liáo", "mengobrol / berbincang"),
+            MatchPairItem("u47_s4_p1_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s4_p1_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jam pelajaran -> jié)
     Exercise(
         id = "u47_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jam pelajaran",
-        sentenceWithBlank = "节 (________)",
-        targetHanzi = "节",
-        targetPinyin = "jié",
-        correctAnswer = "jie",
-        keyboardKeys = listOf("j", "i", "e", "a", "o", "u", "b", "d", "g", "h", "l", "m"),
-        audioToSpeak = "节"
+        targetTranslation = "menggemari",
+        sentenceWithBlank = "喜爱 (________)",
+        targetHanzi = "喜爱",
+        targetPinyin = "xǐài",
+        correctAnswer = "xiai",
+        keyboardKeys = listOf("x", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "喜爱"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u47_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Museum memamerkan banyak kisah teladan tokoh sejarah.",
-        targetHanzi = "博物馆 展出 许多 历史 名人 事迹 。",
-        targetPinyin = "Bówùguǎn zhǎnchū xǔduō lìshǐ míngrén shìjì .",
-        wordChips = listOf("博物馆:Bówùguǎn", "展出:zhǎnchū", "许多:xǔduō", "历史:lìshǐ", "名人:míngrén", "事迹:shìjì", "。:."),
-        correctAnswer = "博物馆,展出,许多,历史,名人,事迹,。",
-        illustrationRes = 0,
-        audioToSpeak = "展览馆展示了数十位对世界科学做出巨大贡献的历史名人。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengobrol / berbincang",
+        sentenceWithBlank = "聊 (________)",
+        targetHanzi = "聊",
+        targetPinyin = "liáo",
+        correctAnswer = "liao",
+        keyboardKeys = listOf("l", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "聊"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u47_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "今天 我们 上 了 四 节 课 。",
-        targetPinyin = "Jīntiān wǒmen shàng le sì jié kè .",
-        targetTranslation = "Hari ini kami ada empat jam pelajaran.",
-        correctAnswer = "Jīntiān wǒmen shàng le sì jié kè .\n今天 我们 上 了 四 节 课 。",
+        targetHanzi = "这 首歌 深受 年轻人 喜爱",
+        targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        targetTranslation = "Lagu ini sangat digemari anak muda.",
         options = listOf(
-            "Jīntiān wǒmen shàng le sì jié kè .\n今天 我们 上 了 四 节 课 。",
-            "Zuótiān lǎoshī jiǎng le liǎng mén kè .\n昨天 老师 讲 了 两 门 课 。",
-            "Míngtiān dàjiā tīng le sān táng kè .\n明天 大家 听 了 三 堂 课 。"
+            "Lagu ini sangat digemari anak muda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "今天我们上了四节课。"
+        correctAnswer = "Lagu ini sangat digemari anak muda.",
+        audioToSpeak = "这首歌深受年轻人喜爱。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (节 -> sesi jam pelajaran)
     Exercise(
         id = "u47_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "节",
-        targetPinyin = "jié",
-        targetTranslation = "jam pelajaran",
-        correctAnswer = "jam pelajaran",
-        audioToSpeak = "节",
-        pictureOptions = listOf(
-            PictureOption("u47_s4_p1_opt7_1", "jam pelajaran", "", R.drawable.art_edu_study, true),
-            PictureOption("u47_s4_p1_opt7_2", "lukisan", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u47_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u47_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老朋友 见面 一起 喝茶 聊天儿",
+        targetPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
+        targetTranslation = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+        options = listOf(
+            "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+        audioToSpeak = "老朋友见面一起喝茶聊天儿。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tokoh ternama -> míngrén)
     Exercise(
         id = "u47_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "figur ternama / tokoh",
-        sentenceWithBlank = "名人 (________)",
-        targetHanzi = "名人",
-        targetPinyin = "míngrén",
-        correctAnswer = "mingren",
-        keyboardKeys = listOf("m", "i", "n", "g", "r", "e", "a", "o", "u", "b", "d", "h"),
-        audioToSpeak = "名人"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 首歌 深受 年轻人 喜爱",
+        targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        targetTranslation = "Lagu ini sangat digemari anak muda.",
+        sentenceWithBlank = "Lagu ini sangat digemari anak muda. (arti 喜爱 = ________)",
+        options = listOf("menggemari", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "menggemari",
+        audioToSpeak = "这首歌深受年轻人喜爱。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Biografi ini mencatat kisah tokoh dunia.)
     Exercise(
         id = "u47_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku biografi ini mencatat kisah tokoh dunia.",
-        targetHanzi = "这 本 传记 记录 世界 名人 故事 。",
-        targetPinyin = "Zhè běn zhuànjì jìlù shìjiè míngrén gùshi .",
-        wordChips = listOf("这:Zhè", "本:běn", "传记:zhuànjì", "记录:jìlù", "世界:shìjiè", "名人:míngrén", "故事:gùshi", "。:."),
-        correctAnswer = "这,本,传记,记录,世界,名人,故事,。",
-        audioToSpeak = "这本传记记录世界名人故事。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Lagu ini sangat digemari anak muda.",
+        targetHanzi = "这 首歌 深受 年轻人 喜爱",
+        targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        wordChips = listOf("这:Zhè", "首歌:shǒugē", "深受:shēnshòu", "年轻人:niánqīngrén", "喜爱:xǐài"),
+        correctAnswer = "这,首歌,深受,年轻人,喜爱",
+        illustrationRes = 0,
+        audioToSpeak = "这首歌深受年轻人喜爱。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Sesi & Tokoh)
     Exercise(
-        id = "u47_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u47_s4_p1_m10_1", "节", "jié", "jam pelajaran"),
-            MatchPairItem("u47_s4_p1_m10_2", "名人", "míngrén", "tokoh ternama"),
-            MatchPairItem("u47_s4_p1_m3", "传记", "zhuànjì", "biografi buku"),
-            MatchPairItem("u47_s4_p1_m4", "记录", "jìlù", "mencatat")
-        )
+        id = "u47_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+        targetHanzi = "老朋友 见面 一起 喝茶 聊天儿",
+        targetPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
+        wordChips = listOf("老朋友:Lǎopéngyou", "见面:jiànmiàn", "一起:yìqǐ", "喝茶:hēchá", "聊天儿:liáotiānr"),
+        correctAnswer = "老朋友,见面,一起,喝茶,聊天儿",
+        audioToSpeak = "老朋友见面一起喝茶聊天儿。"
     )
 )
 
 val bab47Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (张 -> lembar keping tiket)
     Exercise(
         id = "u47_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "张",
-        targetPinyin = "zhāng",
-        targetTranslation = "selembar",
-        correctAnswer = "selembar",
-        audioToSpeak = "张",
+        targetHanzi = "聊",
+        targetPinyin = "liáo",
+        targetTranslation = "mengobrol / berbincang",
+        correctAnswer = "mengobrol / berbincang",
+        audioToSpeak = "聊",
         pictureOptions = listOf(
-            PictureOption("u47_s4_p2_opt1", "selembar", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u47_s4_p2_opt2", "buku", "", R.drawable.ic_story_book_open, false),
-            PictureOption("u47_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u47_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u47_s4_p2_p1_1", "mengobrol / berbincang", "", R.drawable.art_body_mouth, true),
+            PictureOption("u47_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u47_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Simpan baik-baik tiket konser musik ini.)
     Exercise(
         id = "u47_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong simpan baik-baik selembar tiket konser ini.",
-        targetHanzi = "请 收好 这 一 张 音乐会 门票 。",
-        targetPinyin = "Qǐng shōuhǎo zhè yì zhāng yīnyuèhuì ménpiào .",
-        wordChips = listOf("请:Qǐng", "收好:shōuhǎo", "这:zhè", "一:yì", "张:zhāng", "音乐会:yīnyuèhuì", "门票:ménpiào", "。:."),
-        correctAnswer = "请,收好,这,一,张,音乐会,门票,。",
-        audioToSpeak = "请把这一张珍贵的新年音乐会入场券妥善收好。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聊天儿",
+        targetPinyin = "liáotiānr",
+        targetTranslation = "ngobrol santai",
+        correctAnswer = "ngobrol santai",
+        audioToSpeak = "聊天儿",
+        pictureOptions = listOf(
+                        PictureOption("u47_s4_p2_p2_1", "ngobrol santai", "", R.drawable.art_body_mouth, true),
+            PictureOption("u47_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u47_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Lembar & Pintar)
     Exercise(
         id = "u47_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u47_s4_p2_m1", "张", "zhāng", "lembar / keping"),
-            MatchPairItem("u47_s4_p2_m2", "聪明", "cōngmíng", "cerdas / pintar"),
-            MatchPairItem("u47_s4_p2_m3", "门票", "ménpiào", "tiket masuk"),
-            MatchPairItem("u47_s4_p2_m4", "迅速", "xùnsù", "sangat cepat")
+            MatchPairItem("u47_s4_p2_q3_1", "聊", "liáo", "mengobrol / berbincang"),
+            MatchPairItem("u47_s4_p2_q3_2", "聊天儿", "liáotiānr", "ngobrol santai"),
+            MatchPairItem("u47_s4_p2_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s4_p2_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (selembar -> zhāng)
     Exercise(
         id = "u47_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "selembar",
-        sentenceWithBlank = "张 (________)",
-        targetHanzi = "张",
-        targetPinyin = "zhāng",
-        correctAnswer = "zhang",
-        keyboardKeys = listOf("z", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "j"),
-        audioToSpeak = "张"
+        targetTranslation = "mengobrol / berbincang",
+        sentenceWithBlank = "聊 (________)",
+        targetHanzi = "聊",
+        targetPinyin = "liáo",
+        correctAnswer = "liao",
+        keyboardKeys = listOf("l", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "聊"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u47_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Anak yang cerdas belajar alat musik dengan amat cepat.",
-        targetHanzi = "聪明 的 孩子 学 琴 非常 迅速 。",
-        targetPinyin = "Cōngmíng de háizi xué qín fēicháng xùnsù .",
-        wordChips = listOf("聪明:Cōngmíng", "的:de", "孩子:háizi", "学:xué", "琴:qín", "非常:fēicháng", "迅速:xùnsù", "。:."),
-        correctAnswer = "聪明,的,孩子,学,琴,非常,迅速,。",
-        illustrationRes = 0,
-        audioToSpeak = "这个聪明伶俐的小男孩只听了一遍就能弹出完整旋律。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ngobrol santai",
+        sentenceWithBlank = "聊天儿 (________)",
+        targetHanzi = "聊天儿",
+        targetPinyin = "liáotiānr",
+        correctAnswer = "liaotianr",
+        keyboardKeys = listOf("l", "i", "a", "o", "t", "n", "r", "e", "u", "b", "d", "g"),
+        audioToSpeak = "聊天儿"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u47_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "桌上 放 着 一 张 白色 画纸 。",
-        targetPinyin = "Zhuōshang fàng zhe yì zhāng báisè huàzhǐ .",
-        targetTranslation = "Di atas meja ada selembar kertas gambar putih.",
-        correctAnswer = "Zhuōshang fàng zhe yì zhāng báisè huàzhǐ .\n桌上 放 着 一 张 白色 画纸 。",
+        targetHanzi = "晚饭后全家 人坐在 客厅里聊 聊天儿分享 一天的 见闻",
+        targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
+        targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
         options = listOf(
-            "Zhuōshang fàng zhe yì zhāng báisè huàzhǐ .\n桌上 放 着 一 张 白色 画纸 。",
-            "Qiángshang guà zhe liǎng fú cǎisè yóuhuà .\n墙上 挂 着 两 幅 彩色 油画 。",
-            "Jiàshang bǎi zhe sān kuài tuǒyuán tiáosè .\n架上 摆 着 三 块 椭圆 调色 。"
+            "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "桌上放着一张白色画纸。"
+        correctAnswer = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
+        audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (聪明 -> cerdas / pandai)
     Exercise(
         id = "u47_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "聪明",
-        targetPinyin = "cōngmíng",
-        targetTranslation = "cerdas",
-        correctAnswer = "cerdas",
-        audioToSpeak = "聪明",
-        pictureOptions = listOf(
-            PictureOption("u47_s4_p2_opt7_1", "cerdas", "", R.drawable.art_person_murid, true),
-            PictureOption("u47_s4_p2_opt7_2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u47_s4_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u47_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们聊起 大学时代 一起参加 社团演出的 往事笑得很 开心",
+        targetPinyin = "Wǒmenliáoqǐ dàxuéshídài yìqǐcānjiā shètuányǎnchūde wǎngshìxiàodehěn kāixīn",
+        targetTranslation = "Kami mengobrol tentang kenangan pentas klub saat kuliah dan tertawa gembira.",
+        options = listOf(
+            "Kami mengobrol tentang kenangan pentas klub saat kuliah dan tertawa gembira.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kami mengobrol tentang kenangan pentas klub saat kuliah dan tertawa gembira.",
+        audioToSpeak = "我们聊起大学时代一起参加社团演出的往事笑得很开心。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (cerdas -> cōngmíng)
     Exercise(
         id = "u47_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "cerdas / pintar",
-        sentenceWithBlank = "聪明 (________)",
-        targetHanzi = "聪明",
-        targetPinyin = "cōngmíng",
-        correctAnswer = "congming",
-        keyboardKeys = listOf("c", "o", "n", "g", "m", "i", "a", "e", "u", "b", "d", "h"),
-        audioToSpeak = "聪明"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "晚饭后全家 人坐在 客厅里聊 聊天儿分享 一天的 见闻",
+        targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
+        targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
+        sentenceWithBlank = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian. (arti 聊 = ________)",
+        options = listOf("mengobrol", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "mengobrol",
+        audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Murid yang cerdas tekun menjawab guru.)
     Exercise(
         id = "u47_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Siswa yang cerdas tekun menjawab pertanyaan guru.",
-        targetHanzi = "聪明 的 学生 认真 回答 老师 问题 。",
-        targetPinyin = "Cōngmíng de xuésheng rènzhēn huídá lǎoshī wèntí .",
-        wordChips = listOf("聪明:Cōngmíng", "的:de", "学生:xuésheng", "认真:rènzhēn", "回答:huídá", "老师:lǎoshī", "问题:wèntí", "。:."),
-        correctAnswer = "聪明,的,学生,认真,回答,老师,问题,。",
-        audioToSpeak = "聪明的学生认真回答老师问题。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
+        targetHanzi = "晚饭后全家 人坐在 客厅里聊 聊天儿分享 一天的 见闻",
+        targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
+        wordChips = listOf("晚饭后全家:Wǎnfànhòuquánjiā", "人坐在:rénzuòzài", "客厅里聊:kètīnglǐliáo", "聊天儿分享:liáotiānrfēnxiǎng", "一天的:yìtiānde", "见闻:jiànwén"),
+        correctAnswer = "晚饭后全家,人坐在,客厅里聊,聊天儿分享,一天的,见闻",
+        illustrationRes = 0,
+        audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Lembar & Cerdas)
     Exercise(
-        id = "u47_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u47_s4_p2_m10_1", "张", "zhāng", "selembar"),
-            MatchPairItem("u47_s4_p2_m10_2", "聪明", "cōngmíng", "cerdas pandai"),
-            MatchPairItem("u47_s4_p2_m3", "画纸", "huàzhǐ", "kertas gambar"),
-            MatchPairItem("u47_s4_p2_m4", "回答", "huídá", "menjawab")
-        )
+        id = "u47_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kami mengobrol tentang kenangan pentas klub saat kuliah dan tertawa gembira.",
+        targetHanzi = "我们聊起 大学时代 一起参加 社团演出的 往事笑得很 开心",
+        targetPinyin = "Wǒmenliáoqǐ dàxuéshídài yìqǐcānjiā shètuányǎnchūde wǎngshìxiàodehěn kāixīn",
+        wordChips = listOf("我们聊起:Wǒmenliáoqǐ", "大学时代:dàxuéshídài", "一起参加:yìqǐcānjiā", "社团演出的:shètuányǎnchūde", "往事笑得很:wǎngshìxiàodehěn", "开心:kāixīn"),
+        correctAnswer = "我们聊起,大学时代,一起参加,社团演出的,往事笑得很,开心",
+        audioToSpeak = "我们聊起大学时代一起参加社团演出的往事笑得很开心。"
     )
 )

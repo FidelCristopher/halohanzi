@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 236 - Stage 1: Sesi, Adegan & Mengagumi
+ * Kosakata: 场次 (chǎngcì), 场面 (chǎngmiàn), 观赏 (guānshǎng)
+ */
+
+val bab236Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u236_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "场次",
+        targetPinyin = "chǎngcì",
+        targetTranslation = "jumlah sesi / jadwal",
+        correctAnswer = "jumlah sesi / jadwal",
+        audioToSpeak = "场次",
+        pictureOptions = listOf(
+                        PictureOption("u236_s1_p1_p1_1", "jumlah sesi / jadwal", "", R.drawable.art_cal_today, true),
+            PictureOption("u236_s1_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u236_s1_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "场面",
+        targetPinyin = "chǎngmiàn",
+        targetTranslation = "suasana / adegan",
+        correctAnswer = "suasana / adegan",
+        audioToSpeak = "场面",
+        pictureOptions = listOf(
+                        PictureOption("u236_s1_p1_p2_1", "suasana / adegan", "", R.drawable.art_two_friends, true),
+            PictureOption("u236_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u236_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u236_s1_p1_q3_1", "场次", "chǎngcì", "jumlah sesi / jadwal"),
+            MatchPairItem("u236_s1_p1_q3_2", "场面", "chǎngmiàn", "suasana / adegan"),
+            MatchPairItem("u236_s1_p1_q3_3", "观赏", "guānshǎng", "menikmati pemandangan"),
+            MatchPairItem("u236_s1_p1_q3_4", "宏大", "hóngdà", "megah / berskala besar")
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jumlah sesi / jadwal",
+        sentenceWithBlank = "场次 (________)",
+        targetHanzi = "场次",
+        targetPinyin = "chǎngcì",
+        correctAnswer = "changci",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "i", "e", "o", "u", "b", "d", "j"),
+        audioToSpeak = "场次"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "suasana / adegan",
+        sentenceWithBlank = "场面 (________)",
+        targetHanzi = "场面",
+        targetPinyin = "chǎngmiàn",
+        correctAnswer = "changmian",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "m", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "场面"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 电影院 增加了 不少 热门 场次",
+        targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        options = listOf(
+            "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        audioToSpeak = "周末电影院增加了不少热门场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "音乐会 结束 时 现场 场面 非常 热烈",
+        targetPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
+        targetTranslation = "Saat konser berakhir, suasana di lokasi sangat meriah.",
+        options = listOf(
+            "Saat konser berakhir, suasana di lokasi sangat meriah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat konser berakhir, suasana di lokasi sangat meriah.",
+        audioToSpeak = "音乐会结束时现场场面非常热烈。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "周末 电影院 增加了 不少 热门 场次",
+        targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        sentenceWithBlank = "Akhir pekan bioskop menambah banyak jadwal tayang populer. (arti 场次 = ________)",
+        options = listOf("jumlah sesi", "suasana", "menikmati pemandangan", "megah"),
+        correctAnswer = "jumlah sesi",
+        audioToSpeak = "周末电影院增加了不少热门场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        targetHanzi = "周末 电影院 增加了 不少 热门 场次",
+        targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        wordChips = listOf("周末:Zhōumò", "电影院:diànyǐngyuàn", "增加了:zēngjiāle", "不少:bùshǎo", "热门:rèmén", "场次:chǎngcì"),
+        correctAnswer = "周末,电影院,增加了,不少,热门,场次",
+        illustrationRes = 0,
+        audioToSpeak = "周末电影院增加了不少热门场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat konser berakhir, suasana di lokasi sangat meriah.",
+        targetHanzi = "音乐会 结束 时 现场 场面 非常 热烈",
+        targetPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
+        wordChips = listOf("音乐会:Yīnyuèhuì", "结束:jiéshù", "时:shí", "现场:xiànchǎng", "场面:chǎngmiàn", "非常:fēicháng", "热烈:rèliè"),
+        correctAnswer = "音乐会,结束,时,现场,场面,非常,热烈",
+        audioToSpeak = "音乐会结束时现场场面非常热烈。"
+    )
+)
+
+val bab236Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u236_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "场面",
+        targetPinyin = "chǎngmiàn",
+        targetTranslation = "suasana / adegan",
+        correctAnswer = "suasana / adegan",
+        audioToSpeak = "场面",
+        pictureOptions = listOf(
+                        PictureOption("u236_s1_p2_p1_1", "suasana / adegan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u236_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u236_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "观赏",
+        targetPinyin = "guānshǎng",
+        targetTranslation = "menikmati pemandangan",
+        correctAnswer = "menikmati pemandangan",
+        audioToSpeak = "观赏",
+        pictureOptions = listOf(
+                        PictureOption("u236_s1_p2_p2_1", "menikmati pemandangan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u236_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u236_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u236_s1_p2_q3_1", "场面", "chǎngmiàn", "suasana / adegan"),
+            MatchPairItem("u236_s1_p2_q3_2", "观赏", "guānshǎng", "menikmati pemandangan"),
+            MatchPairItem("u236_s1_p2_q3_3", "场次", "chǎngcì", "jumlah sesi / jadwal"),
+            MatchPairItem("u236_s1_p2_q3_4", "宏大", "hóngdà", "megah / berskala besar")
+        )
+    ),
+    Exercise(
+        id = "u236_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "suasana / adegan",
+        sentenceWithBlank = "场面 (________)",
+        targetHanzi = "场面",
+        targetPinyin = "chǎngmiàn",
+        correctAnswer = "changmian",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "m", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "场面"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menikmati pemandangan",
+        sentenceWithBlank = "观赏 (________)",
+        targetHanzi = "观赏",
+        targetPinyin = "guānshǎng",
+        correctAnswer = "guanshang",
+        keyboardKeys = listOf("g", "u", "a", "n", "s", "h", "e", "i", "o", "b", "d", "j"),
+        audioToSpeak = "观赏"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春天 我们 去 公园 观赏 樱花 吧",
+        targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
+        targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
+        options = listOf(
+            "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
+        audioToSpeak = "春天我们去公园观赏樱花吧。"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 这部 电影 晚上 还有 两场 场次",
+        targetPinyin = "Jīntiān zhèbù diànyǐng wǎnshang háiyǒu liǎngchǎng chǎngcì",
+        targetTranslation = "Hari ini film ini masih ada dua jadwal tayang malam.",
+        options = listOf(
+            "Hari ini film ini masih ada dua jadwal tayang malam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari ini film ini masih ada dua jadwal tayang malam.",
+        audioToSpeak = "今天这部电影晚上还有两场场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "春天 我们 去 公园 观赏 樱花 吧",
+        targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
+        targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
+        sentenceWithBlank = "Musim semi ayo kita pergi ke taman menikmati bunga sakura. (arti 场面 = ________)",
+        options = listOf("suasana", "jumlah sesi", "menikmati pemandangan", "megah"),
+        correctAnswer = "suasana",
+        audioToSpeak = "春天我们去公园观赏樱花吧。"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
+        targetHanzi = "春天 我们 去 公园 观赏 樱花 吧",
+        targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
+        wordChips = listOf("春天:Chūntiān", "我们:wǒmen", "去:qù", "公园:gōngyuán", "观赏:guānshǎng", "樱花:yīnghuā", "吧:ba"),
+        correctAnswer = "春天,我们,去,公园,观赏,樱花,吧",
+        illustrationRes = 0,
+        audioToSpeak = "春天我们去公园观赏樱花吧。"
+    ),
+    Exercise(
+        id = "u236_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hari ini film ini masih ada dua jadwal tayang malam.",
+        targetHanzi = "今天 这部 电影 晚上 还有 两场 场次",
+        targetPinyin = "Jīntiān zhèbù diànyǐng wǎnshang háiyǒu liǎngchǎng chǎngcì",
+        wordChips = listOf("今天:Jīntiān", "这部:zhèbù", "电影:diànyǐng", "晚上:wǎnshang", "还有:háiyǒu", "两场:liǎngchǎng", "场次:chǎngcì"),
+        correctAnswer = "今天,这部,电影,晚上,还有,两场,场次",
+        audioToSpeak = "今天这部电影晚上还有两场场次。"
+    )
+)

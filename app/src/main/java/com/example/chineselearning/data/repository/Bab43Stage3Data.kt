@@ -1,63 +1,209 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 43 - Stage 3: Pucuk Surat, Email & Kotak Masuk
+ * Kosakata: 封 (fēng), 邮件 (yóujiàn), 邮箱 (yóuxiāng)
+ */
 
 val bab43Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (邮箱 -> surel inbox)
     Exercise(
         id = "u43_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "邮箱",
-        targetPinyin = "yóuxiāng",
-        targetTranslation = "inbox surel",
-        correctAnswer = "inbox surel",
-        audioToSpeak = "邮箱",
+        targetHanzi = "封",
+        targetPinyin = "fēng",
+        targetTranslation = "pucuk (surat/email)",
+        correctAnswer = "pucuk (surat/email)",
+        audioToSpeak = "封",
         pictureOptions = listOf(
-            PictureOption("u43_s3_p1_opt1", "inbox surel", "", R.drawable.art_work_office, true),
-            PictureOption("u43_s3_p1_opt2", "komputer", "", R.drawable.ic_work_computer, false),
-            PictureOption("u43_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u43_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u43_s3_p1_p1_1", "pucuk (surat/email)", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u43_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u43_s3_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tuliskan alamat surelmu di formulir.)
     Exercise(
         id = "u43_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong tuliskan alamat surel pribadi di formulir.",
-        targetHanzi = "请 在 表格 上 写 个人 邮箱 。",
-        targetPinyin = "Qǐng zài biǎogé shang xiě gèrén yóuxiāng .",
-        wordChips = listOf("请:qǐng", "在:zài", "表格:biǎogé", "上:shang", "写:xiě", "个人:gèrén", "邮箱:yóuxiāng", "。:."),
-        correctAnswer = "请,在,表格,上,写,个人,邮箱,。",
-        audioToSpeak = "请在表格上写个人邮箱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "邮件",
+        targetPinyin = "yóujiàn",
+        targetTranslation = "email / surel",
+        correctAnswer = "email / surel",
+        audioToSpeak = "邮件",
+        pictureOptions = listOf(
+                        PictureOption("u43_s3_p1_p2_1", "email / surel", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u43_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Inbox & Menyalakan Gawai)
     Exercise(
         id = "u43_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u43_s3_p1_m1", "邮箱", "yóuxiāng", "inbox surel"),
-            MatchPairItem("u43_s3_p1_m2", "开机", "kāijī", "menyalakan gawai"),
-            MatchPairItem("u43_s3_p1_m3", "表格", "biǎogé", "formulir tabel"),
-            MatchPairItem("u43_s3_p1_m4", "按钮", "ànniǔ", "tombol")
+            MatchPairItem("u43_s3_p1_q3_1", "封", "fēng", "pucuk (surat/email)"),
+            MatchPairItem("u43_s3_p1_q3_2", "邮件", "yóujiàn", "email / surel"),
+            MatchPairItem("u43_s3_p1_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s3_p1_q3_4", "电子书", "diànzǐshū", "buku elektronik")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (inbox surel -> yóuxiāng)
     Exercise(
         id = "u43_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "inbox surel",
+        targetTranslation = "pucuk (surat/email)",
+        sentenceWithBlank = "封 (________)",
+        targetHanzi = "封",
+        targetPinyin = "fēng",
+        correctAnswer = "feng",
+        keyboardKeys = listOf("f", "e", "n", "g", "a", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "封"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "email / surel",
+        sentenceWithBlank = "邮件 (________)",
+        targetHanzi = "邮件",
+        targetPinyin = "yóujiàn",
+        correctAnswer = "youjian",
+        keyboardKeys = listOf("y", "o", "u", "j", "i", "a", "n", "e", "b", "d", "g", "h"),
+        audioToSpeak = "邮件"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我给 你发 了 封 邮件",
+        targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        options = listOf(
+            "Saya sudah mengirimkan sepucuk email kepadamu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        audioToSpeak = "我给你发了封邮件。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 查收 你的 工作 邮箱",
+        targetPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
+        targetTranslation = "Silakan periksa kotak masuk email kerjamu.",
+        options = listOf(
+            "Silakan periksa kotak masuk email kerjamu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Silakan periksa kotak masuk email kerjamu.",
+        audioToSpeak = "请查收你的工作邮箱。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我给 你发 了 封 邮件",
+        targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        sentenceWithBlank = "Saya sudah mengirimkan sepucuk email kepadamu. (arti 封 = ________)",
+        options = listOf("pucuk (surat", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "pucuk (surat",
+        audioToSpeak = "我给你发了封邮件。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        targetHanzi = "我给 你发 了 封 邮件",
+        targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        wordChips = listOf("我给:Wǒgěi", "你发:nǐfā", "了:le", "封:fēng", "邮件:yóujiàn"),
+        correctAnswer = "我给,你发,了,封,邮件",
+        illustrationRes = 0,
+        audioToSpeak = "我给你发了封邮件。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Silakan periksa kotak masuk email kerjamu.",
+        targetHanzi = "请 查收 你的 工作 邮箱",
+        targetPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
+        wordChips = listOf("请:Qǐng", "查收:cháshōu", "你的:nǐde", "工作:gōngzuò", "邮箱:yóuxiāng"),
+        correctAnswer = "请,查收,你的,工作,邮箱",
+        audioToSpeak = "请查收你的工作邮箱。"
+    )
+)
+
+val bab43Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u43_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "邮件",
+        targetPinyin = "yóujiàn",
+        targetTranslation = "email / surel",
+        correctAnswer = "email / surel",
+        audioToSpeak = "邮件",
+        pictureOptions = listOf(
+                        PictureOption("u43_s3_p2_p1_1", "email / surel", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u43_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "邮箱",
+        targetPinyin = "yóuxiāng",
+        targetTranslation = "kotak surat / inbox",
+        correctAnswer = "kotak surat / inbox",
+        audioToSpeak = "邮箱",
+        pictureOptions = listOf(
+                        PictureOption("u43_s3_p2_p2_1", "kotak surat / inbox", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u43_s3_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u43_s3_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u43_s3_p2_q3_1", "邮件", "yóujiàn", "email / surel"),
+            MatchPairItem("u43_s3_p2_q3_2", "邮箱", "yóuxiāng", "kotak surat / inbox"),
+            MatchPairItem("u43_s3_p2_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s3_p2_q3_4", "电子书", "diànzǐshū", "buku elektronik")
+        )
+    ),
+    Exercise(
+        id = "u43_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "email / surel",
+        sentenceWithBlank = "邮件 (________)",
+        targetHanzi = "邮件",
+        targetPinyin = "yóujiàn",
+        correctAnswer = "youjian",
+        keyboardKeys = listOf("y", "o", "u", "j", "i", "a", "n", "e", "b", "d", "g", "h"),
+        audioToSpeak = "邮件"
+    ),
+    Exercise(
+        id = "u43_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kotak surat / inbox",
         sentenceWithBlank = "邮箱 (________)",
         targetHanzi = "邮箱",
         targetPinyin = "yóuxiāng",
@@ -65,245 +211,71 @@ val bab43Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("y", "o", "u", "x", "i", "a", "n", "g", "e", "b", "d", "h"),
         audioToSpeak = "邮箱"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u43_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tekan tombol tiga detik untuk menyalakan perangkat.",
-        targetHanzi = "按 住 电源 键 三 秒钟 即可 开机 。",
-        targetPinyin = "Àn zhù diànyuán jiàn sān miǎozhōng jíkě kāijī .",
-        wordChips = listOf("按:àn", "住:zhù", "电源:diànyuán", "键:jiàn", "三:sān", "秒钟:miǎozhōng", "即可:jíkě", "开机:kāijī", "。:."),
-        correctAnswer = "按,住,电源,键,三,秒钟,即可,开机,。",
-        illustrationRes = 0,
-        audioToSpeak = "按住右侧这个电源键三秒钟即可顺利开机。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u43_s3_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 的 电子 邮箱 空间 已经 满 了 。",
-        targetPinyin = "Wǒ de diànzǐ yóuxiāng kōngjiān yǐjīng mǎn le .",
-        targetTranslation = "Kapasitas kotak surel saya sudah penuh.",
-        correctAnswer = "Wǒ de diànzǐ yóuxiāng kōngjiān yǐjīng mǎn le .\n我 的 电子 邮箱 空间 已经 满 了 。",
-        options = listOf(
-            "Wǒ de diànzǐ yóuxiāng kōngjiān yǐjīng mǎn le .\n我 的 电子 邮箱 空间 已经 满 了 。",
-            "Tā de shǒujī nèicún kōngjiān yǐjīng mǎn le .\n他 的 手机 内存 空间 已经 满 了 。",
-            "Zhè gè yídòng yìngpán róngliàng yǐjīng mǎn le .\n这 个 移动 硬盘 容量 已经 满 了 。"
-        ),
-        audioToSpeak = "我的电子邮箱空间已经满了。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (开机 -> menyalakan gawai)
-    Exercise(
-        id = "u43_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "开机",
-        targetPinyin = "kāijī",
-        targetTranslation = "menyalakan",
-        correctAnswer = "menyalakan",
-        audioToSpeak = "开机",
-        pictureOptions = listOf(
-            PictureOption("u43_s3_p1_opt7_1", "menyalakan", "", R.drawable.ic_work_computer, true),
-            PictureOption("u43_s3_p1_opt7_2", "telepon", "", R.drawable.ic_comm_phone, false),
-            PictureOption("u43_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (menyalakan -> kāijī)
-    Exercise(
-        id = "u43_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menyalakan perangkat",
-        sentenceWithBlank = "开机 (________)",
-        targetHanzi = "开机",
-        targetPinyin = "kāijī",
-        correctAnswer = "kaiji",
-        keyboardKeys = listOf("k", "a", "i", "j", "e", "o", "u", "b", "d", "g", "h", "l"),
-        audioToSpeak = "开机"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Komputer nyala segera periksa email.)
-    Exercise(
-        id = "u43_s3_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setelah komputer dinyalakan, segera mengecek email.",
-        targetHanzi = "电脑 开机 之后 ， 马上 查看 邮件 。",
-        targetPinyin = "Diànnǎo kāijī zhīhòu , mǎshàng chákàn yóujiàn .",
-        wordChips = listOf("电脑:diànnǎo", "开机:kāijī", "之后:zhīhòu", "，:,", "马上:mǎshàng", "查看:chákàn", "邮件:yóujiàn", "。:."),
-        correctAnswer = "电脑,开机,之后,，,马上,查看,邮件,。",
-        audioToSpeak = "电脑开机之后，马上查看邮件。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Inbox & Menyalakan)
-    Exercise(
-        id = "u43_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s3_p1_m10_1", "邮箱", "yóuxiāng", "inbox surel"),
-            MatchPairItem("u43_s3_p1_m10_2", "开机", "kāijī", "menyalakan"),
-            MatchPairItem("u43_s3_p1_m3", "电源", "diànyuán", "daya listrik"),
-            MatchPairItem("u43_s3_p1_m4", "查看", "chákàn", "mengecek")
-        )
-    )
-)
-
-val bab43Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (关机 -> mematikan perangkat)
-    Exercise(
-        id = "u43_s3_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "关机",
-        targetPinyin = "guānjī",
-        targetTranslation = "mematikan",
-        correctAnswer = "mematikan",
-        audioToSpeak = "关机",
-        pictureOptions = listOf(
-            PictureOption("u43_s3_p2_opt1", "mematikan", "", R.drawable.ic_comm_phone, true),
-            PictureOption("u43_s3_p2_opt2", "komputer", "", R.drawable.ic_work_computer, false),
-            PictureOption("u43_s3_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Sebelum lepas landas penumpang matikan ponsel.)
-    Exercise(
-        id = "u43_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum lepas landas penumpang mematikan ponsel.",
-        targetHanzi = "起飞 前 乘客 把 手机 关机 了 。",
-        targetPinyin = "Qǐfēi qián chéngkè bǎ shǒujī guānjī le .",
-        wordChips = listOf("起飞:qǐfēi", "前:qián", "乘客:chéngkè", "把:bǎ", "手机:shǒujī", "关机:guānjī", "了:le", "。:."),
-        correctAnswer = "起飞,前,乘客,把,手机,关机,了,。",
-        audioToSpeak = "飞机起飞前乘务员提醒乘客将手机彻底关机。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Matikan & Nomor)
-    Exercise(
-        id = "u43_s3_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s3_p2_m1", "关机", "guānjī", "mematikan gawai"),
-            MatchPairItem("u43_s3_p2_m2", "号码", "hàomǎ", "nomor telepon"),
-            MatchPairItem("u43_s3_p2_m3", "手机", "shǒujī", "ponsel"),
-            MatchPairItem("u43_s3_p2_m4", "联系", "liánxì", "menghubungi")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (mematikan -> guānjī)
-    Exercise(
-        id = "u43_s3_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mematikan gawai",
-        sentenceWithBlank = "关机 (________)",
-        targetHanzi = "关机",
-        targetPinyin = "guānjī",
-        correctAnswer = "guanji",
-        keyboardKeys = listOf("g", "u", "a", "n", "j", "i", "e", "o", "b", "d", "h", "l"),
-        audioToSpeak = "关机"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u43_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tolong tinggalkan nomor teleponmu agar mudah dihubungi.",
-        targetHanzi = "请 把 你 的 电话 号码 留给我 。",
-        targetPinyin = "Qǐng bǎ nǐ de diànhuà hàomǎ liúgěiwǒ .",
-        wordChips = listOf("请:qǐng", "把:bǎ", "你:nǐ", "的:de", "电话:diànhuà", "号码:hàomǎ", "留给我:liúgěiwǒ", "。:."),
-        correctAnswer = "请,把,你,的,电话,号码,留给我,。",
-        illustrationRes = 0,
-        audioToSpeak = "请把你的手机号码留给我，方便我们随时联络。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u43_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "进入 考场 之前 手机 必须 关机 。",
-        targetPinyin = "Jìnrù kǎochǎng zhīqián shǒujī bìxū guānjī .",
-        targetTranslation = "Sebelum masuk ruang ujian ponsel harus dimatikan.",
-        correctAnswer = "Jìnrù kǎochǎng zhīqián shǒujī bìxū guānjī .\n进入 考场 之前 手机 必须 关机 。",
+        targetHanzi = "合同附件 已经通过 邮件发到 您的 邮箱 里了",
+        targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
+        targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
         options = listOf(
-            "Jìnrù kǎochǎng zhīqián shǒujī bìxū guānjī .\n进入 考场 之前 手机 必须 关机 。",
-            "Jìnrù yǐngyuàn zhīqián shǒujī bìxū jìngyīn .\n进入 影院 之前 手机 必须 静音 。",
-            "Jìnrù cāngkù zhīqián huǒzhǒng bìxū xīmiè .\n进入 仓库 之前 火种 必须 熄灭 。"
+            "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "进入考场之前手机必须关机。"
+        correctAnswer = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
+        audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (号码 -> nomor telepon)
     Exercise(
         id = "u43_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "号码",
-        targetPinyin = "hàomǎ",
-        targetTranslation = "nomor telepon",
-        correctAnswer = "nomor telepon",
-        audioToSpeak = "号码",
-        pictureOptions = listOf(
-            PictureOption("u43_s3_p2_opt7_1", "nomor telepon", "", R.drawable.ic_comm_phone, true),
-            PictureOption("u43_s3_p2_opt7_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u43_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u43_s3_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每天 早上到 公司第一 件事就是 整理邮箱 回复邮件",
+        targetPinyin = "Měitiān zǎoshangdào gōngsīdìyī jiànshìjiùshì zhěnglǐyóuxiāng huífùyóujiàn",
+        targetTranslation = "Setiap pagi sampai kantor hal pertama adalah merapikan inbox dan membalas email.",
+        options = listOf(
+            "Setiap pagi sampai kantor hal pertama adalah merapikan inbox dan membalas email.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap pagi sampai kantor hal pertama adalah merapikan inbox dan membalas email.",
+        audioToSpeak = "每天早上到公司第一件事就是整理邮箱回复邮件。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (nomor telepon -> hàomǎ)
     Exercise(
         id = "u43_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "nomor telepon",
-        sentenceWithBlank = "号码 (________)",
-        targetHanzi = "号码",
-        targetPinyin = "hàomǎ",
-        correctAnswer = "haoma",
-        keyboardKeys = listOf("h", "a", "o", "m", "e", "i", "u", "b", "d", "g", "j", "l"),
-        audioToSpeak = "号码"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "合同附件 已经通过 邮件发到 您的 邮箱 里了",
+        targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
+        targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
+        sentenceWithBlank = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda. (arti 邮件 = ________)",
+        options = listOf("email", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "email",
+        audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Berapa nomor telepon darurat perusahaan ini?)
     Exercise(
         id = "u43_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berapakah nomor kontak darurat perusahaan ini?",
-        targetHanzi = "这家 公司 的 紧急 联系 号码 是 多少 ？",
-        targetPinyin = "Zhèjiā gōngsī de jǐnjí liánxì hàomǎ shì duōshao ?",
-        wordChips = listOf("这家:Zhèjiā", "公司:gōngsī", "的:de", "紧急:jǐnjí", "联系:liánxì", "号码:hàomǎ", "是:shì", "多少:duōshao", "？:?"),
-        correctAnswer = "这家,公司,的,紧急,联系,号码,是,多少,？",
-        audioToSpeak = "这家公司的紧急联系号码是多少？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
+        targetHanzi = "合同附件 已经通过 邮件发到 您的 邮箱 里了",
+        targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
+        wordChips = listOf("合同附件:Hétongfùjiàn", "已经通过:yǐjīngtōngguò", "邮件发到:yóujiànfādào", "您的:nínde", "邮箱:yóuxiāng", "里了:lǐle"),
+        correctAnswer = "合同附件,已经通过,邮件发到,您的,邮箱,里了",
+        illustrationRes = 0,
+        audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Matikan & Nomor)
     Exercise(
-        id = "u43_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s3_p2_m10_1", "关机", "guānjī", "mematikan gawai"),
-            MatchPairItem("u43_s3_p2_m10_2", "号码", "hàomǎ", "nomor"),
-            MatchPairItem("u43_s3_p2_m3", "考场", "kǎochǎng", "ruang ujian"),
-            MatchPairItem("u43_s3_p2_m4", "紧急", "jǐnjí", "darurat")
-        )
+        id = "u43_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap pagi sampai kantor hal pertama adalah merapikan inbox dan membalas email.",
+        targetHanzi = "每天 早上到 公司第一 件事就是 整理邮箱 回复邮件",
+        targetPinyin = "Měitiān zǎoshangdào gōngsīdìyī jiànshìjiùshì zhěnglǐyóuxiāng huífùyóujiàn",
+        wordChips = listOf("每天:Měitiān", "早上到:zǎoshangdào", "公司第一:gōngsīdìyī", "件事就是:jiànshìjiùshì", "整理邮箱:zhěnglǐyóuxiāng", "回复邮件:huífùyóujiàn"),
+        correctAnswer = "每天,早上到,公司第一,件事就是,整理邮箱,回复邮件",
+        audioToSpeak = "每天早上到公司第一件事就是整理邮箱回复邮件。"
     )
 )

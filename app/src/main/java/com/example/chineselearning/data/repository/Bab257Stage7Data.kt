@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 257 - Stage 7: Kuning & Jarum
+ * Kosakata: 黄 (huáng), 针 (zhēn)
+ */
+
+val bab257Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u257_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黄",
+        targetPinyin = "huáng",
+        targetTranslation = "kuning",
+        correctAnswer = "kuning",
+        audioToSpeak = "黄",
+        pictureOptions = listOf(
+                        PictureOption("u257_s7_p1_p1_1", "kuning", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u257_s7_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u257_s7_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "针",
+        targetPinyin = "zhēn",
+        targetTranslation = "jarum / suntikan",
+        correctAnswer = "jarum / suntikan",
+        audioToSpeak = "针",
+        pictureOptions = listOf(
+                        PictureOption("u257_s7_p1_p2_1", "jarum / suntikan", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u257_s7_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u257_s7_p1_p2_3", "roti", "", R.drawable.art_food_bread, false))
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u257_s7_p1_q3_1", "黄", "huáng", "kuning"),
+            MatchPairItem("u257_s7_p1_q3_2", "针", "zhēn", "jarum / suntikan"),
+            MatchPairItem("u257_s7_p1_q3_3", "诗词", "shīcí", "puisi klasik"),
+            MatchPairItem("u257_s7_p1_q3_4", "诗歌", "shīgē", "puisi / sajak")
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kuning",
+        sentenceWithBlank = "黄 (________)",
+        targetHanzi = "黄",
+        targetPinyin = "huáng",
+        correctAnswer = "huang",
+        keyboardKeys = listOf("h", "u", "a", "n", "g", "e", "i", "o", "b", "d", "j", "l"),
+        audioToSpeak = "黄"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jarum / suntikan",
+        sentenceWithBlank = "针 (________)",
+        targetHanzi = "针",
+        targetPinyin = "zhēn",
+        correctAnswer = "zhen",
+        keyboardKeys = listOf("z", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "针"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天 到了 银杏 树叶 全部 变 黄 了",
+        targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        options = listOf(
+            "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        audioToSpeak = "秋天到了银杏树叶全部变黄了。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "扣子 掉了 我找 根 针 帮 你 缝上",
+        targetPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
+        targetTranslation = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+        options = listOf(
+            "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+        audioToSpeak = "扣子掉了我找根针帮你缝上。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "秋天 到了 银杏 树叶 全部 变 黄 了",
+        targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        sentenceWithBlank = "Musim gugur tiba, daun ginkgo semuanya berubah kuning. (arti 黄 = ________)",
+        options = listOf("kuning", "puisi klasik", "puisi", "prosa"),
+        correctAnswer = "kuning",
+        audioToSpeak = "秋天到了银杏树叶全部变黄了。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        targetHanzi = "秋天 到了 银杏 树叶 全部 变 黄 了",
+        targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        wordChips = listOf("秋天:Qiūtiān", "到了:dàole", "银杏:yínxìng", "树叶:shùyè", "全部:quánbù", "变:biàn", "黄:huáng", "了:le"),
+        correctAnswer = "秋天,到了,银杏,树叶,全部,变,黄,了",
+        illustrationRes = 0,
+        audioToSpeak = "秋天到了银杏树叶全部变黄了。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+        targetHanzi = "扣子 掉了 我找 根 针 帮 你 缝上",
+        targetPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
+        wordChips = listOf("扣子:Kòuzi", "掉了:diàole", "我找:wǒzhǎo", "根:gēn", "针:zhēn", "帮:bāng", "你:nǐ", "缝上:féngshàng"),
+        correctAnswer = "扣子,掉了,我找,根,针,帮,你,缝上",
+        audioToSpeak = "扣子掉了我找根针帮你缝上。"
+    )
+)
+
+val bab257Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u257_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黄",
+        targetPinyin = "huáng",
+        targetTranslation = "kuning",
+        correctAnswer = "kuning",
+        audioToSpeak = "黄",
+        pictureOptions = listOf(
+                        PictureOption("u257_s7_p2_p1_1", "kuning", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u257_s7_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u257_s7_p2_p1_3", "roti", "", R.drawable.art_food_bread, false))
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "针",
+        targetPinyin = "zhēn",
+        targetTranslation = "jarum / suntikan",
+        correctAnswer = "jarum / suntikan",
+        audioToSpeak = "针",
+        pictureOptions = listOf(
+                        PictureOption("u257_s7_p2_p2_1", "jarum / suntikan", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u257_s7_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u257_s7_p2_p2_3", "kue", "", R.drawable.art_food_cake, false))
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u257_s7_p2_q3_1", "黄", "huáng", "kuning"),
+            MatchPairItem("u257_s7_p2_q3_2", "针", "zhēn", "jarum / suntikan"),
+            MatchPairItem("u257_s7_p2_q3_3", "诗词", "shīcí", "puisi klasik"),
+            MatchPairItem("u257_s7_p2_q3_4", "诗歌", "shīgē", "puisi / sajak")
+        )
+    ),
+    Exercise(
+        id = "u257_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kuning",
+        sentenceWithBlank = "黄 (________)",
+        targetHanzi = "黄",
+        targetPinyin = "huáng",
+        correctAnswer = "huang",
+        keyboardKeys = listOf("h", "u", "a", "n", "g", "e", "i", "o", "b", "d", "j", "l"),
+        audioToSpeak = "黄"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jarum / suntikan",
+        sentenceWithBlank = "针 (________)",
+        targetHanzi = "针",
+        targetPinyin = "zhēn",
+        correctAnswer = "zhen",
+        keyboardKeys = listOf("z", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "针"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小朋友 很勇敢 打 预防 针 一点 也 没哭",
+        targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
+        targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
+        options = listOf(
+            "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
+        audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "夕阳 下 金 黄 色的 稻田 格外 迷人",
+        targetPinyin = "Xīyáng xià jīn huáng sède dàotián géwài mírén",
+        targetTranslation = "Di bawah senja, sawah kuning keemasan terlihat sangat mempesona.",
+        options = listOf(
+            "Di bawah senja, sawah kuning keemasan terlihat sangat mempesona.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di bawah senja, sawah kuning keemasan terlihat sangat mempesona.",
+        audioToSpeak = "夕阳下金黄色的稻田格外迷人。"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "小朋友 很勇敢 打 预防 针 一点 也 没哭",
+        targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
+        targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
+        sentenceWithBlank = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali. (arti 黄 = ________)",
+        options = listOf("kuning", "puisi klasik", "puisi", "prosa"),
+        correctAnswer = "kuning",
+        audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
+        targetHanzi = "小朋友 很勇敢 打 预防 针 一点 也 没哭",
+        targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
+        wordChips = listOf("小朋友:Xiǎopéngyou", "很勇敢:hěnyǒnggǎn", "打:dǎ", "预防:yùfáng", "针:zhēn", "一点:yìdiǎn", "也:yě", "没哭:méikū"),
+        correctAnswer = "小朋友,很勇敢,打,预防,针,一点,也,没哭",
+        illustrationRes = 0,
+        audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"
+    ),
+    Exercise(
+        id = "u257_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di bawah senja, sawah kuning keemasan terlihat sangat mempesona.",
+        targetHanzi = "夕阳 下 金 黄 色的 稻田 格外 迷人",
+        targetPinyin = "Xīyáng xià jīn huáng sède dàotián géwài mírén",
+        wordChips = listOf("夕阳:Xīyáng", "下:xià", "金:jīn", "黄:huáng", "色的:sède", "稻田:dàotián", "格外:géwài", "迷人:mírén"),
+        correctAnswer = "夕阳,下,金,黄,色的,稻田,格外,迷人",
+        audioToSpeak = "夕阳下金黄色的稻田格外迷人。"
+    )
+)

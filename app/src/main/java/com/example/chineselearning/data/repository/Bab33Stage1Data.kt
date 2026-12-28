@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 33 - Stage 1: Kemeja, Mantel & Atasan
+ * Kosakata: 衬衫 (chènshān), 大衣 (dàyī), 上衣 (shàngyī)
+ */
 
 val bab33Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (衬衫 -> kemeja)
     Exercise(
         id = "u33_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,41 +19,38 @@ val bab33Stage1Part1Exercises = listOf(
         correctAnswer = "kemeja",
         audioToSpeak = "衬衫",
         pictureOptions = listOf(
-            PictureOption("u33_s1_p1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u33_s1_p1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u33_s1_p1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u33_s1_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
+                        PictureOption("u33_s1_p1_p1_1", "kemeja", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u33_s1_p1_p1_2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u33_s1_p1_p1_3", "mantel", "", R.drawable.art_cloth_coat, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia memakai kemeja putih.)
     Exercise(
         id = "u33_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia memakai sebuah kemeja putih baru.",
-        targetHanzi = "他 穿 了 一 件 白 衬衫 。",
-        targetPinyin = "Tā chuān le yí jiàn bái chènshān .",
-        wordChips = listOf("他:tā", "穿:chuān", "了:le", "一:yí", "件:jiàn", "白:bái", "衬衫:chènshān", "。:.", "大衣:dàyī"),
-        correctAnswer = "他,穿,了,一,件,白,衬衫,。",
-        audioToSpeak = "他穿了一件白衬衫。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大衣",
+        targetPinyin = "dàyī",
+        targetTranslation = "mantel panjang",
+        correctAnswer = "mantel panjang",
+        audioToSpeak = "大衣",
+        pictureOptions = listOf(
+                        PictureOption("u33_s1_p1_p2_1", "mantel panjang", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s1_p1_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u33_s1_p1_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kemeja & Mantel)
     Exercise(
         id = "u33_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u33_s1_p1_m1", "衬衫", "chènshān", "kemeja"),
-            MatchPairItem("u33_s1_p1_m2", "大衣", "dàyī", "mantel / overcoat"),
-            MatchPairItem("u33_s1_p1_m3", "白色", "báisè", "warna putih"),
-            MatchPairItem("u33_s1_p1_m4", "穿衣服", "chuān yīfu", "memakai pakaian")
+            MatchPairItem("u33_s1_p1_q3_1", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s1_p1_q3_2", "大衣", "dàyī", "mantel panjang"),
+            MatchPairItem("u33_s1_p1_q3_3", "上衣", "shàngyī", "baju atasan"),
+            MatchPairItem("u33_s1_p1_q3_4", "短", "duǎn", "pendek (ukuran/waktu)")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kemeja -> chènshān)
     Exercise(
         id = "u33_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,62 +63,11 @@ val bab33Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("c", "h", "e", "n", "s", "a", "i", "o", "u", "b", "d", "g"),
         audioToSpeak = "衬衫"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u33_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Musim dingin keluar rumah jangan lupa pakai mantel tebal.",
-        targetHanzi = "冬天 出门 别 忘 了 穿 厚 大衣 。",
-        targetPinyin = "Dōngtiān chūmén bié wàng le chuān hòu dàyī .",
-        wordChips = listOf("冬天:dōngtiān", "出门:chūmén", "别:bié", "忘:wàng", "了:le", "穿:chuān", "厚:hòu", "大衣:dàyī", "。:."),
-        correctAnswer = "冬天,出门,别,忘,了,穿,厚,大衣,。",
-        illustrationRes = 0,
-        audioToSpeak = "冬天出门别忘了穿厚大衣。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u33_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 件 新 衬衫 穿 起来 很 舒服 。",
-        targetPinyin = "Zhè jiàn xīn chènshān chuān qǐlái hěn shūfu .",
-        targetTranslation = "Kemeja baru ini sangat nyaman dipakai.",
-        correctAnswer = "Zhè jiàn xīn chènshān chuān qǐlái hěn shūfu .\n这 件 新 衬衫 穿 起来 很 舒服 。",
-        options = listOf(
-            "Zhè jiàn xīn chènshān chuān qǐlái hěn shūfu .\n这 件 新 衬衫 穿 起来 很 舒服 。",
-            "Nà jiàn jiù chènshān chuān qǐlái bù shūfu .\n那 件 旧 衬衫 穿 起来 不 舒服 。",
-            "Zhè tiáo xīn kùzi chuān qǐlái hěn héshēn .\n这 条 新 裤子 穿 起来 很 合身 。"
-        ),
-        audioToSpeak = "这件新衬衫穿起来很舒服。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (大衣 -> mantel)
-    Exercise(
-        id = "u33_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "大衣",
-        targetPinyin = "dàyī",
-        targetTranslation = "mantel / overcoat",
-        correctAnswer = "mantel / overcoat",
-        audioToSpeak = "大衣",
-        pictureOptions = listOf(
-            PictureOption("u33_s1_p1_opt7_1", "mantel / overcoat", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u33_s1_p1_opt7_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u33_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u33_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (mantel -> dàyī)
-    Exercise(
-        id = "u33_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mantel / overcoat",
+        targetTranslation = "mantel panjang",
         sentenceWithBlank = "大衣 (________)",
         targetHanzi = "大衣",
         targetPinyin = "dàyī",
@@ -128,39 +75,93 @@ val bab33Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("d", "a", "y", "i", "e", "o", "u", "b", "g", "h", "j", "l"),
         audioToSpeak = "大衣"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Warna mantel hitam itu sangat bagus.)
+    Exercise(
+        id = "u33_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这件 白 衬衫 很 精神",
+        targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
+        options = listOf(
+            "Kemeja putih ini kelihatan sangat rapi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kemeja putih ini kelihatan sangat rapi.",
+        audioToSpeak = "这件白衬衫很精神。"
+    ),
+    Exercise(
+        id = "u33_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "冬天 穿 大衣 很 暖和",
+        targetPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
+        targetTranslation = "Musim dingin memakai mantel sangat hangat.",
+        options = listOf(
+            "Musim dingin memakai mantel sangat hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim dingin memakai mantel sangat hangat.",
+        audioToSpeak = "冬天穿大衣很暖和。"
+    ),
+    Exercise(
+        id = "u33_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这件 白 衬衫 很 精神",
+        targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
+        sentenceWithBlank = "Kemeja putih ini kelihatan sangat rapi. (arti 衬衫 = ________)",
+        options = listOf("kemeja", "mantel panjang", "baju atasan", "pendek (ukuran"),
+        correctAnswer = "kemeja",
+        audioToSpeak = "这件白衬衫很精神。"
+    ),
     Exercise(
         id = "u33_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Warna mantel hitam itu sangat bagus.",
-        targetHanzi = "那 件 黑色 大衣 的 颜色 很 好看 。",
-        targetPinyin = "Nà jiàn hēisè dàyī de yánsè hěn hǎokàn .",
-        wordChips = listOf("那:nà", "件:jiàn", "黑色:hēisè", "大衣:dàyī", "的:de", "颜色:yánsè", "很:hěn", "好看:hǎokàn", "。:.", "衣服:yīfu"),
-        correctAnswer = "那,件,黑色,大衣,的,颜色,很,好看,。",
-        audioToSpeak = "那件黑色大衣的颜色很好看。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
+        targetHanzi = "这件 白 衬衫 很 精神",
+        targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        wordChips = listOf("这件:Zhèjiàn", "白:bái", "衬衫:chènshān", "很:hěn", "精神:jīngshen"),
+        correctAnswer = "这件,白,衬衫,很,精神",
+        illustrationRes = 0,
+        audioToSpeak = "这件白衬衫很精神。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kemeja & Mantel)
     Exercise(
-        id = "u33_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u33_s1_p1_m10_1", "衬衫", "chènshān", "kemeja"),
-            MatchPairItem("u33_s1_p1_m10_2", "大衣", "dàyī", "mantel"),
-            MatchPairItem("u33_s1_p1_m10_3", "出门", "chūmén", "keluar rumah"),
-            MatchPairItem("u33_s1_p1_m10_4", "好看", "hǎokàn", "bagus dilihat")
-        )
+        id = "u33_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim dingin memakai mantel sangat hangat.",
+        targetHanzi = "冬天 穿 大衣 很 暖和",
+        targetPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
+        wordChips = listOf("冬天:Dōngtiān", "穿:chuān", "大衣:dàyī", "很:hěn", "暖和:nuǎnhuo"),
+        correctAnswer = "冬天,穿,大衣,很,暖和",
+        audioToSpeak = "冬天穿大衣很暖和。"
     )
 )
 
 val bab33Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (上衣 -> baju atasan)
     Exercise(
         id = "u33_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大衣",
+        targetPinyin = "dàyī",
+        targetTranslation = "mantel panjang",
+        correctAnswer = "mantel panjang",
+        audioToSpeak = "大衣",
+        pictureOptions = listOf(
+                        PictureOption("u33_s1_p2_p1_1", "mantel panjang", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s1_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u33_s1_p2_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+        )
+    ),
+    Exercise(
+        id = "u33_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "上衣",
@@ -169,43 +170,37 @@ val bab33Stage1Part2Exercises = listOf(
         correctAnswer = "baju atasan",
         audioToSpeak = "上衣",
         pictureOptions = listOf(
-            PictureOption("u33_s1_p2_opt1", "baju atasan", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u33_s1_p2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u33_s1_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u33_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u33_s1_p2_p2_1", "baju atasan", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s1_p2_p2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u33_s1_p2_p2_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia hari ini memakai baju atasan biru.)
-    Exercise(
-        id = "u33_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia hari ini memakai sepotong baju atasan biru.",
-        targetHanzi = "他 今天 穿 了 一 件 蓝色 上衣 。",
-        targetPinyin = "Tā jīntiān chuān le yí jiàn lánsè shàngyī .",
-        wordChips = listOf("他:tā", "今天:jīntiān", "穿:chuān", "了:le", "一:yí", "件:jiàn", "蓝色:lánsè", "上衣:shàngyī", "。:.", "大衣:dàyī"),
-        correctAnswer = "他,今天,穿,了,一,件,蓝色,上衣,。",
-        audioToSpeak = "他今天穿了一件蓝色上衣。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Atasan & Pendek)
     Exercise(
         id = "u33_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u33_s1_p2_m1", "上衣", "shàngyī", "baju atasan"),
-            MatchPairItem("u33_s1_p2_m2", "短", "duǎn", "pendek (benda)"),
-            MatchPairItem("u33_s1_p2_m3", "长", "cháng", "panjang"),
-            MatchPairItem("u33_s1_p2_m4", "今天", "jīntiān", "hari ini")
+            MatchPairItem("u33_s1_p2_q3_1", "大衣", "dàyī", "mantel panjang"),
+            MatchPairItem("u33_s1_p2_q3_2", "上衣", "shàngyī", "baju atasan"),
+            MatchPairItem("u33_s1_p2_q3_3", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s1_p2_q3_4", "短", "duǎn", "pendek (ukuran/waktu)")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (atasan -> shàngyī)
     Exercise(
         id = "u33_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mantel panjang",
+        sentenceWithBlank = "大衣 (________)",
+        targetHanzi = "大衣",
+        targetPinyin = "dàyī",
+        correctAnswer = "dayi",
+        keyboardKeys = listOf("d", "a", "y", "i", "e", "o", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "大衣"
+    ),
+    Exercise(
+        id = "u33_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "baju atasan",
@@ -216,94 +211,71 @@ val bab33Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("s", "h", "a", "n", "g", "y", "i", "e", "o", "u", "b", "d"),
         audioToSpeak = "上衣"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u33_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Celana ini pembuatannya tampak agak pendek.",
-        targetHanzi = "这 条 裤子 做 得 有点儿 短 。",
-        targetPinyin = "Zhè tiáo kùzi zuò de yǒudiǎnr duǎn .",
-        wordChips = listOf("这:zhè", "条:tiáo", "裤子:kùzi", "做:zuò", "得:de", "有点儿:yǒudiǎnr", "短:duǎn", "。:.", "长:cháng"),
-        correctAnswer = "这,条,裤子,做,得,有点儿,短,。",
-        illustrationRes = 0,
-        audioToSpeak = "这条裤子做工显得有点儿短。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u33_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 件 上衣 很 厚 ， 也 很 暖和 。",
-        targetPinyin = "Zhè jiàn shàngyī hěn hòu , yě hěn nuǎnhuo .",
-        targetTranslation = "Baju atasan ini sangat tebal dan hangat.",
-        correctAnswer = "Zhè jiàn shàngyī hěn hòu , yě hěn nuǎnhuo .\n这 件 上衣 很 厚 ， 也 很 暖和 。",
+        targetHanzi = "面试时穿 一件 整洁的 衬衫 显得很 专业",
+        targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
+        targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
         options = listOf(
-            "Zhè jiàn shàngyī hěn hòu , yě hěn nuǎnhuo .\n这 件 上衣 很 厚 ， 也 很 暖和 。",
-            "Nà jiàn dàyī hěn qīng , yě hěn bǎonuǎn .\n那 件 大衣 很 轻 ， 也 很 保暖 。",
-            "Zhè tiáo kùzi hěn cháng , yě hěn kuānsōng .\n这 条 裤子 很 长 ， 也 很 宽松 。"
+            "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这件上衣很厚，也很暖和。"
+        correctAnswer = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
+        audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (短 -> pendek benda)
     Exercise(
         id = "u33_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "短",
-        targetPinyin = "duǎn",
-        targetTranslation = "pendek (benda)",
-        correctAnswer = "pendek (benda)",
-        audioToSpeak = "短",
-        pictureOptions = listOf(
-            PictureOption("u33_s1_p2_opt7_1", "pendek (benda)", "", R.drawable.art_child_boy, true),
-            PictureOption("u33_s1_p2_opt7_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u33_s1_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u33_s1_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这件 浅蓝色 上衣配白 裤子 非常 清爽",
+        targetPinyin = "Zhèjiàn qiǎnlánsè shàngyīpèibái kùzi fēicháng qīngshuǎng",
+        targetTranslation = "Atasan biru muda ini dipadukan celana putih tampak sangat segar.",
+        options = listOf(
+            "Atasan biru muda ini dipadukan celana putih tampak sangat segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Atasan biru muda ini dipadukan celana putih tampak sangat segar.",
+        audioToSpeak = "这件浅蓝色上衣配白裤子非常清爽。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pendek -> duǎn)
     Exercise(
         id = "u33_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pendek (benda)",
-        sentenceWithBlank = "短 (________)",
-        targetHanzi = "短",
-        targetPinyin = "duǎn",
-        correctAnswer = "duan",
-        keyboardKeys = listOf("d", "u", "a", "n", "e", "i", "o", "b", "g", "h", "j", "l"),
-        audioToSpeak = "短"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "面试时穿 一件 整洁的 衬衫 显得很 专业",
+        targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
+        targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
+        sentenceWithBlank = "Saat wawancara memakai kemeja rapi terlihat sangat profesional. (arti 大衣 = ________)",
+        options = listOf("mantel panjang", "kemeja", "baju atasan", "pendek (ukuran"),
+        correctAnswer = "mantel panjang",
+        audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Rambut kakak perempuan sangat panjang.)
     Exercise(
         id = "u33_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Rambut kakak perempuan tidak pendek, melainkan sangat panjang.",
-        targetHanzi = "姐姐 的 头发 不 短 ， 非常 长 。",
-        targetPinyin = "Jiějie de tóufa bù duǎn , fēicháng cháng .",
-        wordChips = listOf("姐姐:jiějie", "的:de", "头发:tóufa", "不:bù", "短:duǎn", "，:,", "非常:fēicháng", "长:cháng", "。:."),
-        correctAnswer = "姐姐,的,头发,不,短,，,非常,长,。",
-        audioToSpeak = "姐姐的头发不短，非常长。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
+        targetHanzi = "面试时穿 一件 整洁的 衬衫 显得很 专业",
+        targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
+        wordChips = listOf("面试时穿:Miànshìshíchuān", "一件:yíjiàn", "整洁的:zhěngjiéde", "衬衫:chènshān", "显得很:xiǎndehěn", "专业:zhuānyè"),
+        correctAnswer = "面试时穿,一件,整洁的,衬衫,显得很,专业",
+        illustrationRes = 0,
+        audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Atasan & Pendek)
     Exercise(
-        id = "u33_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u33_s1_p2_m10_1", "上衣", "shàngyī", "baju atasan"),
-            MatchPairItem("u33_s1_p2_m2", "短", "duǎn", "pendek"),
-            MatchPairItem("u33_s1_p2_m3", "暖和", "nuǎnhuo", "hangat"),
-            MatchPairItem("u33_s1_p2_m4", "头发", "tóufa", "rambut")
-        )
+        id = "u33_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Atasan biru muda ini dipadukan celana putih tampak sangat segar.",
+        targetHanzi = "这件 浅蓝色 上衣配白 裤子 非常 清爽",
+        targetPinyin = "Zhèjiàn qiǎnlánsè shàngyīpèibái kùzi fēicháng qīngshuǎng",
+        wordChips = listOf("这件:Zhèjiàn", "浅蓝色:qiǎnlánsè", "上衣配白:shàngyīpèibái", "裤子:kùzi", "非常:fēicháng", "清爽:qīngshuǎng"),
+        correctAnswer = "这件,浅蓝色,上衣配白,裤子,非常,清爽",
+        audioToSpeak = "这件浅蓝色上衣配白裤子非常清爽。"
     )
 )

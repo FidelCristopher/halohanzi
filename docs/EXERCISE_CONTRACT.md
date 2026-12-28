@@ -251,13 +251,21 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 
 ---
 
-## 21. MANDAT ANTI-BOCOR JAWABAN `MATCH_PAIRS` (DERANGEMENT SHUFFLE) & `PINYIN_KEYBOARD`
-**CRITICAL**: Soal latihan tidak boleh membocorkan kunci jawaban secara visual maupun struktural sebelum siswa menekan **PERIKSA**:
+## 21. MANDAT ANTI-BOCOR JAWABAN `MATCH_PAIRS` (DERANGEMENT SHUFFLE) & SLOT KETIK AKTIF `PINYIN_KEYBOARD`
+**CRITICAL**: Soal latihan tidak boleh membocorkan kunci jawaban secara visual maupun struktural sebelum siswa menekan **PERIKSA**, dan setiap ketikan keyboard wajib terlihat langsung:
 - **Rule 1 (`MATCH_PAIRS` Deterministic Derangement Shuffle)**: Kolom kanan pada seluruh soal `ExerciseType.MATCH_PAIRS` di seluruh bab (HSK 1–6) **WAJIB** diacak melalui `derangeMatchPairs(pairs, exercise.id.hashCode())` sehingga **ZERO item di kolom kanan duduk tepat sejajar dengan pasangannya di kolom kiri** (`right[i].id != left[i].id` untuk semua indeks `i` ketika `pairs.size > 1`). Dilarang memakai `fixedOrder` hard-coded yang hanya mengenali Bab 1.
-- **Rule 2 (`PINYIN_KEYBOARD` Zero Pinyin Leak)**: Pada soal `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*), teks Pinyin target (termasuk versi bernada seperti `àiren` di atas `爱人`) **DILARANG** tampil sebelum siswa menekan **PERIKSA**. Posisi di atas Hanzi target wajib berupa slot ketikan interaktif (`typedPinyin` + garis bawah + kursor berkedip); kunci Pinyin baru boleh tampil pada panel feedback setelah jawaban diperiksa.
+- **Rule 2 (`PINYIN_KEYBOARD` Visible Typing Slot & Zero Pinyin Leak)**: Pada soal `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*), teks Pinyin target (termasuk versi bernada seperti `àiren` di atas `爱人`) **DILARANG** tampil sebelum siswa menekan **PERIKSA**. Posisi di atas Hanzi target wajib berupa slot ketikan interaktif (`typedPinyin` + garis bawah + kursor berkedip) yang menampilkan huruf yang sedang diketik secara langsung; pencocokan token `targetPinyin` terhadap `correctAnswer` wajib menormalkan tanda nada (*strip tone diacritics*, mis. `àiren` → `airen`) dengan fallback slot aktif yang terjamin.
 - **Rule 3 (`PINYIN_KEYBOARD` Shuffled Keyboard Keys & Full Key Coverage)**: Urutan tombol `keyboardKeys` wajib diacak secara deterministik (`keyboardKeys.shuffled(Random(exercise.id.hashCode()))`) agar huruf jawaban tidak tersusun berurutan, dan seluruh huruf pada `keyboardKeys` wajib tampil lengkap tanpa terpotong.
-- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditMatchPairsDerangement()` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `MATCH_PAIRS` lintas seluruh bab untuk menjamin 0 pasangan sejajar (`right[i].id != left[i].id`).
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditMatchPairsDerangement()` dan verifikasi slot `PINYIN_KEYBOARD` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `MATCH_PAIRS` & `PINYIN_KEYBOARD` lintas seluruh bab untuk menjamin 0 pasangan sejajar (`right[i].id != left[i].id`) dan 100% slot ketik aktif.
 
+---
+
+## 22. MANDAT LINTAS-BAHASA ANTI-SPOILER `SENTENCE_CHOICE` (CROSS-LANGUAGE TRANSLATION CHOICE)
+**CRITICAL**: Pada seluruh soal `ExerciseType.SENTENCE_CHOICE` yang meminta terjemahan (*"Pilih terjemahan yang benar"*) di seluruh bab (HSK 1–6), bahasa **soal (prompt)** dan bahasa **pilihan jawaban (`options`)** **DILARANG SAMA**:
+- **Rule 1 (Pilihan Mandarin → Prompt Wajib Bahasa Indonesia)**: Jika `options` berisi kalimat/karakter Mandarin (CJK `U+4E00..U+9FFF`), field `targetTranslation` (Bahasa Indonesia) **WAJIB** terisi dan UI (`LessonExerciseScreen.kt`) **WAJIB** menampilkan prompt Bahasa Indonesia (`TranslatableIndonesianSentence(targetTranslation)`), **BUKAN** menampilkan `targetHanzi`/`targetPinyin` yang membocorkan jawaban Mandarin.
+- **Rule 2 (Pilihan Indonesia → Prompt Wajib Mandarin/Audio/Ilustrasi)**: Jika `options` berbahasa Indonesia (tidak mengandung CJK), soal wajib menampilkan prompt Mandarin (`targetHanzi` + `targetPinyin`), audio listening, atau ilustrasi.
+- **Rule 3 (Deterministic Option Shuffle)**: Daftar pilihan `options` pada `SENTENCE_CHOICE` wajib diacak secara deterministik berdasarkan `exercise.id.hashCode()` saat dirender agar jawaban benar tidak selalu berada di urutan paling atas.
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditSentenceChoiceCrossLanguageContract()` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `SENTENCE_CHOICE` lintas seluruh bab.
 
 
 

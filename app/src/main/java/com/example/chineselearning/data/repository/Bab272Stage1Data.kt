@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 272 - Stage 1: Memulai, Membuka & Merintis
+ * Kosakata: 启动 (qǐdòng), 开启 (kāiqǐ), 开创 (kāichuàng)
+ */
+
+val bab272Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u272_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "启动",
+        targetPinyin = "qǐdòng",
+        targetTranslation = "memulai / meluncurkan",
+        correctAnswer = "memulai / meluncurkan",
+        audioToSpeak = "启动",
+        pictureOptions = listOf(
+                        PictureOption("u272_s1_p1_p1_1", "memulai / meluncurkan", "", R.drawable.art_gram_future, true),
+            PictureOption("u272_s1_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u272_s1_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开启",
+        targetPinyin = "kāiqǐ",
+        targetTranslation = "membuka babak baru",
+        correctAnswer = "membuka babak baru",
+        audioToSpeak = "开启",
+        pictureOptions = listOf(
+                        PictureOption("u272_s1_p1_p2_1", "membuka babak baru", "", R.drawable.art_gram_future, true),
+            PictureOption("u272_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u272_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u272_s1_p1_q3_1", "启动", "qǐdòng", "memulai / meluncurkan"),
+            MatchPairItem("u272_s1_p1_q3_2", "开启", "kāiqǐ", "membuka babak baru"),
+            MatchPairItem("u272_s1_p1_q3_3", "开创", "kāichuàng", "merintis / mempelopori"),
+            MatchPairItem("u272_s1_p1_q3_4", "筹备", "chóubèi", "mempersiapkan acara")
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memulai / meluncurkan",
+        sentenceWithBlank = "启动 (________)",
+        targetHanzi = "启动",
+        targetPinyin = "qǐdòng",
+        correctAnswer = "qidong",
+        keyboardKeys = listOf("q", "i", "d", "o", "n", "g", "a", "e", "u", "b", "h", "j"),
+        audioToSpeak = "启动"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membuka babak baru",
+        sentenceWithBlank = "开启 (________)",
+        targetHanzi = "开启",
+        targetPinyin = "kāiqǐ",
+        correctAnswer = "kaiqi",
+        keyboardKeys = listOf("k", "a", "i", "q", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "开启"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新 地铁 线路 建设 项目 下月 正式 启动",
+        targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        options = listOf(
+            "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        audioToSpeak = "新地铁线路建设项目下月正式启动。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大学 毕业 后她 开启了 全新 的 职场 旅程",
+        targetPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
+        targetTranslation = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+        options = listOf(
+            "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+        audioToSpeak = "大学毕业后她开启了全新的职场旅程。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "新 地铁 线路 建设 项目 下月 正式 启动",
+        targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        sentenceWithBlank = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan. (arti 启动 = ________)",
+        options = listOf("memulai", "membuka babak baru", "merintis", "mempersiapkan acara"),
+        correctAnswer = "memulai",
+        audioToSpeak = "新地铁线路建设项目下月正式启动。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        targetHanzi = "新 地铁 线路 建设 项目 下月 正式 启动",
+        targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        wordChips = listOf("新:Xīn", "地铁:dìtiě", "线路:xiànlù", "建设:jiànshè", "项目:xiàngmù", "下月:xiàyuè", "正式:zhèngshì", "启动:qǐdòng"),
+        correctAnswer = "新,地铁,线路,建设,项目,下月,正式,启动",
+        illustrationRes = 0,
+        audioToSpeak = "新地铁线路建设项目下月正式启动。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+        targetHanzi = "大学 毕业 后她 开启了 全新 的 职场 旅程",
+        targetPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
+        wordChips = listOf("大学:Dàxué", "毕业:bìyè", "后她:hòutā", "开启了:kāiqǐle", "全新:quánxīn", "的:de", "职场:zhíchǎng", "旅程:lǚchéng"),
+        correctAnswer = "大学,毕业,后她,开启了,全新,的,职场,旅程",
+        audioToSpeak = "大学毕业后她开启了全新的职场旅程。"
+    )
+)
+
+val bab272Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u272_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开启",
+        targetPinyin = "kāiqǐ",
+        targetTranslation = "membuka babak baru",
+        correctAnswer = "membuka babak baru",
+        audioToSpeak = "开启",
+        pictureOptions = listOf(
+                        PictureOption("u272_s1_p2_p1_1", "membuka babak baru", "", R.drawable.art_gram_future, true),
+            PictureOption("u272_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u272_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开创",
+        targetPinyin = "kāichuàng",
+        targetTranslation = "merintis / mempelopori",
+        correctAnswer = "merintis / mempelopori",
+        audioToSpeak = "开创",
+        pictureOptions = listOf(
+                        PictureOption("u272_s1_p2_p2_1", "merintis / mempelopori", "", R.drawable.art_gram_future, true),
+            PictureOption("u272_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u272_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u272_s1_p2_q3_1", "开启", "kāiqǐ", "membuka babak baru"),
+            MatchPairItem("u272_s1_p2_q3_2", "开创", "kāichuàng", "merintis / mempelopori"),
+            MatchPairItem("u272_s1_p2_q3_3", "启动", "qǐdòng", "memulai / meluncurkan"),
+            MatchPairItem("u272_s1_p2_q3_4", "筹备", "chóubèi", "mempersiapkan acara")
+        )
+    ),
+    Exercise(
+        id = "u272_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membuka babak baru",
+        sentenceWithBlank = "开启 (________)",
+        targetHanzi = "开启",
+        targetPinyin = "kāiqǐ",
+        correctAnswer = "kaiqi",
+        keyboardKeys = listOf("k", "a", "i", "q", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "开启"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "merintis / mempelopori",
+        sentenceWithBlank = "开创 (________)",
+        targetHanzi = "开创",
+        targetPinyin = "kāichuàng",
+        correctAnswer = "kaichuang",
+        keyboardKeys = listOf("k", "a", "i", "c", "h", "u", "n", "g", "e", "o", "b", "d"),
+        audioToSpeak = "开创"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这群 年轻人 凭着 热爱 开创 了 自己的 品牌",
+        targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
+        targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
+        options = listOf(
+            "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
+        audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "冬天 开车 前让 汽车 稍微 启动 预热 一下",
+        targetPinyin = "Dōngtiān kāichē qiánràng qìchē shāowēi qǐdòng yùrè yíxià",
+        targetTranslation = "Saat musim dingin, nyalakan mesin mobil sebentar sebelum jalan.",
+        options = listOf(
+            "Saat musim dingin, nyalakan mesin mobil sebentar sebelum jalan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat musim dingin, nyalakan mesin mobil sebentar sebelum jalan.",
+        audioToSpeak = "冬天开车前让汽车稍微启动预热一下。"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这群 年轻人 凭着 热爱 开创 了 自己的 品牌",
+        targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
+        targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
+        sentenceWithBlank = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka. (arti 开启 = ________)",
+        options = listOf("membuka babak baru", "memulai", "merintis", "mempersiapkan acara"),
+        correctAnswer = "membuka babak baru",
+        audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
+        targetHanzi = "这群 年轻人 凭着 热爱 开创 了 自己的 品牌",
+        targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
+        wordChips = listOf("这群:Zhèqún", "年轻人:niánqīngrén", "凭着:píngzhe", "热爱:rè'ài", "开创:kāichuàng", "了:le", "自己的:zìjǐde", "品牌:pǐnpái"),
+        correctAnswer = "这群,年轻人,凭着,热爱,开创,了,自己的,品牌",
+        illustrationRes = 0,
+        audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"
+    ),
+    Exercise(
+        id = "u272_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat musim dingin, nyalakan mesin mobil sebentar sebelum jalan.",
+        targetHanzi = "冬天 开车 前让 汽车 稍微 启动 预热 一下",
+        targetPinyin = "Dōngtiān kāichē qiánràng qìchē shāowēi qǐdòng yùrè yíxià",
+        wordChips = listOf("冬天:Dōngtiān", "开车:kāichē", "前让:qiánràng", "汽车:qìchē", "稍微:shāowēi", "启动:qǐdòng", "预热:yùrè", "一下:yíxià"),
+        correctAnswer = "冬天,开车,前让,汽车,稍微,启动,预热,一下",
+        audioToSpeak = "冬天开车前让汽车稍微启动预热一下。"
+    )
+)

@@ -1,15 +1,31 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 49 - Stage 2: Musim Semi, Musim Panas & Musim Gugur
+ * Kosakata: 春天 (chūntiān), 夏天 (xiàtiān), 秋天 (qiūtiān)
+ */
 
 val bab49Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (夏天 -> musim panas)
     Exercise(
         id = "u49_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "春天",
+        targetPinyin = "chūntiān",
+        targetTranslation = "musim semi",
+        correctAnswer = "musim semi",
+        audioToSpeak = "春天",
+        pictureOptions = listOf(
+                        PictureOption("u49_s2_p1_p1_1", "musim semi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u49_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "夏天",
@@ -18,43 +34,37 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim panas",
         audioToSpeak = "夏天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_opt1", "musim panas", "", R.drawable.art_weather_hot, true),
-            PictureOption("u49_s2_p1_opt2", "musim dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u49_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u49_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u49_s2_p1_p2_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u49_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Musim panas banyak orang suka berenang di laut.)
-    Exercise(
-        id = "u49_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Musim panas banyak orang suka pergi ke pantai berenang.",
-        targetHanzi = "夏天 很多人 喜欢 去 海边 游泳 。",
-        targetPinyin = "Xiàtiān hěnduōrén xǐhuan qù hǎibiān yóuyǒng .",
-        wordChips = listOf("夏天:Xiàtiān", "很多人:hěnduōrén", "喜欢:xǐhuan", "去:qù", "海边:hǎibiān", "游泳:yóuyǒng", "。:."),
-        correctAnswer = "夏天,很多人,喜欢,去,海边,游泳,。",
-        audioToSpeak = "炎热的夏天，去林木葱郁的森林山区避暑十分惬意。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Panas & Gugur)
     Exercise(
         id = "u49_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u49_s2_p1_m1", "夏天", "xiàtiān", "musim panas"),
-            MatchPairItem("u49_s2_p1_m2", "秋天", "qiūtiān", "musim gugur"),
-            MatchPairItem("u49_s2_p1_m3", "游泳", "yóuyǒng", "berenang"),
-            MatchPairItem("u49_s2_p1_m4", "丰收", "fēngshōu", "panen raya")
+            MatchPairItem("u49_s2_p1_q3_1", "春天", "chūntiān", "musim semi"),
+            MatchPairItem("u49_s2_p1_q3_2", "夏天", "xiàtiān", "musim panas"),
+            MatchPairItem("u49_s2_p1_q3_3", "风", "fēng", "angin"),
+            MatchPairItem("u49_s2_p1_q3_4", "刮", "guā", "bertiup kencang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (musim panas -> xiàtiān)
     Exercise(
         id = "u49_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "musim semi",
+        sentenceWithBlank = "春天 (________)",
+        targetHanzi = "春天",
+        targetPinyin = "chūntiān",
+        correctAnswer = "chuntian",
+        keyboardKeys = listOf("c", "h", "u", "n", "t", "i", "a", "e", "o", "b", "d", "g"),
+        audioToSpeak = "春天"
+    ),
+    Exercise(
+        id = "u49_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "musim panas",
@@ -65,41 +75,93 @@ val bab49Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("x", "i", "a", "t", "n", "e", "o", "u", "b", "d", "g", "h"),
         audioToSpeak = "夏天"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u49_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Musim gugur adalah musim keemasan buah-buahan panen raya.",
-        targetHanzi = "秋天 是 水果 丰收 的 金色 季节 。",
-        targetPinyin = "Qiūtiān shì shuǐguǒ fēngshōu de jīnsè jìjié .",
-        wordChips = listOf("秋天:Qiūtiān", "是:shì", "水果:shuǐguǒ", "丰收:fēngshōu", "的:de", "金色:jīnsè", "季节:jìjié", "。:."),
-        correctAnswer = "秋天,是,水果,丰收,的,金色,季节,。",
-        illustrationRes = 0,
-        audioToSpeak = "秋天是农家收获丰硕果实、层林尽染的金色季节。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u49_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "南方 的 夏天 天气 往往 非常 炎热 。",
-        targetPinyin = "Nánfāng de xiàtiān tiānqì wǎngwǎng fēicháng yánrè .",
-        targetTranslation = "Musim panas di selatan cuacanya kerap amat terik.",
-        correctAnswer = "Nánfāng de xiàtiān tiānqì wǎngwǎng fēicháng yánrè .\n南方 的 夏天 天气 往往 非常 炎热 。",
+        targetHanzi = "春天 百花 盛开 真 漂亮",
+        targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
         options = listOf(
-            "Nánfāng de xiàtiān tiānqì wǎngwǎng fēicháng yánrè .\n南方 的 夏天 天气 往往 非常 炎热 。",
-            "Běifāng de dōngjì qìhòu jīngcháng jíqí yánhán .\n北方 的 冬季 气候 经常 极其 严寒 。",
-            "Gāoyuán de chūnjì qìwēn tōngcháng xiāngdāng liángshuǎng .\n高原 的 春季 气温 通常 相当 凉爽 。"
+            "Musim semi aneka bunga mekar sungguh indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "南方的夏天天气往往非常炎热。"
+        correctAnswer = "Musim semi aneka bunga mekar sungguh indah.",
+        audioToSpeak = "春天百花盛开真漂亮。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (秋天 -> musim gugur)
     Exercise(
         id = "u49_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天 天高气爽 适合 郊游",
+        targetPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
+        targetTranslation = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+        options = listOf(
+            "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+        audioToSpeak = "秋天天高气爽适合郊游。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "春天 百花 盛开 真 漂亮",
+        targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
+        sentenceWithBlank = "Musim semi aneka bunga mekar sungguh indah. (arti 春天 = ________)",
+        options = listOf("musim semi", "angin", "bertiup kencang", "sejuk"),
+        correctAnswer = "musim semi",
+        audioToSpeak = "春天百花盛开真漂亮。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
+        targetHanzi = "春天 百花 盛开 真 漂亮",
+        targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        wordChips = listOf("春天:Chūntiān", "百花:bǎihuā", "盛开:shèngkāi", "真:zhēn", "漂亮:piàoliang"),
+        correctAnswer = "春天,百花,盛开,真,漂亮",
+        illustrationRes = 0,
+        audioToSpeak = "春天百花盛开真漂亮。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+        targetHanzi = "秋天 天高气爽 适合 郊游",
+        targetPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
+        wordChips = listOf("秋天:Qiūtiān", "天高气爽:tiāngāoqìshuǎng", "适合:shìhé", "郊游:jiāoyóu"),
+        correctAnswer = "秋天,天高气爽,适合,郊游",
+        audioToSpeak = "秋天天高气爽适合郊游。"
+    )
+)
+
+val bab49Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u49_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夏天",
+        targetPinyin = "xiàtiān",
+        targetTranslation = "musim panas",
+        correctAnswer = "musim panas",
+        audioToSpeak = "夏天",
+        pictureOptions = listOf(
+                        PictureOption("u49_s2_p2_p1_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u49_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "秋天",
@@ -108,16 +170,37 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim gugur",
         audioToSpeak = "秋天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_opt7_1", "musim gugur", "", R.drawable.ic_weather_good, true),
-            PictureOption("u49_s2_p1_opt7_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u49_s2_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u49_s2_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
+                        PictureOption("u49_s2_p2_p2_1", "musim gugur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u49_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (musim gugur -> qiūtiān)
     Exercise(
-        id = "u49_s2_p1_q8",
+        id = "u49_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u49_s2_p2_q3_1", "夏天", "xiàtiān", "musim panas"),
+            MatchPairItem("u49_s2_p2_q3_2", "秋天", "qiūtiān", "musim gugur"),
+            MatchPairItem("u49_s2_p2_q3_3", "风", "fēng", "angin"),
+            MatchPairItem("u49_s2_p2_q3_4", "刮", "guā", "bertiup kencang")
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "musim panas",
+        sentenceWithBlank = "夏天 (________)",
+        targetHanzi = "夏天",
+        targetPinyin = "xiàtiān",
+        correctAnswer = "xiatian",
+        keyboardKeys = listOf("x", "i", "a", "t", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "夏天"
+    ),
+    Exercise(
+        id = "u49_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "musim gugur",
@@ -128,182 +211,71 @@ val bab49Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("q", "i", "u", "t", "a", "n", "e", "o", "b", "d", "g", "h"),
         audioToSpeak = "秋天"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Musim gugur daun maple di gunung memerah.)
-    Exercise(
-        id = "u49_s2_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Musim gugur daun maple di bukit semuanya berubah merah.",
-        targetHanzi = "秋天 山上 的 枫叶 全部 变红 了 。",
-        targetPinyin = "Qiūtiān shānshang de fēngyè quánbù biànhóng le .",
-        wordChips = listOf("秋天:Qiūtiān", "山上:shānshang", "的:de", "枫叶:fēngyè", "全部:quánbù", "变红:biànhóng", "了:le", "。:."),
-        correctAnswer = "秋天,山上,的,枫叶,全部,变红,了,。",
-        audioToSpeak = "秋天山上的枫叶全部变红了。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Panas & Gugur)
-    Exercise(
-        id = "u49_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u49_s2_p1_m10_1", "夏天", "xiàtiān", "musim panas"),
-            MatchPairItem("u49_s2_p1_m10_2", "秋天", "qiūtiān", "musim gugur"),
-            MatchPairItem("u49_s2_p1_m3", "枫叶", "fēngyè", "daun maple"),
-            MatchPairItem("u49_s2_p1_m4", "炎热", "yánrè", "terik panas")
-        )
-    )
-)
-
-val bab49Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (冬天 -> musim dingin)
-    Exercise(
-        id = "u49_s2_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "冬天",
-        targetPinyin = "dōngtiān",
-        targetTranslation = "musim dingin",
-        correctAnswer = "musim dingin",
-        audioToSpeak = "冬天",
-        pictureOptions = listOf(
-            PictureOption("u49_s2_p2_opt1", "musim dingin", "", R.drawable.art_weather_snow, true),
-            PictureOption("u49_s2_p2_opt2", "panas", "", R.drawable.art_weather_hot, false),
-            PictureOption("u49_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u49_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Musim dingin di utara sering turun salju.)
-    Exercise(
-        id = "u49_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Musim dingin di wilayah utara sering turun salju lebat.",
-        targetHanzi = "北方 的 冬天 经常 下 鹅毛 大雪 。",
-        targetPinyin = "Běifāng de dōngtiān jīngcháng xià émáo dàxuě .",
-        wordChips = listOf("北方:Běifāng", "的:de", "冬天:dōngtiān", "经常:jīngcháng", "下:xià", "鹅毛:émáo", "大雪:dàxuě", "。:."),
-        correctAnswer = "北方,的,冬天,经常,下,鹅毛,大雪,。",
-        audioToSpeak = "北方冬天白雪皑皑，江面被厚实的冰层牢牢冻住。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Dingin & Empat Musim)
-    Exercise(
-        id = "u49_s2_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u49_s2_p2_m1", "冬天", "dōngtiān", "musim dingin"),
-            MatchPairItem("u49_s2_p2_m2", "四季", "sìjì", "empat musim"),
-            MatchPairItem("u49_s2_p2_m3", "大雪", "dàxuě", "salju lebat"),
-            MatchPairItem("u49_s2_p2_m4", "气候", "qìhòu", "iklim hawa")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (musim dingin -> dōngtiān)
-    Exercise(
-        id = "u49_s2_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "musim dingin",
-        sentenceWithBlank = "冬天 (________)",
-        targetHanzi = "冬天",
-        targetPinyin = "dōngtiān",
-        correctAnswer = "dongtian",
-        keyboardKeys = listOf("d", "o", "n", "g", "t", "i", "a", "e", "u", "b", "h", "j"),
-        audioToSpeak = "冬天"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u49_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kota pantai ini sepanjang tahun empat musim iklimnya nyaman.",
-        targetHanzi = "这座 海滨 城市 一年 四季 气候 宜人 。",
-        targetPinyin = "Zhèzuò hǎibīn chéngshì yìnián sìjì qìhòu yírén .",
-        wordChips = listOf("这座:Zhèzuò", "海滨:hǎibīn", "城市:chéngshì", "一年:yìnián", "四季:sìjì", "气候:qìhòu", "宜人:yírén", "。:."),
-        correctAnswer = "这座,海滨,城市,一年,四季,气候,宜人,。",
-        illustrationRes = 0,
-        audioToSpeak = "这座海滨花园城市气候温暖湿润，一年四季都绿树成荫。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u49_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "寒冷 冬天 河面 结 了 厚厚 冰层 。",
-        targetPinyin = "Hánlěng dōngtiān hémiàn jié le hòuhòu bīngcéng .",
-        targetTranslation = "Musim dingin permukaan kali membeku es tebal.",
-        correctAnswer = "Hánlěng dōngtiān hémiàn jié le hòuhòu bīngcéng .\n寒冷 冬天 河面 结 了 厚厚 冰层 。",
+        targetHanzi = "夏天虽然 气温 较高但 傍晚去 海边吹风 非常惬意",
+        targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
+        targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
         options = listOf(
-            "Hánlěng dōngtiān hémiàn jié le hòuhòu bīngcéng .\n寒冷 冬天 河面 结 了 厚厚 冰层 。",
-            "Gānzào jìfēng línqū jī qǐ hòuhòu kūyè .\n干燥 季风 林区 积 起 厚厚 枯叶 。",
-            "Cháoshī yǔjì wādì jù qǐ wāngwāng shuǐwā .\n潮湿 雨季 洼地 聚 起 汪汪 水洼 。"
+            "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "寒冷冬天河面结了厚厚冰层。"
+        correctAnswer = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
+        audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (四季 -> empat musim)
     Exercise(
         id = "u49_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "四季",
-        targetPinyin = "sìjì",
-        targetTranslation = "empat musim",
-        correctAnswer = "empat musim",
-        audioToSpeak = "四季",
-        pictureOptions = listOf(
-            PictureOption("u49_s2_p2_opt7_1", "empat musim", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u49_s2_p2_opt7_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u49_s2_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u49_s2_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我最喜欢 秋天满山 红叶像 油画 一样 迷人",
+        targetPinyin = "Wǒzuìxǐhuan qiūtiānmǎnshān hóngyèxiàng yóuhuà yíyàng mírén",
+        targetTranslation = "Saya paling suka musim gugur, daun merah di bukit memesona seperti lukisan.",
+        options = listOf(
+            "Saya paling suka musim gugur, daun merah di bukit memesona seperti lukisan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya paling suka musim gugur, daun merah di bukit memesona seperti lukisan.",
+        audioToSpeak = "我最喜欢秋天满山红叶像油画一样迷人。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (empat musim -> sìjì)
     Exercise(
         id = "u49_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "empat musim",
-        sentenceWithBlank = "四季 (________)",
-        targetHanzi = "四季",
-        targetPinyin = "sìjì",
-        correctAnswer = "siji",
-        keyboardKeys = listOf("s", "i", "j", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
-        audioToSpeak = "四季"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "夏天虽然 气温 较高但 傍晚去 海边吹风 非常惬意",
+        targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
+        targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
+        sentenceWithBlank = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman. (arti 夏天 = ________)",
+        options = listOf("musim panas", "angin", "bertiup kencang", "sejuk"),
+        correctAnswer = "musim panas",
+        audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Empat musim setahun hadirkan panorama menawan.)
     Exercise(
         id = "u49_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Empat musim setahun menampilkan pemandangan kaya memikat.",
-        targetHanzi = "一年 四季 展现 出 丰富 迷人 景色 。",
-        targetPinyin = "Yìnián sìjì zhǎnxiàn chū fēngfù mírén jǐngsè .",
-        wordChips = listOf("一年:Yìnián", "四季:sìjì", "展现:zhǎnxiàn", "出:chū", "丰富:fēngfù", "迷人:mírén", "景色:jǐngsè", "。:."),
-        correctAnswer = "一年,四季,展现,出,丰富,迷人,景色,。",
-        audioToSpeak = "一年四季展现出丰富迷人景色。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
+        targetHanzi = "夏天虽然 气温 较高但 傍晚去 海边吹风 非常惬意",
+        targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
+        wordChips = listOf("夏天虽然:Xiàtiānsuīrán", "气温:qìwēn", "较高但:jiàogāodàn", "傍晚去:bàngwǎnqù", "海边吹风:hǎibiānchuīfēng", "非常惬意:fēichángqièyì"),
+        correctAnswer = "夏天虽然,气温,较高但,傍晚去,海边吹风,非常惬意",
+        illustrationRes = 0,
+        audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Dingin & Empat Musim)
     Exercise(
-        id = "u49_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u49_s2_p2_m10_1", "冬天", "dōngtiān", "musim dingin"),
-            MatchPairItem("u49_s2_p2_m10_2", "四季", "sìjì", "empat musim"),
-            MatchPairItem("u49_s2_p2_m3", "景色", "jǐngsè", "pemandangan"),
-            MatchPairItem("u49_s2_p2_m4", "宜人", "yírén", "menyenangkan")
-        )
+        id = "u49_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya paling suka musim gugur, daun merah di bukit memesona seperti lukisan.",
+        targetHanzi = "我最喜欢 秋天满山 红叶像 油画 一样 迷人",
+        targetPinyin = "Wǒzuìxǐhuan qiūtiānmǎnshān hóngyèxiàng yóuhuà yíyàng mírén",
+        wordChips = listOf("我最喜欢:Wǒzuìxǐhuan", "秋天满山:qiūtiānmǎnshān", "红叶像:hóngyèxiàng", "油画:yóuhuà", "一样:yíyàng", "迷人:mírén"),
+        correctAnswer = "我最喜欢,秋天满山,红叶像,油画,一样,迷人",
+        audioToSpeak = "我最喜欢秋天满山红叶像油画一样迷人。"
     )
 )

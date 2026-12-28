@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 46 - Stage 7: Terkenal & Kuda
+ * Kosakata: 有名 (yǒumíng), 马 (mǎ)
+ */
+
+val bab46Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u46_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有名",
+        targetPinyin = "yǒumíng",
+        targetTranslation = "terkenal / masyhur",
+        correctAnswer = "terkenal / masyhur",
+        audioToSpeak = "有名",
+        pictureOptions = listOf(
+                        PictureOption("u46_s7_p1_p1_1", "terkenal / masyhur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u46_s7_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u46_s7_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "马",
+        targetPinyin = "mǎ",
+        targetTranslation = "kuda",
+        correctAnswer = "kuda",
+        audioToSpeak = "马",
+        pictureOptions = listOf(
+                        PictureOption("u46_s7_p1_p2_1", "kuda", "", R.drawable.art_nature_bird, true),
+            PictureOption("u46_s7_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u46_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u46_s7_p1_q3_1", "有名", "yǒumíng", "terkenal / masyhur"),
+            MatchPairItem("u46_s7_p1_q3_2", "马", "mǎ", "kuda"),
+            MatchPairItem("u46_s7_p1_q3_3", "比赛", "bǐsài", "pertandingan / lomba"),
+            MatchPairItem("u46_s7_p1_q3_4", "运动会", "yùndònghuì", "pekan olahraga")
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terkenal / masyhur",
+        sentenceWithBlank = "有名 (________)",
+        targetHanzi = "有名",
+        targetPinyin = "yǒumíng",
+        correctAnswer = "youming",
+        keyboardKeys = listOf("y", "o", "u", "m", "i", "n", "g", "a", "e", "b", "d", "h"),
+        audioToSpeak = "有名"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kuda",
+        sentenceWithBlank = "马 (________)",
+        targetHanzi = "马",
+        targetPinyin = "mǎ",
+        correctAnswer = "ma",
+        keyboardKeys = listOf("m", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "马"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他是 位很 有名 的 教练",
+        targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
+        options = listOf(
+            "Ia adalah seorang pelatih yang sangat terkenal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ia adalah seorang pelatih yang sangat terkenal.",
+        audioToSpeak = "他是位很有名的教练。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "草原 上几 匹马 正在 奔跑",
+        targetPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
+        targetTranslation = "Di padang rumput beberapa ekor kuda sedang berlari.",
+        options = listOf(
+            "Di padang rumput beberapa ekor kuda sedang berlari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di padang rumput beberapa ekor kuda sedang berlari.",
+        audioToSpeak = "草原上几匹马正在奔跑。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他是 位很 有名 的 教练",
+        targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
+        sentenceWithBlank = "Ia adalah seorang pelatih yang sangat terkenal. (arti 有名 = ________)",
+        options = listOf("terkenal", "pertandingan", "pekan olahraga", "atlet"),
+        correctAnswer = "terkenal",
+        audioToSpeak = "他是位很有名的教练。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
+        targetHanzi = "他是 位很 有名 的 教练",
+        targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        wordChips = listOf("他是:Tāshì", "位很:wèihěn", "有名:yǒumíng", "的:de", "教练:jiàoliàn"),
+        correctAnswer = "他是,位很,有名,的,教练",
+        illustrationRes = 0,
+        audioToSpeak = "他是位很有名的教练。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di padang rumput beberapa ekor kuda sedang berlari.",
+        targetHanzi = "草原 上几 匹马 正在 奔跑",
+        targetPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
+        wordChips = listOf("草原:Cǎoyuán", "上几:shàngjǐ", "匹马:pǐmǎ", "正在:zhèngzài", "奔跑:bēnpǎo"),
+        correctAnswer = "草原,上几,匹马,正在,奔跑",
+        audioToSpeak = "草原上几匹马正在奔跑。"
+    )
+)
+
+val bab46Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u46_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有名",
+        targetPinyin = "yǒumíng",
+        targetTranslation = "terkenal / masyhur",
+        correctAnswer = "terkenal / masyhur",
+        audioToSpeak = "有名",
+        pictureOptions = listOf(
+                        PictureOption("u46_s7_p2_p1_1", "terkenal / masyhur", "", R.drawable.art_edu_study, true),
+            PictureOption("u46_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u46_s7_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "马",
+        targetPinyin = "mǎ",
+        targetTranslation = "kuda",
+        correctAnswer = "kuda",
+        audioToSpeak = "马",
+        pictureOptions = listOf(
+                        PictureOption("u46_s7_p2_p2_1", "kuda", "", R.drawable.art_nature_bird, true),
+            PictureOption("u46_s7_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u46_s7_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u46_s7_p2_q3_1", "有名", "yǒumíng", "terkenal / masyhur"),
+            MatchPairItem("u46_s7_p2_q3_2", "马", "mǎ", "kuda"),
+            MatchPairItem("u46_s7_p2_q3_3", "比赛", "bǐsài", "pertandingan / lomba"),
+            MatchPairItem("u46_s7_p2_q3_4", "运动会", "yùndònghuì", "pekan olahraga")
+        )
+    ),
+    Exercise(
+        id = "u46_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terkenal / masyhur",
+        sentenceWithBlank = "有名 (________)",
+        targetHanzi = "有名",
+        targetPinyin = "yǒumíng",
+        correctAnswer = "youming",
+        keyboardKeys = listOf("y", "o", "u", "m", "i", "n", "g", "a", "e", "b", "d", "h"),
+        audioToSpeak = "有名"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kuda",
+        sentenceWithBlank = "马 (________)",
+        targetHanzi = "马",
+        targetPinyin = "mǎ",
+        correctAnswer = "ma",
+        keyboardKeys = listOf("m", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "马"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座城市 因为每年 举办国际 马拉松 比赛而 十分有名",
+        targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
+        targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
+        options = listOf(
+            "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
+        audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "去年暑假去 内蒙古 旅游时我 第一次 体验 了骑马",
+        targetPinyin = "Qùniánshǔjiàqù Nèiměnggǔ lǚyóushíwǒ dìyīcì tǐyàn leqímǎ",
+        targetTranslation = "Liburan musim panas lalu ke Mongolia Dalam saya pertama kali mencoba menunggang kuda.",
+        options = listOf(
+            "Liburan musim panas lalu ke Mongolia Dalam saya pertama kali mencoba menunggang kuda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Liburan musim panas lalu ke Mongolia Dalam saya pertama kali mencoba menunggang kuda.",
+        audioToSpeak = "去年暑假去内蒙古旅游时我第一次体验了骑马。"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这座城市 因为每年 举办国际 马拉松 比赛而 十分有名",
+        targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
+        targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
+        sentenceWithBlank = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional. (arti 有名 = ________)",
+        options = listOf("terkenal", "pertandingan", "pekan olahraga", "atlet"),
+        correctAnswer = "terkenal",
+        audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
+        targetHanzi = "这座城市 因为每年 举办国际 马拉松 比赛而 十分有名",
+        targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
+        wordChips = listOf("这座城市:Zhèzuòchéngshì", "因为每年:yīnwèiměinián", "举办国际:jǔbànguójì", "马拉松:mǎlāsōng", "比赛而:bǐsàiér", "十分有名:shífēnyǒumíng"),
+        correctAnswer = "这座城市,因为每年,举办国际,马拉松,比赛而,十分有名",
+        illustrationRes = 0,
+        audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"
+    ),
+    Exercise(
+        id = "u46_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Liburan musim panas lalu ke Mongolia Dalam saya pertama kali mencoba menunggang kuda.",
+        targetHanzi = "去年暑假去 内蒙古 旅游时我 第一次 体验 了骑马",
+        targetPinyin = "Qùniánshǔjiàqù Nèiměnggǔ lǚyóushíwǒ dìyīcì tǐyàn leqímǎ",
+        wordChips = listOf("去年暑假去:Qùniánshǔjiàqù", "内蒙古:Nèiměnggǔ", "旅游时我:lǚyóushíwǒ", "第一次:dìyīcì", "体验:tǐyàn", "了骑马:leqímǎ"),
+        correctAnswer = "去年暑假去,内蒙古,旅游时我,第一次,体验,了骑马",
+        audioToSpeak = "去年暑假去内蒙古旅游时我第一次体验了骑马。"
+    )
+)

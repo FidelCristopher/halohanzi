@@ -1,15 +1,31 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 18 - Stage 1: Warna & Merah
+ * Kosakata: 颜色 (yánsè), 红色 (hóngsè)
+ */
 
 val bab18Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (红色 -> warna merah)
     Exercise(
         id = "u18_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "颜色",
+        targetPinyin = "yánsè",
+        targetTranslation = "warna",
+        correctAnswer = "warna",
+        audioToSpeak = "颜色",
+        pictureOptions = listOf(
+                        PictureOption("u18_s1_p1_p1_1", "warna", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s1_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u18_s1_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+        )
+    ),
+    Exercise(
+        id = "u18_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "红色",
@@ -18,41 +34,23 @@ val bab18Stage1Part1Exercises = listOf(
         correctAnswer = "warna merah",
         audioToSpeak = "红色",
         pictureOptions = listOf(
-            PictureOption("u18_s1_p1_opt1", "warna merah", "", R.drawable.ic_color_red, true),
-            PictureOption("u18_s1_p1_opt2", "warna putih", "", R.drawable.ic_color_white, false),
-            PictureOption("u18_s1_p1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s1_p1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+                        PictureOption("u18_s1_p1_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s1_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u18_s1_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kamu suka warna apa?)
-    Exercise(
-        id = "u18_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu suka warna apa?",
-        targetHanzi = "你 喜欢 什么 颜色？",
-        targetPinyin = "Nǐ xǐhuan shénme yánsè?",
-        wordChips = listOf("你:nǐ", "喜欢:xǐhuan", "什么:shénme", "颜色？:yánsè?", "红色:hóngsè"),
-        correctAnswer = "你,喜欢,什么,颜色？",
-        audioToSpeak = "你喜欢什么颜色？"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Warna & Merah Putih)
     Exercise(
         id = "u18_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s1_p1_m1", "颜色", "yánsè", "warna"),
-            MatchPairItem("u18_s1_p1_m2", "红色", "hóngsè", "warna merah"),
-            MatchPairItem("u18_s1_p1_m3", "白色", "báisè", "warna putih"),
-            MatchPairItem("u18_s1_p1_m4", "喜欢", "xǐhuan", "menyukai")
+            MatchPairItem("u18_s1_p1_q3_1", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s1_p1_q3_2", "红色", "hóngsè", "warna merah"),
+            MatchPairItem("u18_s1_p1_q3_3", "白色", "báisè", "warna putih"),
+            MatchPairItem("u18_s1_p1_q3_4", "黑色", "hēisè", "warna hitam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (warna -> yánsè)
     Exercise(
         id = "u18_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,59 +63,8 @@ val bab18Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "a", "n", "s", "e", "i", "o", "u", "b", "d", "g", "h"),
         audioToSpeak = "颜色"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya membeli sehelai baju warna merah.",
-        targetHanzi = "我 买 了 一 件 红色 的 衣服。",
-        targetPinyin = "Wǒ mǎi le yí jiàn hóngsè de yīfu.",
-        wordChips = listOf("我:wǒ", "买:mǎi", "了:le", "一:yí", "件:jiàn", "红色:hóngsè", "的:de", "衣服。:yīfu."),
-        correctAnswer = "我,买,了,一,件,红色,的,衣服。",
-        illustrationRes = 0,
-        audioToSpeak = "我买了一件红色的衣服。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u18_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "那 辆 白色 的 车 很 漂亮。",
-        targetPinyin = "Nà liàng báisè de chē hěn piàoliang.",
-        targetTranslation = "Mobil berwarna putih itu sangat indah.",
-        correctAnswer = "Nà liàng báisè de chē hěn piàoliang.\n那 辆 白色 的 车 很 漂亮。",
-        options = listOf(
-            "Nà liàng báisè de chē hěn piàoliang.\n那 辆 白色 的 车 很 漂亮。",
-            "Nà liàng hēisè de chē hěn piàoliang.\n那 辆 黑色 的 车 很 漂亮。",
-            "Zhè liàng báisè de chē hěn piàoliang.\n这 辆 白色 的 车 很 漂亮。"
-        ),
-        audioToSpeak = "那辆白色的车很漂亮。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (白色 -> warna putih)
-    Exercise(
-        id = "u18_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "白色",
-        targetPinyin = "báisè",
-        targetTranslation = "warna putih",
-        correctAnswer = "warna putih",
-        audioToSpeak = "白色",
-        pictureOptions = listOf(
-            PictureOption("u18_s1_p1_opt7_1", "warna putih", "", R.drawable.ic_color_white, true),
-            PictureOption("u18_s1_p1_opt7_2", "warna merah", "", R.drawable.ic_color_red, false),
-            PictureOption("u18_s1_p1_opt7_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s1_p1_opt7_4", "tas", "", R.drawable.art_cloth_bag, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (warna merah -> hóngsè)
-    Exercise(
-        id = "u18_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "warna merah",
@@ -128,182 +75,207 @@ val bab18Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("h", "o", "n", "g", "s", "e", "a", "i", "u", "b", "d", "j"),
         audioToSpeak = "红色"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya paling suka warna putih.)
+    Exercise(
+        id = "u18_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 喜欢 什么 颜色",
+        targetPinyin = "Nǐ xǐhuan shénme yánsè",
+        targetTranslation = "Kamu suka warna apa?",
+        options = listOf(
+            "Kamu suka warna apa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kamu suka warna apa?",
+        audioToSpeak = "你喜欢什么颜色。"
+    ),
+    Exercise(
+        id = "u18_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "红色 显得 很 喜庆",
+        targetPinyin = "Hóngsè xiǎnde hěn xǐqìng",
+        targetTranslation = "Warna merah terlihat sangat meriah.",
+        options = listOf(
+            "Warna merah terlihat sangat meriah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Warna merah terlihat sangat meriah.",
+        audioToSpeak = "红色显得很喜庆。"
+    ),
+    Exercise(
+        id = "u18_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 喜欢 什么 颜色",
+        targetPinyin = "Nǐ xǐhuan shénme yánsè",
+        targetTranslation = "Kamu suka warna apa?",
+        sentenceWithBlank = "Kamu suka warna apa? (arti 颜色 = ________)",
+        options = listOf("warna", "warna merah", "warna putih", "warna hitam"),
+        correctAnswer = "warna",
+        audioToSpeak = "你喜欢什么颜色。"
+    ),
     Exercise(
         id = "u18_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya paling suka warna putih.",
-        targetHanzi = "我 最 喜欢 白色。",
-        targetPinyin = "Wǒ zuì xǐhuan báisè.",
-        wordChips = listOf("我:wǒ", "最:zuì", "喜欢:xǐhuan", "白色。:báisè.", "红色:hóngsè"),
-        correctAnswer = "我,最,喜欢,白色。",
-        audioToSpeak = "我最喜欢白色。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kamu suka warna apa?",
+        targetHanzi = "你 喜欢 什么 颜色",
+        targetPinyin = "Nǐ xǐhuan shénme yánsè",
+        wordChips = listOf("你:Nǐ", "喜欢:xǐhuan", "什么:shénme", "颜色:yánsè"),
+        correctAnswer = "你,喜欢,什么,颜色",
+        illustrationRes = 0,
+        audioToSpeak = "你喜欢什么颜色。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Warna 1)
     Exercise(
-        id = "u18_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s1_p1_m10_1", "红色", "hóngsè", "warna merah"),
-            MatchPairItem("u18_s1_p1_m10_2", "白色", "báisè", "warna putih"),
-            MatchPairItem("u18_s1_p1_m10_3", "衣服", "yīfu", "pakaian"),
-            MatchPairItem("u18_s1_p1_m10_4", "漂亮", "piàoliang", "cantik / indah")
-        )
+        id = "u18_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Warna merah terlihat sangat meriah.",
+        targetHanzi = "红色 显得 很 喜庆",
+        targetPinyin = "Hóngsè xiǎnde hěn xǐqìng",
+        wordChips = listOf("红色:Hóngsè", "显得:xiǎnde", "很:hěn", "喜庆:xǐqìng"),
+        correctAnswer = "红色,显得,很,喜庆",
+        audioToSpeak = "红色显得很喜庆。"
     )
 )
 
 val bab18Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (黑色 -> warna hitam)
     Exercise(
         id = "u18_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "黑色",
-        targetPinyin = "hēisè",
-        targetTranslation = "warna hitam",
-        correctAnswer = "warna hitam",
-        audioToSpeak = "黑色",
+        targetHanzi = "颜色",
+        targetPinyin = "yánsè",
+        targetTranslation = "warna",
+        correctAnswer = "warna",
+        audioToSpeak = "颜色",
         pictureOptions = listOf(
-            PictureOption("u18_s1_p2_opt1", "warna hitam", "", R.drawable.ic_color_black, true),
-            PictureOption("u18_s1_p2_opt2", "warna hijau", "", R.drawable.ic_color_green, false),
-            PictureOption("u18_s1_p2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s1_p2_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+                        PictureOption("u18_s1_p2_p1_1", "warna", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s1_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u18_s1_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia mengenakan jam tangan hitam.)
     Exercise(
         id = "u18_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia memakai jam tangan hitam.",
-        targetHanzi = "他 戴 着 黑色 的 手表。",
-        targetPinyin = "Tā dài zhe hēisè de shǒubiǎo.",
-        wordChips = listOf("他:tā", "戴:dài", "着:zhe", "黑色:hēisè", "的:de", "手表。:shǒubiǎo.", "白色:báisè"),
-        correctAnswer = "他,戴,着,黑色,的,手表。",
-        audioToSpeak = "他戴着黑色的手表。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "红色",
+        targetPinyin = "hóngsè",
+        targetTranslation = "warna merah",
+        correctAnswer = "warna merah",
+        audioToSpeak = "红色",
+        pictureOptions = listOf(
+                        PictureOption("u18_s1_p2_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s1_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u18_s1_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Hitam & Hijau)
     Exercise(
-        id = "u18_s1_p2_m3",
+        id = "u18_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s1_p2_m1", "黑色", "hēisè", "warna hitam"),
-            MatchPairItem("u18_s1_p2_m2", "绿色", "lǜsè", "warna hijau"),
-            MatchPairItem("u18_s1_p2_m3", "树上", "shùshang", "di atas pohon"),
-            MatchPairItem("u18_s1_p2_m4", "春天", "chūntiān", "musim semi")
+            MatchPairItem("u18_s1_p2_q3_1", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s1_p2_q3_2", "红色", "hóngsè", "warna merah"),
+            MatchPairItem("u18_s1_p2_q3_3", "白色", "báisè", "warna putih"),
+            MatchPairItem("u18_s1_p2_q3_4", "黑色", "hēisè", "warna hitam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (warna hitam -> hēisè)
     Exercise(
         id = "u18_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "warna hitam",
-        sentenceWithBlank = "黑色 (________)",
-        targetHanzi = "黑色",
-        targetPinyin = "hēisè",
-        correctAnswer = "heise",
-        keyboardKeys = listOf("h", "e", "i", "s", "a", "o", "u", "b", "d", "g", "j", "l"),
-        audioToSpeak = "黑色"
+        targetTranslation = "warna",
+        sentenceWithBlank = "颜色 (________)",
+        targetHanzi = "颜色",
+        targetPinyin = "yánsè",
+        correctAnswer = "yanse",
+        keyboardKeys = listOf("y", "a", "n", "s", "e", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "颜色"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di musim semi dedaunan semua berwarna hijau.",
-        targetHanzi = "春天 树上 都是 绿色 的。",
-        targetPinyin = "Chūntiān shùshang dōushì lǜsè de.",
-        wordChips = listOf("春天:chūntiān", "树上:shùshang", "都是:dōushì", "绿色:lǜsè", "的。:de.", "黑色:hēisè"),
-        correctAnswer = "春天,树上,都是,绿色,的。",
-        illustrationRes = 0,
-        audioToSpeak = "春天树上都是绿色的。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "warna merah",
+        sentenceWithBlank = "红色 (________)",
+        targetHanzi = "红色",
+        targetPinyin = "hóngsè",
+        correctAnswer = "hongse",
+        keyboardKeys = listOf("h", "o", "n", "g", "s", "e", "a", "i", "u", "b", "d", "j"),
+        audioToSpeak = "红色"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u18_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 条 黑色 的 裤子 很 便宜。",
-        targetPinyin = "Zhè tiáo hēisè de kùzi hěn piányi.",
-        targetTranslation = "Celana hitam ini sangat murah.",
-        correctAnswer = "Zhè tiáo hēisè de kùzi hěn piányi.\n这 条 黑色 的 裤子 很 便宜。",
+        targetHanzi = "这件 外套 有三 种 不同 颜色",
+        targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
+        targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
         options = listOf(
-            "Zhè tiáo hēisè de kùzi hěn piányi.\n这 条 黑色 的 裤子 很 便宜。",
-            "Zhè tiáo báisè de kùzi hěn piányi.\n这 条 白色 的 裤子 很 便宜。",
-            "Zhè tiáo hēisè de kùzi hěn guì.\n这 条 黑色 的 裤子 很 贵。"
+            "Jaket ini tersedia dalam tiga warna berbeda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这条黑色的裤子很便宜。"
+        correctAnswer = "Jaket ini tersedia dalam tiga warna berbeda.",
+        audioToSpeak = "这件外套有三种不同颜色。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (绿色 -> warna hijau)
     Exercise(
         id = "u18_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "绿色",
-        targetPinyin = "lǜsè",
-        targetTranslation = "warna hijau",
-        correctAnswer = "warna hijau",
-        audioToSpeak = "绿色",
-        pictureOptions = listOf(
-            PictureOption("u18_s1_p2_opt7_1", "warna hijau", "", R.drawable.ic_color_green, true),
-            PictureOption("u18_s1_p2_opt7_2", "warna hitam", "", R.drawable.ic_color_black, false),
-            PictureOption("u18_s1_p2_opt7_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s1_p2_opt7_4", "tas", "", R.drawable.art_cloth_bag, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春节时 大家 喜欢 穿 红色 衣服",
+        targetPinyin = "Chūnjiéshí dàjiā xǐhuan chuān hóngsè yīfu",
+        targetTranslation = "Saat Imlek orang-orang suka memakai baju warna merah.",
+        options = listOf(
+            "Saat Imlek orang-orang suka memakai baju warna merah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat Imlek orang-orang suka memakai baju warna merah.",
+        audioToSpeak = "春节时大家喜欢穿红色衣服。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (warna hijau -> lǜsè)
     Exercise(
         id = "u18_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "warna hijau",
-        sentenceWithBlank = "绿色 (________)",
-        targetHanzi = "绿色",
-        targetPinyin = "lǜsè",
-        correctAnswer = "lvse",
-        keyboardKeys = listOf("l", "v", "s", "e", "a", "i", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "绿色"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这件 外套 有三 种 不同 颜色",
+        targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
+        targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
+        sentenceWithBlank = "Jaket ini tersedia dalam tiga warna berbeda. (arti 颜色 = ________)",
+        options = listOf("warna", "warna merah", "warna putih", "warna hitam"),
+        correctAnswer = "warna",
+        audioToSpeak = "这件外套有三种不同颜色。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu menyukai teh hijau.)
     Exercise(
         id = "u18_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu suka minum teh hijau.",
-        targetHanzi = "妈妈 喜欢 喝 绿茶。",
-        targetPinyin = "Māma xǐhuan hē lǜchá.",
-        wordChips = listOf("妈妈:māma", "喜欢:xǐhuan", "喝:hē", "绿茶。:lǜchá.", "红茶:hóngchá"),
-        correctAnswer = "妈妈,喜欢,喝,绿茶。",
-        audioToSpeak = "妈妈喜欢喝绿茶。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
+        targetHanzi = "这件 外套 有三 种 不同 颜色",
+        targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
+        wordChips = listOf("这件:Zhèjiàn", "外套:wàitào", "有三:yǒusān", "种:zhǒng", "不同:bùtóng", "颜色:yánsè"),
+        correctAnswer = "这件,外套,有三,种,不同,颜色",
+        illustrationRes = 0,
+        audioToSpeak = "这件外套有三种不同颜色。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Warna Lengkap)
     Exercise(
-        id = "u18_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s1_p2_m10_1", "黑色", "hēisè", "warna hitam"),
-            MatchPairItem("u18_s1_p2_m10_2", "绿色", "lǜsè", "warna hijau"),
-            MatchPairItem("u18_s1_p2_m10_3", "绿茶", "lǜchá", "teh hijau"),
-            MatchPairItem("u18_s1_p2_m10_4", "便宜", "piányi", "murah")
-        )
+        id = "u18_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat Imlek orang-orang suka memakai baju warna merah.",
+        targetHanzi = "春节时 大家 喜欢 穿 红色 衣服",
+        targetPinyin = "Chūnjiéshí dàjiā xǐhuan chuān hóngsè yīfu",
+        wordChips = listOf("春节时:Chūnjiéshí", "大家:dàjiā", "喜欢:xǐhuan", "穿:chuān", "红色:hóngsè", "衣服:yīfu"),
+        correctAnswer = "春节时,大家,喜欢,穿,红色,衣服",
+        audioToSpeak = "春节时大家喜欢穿红色衣服。"
     )
 )

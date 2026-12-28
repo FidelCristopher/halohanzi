@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 38 - Stage 1: Mobil, Sepeda & Kereta Cepat
+ * Kosakata: 汽车 (qìchē), 自行车 (zìxíngchē), 高铁 (gāotiě)
+ */
 
 val bab38Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (汽车 -> mobil)
     Exercise(
         id = "u38_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,41 +19,38 @@ val bab38Stage1Part1Exercises = listOf(
         correctAnswer = "mobil",
         audioToSpeak = "汽车",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p1_opt1", "mobil", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s1_p1_opt2", "bus", "", R.drawable.ic_trans_bus, false),
-            PictureOption("u38_s1_p1_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
-            PictureOption("u38_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u38_s1_p1_p1_1", "mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u38_s1_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u38_s1_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Paman baru saja membeli mobil putih.)
     Exercise(
         id = "u38_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Paman baru saja membeli sebuah mobil putih.",
-        targetHanzi = "叔叔 刚 买 了 一 辆 白色 汽车 。",
-        targetPinyin = "Shūshu gāng mǎi le yí liàng báisè qìchē .",
-        wordChips = listOf("叔叔:shūshu", "刚:gāng", "买:mǎi", "了:le", "一:yí", "辆:liàng", "白色:báisè", "汽车:qìchē", "。:."),
-        correctAnswer = "叔叔,刚,买,了,一,辆,白色,汽车,。",
-        audioToSpeak = "叔叔最近刚买了一辆崭新的白色汽车。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自行车",
+        targetPinyin = "zìxíngchē",
+        targetTranslation = "sepeda",
+        correctAnswer = "sepeda",
+        audioToSpeak = "自行车",
+        pictureOptions = listOf(
+                        PictureOption("u38_s1_p1_p2_1", "sepeda", "", R.drawable.art_trans_car, true),
+            PictureOption("u38_s1_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u38_s1_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Mobil & Sepeda)
     Exercise(
         id = "u38_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u38_s1_p1_m1", "汽车", "qìchē", "mobil"),
-            MatchPairItem("u38_s1_p1_m2", "自行车", "zìxíngchē", "sepeda"),
-            MatchPairItem("u38_s1_p1_m3", "白色", "báisè", "warna putih"),
-            MatchPairItem("u38_s1_p1_m4", "方便", "fāngbiàn", "praktis / mudah")
+            MatchPairItem("u38_s1_p1_q3_1", "汽车", "qìchē", "mobil"),
+            MatchPairItem("u38_s1_p1_q3_2", "自行车", "zìxíngchē", "sepeda"),
+            MatchPairItem("u38_s1_p1_q3_3", "高铁", "gāotiě", "kereta cepat"),
+            MatchPairItem("u38_s1_p1_q3_4", "船", "chuán", "kapal / perahu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mobil -> qìchē)
     Exercise(
         id = "u38_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,59 +63,8 @@ val bab38Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("q", "i", "c", "h", "e", "a", "o", "u", "b", "d", "g", "j"),
         audioToSpeak = "汽车"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u38_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di kota bersepeda sangat praktis.",
-        targetHanzi = "在 城市 里 骑 自行车 很 方便 。",
-        targetPinyin = "Zài chéngshì lǐ qí zìxíngchē hěn fāngbiàn .",
-        wordChips = listOf("在:zài", "城市:chéngshì", "里:lǐ", "骑:qí", "自行车:zìxíngchē", "很:hěn", "方便:fāngbiàn", "。:."),
-        correctAnswer = "在,城市,里,骑,自行车,很,方便,。",
-        illustrationRes = 0,
-        audioToSpeak = "在城市里骑自行车很方便。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u38_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 每天 骑 自行车 去 公司 上班 。",
-        targetPinyin = "Tā měitiān qí zìxíngchē qù gōngsī shàngbān .",
-        targetTranslation = "Dia setiap hari bersepeda pergi bekerja di kantor.",
-        correctAnswer = "Tā měitiān qí zìxíngchē qù gōngsī shàngbān .\n他 每天 骑 自行车 去 公司 上班 。",
-        options = listOf(
-            "Tā měitiān qí zìxíngchē qù gōngsī shàngbān .\n他 每天 骑 自行车 去 公司 上班 。",
-            "Tā měitiān zuò dìtiě qù gōngsī shàngbān .\n他 每天 坐 地铁 去 公司 上班 。",
-            "Tā jīngcháng chéng gōngjiāochē qù xuéxiào shàngkè .\n他 经常 乘 公交车 去 学校 上课 。"
-        ),
-        audioToSpeak = "他每天骑自行车去公司上班。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (自行车 -> sepeda)
-    Exercise(
-        id = "u38_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "自行车",
-        targetPinyin = "zìxíngchē",
-        targetTranslation = "sepeda",
-        correctAnswer = "sepeda",
-        audioToSpeak = "自行车",
-        pictureOptions = listOf(
-            PictureOption("u38_s1_p1_opt7_1", "sepeda", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s1_p1_opt7_2", "bus", "", R.drawable.ic_trans_bus, false),
-            PictureOption("u38_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u38_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (sepeda -> zìxíngchē)
-    Exercise(
-        id = "u38_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "sepeda",
@@ -128,39 +75,93 @@ val bab38Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("z", "i", "x", "n", "g", "c", "h", "e", "a", "o", "u", "b"),
         audioToSpeak = "自行车"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ayah mengendarai mobil antar adik ke sekolah.)
+    Exercise(
+        id = "u38_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坐 高铁 既快 又 稳",
+        targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
+        options = listOf(
+            "Naik kereta cepat selain cepat juga stabil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Naik kereta cepat selain cepat juga stabil.",
+        audioToSpeak = "坐高铁既快又稳。"
+    ),
+    Exercise(
+        id = "u38_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 每天 骑 自行车 上班",
+        targetPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
+        targetTranslation = "Saya setiap hari naik sepeda ke kantor.",
+        options = listOf(
+            "Saya setiap hari naik sepeda ke kantor.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya setiap hari naik sepeda ke kantor.",
+        audioToSpeak = "我每天骑自行车上班。"
+    ),
+    Exercise(
+        id = "u38_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "坐 高铁 既快 又 稳",
+        targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
+        sentenceWithBlank = "Naik kereta cepat selain cepat juga stabil. (arti 汽车 = ________)",
+        options = listOf("mobil", "sepeda", "kereta cepat", "kapal"),
+        correctAnswer = "mobil",
+        audioToSpeak = "坐高铁既快又稳。"
+    ),
     Exercise(
         id = "u38_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ayah mengendarai mobil mengantar adik ke sekolah.",
-        targetHanzi = "爸爸 开 汽车 送 弟弟 去 学校 。",
-        targetPinyin = "Bàba kāi qìchē sòng dìdi qù xuéxiào .",
-        wordChips = listOf("爸爸:bàba", "开:kāi", "汽车:qìchē", "送:sòng", "弟弟:dìdi", "去:qù", "学校:xuéxiào", "。:."),
-        correctAnswer = "爸爸,开,汽车,送,弟弟,去,学校,。",
-        audioToSpeak = "爸爸开汽车送弟弟去学校。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
+        targetHanzi = "坐 高铁 既快 又 稳",
+        targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        wordChips = listOf("坐:Zuò", "高铁:gāotiě", "既快:jìkuài", "又:yòu", "稳:wěn"),
+        correctAnswer = "坐,高铁,既快,又,稳",
+        illustrationRes = 0,
+        audioToSpeak = "坐高铁既快又稳。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Mobil & Sepeda)
     Exercise(
-        id = "u38_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u38_s1_p1_m10_1", "汽车", "qìchē", "mobil"),
-            MatchPairItem("u38_s1_p1_m2", "自行车", "zìxíngchē", "sepeda"),
-            MatchPairItem("u38_s1_p1_m3", "学校", "xuéxiào", "sekolah"),
-            MatchPairItem("u38_s1_p1_m4", "上班", "shàngbān", "berangkat kerja")
-        )
+        id = "u38_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya setiap hari naik sepeda ke kantor.",
+        targetHanzi = "我 每天 骑 自行车 上班",
+        targetPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
+        wordChips = listOf("我:Wǒ", "每天:měitiān", "骑:qí", "自行车:zìxíngchē", "上班:shàngbān"),
+        correctAnswer = "我,每天,骑,自行车,上班",
+        audioToSpeak = "我每天骑自行车上班。"
     )
 )
 
 val bab38Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (高铁 -> kereta cepat)
     Exercise(
         id = "u38_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自行车",
+        targetPinyin = "zìxíngchē",
+        targetTranslation = "sepeda",
+        correctAnswer = "sepeda",
+        audioToSpeak = "自行车",
+        pictureOptions = listOf(
+                        PictureOption("u38_s1_p2_p1_1", "sepeda", "", R.drawable.art_trans_car, true),
+            PictureOption("u38_s1_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u38_s1_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
+    ),
+    Exercise(
+        id = "u38_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "高铁",
@@ -169,43 +170,37 @@ val bab38Stage1Part2Exercises = listOf(
         correctAnswer = "kereta cepat",
         audioToSpeak = "高铁",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p2_opt1", "kereta cepat", "", R.drawable.art_trans_train, true),
-            PictureOption("u38_s1_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s1_p2_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
-            PictureOption("u38_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u38_s1_p2_p2_1", "kereta cepat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u38_s1_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s1_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Naik kereta cepat hanya butuh empat jam.)
-    Exercise(
-        id = "u38_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Naik kereta cepat hanya butuh empat jam.",
-        targetHanzi = "坐 高铁 只 需要 四 个 小时 。",
-        targetPinyin = "Zuò gāotiě zhǐ xūyào sì gè xiǎoshí .",
-        wordChips = listOf("坐:zuò", "高铁:gāotiě", "只:zhǐ", "需要:xūyào", "四:sì", "个:gè", "小时:xiǎoshí", "。:."),
-        correctAnswer = "坐,高铁,只,需要,四,个,小时,。",
-        audioToSpeak = "乘坐高铁只需要四个小时。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kereta Cepat & Kapal)
     Exercise(
         id = "u38_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u38_s1_p2_m1", "高铁", "gāotiě", "kereta cepat"),
-            MatchPairItem("u38_s1_p2_m2", "船", "chuán", "kapal / perahu"),
-            MatchPairItem("u38_s1_p2_m3", "小时", "xiǎoshí", "jam"),
-            MatchPairItem("u38_s1_p2_m4", "水面", "shuǐmiàn", "permukaan air")
+            MatchPairItem("u38_s1_p2_q3_1", "自行车", "zìxíngchē", "sepeda"),
+            MatchPairItem("u38_s1_p2_q3_2", "高铁", "gāotiě", "kereta cepat"),
+            MatchPairItem("u38_s1_p2_q3_3", "汽车", "qìchē", "mobil"),
+            MatchPairItem("u38_s1_p2_q3_4", "船", "chuán", "kapal / perahu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kereta cepat -> gāotiě)
     Exercise(
         id = "u38_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sepeda",
+        sentenceWithBlank = "自行车 (________)",
+        targetHanzi = "自行车",
+        targetPinyin = "zìxíngchē",
+        correctAnswer = "zixingche",
+        keyboardKeys = listOf("z", "i", "x", "n", "g", "c", "h", "e", "a", "o", "u", "b"),
+        audioToSpeak = "自行车"
+    ),
+    Exercise(
+        id = "u38_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kereta cepat",
@@ -216,94 +211,71 @@ val bab38Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("g", "a", "o", "t", "i", "e", "u", "b", "d", "h", "j", "l"),
         audioToSpeak = "高铁"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u38_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kami menaiki kapal di atas air melihat pemandangan malam.",
-        targetHanzi = "我们 坐 轮船 在 水面 看 夜景 。",
-        targetPinyin = "Wǒmen zuò lúnchuán zài shuǐmiàn kàn yèjǐng .",
-        wordChips = listOf("我们:wǒmen", "坐:zuò", "轮船:lúnchuán", "在:zài", "水面:shuǐmiàn", "看:kàn", "夜景:yèjǐng", "。:."),
-        correctAnswer = "我们,坐,轮船,在,水面,看,夜景,。",
-        illustrationRes = 0,
-        audioToSpeak = "我们坐上一艘轮船在江面上观赏夜景。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u38_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "中国 的 高铁 又 舒适 又 快捷 。",
-        targetPinyin = "Zhōngguó de gāotiě yòu shūshì yòu kuàijié .",
-        targetTranslation = "Kereta cepat Tiongkok nyaman dan cepat.",
-        correctAnswer = "Zhōngguó de gāotiě yòu shūshì yòu kuàijié .\n中国 的 高铁 又 舒适 又 快捷 。",
+        targetHanzi = "现在 越来越 多家庭 选择购买 环保电动 汽车",
+        targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
+        targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
         options = listOf(
-            "Zhōngguó de gāotiě yòu shūshì yòu kuàijié .\n中国 的 高铁 又 舒适 又 快捷 。",
-            "Dà chéngshì de dìtiě yòu piányi yòu zhǔnshí .\n大 城市 的 地铁 又 便宜 又 准时 。",
-            "Xiǎo chéngzhèn de bānchē yòu ānquán yòu fāngbiàn .\n小 城镇 的 班车 又 安全 又 方便 。"
+            "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "中国的高铁又舒适又快捷。"
+        correctAnswer = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
+        audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (船 -> kapal / perahu)
     Exercise(
         id = "u38_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "船",
-        targetPinyin = "chuán",
-        targetTranslation = "kapal / perahu",
-        correctAnswer = "kapal / perahu",
-        audioToSpeak = "船",
-        pictureOptions = listOf(
-            PictureOption("u38_s1_p2_opt7_1", "kapal / perahu", "", R.drawable.art_trans_train, true),
-            PictureOption("u38_s1_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s1_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u38_s1_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坐高铁 去邻近 城市旅游 不到一 小时 就到了",
+        targetPinyin = "Zuògāotiě qùlínjìn chéngshìlǚyóu búdàoyì xiǎoshí jiùdàole",
+        targetTranslation = "Naik kereta cepat wisata ke kota tetangga kurang dari satu jam sudah sampai.",
+        options = listOf(
+            "Naik kereta cepat wisata ke kota tetangga kurang dari satu jam sudah sampai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Naik kereta cepat wisata ke kota tetangga kurang dari satu jam sudah sampai.",
+        audioToSpeak = "坐高铁去邻近城市旅游不到一小时就到了。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kapal -> chuán)
     Exercise(
         id = "u38_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kapal / perahu",
-        sentenceWithBlank = "船 (________)",
-        targetHanzi = "船",
-        targetPinyin = "chuán",
-        correctAnswer = "chuan",
-        keyboardKeys = listOf("c", "h", "u", "a", "n", "e", "i", "o", "b", "d", "g", "j"),
-        audioToSpeak = "船"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "现在 越来越 多家庭 选择购买 环保电动 汽车",
+        targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
+        targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
+        sentenceWithBlank = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan. (arti 自行车 = ________)",
+        options = listOf("sepeda", "mobil", "kereta cepat", "kapal"),
+        correctAnswer = "sepeda",
+        audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kapal besar perlahan berlayar ke laut.)
     Exercise(
         id = "u38_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kapal besar perlahan berlayar menuju laut.",
-        targetHanzi = "大 船 慢慢 向 大海 开去 。",
-        targetPinyin = "Dà chuán mànmàn xiàng dàhǎi kāiqù .",
-        wordChips = listOf("大:dà", "船:chuán", "慢慢:mànmàn", "向:xiàng", "大海:dàhǎi", "开去:kāiqù", "。:."),
-        correctAnswer = "大,船,慢慢,向,大海,开去,。",
-        audioToSpeak = "大船慢慢向大海开去。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
+        targetHanzi = "现在 越来越 多家庭 选择购买 环保电动 汽车",
+        targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
+        wordChips = listOf("现在:Xiànzài", "越来越:yuèláiyuè", "多家庭:duōjiātíng", "选择购买:xuǎnzégòumǎi", "环保电动:huánbǎodiàndòng", "汽车:qìchē"),
+        correctAnswer = "现在,越来越,多家庭,选择购买,环保电动,汽车",
+        illustrationRes = 0,
+        audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kereta Cepat & Kapal)
     Exercise(
-        id = "u38_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u38_s1_p2_m10_1", "高铁", "gāotiě", "kereta cepat"),
-            MatchPairItem("u38_s1_p2_m2", "船", "chuán", "kapal"),
-            MatchPairItem("u38_s1_p2_m3", "大海", "dàhǎi", "laut lepas"),
-            MatchPairItem("u38_s1_p2_m4", "夜景", "yèjǐng", "pemandangan malam")
-        )
+        id = "u38_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Naik kereta cepat wisata ke kota tetangga kurang dari satu jam sudah sampai.",
+        targetHanzi = "坐高铁 去邻近 城市旅游 不到一 小时 就到了",
+        targetPinyin = "Zuògāotiě qùlínjìn chéngshìlǚyóu búdàoyì xiǎoshí jiùdàole",
+        wordChips = listOf("坐高铁:Zuògāotiě", "去邻近:qùlínjìn", "城市旅游:chéngshìlǚyóu", "不到一:búdàoyì", "小时:xiǎoshí", "就到了:jiùdàole"),
+        correctAnswer = "坐高铁,去邻近,城市旅游,不到一,小时,就到了",
+        audioToSpeak = "坐高铁去邻近城市旅游不到一小时就到了。"
     )
 )

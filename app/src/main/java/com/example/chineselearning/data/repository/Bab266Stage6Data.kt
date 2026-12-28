@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 266 - Stage 6: Sengketa, Duta Besar & Mengerahkan Tenaga
+ * Kosakata: 纠纷 (jiūfēn), 大使 (dàshǐ), 使劲 (shǐjìn)
+ */
+
+val bab266Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u266_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "纠纷",
+        targetPinyin = "jiūfēn",
+        targetTranslation = "perselisihan / sengketa",
+        correctAnswer = "perselisihan / sengketa",
+        audioToSpeak = "纠纷",
+        pictureOptions = listOf(
+                        PictureOption("u266_s6_p1_p1_1", "perselisihan / sengketa", "", R.drawable.art_tour_travel, true),
+            PictureOption("u266_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u266_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大使",
+        targetPinyin = "dàshǐ",
+        targetTranslation = "duta besar",
+        correctAnswer = "duta besar",
+        audioToSpeak = "大使",
+        pictureOptions = listOf(
+                        PictureOption("u266_s6_p1_p2_1", "duta besar", "", R.drawable.art_two_friends, true),
+            PictureOption("u266_s6_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u266_s6_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s6_p1_q3_1", "纠纷", "jiūfēn", "perselisihan / sengketa"),
+            MatchPairItem("u266_s6_p1_q3_2", "大使", "dàshǐ", "duta besar"),
+            MatchPairItem("u266_s6_p1_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s6_p1_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "perselisihan / sengketa",
+        sentenceWithBlank = "纠纷 (________)",
+        targetHanzi = "纠纷",
+        targetPinyin = "jiūfēn",
+        correctAnswer = "jiufen",
+        keyboardKeys = listOf("j", "i", "u", "f", "e", "n", "a", "o", "b", "d", "g", "h"),
+        audioToSpeak = "纠纷"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "duta besar",
+        sentenceWithBlank = "大使 (________)",
+        targetHanzi = "大使",
+        targetPinyin = "dàshǐ",
+        correctAnswer = "dashi",
+        keyboardKeys = listOf("d", "a", "s", "h", "i", "e", "o", "u", "b", "g", "j", "l"),
+        audioToSpeak = "大使"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "邻里 之间 发生 小 纠纷 最好 友好 协商",
+        targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        options = listOf(
+            "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "文化 大使为 两国 友谊 做出 了 重要 贡献",
+        targetPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
+        targetTranslation = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+        options = listOf(
+            "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+        audioToSpeak = "文化大使为两国友谊做出了重要贡献。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "邻里 之间 发生 小 纠纷 最好 友好 协商",
+        targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        sentenceWithBlank = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik. (arti 纠纷 = ________)",
+        options = listOf("perselisihan", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "perselisihan",
+        audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        targetHanzi = "邻里 之间 发生 小 纠纷 最好 友好 协商",
+        targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        wordChips = listOf("邻里:Línlǐ", "之间:zhījiān", "发生:fāshēng", "小:xiǎo", "纠纷:jiūfēn", "最好:zuìhǎo", "友好:yǒuhǎo", "协商:xiéshāng"),
+        correctAnswer = "邻里,之间,发生,小,纠纷,最好,友好,协商",
+        illustrationRes = 0,
+        audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+        targetHanzi = "文化 大使为 两国 友谊 做出 了 重要 贡献",
+        targetPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
+        wordChips = listOf("文化:Wénhuà", "大使为:dàshǐwèi", "两国:liǎngguó", "友谊:yǒuyì", "做出:zuòchū", "了:le", "重要:zhòngyào", "贡献:gòngxiàn"),
+        correctAnswer = "文化,大使为,两国,友谊,做出,了,重要,贡献",
+        audioToSpeak = "文化大使为两国友谊做出了重要贡献。"
+    )
+)
+
+val bab266Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u266_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大使",
+        targetPinyin = "dàshǐ",
+        targetTranslation = "duta besar",
+        correctAnswer = "duta besar",
+        audioToSpeak = "大使",
+        pictureOptions = listOf(
+                        PictureOption("u266_s6_p2_p1_1", "duta besar", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u266_s6_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u266_s6_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "使劲",
+        targetPinyin = "shǐjìn",
+        targetTranslation = "mengerahkan tenaga",
+        correctAnswer = "mengerahkan tenaga",
+        audioToSpeak = "使劲",
+        pictureOptions = listOf(
+                        PictureOption("u266_s6_p2_p2_1", "mengerahkan tenaga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u266_s6_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u266_s6_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s6_p2_q3_1", "大使", "dàshǐ", "duta besar"),
+            MatchPairItem("u266_s6_p2_q3_2", "使劲", "shǐjìn", "mengerahkan tenaga"),
+            MatchPairItem("u266_s6_p2_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s6_p2_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "duta besar",
+        sentenceWithBlank = "大使 (________)",
+        targetHanzi = "大使",
+        targetPinyin = "dàshǐ",
+        correctAnswer = "dashi",
+        keyboardKeys = listOf("d", "a", "s", "h", "i", "e", "o", "u", "b", "g", "j", "l"),
+        audioToSpeak = "大使"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengerahkan tenaga",
+        sentenceWithBlank = "使劲 (________)",
+        targetHanzi = "使劲",
+        targetPinyin = "shǐjìn",
+        correctAnswer = "shijin",
+        keyboardKeys = listOf("s", "h", "i", "j", "n", "a", "e", "o", "u", "b", "d", "g"),
+        audioToSpeak = "使劲"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "瓶盖 拧得 太紧 我 使劲 才把 它 打开",
+        targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
+        targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
+        options = listOf(
+            "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
+        audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "拔河 比赛 时 大家 使劲 往后 拉 绳子",
+        targetPinyin = "Báhé bǐsài shí dàjiā shǐjìn wǎnghòu lā shéngzi",
+        targetTranslation = "Saat lomba tarik tambang, semua mengerahkan tenaga menarik tali ke belakang.",
+        options = listOf(
+            "Saat lomba tarik tambang, semua mengerahkan tenaga menarik tali ke belakang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat lomba tarik tambang, semua mengerahkan tenaga menarik tali ke belakang.",
+        audioToSpeak = "拔河比赛时大家使劲往后拉绳子。"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "瓶盖 拧得 太紧 我 使劲 才把 它 打开",
+        targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
+        targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
+        sentenceWithBlank = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya. (arti 大使 = ________)",
+        options = listOf("duta besar", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "duta besar",
+        audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
+        targetHanzi = "瓶盖 拧得 太紧 我 使劲 才把 它 打开",
+        targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
+        wordChips = listOf("瓶盖:Pínggài", "拧得:nǐngde", "太紧:tàijǐn", "我:wǒ", "使劲:shǐjìn", "才把:cáibǎ", "它:tā", "打开:dǎkāi"),
+        correctAnswer = "瓶盖,拧得,太紧,我,使劲,才把,它,打开",
+        illustrationRes = 0,
+        audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"
+    ),
+    Exercise(
+        id = "u266_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat lomba tarik tambang, semua mengerahkan tenaga menarik tali ke belakang.",
+        targetHanzi = "拔河 比赛 时 大家 使劲 往后 拉 绳子",
+        targetPinyin = "Báhé bǐsài shí dàjiā shǐjìn wǎnghòu lā shéngzi",
+        wordChips = listOf("拔河:Báhé", "比赛:bǐsài", "时:shí", "大家:dàjiā", "使劲:shǐjìn", "往后:wǎnghòu", "拉:lā", "绳子:shéngzi"),
+        correctAnswer = "拔河,比赛,时,大家,使劲,往后,拉,绳子",
+        audioToSpeak = "拔河比赛时大家使劲往后拉绳子。"
+    )
+)

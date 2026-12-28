@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 266 - Stage 7: Permen & Menggoreng/Meledak
+ * Kosakata: 糖果 (tángguǒ), 炸 (zhà)
+ */
+
+val bab266Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u266_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "糖果",
+        targetPinyin = "tángguǒ",
+        targetTranslation = "permen",
+        correctAnswer = "permen",
+        audioToSpeak = "糖果",
+        pictureOptions = listOf(
+                        PictureOption("u266_s7_p1_p1_1", "permen", "", R.drawable.art_food_cake, true),
+            PictureOption("u266_s7_p1_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u266_s7_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "炸",
+        targetPinyin = "zhà",
+        targetTranslation = "menggoreng / meledak",
+        correctAnswer = "menggoreng / meledak",
+        audioToSpeak = "炸",
+        pictureOptions = listOf(
+                        PictureOption("u266_s7_p1_p2_1", "menggoreng / meledak", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u266_s7_p1_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u266_s7_p1_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s7_p1_q3_1", "糖果", "tángguǒ", "permen"),
+            MatchPairItem("u266_s7_p1_q3_2", "炸", "zhà", "menggoreng / meledak"),
+            MatchPairItem("u266_s7_p1_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s7_p1_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permen",
+        sentenceWithBlank = "糖果 (________)",
+        targetHanzi = "糖果",
+        targetPinyin = "tángguǒ",
+        correctAnswer = "tangguo",
+        keyboardKeys = listOf("t", "a", "n", "g", "u", "o", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "糖果"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggoreng / meledak",
+        sentenceWithBlank = "炸 (________)",
+        targetHanzi = "炸",
+        targetPinyin = "zhà",
+        correctAnswer = "zha",
+        keyboardKeys = listOf("z", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "炸"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "过年 时 家里 桌上 摆满了 坚果 和 糖果",
+        targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        options = listOf(
+            "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 妈妈 在 厨房 炸 了 香脆的 鸡排",
+        targetPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
+        targetTranslation = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+        options = listOf(
+            "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+        audioToSpeak = "周末妈妈在厨房炸了香脆的鸡排。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "过年 时 家里 桌上 摆满了 坚果 和 糖果",
+        targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        sentenceWithBlank = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen. (arti 糖果 = ________)",
+        options = listOf("permen", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "permen",
+        audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        targetHanzi = "过年 时 家里 桌上 摆满了 坚果 和 糖果",
+        targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        wordChips = listOf("过年:Guònián", "时:shí", "家里:jiālǐ", "桌上:zhuōshàng", "摆满了:bǎimǎnle", "坚果:jiānguǒ", "和:hé", "糖果:tángguǒ"),
+        correctAnswer = "过年,时,家里,桌上,摆满了,坚果,和,糖果",
+        illustrationRes = 0,
+        audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+        targetHanzi = "周末 妈妈 在 厨房 炸 了 香脆的 鸡排",
+        targetPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
+        wordChips = listOf("周末:Zhōumò", "妈妈:māma", "在:zài", "厨房:chúfáng", "炸:zhà", "了:le", "香脆的:xiāngcuìde", "鸡排:jīpái"),
+        correctAnswer = "周末,妈妈,在,厨房,炸,了,香脆的,鸡排",
+        audioToSpeak = "周末妈妈在厨房炸了香脆的鸡排。"
+    )
+)
+
+val bab266Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u266_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "糖果",
+        targetPinyin = "tángguǒ",
+        targetTranslation = "permen",
+        correctAnswer = "permen",
+        audioToSpeak = "糖果",
+        pictureOptions = listOf(
+                        PictureOption("u266_s7_p2_p1_1", "permen", "", R.drawable.art_food_cake, true),
+            PictureOption("u266_s7_p2_p1_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s7_p2_p1_3", "roti", "", R.drawable.art_food_bread, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "炸",
+        targetPinyin = "zhà",
+        targetTranslation = "menggoreng / meledak",
+        correctAnswer = "menggoreng / meledak",
+        audioToSpeak = "炸",
+        pictureOptions = listOf(
+                        PictureOption("u266_s7_p2_p2_1", "menggoreng / meledak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u266_s7_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u266_s7_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s7_p2_q3_1", "糖果", "tángguǒ", "permen"),
+            MatchPairItem("u266_s7_p2_q3_2", "炸", "zhà", "menggoreng / meledak"),
+            MatchPairItem("u266_s7_p2_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s7_p2_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permen",
+        sentenceWithBlank = "糖果 (________)",
+        targetHanzi = "糖果",
+        targetPinyin = "tángguǒ",
+        correctAnswer = "tangguo",
+        keyboardKeys = listOf("t", "a", "n", "g", "u", "o", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "糖果"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggoreng / meledak",
+        sentenceWithBlank = "炸 (________)",
+        targetHanzi = "炸",
+        targetPinyin = "zhà",
+        correctAnswer = "zha",
+        keyboardKeys = listOf("z", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "炸"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小朋友 少吃 糖果 晚上 睡前 记得 刷牙",
+        targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
+        targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
+        options = listOf(
+            "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
+        audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "油炸 食品 虽然 香 但 平时 不宜 多吃",
+        targetPinyin = "Yóuzhà shípǐn suīrán xiāng dàn píngshí bùyí duōchī",
+        targetTranslation = "Makanan gorengan meski harum tapi sebaiknya tidak terlalu banyak dimakan.",
+        options = listOf(
+            "Makanan gorengan meski harum tapi sebaiknya tidak terlalu banyak dimakan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Makanan gorengan meski harum tapi sebaiknya tidak terlalu banyak dimakan.",
+        audioToSpeak = "油炸食品虽然香但平时不宜多吃。"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "小朋友 少吃 糖果 晚上 睡前 记得 刷牙",
+        targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
+        targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
+        sentenceWithBlank = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur. (arti 糖果 = ________)",
+        options = listOf("permen", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "permen",
+        audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
+        targetHanzi = "小朋友 少吃 糖果 晚上 睡前 记得 刷牙",
+        targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
+        wordChips = listOf("小朋友:Xiǎopéngyou", "少吃:shǎochī", "糖果:tángguǒ", "晚上:wǎnshang", "睡前:shuìqián", "记得:jìde", "刷牙:shuāyá"),
+        correctAnswer = "小朋友,少吃,糖果,晚上,睡前,记得,刷牙",
+        illustrationRes = 0,
+        audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"
+    ),
+    Exercise(
+        id = "u266_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Makanan gorengan meski harum tapi sebaiknya tidak terlalu banyak dimakan.",
+        targetHanzi = "油炸 食品 虽然 香 但 平时 不宜 多吃",
+        targetPinyin = "Yóuzhà shípǐn suīrán xiāng dàn píngshí bùyí duōchī",
+        wordChips = listOf("油炸:Yóuzhà", "食品:shípǐn", "虽然:suīrán", "香:xiāng", "但:dàn", "平时:píngshí", "不宜:bùyí", "多吃:duōchī"),
+        correctAnswer = "油炸,食品,虽然,香,但,平时,不宜,多吃",
+        audioToSpeak = "油炸食品虽然香但平时不宜多吃。"
+    )
+)

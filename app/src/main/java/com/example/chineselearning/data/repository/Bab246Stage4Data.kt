@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 246 - Stage 4: Batas Akhir, Hingga & Tak Terhenti
+ * Kosakata: 截止 (jiézhǐ), 为止 (wéizhǐ), 不止 (bùzhǐ)
+ */
+
+val bab246Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u246_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "截止",
+        targetPinyin = "jiézhǐ",
+        targetTranslation = "batas akhir / ditutup",
+        correctAnswer = "batas akhir / ditutup",
+        audioToSpeak = "截止",
+        pictureOptions = listOf(
+                        PictureOption("u246_s4_p1_p1_1", "batas akhir / ditutup", "", R.drawable.art_cal_today, true),
+            PictureOption("u246_s4_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u246_s4_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "为止",
+        targetPinyin = "wéizhǐ",
+        targetTranslation = "sampai / hingga",
+        correctAnswer = "sampai / hingga",
+        audioToSpeak = "为止",
+        pictureOptions = listOf(
+                        PictureOption("u246_s4_p1_p2_1", "sampai / hingga", "", R.drawable.art_time_clock, true),
+            PictureOption("u246_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u246_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s4_p1_q3_1", "截止", "jiézhǐ", "batas akhir / ditutup"),
+            MatchPairItem("u246_s4_p1_q3_2", "为止", "wéizhǐ", "sampai / hingga"),
+            MatchPairItem("u246_s4_p1_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s4_p1_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "batas akhir / ditutup",
+        sentenceWithBlank = "截止 (________)",
+        targetHanzi = "截止",
+        targetPinyin = "jiézhǐ",
+        correctAnswer = "jiezhi",
+        keyboardKeys = listOf("j", "i", "e", "z", "h", "a", "o", "u", "b", "d", "g", "l"),
+        audioToSpeak = "截止"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sampai / hingga",
+        sentenceWithBlank = "为止 (________)",
+        targetHanzi = "为止",
+        targetPinyin = "wéizhǐ",
+        correctAnswer = "weizhi",
+        keyboardKeys = listOf("w", "e", "i", "z", "h", "a", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "为止"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这次 比赛 的 报名 时间 周五 截止",
+        targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        options = listOf(
+            "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        audioToSpeak = "这次比赛的报名时间周五截止。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "到 目前 为止 一切 准备 工作 都很 顺利",
+        targetPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
+        targetTranslation = "Hingga saat ini semua persiapan berjalan sangat lancar.",
+        options = listOf(
+            "Hingga saat ini semua persiapan berjalan sangat lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hingga saat ini semua persiapan berjalan sangat lancar.",
+        audioToSpeak = "到目前为止一切准备工作都很顺利。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这次 比赛 的 报名 时间 周五 截止",
+        targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        sentenceWithBlank = "Waktu pendaftaran lomba kali ini ditutup hari Jumat. (arti 截止 = ________)",
+        options = listOf("batas akhir", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "batas akhir",
+        audioToSpeak = "这次比赛的报名时间周五截止。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        targetHanzi = "这次 比赛 的 报名 时间 周五 截止",
+        targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        wordChips = listOf("这次:Zhècì", "比赛:bǐsài", "的:de", "报名:bàomíng", "时间:shíjiān", "周五:zhōuwǔ", "截止:jiézhǐ"),
+        correctAnswer = "这次,比赛,的,报名,时间,周五,截止",
+        illustrationRes = 0,
+        audioToSpeak = "这次比赛的报名时间周五截止。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hingga saat ini semua persiapan berjalan sangat lancar.",
+        targetHanzi = "到 目前 为止 一切 准备 工作 都很 顺利",
+        targetPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
+        wordChips = listOf("到:Dào", "目前:mùqián", "为止:wéizhǐ", "一切:yíqiè", "准备:zhǔnbèi", "工作:gōngzuò", "都很:dōuhěn", "顺利:shùnlì"),
+        correctAnswer = "到,目前,为止,一切,准备,工作,都很,顺利",
+        audioToSpeak = "到目前为止一切准备工作都很顺利。"
+    )
+)
+
+val bab246Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u246_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "为止",
+        targetPinyin = "wéizhǐ",
+        targetTranslation = "sampai / hingga",
+        correctAnswer = "sampai / hingga",
+        audioToSpeak = "为止",
+        pictureOptions = listOf(
+                        PictureOption("u246_s4_p2_p1_1", "sampai / hingga", "", R.drawable.art_time_clock, true),
+            PictureOption("u246_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u246_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不止",
+        targetPinyin = "bùzhǐ",
+        targetTranslation = "lebih dari / tak berhenti",
+        correctAnswer = "lebih dari / tak berhenti",
+        audioToSpeak = "不止",
+        pictureOptions = listOf(
+                        PictureOption("u246_s4_p2_p2_1", "lebih dari / tak berhenti", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u246_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u246_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s4_p2_q3_1", "为止", "wéizhǐ", "sampai / hingga"),
+            MatchPairItem("u246_s4_p2_q3_2", "不止", "bùzhǐ", "lebih dari / tak berhenti"),
+            MatchPairItem("u246_s4_p2_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s4_p2_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sampai / hingga",
+        sentenceWithBlank = "为止 (________)",
+        targetHanzi = "为止",
+        targetPinyin = "wéizhǐ",
+        correctAnswer = "weizhi",
+        keyboardKeys = listOf("w", "e", "i", "z", "h", "a", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "为止"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lebih dari / tak berhenti",
+        sentenceWithBlank = "不止 (________)",
+        targetHanzi = "不止",
+        targetPinyin = "bùzhǐ",
+        correctAnswer = "buzhi",
+        keyboardKeys = listOf("b", "u", "z", "h", "i", "a", "e", "o", "d", "g", "j", "l"),
+        audioToSpeak = "不止"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本 精彩的 小说 我 已经 读了 不止 两遍",
+        targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
+        targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
+        options = listOf(
+            "Novel menarik ini sudah saya baca lebih dari dua kali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Novel menarik ini sudah saya baca lebih dari dua kali.",
+        audioToSpeak = "这本精彩的小说我已经读了不止两遍。"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "活动 优惠 将 持续 到 本月底 为止",
+        targetPinyin = "Huódòng yōuhuì jiāng chíxù dào běnyuèdǐ wéizhǐ",
+        targetTranslation = "Promo acara ini akan berlangsung hingga akhir bulan ini.",
+        options = listOf(
+            "Promo acara ini akan berlangsung hingga akhir bulan ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Promo acara ini akan berlangsung hingga akhir bulan ini.",
+        audioToSpeak = "活动优惠将持续到本月底为止。"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这本 精彩的 小说 我 已经 读了 不止 两遍",
+        targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
+        targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
+        sentenceWithBlank = "Novel menarik ini sudah saya baca lebih dari dua kali. (arti 为止 = ________)",
+        options = listOf("sampai", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "sampai",
+        audioToSpeak = "这本精彩的小说我已经读了不止两遍。"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
+        targetHanzi = "这本 精彩的 小说 我 已经 读了 不止 两遍",
+        targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
+        wordChips = listOf("这本:Zhèběn", "精彩的:jīngcǎide", "小说:xiǎoshuō", "我:wǒ", "已经:yǐjīng", "读了:dúle", "不止:bùzhǐ", "两遍:liǎngbiàn"),
+        correctAnswer = "这本,精彩的,小说,我,已经,读了,不止,两遍",
+        illustrationRes = 0,
+        audioToSpeak = "这本精彩的小说我已经读了不止两遍。"
+    ),
+    Exercise(
+        id = "u246_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Promo acara ini akan berlangsung hingga akhir bulan ini.",
+        targetHanzi = "活动 优惠 将 持续 到 本月底 为止",
+        targetPinyin = "Huódòng yōuhuì jiāng chíxù dào běnyuèdǐ wéizhǐ",
+        wordChips = listOf("活动:Huódòng", "优惠:yōuhuì", "将:jiāng", "持续:chíxù", "到:dào", "本月底:běnyuèdǐ", "为止:wéizhǐ"),
+        correctAnswer = "活动,优惠,将,持续,到,本月底,为止",
+        audioToSpeak = "活动优惠将持续到本月底为止。"
+    )
+)

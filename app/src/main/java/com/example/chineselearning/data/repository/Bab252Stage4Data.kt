@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 252 - Stage 4: Melalui, Membocorkan & Menembus
+ * Kosakata: 透过 (tòuguò), 透露 (tòulù), 透 (tòu)
+ */
+
+val bab252Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u252_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "透过",
+        targetPinyin = "tòuguò",
+        targetTranslation = "melalui / menembus",
+        correctAnswer = "melalui / menembus",
+        audioToSpeak = "透过",
+        pictureOptions = listOf(
+                        PictureOption("u252_s4_p1_p1_1", "melalui / menembus", "", R.drawable.art_trans_go, true),
+            PictureOption("u252_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u252_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "透露",
+        targetPinyin = "tòulù",
+        targetTranslation = "mengungkapkan / membocorkan",
+        correctAnswer = "mengungkapkan / membocorkan",
+        audioToSpeak = "透露",
+        pictureOptions = listOf(
+                        PictureOption("u252_s4_p1_p2_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true),
+            PictureOption("u252_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u252_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u252_s4_p1_q3_1", "透过", "tòuguò", "melalui / menembus"),
+            MatchPairItem("u252_s4_p1_q3_2", "透露", "tòulù", "mengungkapkan / membocorkan"),
+            MatchPairItem("u252_s4_p1_q3_3", "监测", "jiāncè", "memantau / monitoring"),
+            MatchPairItem("u252_s4_p1_q3_4", "监督", "jiāndū", "mengawasi")
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melalui / menembus",
+        sentenceWithBlank = "透过 (________)",
+        targetHanzi = "透过",
+        targetPinyin = "tòuguò",
+        correctAnswer = "touguo",
+        keyboardKeys = listOf("t", "o", "u", "g", "a", "e", "i", "b", "d", "h", "j", "l"),
+        audioToSpeak = "透过"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengungkapkan / membocorkan",
+        sentenceWithBlank = "透露 (________)",
+        targetHanzi = "透露",
+        targetPinyin = "tòulù",
+        correctAnswer = "toulu",
+        keyboardKeys = listOf("t", "o", "u", "l", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "透露"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "温暖的 阳光 透过 窗户 照 在 书桌 上",
+        targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        options = listOf(
+            "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "导演 提前 透露 了新 电影 的 部分 剧情",
+        targetPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
+        targetTranslation = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+        options = listOf(
+            "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+        audioToSpeak = "导演提前透露了新电影的部分剧情。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "温暖的 阳光 透过 窗户 照 在 书桌 上",
+        targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        sentenceWithBlank = "Sinar matahari hangat menembus jendela menyinari meja belajar. (arti 透过 = ________)",
+        options = listOf("melalui", "memantau", "mengawasi", "transparan"),
+        correctAnswer = "melalui",
+        audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        targetHanzi = "温暖的 阳光 透过 窗户 照 在 书桌 上",
+        targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        wordChips = listOf("温暖的:Wēnnuǎnde", "阳光:yángguāng", "透过:tòuguò", "窗户:chuānghu", "照:zhào", "在:zài", "书桌:shūzhuō", "上:shàng"),
+        correctAnswer = "温暖的,阳光,透过,窗户,照,在,书桌,上",
+        illustrationRes = 0,
+        audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+        targetHanzi = "导演 提前 透露 了新 电影 的 部分 剧情",
+        targetPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
+        wordChips = listOf("导演:Dǎoyǎn", "提前:tíqián", "透露:tòulù", "了新:lexīn", "电影:diànyǐng", "的:de", "部分:bùfen", "剧情:jùqíng"),
+        correctAnswer = "导演,提前,透露,了新,电影,的,部分,剧情",
+        audioToSpeak = "导演提前透露了新电影的部分剧情。"
+    )
+)
+
+val bab252Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u252_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "透露",
+        targetPinyin = "tòulù",
+        targetTranslation = "mengungkapkan / membocorkan",
+        correctAnswer = "mengungkapkan / membocorkan",
+        audioToSpeak = "透露",
+        pictureOptions = listOf(
+                        PictureOption("u252_s4_p2_p1_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true),
+            PictureOption("u252_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u252_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "透",
+        targetPinyin = "tòu",
+        targetTranslation = "menembus / sangat",
+        correctAnswer = "menembus / sangat",
+        audioToSpeak = "透",
+        pictureOptions = listOf(
+                        PictureOption("u252_s4_p2_p2_1", "menembus / sangat", "", R.drawable.art_two_friends, true),
+            PictureOption("u252_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u252_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u252_s4_p2_q3_1", "透露", "tòulù", "mengungkapkan / membocorkan"),
+            MatchPairItem("u252_s4_p2_q3_2", "透", "tòu", "menembus / sangat"),
+            MatchPairItem("u252_s4_p2_q3_3", "监测", "jiāncè", "memantau / monitoring"),
+            MatchPairItem("u252_s4_p2_q3_4", "监督", "jiāndū", "mengawasi")
+        )
+    ),
+    Exercise(
+        id = "u252_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengungkapkan / membocorkan",
+        sentenceWithBlank = "透露 (________)",
+        targetHanzi = "透露",
+        targetPinyin = "tòulù",
+        correctAnswer = "toulu",
+        keyboardKeys = listOf("t", "o", "u", "l", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "透露"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menembus / sangat",
+        sentenceWithBlank = "透 (________)",
+        targetHanzi = "透",
+        targetPinyin = "tòu",
+        correctAnswer = "tou",
+        keyboardKeys = listOf("t", "o", "u", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "透"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外面的 大雨 把他 的 鞋子 淋 透 了",
+        targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
+        targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
+        options = listOf(
+            "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
+        audioToSpeak = "外面的大雨把他的鞋子淋透了。"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 放心 我 绝对 不会 透露 你的 秘密",
+        targetPinyin = "Qǐng fàngxīn wǒ juéduì búhuì tòulù nǐde mìmì",
+        targetTranslation = "Tenang saja, saya pasti tidak akan membocorkan rahasiamu.",
+        options = listOf(
+            "Tenang saja, saya pasti tidak akan membocorkan rahasiamu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tenang saja, saya pasti tidak akan membocorkan rahasiamu.",
+        audioToSpeak = "请放心我绝对不会透露你的秘密。"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "外面的 大雨 把他 的 鞋子 淋 透 了",
+        targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
+        targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
+        sentenceWithBlank = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam. (arti 透露 = ________)",
+        options = listOf("mengungkapkan", "memantau", "mengawasi", "transparan"),
+        correctAnswer = "mengungkapkan",
+        audioToSpeak = "外面的大雨把他的鞋子淋透了。"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
+        targetHanzi = "外面的 大雨 把他 的 鞋子 淋 透 了",
+        targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
+        wordChips = listOf("外面的:Wàimiànde", "大雨:dàyǔ", "把他:bǎtā", "的:de", "鞋子:xiézi", "淋:lín", "透:tòu", "了:le"),
+        correctAnswer = "外面的,大雨,把他,的,鞋子,淋,透,了",
+        illustrationRes = 0,
+        audioToSpeak = "外面的大雨把他的鞋子淋透了。"
+    ),
+    Exercise(
+        id = "u252_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tenang saja, saya pasti tidak akan membocorkan rahasiamu.",
+        targetHanzi = "请 放心 我 绝对 不会 透露 你的 秘密",
+        targetPinyin = "Qǐng fàngxīn wǒ juéduì búhuì tòulù nǐde mìmì",
+        wordChips = listOf("请:Qǐng", "放心:fàngxīn", "我:wǒ", "绝对:juéduì", "不会:búhuì", "透露:tòulù", "你的:nǐde", "秘密:mìmì"),
+        correctAnswer = "请,放心,我,绝对,不会,透露,你的,秘密",
+        audioToSpeak = "请放心我绝对不会透露你的秘密。"
+    )
+)

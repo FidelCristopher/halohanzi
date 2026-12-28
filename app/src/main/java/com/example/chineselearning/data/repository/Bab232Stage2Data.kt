@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 232 - Stage 2: Prosedur, Alur & Sistem
+ * Kosakata: 工序 (gōngxù), 流程 (liúchéng), 体系 (tǐxì)
+ */
+
+val bab232Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u232_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "工序",
+        targetPinyin = "gōngxù",
+        targetTranslation = "tahap pengerjaan",
+        correctAnswer = "tahap pengerjaan",
+        audioToSpeak = "工序",
+        pictureOptions = listOf(
+                        PictureOption("u232_s2_p1_p1_1", "tahap pengerjaan", "", R.drawable.art_edu_study, true),
+            PictureOption("u232_s2_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u232_s2_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "流程",
+        targetPinyin = "liúchéng",
+        targetTranslation = "alur kerja",
+        correctAnswer = "alur kerja",
+        audioToSpeak = "流程",
+        pictureOptions = listOf(
+                        PictureOption("u232_s2_p1_p2_1", "alur kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u232_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u232_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u232_s2_p1_q3_1", "工序", "gōngxù", "tahap pengerjaan"),
+            MatchPairItem("u232_s2_p1_q3_2", "流程", "liúchéng", "alur kerja"),
+            MatchPairItem("u232_s2_p1_q3_3", "材质", "cáizhì", "bahan dan tekstur"),
+            MatchPairItem("u232_s2_p1_q3_4", "原材料", "yuáncáiliào", "bahan mentah")
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahap pengerjaan",
+        sentenceWithBlank = "工序 (________)",
+        targetHanzi = "工序",
+        targetPinyin = "gōngxù",
+        correctAnswer = "gongxu",
+        keyboardKeys = listOf("g", "o", "n", "x", "u", "a", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "工序"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "alur kerja",
+        sentenceWithBlank = "流程 (________)",
+        targetHanzi = "流程",
+        targetPinyin = "liúchéng",
+        correctAnswer = "liucheng",
+        keyboardKeys = listOf("l", "i", "u", "c", "h", "e", "n", "g", "a", "o", "b", "d"),
+        audioToSpeak = "流程"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每 一 道 工序 都 要 严格 检查",
+        targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        options = listOf(
+            "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        audioToSpeak = "每一道工序都要严格检查。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "简化 流程 后 工作 效率 提高 了",
+        targetPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
+        targetTranslation = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+        options = listOf(
+            "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+        audioToSpeak = "简化流程后工作效率提高了。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每 一 道 工序 都 要 严格 检查",
+        targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        sentenceWithBlank = "Setiap tahap pengerjaan harus diperiksa dengan ketat. (arti 工序 = ________)",
+        options = listOf("tahap pengerjaan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        correctAnswer = "tahap pengerjaan",
+        audioToSpeak = "每一道工序都要严格检查。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        targetHanzi = "每 一 道 工序 都 要 严格 检查",
+        targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        wordChips = listOf("每:Měi", "一:yí", "道:dào", "工序:gōngxù", "都:dōu", "要:yào", "严格:yángé", "检查:jiǎnchá"),
+        correctAnswer = "每,一,道,工序,都,要,严格,检查",
+        illustrationRes = 0,
+        audioToSpeak = "每一道工序都要严格检查。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+        targetHanzi = "简化 流程 后 工作 效率 提高 了",
+        targetPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
+        wordChips = listOf("简化:Jiǎnhuà", "流程:liúchéng", "后:hòu", "工作:gōngzuò", "效率:xiàolǜ", "提高:tígāo", "了:le"),
+        correctAnswer = "简化,流程,后,工作,效率,提高,了",
+        audioToSpeak = "简化流程后工作效率提高了。"
+    )
+)
+
+val bab232Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u232_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "流程",
+        targetPinyin = "liúchéng",
+        targetTranslation = "alur kerja",
+        correctAnswer = "alur kerja",
+        audioToSpeak = "流程",
+        pictureOptions = listOf(
+                        PictureOption("u232_s2_p2_p1_1", "alur kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u232_s2_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u232_s2_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "体系",
+        targetPinyin = "tǐxì",
+        targetTranslation = "sistem",
+        correctAnswer = "sistem",
+        audioToSpeak = "体系",
+        pictureOptions = listOf(
+                        PictureOption("u232_s2_p2_p2_1", "sistem", "", R.drawable.art_law_court, true),
+            PictureOption("u232_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u232_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u232_s2_p2_q3_1", "流程", "liúchéng", "alur kerja"),
+            MatchPairItem("u232_s2_p2_q3_2", "体系", "tǐxì", "sistem"),
+            MatchPairItem("u232_s2_p2_q3_3", "材质", "cáizhì", "bahan dan tekstur"),
+            MatchPairItem("u232_s2_p2_q3_4", "原材料", "yuáncáiliào", "bahan mentah")
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "alur kerja",
+        sentenceWithBlank = "流程 (________)",
+        targetHanzi = "流程",
+        targetPinyin = "liúchéng",
+        correctAnswer = "liucheng",
+        keyboardKeys = listOf("l", "i", "u", "c", "h", "e", "n", "g", "a", "o", "b", "d"),
+        audioToSpeak = "流程"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sistem",
+        sentenceWithBlank = "体系 (________)",
+        targetHanzi = "体系",
+        targetPinyin = "tǐxì",
+        correctAnswer = "tixi",
+        keyboardKeys = listOf("t", "i", "x", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "体系"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "公司 建立 了 完善 的 质量 体系",
+        targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
+        targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
+        options = listOf(
+            "Perusahaan membangun sistem kualitas yang lengkap.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perusahaan membangun sistem kualitas yang lengkap.",
+        audioToSpeak = "公司建立了完善的质量体系。"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 按照 流程 提交 你 的 申请",
+        targetPinyin = "Qǐng ànzhào liúchéng tíjiāo nǐ de shēnqǐng",
+        targetTranslation = "Silakan ajukan permohonan Anda sesuai alur kerja.",
+        options = listOf(
+            "Silakan ajukan permohonan Anda sesuai alur kerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Silakan ajukan permohonan Anda sesuai alur kerja.",
+        audioToSpeak = "请按照流程提交你的申请。"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "公司 建立 了 完善 的 质量 体系",
+        targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
+        targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
+        sentenceWithBlank = "Perusahaan membangun sistem kualitas yang lengkap. (arti 流程 = ________)",
+        options = listOf("alur kerja", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        correctAnswer = "alur kerja",
+        audioToSpeak = "公司建立了完善的质量体系。"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
+        targetHanzi = "公司 建立 了 完善 的 质量 体系",
+        targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
+        wordChips = listOf("公司:Gōngsī", "建立:jiànlì", "了:le", "完善:wánshàn", "的:de", "质量:zhìliàng", "体系:tǐxì"),
+        correctAnswer = "公司,建立,了,完善,的,质量,体系",
+        illustrationRes = 0,
+        audioToSpeak = "公司建立了完善的质量体系。"
+    ),
+    Exercise(
+        id = "u232_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Silakan ajukan permohonan Anda sesuai alur kerja.",
+        targetHanzi = "请 按照 流程 提交 你 的 申请",
+        targetPinyin = "Qǐng ànzhào liúchéng tíjiāo nǐ de shēnqǐng",
+        wordChips = listOf("请:Qǐng", "按照:ànzhào", "流程:liúchéng", "提交:tíjiāo", "你:nǐ", "的:de", "申请:shēnqǐng"),
+        correctAnswer = "请,按照,流程,提交,你,的,申请",
+        audioToSpeak = "请按照流程提交你的申请。"
+    )
+)

@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 27 - Stage 2: Bunga & Burung
+ * Kosakata: 花 (huā), 鸟 (niǎo)
+ */
 
 val bab27Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (花 -> bunga)
     Exercise(
         id = "u27_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,41 +19,38 @@ val bab27Stage2Part1Exercises = listOf(
         correctAnswer = "bunga",
         audioToSpeak = "花",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p1_opt1", "bunga", "", R.drawable.art_nature_flower, true),
-            PictureOption("u27_s2_p1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s2_p1_opt3", "lukisan", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u27_s2_p1_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+                        PictureOption("u27_s2_p1_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s2_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u27_s2_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di dalam taman mekar penuh aneka bunga warna-warni.)
     Exercise(
         id = "u27_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di taman penuh dengan bunga.",
-        targetHanzi = "花园 里 开 满 了 花。",
-        targetPinyin = "Huāyuán lǐ kāi mǎn le huā.",
-        wordChips = listOf("花园:huāyuán", "里:lǐ", "开:kāi", "满:mǎn", "了:le", "花。:huā.", "草:cǎo"),
-        correctAnswer = "花园,里,开,满,了,花。",
-        audioToSpeak = "花园里开满了花。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鸟",
+        targetPinyin = "niǎo",
+        targetTranslation = "burung",
+        correctAnswer = "burung",
+        audioToSpeak = "鸟",
+        pictureOptions = listOf(
+                        PictureOption("u27_s2_p1_p2_1", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s2_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s2_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Bunga & Burung)
     Exercise(
         id = "u27_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u27_s2_p1_m1", "花", "huā", "bunga"),
-            MatchPairItem("u27_s2_p1_m2", "鸟", "niǎo", "burung"),
-            MatchPairItem("u27_s2_p1_m3", "小鸟唱歌", "xiǎoniǎo chànggē", "burung berkicau"),
-            MatchPairItem("u27_s2_p1_m4", "花开了", "huā kāi le", "bunga mekar")
+            MatchPairItem("u27_s2_p1_q3_1", "花", "huā", "bunga"),
+            MatchPairItem("u27_s2_p1_q3_2", "鸟", "niǎo", "burung"),
+            MatchPairItem("u27_s2_p1_q3_3", "爱好", "àihào", "hobi"),
+            MatchPairItem("u27_s2_p1_q3_4", "画", "huà", "melukis / lukisan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (bunga -> huā)
     Exercise(
         id = "u27_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,59 +63,8 @@ val bab27Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
         audioToSpeak = "花"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u27_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di atas pohon ada banyak burung kecil sedang bernyanyi dengan riang.",
-        targetHanzi = "树上 有 小鸟 在 唱歌。",
-        targetPinyin = "Shùshang yǒu xiǎoniǎo zài chànggē.",
-        wordChips = listOf("树上:shùshang", "有:yǒu", "小鸟:xiǎoniǎo", "在:zài", "唱歌。:chànggē.", "跳舞:tiàowǔ"),
-        correctAnswer = "树上,有,小鸟,在,唱歌。",
-        illustrationRes = 0,
-        audioToSpeak = "树上有小鸟在唱歌。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u27_s2_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "春天 到 了， 花儿 都 开 了。",
-        targetPinyin = "Chūntiān dào le, huār dōu kāi le.",
-        targetTranslation = "Musim semi tiba, bunga-bunga semua telah bermekaran.",
-        correctAnswer = "Chūntiān dào le, huār dōu kāi le.\n春天 到 了， 花儿 都 开 了。",
-        options = listOf(
-            "Chūntiān dào le, huār dōu kāi le.\n春天 到 了， 花儿 都 开 了。",
-            "Dōngtiān dào le, huār dōu xiè le.\n冬天 到 了， 花儿 都 谢 了。",
-            "Chūntiān dào le, tiānqì hěn lěng.\n春天 到 了， 天气 很 冷。"
-        ),
-        audioToSpeak = "春天到了，花儿都开了。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (鸟 -> burung bernyanyi)
-    Exercise(
-        id = "u27_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "鸟",
-        targetPinyin = "niǎo",
-        targetTranslation = "burung",
-        correctAnswer = "burung",
-        audioToSpeak = "鸟",
-        pictureOptions = listOf(
-            PictureOption("u27_s2_p1_opt7_1", "burung", "", R.drawable.art_nature_bird, true),
-            PictureOption("u27_s2_p1_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s2_p1_opt7_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u27_s2_p1_opt7_4", "kamera", "", R.drawable.art_digi_camera, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (burung -> niǎo)
-    Exercise(
-        id = "u27_s2_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "burung",
@@ -128,182 +75,207 @@ val bab27Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("n", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "鸟"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Burung kecil bisa terbang sangat tinggi.)
+    Exercise(
+        id = "u27_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "阳台 上的 花 开 了",
+        targetPinyin = "Yángtái shàngde huā kāi le",
+        targetTranslation = "Bunga di balkon sudah mekar.",
+        options = listOf(
+            "Bunga di balkon sudah mekar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bunga di balkon sudah mekar.",
+        audioToSpeak = "阳台上的花开了。"
+    ),
+    Exercise(
+        id = "u27_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "树枝 上 停着 两只 鸟",
+        targetPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
+        targetTranslation = "Di dahan pohon hinggap dua ekor burung.",
+        options = listOf(
+            "Di dahan pohon hinggap dua ekor burung.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di dahan pohon hinggap dua ekor burung.",
+        audioToSpeak = "树枝上停着两只鸟。"
+    ),
+    Exercise(
+        id = "u27_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "阳台 上的 花 开 了",
+        targetPinyin = "Yángtái shàngde huā kāi le",
+        targetTranslation = "Bunga di balkon sudah mekar.",
+        sentenceWithBlank = "Bunga di balkon sudah mekar. (arti 花 = ________)",
+        options = listOf("bunga", "hobi", "melukis", "burung"),
+        correctAnswer = "bunga",
+        audioToSpeak = "阳台上的花开了。"
+    ),
     Exercise(
         id = "u27_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Burung kecil terbang sangat tinggi.",
-        targetHanzi = "小鸟 飞 得 很 高。",
-        targetPinyin = "Xiǎoniǎo fēi de hěn gāo.",
-        wordChips = listOf("小鸟:xiǎoniǎo", "飞:fēi", "得:de", "很:hěn", "高。:gāo.", "快:kuài"),
-        correctAnswer = "小鸟,飞,得,很,高。",
-        audioToSpeak = "小鸟飞得很高。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bunga di balkon sudah mekar.",
+        targetHanzi = "阳台 上的 花 开 了",
+        targetPinyin = "Yángtái shàngde huā kāi le",
+        wordChips = listOf("阳台:Yángtái", "上的:shàngde", "花:huā", "开:kāi", "了:le"),
+        correctAnswer = "阳台,上的,花,开,了",
+        illustrationRes = 0,
+        audioToSpeak = "阳台上的花开了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Alam Semesta)
     Exercise(
-        id = "u27_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u27_s2_p1_m10_1", "花", "huā", "bunga"),
-            MatchPairItem("u27_s2_p1_m10_2", "鸟", "niǎo", "burung"),
-            MatchPairItem("u27_s2_p1_m10_3", "飞得高", "fēi de gāo", "terbang tinggi"),
-            MatchPairItem("u27_s2_p1_m10_4", "满园花", "mǎn yuán huā", "kebun bunga")
-        )
+        id = "u27_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di dahan pohon hinggap dua ekor burung.",
+        targetHanzi = "树枝 上 停着 两只 鸟",
+        targetPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
+        wordChips = listOf("树枝:Shùzhī", "上:shàng", "停着:tíngzhe", "两只:liǎngzhī", "鸟:niǎo"),
+        correctAnswer = "树枝,上,停着,两只,鸟",
+        audioToSpeak = "树枝上停着两只鸟。"
     )
 )
 
 val bab27Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (花钱 -> menghabiskan uang)
     Exercise(
         id = "u27_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "花钱",
-        targetPinyin = "huāqián",
-        targetTranslation = "menghabiskan uang",
-        correctAnswer = "menghabiskan uang",
-        audioToSpeak = "花钱",
+        targetHanzi = "花",
+        targetPinyin = "huā",
+        targetTranslation = "bunga",
+        correctAnswer = "bunga",
+        audioToSpeak = "花",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p2_opt1", "biaya", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s2_p2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s2_p2_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s2_p2_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
+                        PictureOption("u27_s2_p2_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s2_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s2_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Memperbaiki mobil ini menghabiskan lima ratus yuan uang saya.)
     Exercise(
         id = "u27_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Perbaiki mobil habis 500 yuan.",
-        targetHanzi = "修 车 花 了 五百 块 钱。",
-        targetPinyin = "Xiū chē huā le wǔbǎi kuài qián.",
-        wordChips = listOf("修:xiū", "车:chē", "花:huā", "了:le", "五百:wǔbǎi", "块:kuài", "钱。:qián.", "买:mǎi"),
-        correctAnswer = "修,车,花,了,五百,块,钱。",
-        audioToSpeak = "修车花了五百块钱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鸟",
+        targetPinyin = "niǎo",
+        targetTranslation = "burung",
+        correctAnswer = "burung",
+        audioToSpeak = "鸟",
+        pictureOptions = listOf(
+                        PictureOption("u27_s2_p2_p2_1", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u27_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menghabiskan Biaya & Waktu)
     Exercise(
-        id = "u27_s2_p2_m3",
+        id = "u27_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u27_s2_p2_m1", "花钱", "huāqián", "menghabiskan uang"),
-            MatchPairItem("u27_s2_p2_m2", "花时间", "huā shíjiān", "menghabiskan waktu"),
-            MatchPairItem("u27_s2_p2_m3", "花了很多", "huā le hěn duō", "menghabiskan banyak"),
-            MatchPairItem("u27_s2_p2_m4", "太贵了", "tài guì le", "terlalu mahal")
+            MatchPairItem("u27_s2_p2_q3_1", "花", "huā", "bunga"),
+            MatchPairItem("u27_s2_p2_q3_2", "鸟", "niǎo", "burung"),
+            MatchPairItem("u27_s2_p2_q3_3", "爱好", "àihào", "hobi"),
+            MatchPairItem("u27_s2_p2_q3_4", "画", "huà", "melukis / lukisan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (menghabiskan waktu -> huāshíjiān)
     Exercise(
         id = "u27_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menghabiskan waktu",
-        sentenceWithBlank = "花时间 (________)",
-        targetHanzi = "花时间",
-        targetPinyin = "huāshíjiān",
-        correctAnswer = "huashijian",
-        keyboardKeys = listOf("h", "u", "a", "s", "i", "j", "n", "e", "o", "b", "d", "g"),
-        audioToSpeak = "花时间"
+        targetTranslation = "bunga",
+        sentenceWithBlank = "花 (________)",
+        targetHanzi = "花",
+        targetPinyin = "huā",
+        correctAnswer = "hua",
+        keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "花"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u27_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Belajar bahasa Mandarin perlu menghabiskan banyak waktu.",
-        targetHanzi = "学 汉语 要 花 很多 时间。",
-        targetPinyin = "Xué Hànyǔ yào huā hěn duō shíjiān.",
-        wordChips = listOf("学:xué", "汉语:Hànyǔ", "要:yào", "花:huā", "很多:hěn duō", "时间。:shíjiān.", "钱:qián"),
-        correctAnswer = "学,汉语,要,花,很多,时间。",
-        illustrationRes = 0,
-        audioToSpeak = "学汉语要花很多时间。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "burung",
+        sentenceWithBlank = "鸟 (________)",
+        targetHanzi = "鸟",
+        targetPinyin = "niǎo",
+        correctAnswer = "niao",
+        keyboardKeys = listOf("n", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "鸟"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u27_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "买 这 件 衣服 花 了 多少 钱？",
-        targetPinyin = "Mǎi zhè jiàn yīfu huā le duōshao qián?",
-        targetTranslation = "Membeli pakaian ini menghabiskan berapa banyak uang?",
-        correctAnswer = "Mǎi zhè jiàn yīfu huā le duōshao qián?\n买 这 件 衣服 花 了 多少 钱？",
+        targetHanzi = "春天 到了 公园里 到处是 鲜艳 的花",
+        targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
+        targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
         options = listOf(
-            "Mǎi zhè jiàn yīfu huā le duōshao qián?\n买 这 件 衣服 花 了 多少 钱？",
-            "Mǎi zhè tiáo kùzi huā le duōshao qián?\n买 这 条 裤子 花 了 多少 钱？",
-            "Mǎi zhè kuài shǒubiǎo huā le duōshao qián?\n买 这 块 手表 花 了 多少 钱？"
+            "Musim semi tiba, di taman penuh bunga berwarna cerah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "买这件衣服花了多少钱？"
+        correctAnswer = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
+        audioToSpeak = "春天到了公园里到处是鲜艳的花。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (花 -> menghabiskan biaya)
     Exercise(
         id = "u27_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "花",
-        targetPinyin = "huā",
-        targetTranslation = "menghabiskan biaya",
-        correctAnswer = "menghabiskan biaya",
-        audioToSpeak = "花",
-        pictureOptions = listOf(
-            PictureOption("u27_s2_p2_opt7_1", "menghabiskan", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s2_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s2_p2_opt7_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s2_p2_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "清晨 窗外 小鸟的 叫声 特别 动听",
+        targetPinyin = "Qīngchén chuāngwài xiǎoniǎode jiàoshēng tèbié dòngtīng",
+        targetTranslation = "Pagi hari kicau burung kecil di luar jendela sangat merdu.",
+        options = listOf(
+            "Pagi hari kicau burung kecil di luar jendela sangat merdu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pagi hari kicau burung kecil di luar jendela sangat merdu.",
+        audioToSpeak = "清晨窗外小鸟的叫声特别动听。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (menghabiskan uang -> huāqián)
     Exercise(
         id = "u27_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menghabiskan uang",
-        sentenceWithBlank = "花钱 (________)",
-        targetHanzi = "花钱",
-        targetPinyin = "huāqián",
-        correctAnswer = "huaqian",
-        keyboardKeys = listOf("h", "u", "o", "q", "i", "a", "n", "e", "b", "d", "g", "j"),
-        audioToSpeak = "花钱"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "春天 到了 公园里 到处是 鲜艳 的花",
+        targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
+        targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
+        sentenceWithBlank = "Musim semi tiba, di taman penuh bunga berwarna cerah. (arti 花 = ________)",
+        options = listOf("bunga", "hobi", "melukis", "burung"),
+        correctAnswer = "bunga",
+        audioToSpeak = "春天到了公园里到处是鲜艳的花。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya menghabiskan dua jam membaca buku.)
     Exercise(
         id = "u27_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya habis dua jam membaca buku.",
-        targetHanzi = "我 花 了 两个 小时 看书。",
-        targetPinyin = "Wǒ huā le liǎng gè xiǎoshí kànshū.",
-        wordChips = listOf("我:wǒ", "花:huā", "了:le", "两个:liǎng gè", "小时:xiǎoshí", "看书。:kànshū.", "睡觉:shuìjiào"),
-        correctAnswer = "我,花,了,两个,小时,看书。",
-        audioToSpeak = "我花了两个小时看书。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
+        targetHanzi = "春天 到了 公园里 到处是 鲜艳 的花",
+        targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
+        wordChips = listOf("春天:Chūntiān", "到了:dàole", "公园里:gōngyuánlǐ", "到处是:dàochùshì", "鲜艳:xiānyàn", "的花:dehuā"),
+        correctAnswer = "春天,到了,公园里,到处是,鲜艳,的花",
+        illustrationRes = 0,
+        audioToSpeak = "春天到了公园里到处是鲜艳的花。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Waktu & Pengeluaran)
     Exercise(
-        id = "u27_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u27_s2_p2_m10_1", "花时间", "huā shíjiān", "pakai waktu"),
-            MatchPairItem("u27_s2_p2_m10_2", "花钱", "huāqián", "keluar uang"),
-            MatchPairItem("u27_s2_p2_m10_3", "两个小时", "liǎng gè xiǎoshí", "dua jam"),
-            MatchPairItem("u27_s2_p2_m10_4", "很值得", "hěn zhíde", "sangat berharga")
-        )
+        id = "u27_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pagi hari kicau burung kecil di luar jendela sangat merdu.",
+        targetHanzi = "清晨 窗外 小鸟的 叫声 特别 动听",
+        targetPinyin = "Qīngchén chuāngwài xiǎoniǎode jiàoshēng tèbié dòngtīng",
+        wordChips = listOf("清晨:Qīngchén", "窗外:chuāngwài", "小鸟的:xiǎoniǎode", "叫声:jiàoshēng", "特别:tèbié", "动听:dòngtīng"),
+        correctAnswer = "清晨,窗外,小鸟的,叫声,特别,动听",
+        audioToSpeak = "清晨窗外小鸟的叫声特别动听。"
     )
 )

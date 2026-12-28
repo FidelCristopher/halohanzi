@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 28 - Stage 4: Sebegini & Seperti Ini
+ * Kosakata: 这么 (zhème), 这样 (zhèyàng)
+ */
 
 val bab28Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (经常 -> sering / kerap kali)
     Exercise(
         id = "u28_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "经常",
-        targetPinyin = "jīngcháng",
-        targetTranslation = "sering / kerap kali",
-        correctAnswer = "sering / kerap kali",
-        audioToSpeak = "经常",
+        targetHanzi = "这么",
+        targetPinyin = "zhème",
+        targetTranslation = "sebegini / begitu",
+        correctAnswer = "sebegini / begitu",
+        audioToSpeak = "这么",
         pictureOptions = listOf(
-            PictureOption("u28_s4_p1_opt1", "sering", "", R.drawable.ic_gram_manner_so_much, true),
-            PictureOption("u28_s4_p1_opt2", "waktu masa depan", "", R.drawable.art_gram_future, false),
-            PictureOption("u28_s4_p1_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s4_p1_opt4", "skala", "", R.drawable.art_gram_compare_scale, false)
+                        PictureOption("u28_s4_p1_p1_1", "sebegini / begitu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u28_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u28_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Akhir pekan saya sering pergi ke perpustakaan membaca buku.)
     Exercise(
         id = "u28_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Akhir pekan saya sering ke perpustakaan.",
-        targetHanzi = "周末 我 经常 去 图书馆。",
-        targetPinyin = "Zhōumò wǒ jīngcháng qù túshūguǎn.",
-        wordChips = listOf("周末:zhōumò", "我:wǒ", "经常:jīngcháng", "去:qù", "图书馆。:túshūguǎn.", "不:bù"),
-        correctAnswer = "周末,我,经常,去,图书馆。",
-        audioToSpeak = "周末我经常去图书馆。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "这样",
+        targetPinyin = "zhèyàng",
+        targetTranslation = "seperti ini",
+        correctAnswer = "seperti ini",
+        audioToSpeak = "这样",
+        pictureOptions = listOf(
+                        PictureOption("u28_s4_p1_p2_1", "seperti ini", "", R.drawable.art_two_friends, true),
+            PictureOption("u28_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u28_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sering & Terkadang)
     Exercise(
         id = "u28_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s4_p1_m1", "经常", "jīngcháng", "sering"),
-            MatchPairItem("u28_s4_p1_m2", "有时", "yǒushí", "kadang-kadang"),
-            MatchPairItem("u28_s4_p1_m3", "看书", "kànshū", "baca buku"),
-            MatchPairItem("u28_s4_p1_m4", "不常", "bù cháng", "jarang")
+            MatchPairItem("u28_s4_p1_q3_1", "这么", "zhème", "sebegini / begitu"),
+            MatchPairItem("u28_s4_p1_q3_2", "这样", "zhèyàng", "seperti ini"),
+            MatchPairItem("u28_s4_p1_q3_3", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s4_p1_q3_4", "最", "zuì", "paling")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sering -> jīngcháng)
     Exercise(
         id = "u28_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sering / kerap kali",
-        sentenceWithBlank = "经常 (________)",
-        targetHanzi = "经常",
-        targetPinyin = "jīngcháng",
-        correctAnswer = "jingchang",
-        keyboardKeys = listOf("j", "i", "n", "g", "c", "h", "a", "e", "o", "u", "b", "d"),
-        audioToSpeak = "经常"
+        targetTranslation = "sebegini / begitu",
+        sentenceWithBlank = "这么 (________)",
+        targetHanzi = "这么",
+        targetPinyin = "zhème",
+        correctAnswer = "zheme",
+        keyboardKeys = listOf("z", "h", "e", "m", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "这么"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u28_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia kadang-kadang jogging, kadang-kadang berenang.",
-        targetHanzi = "他 有时 跑步， 有时 游泳。",
-        targetPinyin = "Tā yǒushí pǎobù, yǒushí yóuyǒng.",
-        wordChips = listOf("他:tā", "有时:yǒushí", "跑步，:pǎobù,", "有时:yǒushí", "游泳。:yóuyǒng.", "睡觉:shuìjiào"),
-        correctAnswer = "他,有时,跑步，,有时,游泳。",
-        illustrationRes = 0,
-        audioToSpeak = "他有时跑步，有时游泳。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "seperti ini",
+        sentenceWithBlank = "这样 (________)",
+        targetHanzi = "这样",
+        targetPinyin = "zhèyàng",
+        correctAnswer = "zheyang",
+        keyboardKeys = listOf("z", "h", "e", "y", "a", "n", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "这样"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u28_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 经常 和 同学 练习 口语。",
-        targetPinyin = "Wǒ jīngcháng hé tóngxué liànxí kǒuyǔ.",
-        targetTranslation = "Saya sering berlatih percakapan bersama teman sekelas.",
-        correctAnswer = "Wǒ jīngcháng hé tóngxué liànxí kǒuyǔ.\n我 经常 和 同学 练习 口语。",
+        targetHanzi = "今天 天气 这么 好",
+        targetPinyin = "Jīntiān tiānqì zhème hǎo",
+        targetTranslation = "Cuaca hari ini secerah ini.",
         options = listOf(
-            "Wǒ jīngcháng hé tóngxué liànxí kǒuyǔ.\n我 经常 和 同学 练习 口语。",
-            "Wǒ bù cháng hé tóngxué liànxí kǒuyǔ.\n我 不 常 和 同学 练习 口语。",
-            "Tā jīngcháng hé lǎoshī liànxí kǒuyǔ.\n他 经常 和 老师 练习 口语。"
+            "Cuaca hari ini secerah ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我经常和同学练习口语。"
+        correctAnswer = "Cuaca hari ini secerah ini.",
+        audioToSpeak = "今天天气这么好。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (有时 -> terkadang kadang-kadang)
     Exercise(
         id = "u28_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "有时",
-        targetPinyin = "yǒushí",
-        targetTranslation = "terkadang / kadang-kadang",
-        correctAnswer = "terkadang / kadang-kadang",
-        audioToSpeak = "有时",
-        pictureOptions = listOf(
-            PictureOption("u28_s4_p1_opt7_1", "kadang-kadang", "", R.drawable.ic_gram_manner_so_much, true),
-            PictureOption("u28_s4_p1_opt7_2", "waktu", "", R.drawable.art_gram_future, false),
-            PictureOption("u28_s4_p1_opt7_3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s4_p1_opt7_4", "skala", "", R.drawable.art_gram_compare_scale, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这样 写 汉字 更 整齐",
+        targetPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
+        targetTranslation = "Menulis Hanzi seperti ini lebih rapi.",
+        options = listOf(
+            "Menulis Hanzi seperti ini lebih rapi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menulis Hanzi seperti ini lebih rapi.",
+        audioToSpeak = "这样写汉字更整齐。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kadang-kadang -> yǒushí)
     Exercise(
         id = "u28_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kadang-kadang / terkadang",
-        sentenceWithBlank = "有时 (________)",
-        targetHanzi = "有时",
-        targetPinyin = "yǒushí",
-        correctAnswer = "youshi",
-        keyboardKeys = listOf("y", "o", "u", "s", "h", "i", "a", "e", "b", "d", "g", "j"),
-        audioToSpeak = "有时"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今天 天气 这么 好",
+        targetPinyin = "Jīntiān tiānqì zhème hǎo",
+        targetTranslation = "Cuaca hari ini secerah ini.",
+        sentenceWithBlank = "Cuaca hari ini secerah ini. (arti 这么 = ________)",
+        options = listOf("sebegini", "dibandingkan dengan", "paling", "partikel derajat"),
+        correctAnswer = "sebegini",
+        audioToSpeak = "今天天气这么好。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu sering memasak masakan lezat untuk kami.)
     Exercise(
         id = "u28_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu sering memasak untuk kami.",
-        targetHanzi = "妈妈 经常 做 好吃 的。",
-        targetPinyin = "Māma jīngcháng zuò hǎochī de.",
-        wordChips = listOf("妈妈:māma", "经常:jīngcháng", "做:zuò", "好吃:hǎochī", "的。:de.", "不:bù"),
-        correctAnswer = "妈妈,经常,做,好吃,的。",
-        audioToSpeak = "妈妈经常做好吃的。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca hari ini secerah ini.",
+        targetHanzi = "今天 天气 这么 好",
+        targetPinyin = "Jīntiān tiānqì zhème hǎo",
+        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "这么:zhème", "好:hǎo"),
+        correctAnswer = "今天,天气,这么,好",
+        illustrationRes = 0,
+        audioToSpeak = "今天天气这么好。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Frekuensi)
     Exercise(
-        id = "u28_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s4_p1_m10_1", "经常", "jīngcháng", "kerap kali"),
-            MatchPairItem("u28_s4_p1_m10_2", "有时", "yǒushí", "sewaktu-waktu"),
-            MatchPairItem("u28_s4_p1_m3", "练口语", "liàn kǒuyǔ", "latihan bicara"),
-            MatchPairItem("u28_s4_p1_m4", "去超市", "qù chāoshì", "ke supermarket")
-        )
+        id = "u28_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menulis Hanzi seperti ini lebih rapi.",
+        targetHanzi = "这样 写 汉字 更 整齐",
+        targetPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
+        wordChips = listOf("这样:Zhèyàng", "写:xiě", "汉字:Hànzì", "更:gèng", "整齐:zhěngqí"),
+        correctAnswer = "这样,写,汉字,更,整齐",
+        audioToSpeak = "这样写汉字更整齐。"
     )
 )
 
 val bab28Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (一会儿 -> sebentar / sejenak)
     Exercise(
         id = "u28_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "一会儿",
-        targetPinyin = "yíhuìér",
-        targetTranslation = "sebentar / sejenak",
-        correctAnswer = "sebentar / sejenak",
-        audioToSpeak = "一会儿",
+        targetHanzi = "这么",
+        targetPinyin = "zhème",
+        targetTranslation = "sebegini / begitu",
+        correctAnswer = "sebegini / begitu",
+        audioToSpeak = "这么",
         pictureOptions = listOf(
-            PictureOption("u28_s4_p2_opt1", "sebentar", "", R.drawable.art_gram_future, true),
-            PictureOption("u28_s4_p2_opt2", "sering", "", R.drawable.ic_gram_manner_so_much, false),
-            PictureOption("u28_s4_p2_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s4_p2_opt4", "skala", "", R.drawable.art_gram_compare_scale, false)
+                        PictureOption("u28_s4_p2_p1_1", "sebegini / begitu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u28_s4_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u28_s4_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tolong kamu menunggu saya sebentar di depan pintu.)
     Exercise(
         id = "u28_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong tunggu saya sebentar di pintu.",
-        targetHanzi = "请 在 门口 等 我 一会儿。",
-        targetPinyin = "Qǐng zài ménkǒu děng wǒ yíhuìér.",
-        wordChips = listOf("请:qǐng", "在:zài", "门口:ménkǒu", "等:děng", "我:wǒ", "一会儿。:yíhuìér.", "去:qù"),
-        correctAnswer = "请,在,门口,等,我,一会儿。",
-        audioToSpeak = "请在门口等我一会儿。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "这样",
+        targetPinyin = "zhèyàng",
+        targetTranslation = "seperti ini",
+        correctAnswer = "seperti ini",
+        audioToSpeak = "这样",
+        pictureOptions = listOf(
+                        PictureOption("u28_s4_p2_p2_1", "seperti ini", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u28_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u28_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sebentar & Istirahat)
     Exercise(
-        id = "u28_s4_p2_m3",
+        id = "u28_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s4_p2_m1", "一会儿", "yíhuìér", "sejenak / sebentar"),
-            MatchPairItem("u28_s4_p2_m2", "睡一会儿", "shuì yíhuìér", "tidur sebentar"),
-            MatchPairItem("u28_s4_p2_m3", "等一会儿", "děng yíhuìér", "tunggu sebentar"),
-            MatchPairItem("u28_s4_p2_m4", "看一会儿", "kàn yíhuìér", "lihat sebentar")
+            MatchPairItem("u28_s4_p2_q3_1", "这么", "zhème", "sebegini / begitu"),
+            MatchPairItem("u28_s4_p2_q3_2", "这样", "zhèyàng", "seperti ini"),
+            MatchPairItem("u28_s4_p2_q3_3", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s4_p2_q3_4", "最", "zuì", "paling")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sebentar -> yíhuìér)
     Exercise(
         id = "u28_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sebentar / sejenak",
-        sentenceWithBlank = "一会儿 (________)",
-        targetHanzi = "一会儿",
-        targetPinyin = "yíhuìér",
-        correctAnswer = "yihuier",
-        keyboardKeys = listOf("y", "i", "h", "u", "e", "r", "a", "o", "b", "d", "g", "j"),
-        audioToSpeak = "一会儿"
+        targetTranslation = "sebegini / begitu",
+        sentenceWithBlank = "这么 (________)",
+        targetHanzi = "这么",
+        targetPinyin = "zhème",
+        correctAnswer = "zheme",
+        keyboardKeys = listOf("z", "h", "e", "m", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "这么"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u28_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya ingin istirahat berbaring sebentar.",
-        targetHanzi = "我 想 躺 一会儿 休息。",
-        targetPinyin = "Wǒ xiǎng tǎng yíhuìér xiūxi.",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "躺:tǎng", "一会儿:yíhuìér", "休息。:xiūxi.", "工作:gōngzuò"),
-        correctAnswer = "我,想,躺,一会儿,休息。",
-        illustrationRes = 0,
-        audioToSpeak = "我想躺一会儿休息。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "seperti ini",
+        sentenceWithBlank = "这样 (________)",
+        targetHanzi = "这样",
+        targetPinyin = "zhèyàng",
+        correctAnswer = "zheyang",
+        keyboardKeys = listOf("z", "h", "e", "y", "a", "n", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "这样"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u28_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 一会儿 哭， 一会儿 笑。",
-        targetPinyin = "Tā yíhuìér kū, yíhuìér xiào.",
-        targetTranslation = "Dia sebentar menangis, sebentar tertawa.",
-        correctAnswer = "Tā yíhuìér kū, yíhuìér xiào.\n他 一会儿 哭， 一会儿 笑。",
+        targetHanzi = "没想到 这碗 面条儿 这么 便宜又 大碗",
+        targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
+        targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
         options = listOf(
-            "Tā yíhuìér kū, yíhuìér xiào.\n他 一会儿 哭， 一会儿 笑。",
-            "Tā yízhí zài xiào.\n他 一直 在 笑。",
-            "Tā yízhí zài kū.\n他 一直 在 哭。"
+            "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他一会儿哭，一会儿笑。"
+        correctAnswer = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
+        audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (等一会儿 -> tunggu sejenak)
     Exercise(
         id = "u28_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "等一会儿",
-        targetPinyin = "děng yíhuìér",
-        targetTranslation = "tunggu sebentar",
-        correctAnswer = "tunggu sebentar",
-        audioToSpeak = "等一会儿",
-        pictureOptions = listOf(
-            PictureOption("u28_s4_p2_opt7_1", "sebentar", "", R.drawable.art_gram_future, true),
-            PictureOption("u28_s4_p2_opt7_2", "sering", "", R.drawable.ic_gram_manner_so_much, false),
-            PictureOption("u28_s4_p2_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s4_p2_opt7_4", "skala", "", R.drawable.art_gram_compare_scale, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每天 坚持练 对话这样 口语 进步 最快",
+        targetPinyin = "Měitiān jiānchíliàn duìhuàzhèyàng kǒuyǔ jìnbù zuìkuài",
+        targetTranslation = "Rutin latihan percakapan tiap hari, cara ini paling cepat melancarkan lisan.",
+        options = listOf(
+            "Rutin latihan percakapan tiap hari, cara ini paling cepat melancarkan lisan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rutin latihan percakapan tiap hari, cara ini paling cepat melancarkan lisan.",
+        audioToSpeak = "每天坚持练对话这样口语进步最快。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (waktu -> shíjiān)
     Exercise(
         id = "u28_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "waktu",
-        sentenceWithBlank = "时间 (________)",
-        targetHanzi = "时间",
-        targetPinyin = "shíjiān",
-        correctAnswer = "shijian",
-        keyboardKeys = listOf("s", "h", "i", "j", "a", "n", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "时间"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "没想到 这碗 面条儿 这么 便宜又 大碗",
+        targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
+        targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
+        sentenceWithBlank = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar. (arti 这么 = ________)",
+        options = listOf("sebegini", "dibandingkan dengan", "paling", "partikel derajat"),
+        correctAnswer = "sebegini",
+        audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tunggu saya sebentar, saya segera datang.)
     Exercise(
         id = "u28_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tunggu saya sebentar, saya segera datang.",
-        targetHanzi = "等 我 一会儿， 我 马上 来。",
-        targetPinyin = "Děng wǒ yíhuìér, wǒ mǎshàng lái.",
-        wordChips = listOf("等:děng", "我:wǒ", "一会儿，:yíhuìér,", "我:wǒ", "马上:mǎshàng", "来。:lái.", "走:zǒu"),
-        correctAnswer = "等,我,一会儿，,我,马上,来。",
-        audioToSpeak = "等我一会儿，我马上来。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
+        targetHanzi = "没想到 这碗 面条儿 这么 便宜又 大碗",
+        targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
+        wordChips = listOf("没想到:Méixiǎngdào", "这碗:zhèwǎn", "面条儿:miàntiáor", "这么:zhème", "便宜又:piányiyòu", "大碗:dàwǎn"),
+        correctAnswer = "没想到,这碗,面条儿,这么,便宜又,大碗",
+        illustrationRes = 0,
+        audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Durasi Singkat)
     Exercise(
-        id = "u28_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s4_p2_m10_1", "一会儿", "yíhuìér", "sekejap"),
-            MatchPairItem("u28_s4_p2_m10_2", "马上来", "mǎshàng lái", "segera datang"),
-            MatchPairItem("u28_s4_p2_m3", "等一下", "děng yíxià", "tunggu dulu"),
-            MatchPairItem("u28_s4_p2_m4", "睡一会儿", "shuì yíhuìér", "rebah sejenak")
-        )
+        id = "u28_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Rutin latihan percakapan tiap hari, cara ini paling cepat melancarkan lisan.",
+        targetHanzi = "每天 坚持练 对话这样 口语 进步 最快",
+        targetPinyin = "Měitiān jiānchíliàn duìhuàzhèyàng kǒuyǔ jìnbù zuìkuài",
+        wordChips = listOf("每天:Měitiān", "坚持练:jiānchíliàn", "对话这样:duìhuàzhèyàng", "口语:kǒuyǔ", "进步:jìnbù", "最快:zuìkuài"),
+        correctAnswer = "每天,坚持练,对话这样,口语,进步,最快",
+        audioToSpeak = "每天坚持练对话这样口语进步最快。"
     )
 )

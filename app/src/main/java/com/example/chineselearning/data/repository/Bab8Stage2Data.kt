@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 8 - Stage 2: Toko & Supermarket
+ * Kosakata: 商店 (shāngdiàn), 超市 (chāoshì)
+ */
 
 val bab8Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (钱 -> uang)
     Exercise(
         id = "u8_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "钱",
-        targetPinyin = "qián",
-        targetTranslation = "uang",
-        correctAnswer = "uang",
-        audioToSpeak = "钱",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        targetTranslation = "toko",
+        correctAnswer = "toko",
+        audioToSpeak = "商店",
         pictureOptions = listOf(
-            PictureOption("u8_s2_p1_opt1", "uang", "", R.drawable.ic_money_pouch, true),
-            PictureOption("u8_s2_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s2_p1_opt3", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u8_s2_p1_opt4", "orang", "", R.drawable.art_person_single, false)
+                        PictureOption("u8_s2_p1_p1_1", "toko", "", R.drawable.art_shop_store, true),
+            PictureOption("u8_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u8_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Buku ini berapa harganya?)
     Exercise(
         id = "u8_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku ini berapa harganya?",
-        targetHanzi = "这 本 书 多少 钱？",
-        targetPinyin = "Zhè běn shū duōshao qián?",
-        wordChips = listOf("这:zhè", "本:běn", "书:shū", "多少:duōshao", "钱？:qián?", "那:nà"),
-        correctAnswer = "这,本,书,多少,钱？",
-        audioToSpeak = "这本书多少钱？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "超市",
+        targetPinyin = "chāoshì",
+        targetTranslation = "supermarket",
+        correctAnswer = "supermarket",
+        audioToSpeak = "超市",
+        pictureOptions = listOf(
+                        PictureOption("u8_s2_p1_p2_1", "supermarket", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u8_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Uang & Harga)
     Exercise(
         id = "u8_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u8_s2_p1_m1", "钱", "qián", "uang"),
-            MatchPairItem("u8_s2_p1_m2", "多少钱", "duōshao qián", "berapa harganya"),
-            MatchPairItem("u8_s2_p1_m3", "有钱", "yǒu qián", "punya uang"),
-            MatchPairItem("u8_s2_p1_m4", "没有钱", "méiyǒu qián", "tidak punya uang")
+            MatchPairItem("u8_s2_p1_q3_1", "商店", "shāngdiàn", "toko"),
+            MatchPairItem("u8_s2_p1_q3_2", "超市", "chāoshì", "supermarket"),
+            MatchPairItem("u8_s2_p1_q3_3", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s2_p1_q3_4", "卖", "mài", "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (uang -> qián)
     Exercise(
         id = "u8_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "uang",
-        sentenceWithBlank = "钱 (________)",
-        targetHanzi = "钱",
-        targetPinyin = "qián",
-        correctAnswer = "qian",
-        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "钱"
+        targetTranslation = "toko",
+        sentenceWithBlank = "商店 (________)",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        correctAnswer = "shangdian",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "d", "i", "e", "o", "u", "b", "j"),
+        audioToSpeak = "商店"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Berapa harga apel ini?",
-        targetHanzi = "这个 苹果 多少 钱？",
-        targetPinyin = "Zhège píngguǒ duōshao qián?",
-        wordChips = listOf("这个:zhège", "苹果:píngguǒ", "多少:duōshao", "钱？:qián?", "那个:nàgè"),
-        correctAnswer = "这个,苹果,多少,钱？",
-        illustrationRes = 0,
-        audioToSpeak = "这个苹果多少钱？"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "supermarket",
+        sentenceWithBlank = "超市 (________)",
+        targetHanzi = "超市",
+        targetPinyin = "chāoshì",
+        correctAnswer = "chaoshi",
+        keyboardKeys = listOf("c", "h", "a", "o", "s", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "超市"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 有 多少 钱？",
-        targetPinyin = "Nǐ yǒu duōshao qián?",
-        targetTranslation = "Kamu punya berapa banyak uang?",
-        correctAnswer = "Nǐ yǒu duōshao qián?\n你 有 多少 钱？",
+        targetHanzi = "前面 有 家 商店",
+        targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        targetTranslation = "Di depan ada sebuah toko.",
         options = listOf(
-            "Nǐ yǒu duōshao qián?\n你 有 多少 钱？",
-            "Tā yǒu duōshao qián?\n他 有 多少 钱？",
-            "Nǐ yǒu qián ma?\n你 有 钱 吗？"
+            "Di depan ada sebuah toko.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你有多少钱？"
+        correctAnswer = "Di depan ada sebuah toko.",
+        audioToSpeak = "前面有家商店。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (多少钱 -> berapa harganya)
     Exercise(
         id = "u8_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "多少钱",
-        targetPinyin = "duōshao qián",
-        targetTranslation = "berapa harganya",
-        correctAnswer = "berapa harganya",
-        audioToSpeak = "多少钱",
-        pictureOptions = listOf(
-            PictureOption("u8_s2_p1_opt7_1", "berapa harganya", "", R.drawable.ic_price_tag, true),
-            PictureOption("u8_s2_p1_opt7_2", "berapa orang", "", R.drawable.ic_fam_counter_mouth, false),
-            PictureOption("u8_s2_p1_opt7_3", "jam berapa", "", R.drawable.art_time_clock, false),
-            PictureOption("u8_s2_p1_opt7_4", "di mana", "", R.drawable.ic_pos_where, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下班 后 我 去 超市",
+        targetPinyin = "Xiàbān hòu wǒ qù chāoshì",
+        targetTranslation = "Sepulang kerja saya pergi ke supermarket.",
+        options = listOf(
+            "Sepulang kerja saya pergi ke supermarket.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sepulang kerja saya pergi ke supermarket.",
+        audioToSpeak = "下班后我去超市。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berapa harga -> duōshao qián)
     Exercise(
         id = "u8_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa harganya",
-        sentenceWithBlank = "多少钱 (________)",
-        targetHanzi = "多少钱",
-        targetPinyin = "duōshaoqián",
-        correctAnswer = "duoshaoqian",
-        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "q", "i", "n", "e", "b"),
-        audioToSpeak = "多少钱"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "前面 有 家 商店",
+        targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        targetTranslation = "Di depan ada sebuah toko.",
+        sentenceWithBlank = "Di depan ada sebuah toko. (arti 商店 = ________)",
+        options = listOf("toko", "membeli", "menjual", "barang"),
+        correctAnswer = "toko",
+        audioToSpeak = "前面有家商店。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya tidak punya uang.)
     Exercise(
         id = "u8_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya tidak punya uang.",
-        targetHanzi = "我 没有 钱。",
-        targetPinyin = "Wǒ méiyǒu qián.",
-        wordChips = listOf("我:wǒ", "没有:méiyǒu", "钱:qián", "有:yǒu", "他:tā"),
-        correctAnswer = "我,没有,钱",
-        audioToSpeak = "我没有钱。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di depan ada sebuah toko.",
+        targetHanzi = "前面 有 家 商店",
+        targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        wordChips = listOf("前面:Qiánmiàn", "有:yǒu", "家:jiā", "商店:shāngdiàn"),
+        correctAnswer = "前面,有,家,商店",
+        illustrationRes = 0,
+        audioToSpeak = "前面有家商店。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Uang & Pertanyaan)
     Exercise(
-        id = "u8_s2_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s2_p1_m10_1", "多少钱", "duōshao qián", "berapa harganya"),
-            MatchPairItem("u8_s2_p1_m10_2", "没有钱", "méiyǒu qián", "tidak ada uang"),
-            MatchPairItem("u8_s2_p1_m10_3", "钱", "qián", "uang"),
-            MatchPairItem("u8_s2_p1_m10_4", "买东西", "mǎi dōngxi", "beli barang")
-        )
+        id = "u8_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sepulang kerja saya pergi ke supermarket.",
+        targetHanzi = "下班 后 我 去 超市",
+        targetPinyin = "Xiàbān hòu wǒ qù chāoshì",
+        wordChips = listOf("下班:Xiàbān", "后:hòu", "我:wǒ", "去:qù", "超市:chāoshì"),
+        correctAnswer = "下班,后,我,去,超市",
+        audioToSpeak = "下班后我去超市。"
     )
 )
 
 val bab8Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (块 -> yuan lisan)
     Exercise(
         id = "u8_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "块",
-        targetPinyin = "kuài",
-        targetTranslation = "yuan (uang lisan)",
-        correctAnswer = "yuan (uang lisan)",
-        audioToSpeak = "块",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        targetTranslation = "toko",
+        correctAnswer = "toko",
+        audioToSpeak = "商店",
         pictureOptions = listOf(
-            PictureOption("u8_s2_p2_opt1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s2_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u8_s2_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s2_p2_opt4", "orang", "", R.drawable.art_person_single, false)
+                        PictureOption("u8_s2_p2_p1_1", "toko", "", R.drawable.art_shop_store, true),
+            PictureOption("u8_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u8_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Apel ini lima yuan.)
     Exercise(
         id = "u8_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Apel ini lima yuan.",
-        targetHanzi = "这个 苹果 五 块 钱。",
-        targetPinyin = "Zhège píngguǒ wǔ kuài qián.",
-        wordChips = listOf("这个:zhège", "苹果:píngguǒ", "五:wǔ", "块:kuài", "钱:qián", "六:liù"),
-        correctAnswer = "这个,苹果,五,块,钱",
-        audioToSpeak = "这个苹果五块钱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "超市",
+        targetPinyin = "chāoshì",
+        targetTranslation = "supermarket",
+        correctAnswer = "supermarket",
+        audioToSpeak = "超市",
+        pictureOptions = listOf(
+                        PictureOption("u8_s2_p2_p2_1", "supermarket", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u8_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Satuan Mata Uang)
     Exercise(
         id = "u8_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u8_s2_p2_m1", "块", "kuài", "yuan (lisan)"),
-            MatchPairItem("u8_s2_p2_m2", "元", "yuán", "yuan (resmi/tulisan)"),
-            MatchPairItem("u8_s2_p2_m3", "十块钱", "shí kuài qián", "sepuluh yuan"),
-            MatchPairItem("u8_s2_p2_m4", "一百元", "yìbǎi yuán", "seratus yuan")
+            MatchPairItem("u8_s2_p2_q3_1", "商店", "shāngdiàn", "toko"),
+            MatchPairItem("u8_s2_p2_q3_2", "超市", "chāoshì", "supermarket"),
+            MatchPairItem("u8_s2_p2_q3_3", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s2_p2_q3_4", "卖", "mài", "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (yuan lisan -> kuài)
     Exercise(
         id = "u8_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "yuan (lisan)",
-        sentenceWithBlank = "块 (________)",
-        targetHanzi = "块",
-        targetPinyin = "kuài",
-        correctAnswer = "kuai",
-        keyboardKeys = listOf("k", "u", "a", "i", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "块"
+        targetTranslation = "toko",
+        sentenceWithBlank = "商店 (________)",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        correctAnswer = "shangdian",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "d", "i", "e", "o", "u", "b", "j"),
+        audioToSpeak = "商店"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Semuanya berjumlah dua puluh yuan.",
-        targetHanzi = "一共 二十 块 钱。",
-        targetPinyin = "Yígòng èrshí kuài qián.",
-        wordChips = listOf("一共:yígòng", "二十:èrshí", "块:kuài", "钱:qián", "三十:sānshí"),
-        correctAnswer = "一共,二十,块,钱",
-        illustrationRes = 0,
-        audioToSpeak = "一共二十块钱。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "supermarket",
+        sentenceWithBlank = "超市 (________)",
+        targetHanzi = "超市",
+        targetPinyin = "chāoshì",
+        correctAnswer = "chaoshi",
+        keyboardKeys = listOf("c", "h", "a", "o", "s", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "超市"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "一 碗 面条儿 十五 元。",
-        targetPinyin = "Yì wǎn miàntiáor shíwǔ yuán.",
-        targetTranslation = "Semangkuk mie 15 yuan.",
-        correctAnswer = "Yì wǎn miàntiáor shíwǔ yuán.\n一 碗 面条儿 十五 元。",
+        targetHanzi = "我家 楼下 有一 家 大 超市",
+        targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
+        targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
         options = listOf(
-            "Yì wǎn miàntiáor shíwǔ yuán.\n一 碗 面条儿 十五 元。",
-            "Yì wǎn mǐfàn shíwǔ yuán.\n一 碗 米饭 十五 元。",
-            "Yì wǎn miàntiáor èrshí yuán.\n一 碗 面条儿 二十 元。"
+            "Di lantai bawah gedung rumah saya ada supermarket besar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "一碗面条儿十五元。"
+        correctAnswer = "Di lantai bawah gedung rumah saya ada supermarket besar.",
+        audioToSpeak = "我家楼下有一家大超市。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (元 -> yuan resmi)
     Exercise(
         id = "u8_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "元",
-        targetPinyin = "yuán",
-        targetTranslation = "yuan (resmi)",
-        correctAnswer = "yuan (resmi)",
-        audioToSpeak = "元",
-        pictureOptions = listOf(
-            PictureOption("u8_s2_p2_opt7_1", "yuan (resmi)", "", R.drawable.ic_two_yuan, true),
-            PictureOption("u8_s2_p2_opt7_2", "dolar", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u8_s2_p2_opt7_3", "emas", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u8_s2_p2_opt7_4", "jam", "", R.drawable.art_time_clock, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 商店 每天 晚上 九点 关门",
+        targetPinyin = "Zhèjiā shāngdiàn měitiān wǎnshang jiǔdiǎn guānmén",
+        targetTranslation = "Toko ini setiap malam tutup pukul sembilan.",
+        options = listOf(
+            "Toko ini setiap malam tutup pukul sembilan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Toko ini setiap malam tutup pukul sembilan.",
+        audioToSpeak = "这家商店每天晚上九点关门。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (yuan resmi -> yuán)
     Exercise(
         id = "u8_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "yuan (resmi)",
-        sentenceWithBlank = "元 (________)",
-        targetHanzi = "元",
-        targetPinyin = "yuán",
-        correctAnswer = "yuan",
-        keyboardKeys = listOf("y", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
-        audioToSpeak = "元"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我家 楼下 有一 家 大 超市",
+        targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
+        targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
+        sentenceWithBlank = "Di lantai bawah gedung rumah saya ada supermarket besar. (arti 商店 = ________)",
+        options = listOf("toko", "membeli", "menjual", "barang"),
+        correctAnswer = "toko",
+        audioToSpeak = "我家楼下有一家大超市。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Buku ini lima puluh yuan.)
     Exercise(
         id = "u8_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku ini 50 yuan.",
-        targetHanzi = "这 本 书 五十 块。",
-        targetPinyin = "Zhè běn shū wǔshí kuài.",
-        wordChips = listOf("这:zhè", "本:běn", "书:shū", "五十:wǔshí", "块:kuài", "四十:sìshí"),
-        correctAnswer = "这,本,书,五十,块",
-        audioToSpeak = "这本书五十块。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
+        targetHanzi = "我家 楼下 有一 家 大 超市",
+        targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
+        wordChips = listOf("我家:Wǒjiā", "楼下:lóuxià", "有一:yǒuyì", "家:jiā", "大:dà", "超市:chāoshì"),
+        correctAnswer = "我家,楼下,有一,家,大,超市",
+        illustrationRes = 0,
+        audioToSpeak = "我家楼下有一家大超市。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Satuan Uang)
     Exercise(
-        id = "u8_s2_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s2_p2_m10_1", "块", "kuài", "yuan (lisan)"),
-            MatchPairItem("u8_s2_p2_m10_2", "元", "yuán", "yuan (resmi)"),
-            MatchPairItem("u8_s2_p2_m10_3", "五十块", "wǔshí kuài", "50 yuan"),
-            MatchPairItem("u8_s2_p2_m10_4", "一百块", "yìbǎi kuài", "100 yuan")
-        )
+        id = "u8_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Toko ini setiap malam tutup pukul sembilan.",
+        targetHanzi = "这家 商店 每天 晚上 九点 关门",
+        targetPinyin = "Zhèjiā shāngdiàn měitiān wǎnshang jiǔdiǎn guānmén",
+        wordChips = listOf("这家:Zhèjiā", "商店:shāngdiàn", "每天:měitiān", "晚上:wǎnshang", "九点:jiǔdiǎn", "关门:guānmén"),
+        correctAnswer = "这家,商店,每天,晚上,九点,关门",
+        audioToSpeak = "这家商店每天晚上九点关门。"
     )
 )

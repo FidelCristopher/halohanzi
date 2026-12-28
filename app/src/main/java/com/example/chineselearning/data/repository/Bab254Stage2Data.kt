@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 254 - Stage 2: Menetapkan Harga, Timer & Lokasi
+ * Kosakata: 定价 (dìngjià), 定时 (dìngshí), 定位 (dìngwèi)
+ */
+
+val bab254Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u254_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "定价",
+        targetPinyin = "dìngjià",
+        targetTranslation = "penetapan harga",
+        correctAnswer = "penetapan harga",
+        audioToSpeak = "定价",
+        pictureOptions = listOf(
+                        PictureOption("u254_s2_p1_p1_1", "penetapan harga", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u254_s2_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u254_s2_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "定时",
+        targetPinyin = "dìngshí",
+        targetTranslation = "mengatur pewaktu / rutin",
+        correctAnswer = "mengatur pewaktu / rutin",
+        audioToSpeak = "定时",
+        pictureOptions = listOf(
+                        PictureOption("u254_s2_p1_p2_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u254_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u254_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s2_p1_q3_1", "定价", "dìngjià", "penetapan harga"),
+            MatchPairItem("u254_s2_p1_q3_2", "定时", "dìngshí", "mengatur pewaktu / rutin"),
+            MatchPairItem("u254_s2_p1_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s2_p1_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "penetapan harga",
+        sentenceWithBlank = "定价 (________)",
+        targetHanzi = "定价",
+        targetPinyin = "dìngjià",
+        correctAnswer = "dingjia",
+        keyboardKeys = listOf("d", "i", "n", "g", "j", "a", "e", "o", "u", "b", "h", "l"),
+        audioToSpeak = "定价"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengatur pewaktu / rutin",
+        sentenceWithBlank = "定时 (________)",
+        targetHanzi = "定时",
+        targetPinyin = "dìngshí",
+        correctAnswer = "dingshi",
+        keyboardKeys = listOf("d", "i", "n", "g", "s", "h", "a", "e", "o", "u", "b", "j"),
+        audioToSpeak = "定时"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这款 新 咖啡 定价 亲民 很受 学生 欢迎",
+        targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        options = listOf(
+            "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 习惯 睡前 给 空调 设置 定时 关机",
+        targetPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
+        targetTranslation = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+        options = listOf(
+            "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+        audioToSpeak = "我习惯睡前给空调设置定时关机。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这款 新 咖啡 定价 亲民 很受 学生 欢迎",
+        targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        sentenceWithBlank = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa. (arti 定价 = ________)",
+        options = listOf("penetapan harga", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "penetapan harga",
+        audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        targetHanzi = "这款 新 咖啡 定价 亲民 很受 学生 欢迎",
+        targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        wordChips = listOf("这款:Zhèkuǎn", "新:xīn", "咖啡:kāfēi", "定价:dìngjià", "亲民:qīnmín", "很受:hěnshòu", "学生:xuésheng", "欢迎:huānyíng"),
+        correctAnswer = "这款,新,咖啡,定价,亲民,很受,学生,欢迎",
+        illustrationRes = 0,
+        audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+        targetHanzi = "我 习惯 睡前 给 空调 设置 定时 关机",
+        targetPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
+        wordChips = listOf("我:Wǒ", "习惯:xíguàn", "睡前:shuìqián", "给:gěi", "空调:kōngtiáo", "设置:shèzhì", "定时:dìngshí", "关机:guānjī"),
+        correctAnswer = "我,习惯,睡前,给,空调,设置,定时,关机",
+        audioToSpeak = "我习惯睡前给空调设置定时关机。"
+    )
+)
+
+val bab254Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u254_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "定时",
+        targetPinyin = "dìngshí",
+        targetTranslation = "mengatur pewaktu / rutin",
+        correctAnswer = "mengatur pewaktu / rutin",
+        audioToSpeak = "定时",
+        pictureOptions = listOf(
+                        PictureOption("u254_s2_p2_p1_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u254_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u254_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "定位",
+        targetPinyin = "dìngwèi",
+        targetTranslation = "menentukan lokasi / posisi",
+        correctAnswer = "menentukan lokasi / posisi",
+        audioToSpeak = "定位",
+        pictureOptions = listOf(
+                        PictureOption("u254_s2_p2_p2_1", "menentukan lokasi / posisi", "", R.drawable.art_city_plaza, true),
+            PictureOption("u254_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u254_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s2_p2_q3_1", "定时", "dìngshí", "mengatur pewaktu / rutin"),
+            MatchPairItem("u254_s2_p2_q3_2", "定位", "dìngwèi", "menentukan lokasi / posisi"),
+            MatchPairItem("u254_s2_p2_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s2_p2_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengatur pewaktu / rutin",
+        sentenceWithBlank = "定时 (________)",
+        targetHanzi = "定时",
+        targetPinyin = "dìngshí",
+        correctAnswer = "dingshi",
+        keyboardKeys = listOf("d", "i", "n", "g", "s", "h", "a", "e", "o", "u", "b", "j"),
+        audioToSpeak = "定时"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menentukan lokasi / posisi",
+        sentenceWithBlank = "定位 (________)",
+        targetHanzi = "定位",
+        targetPinyin = "dìngwèi",
+        correctAnswer = "dingwei",
+        keyboardKeys = listOf("d", "i", "n", "g", "w", "e", "a", "o", "u", "b", "h", "j"),
+        audioToSpeak = "定位"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "打开 手机 定位 就能 看到 附近 的 餐厅",
+        targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
+        targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
+        options = listOf(
+            "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
+        audioToSpeak = "打开手机定位就能看到附近的餐厅。"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "手机 导航 的 定位 现在 非常 精准",
+        targetPinyin = "Shǒujī dǎoháng de dìngwèi xiànzài fēicháng jīngzhǔn",
+        targetTranslation = "Penentuan lokasi navigasi ponsel sekarang sangat akurat.",
+        options = listOf(
+            "Penentuan lokasi navigasi ponsel sekarang sangat akurat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Penentuan lokasi navigasi ponsel sekarang sangat akurat.",
+        audioToSpeak = "手机导航的定位现在非常精准。"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "打开 手机 定位 就能 看到 附近 的 餐厅",
+        targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
+        targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
+        sentenceWithBlank = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar. (arti 定时 = ________)",
+        options = listOf("mengatur pewaktu", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "mengatur pewaktu",
+        audioToSpeak = "打开手机定位就能看到附近的餐厅。"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
+        targetHanzi = "打开 手机 定位 就能 看到 附近 的 餐厅",
+        targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
+        wordChips = listOf("打开:Dǎkāi", "手机:shǒujī", "定位:dìngwèi", "就能:jiùnéng", "看到:kàndào", "附近:fùjìn", "的:de", "餐厅:cāntīng"),
+        correctAnswer = "打开,手机,定位,就能,看到,附近,的,餐厅",
+        illustrationRes = 0,
+        audioToSpeak = "打开手机定位就能看到附近的餐厅。"
+    ),
+    Exercise(
+        id = "u254_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Penentuan lokasi navigasi ponsel sekarang sangat akurat.",
+        targetHanzi = "手机 导航 的 定位 现在 非常 精准",
+        targetPinyin = "Shǒujī dǎoháng de dìngwèi xiànzài fēicháng jīngzhǔn",
+        wordChips = listOf("手机:Shǒujī", "导航:dǎoháng", "的:de", "定位:dìngwèi", "现在:xiànzài", "非常:fēicháng", "精准:jīngzhǔn"),
+        correctAnswer = "手机,导航,的,定位,现在,非常,精准",
+        audioToSpeak = "手机导航的定位现在非常精准。"
+    )
+)

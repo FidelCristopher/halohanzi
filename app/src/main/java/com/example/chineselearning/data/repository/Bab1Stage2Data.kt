@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 1 - Stage 2: Pelajar & Guru
+ * Kosakata: 学生 (xuéshēng), 老师 (lǎoshī)
+ */
+
+val bab1Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u1_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学生",
+        targetPinyin = "xuéshēng",
+        targetTranslation = "pelajar / siswa",
+        correctAnswer = "pelajar / siswa",
+        audioToSpeak = "学生",
+        pictureOptions = listOf(
+                        PictureOption("u1_s2_p1_p1_1", "pelajar / siswa", "", R.drawable.art_person_murid, true),
+            PictureOption("u1_s2_p1_p1_2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u1_s2_p1_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false))
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老师",
+        targetPinyin = "lǎoshī",
+        targetTranslation = "guru",
+        correctAnswer = "guru",
+        audioToSpeak = "老师",
+        pictureOptions = listOf(
+                        PictureOption("u1_s2_p1_p2_1", "guru", "", R.drawable.art_person_guru, true),
+            PictureOption("u1_s2_p1_p2_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u1_s2_p1_p2_3", "dokter", "", R.drawable.art_person_dokter, false))
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u1_s2_p1_q3_1", "学生", "xuéshēng", "pelajar / siswa"),
+            MatchPairItem("u1_s2_p1_q3_2", "老师", "lǎoshī", "guru"),
+            MatchPairItem("u1_s2_p1_q3_3", "你好", "nǐ hǎo", "halo"),
+            MatchPairItem("u1_s2_p1_q3_4", "印度尼西亚", "Yìndùníxīyà", "Indonesia")
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pelajar / siswa",
+        sentenceWithBlank = "学生 (________)",
+        targetHanzi = "学生",
+        targetPinyin = "xuéshēng",
+        correctAnswer = "xuesheng",
+        keyboardKeys = listOf("x", "u", "e", "s", "h", "n", "g", "a", "i", "o", "b", "d"),
+        audioToSpeak = "学生"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "guru",
+        sentenceWithBlank = "老师 (________)",
+        targetHanzi = "老师",
+        targetPinyin = "lǎoshī",
+        correctAnswer = "laoshi",
+        keyboardKeys = listOf("l", "a", "o", "s", "h", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "老师"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 是 大学 学生",
+        targetPinyin = "Wǒ shì dàxué xuéshēng",
+        targetTranslation = "Saya adalah mahasiswa.",
+        options = listOf(
+            "Saya adalah mahasiswa.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya adalah mahasiswa.",
+        audioToSpeak = "我是大学学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "王 老师 早上 好",
+        targetPinyin = "Wáng lǎoshī zǎoshang hǎo",
+        targetTranslation = "Selamat pagi, Guru Wang.",
+        options = listOf(
+            "Selamat pagi, Guru Wang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat pagi, Guru Wang.",
+        audioToSpeak = "王老师早上好。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 是 大学 学生",
+        targetPinyin = "Wǒ shì dàxué xuéshēng",
+        targetTranslation = "Saya adalah mahasiswa.",
+        sentenceWithBlank = "Saya adalah mahasiswa. (arti 学生 = ________)",
+        options = listOf("pelajar", "halo", "Indonesia", "guru"),
+        correctAnswer = "pelajar",
+        audioToSpeak = "我是大学学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya adalah mahasiswa.",
+        targetHanzi = "我 是 大学 学生",
+        targetPinyin = "Wǒ shì dàxué xuéshēng",
+        wordChips = listOf("我:Wǒ", "是:shì", "大学:dàxué", "学生:xuéshēng"),
+        correctAnswer = "我,是,大学,学生",
+        illustrationRes = 0,
+        audioToSpeak = "我是大学学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Selamat pagi, Guru Wang.",
+        targetHanzi = "王 老师 早上 好",
+        targetPinyin = "Wáng lǎoshī zǎoshang hǎo",
+        wordChips = listOf("王:Wáng", "老师:lǎoshī", "早上:zǎoshang", "好:hǎo"),
+        correctAnswer = "王,老师,早上,好",
+        audioToSpeak = "王老师早上好。"
+    )
+)
+
+val bab1Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u1_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学生",
+        targetPinyin = "xuéshēng",
+        targetTranslation = "pelajar / siswa",
+        correctAnswer = "pelajar / siswa",
+        audioToSpeak = "学生",
+        pictureOptions = listOf(
+                        PictureOption("u1_s2_p2_p1_1", "pelajar / siswa", "", R.drawable.art_person_murid, true),
+            PictureOption("u1_s2_p2_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u1_s2_p2_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老师",
+        targetPinyin = "lǎoshī",
+        targetTranslation = "guru",
+        correctAnswer = "guru",
+        audioToSpeak = "老师",
+        pictureOptions = listOf(
+                        PictureOption("u1_s2_p2_p2_1", "guru", "", R.drawable.art_person_guru, true),
+            PictureOption("u1_s2_p2_p2_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u1_s2_p2_p2_3", "pilot", "", R.drawable.art_person_pilot, false))
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u1_s2_p2_q3_1", "学生", "xuéshēng", "pelajar / siswa"),
+            MatchPairItem("u1_s2_p2_q3_2", "老师", "lǎoshī", "guru"),
+            MatchPairItem("u1_s2_p2_q3_3", "你好", "nǐ hǎo", "halo"),
+            MatchPairItem("u1_s2_p2_q3_4", "印度尼西亚", "Yìndùníxīyà", "Indonesia")
+        )
+    ),
+    Exercise(
+        id = "u1_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pelajar / siswa",
+        sentenceWithBlank = "学生 (________)",
+        targetHanzi = "学生",
+        targetPinyin = "xuéshēng",
+        correctAnswer = "xuesheng",
+        keyboardKeys = listOf("x", "u", "e", "s", "h", "n", "g", "a", "i", "o", "b", "d"),
+        audioToSpeak = "学生"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "guru",
+        sentenceWithBlank = "老师 (________)",
+        targetHanzi = "老师",
+        targetPinyin = "lǎoshī",
+        correctAnswer = "laoshi",
+        keyboardKeys = listOf("l", "a", "o", "s", "h", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "老师"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老师 好 我 是 新 学生",
+        targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
+        targetTranslation = "Halo Guru, saya siswa baru.",
+        options = listOf(
+            "Halo Guru, saya siswa baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Halo Guru, saya siswa baru.",
+        audioToSpeak = "老师好我是新学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "王 老师 是我 的 汉语 老师",
+        targetPinyin = "Wáng lǎoshī shìwǒ de Hànyǔ lǎoshī",
+        targetTranslation = "Guru Wang adalah guru bahasa Mandarin saya.",
+        options = listOf(
+            "Guru Wang adalah guru bahasa Mandarin saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Guru Wang adalah guru bahasa Mandarin saya.",
+        audioToSpeak = "王老师是我的汉语老师。"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "老师 好 我 是 新 学生",
+        targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
+        targetTranslation = "Halo Guru, saya siswa baru.",
+        sentenceWithBlank = "Halo Guru, saya siswa baru. (arti 学生 = ________)",
+        options = listOf("pelajar", "halo", "Indonesia", "guru"),
+        correctAnswer = "pelajar",
+        audioToSpeak = "老师好我是新学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Halo Guru, saya siswa baru.",
+        targetHanzi = "老师 好 我 是 新 学生",
+        targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
+        wordChips = listOf("老师:Lǎoshī", "好:hǎo", "我:wǒ", "是:shì", "新:xīn", "学生:xuéshēng"),
+        correctAnswer = "老师,好,我,是,新,学生",
+        illustrationRes = 0,
+        audioToSpeak = "老师好我是新学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Guru Wang adalah guru bahasa Mandarin saya.",
+        targetHanzi = "王 老师 是我 的 汉语 老师",
+        targetPinyin = "Wáng lǎoshī shìwǒ de Hànyǔ lǎoshī",
+        wordChips = listOf("王:Wáng", "老师:lǎoshī", "是我:shìwǒ", "的:de", "汉语:Hànyǔ", "老师:lǎoshī"),
+        correctAnswer = "王,老师,是我,的,汉语,老师",
+        audioToSpeak = "王老师是我的汉语老师。"
+    )
+)

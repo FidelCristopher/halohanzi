@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 237 - Stage 2: Kelompok, Berkumpul & Magang
+ * Kosakata: 团体 (tuántǐ), 团圆 (tuányuán), 徒弟 (túdì)
+ */
+
+val bab237Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u237_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "团体",
+        targetPinyin = "tuántǐ",
+        targetTranslation = "kelompok / rombongan",
+        correctAnswer = "kelompok / rombongan",
+        audioToSpeak = "团体",
+        pictureOptions = listOf(
+                        PictureOption("u237_s2_p1_p1_1", "kelompok / rombongan", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s2_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u237_s2_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "团圆",
+        targetPinyin = "tuányuán",
+        targetTranslation = "berkumpul kembali",
+        correctAnswer = "berkumpul kembali",
+        audioToSpeak = "团圆",
+        pictureOptions = listOf(
+                        PictureOption("u237_s2_p1_p2_1", "berkumpul kembali", "", R.drawable.art_two_friends, true),
+            PictureOption("u237_s2_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u237_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u237_s2_p1_q3_1", "团体", "tuántǐ", "kelompok / rombongan"),
+            MatchPairItem("u237_s2_p1_q3_2", "团圆", "tuányuán", "berkumpul kembali"),
+            MatchPairItem("u237_s2_p1_q3_3", "集团", "jítuán", "grup perusahaan / korporasi"),
+            MatchPairItem("u237_s2_p1_q3_4", "合并", "hébìng", "menggabungkan / merger")
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kelompok / rombongan",
+        sentenceWithBlank = "团体 (________)",
+        targetHanzi = "团体",
+        targetPinyin = "tuántǐ",
+        correctAnswer = "tuanti",
+        keyboardKeys = listOf("t", "u", "a", "n", "i", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "团体"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berkumpul kembali",
+        sentenceWithBlank = "团圆 (________)",
+        targetHanzi = "团圆",
+        targetPinyin = "tuányuán",
+        correctAnswer = "tuanyuan",
+        keyboardKeys = listOf("t", "u", "a", "n", "y", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "团圆"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "买 团体 门票 可以 享受 八折 优惠",
+        targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        options = listOf(
+            "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        audioToSpeak = "买团体门票可以享受八折优惠。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中秋节 是 全家人 团圆 的 好 日子",
+        targetPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
+        targetTranslation = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+        options = listOf(
+            "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+        audioToSpeak = "中秋节是全家人团圆的好日子。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "买 团体 门票 可以 享受 八折 优惠",
+        targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        sentenceWithBlank = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen. (arti 团体 = ________)",
+        options = listOf("kelompok", "grup perusahaan", "menggabungkan", "mengelola"),
+        correctAnswer = "kelompok",
+        audioToSpeak = "买团体门票可以享受八折优惠。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        targetHanzi = "买 团体 门票 可以 享受 八折 优惠",
+        targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        wordChips = listOf("买:Mǎi", "团体:tuántǐ", "门票:ménpiào", "可以:kěyǐ", "享受:xiǎngshòu", "八折:bāzhé", "优惠:yōuhuì"),
+        correctAnswer = "买,团体,门票,可以,享受,八折,优惠",
+        illustrationRes = 0,
+        audioToSpeak = "买团体门票可以享受八折优惠。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+        targetHanzi = "中秋节 是 全家人 团圆 的 好 日子",
+        targetPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
+        wordChips = listOf("中秋节:Zhōngqiūjié", "是:shì", "全家人:quánjiārén", "团圆:tuányuán", "的:de", "好:hǎo", "日子:rìzi"),
+        correctAnswer = "中秋节,是,全家人,团圆,的,好,日子",
+        audioToSpeak = "中秋节是全家人团圆的好日子。"
+    )
+)
+
+val bab237Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u237_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "团圆",
+        targetPinyin = "tuányuán",
+        targetTranslation = "berkumpul kembali",
+        correctAnswer = "berkumpul kembali",
+        audioToSpeak = "团圆",
+        pictureOptions = listOf(
+                        PictureOption("u237_s2_p2_p1_1", "berkumpul kembali", "", R.drawable.art_two_friends, true),
+            PictureOption("u237_s2_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u237_s2_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "徒弟",
+        targetPinyin = "túdì",
+        targetTranslation = "murid magang / anak didik",
+        correctAnswer = "murid magang / anak didik",
+        audioToSpeak = "徒弟",
+        pictureOptions = listOf(
+                        PictureOption("u237_s2_p2_p2_1", "murid magang / anak didik", "", R.drawable.art_person_murid, true),
+            PictureOption("u237_s2_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u237_s2_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u237_s2_p2_q3_1", "团圆", "tuányuán", "berkumpul kembali"),
+            MatchPairItem("u237_s2_p2_q3_2", "徒弟", "túdì", "murid magang / anak didik"),
+            MatchPairItem("u237_s2_p2_q3_3", "集团", "jítuán", "grup perusahaan / korporasi"),
+            MatchPairItem("u237_s2_p2_q3_4", "合并", "hébìng", "menggabungkan / merger")
+        )
+    ),
+    Exercise(
+        id = "u237_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berkumpul kembali",
+        sentenceWithBlank = "团圆 (________)",
+        targetHanzi = "团圆",
+        targetPinyin = "tuányuán",
+        correctAnswer = "tuanyuan",
+        keyboardKeys = listOf("t", "u", "a", "n", "y", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "团圆"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "murid magang / anak didik",
+        sentenceWithBlank = "徒弟 (________)",
+        targetHanzi = "徒弟",
+        targetPinyin = "túdì",
+        correctAnswer = "tudi",
+        keyboardKeys = listOf("t", "u", "d", "i", "a", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "徒弟"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老 师傅 耐心地 教 徒弟 做 木工",
+        targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
+        targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
+        options = listOf(
+            "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
+        audioToSpeak = "老师傅耐心地教徒弟做木工。"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春节 时 大家 都 盼望 回家 团圆",
+        targetPinyin = "Chūnjié shí dàjiā dōu pànwàng huíjiā tuányuán",
+        targetTranslation = "Saat Tahun Baru Imlek, semua orang berharap pulang berkumpul bersama keluarga.",
+        options = listOf(
+            "Saat Tahun Baru Imlek, semua orang berharap pulang berkumpul bersama keluarga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat Tahun Baru Imlek, semua orang berharap pulang berkumpul bersama keluarga.",
+        audioToSpeak = "春节时大家都盼望回家团圆。"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "老 师傅 耐心地 教 徒弟 做 木工",
+        targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
+        targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
+        sentenceWithBlank = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu. (arti 团圆 = ________)",
+        options = listOf("berkumpul kembali", "grup perusahaan", "menggabungkan", "mengelola"),
+        correctAnswer = "berkumpul kembali",
+        audioToSpeak = "老师傅耐心地教徒弟做木工。"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
+        targetHanzi = "老 师傅 耐心地 教 徒弟 做 木工",
+        targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
+        wordChips = listOf("老:Lǎo", "师傅:shīfu", "耐心地:nàixīnde", "教:jiāo", "徒弟:túdì", "做:zuò", "木工:mùgōng"),
+        correctAnswer = "老,师傅,耐心地,教,徒弟,做,木工",
+        illustrationRes = 0,
+        audioToSpeak = "老师傅耐心地教徒弟做木工。"
+    ),
+    Exercise(
+        id = "u237_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat Tahun Baru Imlek, semua orang berharap pulang berkumpul bersama keluarga.",
+        targetHanzi = "春节 时 大家 都 盼望 回家 团圆",
+        targetPinyin = "Chūnjié shí dàjiā dōu pànwàng huíjiā tuányuán",
+        wordChips = listOf("春节:Chūnjié", "时:shí", "大家:dàjiā", "都:dōu", "盼望:pànwàng", "回家:huíjiā", "团圆:tuányuán"),
+        correctAnswer = "春节,时,大家,都,盼望,回家,团圆",
+        audioToSpeak = "春节时大家都盼望回家团圆。"
+    )
+)

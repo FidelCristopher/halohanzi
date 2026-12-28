@@ -168,6 +168,8 @@ fun LessonExerciseScreen(
     var correctPulseCount by remember { mutableIntStateOf(0) }
     var isLessonCompleted by remember { mutableStateOf(false) }
     var typedPinyin by remember(exercise?.id) { mutableStateOf("") }
+    var lastSubmitTimeMs by remember { mutableLongStateOf(0L) }
+    var lastAdvanceTimeMs by remember { mutableLongStateOf(0L) }
 
     LaunchedEffect(exercise?.id) {
         val ex = exercise
@@ -254,6 +256,7 @@ fun LessonExerciseScreen(
             pulseCount = correctPulseCount
         )
         isCorrect = answerIsCorrect
+        lastSubmitTimeMs = SystemClock.elapsedRealtime()
         isSubmitted = true
 
         // Catat akurasi percobaan pertama (hanya di ronde utama)
@@ -280,7 +283,16 @@ fun LessonExerciseScreen(
         typedPinyin = ""
     }
 
-    fun nextExercise() {
+    fun nextExercise(requireSubmitted: Boolean = true) {
+        val now = SystemClock.elapsedRealtime()
+        // Guard 1: Prevent double-advance when tapping LANJUTKAN during exit animation
+        if (requireSubmitted && !isSubmitted) return
+        // Guard 2: Prevent rapid spam-clicks on PERIKSA from immediately firing LANJUTKAN
+        if (requireSubmitted && (now - lastSubmitTimeMs) < 350L) return
+        // Guard 3: Global debounce across all exercise types (including MATCH_PAIRS)
+        if ((now - lastAdvanceTimeMs) < 350L) return
+        lastAdvanceTimeMs = now
+
         if (!isReviewMode) {
             if (currentExerciseIdx >= mainExercises.size - 1) {
                 // Bab utama selesai: periksa apakah ada soal yang perlu di-review
@@ -655,7 +667,7 @@ fun LessonExerciseScreen(
                                                     firstAttemptCorrectCount++
                                                 }
                                             }
-                                            nextExercise()
+                                            nextExercise(requireSubmitted = false)
                                         } else {
                                             submitAnswer()
                                         }
@@ -1148,6 +1160,23 @@ fun LessonExerciseScreen(
 
             // EXERCISE TYPE 3: PILIH TERJEMAHAN YANG BENAR
             if (exercise.type == ExerciseType.SENTENCE_CHOICE) {
+                val optionsContainMandarin = remember(exercise.id, exercise.options) {
+                    exercise.options.any { opt -> opt.any { ch -> ch in '\u4E00'..'\u9FFF' } }
+                }
+                val isIndonesianToMandarinChoice = optionsContainMandarin &&
+                    exercise.targetTranslation.isNotBlank() &&
+                    !exercise.title.startsWith("Dengarkan") &&
+                    exercise.title != "Selesaikan percakapan" &&
+                    exercise.title != "Pilih kalimat yang benar untuk melengkapi dialog" &&
+                    exercise.dialogueSpeakerText.isBlank()
+                val displaySentenceOptions = remember(exercise.id, exercise.options) {
+                    if (exercise.options.size > 1) {
+                        exercise.options.shuffled(kotlin.random.Random(exercise.id.hashCode()))
+                    } else {
+                        exercise.options
+                    }
+                }
+
                 if (exercise.illustrationRes != 0) {
                     val isListeningVideo = exercise.title.startsWith("Dengarkan")
                     Surface(
@@ -1197,7 +1226,7 @@ fun LessonExerciseScreen(
                             }
                         }
                     }
-                } else if (exercise.targetHanzi.isNotBlank()) {
+                } else if (exercise.targetHanzi.isNotBlank() && !isIndonesianToMandarinChoice) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically
@@ -1262,6 +1291,7 @@ fun LessonExerciseScreen(
                             text = exercise.targetTranslation,
                             preferredWords = activeChapterWords,
                             ttsManager = ttsManager,
+                            exerciseContext = exercise,
                             fontSize = 19.sp,
                             color = DeepNavy,
                             modifier = Modifier.fillMaxWidth().padding(bottom = 24.dp)
@@ -1665,6 +1695,7 @@ fun LessonExerciseScreen(
                         text = exercise.targetTranslation,
                         preferredWords = activeChapterWords,
                         ttsManager = ttsManager,
+                        exerciseContext = exercise,
                         fontSize = 20.sp,
                         fontWeight = FontWeight.Normal,
                         color = DeepNavy,
@@ -1675,10 +1706,10 @@ fun LessonExerciseScreen(
                 }
 
                 val hasIllustration = exercise.illustrationRes != 0
-                val isGrid2x2 = exercise.options.size == 4 && (hasIllustration || exercise.options.all { it.length <= 16 })
+                val isGrid2x2 = displaySentenceOptions.size == 4 && (hasIllustration || displaySentenceOptions.all { it.length <= 16 })
 
                 if (isGrid2x2) {
-                    val rows = exercise.options.chunked(2)
+                    val rows = displaySentenceOptions.chunked(2)
                     Column(
                         verticalArrangement = Arrangement.spacedBy(14.dp),
                         modifier = Modifier.fillMaxWidth()
@@ -1745,7 +1776,7 @@ fun LessonExerciseScreen(
                         }
                     }
                 } else {
-                    exercise.options.forEach { opt ->
+                    displaySentenceOptions.forEach { opt ->
                         val isSelected = selectedOption == opt
                         Surface(
                             shape = RoundedCornerShape(16.dp),

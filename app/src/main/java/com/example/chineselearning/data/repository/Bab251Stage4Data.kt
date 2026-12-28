@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 251 - Stage 4: Mewakili, Menyelenggarakan & Saat Ini
+ * Kosakata: 代理 (dàilǐ), 主办 (zhǔbàn), 当下 (dāngxià)
+ */
+
+val bab251Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u251_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "代理",
+        targetPinyin = "dàilǐ",
+        targetTranslation = "mewakili / agen",
+        correctAnswer = "mewakili / agen",
+        audioToSpeak = "代理",
+        pictureOptions = listOf(
+                        PictureOption("u251_s4_p1_p1_1", "mewakili / agen", "", R.drawable.art_two_friends, true),
+            PictureOption("u251_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u251_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主办",
+        targetPinyin = "zhǔbàn",
+        targetTranslation = "menyelenggarakan",
+        correctAnswer = "menyelenggarakan",
+        audioToSpeak = "主办",
+        pictureOptions = listOf(
+                        PictureOption("u251_s4_p1_p2_1", "menyelenggarakan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u251_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u251_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u251_s4_p1_q3_1", "代理", "dàilǐ", "mewakili / agen"),
+            MatchPairItem("u251_s4_p1_q3_2", "主办", "zhǔbàn", "menyelenggarakan"),
+            MatchPairItem("u251_s4_p1_q3_3", "公民", "gōngmín", "warga negara"),
+            MatchPairItem("u251_s4_p1_q3_4", "民主", "mínzhǔ", "demokrasi")
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mewakili / agen",
+        sentenceWithBlank = "代理 (________)",
+        targetHanzi = "代理",
+        targetPinyin = "dàilǐ",
+        correctAnswer = "daili",
+        keyboardKeys = listOf("d", "a", "i", "l", "e", "o", "u", "b", "g", "h", "j", "m"),
+        audioToSpeak = "代理"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyelenggarakan",
+        sentenceWithBlank = "主办 (________)",
+        targetHanzi = "主办",
+        targetPinyin = "zhǔbàn",
+        correctAnswer = "zhuban",
+        keyboardKeys = listOf("z", "h", "u", "b", "a", "n", "e", "i", "o", "d", "g", "j"),
+        audioToSpeak = "主办"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 公司 负责 代理 多个 知名 品牌",
+        targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        options = listOf(
+            "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        audioToSpeak = "这家公司负责代理多个知名品牌。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这次 读书节 由 市图书馆 负责 主办",
+        targetPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
+        targetTranslation = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+        options = listOf(
+            "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+        audioToSpeak = "这次读书节由市图书馆负责主办。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这家 公司 负责 代理 多个 知名 品牌",
+        targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        sentenceWithBlank = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama. (arti 代理 = ________)",
+        options = listOf("mewakili", "warga negara", "demokrasi", "setara"),
+        correctAnswer = "mewakili",
+        audioToSpeak = "这家公司负责代理多个知名品牌。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        targetHanzi = "这家 公司 负责 代理 多个 知名 品牌",
+        targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        wordChips = listOf("这家:Zhèjiā", "公司:gōngsī", "负责:fùzé", "代理:dàilǐ", "多个:duōgè", "知名:zhīmíng", "品牌:pǐnpái"),
+        correctAnswer = "这家,公司,负责,代理,多个,知名,品牌",
+        illustrationRes = 0,
+        audioToSpeak = "这家公司负责代理多个知名品牌。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+        targetHanzi = "这次 读书节 由 市图书馆 负责 主办",
+        targetPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
+        wordChips = listOf("这次:Zhècì", "读书节:dúshūjié", "由:yóu", "市图书馆:shìtúshūguǎn", "负责:fùzé", "主办:zhǔbàn"),
+        correctAnswer = "这次,读书节,由,市图书馆,负责,主办",
+        audioToSpeak = "这次读书节由市图书馆负责主办。"
+    )
+)
+
+val bab251Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u251_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主办",
+        targetPinyin = "zhǔbàn",
+        targetTranslation = "menyelenggarakan",
+        correctAnswer = "menyelenggarakan",
+        audioToSpeak = "主办",
+        pictureOptions = listOf(
+                        PictureOption("u251_s4_p2_p1_1", "menyelenggarakan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u251_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u251_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当下",
+        targetPinyin = "dāngxià",
+        targetTranslation = "saat ini / masa kini",
+        correctAnswer = "saat ini / masa kini",
+        audioToSpeak = "当下",
+        pictureOptions = listOf(
+                        PictureOption("u251_s4_p2_p2_1", "saat ini / masa kini", "", R.drawable.art_time_clock, true),
+            PictureOption("u251_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u251_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u251_s4_p2_q3_1", "主办", "zhǔbàn", "menyelenggarakan"),
+            MatchPairItem("u251_s4_p2_q3_2", "当下", "dāngxià", "saat ini / masa kini"),
+            MatchPairItem("u251_s4_p2_q3_3", "公民", "gōngmín", "warga negara"),
+            MatchPairItem("u251_s4_p2_q3_4", "民主", "mínzhǔ", "demokrasi")
+        )
+    ),
+    Exercise(
+        id = "u251_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyelenggarakan",
+        sentenceWithBlank = "主办 (________)",
+        targetHanzi = "主办",
+        targetPinyin = "zhǔbàn",
+        correctAnswer = "zhuban",
+        keyboardKeys = listOf("z", "h", "u", "b", "a", "n", "e", "i", "o", "d", "g", "j"),
+        audioToSpeak = "主办"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saat ini / masa kini",
+        sentenceWithBlank = "当下 (________)",
+        targetHanzi = "当下",
+        targetPinyin = "dāngxià",
+        correctAnswer = "dangxia",
+        keyboardKeys = listOf("d", "a", "n", "g", "x", "i", "e", "o", "u", "b", "h", "j"),
+        audioToSpeak = "当下"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "别 总 担心 未来 好好 珍惜 当下 吧",
+        targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
+        targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
+        options = listOf(
+            "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
+        audioToSpeak = "别总担心未来好好珍惜当下吧。"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经理 出差 时 由 副经理 代理 日常 事务",
+        targetPinyin = "Jīnglǐ chūchāi shí yóu fùjīnglǐ dàilǐ rìcháng shìwù",
+        targetTranslation = "Saat manajer dinas, wakil manajer mewakili urusan harian.",
+        options = listOf(
+            "Saat manajer dinas, wakil manajer mewakili urusan harian.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat manajer dinas, wakil manajer mewakili urusan harian.",
+        audioToSpeak = "经理出差时由副经理代理日常事务。"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "别 总 担心 未来 好好 珍惜 当下 吧",
+        targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
+        targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
+        sentenceWithBlank = "Jangan terus mencemaskan masa depan, nikmati saja saat ini. (arti 主办 = ________)",
+        options = listOf("menyelenggarakan", "warga negara", "demokrasi", "setara"),
+        correctAnswer = "menyelenggarakan",
+        audioToSpeak = "别总担心未来好好珍惜当下吧。"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
+        targetHanzi = "别 总 担心 未来 好好 珍惜 当下 吧",
+        targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
+        wordChips = listOf("别:Bié", "总:zǒng", "担心:dānxīn", "未来:wèilái", "好好:hǎohāo", "珍惜:zhēnxī", "当下:dāngxià", "吧:ba"),
+        correctAnswer = "别,总,担心,未来,好好,珍惜,当下,吧",
+        illustrationRes = 0,
+        audioToSpeak = "别总担心未来好好珍惜当下吧。"
+    ),
+    Exercise(
+        id = "u251_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat manajer dinas, wakil manajer mewakili urusan harian.",
+        targetHanzi = "经理 出差 时 由 副经理 代理 日常 事务",
+        targetPinyin = "Jīnglǐ chūchāi shí yóu fùjīnglǐ dàilǐ rìcháng shìwù",
+        wordChips = listOf("经理:Jīnglǐ", "出差:chūchāi", "时:shí", "由:yóu", "副经理:fùjīnglǐ", "代理:dàilǐ", "日常:rìcháng", "事务:shìwù"),
+        correctAnswer = "经理,出差,时,由,副经理,代理,日常,事务",
+        audioToSpeak = "经理出差时由副经理代理日常事务。"
+    )
+)

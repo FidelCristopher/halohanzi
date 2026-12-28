@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 39 - Stage 4: Berfoto, Foto & Kamera
+ * Kosakata: 照相 (zhàoxiàng), 照片 (zhàopiàn), 相机 (xiàngjī)
+ */
 
 val bab39Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (拍照 -> memotret)
     Exercise(
         id = "u39_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "拍照",
-        targetPinyin = "pāizhào",
-        targetTranslation = "memotret",
-        correctAnswer = "memotret",
-        audioToSpeak = "拍照",
+        targetHanzi = "照相",
+        targetPinyin = "zhàoxiàng",
+        targetTranslation = "berfoto",
+        correctAnswer = "berfoto",
+        audioToSpeak = "照相",
         pictureOptions = listOf(
-            PictureOption("u39_s4_p1_opt1", "memotret", "", R.drawable.art_digi_camera, true),
-            PictureOption("u39_s4_p1_opt2", "turis", "", R.drawable.art_tour_travel, false),
-            PictureOption("u39_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u39_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u39_s4_p1_p1_1", "berfoto", "", R.drawable.art_digi_camera, true),
+            PictureOption("u39_s4_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u39_s4_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Banyak orang berhenti berfoto di bawah pohon.)
     Exercise(
         id = "u39_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Banyak orang berhenti memotret di bawah pohon.",
-        targetHanzi = "很多 人 停 下来 在 树 下 拍照 。",
-        targetPinyin = "Hěnduō rén tíng xiàlái zài shù xià pāizhào .",
-        wordChips = listOf("很多:hěnduō", "人:rén", "停:tíng", "下来:xiàlái", "在:zài", "树:shù", "下:xià", "拍照:pāizhào", "。:."),
-        correctAnswer = "很多,人,停,下来,在,树,下,拍照,。",
-        audioToSpeak = "很多人停下来在树下拍照。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "照片",
+        targetPinyin = "zhàopiàn",
+        targetTranslation = "foto",
+        correctAnswer = "foto",
+        audioToSpeak = "照片",
+        pictureOptions = listOf(
+                        PictureOption("u39_s4_p1_p2_1", "foto", "", R.drawable.art_digi_camera, true),
+            PictureOption("u39_s4_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u39_s4_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Memotret & Negara)
     Exercise(
         id = "u39_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u39_s4_p1_m1", "拍照", "pāizhào", "mengambil foto"),
-            MatchPairItem("u39_s4_p1_m2", "国家", "guójiā", "negara"),
-            MatchPairItem("u39_s4_p1_m3", "文化", "wénhuà", "kebudayaan"),
-            MatchPairItem("u39_s4_p1_m4", "习俗", "xísú", "adat istiadat")
+            MatchPairItem("u39_s4_p1_q3_1", "照相", "zhàoxiàng", "berfoto"),
+            MatchPairItem("u39_s4_p1_q3_2", "照片", "zhàopiàn", "foto"),
+            MatchPairItem("u39_s4_p1_q3_3", "宾馆", "bīnguǎn", "hotel / wisma"),
+            MatchPairItem("u39_s4_p1_q3_4", "护照", "hùzhào", "paspor")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memotret -> pāizhào)
     Exercise(
         id = "u39_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengambil foto",
-        sentenceWithBlank = "拍照 (________)",
-        targetHanzi = "拍照",
-        targetPinyin = "pāizhào",
-        correctAnswer = "paizhao",
-        keyboardKeys = listOf("p", "a", "i", "z", "h", "o", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "拍照"
+        targetTranslation = "berfoto",
+        sentenceWithBlank = "照相 (________)",
+        targetHanzi = "照相",
+        targetPinyin = "zhàoxiàng",
+        correctAnswer = "zhaoxiang",
+        keyboardKeys = listOf("z", "h", "a", "o", "x", "i", "n", "g", "e", "u", "b", "d"),
+        audioToSpeak = "照相"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u39_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Negara berbeda memiliki ciri budaya dan adat istiadat.",
-        targetHanzi = "不同 国家 有 各自 特色 的 文化 习俗 。",
-        targetPinyin = "Bùtóng guójiā yǒu gèzì tèsè de wénhuà xísú .",
-        wordChips = listOf("不同:bùtóng", "国家:guójiā", "有:yǒu", "各自:gèzì", "特色:tèsè", "的:de", "文化:wénhuà", "习俗:xísú", "。:."),
-        correctAnswer = "不同,国家,有,各自,特色,的,文化,习俗,。",
-        illustrationRes = 0,
-        audioToSpeak = "不同国家有着各自特色的传统文化习俗。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "foto",
+        sentenceWithBlank = "照片 (________)",
+        targetHanzi = "照片",
+        targetPinyin = "zhàopiàn",
+        correctAnswer = "zhaopian",
+        keyboardKeys = listOf("z", "h", "a", "o", "p", "i", "n", "e", "u", "b", "d", "g"),
+        audioToSpeak = "照片"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u39_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请问 我 能 和 您 一起 拍照 吗 ？",
-        targetPinyin = "Qǐngwèn wǒ néng hé nín yìqǐ pāizhào ma ?",
-        targetTranslation = "Bolehkah saya berfoto bersama Anda?",
-        correctAnswer = "Qǐngwèn wǒ néng hé nín yìqǐ pāizhào ma ?\n请问 我 能 和 您 一起 拍照 吗 ？",
+        targetHanzi = "我们 在 门口 照相 吧",
+        targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        targetTranslation = "Yuk kita berfoto di depan pintu.",
         options = listOf(
-            "Qǐngwèn wǒ néng hé nín yìqǐ pāizhào ma ?\n请问 我 能 和 您 一起 拍照 吗 ？",
-            "Qǐngwèn wǒ néng hé nǐmen yìqǐ héyǐng ma ?\n请问 我 能 和 你们 一起 合影 吗 ？",
-            "Qǐngwèn wǒ néng hé tāmen yìqǐ jiāoliú ma ?\n请问 我 能 和 他们 一起 交流 吗 ？"
+            "Yuk kita berfoto di depan pintu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请问我能和您一起拍照吗？"
+        correctAnswer = "Yuk kita berfoto di depan pintu.",
+        audioToSpeak = "我们在门口照相吧。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (国家 -> negara)
     Exercise(
         id = "u39_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "国家",
-        targetPinyin = "guójiā",
-        targetTranslation = "negara",
-        correctAnswer = "negara",
-        audioToSpeak = "国家",
-        pictureOptions = listOf(
-            PictureOption("u39_s4_p1_opt7_1", "negara", "", R.drawable.art_tour_travel, true),
-            PictureOption("u39_s4_p1_opt7_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u39_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u39_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这张 风景 照片 拍得 真好",
+        targetPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
+        targetTranslation = "Foto pemandangan ini hasilnya bagus sekali.",
+        options = listOf(
+            "Foto pemandangan ini hasilnya bagus sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Foto pemandangan ini hasilnya bagus sekali.",
+        audioToSpeak = "这张风景照片拍得真好。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (negara -> guójiā)
     Exercise(
         id = "u39_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "negara",
-        sentenceWithBlank = "国家 (________)",
-        targetHanzi = "国家",
-        targetPinyin = "guójiā",
-        correctAnswer = "guojia",
-        keyboardKeys = listOf("g", "u", "o", "j", "i", "a", "e", "b", "d", "h", "l", "m"),
-        audioToSpeak = "国家"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 在 门口 照相 吧",
+        targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        targetTranslation = "Yuk kita berfoto di depan pintu.",
+        sentenceWithBlank = "Yuk kita berfoto di depan pintu. (arti 照相 = ________)",
+        options = listOf("berfoto", "hotel", "paspor", "wisatawan"),
+        correctAnswer = "berfoto",
+        audioToSpeak = "我们在门口照相吧。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia pernah ke banyak negara di dunia.)
     Exercise(
         id = "u39_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia pernah pergi ke banyak negara di dunia berwisata.",
-        targetHanzi = "他 去 过 世界 上 很多 国家 旅游 。",
-        targetPinyin = "Tā qù guo shìjiè shang hěnduō guójiā lǚyóu .",
-        wordChips = listOf("他:tā", "去:qù", "过:guo", "世界:shìjiè", "上:shang", "很多:hěnduō", "国家:guójiā", "旅游:lǚyóu", "。:."),
-        correctAnswer = "他,去,过,世界,上,很多,国家,旅游,。",
-        audioToSpeak = "他去过世界上很多国家旅游。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Yuk kita berfoto di depan pintu.",
+        targetHanzi = "我们 在 门口 照相 吧",
+        targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        wordChips = listOf("我们:Wǒmen", "在:zài", "门口:ménkǒu", "照相:zhàoxiàng", "吧:ba"),
+        correctAnswer = "我们,在,门口,照相,吧",
+        illustrationRes = 0,
+        audioToSpeak = "我们在门口照相吧。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Foto & Negara)
     Exercise(
-        id = "u39_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u39_s4_p1_m10_1", "拍照", "pāizhào", "memotret"),
-            MatchPairItem("u39_s4_p1_m10_2", "国家", "guójiā", "negara"),
-            MatchPairItem("u39_s4_p1_m3", "特色", "tèsè", "keunikan khas"),
-            MatchPairItem("u39_s4_p1_m4", "世界", "shìjiè", "dunia")
-        )
+        id = "u39_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Foto pemandangan ini hasilnya bagus sekali.",
+        targetHanzi = "这张 风景 照片 拍得 真好",
+        targetPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
+        wordChips = listOf("这张:Zhèzhāng", "风景:fēngjǐng", "照片:zhàopiàn", "拍得:pāide", "真好:zhēnhǎo"),
+        correctAnswer = "这张,风景,照片,拍得,真好",
+        audioToSpeak = "这张风景照片拍得真好。"
     )
 )
 
 val bab39Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (世界 -> dunia)
     Exercise(
         id = "u39_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "世界",
-        targetPinyin = "shìjiè",
-        targetTranslation = "dunia",
-        correctAnswer = "dunia",
-        audioToSpeak = "世界",
+        targetHanzi = "照片",
+        targetPinyin = "zhàopiàn",
+        targetTranslation = "foto",
+        correctAnswer = "foto",
+        audioToSpeak = "照片",
         pictureOptions = listOf(
-            PictureOption("u39_s4_p2_opt1", "dunia", "", R.drawable.art_tour_travel, true),
-            PictureOption("u39_s4_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u39_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u39_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u39_s4_p2_p1_1", "foto", "", R.drawable.art_digi_camera, true),
+            PictureOption("u39_s4_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u39_s4_p2_p1_3", "teh", "", R.drawable.art_food_tea, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kaum muda perlu melihat indahnya dunia.)
     Exercise(
         id = "u39_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kaum muda harus pergi keluar melihat indahnya dunia.",
-        targetHanzi = "年轻人 要 出去 看看 精彩 的 世界 。",
-        targetPinyin = "Niánqīngrén yào chūqù kànkan jīngcǎi de shìjiè .",
-        wordChips = listOf("年轻人:niánqīngrén", "要:yào", "出去:chūqù", "看看:kànkan", "精彩:jīngcǎi", "的:de", "世界:shìjiè", "。:."),
-        correctAnswer = "年轻人,要,出去,看看,精彩,的,世界,。",
-        audioToSpeak = "年轻人应该多出去走走，看看外面精彩的大千世界。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相机",
+        targetPinyin = "xiàngjī",
+        targetTranslation = "kamera",
+        correctAnswer = "kamera",
+        audioToSpeak = "相机",
+        pictureOptions = listOf(
+                        PictureOption("u39_s4_p2_p2_1", "kamera", "", R.drawable.art_digi_camera, true),
+            PictureOption("u39_s4_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u39_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Dunia & Luar Kota)
     Exercise(
         id = "u39_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u39_s4_p2_m1", "世界", "shìjiè", "dunia"),
-            MatchPairItem("u39_s4_p2_m2", "外地", "wàidì", "luar kota"),
-            MatchPairItem("u39_s4_p2_m3", "出差", "chūchāi", "dinas luar"),
-            MatchPairItem("u39_s4_p2_m4", "特产", "tèchǎn", "oleh-oleh khas")
+            MatchPairItem("u39_s4_p2_q3_1", "照片", "zhàopiàn", "foto"),
+            MatchPairItem("u39_s4_p2_q3_2", "相机", "xiàngjī", "kamera"),
+            MatchPairItem("u39_s4_p2_q3_3", "宾馆", "bīnguǎn", "hotel / wisma"),
+            MatchPairItem("u39_s4_p2_q3_4", "护照", "hùzhào", "paspor")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dunia -> shìjiè)
     Exercise(
         id = "u39_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dunia",
-        sentenceWithBlank = "世界 (________)",
-        targetHanzi = "世界",
-        targetPinyin = "shìjiè",
-        correctAnswer = "shijie",
-        keyboardKeys = listOf("s", "h", "i", "j", "e", "a", "o", "u", "b", "d", "g", "l"),
-        audioToSpeak = "世界"
+        targetTranslation = "foto",
+        sentenceWithBlank = "照片 (________)",
+        targetHanzi = "照片",
+        targetPinyin = "zhàopiàn",
+        correctAnswer = "zhaopian",
+        keyboardKeys = listOf("z", "h", "a", "o", "p", "i", "n", "e", "u", "b", "d", "g"),
+        audioToSpeak = "照片"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u39_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia dinas luar kota membawa pulang oleh-oleh.",
-        targetHanzi = "他 从 外地 出差 带 回来 了 特产 。",
-        targetPinyin = "Tā cóng wàidì chūchāi dài huílái le tèchǎn .",
-        wordChips = listOf("他:tā", "从:cóng", "外地:wàidì", "出差:chūchāi", "带:dài", "回来:huílái", "了:le", "特产:tèchǎn", "。:."),
-        correctAnswer = "他,从,外地,出差,带,回来,了,特产,。",
-        illustrationRes = 0,
-        audioToSpeak = "他刚从外地出差回来，带了不少当地特产。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kamera",
+        sentenceWithBlank = "相机 (________)",
+        targetHanzi = "相机",
+        targetPinyin = "xiàngjī",
+        correctAnswer = "xiangji",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "j", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "相机"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u39_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "很多 朋友 从 外地 来到 这里 学习 。",
-        targetPinyin = "Hěnduō péngyou cóng wàidì láidào zhèlǐ xuéxí .",
-        targetTranslation = "Banyak teman dari luar kota datang ke sini belajar.",
-        correctAnswer = "Hěnduō péngyou cóng wàidì láidào zhèlǐ xuéxí .\n很多 朋友 从 外地 来到 这里 学习 。",
+        targetHanzi = "出门 旅游我 习惯带上 轻便的 相机记录 美景",
+        targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
+        targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
         options = listOf(
-            "Hěnduō péngyou cóng wàidì láidào zhèlǐ xuéxí .\n很多 朋友 从 外地 来到 这里 学习 。",
-            "Hěnduō tóngxué cóng yuǎnfāng láidào zhèlǐ niànshū .\n很多 同学 从 远方 来到 这里 念书 。",
-            "Hěnduō yóukè cóng wàishěng láidào zhèlǐ yóuwán .\n很多 游客 从 外省 来到 这里 游玩 。"
+            "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "很多朋友从外地来到这里学习。"
+        correctAnswer = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
+        audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (外地 -> luar kota)
     Exercise(
         id = "u39_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "外地",
-        targetPinyin = "wàidì",
-        targetTranslation = "luar kota",
-        correctAnswer = "luar kota",
-        audioToSpeak = "外地",
-        pictureOptions = listOf(
-            PictureOption("u39_s4_p2_opt7_1", "luar kota", "", R.drawable.ic_tour_airplane_fly, true),
-            PictureOption("u39_s4_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u39_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u39_s4_p2_opt7_4", "anak", "", R.drawable.art_child_boy, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "翻看 以前的 旅游照片 总能想起 许多快乐 回忆",
+        targetPinyin = "Fānkàn yǐqiánde lǚyóuzhàopiàn zǒngnéngxiǎngqǐ xǔduōkuàilè huíyì",
+        targetTranslation = "Melihat kembali foto wisata lama selalu mengingatkan banyak kenangan indah.",
+        options = listOf(
+            "Melihat kembali foto wisata lama selalu mengingatkan banyak kenangan indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melihat kembali foto wisata lama selalu mengingatkan banyak kenangan indah.",
+        audioToSpeak = "翻看以前的旅游照片总能想起许多快乐回忆。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (luar kota -> wàidì)
     Exercise(
         id = "u39_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "luar kota",
-        sentenceWithBlank = "外地 (________)",
-        targetHanzi = "外地",
-        targetPinyin = "wàidì",
-        correctAnswer = "waidi",
-        keyboardKeys = listOf("w", "a", "i", "d", "e", "o", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "外地"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出门 旅游我 习惯带上 轻便的 相机记录 美景",
+        targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
+        targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
+        sentenceWithBlank = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan. (arti 照片 = ________)",
+        options = listOf("foto", "hotel", "paspor", "wisatawan"),
+        correctAnswer = "foto",
+        audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Seluruh dunia ada orang belajar bahasa Mandarin.)
     Exercise(
         id = "u39_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di seluruh dunia ada orang yang belajar bahasa Mandarin.",
-        targetHanzi = "全 世界 都 有 人 在 学习 汉语 。",
-        targetPinyin = "Quán shìjiè dōu yǒu rén zài xuéxí Hànyǔ .",
-        wordChips = listOf("全:quán", "世界:shìjiè", "都:dōu", "有:yǒu", "人:rén", "在:zài", "学习:xuéxí", "汉语:Hànyǔ", "。:."),
-        correctAnswer = "全,世界,都,有,人,在,学习,汉语,。",
-        audioToSpeak = "全世界都有人在学习汉语。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
+        targetHanzi = "出门 旅游我 习惯带上 轻便的 相机记录 美景",
+        targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
+        wordChips = listOf("出门:Chūmén", "旅游我:lǚyóuwǒ", "习惯带上:xíguàndàishàng", "轻便的:qīngbiànde", "相机记录:xiàngjījìlù", "美景:měijǐng"),
+        correctAnswer = "出门,旅游我,习惯带上,轻便的,相机记录,美景",
+        illustrationRes = 0,
+        audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Dunia & Luar Kota)
     Exercise(
-        id = "u39_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u39_s4_p2_m10_1", "世界", "shìjiè", "dunia"),
-            MatchPairItem("u39_s4_p2_m10_2", "外地", "wàidì", "luar kota"),
-            MatchPairItem("u39_s4_p2_m3", "精彩", "jīngcǎi", "luar biasa"),
-            MatchPairItem("u39_s4_p2_m4", "学习", "xuéxí", "belajar")
-        )
+        id = "u39_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Melihat kembali foto wisata lama selalu mengingatkan banyak kenangan indah.",
+        targetHanzi = "翻看 以前的 旅游照片 总能想起 许多快乐 回忆",
+        targetPinyin = "Fānkàn yǐqiánde lǚyóuzhàopiàn zǒngnéngxiǎngqǐ xǔduōkuàilè huíyì",
+        wordChips = listOf("翻看:Fānkàn", "以前的:yǐqiánde", "旅游照片:lǚyóuzhàopiàn", "总能想起:zǒngnéngxiǎngqǐ", "许多快乐:xǔduōkuàilè", "回忆:huíyì"),
+        correctAnswer = "翻看,以前的,旅游照片,总能想起,许多快乐,回忆",
+        audioToSpeak = "翻看以前的旅游照片总能想起许多快乐回忆。"
     )
 )

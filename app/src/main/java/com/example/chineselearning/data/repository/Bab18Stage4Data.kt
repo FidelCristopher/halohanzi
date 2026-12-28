@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 18 - Stage 4: Satuan Panjang & Tas
+ * Kosakata: 条 (tiáo), 包 (bāo)
+ */
 
 val bab18Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (眼睛 -> mata)
     Exercise(
         id = "u18_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "眼睛",
-        targetPinyin = "yǎnjing",
-        targetTranslation = "mata",
-        correctAnswer = "mata",
-        audioToSpeak = "眼睛",
+        targetHanzi = "条",
+        targetPinyin = "tiáo",
+        targetTranslation = "helai / batang (benda panjang)",
+        correctAnswer = "helai / batang (benda panjang)",
+        audioToSpeak = "条",
         pictureOptions = listOf(
-            PictureOption("u18_s4_p1_opt1", "mata", "", R.drawable.ic_body_eye, true),
-            PictureOption("u18_s4_p1_opt2", "tangan", "", R.drawable.ic_hand_wave, false),
-            PictureOption("u18_s4_p1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s4_p1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+                        PictureOption("u18_s4_p1_p1_1", "helai / batang (benda panjang)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u18_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u18_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Mata adik perempuan besar dan indah.)
     Exercise(
         id = "u18_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mata adik perempuan sangat besar.",
-        targetHanzi = "妹妹 的 眼睛 很 大。",
-        targetPinyin = "Mèimei de yǎnjing hěn dà.",
-        wordChips = listOf("妹妹:mèimei", "的:de", "眼睛:yǎnjing", "很:hěn", "大。:dà.", "小:xiǎo"),
-        correctAnswer = "妹妹,的,眼睛,很,大。",
-        audioToSpeak = "妹妹的眼睛很大。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "包",
+        targetPinyin = "bāo",
+        targetTranslation = "tas",
+        correctAnswer = "tas",
+        audioToSpeak = "包",
+        pictureOptions = listOf(
+                        PictureOption("u18_s4_p1_p2_1", "tas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u18_s4_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u18_s4_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Mata & Wajah)
     Exercise(
         id = "u18_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s4_p1_m1", "眼睛", "yǎnjing", "mata"),
-            MatchPairItem("u18_s4_p1_m2", "大眼睛", "dà yǎnjing", "mata besar"),
-            MatchPairItem("u18_s4_p1_m3", "看", "kàn", "melihat"),
-            MatchPairItem("u18_s4_p1_m4", "很美", "hěn měi", "sangat indah")
+            MatchPairItem("u18_s4_p1_q3_1", "条", "tiáo", "helai / batang (benda panjang)"),
+            MatchPairItem("u18_s4_p1_q3_2", "包", "bāo", "tas"),
+            MatchPairItem("u18_s4_p1_q3_3", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s4_p1_q3_4", "红色", "hóngsè", "warna merah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mata -> yǎnjing)
     Exercise(
         id = "u18_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mata",
-        sentenceWithBlank = "眼睛 (________)",
-        targetHanzi = "眼睛",
-        targetPinyin = "yǎnjing",
-        correctAnswer = "yanjing",
-        keyboardKeys = listOf("y", "a", "n", "j", "i", "g", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "眼睛"
+        targetTranslation = "helai / batang (benda panjang)",
+        sentenceWithBlank = "条 (________)",
+        targetHanzi = "条",
+        targetPinyin = "tiáo",
+        correctAnswer = "tiao",
+        keyboardKeys = listOf("t", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "条"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Mata kucing kecil berwarna biru.",
-        targetHanzi = "小猫 的 眼睛 是 蓝色 的。",
-        targetPinyin = "Xiǎomāo de yǎnjing shì lánsè de.",
-        wordChips = listOf("小猫:xiǎomāo", "的:de", "眼睛:yǎnjing", "是:shì", "蓝色:lánsè", "的。:de.", "小狗:xiǎogǒu"),
-        correctAnswer = "小猫,的,眼睛,是,蓝色,的。",
-        illustrationRes = 0,
-        audioToSpeak = "小猫的眼睛是蓝色的。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tas",
+        sentenceWithBlank = "包 (________)",
+        targetHanzi = "包",
+        targetPinyin = "bāo",
+        correctAnswer = "bao",
+        keyboardKeys = listOf("b", "a", "o", "e", "i", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "包"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u18_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 的 眼睛 很 漂亮。",
-        targetPinyin = "Tā de yǎnjing hěn piàoliang.",
-        targetTranslation = "Matanya sangat indah.",
-        correctAnswer = "Tā de yǎnjing hěn piàoliang.\n他 的 眼睛 很 漂亮。",
+        targetHanzi = "这 条 街 很 热闹",
+        targetPinyin = "Zhè tiáo jiē hěn rènao",
+        targetTranslation = "Jalan ini sangat ramai.",
         options = listOf(
-            "Tā de yǎnjing hěn piàoliang.\n他 的 眼睛 很 漂亮。",
-            "Wǒ de yǎnjing hěn piàoliang.\n我 的 眼睛 很 漂亮。",
-            "Tā de shǒu hěn piàoliang.\n他 的 手 很 漂亮。"
+            "Jalan ini sangat ramai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他的眼睛很漂亮。"
+        correctAnswer = "Jalan ini sangat ramai.",
+        audioToSpeak = "这条街很热闹。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (手 -> tangan)
     Exercise(
         id = "u18_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "手",
-        targetPinyin = "shǒu",
-        targetTranslation = "tangan",
-        correctAnswer = "tangan",
-        audioToSpeak = "手",
-        pictureOptions = listOf(
-            PictureOption("u18_s4_p1_opt7_1", "tangan", "", R.drawable.ic_hand_wave, true),
-            PictureOption("u18_s4_p1_opt7_2", "mata", "", R.drawable.ic_body_eye, false),
-            PictureOption("u18_s4_p1_opt7_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s4_p1_opt7_4", "tas", "", R.drawable.art_cloth_bag, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 的 包 很 轻",
+        targetPinyin = "Wǒ de bāo hěn qīng",
+        targetTranslation = "Tas saya sangat ringan.",
+        options = listOf(
+            "Tas saya sangat ringan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tas saya sangat ringan.",
+        audioToSpeak = "我的包很轻。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tangan -> shǒu)
     Exercise(
         id = "u18_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tangan",
-        sentenceWithBlank = "手 (________)",
-        targetHanzi = "手",
-        targetPinyin = "shǒu",
-        correctAnswer = "shou",
-        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
-        audioToSpeak = "手"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 条 街 很 热闹",
+        targetPinyin = "Zhè tiáo jiē hěn rènao",
+        targetTranslation = "Jalan ini sangat ramai.",
+        sentenceWithBlank = "Jalan ini sangat ramai. (arti 条 = ________)",
+        options = listOf("helai", "warna", "warna merah", "warna putih"),
+        correctAnswer = "helai",
+        audioToSpeak = "这条街很热闹。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Sebelum makan harus mencuci tangan.)
     Exercise(
         id = "u18_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum makan harus cuci tangan.",
-        targetHanzi = "吃饭 前 要 洗 手。",
-        targetPinyin = "Chīfàn qián yào xǐ shǒu.",
-        wordChips = listOf("吃饭:chīfàn", "前:qián", "要:yào", "洗:xǐ", "手。:shǒu.", "后:hòu"),
-        correctAnswer = "吃饭,前,要,洗,手。",
-        audioToSpeak = "吃饭前要洗手。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jalan ini sangat ramai.",
+        targetHanzi = "这 条 街 很 热闹",
+        targetPinyin = "Zhè tiáo jiē hěn rènao",
+        wordChips = listOf("这:Zhè", "条:tiáo", "街:jiē", "很:hěn", "热闹:rènao"),
+        correctAnswer = "这,条,街,很,热闹",
+        illustrationRes = 0,
+        audioToSpeak = "这条街很热闹。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Mata & Tangan)
     Exercise(
-        id = "u18_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s4_p1_m10_1", "眼睛", "yǎnjing", "mata"),
-            MatchPairItem("u18_s4_p1_m10_2", "手", "shǒu", "tangan"),
-            MatchPairItem("u18_s4_p1_m10_3", "洗手", "xǐ shǒu", "cuci tangan"),
-            MatchPairItem("u18_s4_p1_m10_4", "吃饭前", "chīfàn qián", "sebelum makan")
-        )
+        id = "u18_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tas saya sangat ringan.",
+        targetHanzi = "我 的 包 很 轻",
+        targetPinyin = "Wǒ de bāo hěn qīng",
+        wordChips = listOf("我:Wǒ", "的:de", "包:bāo", "很:hěn", "轻:qīng"),
+        correctAnswer = "我,的,包,很,轻",
+        audioToSpeak = "我的包很轻。"
     )
 )
 
 val bab18Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (手 -> tangan)
     Exercise(
         id = "u18_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "手",
-        targetPinyin = "shǒu",
-        targetTranslation = "tangan",
-        correctAnswer = "tangan",
-        audioToSpeak = "手",
+        targetHanzi = "条",
+        targetPinyin = "tiáo",
+        targetTranslation = "helai / batang (benda panjang)",
+        correctAnswer = "helai / batang (benda panjang)",
+        audioToSpeak = "条",
         pictureOptions = listOf(
-            PictureOption("u18_s4_p2_opt1", "tangan", "", R.drawable.ic_hand_wave, true),
-            PictureOption("u18_s4_p2_opt2", "mata", "", R.drawable.ic_body_eye, false),
-            PictureOption("u18_s4_p2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s4_p2_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+                        PictureOption("u18_s4_p2_p1_1", "helai / batang (benda panjang)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u18_s4_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u18_s4_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di tangannya memegang sebuah buku.)
     Exercise(
         id = "u18_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di tangannya memegang buku.",
-        targetHanzi = "他 手 里 拿 着 一 本 书。",
-        targetPinyin = "Tā shǒu lǐ ná zhe yì běn shū.",
-        wordChips = listOf("他:tā", "手:shǒu", "里:lǐ", "拿:ná", "着:zhe", "一:yì", "本:běn", "书。:shū.", "包:bāo"),
-        correctAnswer = "他,手,里,拿,着,一,本,书。",
-        audioToSpeak = "他手里拿着一本书。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "包",
+        targetPinyin = "bāo",
+        targetTranslation = "tas",
+        correctAnswer = "tas",
+        audioToSpeak = "包",
+        pictureOptions = listOf(
+                        PictureOption("u18_s4_p2_p2_1", "tas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u18_s4_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u18_s4_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Aksi Tangan)
     Exercise(
-        id = "u18_s4_p2_m3",
+        id = "u18_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s4_p2_m1", "手", "shǒu", "tangan"),
-            MatchPairItem("u18_s4_p2_m2", "手里", "shǒu lǐ", "di tangan"),
-            MatchPairItem("u18_s4_p2_m3", "拿着", "ná zhe", "memegang"),
-            MatchPairItem("u18_s4_p2_m4", "一本书", "yì běn shū", "sebuah buku")
+            MatchPairItem("u18_s4_p2_q3_1", "条", "tiáo", "helai / batang (benda panjang)"),
+            MatchPairItem("u18_s4_p2_q3_2", "包", "bāo", "tas"),
+            MatchPairItem("u18_s4_p2_q3_3", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s4_p2_q3_4", "红色", "hóngsè", "warna merah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mencuci tangan -> xǐshǒu)
     Exercise(
         id = "u18_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "cuci tangan",
-        sentenceWithBlank = "洗手 (________)",
-        targetHanzi = "洗手",
-        targetPinyin = "xǐshǒu",
-        correctAnswer = "xishou",
-        keyboardKeys = listOf("x", "i", "s", "h", "o", "u", "a", "e", "b", "d", "g", "j"),
-        audioToSpeak = "洗手"
+        targetTranslation = "helai / batang (benda panjang)",
+        sentenceWithBlank = "条 (________)",
+        targetHanzi = "条",
+        targetPinyin = "tiáo",
+        correctAnswer = "tiao",
+        keyboardKeys = listOf("t", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "条"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tangan saya sangat bersih.",
-        targetHanzi = "我 的 手 很 干净。",
-        targetPinyin = "Wǒ de shǒu hěn gānjìng.",
-        wordChips = listOf("我:wǒ", "的:de", "手:shǒu", "很:hěn", "干净。:gānjìng.", "脏:zāng"),
-        correctAnswer = "我,的,手,很,干净。",
-        illustrationRes = 0,
-        audioToSpeak = "我的手很干净。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tas",
+        sentenceWithBlank = "包 (________)",
+        targetHanzi = "包",
+        targetPinyin = "bāo",
+        correctAnswer = "bao",
+        keyboardKeys = listOf("b", "a", "o", "e", "i", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "包"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u18_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 大家 举 起 手 来。",
-        targetPinyin = "Qǐng dàjiā jǔ qǐ shǒu lái.",
-        targetTranslation = "Silakan semua angkat tangan.",
-        correctAnswer = "Qǐng dàjiā jǔ qǐ shǒu lái.\n请 大家 举 起 手 来。",
+        targetHanzi = "妈妈 给我 织了 一条 暖和 围巾",
+        targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
+        targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
         options = listOf(
-            "Qǐng dàjiā jǔ qǐ shǒu lái.\n请 大家 举 起 手 来。",
-            "Qǐng dàjiā zhàn qǐlai.\n请 大家 站 起来。",
-            "Qǐng dàjiā zuò xià.\n请 大家 坐 下。"
+            "Ibu merajutkan saya sehelai syal yang hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请大家举起手来。"
+        correctAnswer = "Ibu merajutkan saya sehelai syal yang hangat.",
+        audioToSpeak = "妈妈给我织了一条暖和围巾。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (眼睛 -> mata)
     Exercise(
         id = "u18_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "眼睛",
-        targetPinyin = "yǎnjing",
-        targetTranslation = "mata",
-        correctAnswer = "mata",
-        audioToSpeak = "眼睛",
-        pictureOptions = listOf(
-            PictureOption("u18_s4_p2_opt7_1", "mata", "", R.drawable.ic_body_eye, true),
-            PictureOption("u18_s4_p2_opt7_2", "tangan", "", R.drawable.ic_hand_wave, false),
-            PictureOption("u18_s4_p2_opt7_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s4_p2_opt7_4", "tas", "", R.drawable.art_cloth_bag, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出门 前请 检查 手机在 包里 吗",
+        targetPinyin = "Chūmén qiánqǐng jiǎnchá shǒujīzài bāolǐ ma",
+        targetTranslation = "Sebelum keluar cek dulu apakah ponsel ada di dalam tas.",
+        options = listOf(
+            "Sebelum keluar cek dulu apakah ponsel ada di dalam tas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum keluar cek dulu apakah ponsel ada di dalam tas.",
+        audioToSpeak = "出门前请检查手机在包里吗。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (mata -> yǎnjing)
     Exercise(
         id = "u18_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mata",
-        sentenceWithBlank = "眼睛 (________)",
-        targetHanzi = "眼睛",
-        targetPinyin = "yǎnjing",
-        correctAnswer = "yanjing",
-        keyboardKeys = listOf("y", "a", "n", "j", "i", "g", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "眼睛"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妈妈 给我 织了 一条 暖和 围巾",
+        targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
+        targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
+        sentenceWithBlank = "Ibu merajutkan saya sehelai syal yang hangat. (arti 条 = ________)",
+        options = listOf("helai", "warna", "warna merah", "warna putih"),
+        correctAnswer = "helai",
+        audioToSpeak = "妈妈给我织了一条暖和围巾。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu memegang tangan saya.)
     Exercise(
         id = "u18_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu menggandeng tangan saya.",
-        targetHanzi = "妈妈 牵 着 我 的 手。",
-        targetPinyin = "Māma qiān zhe wǒ de shǒu.",
-        wordChips = listOf("妈妈:māma", "牵:qiān", "着:zhe", "我:wǒ", "的:de", "手。:shǒu.", "爸爸:bàba"),
-        correctAnswer = "妈妈,牵,着,我,的,手。",
-        audioToSpeak = "妈妈牵着我的手。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
+        targetHanzi = "妈妈 给我 织了 一条 暖和 围巾",
+        targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
+        wordChips = listOf("妈妈:Māma", "给我:gěiwǒ", "织了:zhīle", "一条:yìtiáo", "暖和:nuǎnhuo", "围巾:wéijīn"),
+        correctAnswer = "妈妈,给我,织了,一条,暖和,围巾",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈给我织了一条暖和围巾。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kehangatan Tangan)
     Exercise(
-        id = "u18_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s4_p2_m10_1", "手", "shǒu", "tangan"),
-            MatchPairItem("u18_s4_p2_m10_2", "干净", "gānjìng", "bersih"),
-            MatchPairItem("u18_s4_p2_m10_3", "举手", "jǔ shǒu", "angkat tangan"),
-            MatchPairItem("u18_s4_p2_m10_4", "牵手", "qiān shǒu", "gandeng tangan")
-        )
+        id = "u18_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sebelum keluar cek dulu apakah ponsel ada di dalam tas.",
+        targetHanzi = "出门 前请 检查 手机在 包里 吗",
+        targetPinyin = "Chūmén qiánqǐng jiǎnchá shǒujīzài bāolǐ ma",
+        wordChips = listOf("出门:Chūmén", "前请:qiánqǐng", "检查:jiǎnchá", "手机在:shǒujīzài", "包里:bāolǐ", "吗:ma"),
+        correctAnswer = "出门,前请,检查,手机在,包里,吗",
+        audioToSpeak = "出门前请检查手机在包里吗。"
     )
 )

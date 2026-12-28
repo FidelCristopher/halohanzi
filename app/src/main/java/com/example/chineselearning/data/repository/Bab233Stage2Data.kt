@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 233 - Stage 2: Pemeriksaan, Verifikasi & Konfirmasi
+ * Kosakata: 检验 (jiǎnyàn), 验证 (yànzhèng), 证实 (zhèngshí)
+ */
+
+val bab233Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u233_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "检验",
+        targetPinyin = "jiǎnyàn",
+        targetTranslation = "memeriksa / menguji",
+        correctAnswer = "memeriksa / menguji",
+        audioToSpeak = "检验",
+        pictureOptions = listOf(
+                        PictureOption("u233_s2_p1_p1_1", "memeriksa / menguji", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u233_s2_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u233_s2_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "验证",
+        targetPinyin = "yànzhèng",
+        targetTranslation = "memverifikasi",
+        correctAnswer = "memverifikasi",
+        audioToSpeak = "验证",
+        pictureOptions = listOf(
+                        PictureOption("u233_s2_p1_p2_1", "memverifikasi", "", R.drawable.art_tour_passport, true),
+            PictureOption("u233_s2_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u233_s2_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s2_p1_q3_1", "检验", "jiǎnyàn", "memeriksa / menguji"),
+            MatchPairItem("u233_s2_p1_q3_2", "验证", "yànzhèng", "memverifikasi"),
+            MatchPairItem("u233_s2_p1_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s2_p1_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memeriksa / menguji",
+        sentenceWithBlank = "检验 (________)",
+        targetHanzi = "检验",
+        targetPinyin = "jiǎnyàn",
+        correctAnswer = "jianyan",
+        keyboardKeys = listOf("j", "i", "a", "n", "y", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "检验"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memverifikasi",
+        sentenceWithBlank = "验证 (________)",
+        targetHanzi = "验证",
+        targetPinyin = "yànzhèng",
+        correctAnswer = "yanzheng",
+        keyboardKeys = listOf("y", "a", "n", "z", "h", "e", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "验证"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "产品 出厂 前 都 经过 严格 检验",
+        targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        options = listOf(
+            "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        audioToSpeak = "产品出厂前都经过严格检验。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "登录 账号 时 需要 手机 短信 验证",
+        targetPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
+        targetTranslation = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+        options = listOf(
+            "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+        audioToSpeak = "登录账号时需要手机短信验证。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "产品 出厂 前 都 经过 严格 检验",
+        targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        sentenceWithBlank = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat. (arti 检验 = ________)",
+        options = listOf("memeriksa", "mengukur", "menguji", "akurat dan tepat"),
+        correctAnswer = "memeriksa",
+        audioToSpeak = "产品出厂前都经过严格检验。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        targetHanzi = "产品 出厂 前 都 经过 严格 检验",
+        targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        wordChips = listOf("产品:Chǎnpǐn", "出厂:chūchǎng", "前:qián", "都:dōu", "经过:jīngguò", "严格:yángé", "检验:jiǎnyàn"),
+        correctAnswer = "产品,出厂,前,都,经过,严格,检验",
+        illustrationRes = 0,
+        audioToSpeak = "产品出厂前都经过严格检验。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+        targetHanzi = "登录 账号 时 需要 手机 短信 验证",
+        targetPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
+        wordChips = listOf("登录:Dēnglù", "账号:zhànghào", "时:shí", "需要:xūyào", "手机:shǒujī", "短信:duǎnxìn", "验证:yànzhèng"),
+        correctAnswer = "登录,账号,时,需要,手机,短信,验证",
+        audioToSpeak = "登录账号时需要手机短信验证。"
+    )
+)
+
+val bab233Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u233_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "验证",
+        targetPinyin = "yànzhèng",
+        targetTranslation = "memverifikasi",
+        correctAnswer = "memverifikasi",
+        audioToSpeak = "验证",
+        pictureOptions = listOf(
+                        PictureOption("u233_s2_p2_p1_1", "memverifikasi", "", R.drawable.art_tour_passport, true),
+            PictureOption("u233_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u233_s2_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "证实",
+        targetPinyin = "zhèngshí",
+        targetTranslation = "mengonfirmasi",
+        correctAnswer = "mengonfirmasi",
+        audioToSpeak = "证实",
+        pictureOptions = listOf(
+                        PictureOption("u233_s2_p2_p2_1", "mengonfirmasi", "", R.drawable.art_tour_passport, true),
+            PictureOption("u233_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u233_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s2_p2_q3_1", "验证", "yànzhèng", "memverifikasi"),
+            MatchPairItem("u233_s2_p2_q3_2", "证实", "zhèngshí", "mengonfirmasi"),
+            MatchPairItem("u233_s2_p2_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s2_p2_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memverifikasi",
+        sentenceWithBlank = "验证 (________)",
+        targetHanzi = "验证",
+        targetPinyin = "yànzhèng",
+        correctAnswer = "yanzheng",
+        keyboardKeys = listOf("y", "a", "n", "z", "h", "e", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "验证"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengonfirmasi",
+        sentenceWithBlank = "证实 (________)",
+        targetHanzi = "证实",
+        targetPinyin = "zhèngshí",
+        correctAnswer = "zhengshi",
+        keyboardKeys = listOf("z", "h", "e", "n", "g", "s", "i", "a", "o", "u", "b", "d"),
+        audioToSpeak = "证实"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 消息 已经 得到 了 官方 证实",
+        targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
+        targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
+        options = listOf(
+            "Kabar ini sudah mendapatkan konfirmasi resmi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kabar ini sudah mendapatkan konfirmasi resmi.",
+        audioToSpeak = "这个消息已经得到了官方证实。"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 用 实验 验证 了 这个 想法",
+        targetPinyin = "Wǒmen yòng shíyàn yànzhèng le zhège xiǎngfǎ",
+        targetTranslation = "Kami memverifikasi gagasan ini dengan eksperimen.",
+        options = listOf(
+            "Kami memverifikasi gagasan ini dengan eksperimen.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kami memverifikasi gagasan ini dengan eksperimen.",
+        audioToSpeak = "我们用实验验证了这个想法。"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 消息 已经 得到 了 官方 证实",
+        targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
+        targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
+        sentenceWithBlank = "Kabar ini sudah mendapatkan konfirmasi resmi. (arti 验证 = ________)",
+        options = listOf("memverifikasi", "mengukur", "menguji", "akurat dan tepat"),
+        correctAnswer = "memverifikasi",
+        audioToSpeak = "这个消息已经得到了官方证实。"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
+        targetHanzi = "这个 消息 已经 得到 了 官方 证实",
+        targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
+        wordChips = listOf("这个:Zhège", "消息:xiāoxi", "已经:yǐjīng", "得到:dédào", "了:le", "官方:guānfāng", "证实:zhèngshí"),
+        correctAnswer = "这个,消息,已经,得到,了,官方,证实",
+        illustrationRes = 0,
+        audioToSpeak = "这个消息已经得到了官方证实。"
+    ),
+    Exercise(
+        id = "u233_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kami memverifikasi gagasan ini dengan eksperimen.",
+        targetHanzi = "我们 用 实验 验证 了 这个 想法",
+        targetPinyin = "Wǒmen yòng shíyàn yànzhèng le zhège xiǎngfǎ",
+        wordChips = listOf("我们:Wǒmen", "用:yòng", "实验:shíyàn", "验证:yànzhèng", "了:le", "这个:zhège", "想法:xiǎngfǎ"),
+        correctAnswer = "我们,用,实验,验证,了,这个,想法",
+        audioToSpeak = "我们用实验验证了这个想法。"
+    )
+)

@@ -1,10 +1,12 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 54 - Stage 1: Wajib Mutlak, Seharusnya & Sepatutnya
+ * Kosakata: 必须 (bìxū), 应该 (yīnggāi), 该 (gāi)
+ */
 
 val bab54Stage1Part1Exercises = listOf(
     Exercise(
@@ -13,42 +15,42 @@ val bab54Stage1Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "必须",
         targetPinyin = "bìxū",
-        targetTranslation = "harus wajib",
-        correctAnswer = "harus wajib",
+        targetTranslation = "harus / wajib mutlak",
+        correctAnswer = "harus / wajib mutlak",
         audioToSpeak = "必须",
         pictureOptions = listOf(
-            PictureOption("u54_s1_p1_opt1_1", "harus wajib", "", R.drawable.ic_mod_must, true),
-            PictureOption("u54_s1_p1_opt1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u54_s1_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u54_s1_p1_opt1_4", "hujan", "", R.drawable.art_weather_rain, false)
+                        PictureOption("u54_s1_p1_p1_1", "harus / wajib mutlak", "", R.drawable.art_two_friends, true),
+            PictureOption("u54_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u54_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
         )
     ),
-
     Exercise(
         id = "u54_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Masuk laboratorium kimia harus memakai kacamata pelindung.",
-        targetHanzi = "进入 化学 实验室 必须 佩戴 防护 眼镜 。",
-        targetPinyin = "Jìnrù huàxué shíyànshì bìxū pèidài fánghù yǎnjìng .",
-        wordChips = listOf("进入:Jìnrù", "化学:huàxué", "实验室:shíyànshì", "必须:bìxū", "佩戴:pèidài", "防护:fánghù", "眼镜:yǎnjìng", "。:."),
-        correctAnswer = "进入,化学,实验室,必须,佩戴,防护,眼镜,。",
-        audioToSpeak = "进入化学实验重地必须严格佩戴专业的防护目镜和实验服。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "应该",
+        targetPinyin = "yīnggāi",
+        targetTranslation = "seharusnya",
+        correctAnswer = "seharusnya",
+        audioToSpeak = "应该",
+        pictureOptions = listOf(
+                        PictureOption("u54_s1_p1_p2_1", "seharusnya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u54_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u54_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
     ),
-
     Exercise(
         id = "u54_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u54_s1_p1_m3_1", "必须", "bìxū", "harus wajib"),
-            MatchPairItem("u54_s1_p1_m3_2", "应该", "yīnggāi", "seharusnya"),
-            MatchPairItem("u54_s1_p1_m3_3", "环境", "huánjìng", "lingkungan"),
-            MatchPairItem("u54_s1_p1_m3_4", "卫生", "wèishēng", "kebersihan")
+            MatchPairItem("u54_s1_p1_q3_1", "必须", "bìxū", "harus / wajib mutlak"),
+            MatchPairItem("u54_s1_p1_q3_2", "应该", "yīnggāi", "seharusnya"),
+            MatchPairItem("u54_s1_p1_q3_3", "该", "gāi", "sepatutnya / giliran"),
+            MatchPairItem("u54_s1_p1_q3_4", "得", "děi", "harus / mesti")
         )
     ),
-
     Exercise(
         id = "u54_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -61,58 +63,11 @@ val bab54Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("b", "i", "x", "u", "a", "e", "o", "d", "g", "h", "j", "l"),
         audioToSpeak = "必须"
     ),
-
     Exercise(
         id = "u54_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kita semua seharusnya aktif menjaga kebersihan lingkungan umum.",
-        targetHanzi = "我们 大家 都 应该 维护 公共 卫生 。",
-        targetPinyin = "Wǒmen dàjiā dōu yīnggāi wéihù gōnggòng wèishēng .",
-        wordChips = listOf("我们:Wǒmen", "大家:dàjiā", "都:dōu", "应该:yīnggāi", "维护:wéihù", "公共:gōnggòng", "卫生:wèishēng", "。:."),
-        correctAnswer = "我们,大家,都,应该,维护,公共,卫生,。",
-        illustrationRes = 0,
-        audioToSpeak = "作为集体中的一员，我们大家都应该主动维护公共环境卫生。"
-    ),
-
-    Exercise(
-        id = "u54_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "作为 学生 ， 你 应该 遵守 学校 规定 。",
-        targetPinyin = "Zuòwéi xuésheng , nǐ yīnggāi zūnshǒu xuéxiào guīdìng .",
-        targetTranslation = "Sebagai pelajar, kamu seharusnya mematuhi peraturan sekolah.",
-        correctAnswer = "Zuòwéi xuésheng , nǐ yīnggāi zūnshǒu xuéxiào guīdìng .\n作为 学生 ， 你 应该 遵守 学校 规定 。",
-        options = listOf(
-            "Zuòwéi xuésheng , nǐ yīnggāi zūnshǒu xuéxiào guīdìng .\n作为 学生 ， 你 应该 遵守 学校 规定 。",
-            "Zuòwéi línjū , tā chángcháng cānguān gōngyuán jǐngsè .\n作为 邻居 ， 他 常常 参观 公园 景色 。",
-            "Zuòwéi kèrén , tā zhǔnbèi gòumǎi xīnxiān shuǐguǒ .\n作为 客人 ， 她 准备 购买 新鲜 水果 。"
-        ),
-        audioToSpeak = "作为学生，你应该遵守学校规定。"
-    ),
-
-    Exercise(
-        id = "u54_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "应该",
-        targetPinyin = "yīnggāi",
-        targetTranslation = "seharusnya",
-        correctAnswer = "seharusnya",
-        audioToSpeak = "应该",
-        pictureOptions = listOf(
-            PictureOption("u54_s1_p1_opt7_1", "seharusnya", "", R.drawable.ic_mod_correct, true),
-            PictureOption("u54_s1_p1_opt7_2", "dilarang", "", R.drawable.ic_mod_forbidden, false),
-            PictureOption("u54_s1_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u54_s1_p1_opt7_4", "jam", "", R.drawable.art_time_clock, false)
-        )
-    ),
-
-    Exercise(
-        id = "u54_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "seharusnya / sepatutnya",
+        targetTranslation = "seharusnya",
         sentenceWithBlank = "应该 (________)",
         targetHanzi = "应该",
         targetPinyin = "yīnggāi",
@@ -120,30 +75,72 @@ val bab54Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
         audioToSpeak = "应该"
     ),
-
+    Exercise(
+        id = "u54_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "开车 必须 系 好 安全带",
+        targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        options = listOf(
+            "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        audioToSpeak = "开车必须系好安全带。"
+    ),
+    Exercise(
+        id = "u54_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "时间 不早了 我们 该走 了",
+        targetPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
+        targetTranslation = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+        options = listOf(
+            "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+        audioToSpeak = "时间不早了我们该走了。"
+    ),
+    Exercise(
+        id = "u54_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "开车 必须 系 好 安全带",
+        targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        sentenceWithBlank = "Menyetir wajib mengenakan sabuk pengaman dengan baik. (arti 必须 = ________)",
+        options = listOf("harus", "seharusnya", "sepatutnya", "tentu saja"),
+        correctAnswer = "harus",
+        audioToSpeak = "开车必须系好安全带。"
+    ),
     Exercise(
         id = "u54_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semua peserta ujian harus menyerahkan kertas tepat waktu.",
-        targetHanzi = "所有 考生 必须 按时 交卷 。",
-        targetPinyin = "Suǒyǒu kǎoshēng bìxū ànshí jiāojuàn .",
-        wordChips = listOf("所有:Suǒyǒu", "考生:kǎoshēng", "必须:bìxū", "按时:ànshí", "交卷:jiāojuàn", "。:."),
-        correctAnswer = "所有,考生,必须,按时,交卷,。",
-        audioToSpeak = "所有考生必须按时交卷。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        targetHanzi = "开车 必须 系 好 安全带",
+        targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        wordChips = listOf("开车:Kāichē", "必须:bìxū", "系:jì", "好:hǎo", "安全带:ānquándài"),
+        correctAnswer = "开车,必须,系,好,安全带",
+        illustrationRes = 0,
+        audioToSpeak = "开车必须系好安全带。"
     ),
-
     Exercise(
         id = "u54_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u54_s1_p1_m10_1", "必须", "bìxū", "wajib mutlak"),
-            MatchPairItem("u54_s1_p1_m10_2", "应该", "yīnggāi", "sepatutnya"),
-            MatchPairItem("u54_s1_p1_m10_3", "遵守", "zūnshǒu", "mematuhi"),
-            MatchPairItem("u54_s1_p1_m10_4", "按时", "ànshí", "tepat waktu")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+        targetHanzi = "时间 不早了 我们 该走 了",
+        targetPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
+        wordChips = listOf("时间:Shíjiān", "不早了:bùzǎole", "我们:wǒmen", "该走:gāizǒu", "了:le"),
+        correctAnswer = "时间,不早了,我们,该走,了",
+        audioToSpeak = "时间不早了我们该走了。"
     )
 )
 
@@ -152,49 +149,61 @@ val bab54Stage1Part2Exercises = listOf(
         id = "u54_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "该",
-        targetPinyin = "gāi",
-        targetTranslation = "sudah waktunya",
-        correctAnswer = "sudah waktunya",
-        audioToSpeak = "该",
+        targetHanzi = "应该",
+        targetPinyin = "yīnggāi",
+        targetTranslation = "seharusnya",
+        correctAnswer = "seharusnya",
+        audioToSpeak = "应该",
         pictureOptions = listOf(
-            PictureOption("u54_s1_p2_opt1_1", "sudah waktunya", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u54_s1_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u54_s1_p2_opt1_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u54_s1_p2_opt1_4", "salju", "", R.drawable.art_weather_snow, false)
+                        PictureOption("u54_s1_p2_p1_1", "seharusnya", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u54_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u54_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
-
     Exercise(
         id = "u54_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sudah pukul dua belas, kita waktunya pulang makan siang.",
-        targetHanzi = "已经 十二点 了 ， 大家 该 回家 吃 午饭 了 。",
-        targetPinyin = "Yǐjīng shíèrdiǎn le , dàjiā gāi huíjiā chī wǔfàn le .",
-        wordChips = listOf("已经:Yǐjīng", "十二点:shíèrdiǎn", "了:le", "，:,", "大家:dàjiā", "该:gāi", "回家:huíjiā", "吃:chī", "午饭:wǔfàn", "了:le", "。:."),
-        correctAnswer = "已经,十二点,了,，,大家,该,回家,吃,午饭,了,。",
-        audioToSpeak = "墙上的时钟已经敲响了整整十二下，大家该收拾书包回家吃午饭了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "该",
+        targetPinyin = "gāi",
+        targetTranslation = "sepatutnya / giliran",
+        correctAnswer = "sepatutnya / giliran",
+        audioToSpeak = "该",
+        pictureOptions = listOf(
+                        PictureOption("u54_s1_p2_p2_1", "sepatutnya / giliran", "", R.drawable.art_cloth_shoes, true),
+            PictureOption("u54_s1_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u54_s1_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
     ),
-
     Exercise(
         id = "u54_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u54_s1_p2_m3_1", "该", "gāi", "sepatutnya / giliran"),
-            MatchPairItem("u54_s1_p2_m3_2", "得", "děi", "harus / mesti"),
-            MatchPairItem("u54_s1_p2_m3_3", "会议", "huìyì", "rapat pertemuan"),
-            MatchPairItem("u54_s1_p2_m3_4", "休息", "xiūxi", "beristirahat")
+            MatchPairItem("u54_s1_p2_q3_1", "应该", "yīnggāi", "seharusnya"),
+            MatchPairItem("u54_s1_p2_q3_2", "该", "gāi", "sepatutnya / giliran"),
+            MatchPairItem("u54_s1_p2_q3_3", "必须", "bìxū", "harus / wajib mutlak"),
+            MatchPairItem("u54_s1_p2_q3_4", "得", "děi", "harus / mesti")
         )
     ),
-
     Exercise(
         id = "u54_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sepatutnya / giliran tiba",
+        targetTranslation = "seharusnya",
+        sentenceWithBlank = "应该 (________)",
+        targetHanzi = "应该",
+        targetPinyin = "yīnggāi",
+        correctAnswer = "yinggai",
+        keyboardKeys = listOf("y", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "应该"
+    ),
+    Exercise(
+        id = "u54_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sepatutnya / giliran",
         sentenceWithBlank = "该 (________)",
         targetHanzi = "该",
         targetPinyin = "gāi",
@@ -202,88 +211,71 @@ val bab54Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("g", "a", "i", "e", "o", "u", "b", "d", "h", "j", "l", "m"),
         audioToSpeak = "该"
     ),
-
-    Exercise(
-        id = "u54_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Besok pagi ada rapat, malam ini saya mesti istirahat awal.",
-        targetHanzi = "明天 早上 有 会议 ， 我 今晚 得 早点 休息 。",
-        targetPinyin = "Míngtiān zǎoshang yǒu huìyì , wǒ jīnwǎn děi zǎodiǎn xiūxi .",
-        wordChips = listOf("明天:Míngtiān", "早上:zǎoshang", "有:yǒu", "会议:huìyì", "，:,", "我:wǒ", "今晚:jīnwǎn", "得:děi", "早点:zǎodiǎn", "休息:xiūxi", "。:."),
-        correctAnswer = "明天,早上,有,会议,，,我,今晚,得,早点,休息,。",
-        illustrationRes = 0,
-        audioToSpeak = "明天清晨有跨洋国际会议，我今晚无论如何都得抓紧早点休息。"
-    ),
-
     Exercise(
         id = "u54_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "火车 快 开 了 ， 我们 得 走 快 一点 。",
-        targetPinyin = "Huǒchē kuài kāi le , wǒmen děi zǒu kuài yìdiǎn .",
-        targetTranslation = "Kereta segera berangkat, kita mesti berjalan lebih cepat.",
-        correctAnswer = "Huǒchē kuài kāi le , wǒmen děi zǒu kuài yìdiǎn .\n火车 快 开 了 ， 我们 得 走 快 一点 。",
+        targetHanzi = "作为团队 一员我们 应该主动 承担责任 互相配合 支持",
+        targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
+        targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
         options = listOf(
-            "Huǒchē kuài kāi le , wǒmen děi zǒu kuài yìdiǎn .\n火车 快 开 了 ， 我们 得 走 快 一点 。",
-            "Tiānqì hěn nuǎnhuo , dàjiā xiǎng qù jiāowài sànbù .\n天气 很 暖和 ， 大家 想 去 郊外 散步 。",
-            "Diànyǐng gāng jiéshù , guānzhòng zhèng mànmàn líkāi yǐngyuàn .\n电影 刚 结束 ， 观众 正 慢慢 离开 影院 。"
+            "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "火车快开了，我们得走快一点。"
+        correctAnswer = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
+        audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"
     ),
-
     Exercise(
         id = "u54_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "得",
-        targetPinyin = "děi",
-        targetTranslation = "mesti",
-        correctAnswer = "mesti",
-        audioToSpeak = "得",
-        pictureOptions = listOf(
-            PictureOption("u54_s1_p2_opt7_1", "mesti", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u54_s1_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u54_s1_p2_opt7_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u54_s1_p2_opt7_4", "nenek", "", R.drawable.art_fam_grandmother, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "进入实验室 之前所有 人员都 必须严格 遵守安全 操作规范",
+        targetPinyin = "Jìnrùshíyànshì zhīqiánsuǒyǒu rényuándōu bìxūyángé zūnshǒuānquán cāozuòguīfàn",
+        targetTranslation = "Sebelum masuk laboratorium semua petugas wajib mematuhi aturan keselamatan kerja.",
+        options = listOf(
+            "Sebelum masuk laboratorium semua petugas wajib mematuhi aturan keselamatan kerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum masuk laboratorium semua petugas wajib mematuhi aturan keselamatan kerja.",
+        audioToSpeak = "进入实验室之前所有人员都必须严格遵守安全操作规范。"
     ),
-
     Exercise(
         id = "u54_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "harus / mesti (ragam lisan)",
-        sentenceWithBlank = "得 (________)",
-        targetHanzi = "得",
-        targetPinyin = "děi",
-        correctAnswer = "dei",
-        keyboardKeys = listOf("d", "e", "i", "a", "o", "u", "b", "g", "h", "j", "l", "m"),
-        audioToSpeak = "得"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "作为团队 一员我们 应该主动 承担责任 互相配合 支持",
+        targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
+        targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
+        sentenceWithBlank = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung. (arti 应该 = ________)",
+        options = listOf("seharusnya", "harus", "sepatutnya", "tentu saja"),
+        correctAnswer = "seharusnya",
+        audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"
     ),
-
     Exercise(
         id = "u54_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sekarang tiba giliran kamu naik panggung berpidato.",
-        targetHanzi = "现在 该 你 上台 演讲 了 。",
-        targetPinyin = "Xiànzài gāi nǐ shàngtái yǎnjiǎng le .",
-        wordChips = listOf("现在:Xiànzài", "该:gāi", "你:nǐ", "上台:shàngtái", "演讲:yǎnjiǎng", "了:le", "。:."),
-        correctAnswer = "现在,该,你,上台,演讲,了,。",
-        audioToSpeak = "现在该你上台演讲了。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
+        targetHanzi = "作为团队 一员我们 应该主动 承担责任 互相配合 支持",
+        targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
+        wordChips = listOf("作为团队:Zuòwéituánduì", "一员我们:yìyuánwǒmen", "应该主动:yīnggāizhǔdòng", "承担责任:chéngdānzérèn", "互相配合:hùxiāngpèihé", "支持:zhīchí"),
+        correctAnswer = "作为团队,一员我们,应该主动,承担责任,互相配合,支持",
+        illustrationRes = 0,
+        audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"
     ),
-
     Exercise(
         id = "u54_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u54_s1_p2_m10_1", "必须", "bìxū", "harus wajib"),
-            MatchPairItem("u54_s1_p2_m10_2", "应该", "yīnggāi", "seharusnya"),
-            MatchPairItem("u54_s1_p2_m10_3", "该", "gāi", "tiba giliran"),
-            MatchPairItem("u54_s1_p2_m10_4", "得", "děi", "mesti")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sebelum masuk laboratorium semua petugas wajib mematuhi aturan keselamatan kerja.",
+        targetHanzi = "进入实验室 之前所有 人员都 必须严格 遵守安全 操作规范",
+        targetPinyin = "Jìnrùshíyànshì zhīqiánsuǒyǒu rényuándōu bìxūyángé zūnshǒuānquán cāozuòguīfàn",
+        wordChips = listOf("进入实验室:Jìnrùshíyànshì", "之前所有:zhīqiánsuǒyǒu", "人员都:rényuándōu", "必须严格:bìxūyángé", "遵守安全:zūnshǒuānquán", "操作规范:cāozuòguīfàn"),
+        correctAnswer = "进入实验室,之前所有,人员都,必须严格,遵守安全,操作规范",
+        audioToSpeak = "进入实验室之前所有人员都必须严格遵守安全操作规范。"
     )
 )

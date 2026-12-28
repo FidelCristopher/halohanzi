@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -187,7 +188,7 @@ fun HomeScreen(
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             // RESTORED HALOHANZI TOP BAR (Left White Pill HSK Selector + Right White Pill Streak & Score)
-            item(key = "halohanzi_top_bar") {
+            item(key = "halohanzi_top_bar", contentType = "top_bar") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -395,7 +396,7 @@ fun HomeScreen(
             }
 
             if (currentUnits.isEmpty()) {
-                item {
+                item(key = "empty_hsk_placeholder", contentType = "empty_placeholder") {
                     Surface(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -466,24 +467,30 @@ fun HomeScreen(
                     }
                 }
             } else {
-                currentUnits.forEachIndexed { unitIdx, chapterUnit ->
+                itemsIndexed(
+                    items = currentUnits,
+                    key = { _, unit -> "archipelago_chapter_${unit.id}" },
+                    contentType = { _, _ -> "island_chapter" }
+                ) { unitIdx, chapterUnit ->
                     // Rule 19: Filter out duplicate REST_AREA node; keep single CHEST ("Review & Checkpoint Bab")
-                    val visibleNodes = chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
-                    val activeNodeIndex = visibleNodes.indexOfFirst {
-                        !it.isCompleted && it.iconType != NodeIconType.CHEST
-                    }.let { idx -> if (idx >= 0) idx else 0 }
+                    val visibleNodes = remember(chapterUnit.id, chapterUnit.nodes) {
+                        chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
+                    }
+                    val activeNodeIndex = remember(visibleNodes, LearningRepository.stageProgress.size) {
+                        visibleNodes.indexOfFirst {
+                            !it.isCompleted && it.iconType != NodeIconType.CHEST
+                        }.let { idx -> if (idx >= 0) idx else 0 }
+                    }
+                    val islandTheme = remember(chapterUnit.unitNumber, chapterUnit.bannerTitle) {
+                        IslandWorldRegistry.themeForUnit(
+                            unitNumber = chapterUnit.unitNumber,
+                            fallbackTitle = chapterUnit.bannerTitle
+                        )
+                    }
 
-                    item(key = "archipelago_chapter_${chapterUnit.id}") {
-                        val islandTheme = remember(chapterUnit.unitNumber, chapterUnit.bannerTitle) {
-                            IslandWorldRegistry.themeForUnit(
-                                unitNumber = chapterUnit.unitNumber,
-                                fallbackTitle = chapterUnit.bannerTitle
-                            )
-                        }
-
-                        Box(
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
+                    Box(
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
                             // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
                             // Starts 64dp down so the compact signboard's tall twin posts & turf mounds
                             // plant solidly onto the upper island headland with generous clearance above "Mulai!".
@@ -610,7 +617,6 @@ fun HomeScreen(
                                     .align(Alignment.TopCenter)
                                     .zIndex(2f)
                             )
-                        }
                     }
                 }
             }

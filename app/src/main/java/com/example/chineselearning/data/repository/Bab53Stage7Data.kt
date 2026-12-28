@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 53 - Stage 7: Sebenarnya & Yang Lain
+ * Kosakata: 其实 (qíshí), 其他 (qítā)
+ */
+
+val bab53Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u53_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其实",
+        targetPinyin = "qíshí",
+        targetTranslation = "sebenarnya",
+        correctAnswer = "sebenarnya",
+        audioToSpeak = "其实",
+        pictureOptions = listOf(
+                        PictureOption("u53_s7_p1_p1_1", "sebenarnya", "", R.drawable.art_two_friends, true),
+            PictureOption("u53_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u53_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其他",
+        targetPinyin = "qítā",
+        targetTranslation = "yang lain",
+        correctAnswer = "yang lain",
+        audioToSpeak = "其他",
+        pictureOptions = listOf(
+                        PictureOption("u53_s7_p1_p2_1", "yang lain", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u53_s7_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u53_s7_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u53_s7_p1_q3_1", "其实", "qíshí", "sebenarnya"),
+            MatchPairItem("u53_s7_p1_q3_2", "其他", "qítā", "yang lain"),
+            MatchPairItem("u53_s7_p1_q3_3", "越", "yuè", "makin bertambah"),
+            MatchPairItem("u53_s7_p1_q3_4", "而且", "érqiě", "bahkan / serta")
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebenarnya",
+        sentenceWithBlank = "其实 (________)",
+        targetHanzi = "其实",
+        targetPinyin = "qíshí",
+        correctAnswer = "qishi",
+        keyboardKeys = listOf("q", "i", "s", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "其实"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "yang lain",
+        sentenceWithBlank = "其他 (________)",
+        targetHanzi = "其他",
+        targetPinyin = "qítā",
+        correctAnswer = "qita",
+        keyboardKeys = listOf("q", "i", "t", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "其他"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这道 题 其实 并不 难",
+        targetPinyin = "Zhèdào tí qíshí bìngbù nán",
+        targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
+        options = listOf(
+            "Soal ini sebenarnya tidak sulit sama sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Soal ini sebenarnya tidak sulit sama sekali.",
+        audioToSpeak = "这道题其实并不难。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 还有 其他 问题 吗",
+        targetPinyin = "Nǐ háiyǒu qítā wèntí ma",
+        targetTranslation = "Apakah kamu masih punya pertanyaan lain?",
+        options = listOf(
+            "Apakah kamu masih punya pertanyaan lain?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apakah kamu masih punya pertanyaan lain?",
+        audioToSpeak = "你还有其他问题吗。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这道 题 其实 并不 难",
+        targetPinyin = "Zhèdào tí qíshí bìngbù nán",
+        targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
+        sentenceWithBlank = "Soal ini sebenarnya tidak sulit sama sekali. (arti 其实 = ________)",
+        options = listOf("sebenarnya", "makin bertambah", "bahkan", "tidak hanya"),
+        correctAnswer = "sebenarnya",
+        audioToSpeak = "这道题其实并不难。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
+        targetHanzi = "这道 题 其实 并不 难",
+        targetPinyin = "Zhèdào tí qíshí bìngbù nán",
+        wordChips = listOf("这道:Zhèdào", "题:tí", "其实:qíshí", "并不:bìngbù", "难:nán"),
+        correctAnswer = "这道,题,其实,并不,难",
+        illustrationRes = 0,
+        audioToSpeak = "这道题其实并不难。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Apakah kamu masih punya pertanyaan lain?",
+        targetHanzi = "你 还有 其他 问题 吗",
+        targetPinyin = "Nǐ háiyǒu qítā wèntí ma",
+        wordChips = listOf("你:Nǐ", "还有:háiyǒu", "其他:qítā", "问题:wèntí", "吗:ma"),
+        correctAnswer = "你,还有,其他,问题,吗",
+        audioToSpeak = "你还有其他问题吗。"
+    )
+)
+
+val bab53Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u53_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其实",
+        targetPinyin = "qíshí",
+        targetTranslation = "sebenarnya",
+        correctAnswer = "sebenarnya",
+        audioToSpeak = "其实",
+        pictureOptions = listOf(
+                        PictureOption("u53_s7_p2_p1_1", "sebenarnya", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u53_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u53_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其他",
+        targetPinyin = "qítā",
+        targetTranslation = "yang lain",
+        correctAnswer = "yang lain",
+        audioToSpeak = "其他",
+        pictureOptions = listOf(
+                        PictureOption("u53_s7_p2_p2_1", "yang lain", "", R.drawable.art_edu_study, true),
+            PictureOption("u53_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u53_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u53_s7_p2_q3_1", "其实", "qíshí", "sebenarnya"),
+            MatchPairItem("u53_s7_p2_q3_2", "其他", "qítā", "yang lain"),
+            MatchPairItem("u53_s7_p2_q3_3", "越", "yuè", "makin bertambah"),
+            MatchPairItem("u53_s7_p2_q3_4", "而且", "érqiě", "bahkan / serta")
+        )
+    ),
+    Exercise(
+        id = "u53_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebenarnya",
+        sentenceWithBlank = "其实 (________)",
+        targetHanzi = "其实",
+        targetPinyin = "qíshí",
+        correctAnswer = "qishi",
+        keyboardKeys = listOf("q", "i", "s", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "其实"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "yang lain",
+        sentenceWithBlank = "其他 (________)",
+        targetHanzi = "其他",
+        targetPinyin = "qítā",
+        correctAnswer = "qita",
+        keyboardKeys = listOf("q", "i", "t", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "其他"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他表面上看 起来很 严肃其实 私下里 特别幽默 友善",
+        targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
+        targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
+        options = listOf(
+            "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
+        audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "如果这件 颜色不 合心意 店里还有 其他几款 可以试穿",
+        targetPinyin = "Rúguǒzhèjiàn yánsèbù héxīnyì diànlǐháiyǒu qítājǐkuǎn kěyǐshìchuān",
+        targetTranslation = "Jika warna baju ini kurang cocok, di toko masih ada beberapa model lain untuk dicoba.",
+        options = listOf(
+            "Jika warna baju ini kurang cocok, di toko masih ada beberapa model lain untuk dicoba.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika warna baju ini kurang cocok, di toko masih ada beberapa model lain untuk dicoba.",
+        audioToSpeak = "如果这件颜色不合心意店里还有其他几款可以试穿。"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他表面上看 起来很 严肃其实 私下里 特别幽默 友善",
+        targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
+        targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
+        sentenceWithBlank = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah. (arti 其实 = ________)",
+        options = listOf("sebenarnya", "makin bertambah", "bahkan", "tidak hanya"),
+        correctAnswer = "sebenarnya",
+        audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
+        targetHanzi = "他表面上看 起来很 严肃其实 私下里 特别幽默 友善",
+        targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
+        wordChips = listOf("他表面上看:Tābiǎomiànshàngkàn", "起来很:qǐláihěn", "严肃其实:yánsùqíshí", "私下里:sīxiàlǐ", "特别幽默:tèbiéyōumò", "友善:yǒushàn"),
+        correctAnswer = "他表面上看,起来很,严肃其实,私下里,特别幽默,友善",
+        illustrationRes = 0,
+        audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"
+    ),
+    Exercise(
+        id = "u53_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jika warna baju ini kurang cocok, di toko masih ada beberapa model lain untuk dicoba.",
+        targetHanzi = "如果这件 颜色不 合心意 店里还有 其他几款 可以试穿",
+        targetPinyin = "Rúguǒzhèjiàn yánsèbù héxīnyì diànlǐháiyǒu qítājǐkuǎn kěyǐshìchuān",
+        wordChips = listOf("如果这件:Rúguǒzhèjiàn", "颜色不:yánsèbù", "合心意:héxīnyì", "店里还有:diànlǐháiyǒu", "其他几款:qítājǐkuǎn", "可以试穿:kěyǐshìchuān"),
+        correctAnswer = "如果这件,颜色不,合心意,店里还有,其他几款,可以试穿",
+        audioToSpeak = "如果这件颜色不合心意店里还有其他几款可以试穿。"
+    )
+)

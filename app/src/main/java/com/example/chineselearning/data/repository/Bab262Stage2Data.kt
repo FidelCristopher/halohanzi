@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 262 - Stage 2: Tatap Muka, Dimensi & Berat Sebelah
+ * Kosakata: 当面 (dāngmiàn), 层面 (céngmiàn), 片面 (piànmiàn)
+ */
+
+val bab262Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u262_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当面",
+        targetPinyin = "dāngmiàn",
+        targetTranslation = "secara langsung / tatap muka",
+        correctAnswer = "secara langsung / tatap muka",
+        audioToSpeak = "当面",
+        pictureOptions = listOf(
+                        PictureOption("u262_s2_p1_p1_1", "secara langsung / tatap muka", "", R.drawable.art_body_face, true),
+            PictureOption("u262_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u262_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "层面",
+        targetPinyin = "céngmiàn",
+        targetTranslation = "tingkatan / aspek",
+        correctAnswer = "tingkatan / aspek",
+        audioToSpeak = "层面",
+        pictureOptions = listOf(
+                        PictureOption("u262_s2_p1_p2_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u262_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u262_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s2_p1_q3_1", "当面", "dāngmiàn", "secara langsung / tatap muka"),
+            MatchPairItem("u262_s2_p1_q3_2", "层面", "céngmiàn", "tingkatan / aspek"),
+            MatchPairItem("u262_s2_p1_q3_3", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s2_p1_q3_4", "书面", "shūmiàn", "tertulis / ragam tulisan")
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "secara langsung / tatap muka",
+        sentenceWithBlank = "当面 (________)",
+        targetHanzi = "当面",
+        targetPinyin = "dāngmiàn",
+        correctAnswer = "dangmian",
+        keyboardKeys = listOf("d", "a", "n", "g", "m", "i", "e", "o", "u", "b", "h", "j"),
+        audioToSpeak = "当面"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tingkatan / aspek",
+        sentenceWithBlank = "层面 (________)",
+        targetHanzi = "层面",
+        targetPinyin = "céngmiàn",
+        correctAnswer = "cengmian",
+        keyboardKeys = listOf("c", "e", "n", "g", "m", "i", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "层面"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "有 重要的 事情 我们 最好 当面 沟通 清楚",
+        targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        options = listOf(
+            "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看问题 不能 太 片面 要 全面 了解 情况",
+        targetPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
+        targetTranslation = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+        options = listOf(
+            "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+        audioToSpeak = "看问题不能太片面要全面了解情况。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "有 重要的 事情 我们 最好 当面 沟通 清楚",
+        targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        sentenceWithBlank = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka. (arti 当面 = ________)",
+        options = listOf("secara langsung", "bahasa ibu", "tertulis", "profil singkat"),
+        correctAnswer = "secara langsung",
+        audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        targetHanzi = "有 重要的 事情 我们 最好 当面 沟通 清楚",
+        targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        wordChips = listOf("有:Yǒu", "重要的:zhòngyàode", "事情:shìqing", "我们:wǒmen", "最好:zuìhǎo", "当面:dāngmiàn", "沟通:gōutōng", "清楚:qīngchu"),
+        correctAnswer = "有,重要的,事情,我们,最好,当面,沟通,清楚",
+        illustrationRes = 0,
+        audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+        targetHanzi = "看问题 不能 太 片面 要 全面 了解 情况",
+        targetPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
+        wordChips = listOf("看问题:Kànwèntí", "不能:bùnéng", "太:tài", "片面:piànmiàn", "要:yào", "全面:quánmiàn", "了解:liǎojiě", "情况:qíngkuàng"),
+        correctAnswer = "看问题,不能,太,片面,要,全面,了解,情况",
+        audioToSpeak = "看问题不能太片面要全面了解情况。"
+    )
+)
+
+val bab262Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u262_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "层面",
+        targetPinyin = "céngmiàn",
+        targetTranslation = "tingkatan / aspek",
+        correctAnswer = "tingkatan / aspek",
+        audioToSpeak = "层面",
+        pictureOptions = listOf(
+                        PictureOption("u262_s2_p2_p1_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u262_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u262_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "片面",
+        targetPinyin = "piànmiàn",
+        targetTranslation = "berat sebelah / sepihak",
+        correctAnswer = "berat sebelah / sepihak",
+        audioToSpeak = "片面",
+        pictureOptions = listOf(
+                        PictureOption("u262_s2_p2_p2_1", "berat sebelah / sepihak", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u262_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u262_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s2_p2_q3_1", "层面", "céngmiàn", "tingkatan / aspek"),
+            MatchPairItem("u262_s2_p2_q3_2", "片面", "piànmiàn", "berat sebelah / sepihak"),
+            MatchPairItem("u262_s2_p2_q3_3", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s2_p2_q3_4", "书面", "shūmiàn", "tertulis / ragam tulisan")
+        )
+    ),
+    Exercise(
+        id = "u262_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tingkatan / aspek",
+        sentenceWithBlank = "层面 (________)",
+        targetHanzi = "层面",
+        targetPinyin = "céngmiàn",
+        correctAnswer = "cengmian",
+        keyboardKeys = listOf("c", "e", "n", "g", "m", "i", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "层面"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berat sebelah / sepihak",
+        sentenceWithBlank = "片面 (________)",
+        targetHanzi = "片面",
+        targetPinyin = "piànmiàn",
+        correctAnswer = "pianmian",
+        keyboardKeys = listOf("p", "i", "a", "n", "m", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "片面"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 方案 在 技术 层面 已经 完全 可行",
+        targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
+        targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
+        options = listOf(
+            "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
+        audioToSpeak = "这个方案在技术层面已经完全可行。"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明天 我 想 当面 向 你 表达 感谢",
+        targetPinyin = "Míngtiān wǒ xiǎng dāngmiàn xiàng nǐ biǎodá gǎnxiè",
+        targetTranslation = "Besok saya ingin mengucapkan terima kasih kepadamu secara langsung.",
+        options = listOf(
+            "Besok saya ingin mengucapkan terima kasih kepadamu secara langsung.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Besok saya ingin mengucapkan terima kasih kepadamu secara langsung.",
+        audioToSpeak = "明天我想当面向你表达感谢。"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 方案 在 技术 层面 已经 完全 可行",
+        targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
+        targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
+        sentenceWithBlank = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan. (arti 层面 = ________)",
+        options = listOf("tingkatan", "bahasa ibu", "tertulis", "profil singkat"),
+        correctAnswer = "tingkatan",
+        audioToSpeak = "这个方案在技术层面已经完全可行。"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
+        targetHanzi = "这个 方案 在 技术 层面 已经 完全 可行",
+        targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
+        wordChips = listOf("这个:Zhège", "方案:fāng'àn", "在:zài", "技术:jìshù", "层面:céngmiàn", "已经:yǐjīng", "完全:wánquán", "可行:kěxíng"),
+        correctAnswer = "这个,方案,在,技术,层面,已经,完全,可行",
+        illustrationRes = 0,
+        audioToSpeak = "这个方案在技术层面已经完全可行。"
+    ),
+    Exercise(
+        id = "u262_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Besok saya ingin mengucapkan terima kasih kepadamu secara langsung.",
+        targetHanzi = "明天 我 想 当面 向 你 表达 感谢",
+        targetPinyin = "Míngtiān wǒ xiǎng dāngmiàn xiàng nǐ biǎodá gǎnxiè",
+        wordChips = listOf("明天:Míngtiān", "我:wǒ", "想:xiǎng", "当面:dāngmiàn", "向:xiàng", "你:nǐ", "表达:biǎodá", "感谢:gǎnxiè"),
+        correctAnswer = "明天,我,想,当面,向,你,表达,感谢",
+        audioToSpeak = "明天我想当面向你表达感谢。"
+    )
+)

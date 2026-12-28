@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 273 - Stage 4: Optimis, Tidak Sampai & Tertipu
+ * Kosakata: 看好 (kànhǎo), 不至于 (búzhìyú), 上当 (shàngdàng)
+ */
+
+val bab273Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u273_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "看好",
+        targetPinyin = "kànhǎo",
+        targetTranslation = "optimis / menjagokan",
+        correctAnswer = "optimis / menjagokan",
+        audioToSpeak = "看好",
+        pictureOptions = listOf(
+                        PictureOption("u273_s4_p1_p1_1", "optimis / menjagokan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u273_s4_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u273_s4_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不至于",
+        targetPinyin = "búzhìyú",
+        targetTranslation = "tidak sampai / masa sih",
+        correctAnswer = "tidak sampai / masa sih",
+        audioToSpeak = "不至于",
+        pictureOptions = listOf(
+                        PictureOption("u273_s4_p1_p2_1", "tidak sampai / masa sih", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u273_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u273_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s4_p1_q3_1", "看好", "kànhǎo", "optimis / menjagokan"),
+            MatchPairItem("u273_s4_p1_q3_2", "不至于", "búzhìyú", "tidak sampai / masa sih"),
+            MatchPairItem("u273_s4_p1_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s4_p1_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "optimis / menjagokan",
+        sentenceWithBlank = "看好 (________)",
+        targetHanzi = "看好",
+        targetPinyin = "kànhǎo",
+        correctAnswer = "kanhao",
+        keyboardKeys = listOf("k", "a", "n", "h", "o", "e", "i", "u", "b", "d", "g", "j"),
+        audioToSpeak = "看好"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak sampai / masa sih",
+        sentenceWithBlank = "不至于 (________)",
+        targetHanzi = "不至于",
+        targetPinyin = "búzhìyú",
+        correctAnswer = "buzhiyu",
+        keyboardKeys = listOf("b", "u", "z", "h", "i", "y", "a", "e", "o", "d", "g", "j"),
+        audioToSpeak = "不至于"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "许多 专家 非常 看好 新能源 产业 的 未来",
+        targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        options = listOf(
+            "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        audioToSpeak = "许多专家非常看好新能源产业的未来。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出门 早点 走 就算 堵车 也 不至于 迟到",
+        targetPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
+        targetTranslation = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+        options = listOf(
+            "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+        audioToSpeak = "出门早点走就算堵车也不至于迟到。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "许多 专家 非常 看好 新能源 产业 的 未来",
+        targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        sentenceWithBlank = "Banyak pakar sangat optimis terhadap masa depan industri energi baru. (arti 看好 = ________)",
+        options = listOf("optimis", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "optimis",
+        audioToSpeak = "许多专家非常看好新能源产业的未来。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        targetHanzi = "许多 专家 非常 看好 新能源 产业 的 未来",
+        targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        wordChips = listOf("许多:Xǔduō", "专家:zhuānjiā", "非常:fēicháng", "看好:kànhǎo", "新能源:xīnnéngyuán", "产业:chǎnyè", "的:de", "未来:wèilái"),
+        correctAnswer = "许多,专家,非常,看好,新能源,产业,的,未来",
+        illustrationRes = 0,
+        audioToSpeak = "许多专家非常看好新能源产业的未来。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+        targetHanzi = "出门 早点 走 就算 堵车 也 不至于 迟到",
+        targetPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
+        wordChips = listOf("出门:Chūmén", "早点:zǎodiǎn", "走:zǒu", "就算:jiùsuàn", "堵车:dǔchē", "也:yě", "不至于:búzhìyú", "迟到:chídào"),
+        correctAnswer = "出门,早点,走,就算,堵车,也,不至于,迟到",
+        audioToSpeak = "出门早点走就算堵车也不至于迟到。"
+    )
+)
+
+val bab273Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u273_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不至于",
+        targetPinyin = "búzhìyú",
+        targetTranslation = "tidak sampai / masa sih",
+        correctAnswer = "tidak sampai / masa sih",
+        audioToSpeak = "不至于",
+        pictureOptions = listOf(
+                        PictureOption("u273_s4_p2_p1_1", "tidak sampai / masa sih", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u273_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u273_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上当",
+        targetPinyin = "shàngdàng",
+        targetTranslation = "tertipu / kena tipu",
+        correctAnswer = "tertipu / kena tipu",
+        audioToSpeak = "上当",
+        pictureOptions = listOf(
+                        PictureOption("u273_s4_p2_p2_1", "tertipu / kena tipu", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u273_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u273_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s4_p2_q3_1", "不至于", "búzhìyú", "tidak sampai / masa sih"),
+            MatchPairItem("u273_s4_p2_q3_2", "上当", "shàngdàng", "tertipu / kena tipu"),
+            MatchPairItem("u273_s4_p2_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s4_p2_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak sampai / masa sih",
+        sentenceWithBlank = "不至于 (________)",
+        targetHanzi = "不至于",
+        targetPinyin = "búzhìyú",
+        correctAnswer = "buzhiyu",
+        keyboardKeys = listOf("b", "u", "z", "h", "i", "y", "a", "e", "o", "d", "g", "j"),
+        audioToSpeak = "不至于"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tertipu / kena tipu",
+        sentenceWithBlank = "上当 (________)",
+        targetHanzi = "上当",
+        targetPinyin = "shàngdàng",
+        correctAnswer = "shangdang",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "d", "e", "i", "o", "u", "b", "j"),
+        audioToSpeak = "上当"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "网上 遇到 陌生 链接别 乱点 以免 上当 受骗",
+        targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
+        targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
+        options = listOf(
+            "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
+        audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "只是 一场 小感冒 休息 两天 就好 不至于 担心",
+        targetPinyin = "Zhǐshì yìchǎng xiǎogǎnmào xiūxi liǎngtiān jiùhǎo búzhìyú dānxīn",
+        targetTranslation = "Hanya flu ringan, istirahat dua hari sembuh, tidak perlu sampai cemas.",
+        options = listOf(
+            "Hanya flu ringan, istirahat dua hari sembuh, tidak perlu sampai cemas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hanya flu ringan, istirahat dua hari sembuh, tidak perlu sampai cemas.",
+        audioToSpeak = "只是一场小感冒休息两天就好不至于担心。"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "网上 遇到 陌生 链接别 乱点 以免 上当 受骗",
+        targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
+        targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
+        sentenceWithBlank = "Jangan sembarang klik tautan asing di internet agar tidak tertipu. (arti 不至于 = ________)",
+        options = listOf("tidak sampai", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "tidak sampai",
+        audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
+        targetHanzi = "网上 遇到 陌生 链接别 乱点 以免 上当 受骗",
+        targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
+        wordChips = listOf("网上:Wǎngshàng", "遇到:yùdào", "陌生:mòshēng", "链接别:liànjiēbié", "乱点:luàndiǎn", "以免:yǐmiǎn", "上当:shàngdàng", "受骗:shòupiàn"),
+        correctAnswer = "网上,遇到,陌生,链接别,乱点,以免,上当,受骗",
+        illustrationRes = 0,
+        audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"
+    ),
+    Exercise(
+        id = "u273_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hanya flu ringan, istirahat dua hari sembuh, tidak perlu sampai cemas.",
+        targetHanzi = "只是 一场 小感冒 休息 两天 就好 不至于 担心",
+        targetPinyin = "Zhǐshì yìchǎng xiǎogǎnmào xiūxi liǎngtiān jiùhǎo búzhìyú dānxīn",
+        wordChips = listOf("只是:Zhǐshì", "一场:yìchǎng", "小感冒:xiǎogǎnmào", "休息:xiūxi", "两天:liǎngtiān", "就好:jiùhǎo", "不至于:búzhìyú", "担心:dānxīn"),
+        correctAnswer = "只是,一场,小感冒,休息,两天,就好,不至于,担心",
+        audioToSpeak = "只是一场小感冒休息两天就好不至于担心。"
+    )
+)

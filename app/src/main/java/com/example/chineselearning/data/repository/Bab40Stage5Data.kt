@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 40 - Stage 5: Kamus Karakter, Papan Tulis & PR
+ * Kosakata: 字典 (zìdiǎn), 黑板 (hēibǎn), 作业 (zuòyè)
+ */
 
 val bab40Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (数学 -> matematika)
     Exercise(
         id = "u40_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "数学",
-        targetPinyin = "shùxué",
-        targetTranslation = "matematika",
-        correctAnswer = "matematika",
-        audioToSpeak = "数学",
+        targetHanzi = "字典",
+        targetPinyin = "zìdiǎn",
+        targetTranslation = "kamus karakter",
+        correctAnswer = "kamus karakter",
+        audioToSpeak = "字典",
         pictureOptions = listOf(
-            PictureOption("u40_s5_p1_opt1", "matematika", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u40_s5_p1_opt2", "kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u40_s5_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u40_s5_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
+                        PictureOption("u40_s5_p1_p1_1", "kamus karakter", "", R.drawable.art_person_single, true),
+            PictureOption("u40_s5_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u40_s5_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Soal matematika sulit ini akhirnya selesai.)
     Exercise(
         id = "u40_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Soal matematika yang rumit ini akhirnya berhasil dipecahkan.",
-        targetHanzi = "这 道 数学 难题 终于 解决 了 。",
-        targetPinyin = "Zhè dào shùxué nántí zhōngyú jiějué le .",
-        wordChips = listOf("这:zhè", "道:dào", "数学:shùxué", "难题:nántí", "终于:zhōngyú", "解决:jiějué", "了:le", "。:."),
-        correctAnswer = "这,道,数学,难题,终于,解决,了,。",
-        audioToSpeak = "经过大家热烈讨论，这道数学难题终于被攻克了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黑板",
+        targetPinyin = "hēibǎn",
+        targetTranslation = "papan tulis",
+        correctAnswer = "papan tulis",
+        audioToSpeak = "黑板",
+        pictureOptions = listOf(
+                        PictureOption("u40_s5_p1_p2_1", "papan tulis", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s5_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u40_s5_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Soal Sulit & Matematika)
     Exercise(
         id = "u40_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u40_s5_p1_m1", "难题", "nántí", "soal sulit / rumit"),
-            MatchPairItem("u40_s5_p1_m2", "数学", "shùxué", "matematika"),
-            MatchPairItem("u40_s5_p1_m3", "解决", "jiějué", "memecahkan"),
-            MatchPairItem("u40_s5_p1_m4", "满分", "mǎnfēn", "nilai sempurna")
+            MatchPairItem("u40_s5_p1_q3_1", "字典", "zìdiǎn", "kamus karakter"),
+            MatchPairItem("u40_s5_p1_q3_2", "黑板", "hēibǎn", "papan tulis"),
+            MatchPairItem("u40_s5_p1_q3_3", "班级", "bānjí", "rombongan belajar / kelas"),
+            MatchPairItem("u40_s5_p1_q3_4", "年级", "niánjí", "tingkat kelas")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (soal sulit -> nántí)
     Exercise(
         id = "u40_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "soal sulit",
-        sentenceWithBlank = "难题 (________)",
-        targetHanzi = "难题",
-        targetPinyin = "nántí",
-        correctAnswer = "nanti",
-        keyboardKeys = listOf("n", "a", "t", "i", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "难题"
+        targetTranslation = "kamus karakter",
+        sentenceWithBlank = "字典 (________)",
+        targetHanzi = "字典",
+        targetPinyin = "zìdiǎn",
+        correctAnswer = "zidian",
+        keyboardKeys = listOf("z", "i", "d", "a", "n", "e", "o", "u", "b", "g", "h", "j"),
+        audioToSpeak = "字典"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u40_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia di ujian matematika meraih nilai sempurna.",
-        targetHanzi = "他 在 数学 考试 拿到 了 满分 。",
-        targetPinyin = "Tā zài shùxué kǎoshì nádào le mǎnfēn .",
-        wordChips = listOf("他:tā", "在:zài", "数学:shùxué", "考试:kǎoshì", "拿到:nádào", "了:le", "满分:mǎnfēn", "。:."),
-        correctAnswer = "他,在,数学,考试,拿到,了,满分,。",
-        illustrationRes = 0,
-        audioToSpeak = "他在数学考试中凭借严谨的逻辑拿到了满分。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "papan tulis",
+        sentenceWithBlank = "黑板 (________)",
+        targetHanzi = "黑板",
+        targetPinyin = "hēibǎn",
+        correctAnswer = "heiban",
+        keyboardKeys = listOf("h", "e", "i", "b", "a", "n", "o", "u", "d", "g", "j", "l"),
+        audioToSpeak = "黑板"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u40_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "学习 数学 能 锻炼 我们 的 思维 。",
-        targetPinyin = "Xuéxí shùxué néng duànliàn wǒmen de sīwéi .",
-        targetTranslation = "Belajar matematika melatih pola pikir kita.",
-        correctAnswer = "Xuéxí shùxué néng duànliàn wǒmen de sīwéi .\n学习 数学 能 锻炼 我们 的 思维 。",
+        targetHanzi = "不认识 的 字 查 字典",
+        targetPinyin = "Búrènshi de zì chá zìdiǎn",
+        targetTranslation = "Karakter yang belum dikenal cari di kamus.",
         options = listOf(
-            "Xuéxí shùxué néng duànliàn wǒmen de sīwéi .\n学习 数学 能 锻炼 我们 的 思维 。",
-            "Xuéxí yǔyán néng kāikuò wǒmen de shìyě .\n学习 语言 能 开阔 我们 的 视野 。",
-            "Liànxí huìhuà néng táoyě wǒmen de qíngcāo .\n练习 绘画 能 陶冶 我们 的 情操 。"
+            "Karakter yang belum dikenal cari di kamus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "学习数学能锻炼我们的思维。"
+        correctAnswer = "Karakter yang belum dikenal cari di kamus.",
+        audioToSpeak = "不认识的字查字典。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (难题 -> soal sulit)
     Exercise(
         id = "u40_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "难题",
-        targetPinyin = "nántí",
-        targetTranslation = "soal sulit",
-        correctAnswer = "soal sulit",
-        audioToSpeak = "难题",
-        pictureOptions = listOf(
-            PictureOption("u40_s5_p1_opt7_1", "soal sulit", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u40_s5_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u40_s5_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u40_s5_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今晚 的 作业 写完 了",
+        targetPinyin = "Jīnwǎn de zuòyè xiěwán le",
+        targetTranslation = "Tugas PR malam ini sudah selesai ditulis.",
+        options = listOf(
+            "Tugas PR malam ini sudah selesai ditulis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tugas PR malam ini sudah selesai ditulis.",
+        audioToSpeak = "今晚的作业写完了。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (matematika -> shùxué)
     Exercise(
         id = "u40_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "matematika",
-        sentenceWithBlank = "数学 (________)",
-        targetHanzi = "数学",
-        targetPinyin = "shùxué",
-        correctAnswer = "shuxue",
-        keyboardKeys = listOf("s", "h", "u", "x", "e", "a", "i", "o", "b", "d", "g", "j"),
-        audioToSpeak = "数学"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "不认识 的 字 查 字典",
+        targetPinyin = "Búrènshi de zì chá zìdiǎn",
+        targetTranslation = "Karakter yang belum dikenal cari di kamus.",
+        sentenceWithBlank = "Karakter yang belum dikenal cari di kamus. (arti 字典 = ________)",
+        options = listOf("kamus karakter", "rombongan belajar", "tingkat kelas", "SMP"),
+        correctAnswer = "kamus karakter",
+        audioToSpeak = "不认识的字查字典。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saat bertemu soal sulit jangan menyerah.)
     Exercise(
         id = "u40_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ketika menemui soal sulit jangan pernah menyerah.",
-        targetHanzi = "遇到 难题 时候 千万 别 放弃 。",
-        targetPinyin = "Yùdào nántí shíhou qiānwàn bié fàngqì .",
-        wordChips = listOf("遇到:yùdào", "难题:nántí", "时候:shíhou", "千万:qiānwàn", "别:bié", "放弃:fàngqì", "。:."),
-        correctAnswer = "遇到,难题,时候,千万,别,放弃,。",
-        audioToSpeak = "遇到难题时候千万别放弃。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Karakter yang belum dikenal cari di kamus.",
+        targetHanzi = "不认识 的 字 查 字典",
+        targetPinyin = "Búrènshi de zì chá zìdiǎn",
+        wordChips = listOf("不认识:Búrènshi", "的:de", "字:zì", "查:chá", "字典:zìdiǎn"),
+        correctAnswer = "不认识,的,字,查,字典",
+        illustrationRes = 0,
+        audioToSpeak = "不认识的字查字典。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Soal & Matematika)
     Exercise(
-        id = "u40_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u40_s5_p1_m10_1", "难题", "nántí", "soal sulit"),
-            MatchPairItem("u40_s5_p1_m10_2", "数学", "shùxué", "matematika"),
-            MatchPairItem("u40_s5_p1_m3", "思维", "sīwéi", "pola pikir"),
-            MatchPairItem("u40_s5_p1_m4", "放弃", "fàngqì", "menyerah")
-        )
+        id = "u40_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tugas PR malam ini sudah selesai ditulis.",
+        targetHanzi = "今晚 的 作业 写完 了",
+        targetPinyin = "Jīnwǎn de zuòyè xiěwán le",
+        wordChips = listOf("今晚:Jīnwǎn", "的:de", "作业:zuòyè", "写完:xiěwán", "了:le"),
+        correctAnswer = "今晚,的,作业,写完,了",
+        audioToSpeak = "今晚的作业写完了。"
     )
 )
 
 val bab40Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (放学 -> pulang sekolah)
     Exercise(
         id = "u40_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "放学",
-        targetPinyin = "fàngxué",
-        targetTranslation = "pulang sekolah",
-        correctAnswer = "pulang sekolah",
-        audioToSpeak = "放学",
+        targetHanzi = "黑板",
+        targetPinyin = "hēibǎn",
+        targetTranslation = "papan tulis",
+        correctAnswer = "papan tulis",
+        audioToSpeak = "黑板",
         pictureOptions = listOf(
-            PictureOption("u40_s5_p2_opt1", "pulang sekolah", "", R.drawable.ic_edu_finish_class, true),
-            PictureOption("u40_s5_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u40_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u40_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u40_s5_p2_p1_1", "papan tulis", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s5_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u40_s5_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Asalkan tekun bisa raih prestasi baik.)
     Exercise(
         id = "u40_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Asalkan tekun berusaha, bisa meraih prestasi yang baik.",
-        targetHanzi = "只要 努力 ， 就 能 取得 好 成绩 。",
-        targetPinyin = "Zhǐyào nǔlì , jiù néng qǔdé hǎo chéngjì .",
-        wordChips = listOf("只要:zhǐyào", "努力:nǔlì", "，:,", "就:jiù", "能:néng", "取得:qǔdé", "好:hǎo", "成绩:chéngjì", "。:."),
-        correctAnswer = "只要,努力,，,就,能,取得,好,成绩,。",
-        audioToSpeak = "只要平时肯努力付出，期末就一定能取得好成绩。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "作业",
+        targetPinyin = "zuòyè",
+        targetTranslation = "tugas PR",
+        correctAnswer = "tugas PR",
+        audioToSpeak = "作业",
+        pictureOptions = listOf(
+                        PictureOption("u40_s5_p2_p2_1", "tugas PR", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u40_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u40_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Nilai & Pulang Sekolah)
     Exercise(
         id = "u40_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u40_s5_p2_m1", "成绩", "chéngjì", "nilai prestasi"),
-            MatchPairItem("u40_s5_p2_m2", "放学", "fàngxué", "pulang sekolah"),
-            MatchPairItem("u40_s5_p2_m3", "广播", "guǎngbō", "siaran radio"),
-            MatchPairItem("u40_s5_p2_m4", "期末", "qīmò", "akhir semester")
+            MatchPairItem("u40_s5_p2_q3_1", "黑板", "hēibǎn", "papan tulis"),
+            MatchPairItem("u40_s5_p2_q3_2", "作业", "zuòyè", "tugas PR"),
+            MatchPairItem("u40_s5_p2_q3_3", "班级", "bānjí", "rombongan belajar / kelas"),
+            MatchPairItem("u40_s5_p2_q3_4", "年级", "niánjí", "tingkat kelas")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (nilai prestasi -> chéngjì)
     Exercise(
         id = "u40_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "nilai prestasi",
-        sentenceWithBlank = "成绩 (________)",
-        targetHanzi = "成绩",
-        targetPinyin = "chéngjì",
-        correctAnswer = "chengji",
-        keyboardKeys = listOf("c", "h", "e", "n", "g", "j", "i", "a", "o", "u", "b", "d"),
-        audioToSpeak = "成绩"
+        targetTranslation = "papan tulis",
+        sentenceWithBlank = "黑板 (________)",
+        targetHanzi = "黑板",
+        targetPinyin = "hēibǎn",
+        correctAnswer = "heiban",
+        keyboardKeys = listOf("h", "e", "i", "b", "a", "n", "o", "u", "d", "g", "j", "l"),
+        audioToSpeak = "黑板"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u40_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sore pulang sekolah, radio berbunyi musik.",
-        targetHanzi = "下午 放学 后 ， 广播 响 起 音乐 。",
-        targetPinyin = "Xiàwǔ fàngxué hòu , guǎngbō xiǎng qǐ yīnyuè .",
-        wordChips = listOf("下午:xiàwǔ", "放学:fàngxué", "后:hòu", "，:,", "广播:guǎngbō", "响:xiǎng", "起:qǐ", "音乐:yīnyuè", "。:."),
-        correctAnswer = "下午,放学,后,，,广播,响,起,音乐,。",
-        illustrationRes = 0,
-        audioToSpeak = "下午四点半放学后，校园广播响起了轻快的音乐。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tugas PR",
+        sentenceWithBlank = "作业 (________)",
+        targetHanzi = "作业",
+        targetPinyin = "zuòyè",
+        correctAnswer = "zuoye",
+        keyboardKeys = listOf("z", "u", "o", "y", "e", "a", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "作业"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u40_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 这个 学期 的 考试 成绩 很 好 。",
-        targetPinyin = "Tā zhège xuéqī de kǎoshì chéngjì hěn hǎo .",
-        targetTranslation = "Prestasi ujian dia semester ini sangat baik.",
-        correctAnswer = "Tā zhège xuéqī de kǎoshì chéngjì hěn hǎo .\n他 这个 学期 的 考试 成绩 很 好 。",
+        targetHanzi = "老师在 黑板上 仔细写下 了这 道题的 解题步骤",
+        targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
+        targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
         options = listOf(
-            "Tā zhège xuéqī de kǎoshì chéngjì hěn hǎo .\n他 这个 学期 的 考试 成绩 很 好 。",
-            "Tā nàge xuénián de zōnghé biǎoxiàn hěn bàng .\n他 那个 学年 的 综合 表现 很 棒 。",
-            "Dàjiā zhège jìdù de yèwù zhǐbiāo hěn gāo .\n大家 这个 季度 的 业务 指标 很 高 。"
+            "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他这个学期的考试成绩很好。"
+        correctAnswer = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
+        audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (成绩 -> nilai prestasi ujian)
     Exercise(
         id = "u40_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "成绩",
-        targetPinyin = "chéngjì",
-        targetTranslation = "nilai prestasi",
-        correctAnswer = "nilai prestasi",
-        audioToSpeak = "成绩",
-        pictureOptions = listOf(
-            PictureOption("u40_s5_p2_opt7_1", "nilai prestasi", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u40_s5_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u40_s5_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u40_s5_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "放学回家 后先认真 完成 作业 再看 课外书",
+        targetPinyin = "Fàngxuéhuíjiā hòuxiānrènzhēn wánchéng zuòyè zàikàn kèwàishū",
+        targetTranslation = "Pulang sekolah selesaikan dulu PR dengan tekun baru baca buku tambahan.",
+        options = listOf(
+            "Pulang sekolah selesaikan dulu PR dengan tekun baru baca buku tambahan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pulang sekolah selesaikan dulu PR dengan tekun baru baca buku tambahan.",
+        audioToSpeak = "放学回家后先认真完成作业再看课外书。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pulang sekolah -> fàngxué)
     Exercise(
         id = "u40_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pulang sekolah",
-        sentenceWithBlank = "放学 (________)",
-        targetHanzi = "放学",
-        targetPinyin = "fàngxué",
-        correctAnswer = "fangxue",
-        keyboardKeys = listOf("f", "a", "n", "g", "x", "u", "e", "i", "o", "b", "d", "h"),
-        audioToSpeak = "放学"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "老师在 黑板上 仔细写下 了这 道题的 解题步骤",
+        targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
+        targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
+        sentenceWithBlank = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis. (arti 黑板 = ________)",
+        options = listOf("papan tulis", "rombongan belajar", "tingkat kelas", "SMP"),
+        correctAnswer = "papan tulis",
+        audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Setelah pulang sekolah murid olahraga.)
     Exercise(
         id = "u40_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setelah pulang sekolah para murid bersama pergi olahraga.",
-        targetHanzi = "放学 之后 同学 们 一起 去 运动 。",
-        targetPinyin = "Fàngxué zhīhòu tóngxué men yìqǐ qù yùndòng .",
-        wordChips = listOf("放学:fàngxué", "之后:zhīhòu", "同学:tóngxué", "们:men", "一起:yìqǐ", "去:qù", "运动:yùndòng", "。:."),
-        correctAnswer = "放学,之后,同学,们,一起,去,运动,。",
-        audioToSpeak = "放学之后同学们一起去运动。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
+        targetHanzi = "老师在 黑板上 仔细写下 了这 道题的 解题步骤",
+        targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
+        wordChips = listOf("老师在:Lǎoshīzài", "黑板上:hēibǎnshàng", "仔细写下:zǐxìxiěxià", "了这:lezhè", "道题的:dàotíde", "解题步骤:jiětíbùzhòu"),
+        correctAnswer = "老师在,黑板上,仔细写下,了这,道题的,解题步骤",
+        illustrationRes = 0,
+        audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Akademik Bab 40)
     Exercise(
-        id = "u40_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u40_s5_p2_m10_1", "班级", "bānjí", "kelas"),
-            MatchPairItem("u40_s5_p2_m10_2", "课本", "kèběn", "buku paket"),
-            MatchPairItem("u40_s5_p2_m3", "数学", "shùxué", "matematika"),
-            MatchPairItem("u40_s5_p2_m4", "放学", "fàngxué", "pulang sekolah")
-        )
+        id = "u40_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pulang sekolah selesaikan dulu PR dengan tekun baru baca buku tambahan.",
+        targetHanzi = "放学回家 后先认真 完成 作业 再看 课外书",
+        targetPinyin = "Fàngxuéhuíjiā hòuxiānrènzhēn wánchéng zuòyè zàikàn kèwàishū",
+        wordChips = listOf("放学回家:Fàngxuéhuíjiā", "后先认真:hòuxiānrènzhēn", "完成:wánchéng", "作业:zuòyè", "再看:zàikàn", "课外书:kèwàishū"),
+        correctAnswer = "放学回家,后先认真,完成,作业,再看,课外书",
+        audioToSpeak = "放学回家后先认真完成作业再看课外书。"
     )
 )

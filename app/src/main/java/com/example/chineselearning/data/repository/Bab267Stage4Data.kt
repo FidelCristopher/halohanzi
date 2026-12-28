@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 267 - Stage 4: Alasan Mengapa, Oleh Karena Itu & Lebih Lanjut
+ * Kosakata: 之所以 (zhīsuǒyǐ), 为此 (wèicǐ), 进而 (jìn'ér)
+ */
+
+val bab267Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u267_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "之所以",
+        targetPinyin = "zhīsuǒyǐ",
+        targetTranslation = "alasan mengapa",
+        correctAnswer = "alasan mengapa",
+        audioToSpeak = "之所以",
+        pictureOptions = listOf(
+                        PictureOption("u267_s4_p1_p1_1", "alasan mengapa", "", R.drawable.art_log_question, true),
+            PictureOption("u267_s4_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u267_s4_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "为此",
+        targetPinyin = "wèicǐ",
+        targetTranslation = "untuk itu / karenanya",
+        correctAnswer = "untuk itu / karenanya",
+        audioToSpeak = "为此",
+        pictureOptions = listOf(
+                        PictureOption("u267_s4_p1_p2_1", "untuk itu / karenanya", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s4_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u267_s4_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s4_p1_q3_1", "之所以", "zhīsuǒyǐ", "alasan mengapa"),
+            MatchPairItem("u267_s4_p1_q3_2", "为此", "wèicǐ", "untuk itu / karenanya"),
+            MatchPairItem("u267_s4_p1_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s4_p1_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "alasan mengapa",
+        sentenceWithBlank = "之所以 (________)",
+        targetHanzi = "之所以",
+        targetPinyin = "zhīsuǒyǐ",
+        correctAnswer = "zhisuoyi",
+        keyboardKeys = listOf("z", "h", "i", "s", "u", "o", "y", "a", "e", "b", "d", "g"),
+        audioToSpeak = "之所以"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "untuk itu / karenanya",
+        sentenceWithBlank = "为此 (________)",
+        targetHanzi = "为此",
+        targetPinyin = "wèicǐ",
+        correctAnswer = "weici",
+        keyboardKeys = listOf("w", "e", "i", "c", "a", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "为此"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 之所以 进步 快是 因为 每天 坚持 练习",
+        targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        options = listOf(
+            "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        audioToSpeak = "他之所以进步快是因为每天坚持练习。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "为了 这次 演出 团队 为此 排练 了两 个月",
+        targetPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
+        targetTranslation = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+        options = listOf(
+            "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+        audioToSpeak = "为了这次演出团队为此排练了两个月。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 之所以 进步 快是 因为 每天 坚持 练习",
+        targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        sentenceWithBlank = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari. (arti 之所以 = ________)",
+        options = listOf("alasan mengapa", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "alasan mengapa",
+        audioToSpeak = "他之所以进步快是因为每天坚持练习。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        targetHanzi = "他 之所以 进步 快是 因为 每天 坚持 练习",
+        targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        wordChips = listOf("他:Tā", "之所以:zhīsuǒyǐ", "进步:jìnbù", "快是:kuàishì", "因为:yīnwèi", "每天:měitiān", "坚持:jiānchí", "练习:liànxí"),
+        correctAnswer = "他,之所以,进步,快是,因为,每天,坚持,练习",
+        illustrationRes = 0,
+        audioToSpeak = "他之所以进步快是因为每天坚持练习。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+        targetHanzi = "为了 这次 演出 团队 为此 排练 了两 个月",
+        targetPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
+        wordChips = listOf("为了:Wèile", "这次:zhècì", "演出:yǎnchū", "团队:tuánduì", "为此:wèicǐ", "排练:páiliàn", "了两:leliǎng", "个月:gèyuè"),
+        correctAnswer = "为了,这次,演出,团队,为此,排练,了两,个月",
+        audioToSpeak = "为了这次演出团队为此排练了两个月。"
+    )
+)
+
+val bab267Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u267_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "为此",
+        targetPinyin = "wèicǐ",
+        targetTranslation = "untuk itu / karenanya",
+        correctAnswer = "untuk itu / karenanya",
+        audioToSpeak = "为此",
+        pictureOptions = listOf(
+                        PictureOption("u267_s4_p2_p1_1", "untuk itu / karenanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u267_s4_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u267_s4_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进而",
+        targetPinyin = "jìn'ér",
+        targetTranslation = "lalu / lebih lanjut",
+        correctAnswer = "lalu / lebih lanjut",
+        audioToSpeak = "进而",
+        pictureOptions = listOf(
+                        PictureOption("u267_s4_p2_p2_1", "lalu / lebih lanjut", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u267_s4_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u267_s4_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s4_p2_q3_1", "为此", "wèicǐ", "untuk itu / karenanya"),
+            MatchPairItem("u267_s4_p2_q3_2", "进而", "jìn'ér", "lalu / lebih lanjut"),
+            MatchPairItem("u267_s4_p2_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s4_p2_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "untuk itu / karenanya",
+        sentenceWithBlank = "为此 (________)",
+        targetHanzi = "为此",
+        targetPinyin = "wèicǐ",
+        correctAnswer = "weici",
+        keyboardKeys = listOf("w", "e", "i", "c", "a", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "为此"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lalu / lebih lanjut",
+        sentenceWithBlank = "进而 (________)",
+        targetHanzi = "进而",
+        targetPinyin = "jìn'ér",
+        correctAnswer = "jiner",
+        keyboardKeys = listOf("j", "i", "n", "e", "r", "a", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "进而"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "先 听懂 基本 对话 进而 提升 口语 表达",
+        targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
+        targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
+        options = listOf(
+            "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
+        audioToSpeak = "先听懂基本对话进而提升口语表达。"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本书 之所以 畅销 是 因为 内容 很 实用",
+        targetPinyin = "Zhèběnshū zhīsuǒyǐ chàngxiāo shì yīnwèi nèiróng hěn shíyòng",
+        targetTranslation = "Buku ini laris karena isinya sangat praktis.",
+        options = listOf(
+            "Buku ini laris karena isinya sangat praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Buku ini laris karena isinya sangat praktis.",
+        audioToSpeak = "这本书之所以畅销是因为内容很实用。"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "先 听懂 基本 对话 进而 提升 口语 表达",
+        targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
+        targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
+        sentenceWithBlank = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara. (arti 为此 = ________)",
+        options = listOf("untuk itu", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "untuk itu",
+        audioToSpeak = "先听懂基本对话进而提升口语表达。"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
+        targetHanzi = "先 听懂 基本 对话 进而 提升 口语 表达",
+        targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
+        wordChips = listOf("先:Xiān", "听懂:tīngdǒng", "基本:jīběn", "对话:duìhuà", "进而:jìn'ér", "提升:tíshēng", "口语:kǒuyǔ", "表达:biǎodá"),
+        correctAnswer = "先,听懂,基本,对话,进而,提升,口语,表达",
+        illustrationRes = 0,
+        audioToSpeak = "先听懂基本对话进而提升口语表达。"
+    ),
+    Exercise(
+        id = "u267_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Buku ini laris karena isinya sangat praktis.",
+        targetHanzi = "这本书 之所以 畅销 是 因为 内容 很 实用",
+        targetPinyin = "Zhèběnshū zhīsuǒyǐ chàngxiāo shì yīnwèi nèiróng hěn shíyòng",
+        wordChips = listOf("这本书:Zhèběnshū", "之所以:zhīsuǒyǐ", "畅销:chàngxiāo", "是:shì", "因为:yīnwèi", "内容:nèiróng", "很:hěn", "实用:shíyòng"),
+        correctAnswer = "这本书,之所以,畅销,是,因为,内容,很,实用",
+        audioToSpeak = "这本书之所以畅销是因为内容很实用。"
+    )
+)

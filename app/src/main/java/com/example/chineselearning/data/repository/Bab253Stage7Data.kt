@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 7: Menambah & Kantor Biro
+ * Kosakata: 添 (tiān), 气象局 (qìxiàngjú)
+ */
+
+val bab253Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "添",
+        targetPinyin = "tiān",
+        targetTranslation = "menambahkan",
+        correctAnswer = "menambahkan",
+        audioToSpeak = "添",
+        pictureOptions = listOf(
+                        PictureOption("u253_s7_p1_p1_1", "menambahkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u253_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u253_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "气象局",
+        targetPinyin = "qìxiàngjú",
+        targetTranslation = "badan meteorologi",
+        correctAnswer = "badan meteorologi",
+        audioToSpeak = "气象局",
+        pictureOptions = listOf(
+                        PictureOption("u253_s7_p1_p2_1", "badan meteorologi", "", R.drawable.art_nature_bird, true),
+            PictureOption("u253_s7_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u253_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s7_p1_q3_1", "添", "tiān", "menambahkan"),
+            MatchPairItem("u253_s7_p1_q3_2", "气象局", "qìxiàngjú", "badan meteorologi"),
+            MatchPairItem("u253_s7_p1_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s7_p1_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menambahkan",
+        sentenceWithBlank = "添 (________)",
+        targetHanzi = "添",
+        targetPinyin = "tiān",
+        correctAnswer = "tian",
+        keyboardKeys = listOf("t", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "添"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "badan meteorologi",
+        sentenceWithBlank = "气象局 (________)",
+        targetHanzi = "气象局",
+        targetPinyin = "qìxiàngjú",
+        correctAnswer = "qixiangju",
+        keyboardKeys = listOf("q", "i", "x", "a", "n", "g", "j", "u", "e", "o", "b", "d"),
+        audioToSpeak = "气象局"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "天气 转凉 了 记得 及时 添 衣服",
+        targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        options = listOf(
+            "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        audioToSpeak = "天气转凉了记得及时添衣服。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "气象局 发布了 明天 有 大风 的 预警",
+        targetPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+        options = listOf(
+            "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+        audioToSpeak = "气象局发布了明天有大风的预警。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "天气 转凉 了 记得 及时 添 衣服",
+        targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        sentenceWithBlank = "Cuaca mulai dingin, ingat segera menambah pakaian hangat. (arti 添 = ________)",
+        options = listOf("menambahkan", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "menambahkan",
+        audioToSpeak = "天气转凉了记得及时添衣服。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        targetHanzi = "天气 转凉 了 记得 及时 添 衣服",
+        targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        wordChips = listOf("天气:Tiānqì", "转凉:zhuǎnliáng", "了:le", "记得:jìde", "及时:jíshí", "添:tiān", "衣服:yīfu"),
+        correctAnswer = "天气,转凉,了,记得,及时,添,衣服",
+        illustrationRes = 0,
+        audioToSpeak = "天气转凉了记得及时添衣服。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+        targetHanzi = "气象局 发布了 明天 有 大风 的 预警",
+        targetPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
+        wordChips = listOf("气象局:Qìxiàngjú", "发布了:fābùle", "明天:míngtiān", "有:yǒu", "大风:dàfēng", "的:de", "预警:yùjǐng"),
+        correctAnswer = "气象局,发布了,明天,有,大风,的,预警",
+        audioToSpeak = "气象局发布了明天有大风的预警。"
+    )
+)
+
+val bab253Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "添",
+        targetPinyin = "tiān",
+        targetTranslation = "menambahkan",
+        correctAnswer = "menambahkan",
+        audioToSpeak = "添",
+        pictureOptions = listOf(
+                        PictureOption("u253_s7_p2_p1_1", "menambahkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u253_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u253_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "气象局",
+        targetPinyin = "qìxiàngjú",
+        targetTranslation = "badan meteorologi",
+        correctAnswer = "badan meteorologi",
+        audioToSpeak = "气象局",
+        pictureOptions = listOf(
+                        PictureOption("u253_s7_p2_p2_1", "badan meteorologi", "", R.drawable.art_nature_bird, true),
+            PictureOption("u253_s7_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u253_s7_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s7_p2_q3_1", "添", "tiān", "menambahkan"),
+            MatchPairItem("u253_s7_p2_q3_2", "气象局", "qìxiàngjú", "badan meteorologi"),
+            MatchPairItem("u253_s7_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s7_p2_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menambahkan",
+        sentenceWithBlank = "添 (________)",
+        targetHanzi = "添",
+        targetPinyin = "tiān",
+        correctAnswer = "tian",
+        keyboardKeys = listOf("t", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "添"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "badan meteorologi",
+        sentenceWithBlank = "气象局 (________)",
+        targetHanzi = "气象局",
+        targetPinyin = "qìxiàngjú",
+        correctAnswer = "qixiangju",
+        keyboardKeys = listOf("q", "i", "x", "a", "n", "g", "j", "u", "e", "o", "b", "d"),
+        audioToSpeak = "气象局"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请帮 我给 茶杯 里 再 添 点 热水",
+        targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
+        targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
+        options = listOf(
+            "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
+        audioToSpeak = "请帮我给茶杯里再添点热水。"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "家里 添了 一只 可爱的 小橘猫 热闹 多了",
+        targetPinyin = "Jiālǐ tiānle yìzhī kě'àide xiǎojúmāo rènao duōle",
+        targetTranslation = "Di rumah bertambah seekor kucing oranye lucu sehingga jauh lebih ramai.",
+        options = listOf(
+            "Di rumah bertambah seekor kucing oranye lucu sehingga jauh lebih ramai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di rumah bertambah seekor kucing oranye lucu sehingga jauh lebih ramai.",
+        audioToSpeak = "家里添了一只可爱的小橘猫热闹多了。"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请帮 我给 茶杯 里 再 添 点 热水",
+        targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
+        targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
+        sentenceWithBlank = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya. (arti 添 = ________)",
+        options = listOf("menambahkan", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "menambahkan",
+        audioToSpeak = "请帮我给茶杯里再添点热水。"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
+        targetHanzi = "请帮 我给 茶杯 里 再 添 点 热水",
+        targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
+        wordChips = listOf("请帮:Qǐngbāng", "我给:wǒgěi", "茶杯:chábēi", "里:lǐ", "再:zài", "添:tiān", "点:diǎn", "热水:rèshuǐ"),
+        correctAnswer = "请帮,我给,茶杯,里,再,添,点,热水",
+        illustrationRes = 0,
+        audioToSpeak = "请帮我给茶杯里再添点热水。"
+    ),
+    Exercise(
+        id = "u253_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di rumah bertambah seekor kucing oranye lucu sehingga jauh lebih ramai.",
+        targetHanzi = "家里 添了 一只 可爱的 小橘猫 热闹 多了",
+        targetPinyin = "Jiālǐ tiānle yìzhī kě'àide xiǎojúmāo rènao duōle",
+        wordChips = listOf("家里:Jiālǐ", "添了:tiānle", "一只:yìzhī", "可爱的:kě'àide", "小橘猫:xiǎojúmāo", "热闹:rènao", "多了:duōle"),
+        correctAnswer = "家里,添了,一只,可爱的,小橘猫,热闹,多了",
+        audioToSpeak = "家里添了一只可爱的小橘猫热闹多了。"
+    )
+)

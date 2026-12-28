@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 238 - Stage 5: Nominal, Uang & Kupon
+ * Kosakata: 金额 (jīn'é), 金钱 (jīnqián), 券 (quàn)
+ */
+
+val bab238Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u238_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "金额",
+        targetPinyin = "jīn'é",
+        targetTranslation = "jumlah nominal uang",
+        correctAnswer = "jumlah nominal uang",
+        audioToSpeak = "金额",
+        pictureOptions = listOf(
+                        PictureOption("u238_s5_p1_p1_1", "jumlah nominal uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u238_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "金钱",
+        targetPinyin = "jīnqián",
+        targetTranslation = "uang",
+        correctAnswer = "uang",
+        audioToSpeak = "金钱",
+        pictureOptions = listOf(
+                        PictureOption("u238_s5_p1_p2_1", "uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s5_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u238_s5_p1_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u238_s5_p1_q3_1", "金额", "jīn'é", "jumlah nominal uang"),
+            MatchPairItem("u238_s5_p1_q3_2", "金钱", "jīnqián", "uang"),
+            MatchPairItem("u238_s5_p1_q3_3", "金融", "jīnróng", "keuangan / finansial"),
+            MatchPairItem("u238_s5_p1_q3_4", "财产", "cáichǎn", "harta / properti")
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jumlah nominal uang",
+        sentenceWithBlank = "金额 (________)",
+        targetHanzi = "金额",
+        targetPinyin = "jīn'é",
+        correctAnswer = "jine",
+        keyboardKeys = listOf("j", "i", "n", "e", "a", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "金额"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "uang",
+        sentenceWithBlank = "金钱 (________)",
+        targetHanzi = "金钱",
+        targetPinyin = "jīnqián",
+        correctAnswer = "jinqian",
+        keyboardKeys = listOf("j", "i", "n", "q", "a", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "金钱"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "付款 前 请 核对 一下 账单 金额",
+        targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        options = listOf(
+            "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        audioToSpeak = "付款前请核对一下账单金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "有些 东西 是 金钱 买 不 到 的",
+        targetPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
+        targetTranslation = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+        options = listOf(
+            "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+        audioToSpeak = "有些东西是金钱买不到的。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "付款 前 请 核对 一下 账单 金额",
+        targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        sentenceWithBlank = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu. (arti 金额 = ________)",
+        options = listOf("jumlah nominal uang", "keuangan", "harta", "kekayaan"),
+        correctAnswer = "jumlah nominal uang",
+        audioToSpeak = "付款前请核对一下账单金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        targetHanzi = "付款 前 请 核对 一下 账单 金额",
+        targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        wordChips = listOf("付款:Fùkuǎn", "前:qián", "请:qǐng", "核对:héduì", "一下:yíxià", "账单:zhàngdān", "金额:jīn'é"),
+        correctAnswer = "付款,前,请,核对,一下,账单,金额",
+        illustrationRes = 0,
+        audioToSpeak = "付款前请核对一下账单金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+        targetHanzi = "有些 东西 是 金钱 买 不 到 的",
+        targetPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
+        wordChips = listOf("有些:Yǒuxiē", "东西:dōngxi", "是:shì", "金钱:jīnqián", "买:mǎi", "不:bú", "到:dào", "的:de"),
+        correctAnswer = "有些,东西,是,金钱,买,不,到,的",
+        audioToSpeak = "有些东西是金钱买不到的。"
+    )
+)
+
+val bab238Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u238_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "金钱",
+        targetPinyin = "jīnqián",
+        targetTranslation = "uang",
+        correctAnswer = "uang",
+        audioToSpeak = "金钱",
+        pictureOptions = listOf(
+                        PictureOption("u238_s5_p2_p1_1", "uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s5_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u238_s5_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "券",
+        targetPinyin = "quàn",
+        targetTranslation = "kupon / voucher",
+        correctAnswer = "kupon / voucher",
+        audioToSpeak = "券",
+        pictureOptions = listOf(
+                        PictureOption("u238_s5_p2_p2_1", "kupon / voucher", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u238_s5_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u238_s5_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u238_s5_p2_q3_1", "金钱", "jīnqián", "uang"),
+            MatchPairItem("u238_s5_p2_q3_2", "券", "quàn", "kupon / voucher"),
+            MatchPairItem("u238_s5_p2_q3_3", "金融", "jīnróng", "keuangan / finansial"),
+            MatchPairItem("u238_s5_p2_q3_4", "财产", "cáichǎn", "harta / properti")
+        )
+    ),
+    Exercise(
+        id = "u238_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "uang",
+        sentenceWithBlank = "金钱 (________)",
+        targetHanzi = "金钱",
+        targetPinyin = "jīnqián",
+        correctAnswer = "jinqian",
+        keyboardKeys = listOf("j", "i", "n", "q", "a", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "金钱"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kupon / voucher",
+        sentenceWithBlank = "券 (________)",
+        targetHanzi = "券",
+        targetPinyin = "quàn",
+        correctAnswer = "quan",
+        keyboardKeys = listOf("q", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "券"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 领了 一张 咖啡店 的 优惠 券",
+        targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
+        targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
+        options = listOf(
+            "Saya mendapatkan selembar kupon diskon kedai kopi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya mendapatkan selembar kupon diskon kedai kopi.",
+        audioToSpeak = "我领了一张咖啡店的优惠券。"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "转账 时 千万 别 输错 金额",
+        targetPinyin = "Zhuǎnzhàng shí qiānwàn bié shūcuò jīn'é",
+        targetTranslation = "Saat mentransfer, jangan sampai salah memasukkan nominal uang.",
+        options = listOf(
+            "Saat mentransfer, jangan sampai salah memasukkan nominal uang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat mentransfer, jangan sampai salah memasukkan nominal uang.",
+        audioToSpeak = "转账时千万别输错金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 领了 一张 咖啡店 的 优惠 券",
+        targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
+        targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
+        sentenceWithBlank = "Saya mendapatkan selembar kupon diskon kedai kopi. (arti 金钱 = ________)",
+        options = listOf("uang", "keuangan", "harta", "kekayaan"),
+        correctAnswer = "uang",
+        audioToSpeak = "我领了一张咖啡店的优惠券。"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
+        targetHanzi = "我 领了 一张 咖啡店 的 优惠 券",
+        targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
+        wordChips = listOf("我:Wǒ", "领了:lǐngle", "一张:yìzhāng", "咖啡店:kāfēidiàn", "的:de", "优惠:yōuhuì", "券:quàn"),
+        correctAnswer = "我,领了,一张,咖啡店,的,优惠,券",
+        illustrationRes = 0,
+        audioToSpeak = "我领了一张咖啡店的优惠券。"
+    ),
+    Exercise(
+        id = "u238_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat mentransfer, jangan sampai salah memasukkan nominal uang.",
+        targetHanzi = "转账 时 千万 别 输错 金额",
+        targetPinyin = "Zhuǎnzhàng shí qiānwàn bié shūcuò jīn'é",
+        wordChips = listOf("转账:Zhuǎnzhàng", "时:shí", "千万:qiānwàn", "别:bié", "输错:shūcuò", "金额:jīn'é"),
+        correctAnswer = "转账,时,千万,别,输错,金额",
+        audioToSpeak = "转账时千万别输错金额。"
+    )
+)

@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 35 - Stage 4: Mesin Cuci, Membersihkan & Menyapu
+ * Kosakata: 洗衣机 (xǐyījī), 打扫 (dǎsǎo), 扫 (sǎo)
+ */
 
 val bab35Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (搬 -> memindahkan barang)
     Exercise(
         id = "u35_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "搬",
-        targetPinyin = "bān",
-        targetTranslation = "memindahkan",
-        correctAnswer = "memindahkan",
-        audioToSpeak = "搬",
+        targetHanzi = "洗衣机",
+        targetPinyin = "xǐyījī",
+        targetTranslation = "mesin cuci",
+        correctAnswer = "mesin cuci",
+        audioToSpeak = "洗衣机",
         pictureOptions = listOf(
-            PictureOption("u35_s4_p1_opt1", "memindahkan", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u35_s4_p1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u35_s4_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u35_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
+                        PictureOption("u35_s4_p1_p1_1", "mesin cuci", "", R.drawable.art_clean_bath, true),
+            PictureOption("u35_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u35_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dua orang memindahkan meja kayu keluar.)
     Exercise(
         id = "u35_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dua orang memindahkan meja kayu ini ke luar.",
-        targetHanzi = "两 个 人 把 这 张 木桌 搬 出去 。",
-        targetPinyin = "Liǎng gè rén bǎ zhè zhāng mùzhuō bān chūqù .",
-        wordChips = listOf("两:liǎng", "个:gè", "人:rén", "把:bǎ", "这:zhè", "张:zhāng", "木桌:mùzhuō", "搬:bān", "出去:chūqù", "。:."),
-        correctAnswer = "两,个,人,把,这,张,木桌,搬,出去,。",
-        audioToSpeak = "两个人合力把这张木桌搬出去。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打扫",
+        targetPinyin = "dǎsǎo",
+        targetTranslation = "membersihkan",
+        correctAnswer = "membersihkan",
+        audioToSpeak = "打扫",
+        pictureOptions = listOf(
+                        PictureOption("u35_s4_p1_p2_1", "membersihkan", "", R.drawable.art_clean_bath, true),
+            PictureOption("u35_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u35_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Memindahkan & Pindah Rumah)
     Exercise(
         id = "u35_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u35_s4_p1_m1", "搬", "bān", "mengangkat / memindahkan"),
-            MatchPairItem("u35_s4_p1_m2", "搬家", "bānjiā", "pindah rumah"),
-            MatchPairItem("u35_s4_p1_m3", "出去", "chūqù", "ke luar"),
-            MatchPairItem("u35_s4_p1_m4", "准备", "zhǔnbèi", "bersiap")
+            MatchPairItem("u35_s4_p1_q3_1", "洗衣机", "xǐyījī", "mesin cuci"),
+            MatchPairItem("u35_s4_p1_q3_2", "打扫", "dǎsǎo", "membersihkan"),
+            MatchPairItem("u35_s4_p1_q3_3", "房子", "fángzi", "rumah / bangunan"),
+            MatchPairItem("u35_s4_p1_q3_4", "屋子", "wūzi", "ruangan / kamar")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memindahkan -> bān)
     Exercise(
         id = "u35_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memindahkan",
-        sentenceWithBlank = "搬 (________)",
-        targetHanzi = "搬",
-        targetPinyin = "bān",
-        correctAnswer = "ban",
-        keyboardKeys = listOf("b", "a", "n", "e", "i", "o", "u", "d", "g", "h", "j", "l"),
-        audioToSpeak = "搬"
+        targetTranslation = "mesin cuci",
+        sentenceWithBlank = "洗衣机 (________)",
+        targetHanzi = "洗衣机",
+        targetPinyin = "xǐyījī",
+        correctAnswer = "xiyiji",
+        keyboardKeys = listOf("x", "i", "y", "j", "a", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "洗衣机"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u35_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Hari Minggu depan sekeluarga kami bersiap pindah rumah.",
-        targetHanzi = "下 个 星期日 我们 全家 准备 搬家 。",
-        targetPinyin = "Xià gè xīngqīrì wǒmen quánjiā zhǔnbèi bānjiā .",
-        wordChips = listOf("下:xià", "个:gè", "星期日:xīngqīrì", "我们:wǒmen", "全家:quánjiā", "准备:zhǔnbèi", "搬家:bānjiā", "。:."),
-        correctAnswer = "下,个,星期日,我们,全家,准备,搬家,。",
-        illustrationRes = 0,
-        audioToSpeak = "下个星期日我们全家准备搬家。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membersihkan",
+        sentenceWithBlank = "打扫 (________)",
+        targetHanzi = "打扫",
+        targetPinyin = "dǎsǎo",
+        correctAnswer = "dasao",
+        keyboardKeys = listOf("d", "a", "s", "o", "e", "i", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "打扫"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u35_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "朋友 们 来 帮 我们 搬 东西 。",
-        targetPinyin = "Péngyou men lái bāng wǒmen bān dōngxi .",
-        targetTranslation = "Teman-teman datang membantu kami memindahkan barang.",
-        correctAnswer = "Péngyou men lái bāng wǒmen bān dōngxi .\n朋友 们 来 帮 我们 搬 东西 。",
+        targetHanzi = "用 洗衣机 洗衣服 很 省力",
+        targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
         options = listOf(
-            "Péngyou men lái bāng wǒmen bān dōngxi .\n朋友 们 来 帮 我们 搬 东西 。",
-            "Tóngxué men lái bāng lǎoshī ná shūběn .\n同学 们 来 帮 老师 拿 书本 。",
-            "Línjū men lái bāng wǒmen zhòng huācǎo .\n邻居 们 来 帮 我们 种 花草 。"
+            "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "朋友们来帮我们搬东西。"
+        correctAnswer = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+        audioToSpeak = "用洗衣机洗衣服很省力。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (搬家 -> pindah rumah)
     Exercise(
         id = "u35_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "搬家",
-        targetPinyin = "bānjiā",
-        targetTranslation = "pindah rumah",
-        correctAnswer = "pindah rumah",
-        audioToSpeak = "搬家",
-        pictureOptions = listOf(
-            PictureOption("u35_s4_p1_opt7_1", "pindah rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s4_p1_opt7_2", "koper", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u35_s4_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u35_s4_p1_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 一起 打扫 房间",
+        targetPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
+        targetTranslation = "Akhir pekan bersihkan kamar bersama-sama.",
+        options = listOf(
+            "Akhir pekan bersihkan kamar bersama-sama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan bersihkan kamar bersama-sama.",
+        audioToSpeak = "周末一起打扫房间。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pindah rumah -> bānjiā)
     Exercise(
         id = "u35_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pindah rumah",
-        sentenceWithBlank = "搬家 (________)",
-        targetHanzi = "搬家",
-        targetPinyin = "bānjiā",
-        correctAnswer = "banjia",
-        keyboardKeys = listOf("b", "a", "n", "j", "i", "e", "o", "u", "d", "g", "h", "l"),
-        audioToSpeak = "搬家"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "用 洗衣机 洗衣服 很 省力",
+        targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+        sentenceWithBlank = "Mencuci baju pakai mesin cuci sangat hemat tenaga. (arti 洗衣机 = ________)",
+        options = listOf("mesin cuci", "rumah", "ruangan", "kamar mandi"),
+        correctAnswer = "mesin cuci",
+        audioToSpeak = "用洗衣机洗衣服很省力。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Pindah ke tempat baru butuh persiapan.)
     Exercise(
         id = "u35_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pindah rumah ke tempat baru memerlukan banyak persiapan.",
-        targetHanzi = "搬家 到 新 地方 需要 很多 准备 。",
-        targetPinyin = "Bānjiā dào xīn dìfang xūyào hěnduō zhǔnbèi .",
-        wordChips = listOf("搬家:bānjiā", "到:dào", "新:xīn", "地方:dìfang", "需要:xūyào", "很多:hěnduō", "准备:zhǔnbèi", "。:."),
-        correctAnswer = "搬家,到,新,地方,需要,很多,准备,。",
-        audioToSpeak = "搬家到新地方需要很多准备。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+        targetHanzi = "用 洗衣机 洗衣服 很 省力",
+        targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        wordChips = listOf("用:Yòng", "洗衣机:xǐyījī", "洗衣服:xǐyīfu", "很:hěn", "省力:shěnglì"),
+        correctAnswer = "用,洗衣机,洗衣服,很,省力",
+        illustrationRes = 0,
+        audioToSpeak = "用洗衣机洗衣服很省力。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Memindahkan & Pindah)
     Exercise(
-        id = "u35_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u35_s4_p1_m10_1", "搬", "bān", "memindahkan"),
-            MatchPairItem("u35_s4_p1_m10_2", "搬家", "bānjiā", "pindah rumah"),
-            MatchPairItem("u35_s4_p1_m3", "全家", "quánjiā", "seluruh keluarga"),
-            MatchPairItem("u35_s4_p1_m4", "需要", "xūyào", "membutuhkan")
-        )
+        id = "u35_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan bersihkan kamar bersama-sama.",
+        targetHanzi = "周末 一起 打扫 房间",
+        targetPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
+        wordChips = listOf("周末:Zhōumò", "一起:yìqǐ", "打扫:dǎsǎo", "房间:fángjiān"),
+        correctAnswer = "周末,一起,打扫,房间",
+        audioToSpeak = "周末一起打扫房间。"
     )
 )
 
 val bab35Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (放 -> menaruh)
     Exercise(
         id = "u35_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "放",
-        targetPinyin = "fàng",
-        targetTranslation = "menaruh",
-        correctAnswer = "menaruh",
-        audioToSpeak = "放",
+        targetHanzi = "打扫",
+        targetPinyin = "dǎsǎo",
+        targetTranslation = "membersihkan",
+        correctAnswer = "membersihkan",
+        audioToSpeak = "打扫",
         pictureOptions = listOf(
-            PictureOption("u35_s4_p2_opt1", "menaruh", "", R.drawable.art_fam_table, true),
-            PictureOption("u35_s4_p2_opt2", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u35_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u35_s4_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
+                        PictureOption("u35_s4_p2_p1_1", "membersihkan", "", R.drawable.art_clean_bath, true),
+            PictureOption("u35_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u35_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Taruh buku kembali ke tempat semula.)
     Exercise(
         id = "u35_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong taruh buku yang sudah selesai dibaca kembali.",
-        targetHanzi = "请 把 看 完 的 书本 放 回去 。",
-        targetPinyin = "Qǐng bǎ kàn wán de shūběn fàng huíqù .",
-        wordChips = listOf("请:qǐng", "把:bǎ", "看:kàn", "完:wán", "的:de", "书本:shūběn", "放:fàng", "回去:huíqù", "。:."),
-        correctAnswer = "请,把,看,完,的,书本,放,回去,。",
-        audioToSpeak = "请把看完了的书本放回原来的书架上。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扫",
+        targetPinyin = "sǎo",
+        targetTranslation = "menyapu / memindai",
+        correctAnswer = "menyapu / memindai",
+        audioToSpeak = "扫",
+        pictureOptions = listOf(
+                        PictureOption("u35_s4_p2_p2_1", "menyapu / memindai", "", R.drawable.art_clean_bath, true),
+            PictureOption("u35_s4_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u35_s4_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menaruh & Menutup)
     Exercise(
         id = "u35_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u35_s4_p2_m1", "放", "fàng", "meletakkan / menaruh"),
-            MatchPairItem("u35_s4_p2_m2", "关", "guān", "menutup / mematikan"),
-            MatchPairItem("u35_s4_p2_m3", "回去", "huíqù", "kembali"),
-            MatchPairItem("u35_s4_p2_m4", "离开", "líkāi", "meninggalkan")
+            MatchPairItem("u35_s4_p2_q3_1", "打扫", "dǎsǎo", "membersihkan"),
+            MatchPairItem("u35_s4_p2_q3_2", "扫", "sǎo", "menyapu / memindai"),
+            MatchPairItem("u35_s4_p2_q3_3", "房子", "fángzi", "rumah / bangunan"),
+            MatchPairItem("u35_s4_p2_q3_4", "屋子", "wūzi", "ruangan / kamar")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (menaruh -> fàng)
     Exercise(
         id = "u35_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "meletakkan / menaruh",
-        sentenceWithBlank = "放 (________)",
-        targetHanzi = "放",
-        targetPinyin = "fàng",
-        correctAnswer = "fang",
-        keyboardKeys = listOf("f", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "放"
+        targetTranslation = "membersihkan",
+        sentenceWithBlank = "打扫 (________)",
+        targetHanzi = "打扫",
+        targetPinyin = "dǎsǎo",
+        correctAnswer = "dasao",
+        keyboardKeys = listOf("d", "a", "s", "o", "e", "i", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "打扫"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u35_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sebelum meninggalkan kantor jangan lupa menutup pintu dan jendela.",
-        targetHanzi = "离开 办公室 前 别 忘 了 关 门窗 。",
-        targetPinyin = "Líkāi bàngōngshì qián bié wàng le guān ménchuāng .",
-        wordChips = listOf("离开:líkāi", "办公室:bàngōngshì", "前:qián", "别:bié", "忘:wàng", "了:le", "关:guān", "门窗:ménchuāng", "。:."),
-        correctAnswer = "离开,办公室,前,别,忘,了,关,门窗,。",
-        illustrationRes = 0,
-        audioToSpeak = "离开办公室前别忘了关门窗。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyapu / memindai",
+        sentenceWithBlank = "扫 (________)",
+        targetHanzi = "扫",
+        targetPinyin = "sǎo",
+        correctAnswer = "sao",
+        keyboardKeys = listOf("s", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "扫"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u35_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "走出 房间 的 时候 请 把 灯 关上 。",
-        targetPinyin = "Zǒuchū fángjiān de shíhou qǐng bǎ dēng guānshang .",
-        targetTranslation = "Saat keluar ruangan tolong matikan lampunya.",
-        correctAnswer = "Zǒuchū fángjiān de shíhou qǐng bǎ dēng guānshang .\n走出 房间 的 时候 请 把 灯 关上 。",
+        targetHanzi = "爸爸正在 院子里扫 落叶 我帮 他倒 垃圾",
+        targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
+        targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
         options = listOf(
-            "Zǒuchū fángjiān de shíhou qǐng bǎ dēng guānshang .\n走出 房间 的 时候 请 把 灯 关上 。",
-            "Líkāi jiàoshì de shíhou qǐng bǎ mén suǒshang .\n离开 教室 的 时候 请 把 门 锁上 。",
-            "Shuìjiào zhīqián de shíhou qǐng bǎ chuāng guānhǎo .\n睡觉 之前 的 时候 请 把 窗 关好 。"
+            "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "走出房间的时候请把灯关上。"
+        correctAnswer = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
+        audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (关 -> menutup / mematikan)
     Exercise(
         id = "u35_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "关",
-        targetPinyin = "guān",
-        targetTranslation = "menutup / mematikan",
-        correctAnswer = "menutup / mematikan",
-        audioToSpeak = "关",
-        pictureOptions = listOf(
-            PictureOption("u35_s4_p2_opt7_1", "menutup / mematikan", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s4_p2_opt7_2", "toilet", "", R.drawable.ic_loc_toilet, false),
-            PictureOption("u35_s4_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u35_s4_p2_opt7_4", "anak", "", R.drawable.art_child_boy, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每周日 早上全家 一起把 家里 打扫得 干干净净",
+        targetPinyin = "Měizhōurì zǎoshangquánjiā yìqǐbǎ jiālǐ dǎsǎode gāngānjìngjìng",
+        targetTranslation = "Setiap Minggu pagi sekeluarga membersihkan rumah hingga kinclong.",
+        options = listOf(
+            "Setiap Minggu pagi sekeluarga membersihkan rumah hingga kinclong.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap Minggu pagi sekeluarga membersihkan rumah hingga kinclong.",
+        audioToSpeak = "每周日早上全家一起把家里打扫得干干净净。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (menutup -> guān)
     Exercise(
         id = "u35_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menutup / mematikan",
-        sentenceWithBlank = "关 (________)",
-        targetHanzi = "关",
-        targetPinyin = "guān",
-        correctAnswer = "guan",
-        keyboardKeys = listOf("g", "u", "a", "n", "e", "i", "o", "b", "d", "h", "j", "l"),
-        audioToSpeak = "关"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "爸爸正在 院子里扫 落叶 我帮 他倒 垃圾",
+        targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
+        targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
+        sentenceWithBlank = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah. (arti 打扫 = ________)",
+        options = listOf("membersihkan", "rumah", "ruangan", "kamar mandi"),
+        correctAnswer = "membersihkan",
+        audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di mana kamu menaruh kunci kamar?)
     Exercise(
         id = "u35_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu meletakkan kunci kamar di mana?",
-        targetHanzi = "你 把 房间 的 钥匙 放 在 哪里 了 ？",
-        targetPinyin = "Nǐ bǎ fángjiān de yàoshi fàng zài nǎlǐ le ?",
-        wordChips = listOf("你:nǐ", "把:bǎ", "房间:fángjiān", "的:de", "钥匙:yàoshi", "放:fàng", "在:zài", "哪里:nǎlǐ", "了:le", "？:?"),
-        correctAnswer = "你,把,房间,的,钥匙,放,在,哪里,了,？",
-        audioToSpeak = "你把房间的钥匙放在哪里了？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
+        targetHanzi = "爸爸正在 院子里扫 落叶 我帮 他倒 垃圾",
+        targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
+        wordChips = listOf("爸爸正在:Bàbazhèngzài", "院子里扫:yuànzilǐsǎo", "落叶:luòyè", "我帮:wǒbāng", "他倒:tādào", "垃圾:lājī"),
+        correctAnswer = "爸爸正在,院子里扫,落叶,我帮,他倒,垃圾",
+        illustrationRes = 0,
+        audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Menaruh & Menutup)
     Exercise(
-        id = "u35_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u35_s4_p2_m10_1", "放", "fàng", "menaruh"),
-            MatchPairItem("u35_s4_p2_m10_2", "关", "guān", "menutup / matikan"),
-            MatchPairItem("u35_s4_p2_m3", "门窗", "ménchuāng", "pintu dan jendela"),
-            MatchPairItem("u35_s4_p2_m4", "钥匙", "yàoshi", "kunci")
-        )
+        id = "u35_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap Minggu pagi sekeluarga membersihkan rumah hingga kinclong.",
+        targetHanzi = "每周日 早上全家 一起把 家里 打扫得 干干净净",
+        targetPinyin = "Měizhōurì zǎoshangquánjiā yìqǐbǎ jiālǐ dǎsǎode gāngānjìngjìng",
+        wordChips = listOf("每周日:Měizhōurì", "早上全家:zǎoshangquánjiā", "一起把:yìqǐbǎ", "家里:jiālǐ", "打扫得:dǎsǎode", "干干净净:gāngānjìngjìng"),
+        correctAnswer = "每周日,早上全家,一起把,家里,打扫得,干干净净",
+        audioToSpeak = "每周日早上全家一起把家里打扫得干干净净。"
     )
 )

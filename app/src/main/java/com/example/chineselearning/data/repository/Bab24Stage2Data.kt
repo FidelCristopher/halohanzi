@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 24 - Stage 2: Ruang Kelas & Tahun Ajaran Baru
+ * Kosakata: 教室 (jiàoshì), 开学 (kāixué)
+ */
 
 val bab24Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (本子 -> buku catatan)
     Exercise(
         id = "u24_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "本子",
-        targetPinyin = "běnzi",
-        targetTranslation = "buku catatan",
-        correctAnswer = "buku catatan",
-        audioToSpeak = "本子",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        targetTranslation = "ruang kelas",
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "教室",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u24_s2_p1_opt2", "pena", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u24_s2_p1_opt3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p1_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
+                        PictureOption("u24_s2_p1_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u24_s2_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u24_s2_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya mencatat perkataan guru di buku catatan.)
     Exercise(
         id = "u24_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya mencatat di buku catatan.",
-        targetHanzi = "我 在 本子 上 记下。",
-        targetPinyin = "Wǒ zài běnzi shang jìxià.",
-        wordChips = listOf("我:wǒ", "在:zài", "本子:běnzi", "上:shang", "记下。:jìxià.", "书包:shūbāo"),
-        correctAnswer = "我,在,本子,上,记下。",
-        audioToSpeak = "我在本子上记下。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        targetTranslation = "masuk sekolah / awal semester",
+        correctAnswer = "masuk sekolah / awal semester",
+        audioToSpeak = "开学",
+        pictureOptions = listOf(
+                        PictureOption("u24_s2_p1_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
+            PictureOption("u24_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u24_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Alat Tulis & Catatan)
     Exercise(
         id = "u24_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u24_s2_p1_m1", "本子", "běnzi", "buku catatan"),
-            MatchPairItem("u24_s2_p1_m2", "笔", "bǐ", "pena / pensil"),
-            MatchPairItem("u24_s2_p1_m3", "一支笔", "yì zhī bǐ", "sebatang pena"),
-            MatchPairItem("u24_s2_p1_m4", "写字", "xiě zì", "menulis kata")
+            MatchPairItem("u24_s2_p1_q3_1", "教室", "jiàoshì", "ruang kelas"),
+            MatchPairItem("u24_s2_p1_q3_2", "开学", "kāixué", "masuk sekolah / awal semester"),
+            MatchPairItem("u24_s2_p1_q3_3", "高中", "gāozhōng", "SMA"),
+            MatchPairItem("u24_s2_p1_q3_4", "班", "bān", "kelas / rombongan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (buku catatan -> běnzi)
     Exercise(
         id = "u24_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "buku catatan",
-        sentenceWithBlank = "本子 (________)",
-        targetHanzi = "本子",
-        targetPinyin = "běnzi",
-        correctAnswer = "benzi",
-        keyboardKeys = listOf("b", "e", "n", "z", "i", "a", "o", "u", "d", "g", "h", "j"),
-        audioToSpeak = "本子"
+        targetTranslation = "ruang kelas",
+        sentenceWithBlank = "教室 (________)",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        correctAnswer = "jiaoshi",
+        keyboardKeys = listOf("j", "i", "a", "o", "s", "h", "e", "u", "b", "d", "g", "l"),
+        audioToSpeak = "教室"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u24_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bisakah kamu meminjamkan saya sebatang pena?",
-        targetHanzi = "你 能 借 我 一 支 笔 吗？",
-        targetPinyin = "Nǐ néng jiè wǒ yì zhī bǐ ma?",
-        wordChips = listOf("你:nǐ", "能:néng", "借:jiè", "我:wǒ", "一:yì", "支:zhī", "笔:bǐ", "吗？:ma?", "本子:běnzi"),
-        correctAnswer = "你,能,借,我,一,支,笔,吗？",
-        illustrationRes = 0,
-        audioToSpeak = "你能借我一支笔吗？"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "masuk sekolah / awal semester",
+        sentenceWithBlank = "开学 (________)",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        correctAnswer = "kaixue",
+        keyboardKeys = listOf("k", "a", "i", "x", "u", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "开学"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u24_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 拿 着 黑色 的 笔 写 汉字。",
-        targetPinyin = "Wǒ ná zhe hēisè de bǐ xiě Hànzì.",
-        targetTranslation = "Saya memegang pena hitam menulis karakter Hanzi.",
-        correctAnswer = "Wǒ ná zhe hēisè de bǐ xiě Hànzì.\n我 拿 着 黑色 的 笔 写 汉字。",
+        targetHanzi = "教室 里 非常 明亮",
+        targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        targetTranslation = "Di dalam ruang kelas sangat terang.",
         options = listOf(
-            "Wǒ ná zhe hēisè de bǐ xiě Hànzì.\n我 拿 着 黑色 的 笔 写 汉字。",
-            "Wǒ ná zhe hóngsè de bǐ xiě Hànzì.\n我 拿 着 红色 的 笔 写 汉字。",
-            "Tā ná zhe hēisè de bǐ xiě Hànzì.\n他 拿 着 黑色 的 笔 写 汉字。"
+            "Di dalam ruang kelas sangat terang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我拿着黑色的笔写汉字。"
+        correctAnswer = "Di dalam ruang kelas sangat terang.",
+        audioToSpeak = "教室里非常明亮。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (笔 -> pena / pensil)
     Exercise(
         id = "u24_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "笔",
-        targetPinyin = "bǐ",
-        targetTranslation = "pena / pensil",
-        correctAnswer = "pena / pensil",
-        audioToSpeak = "笔",
-        pictureOptions = listOf(
-            PictureOption("u24_s2_p1_opt7_1", "pena", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u24_s2_p1_opt7_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u24_s2_p1_opt7_3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p1_opt7_4", "ujian", "", R.drawable.art_edu_exam_test, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "九 月 一 号 开学",
+        targetPinyin = "Jiǔ yuè yī hào kāixué",
+        targetTranslation = "Tanggal satu September masuk sekolah.",
+        options = listOf(
+            "Tanggal satu September masuk sekolah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tanggal satu September masuk sekolah.",
+        audioToSpeak = "九月一号开学。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pena -> bǐ)
     Exercise(
         id = "u24_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pena / pensil / alat tulis",
-        sentenceWithBlank = "笔 (________)",
-        targetHanzi = "笔",
-        targetPinyin = "bǐ",
-        correctAnswer = "bi",
-        keyboardKeys = listOf("b", "i", "a", "e", "o", "u", "d", "g", "h", "j", "l", "m"),
-        audioToSpeak = "笔"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "教室 里 非常 明亮",
+        targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        targetTranslation = "Di dalam ruang kelas sangat terang.",
+        sentenceWithBlank = "Di dalam ruang kelas sangat terang. (arti 教室 = ________)",
+        options = listOf("ruang kelas", "SMA", "kelas", "masuk sekolah"),
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "教室里非常明亮。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di atas meja diletakkan dua buah buku catatan.)
     Exercise(
         id = "u24_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di atas meja ada dua buku catatan.",
-        targetHanzi = "桌子 上 有 两 个 本子。",
-        targetPinyin = "Zhuōzi shang yǒu liǎng gè běnzi.",
-        wordChips = listOf("桌子:zhuōzi", "上:shang", "有:yǒu", "两:liǎng", "个:gè", "本子。:běnzi.", "三:sān"),
-        correctAnswer = "桌子,上,有,两,个,本子。",
-        audioToSpeak = "桌子上有两个本子。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di dalam ruang kelas sangat terang.",
+        targetHanzi = "教室 里 非常 明亮",
+        targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        wordChips = listOf("教室:Jiàoshì", "里:lǐ", "非常:fēicháng", "明亮:míngliàng"),
+        correctAnswer = "教室,里,非常,明亮",
+        illustrationRes = 0,
+        audioToSpeak = "教室里非常明亮。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Alat Tulis)
     Exercise(
-        id = "u24_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u24_s2_p1_m10_1", "本子", "běnzi", "buku catatan"),
-            MatchPairItem("u24_s2_p1_m10_2", "笔", "bǐ", "alat tulis"),
-            MatchPairItem("u24_s2_p1_m10_3", "借笔", "jiè bǐ", "pinjam pena"),
-            MatchPairItem("u24_s2_p1_m10_4", "黑笔", "hēi bǐ", "pena hitam")
-        )
+        id = "u24_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tanggal satu September masuk sekolah.",
+        targetHanzi = "九 月 一 号 开学",
+        targetPinyin = "Jiǔ yuè yī hào kāixué",
+        wordChips = listOf("九:Jiǔ", "月:yuè", "一:yī", "号:hào", "开学:kāixué"),
+        correctAnswer = "九,月,一,号,开学",
+        audioToSpeak = "九月一号开学。"
     )
 )
 
 val bab24Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (书包 -> tas sekolah)
     Exercise(
         id = "u24_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "书包",
-        targetPinyin = "shūbāo",
-        targetTranslation = "tas sekolah",
-        correctAnswer = "tas sekolah",
-        audioToSpeak = "书包",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        targetTranslation = "ruang kelas",
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "教室",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p2_opt1", "tas sekolah", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u24_s2_p2_opt2", "pena", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u24_s2_p2_opt3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p2_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
+                        PictureOption("u24_s2_p2_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u24_s2_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u24_s2_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tas sekolah baru ini adalah hadiah dari ibu untuk saya.)
     Exercise(
         id = "u24_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tas baru ini hadiah dari ibu.",
-        targetHanzi = "新 书包 是 妈妈 送 的。",
-        targetPinyin = "Xīn shūbāo shì māma sòng de.",
-        wordChips = listOf("新:xīn", "书包:shūbāo", "是:shì", "妈妈:māma", "送:sòng", "的。:de.", "爸爸:bàba"),
-        correctAnswer = "新,书包,是,妈妈,送,的。",
-        audioToSpeak = "新书包是妈妈送的。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        targetTranslation = "masuk sekolah / awal semester",
+        correctAnswer = "masuk sekolah / awal semester",
+        audioToSpeak = "开学",
+        pictureOptions = listOf(
+                        PictureOption("u24_s2_p2_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
+            PictureOption("u24_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u24_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Tas & Pintu)
     Exercise(
-        id = "u24_s2_p2_m3",
+        id = "u24_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u24_s2_p2_m1", "书包", "shūbāo", "tas sekolah"),
-            MatchPairItem("u24_s2_p2_m2", "门", "mén", "pintu"),
-            MatchPairItem("u24_s2_p2_m3", "门口", "ménkǒu", "ambang pintu"),
-            MatchPairItem("u24_s2_p2_m4", "关门", "guān mén", "menutup pintu")
+            MatchPairItem("u24_s2_p2_q3_1", "教室", "jiàoshì", "ruang kelas"),
+            MatchPairItem("u24_s2_p2_q3_2", "开学", "kāixué", "masuk sekolah / awal semester"),
+            MatchPairItem("u24_s2_p2_q3_3", "高中", "gāozhōng", "SMA"),
+            MatchPairItem("u24_s2_p2_q3_4", "班", "bān", "kelas / rombongan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tas sekolah -> shūbāo)
     Exercise(
         id = "u24_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tas sekolah",
-        sentenceWithBlank = "书包 (________)",
-        targetHanzi = "书包",
-        targetPinyin = "shūbāo",
-        correctAnswer = "shubao",
-        keyboardKeys = listOf("s", "h", "u", "b", "a", "o", "e", "i", "d", "g", "j", "l"),
-        audioToSpeak = "书包"
+        targetTranslation = "ruang kelas",
+        sentenceWithBlank = "教室 (________)",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        correctAnswer = "jiaoshi",
+        keyboardKeys = listOf("j", "i", "a", "o", "s", "h", "e", "u", "b", "d", "g", "l"),
+        audioToSpeak = "教室"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u24_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya menunggu Anda di depan pintu gerbang sekolah.",
-        targetHanzi = "我 在 学校 门口 等 你。",
-        targetPinyin = "Wǒ zài xuéxiào ménkǒu děng nǐ.",
-        wordChips = listOf("我:wǒ", "在:zài", "学校:xuéxiào", "门口:ménkǒu", "等:děng", "你。:nǐ.", "看:kàn"),
-        correctAnswer = "我,在,学校,门口,等,你。",
-        illustrationRes = 0,
-        audioToSpeak = "我在学校门口等你。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "masuk sekolah / awal semester",
+        sentenceWithBlank = "开学 (________)",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        correctAnswer = "kaixue",
+        keyboardKeys = listOf("k", "a", "i", "x", "u", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "开学"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u24_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "出门 前 请 把 门 关 上。",
-        targetPinyin = "Chūmén qián qǐng bǎ mén guān shàng.",
-        targetTranslation = "Sebelum keluar rumah tolong tutup pintunya.",
-        correctAnswer = "Chūmén qián qǐng bǎ mén guān shàng.\n出门 前 请 把 门 关 上。",
+        targetHanzi = "下课 后请 把 教室 的灯 关掉",
+        targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
+        targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
         options = listOf(
-            "Chūmén qián qǐng bǎ mén guān shàng.\n出门 前 请 把 门 关 上。",
-            "Chūmén qián qǐng bǎ mén dǎkāi.\n出门 前 请 把 门 打开。",
-            "Jìnmén qián qǐng bǎ mén guān shàng.\n进门 前 请 把 门 关 上。"
+            "Setelah kelas selesai harap matikan lampu ruang kelas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "出门前请把门关上。"
+        correctAnswer = "Setelah kelas selesai harap matikan lampu ruang kelas.",
+        audioToSpeak = "下课后请把教室的灯关掉。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (门 -> pintu gerbang)
     Exercise(
         id = "u24_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "门",
-        targetPinyin = "mén",
-        targetTranslation = "pintu / gerbang",
-        correctAnswer = "pintu / gerbang",
-        audioToSpeak = "门",
-        pictureOptions = listOf(
-            PictureOption("u24_s2_p2_opt7_1", "pintu", "", R.drawable.ic_edu_school_start, true),
-            PictureOption("u24_s2_p2_opt7_2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p2_opt7_3", "tas", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u24_s2_p2_opt7_4", "pena", "", R.drawable.art_edu_pen_pencil, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "快开学 了我 买了 几本 新 笔记本",
+        targetPinyin = "Kuàikāixué lewǒ mǎile jǐběn xīn bǐjìběn",
+        targetTranslation = "Sebentar lagi masuk sekolah, saya beli beberapa buku catatan baru.",
+        options = listOf(
+            "Sebentar lagi masuk sekolah, saya beli beberapa buku catatan baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebentar lagi masuk sekolah, saya beli beberapa buku catatan baru.",
+        audioToSpeak = "快开学了我买了几本新笔记本。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pintu masuk -> ménkǒu)
     Exercise(
         id = "u24_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pintu masuk / ambang pintu",
-        sentenceWithBlank = "门口 (________)",
-        targetHanzi = "门口",
-        targetPinyin = "ménkǒu",
-        correctAnswer = "menkou",
-        keyboardKeys = listOf("m", "e", "n", "k", "o", "u", "a", "i", "b", "d", "g", "h"),
-        audioToSpeak = "门口"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下课 后请 把 教室 的灯 关掉",
+        targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
+        targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
+        sentenceWithBlank = "Setelah kelas selesai harap matikan lampu ruang kelas. (arti 教室 = ________)",
+        options = listOf("ruang kelas", "SMA", "kelas", "masuk sekolah"),
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "下课后请把教室的灯关掉。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di dalam tas sekolah ada buku dan pena.)
     Exercise(
         id = "u24_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam tas ada buku dan pena.",
-        targetHanzi = "书包 里 有 书 和 笔。",
-        targetPinyin = "Shūbāo lǐ yǒu shū hé bǐ.",
-        wordChips = listOf("书包:shūbāo", "里:lǐ", "有:yǒu", "书:shū", "和:hé", "笔。:bǐ.", "本子:běnzi"),
-        correctAnswer = "书包,里,有,书,和,笔。",
-        audioToSpeak = "书包里有书和笔。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
+        targetHanzi = "下课 后请 把 教室 的灯 关掉",
+        targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
+        wordChips = listOf("下课:Xiàkè", "后请:hòuqǐng", "把:bǎ", "教室:jiàoshì", "的灯:dedēng", "关掉:guāndiào"),
+        correctAnswer = "下课,后请,把,教室,的灯,关掉",
+        illustrationRes = 0,
+        audioToSpeak = "下课后请把教室的灯关掉。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Tas & Ambang Pintu)
     Exercise(
-        id = "u24_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u24_s2_p2_m10_1", "书包", "shūbāo", "tas sekolah"),
-            MatchPairItem("u24_s2_p2_m10_2", "门口", "ménkǒu", "ambang pintu"),
-            MatchPairItem("u24_s2_p2_m3", "关上门", "guān shàng mén", "tutup pintu"),
-            MatchPairItem("u24_s2_p2_m4", "打开门", "dǎkāi mén", "buka pintu")
-        )
+        id = "u24_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sebentar lagi masuk sekolah, saya beli beberapa buku catatan baru.",
+        targetHanzi = "快开学 了我 买了 几本 新 笔记本",
+        targetPinyin = "Kuàikāixué lewǒ mǎile jǐběn xīn bǐjìběn",
+        wordChips = listOf("快开学:Kuàikāixué", "了我:lewǒ", "买了:mǎile", "几本:jǐběn", "新:xīn", "笔记本:bǐjìběn"),
+        correctAnswer = "快开学,了我,买了,几本,新,笔记本",
+        audioToSpeak = "快开学了我买了几本新笔记本。"
     )
 )

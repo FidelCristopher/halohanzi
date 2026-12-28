@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 43 - Stage 7: Permainan & Kebudayaan
+ * Kosakata: 游戏 (yóuxì), 文化 (wénhuà)
+ */
+
+val bab43Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u43_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "游戏",
+        targetPinyin = "yóuxì",
+        targetTranslation = "permainan / game",
+        correctAnswer = "permainan / game",
+        audioToSpeak = "游戏",
+        pictureOptions = listOf(
+                        PictureOption("u43_s7_p1_p1_1", "permainan / game", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u43_s7_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u43_s7_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文化",
+        targetPinyin = "wénhuà",
+        targetTranslation = "kebudayaan",
+        correctAnswer = "kebudayaan",
+        audioToSpeak = "文化",
+        pictureOptions = listOf(
+                        PictureOption("u43_s7_p1_p2_1", "kebudayaan", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u43_s7_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u43_s7_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u43_s7_p1_q3_1", "游戏", "yóuxì", "permainan / game"),
+            MatchPairItem("u43_s7_p1_q3_2", "文化", "wénhuà", "kebudayaan"),
+            MatchPairItem("u43_s7_p1_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s7_p1_q3_4", "电子书", "diànzǐshū", "buku elektronik")
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permainan / game",
+        sentenceWithBlank = "游戏 (________)",
+        targetHanzi = "游戏",
+        targetPinyin = "yóuxì",
+        correctAnswer = "youxi",
+        keyboardKeys = listOf("y", "o", "u", "x", "i", "a", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "游戏"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kebudayaan",
+        sentenceWithBlank = "文化 (________)",
+        targetHanzi = "文化",
+        targetPinyin = "wénhuà",
+        correctAnswer = "wenhua",
+        keyboardKeys = listOf("w", "e", "n", "h", "u", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "文化"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 偶尔 玩 一会儿 游戏",
+        targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        targetTranslation = "Akhir pekan sesekali main game sebentar.",
+        options = listOf(
+            "Akhir pekan sesekali main game sebentar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan sesekali main game sebentar.",
+        audioToSpeak = "周末偶尔玩一会儿游戏。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中国 茶 文化 历史 悠久",
+        targetPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
+        targetTranslation = "Budaya teh Tiongkok memiliki sejarah panjang.",
+        options = listOf(
+            "Budaya teh Tiongkok memiliki sejarah panjang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Budaya teh Tiongkok memiliki sejarah panjang.",
+        audioToSpeak = "中国茶文化历史悠久。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "周末 偶尔 玩 一会儿 游戏",
+        targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        targetTranslation = "Akhir pekan sesekali main game sebentar.",
+        sentenceWithBlank = "Akhir pekan sesekali main game sebentar. (arti 游戏 = ________)",
+        options = listOf("permainan", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "permainan",
+        audioToSpeak = "周末偶尔玩一会儿游戏。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir pekan sesekali main game sebentar.",
+        targetHanzi = "周末 偶尔 玩 一会儿 游戏",
+        targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        wordChips = listOf("周末:Zhōumò", "偶尔:ǒuěr", "玩:wán", "一会儿:yíhuìr", "游戏:yóuxì"),
+        correctAnswer = "周末,偶尔,玩,一会儿,游戏",
+        illustrationRes = 0,
+        audioToSpeak = "周末偶尔玩一会儿游戏。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Budaya teh Tiongkok memiliki sejarah panjang.",
+        targetHanzi = "中国 茶 文化 历史 悠久",
+        targetPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
+        wordChips = listOf("中国:Zhōngguó", "茶:chá", "文化:wénhuà", "历史:lìshǐ", "悠久:yōujiǔ"),
+        correctAnswer = "中国,茶,文化,历史,悠久",
+        audioToSpeak = "中国茶文化历史悠久。"
+    )
+)
+
+val bab43Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u43_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "游戏",
+        targetPinyin = "yóuxì",
+        targetTranslation = "permainan / game",
+        correctAnswer = "permainan / game",
+        audioToSpeak = "游戏",
+        pictureOptions = listOf(
+                        PictureOption("u43_s7_p2_p1_1", "permainan / game", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u43_s7_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u43_s7_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文化",
+        targetPinyin = "wénhuà",
+        targetTranslation = "kebudayaan",
+        correctAnswer = "kebudayaan",
+        audioToSpeak = "文化",
+        pictureOptions = listOf(
+                        PictureOption("u43_s7_p2_p2_1", "kebudayaan", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u43_s7_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u43_s7_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u43_s7_p2_q3_1", "游戏", "yóuxì", "permainan / game"),
+            MatchPairItem("u43_s7_p2_q3_2", "文化", "wénhuà", "kebudayaan"),
+            MatchPairItem("u43_s7_p2_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s7_p2_q3_4", "电子书", "diànzǐshū", "buku elektronik")
+        )
+    ),
+    Exercise(
+        id = "u43_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permainan / game",
+        sentenceWithBlank = "游戏 (________)",
+        targetHanzi = "游戏",
+        targetPinyin = "yóuxì",
+        correctAnswer = "youxi",
+        keyboardKeys = listOf("y", "o", "u", "x", "i", "a", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "游戏"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kebudayaan",
+        sentenceWithBlank = "文化 (________)",
+        targetHanzi = "文化",
+        targetPinyin = "wénhuà",
+        correctAnswer = "wenhua",
+        keyboardKeys = listOf("w", "e", "n", "h", "u", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "文化"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "玩电子 游戏要 控制时间 千万别 影响正常 休息",
+        targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
+        targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
+        options = listOf(
+            "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
+        audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "通过交流 美食和 音乐我们 更加欣赏 彼此的 文化",
+        targetPinyin = "Tōngguòjiāoliú měishíhé yīnyuèwǒmen gèngjiāxīnshǎng bǐcǐde wénhuà",
+        targetTranslation = "Melalui pertukaran kuliner dan musik kita makin mengapresiasi budaya masing-masing.",
+        options = listOf(
+            "Melalui pertukaran kuliner dan musik kita makin mengapresiasi budaya masing-masing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melalui pertukaran kuliner dan musik kita makin mengapresiasi budaya masing-masing.",
+        audioToSpeak = "通过交流美食和音乐我们更加欣赏彼此的文化。"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "玩电子 游戏要 控制时间 千万别 影响正常 休息",
+        targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
+        targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
+        sentenceWithBlank = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat. (arti 游戏 = ________)",
+        options = listOf("permainan", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "permainan",
+        audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
+        targetHanzi = "玩电子 游戏要 控制时间 千万别 影响正常 休息",
+        targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
+        wordChips = listOf("玩电子:Wándiànzǐ", "游戏要:yóuxìyào", "控制时间:kòngzhìshíjiān", "千万别:qiānwànbié", "影响正常:yǐngxiǎngzhèngcháng", "休息:xiūxi"),
+        correctAnswer = "玩电子,游戏要,控制时间,千万别,影响正常,休息",
+        illustrationRes = 0,
+        audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"
+    ),
+    Exercise(
+        id = "u43_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Melalui pertukaran kuliner dan musik kita makin mengapresiasi budaya masing-masing.",
+        targetHanzi = "通过交流 美食和 音乐我们 更加欣赏 彼此的 文化",
+        targetPinyin = "Tōngguòjiāoliú měishíhé yīnyuèwǒmen gèngjiāxīnshǎng bǐcǐde wénhuà",
+        wordChips = listOf("通过交流:Tōngguòjiāoliú", "美食和:měishíhé", "音乐我们:yīnyuèwǒmen", "更加欣赏:gèngjiāxīnshǎng", "彼此的:bǐcǐde", "文化:wénhuà"),
+        correctAnswer = "通过交流,美食和,音乐我们,更加欣赏,彼此的,文化",
+        audioToSpeak = "通过交流美食和音乐我们更加欣赏彼此的文化。"
+    )
+)

@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 240 - Stage 1: Laris, Promosi & Produk Olahan
+ * Kosakata: 畅销 (chàngxiāo), 推销 (tuīxiāo), 制品 (zhìpǐn)
+ */
+
+val bab240Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u240_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "畅销",
+        targetPinyin = "chàngxiāo",
+        targetTranslation = "laris manis",
+        correctAnswer = "laris manis",
+        audioToSpeak = "畅销",
+        pictureOptions = listOf(
+                        PictureOption("u240_s1_p1_p1_1", "laris manis", "", R.drawable.art_food_cake, true),
+            PictureOption("u240_s1_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u240_s1_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        targetTranslation = "mempromosikan / menjual",
+        correctAnswer = "mempromosikan / menjual",
+        audioToSpeak = "推销",
+        pictureOptions = listOf(
+                        PictureOption("u240_s1_p1_p2_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u240_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u240_s1_p1_q3_1", "畅销", "chàngxiāo", "laris manis"),
+            MatchPairItem("u240_s1_p1_q3_2", "推销", "tuīxiāo", "mempromosikan / menjual"),
+            MatchPairItem("u240_s1_p1_q3_3", "制品", "zhìpǐn", "produk olahan"),
+            MatchPairItem("u240_s1_p1_q3_4", "股市", "gǔshì", "pasar saham")
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "laris manis",
+        sentenceWithBlank = "畅销 (________)",
+        targetHanzi = "畅销",
+        targetPinyin = "chàngxiāo",
+        correctAnswer = "changxiao",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "x", "i", "o", "e", "u", "b", "d"),
+        audioToSpeak = "畅销"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mempromosikan / menjual",
+        sentenceWithBlank = "推销 (________)",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        correctAnswer = "tuixiao",
+        keyboardKeys = listOf("t", "u", "i", "x", "a", "o", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "推销"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本 新 出版 的 小说 非常 畅销",
+        targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
+        options = listOf(
+            "Novel yang baru terbit ini sangat laris manis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Novel yang baru terbit ini sangat laris manis.",
+        audioToSpeak = "这本新出版的小说非常畅销。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "销售员 热情地 向 顾客 推销 新 款式",
+        targetPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
+        targetTranslation = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+        options = listOf(
+            "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+        audioToSpeak = "销售员热情地向顾客推销新款式。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这本 新 出版 的 小说 非常 畅销",
+        targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
+        sentenceWithBlank = "Novel yang baru terbit ini sangat laris manis. (arti 畅销 = ________)",
+        options = listOf("laris manis", "mempromosikan", "produk olahan", "pasar saham"),
+        correctAnswer = "laris manis",
+        audioToSpeak = "这本新出版的小说非常畅销。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
+        targetHanzi = "这本 新 出版 的 小说 非常 畅销",
+        targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        wordChips = listOf("这本:Zhèběn", "新:xīn", "出版:chūbǎn", "的:de", "小说:xiǎoshuō", "非常:fēicháng", "畅销:chàngxiāo"),
+        correctAnswer = "这本,新,出版,的,小说,非常,畅销",
+        illustrationRes = 0,
+        audioToSpeak = "这本新出版的小说非常畅销。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+        targetHanzi = "销售员 热情地 向 顾客 推销 新 款式",
+        targetPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
+        wordChips = listOf("销售员:Xiāoshòuyuán", "热情地:rèqíngde", "向:xiàng", "顾客:gùkè", "推销:tuīxiāo", "新:xīn", "款式:kuǎnshì"),
+        correctAnswer = "销售员,热情地,向,顾客,推销,新,款式",
+        audioToSpeak = "销售员热情地向顾客推销新款式。"
+    )
+)
+
+val bab240Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u240_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        targetTranslation = "mempromosikan / menjual",
+        correctAnswer = "mempromosikan / menjual",
+        audioToSpeak = "推销",
+        pictureOptions = listOf(
+                        PictureOption("u240_s1_p2_p1_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u240_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "制品",
+        targetPinyin = "zhìpǐn",
+        targetTranslation = "produk olahan",
+        correctAnswer = "produk olahan",
+        audioToSpeak = "制品",
+        pictureOptions = listOf(
+                        PictureOption("u240_s1_p2_p2_1", "produk olahan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u240_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u240_s1_p2_q3_1", "推销", "tuīxiāo", "mempromosikan / menjual"),
+            MatchPairItem("u240_s1_p2_q3_2", "制品", "zhìpǐn", "produk olahan"),
+            MatchPairItem("u240_s1_p2_q3_3", "畅销", "chàngxiāo", "laris manis"),
+            MatchPairItem("u240_s1_p2_q3_4", "股市", "gǔshì", "pasar saham")
+        )
+    ),
+    Exercise(
+        id = "u240_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mempromosikan / menjual",
+        sentenceWithBlank = "推销 (________)",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        correctAnswer = "tuixiao",
+        keyboardKeys = listOf("t", "u", "i", "x", "a", "o", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "推销"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "produk olahan",
+        sentenceWithBlank = "制品 (________)",
+        targetHanzi = "制品",
+        targetPinyin = "zhìpǐn",
+        correctAnswer = "zhipin",
+        keyboardKeys = listOf("z", "h", "i", "p", "n", "a", "e", "o", "u", "b", "d", "g"),
+        audioToSpeak = "制品"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 平时 应该 尽量 少用 塑料 制品",
+        targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
+        targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
+        options = listOf(
+            "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
+        audioToSpeak = "我们平时应该尽量少用塑料制品。"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这款 保温杯 是 店里 最 畅销 的 商品",
+        targetPinyin = "Zhèkuǎn bǎowēnbēi shì diànlǐ zuì chàngxiāo de shāngpǐn",
+        targetTranslation = "Tumbler ini adalah barang paling laris di toko.",
+        options = listOf(
+            "Tumbler ini adalah barang paling laris di toko.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tumbler ini adalah barang paling laris di toko.",
+        audioToSpeak = "这款保温杯是店里最畅销的商品。"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 平时 应该 尽量 少用 塑料 制品",
+        targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
+        targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
+        sentenceWithBlank = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik. (arti 推销 = ________)",
+        options = listOf("mempromosikan", "laris manis", "produk olahan", "pasar saham"),
+        correctAnswer = "mempromosikan",
+        audioToSpeak = "我们平时应该尽量少用塑料制品。"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
+        targetHanzi = "我们 平时 应该 尽量 少用 塑料 制品",
+        targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
+        wordChips = listOf("我们:Wǒmen", "平时:píngshí", "应该:yīnggāi", "尽量:jǐnliàng", "少用:shǎoyòng", "塑料:sùliào", "制品:zhìpǐn"),
+        correctAnswer = "我们,平时,应该,尽量,少用,塑料,制品",
+        illustrationRes = 0,
+        audioToSpeak = "我们平时应该尽量少用塑料制品。"
+    ),
+    Exercise(
+        id = "u240_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tumbler ini adalah barang paling laris di toko.",
+        targetHanzi = "这款 保温杯 是 店里 最 畅销 的 商品",
+        targetPinyin = "Zhèkuǎn bǎowēnbēi shì diànlǐ zuì chàngxiāo de shāngpǐn",
+        wordChips = listOf("这款:Zhèkuǎn", "保温杯:bǎowēnbēi", "是:shì", "店里:diànlǐ", "最:zuì", "畅销:chàngxiāo", "的:de", "商品:shāngpǐn"),
+        correctAnswer = "这款,保温杯,是,店里,最,畅销,的,商品",
+        audioToSpeak = "这款保温杯是店里最畅销的商品。"
+    )
+)

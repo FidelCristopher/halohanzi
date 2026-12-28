@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 45 - Stage 5: Terjadi, Menyadari & Khawatir
+ * Kosakata: 发生 (fāshēng), 发现 (fāxiàn), 担心 (dānxīn)
+ */
 
 val bab45Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (注意 -> memperhatikan)
     Exercise(
         id = "u45_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "注意",
-        targetPinyin = "zhùyì",
-        targetTranslation = "memperhatikan",
-        correctAnswer = "memperhatikan",
-        audioToSpeak = "注意",
+        targetHanzi = "发生",
+        targetPinyin = "fāshēng",
+        targetTranslation = "terjadi / berlangsung",
+        correctAnswer = "terjadi / berlangsung",
+        audioToSpeak = "发生",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p1_opt1", "memperhatikan", "", R.drawable.ic_comm_understand, true),
-            PictureOption("u45_s5_p1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u45_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true),
+            PictureOption("u45_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u45_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Selama minum obat harus jaga makan.)
     Exercise(
         id = "u45_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Selama minum obat harus memperhatikan makanan hambar.",
-        targetHanzi = "吃药 期间 一定 要 注意 饮食 清淡 。",
-        targetPinyin = "Chīyào qījiān yídìng yào zhùyì yǐnshí qīngdàn .",
-        wordChips = listOf("吃药:Chīyào", "期间:qījiān", "一定:yídìng", "要:yào", "注意:zhùyì", "饮食:yǐnshí", "清淡:qīngdàn", "。:."),
-        correctAnswer = "吃药,期间,一定,要,注意,饮食,清淡,。",
-        audioToSpeak = "服药期间请务必严格注意饮食清淡禁辛辣。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发现",
+        targetPinyin = "fāxiàn",
+        targetTranslation = "menyadari / menemukan",
+        correctAnswer = "menyadari / menemukan",
+        audioToSpeak = "发现",
+        pictureOptions = listOf(
+                        PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
+            PictureOption("u45_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u45_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Perhatian & Dalam Hati)
     Exercise(
         id = "u45_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u45_s5_p1_m1", "注意", "zhùyì", "memperhatikan"),
-            MatchPairItem("u45_s5_p1_m2", "心里", "xīnlǐ", "dalam hati"),
-            MatchPairItem("u45_s5_p1_m3", "饮食", "yǐnshí", "pola makan"),
-            MatchPairItem("u45_s5_p1_m4", "轻松", "qīngsōng", "santai lega")
+            MatchPairItem("u45_s5_p1_q3_1", "发生", "fāshēng", "terjadi / berlangsung"),
+            MatchPairItem("u45_s5_p1_q3_2", "发现", "fāxiàn", "menyadari / menemukan"),
+            MatchPairItem("u45_s5_p1_q3_3", "病人", "bìngrén", "pasien / orang sakit"),
+            MatchPairItem("u45_s5_p1_q3_4", "住院", "zhùyuàn", "rawat inap")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memperhatikan -> zhùyì)
     Exercise(
         id = "u45_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memperhatikan",
-        sentenceWithBlank = "注意 (________)",
-        targetHanzi = "注意",
-        targetPinyin = "zhùyì",
-        correctAnswer = "zhuyi",
-        keyboardKeys = listOf("z", "h", "u", "y", "i", "a", "e", "o", "b", "d", "g", "j"),
-        audioToSpeak = "注意"
+        targetTranslation = "terjadi / berlangsung",
+        sentenceWithBlank = "发生 (________)",
+        targetHanzi = "发生",
+        targetPinyin = "fāshēng",
+        correctAnswer = "fasheng",
+        keyboardKeys = listOf("f", "a", "s", "h", "e", "n", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "发生"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u45_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Mendengar hasil periksa, di hatinya merasa lega.",
-        targetHanzi = "听到 诊断 结果 ， 他 心里 感到 轻松 。",
-        targetPinyin = "Tīngdào zhěnduàn jiéguǒ , tā xīnlǐ gǎndào qīngsōng .",
-        wordChips = listOf("听到:Tīngdào", "诊断:zhěnduàn", "结果:jiéguǒ", "，:,", "他:tā", "心里:xīnlǐ", "感到:gǎndào", "轻松:qīngsōng", "。:."),
-        correctAnswer = "听到,诊断,结果,，,他,心里,感到,轻松,。",
-        illustrationRes = 0,
-        audioToSpeak = "听到身体无恙的诊断结论，他心里感到一块石头落了地。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyadari / menemukan",
+        sentenceWithBlank = "发现 (________)",
+        targetHanzi = "发现",
+        targetPinyin = "fāxiàn",
+        correctAnswer = "faxian",
+        keyboardKeys = listOf("f", "a", "x", "i", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "发现"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u45_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "雨天 路滑 ， 走路 一定 要 注意 安全 。",
-        targetPinyin = "Yǔtiān lùhuá , zǒulù yídìng yào zhùyì ānquán .",
-        targetTranslation = "Hari hujan jalan licin, berjalan harus berhati-hati.",
-        correctAnswer = "Yǔtiān lùhuá , zǒulù yídìng yào zhùyì ānquán .\n雨天 路滑 ， 走路 一定 要 注意 安全 。",
+        targetHanzi = "刚才 外面 发生 什么 事了",
+        targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        targetTranslation = "Barusan di luar terjadi hal apa?",
         options = listOf(
-            "Yǔtiān lùhuá , zǒulù yídìng yào zhùyì ānquán .\n雨天 路滑 ， 走路 一定 要 注意 安全 。",
-            "Wùdà fēngkuáng , xíngchuán yídìng yào guānzhù qìxiàng .\n雾大 风狂 ， 行船 一定 要 关注 气象 。",
-            "Xuěhòu pōdǒu , dēngshān yídìng yào fángbèi huázhuì .\n雪厚 坡陡 ， 登山 一定 要 防备 滑坠 。"
+            "Barusan di luar terjadi hal apa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "雨天路滑，走路一定要注意安全。"
+        correctAnswer = "Barusan di luar terjadi hal apa?",
+        audioToSpeak = "刚才外面发生什么事了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (心里 -> dalam hati)
     Exercise(
         id = "u45_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "心里",
-        targetPinyin = "xīnlǐ",
-        targetTranslation = "dalam hati",
-        correctAnswer = "dalam hati",
-        audioToSpeak = "心里",
-        pictureOptions = listOf(
-            PictureOption("u45_s5_p1_opt7_1", "dalam hati", "", R.drawable.art_child_girl, true),
-            PictureOption("u45_s5_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s5_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u45_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "别担心 我已经 平安 到家 了",
+        targetPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
+        targetTranslation = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+        options = listOf(
+            "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+        audioToSpeak = "别担心我已经平安到家了。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (dalam hati -> xīnlǐ)
     Exercise(
         id = "u45_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dalam hati",
-        sentenceWithBlank = "心里 (________)",
-        targetHanzi = "心里",
-        targetPinyin = "xīnlǐ",
-        correctAnswer = "xinli",
-        keyboardKeys = listOf("x", "i", "n", "l", "a", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "心里"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "刚才 外面 发生 什么 事了",
+        targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        targetTranslation = "Barusan di luar terjadi hal apa?",
+        sentenceWithBlank = "Barusan di luar terjadi hal apa? (arti 发生 = ________)",
+        options = listOf("terjadi", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        correctAnswer = "terjadi",
+        audioToSpeak = "刚才外面发生什么事了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di hati dia sering merindukan kesehatan orang tua.)
     Exercise(
         id = "u45_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam hati dia sering memikirkan kesehatan orang tuanya.",
-        targetHanzi = "他 心里 常常 挂念 父母 的 健康 。",
-        targetPinyin = "Tā xīnlǐ chángcháng guàniàn fùmǔ de jiànkāng .",
-        wordChips = listOf("他:Tā", "心里:xīnlǐ", "常常:chángcháng", "挂念:guàniàn", "父母:fùmǔ", "的:de", "健康:jiànkāng", "。:."),
-        correctAnswer = "他,心里,常常,挂念,父母,的,健康,。",
-        audioToSpeak = "他心里常常挂念父母的健康。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Barusan di luar terjadi hal apa?",
+        targetHanzi = "刚才 外面 发生 什么 事了",
+        targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        wordChips = listOf("刚才:Gāngcái", "外面:wàimiàn", "发生:fāshēng", "什么:shénme", "事了:shìle"),
+        correctAnswer = "刚才,外面,发生,什么,事了",
+        illustrationRes = 0,
+        audioToSpeak = "刚才外面发生什么事了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Perhatian & Batin)
     Exercise(
-        id = "u45_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u45_s5_p1_m10_1", "注意", "zhùyì", "memperhatikan"),
-            MatchPairItem("u45_s5_p1_m10_2", "心里", "xīnlǐ", "dalam hati"),
-            MatchPairItem("u45_s5_p1_m3", "安全", "ānquán", "keselamatan"),
-            MatchPairItem("u45_s5_p1_m4", "挂念", "guàniàn", "memikirkan")
-        )
+        id = "u45_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+        targetHanzi = "别担心 我已经 平安 到家 了",
+        targetPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
+        wordChips = listOf("别担心:Biédānxīn", "我已经:wǒyǐjīng", "平安:píngān", "到家:dàojiā", "了:le"),
+        correctAnswer = "别担心,我已经,平安,到家,了",
+        audioToSpeak = "别担心我已经平安到家了。"
     )
 )
 
 val bab45Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (重要 -> penting)
     Exercise(
         id = "u45_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "重要",
-        targetPinyin = "zhòngyào",
-        targetTranslation = "penting",
-        correctAnswer = "penting",
-        audioToSpeak = "重要",
+        targetHanzi = "发现",
+        targetPinyin = "fāxiàn",
+        targetTranslation = "menyadari / menemukan",
+        correctAnswer = "menyadari / menemukan",
+        audioToSpeak = "发现",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_opt1", "penting", "", R.drawable.art_med_healthy, true),
-            PictureOption("u45_s5_p2_opt2", "rumah sakit", "", R.drawable.ic_place_hospital, false),
-            PictureOption("u45_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u45_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
+            PictureOption("u45_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u45_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dalam hidup kesehatan tubuh paling penting.)
     Exercise(
         id = "u45_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam hidup manusia kesehatan tubuh paling penting.",
-        targetHanzi = "在 人生 中 ， 身体 健康 最 重要 。",
-        targetPinyin = "Zài rénshēng zhōng , shēntǐ jiànkāng zuì zhòngyào .",
-        wordChips = listOf("在:Zài", "人生:rénshēng", "中:zhōng", "，:,", "身体:shēntǐ", "健康:jiànkāng", "最:zuì", "重要:zhòngyào", "。:."),
-        correctAnswer = "在,人生,中,，,身体,健康,最,重要,。",
-        audioToSpeak = "在人的一生中，身体健康永远是最重要的财富。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "担心",
+        targetPinyin = "dānxīn",
+        targetTranslation = "khawatir / cemas",
+        correctAnswer = "khawatir / cemas",
+        audioToSpeak = "担心",
+        pictureOptions = listOf(
+                        PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u45_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u45_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Penting & Dampak)
     Exercise(
         id = "u45_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u45_s5_p2_m1", "重要", "zhòngyào", "penting / krusial"),
-            MatchPairItem("u45_s5_p2_m2", "影响", "yǐngxiǎng", "dampak pengaruh"),
-            MatchPairItem("u45_s5_p2_m3", "睡眠", "shuìmián", "tidur"),
-            MatchPairItem("u45_s5_p2_m4", "财富", "cáifù", "kekayaan")
+            MatchPairItem("u45_s5_p2_q3_1", "发现", "fāxiàn", "menyadari / menemukan"),
+            MatchPairItem("u45_s5_p2_q3_2", "担心", "dānxīn", "khawatir / cemas"),
+            MatchPairItem("u45_s5_p2_q3_3", "病人", "bìngrén", "pasien / orang sakit"),
+            MatchPairItem("u45_s5_p2_q3_4", "住院", "zhùyuàn", "rawat inap")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (penting -> zhòngyào)
     Exercise(
         id = "u45_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "penting",
-        sentenceWithBlank = "重要 (________)",
-        targetHanzi = "重要",
-        targetPinyin = "zhòngyào",
-        correctAnswer = "zhongyao",
-        keyboardKeys = listOf("z", "h", "o", "n", "g", "y", "a", "e", "i", "u", "b", "d"),
-        audioToSpeak = "重要"
+        targetTranslation = "menyadari / menemukan",
+        sentenceWithBlank = "发现 (________)",
+        targetHanzi = "发现",
+        targetPinyin = "fāxiàn",
+        correctAnswer = "faxian",
+        keyboardKeys = listOf("f", "a", "x", "i", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "发现"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u45_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kurang tidur akan berdampak buruk pada imun tubuh.",
-        targetHanzi = "缺少 睡眠 会 严重 影响 身体 免疫力 。",
-        targetPinyin = "Quēshǎo shuìmián huì yánzhòng yǐngxiǎng shēntǐ miǎnyìlì .",
-        wordChips = listOf("缺少:Quēshǎo", "睡眠:shuìmián", "会:huì", "严重:yánzhòng", "影响:yǐngxiǎng", "身体:shēntǐ", "免疫力:miǎnyìlì", "。:."),
-        correctAnswer = "缺少,睡眠,会,严重,影响,身体,免疫力,。",
-        illustrationRes = 0,
-        audioToSpeak = "长期睡眠不足会对身体免疫力产生非常严重的不良影响。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "khawatir / cemas",
+        sentenceWithBlank = "担心 (________)",
+        targetHanzi = "担心",
+        targetPinyin = "dānxīn",
+        correctAnswer = "danxin",
+        keyboardKeys = listOf("d", "a", "n", "x", "i", "e", "o", "u", "b", "g", "h", "j"),
+        audioToSpeak = "担心"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u45_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "保持 好 心情 对 健康 有 积极 影响 。",
-        targetPinyin = "Bǎochí hǎo xīnqíng duì jiànkāng yǒu jījí yǐngxiǎng .",
-        targetTranslation = "Menjaga suasana hati baik berdampak positif bagi kesehatan.",
-        correctAnswer = "Bǎochí hǎo xīnqíng duì jiànkāng yǒu jījí yǐngxiǎng .\n保持 好 心情 对 健康 有 积极 影响 。",
+        targetHanzi = "定期体检 能帮我们 及早发现 身体潜在 的小 问题",
+        targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
+        targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
         options = listOf(
-            "Bǎochí hǎo xīnqíng duì jiànkāng yǒu jījí yǐngxiǎng .\n保持 好 心情 对 健康 有 积极 影响 。",
-            "Jiānchí qín yùndòng duì tǐnéng yǒu xiǎnzhù tígāo .\n坚持 勤 运动 对 体能 有 显著 提高 。",
-            "Bǎochí héng yǐnshí duì wèicháng yǒu liánghǎo tiáolǐ .\n保持 衡 饮食 对 胃肠 有 良好 调理 。"
+            "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "保持好心情对健康有积极影响。"
+        correctAnswer = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
+        audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (影响 -> dampak / pengaruh)
     Exercise(
         id = "u45_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "影响",
-        targetPinyin = "yǐngxiǎng",
-        targetTranslation = "dampak",
-        correctAnswer = "dampak",
-        audioToSpeak = "影响",
-        pictureOptions = listOf(
-            PictureOption("u45_s5_p2_opt7_1", "dampak", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u45_s5_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u45_s5_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u45_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出门在外 记得常给 家里 报平安 免得父母 总是担心",
+        targetPinyin = "Chūménzàiwài jìdechánggěi jiālǐ bàopíngān miǎndefùmǔ zǒngshìdānxīn",
+        targetTranslation = "Saat di perantauan ingat sering beri kabar agar orang tua tidak selalu khawatir.",
+        options = listOf(
+            "Saat di perantauan ingat sering beri kabar agar orang tua tidak selalu khawatir.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat di perantauan ingat sering beri kabar agar orang tua tidak selalu khawatir.",
+        audioToSpeak = "出门在外记得常给家里报平安免得父母总是担心。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (dampak -> yǐngxiǎng)
     Exercise(
         id = "u45_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dampak / pengaruh",
-        sentenceWithBlank = "影响 (________)",
-        targetHanzi = "影响",
-        targetPinyin = "yǐngxiǎng",
-        correctAnswer = "yingxiang",
-        keyboardKeys = listOf("y", "i", "n", "g", "x", "a", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "影响"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "定期体检 能帮我们 及早发现 身体潜在 的小 问题",
+        targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
+        targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
+        sentenceWithBlank = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini. (arti 发现 = ________)",
+        options = listOf("menyadari", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        correctAnswer = "menyadari",
+        audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Nutrisi baik sangat penting bagi pemulihan pasien.)
     Exercise(
         id = "u45_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Nutrisi yang baik sangat penting bagi pemulihan pasien.",
-        targetHanzi = "良好 营养 对 病人 康复 非常 重要 。",
-        targetPinyin = "Liánghǎo yíngyǎng duì bìngrén kāngfù fēicháng zhòngyào .",
-        wordChips = listOf("良好:Liánghǎo", "营养:yíngyǎng", "对:duì", "病人:bìngrén", "康复:kāngfù", "非常:fēicháng", "重要:zhòngyào", "。:."),
-        correctAnswer = "良好,营养,对,病人,康复,非常,重要,。",
-        audioToSpeak = "良好营养对病人康复非常重要。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
+        targetHanzi = "定期体检 能帮我们 及早发现 身体潜在 的小 问题",
+        targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
+        wordChips = listOf("定期体检:Dìngqītǐjiǎn", "能帮我们:néngbāngwǒmen", "及早发现:jízǎofāxiàn", "身体潜在:shēntǐqiánzài", "的小:dexiǎo", "问题:wèntí"),
+        correctAnswer = "定期体检,能帮我们,及早发现,身体潜在,的小,问题",
+        illustrationRes = 0,
+        audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kesehatan Bab 45)
     Exercise(
-        id = "u45_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u45_s5_p2_m10_1", "病人", "bìngrén", "pasien"),
-            MatchPairItem("u45_s5_p2_m10_2", "健康", "jiànkāng", "kesehatan"),
-            MatchPairItem("u45_s5_p2_m3", "重要", "zhòngyào", "penting"),
-            MatchPairItem("u45_s5_p2_m4", "影响", "yǐngxiǎng", "dampak / pengaruh")
-        )
+        id = "u45_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat di perantauan ingat sering beri kabar agar orang tua tidak selalu khawatir.",
+        targetHanzi = "出门在外 记得常给 家里 报平安 免得父母 总是担心",
+        targetPinyin = "Chūménzàiwài jìdechánggěi jiālǐ bàopíngān miǎndefùmǔ zǒngshìdānxīn",
+        wordChips = listOf("出门在外:Chūménzàiwài", "记得常给:jìdechánggěi", "家里:jiālǐ", "报平安:bàopíngān", "免得父母:miǎndefùmǔ", "总是担心:zǒngshìdānxīn"),
+        correctAnswer = "出门在外,记得常给,家里,报平安,免得父母,总是担心",
+        audioToSpeak = "出门在外记得常给家里报平安免得父母总是担心。"
     )
 )

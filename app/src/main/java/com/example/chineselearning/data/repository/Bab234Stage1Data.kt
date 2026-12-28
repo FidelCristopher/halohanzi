@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 234 - Stage 1: Menyampaikan, Transmisi & Komunikasi
+ * Kosakata: 传达 (chuándá), 传输 (chuánshū), 通信 (tōngxìn)
+ */
+
+val bab234Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u234_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传达",
+        targetPinyin = "chuándá",
+        targetTranslation = "menyampaikan",
+        correctAnswer = "menyampaikan",
+        audioToSpeak = "传达",
+        pictureOptions = listOf(
+                        PictureOption("u234_s1_p1_p1_1", "menyampaikan", "", R.drawable.art_two_friends, true),
+            PictureOption("u234_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u234_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传输",
+        targetPinyin = "chuánshū",
+        targetTranslation = "mengirimkan / transmisi",
+        correctAnswer = "mengirimkan / transmisi",
+        audioToSpeak = "传输",
+        pictureOptions = listOf(
+                        PictureOption("u234_s1_p1_p2_1", "mengirimkan / transmisi", "", R.drawable.art_trans_go, true),
+            PictureOption("u234_s1_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u234_s1_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u234_s1_p1_q3_1", "传达", "chuándá", "menyampaikan"),
+            MatchPairItem("u234_s1_p1_q3_2", "传输", "chuánshū", "mengirimkan / transmisi"),
+            MatchPairItem("u234_s1_p1_q3_3", "通信", "tōngxìn", "komunikasi"),
+            MatchPairItem("u234_s1_p1_q3_4", "频道", "píndào", "saluran / kanal")
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyampaikan",
+        sentenceWithBlank = "传达 (________)",
+        targetHanzi = "传达",
+        targetPinyin = "chuándá",
+        correctAnswer = "chuanda",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "d", "e", "i", "o", "b", "g", "j"),
+        audioToSpeak = "传达"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengirimkan / transmisi",
+        sentenceWithBlank = "传输 (________)",
+        targetHanzi = "传输",
+        targetPinyin = "chuánshū",
+        correctAnswer = "chuanshu",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "s", "e", "i", "o", "b", "d", "g"),
+        audioToSpeak = "传输"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 帮我 把 这个 通知 传达 给 大家",
+        targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        options = listOf(
+            "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        audioToSpeak = "请帮我把这个通知传达给大家。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "光纤 让 数据 传输 速度 变得 很 快",
+        targetPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
+        targetTranslation = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+        options = listOf(
+            "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+        audioToSpeak = "光纤让数据传输速度变得很快。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 帮我 把 这个 通知 传达 给 大家",
+        targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        sentenceWithBlank = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang. (arti 传达 = ________)",
+        options = listOf("menyampaikan", "mengirimkan", "komunikasi", "saluran"),
+        correctAnswer = "menyampaikan",
+        audioToSpeak = "请帮我把这个通知传达给大家。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        targetHanzi = "请 帮我 把 这个 通知 传达 给 大家",
+        targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        wordChips = listOf("请:Qǐng", "帮我:bāngwǒ", "把:bǎ", "这个:zhège", "通知:tōngzhī", "传达:chuándá", "给:gěi", "大家:dàjiā"),
+        correctAnswer = "请,帮我,把,这个,通知,传达,给,大家",
+        illustrationRes = 0,
+        audioToSpeak = "请帮我把这个通知传达给大家。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+        targetHanzi = "光纤 让 数据 传输 速度 变得 很 快",
+        targetPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
+        wordChips = listOf("光纤:Guāngxiān", "让:ràng", "数据:shùjù", "传输:chuánshū", "速度:sùdù", "变得:biànde", "很:hěn", "快:kuài"),
+        correctAnswer = "光纤,让,数据,传输,速度,变得,很,快",
+        audioToSpeak = "光纤让数据传输速度变得很快。"
+    )
+)
+
+val bab234Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u234_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传输",
+        targetPinyin = "chuánshū",
+        targetTranslation = "mengirimkan / transmisi",
+        correctAnswer = "mengirimkan / transmisi",
+        audioToSpeak = "传输",
+        pictureOptions = listOf(
+                        PictureOption("u234_s1_p2_p1_1", "mengirimkan / transmisi", "", R.drawable.art_trans_go, true),
+            PictureOption("u234_s1_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u234_s1_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "通信",
+        targetPinyin = "tōngxìn",
+        targetTranslation = "komunikasi",
+        correctAnswer = "komunikasi",
+        audioToSpeak = "通信",
+        pictureOptions = listOf(
+                        PictureOption("u234_s1_p2_p2_1", "komunikasi", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u234_s1_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u234_s1_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u234_s1_p2_q3_1", "传输", "chuánshū", "mengirimkan / transmisi"),
+            MatchPairItem("u234_s1_p2_q3_2", "通信", "tōngxìn", "komunikasi"),
+            MatchPairItem("u234_s1_p2_q3_3", "传达", "chuándá", "menyampaikan"),
+            MatchPairItem("u234_s1_p2_q3_4", "频道", "píndào", "saluran / kanal")
+        )
+    ),
+    Exercise(
+        id = "u234_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengirimkan / transmisi",
+        sentenceWithBlank = "传输 (________)",
+        targetHanzi = "传输",
+        targetPinyin = "chuánshū",
+        correctAnswer = "chuanshu",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "s", "e", "i", "o", "b", "d", "g"),
+        audioToSpeak = "传输"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "komunikasi",
+        sentenceWithBlank = "通信 (________)",
+        targetHanzi = "通信",
+        targetPinyin = "tōngxìn",
+        correctAnswer = "tongxin",
+        keyboardKeys = listOf("t", "o", "n", "g", "x", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "通信"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "卫星 通信 让 远洋 船只 随时 联系",
+        targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
+        targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
+        options = listOf(
+            "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
+        audioToSpeak = "卫星通信让远洋船只随时联系。"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "用 蓝牙 传输 照片 非常 方便",
+        targetPinyin = "Yòng lányá chuánshū zhàopiàn fēicháng fāngbiàn",
+        targetTranslation = "Mengirim foto menggunakan Bluetooth sangat praktis.",
+        options = listOf(
+            "Mengirim foto menggunakan Bluetooth sangat praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mengirim foto menggunakan Bluetooth sangat praktis.",
+        audioToSpeak = "用蓝牙传输照片非常方便。"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "卫星 通信 让 远洋 船只 随时 联系",
+        targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
+        targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
+        sentenceWithBlank = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja. (arti 传输 = ________)",
+        options = listOf("mengirimkan", "menyampaikan", "komunikasi", "saluran"),
+        correctAnswer = "mengirimkan",
+        audioToSpeak = "卫星通信让远洋船只随时联系。"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
+        targetHanzi = "卫星 通信 让 远洋 船只 随时 联系",
+        targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
+        wordChips = listOf("卫星:Wèixīng", "通信:tōngxìn", "让:ràng", "远洋:yuǎnyáng", "船只:chuánzhī", "随时:suíshí", "联系:liánxì"),
+        correctAnswer = "卫星,通信,让,远洋,船只,随时,联系",
+        illustrationRes = 0,
+        audioToSpeak = "卫星通信让远洋船只随时联系。"
+    ),
+    Exercise(
+        id = "u234_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mengirim foto menggunakan Bluetooth sangat praktis.",
+        targetHanzi = "用 蓝牙 传输 照片 非常 方便",
+        targetPinyin = "Yòng lányá chuánshū zhàopiàn fēicháng fāngbiàn",
+        wordChips = listOf("用:Yòng", "蓝牙:lányá", "传输:chuánshū", "照片:zhàopiàn", "非常:fēicháng", "方便:fāngbiàn"),
+        correctAnswer = "用,蓝牙,传输,照片,非常,方便",
+        audioToSpeak = "用蓝牙传输照片非常方便。"
+    )
+)

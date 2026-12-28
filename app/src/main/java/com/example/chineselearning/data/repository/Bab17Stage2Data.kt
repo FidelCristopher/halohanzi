@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 17 - Stage 2: Suami & Istri
+ * Kosakata: 丈夫 (zhàngfu), 妻子 (qīzi)
+ */
 
 val bab17Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (男孩儿 -> anak laki-laki)
     Exercise(
         id = "u17_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "男孩儿",
-        targetPinyin = "nánháiér",
-        targetTranslation = "anak laki-laki",
-        correctAnswer = "anak laki-laki",
-        audioToSpeak = "男孩儿",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        targetTranslation = "suami",
+        correctAnswer = "suami",
+        audioToSpeak = "丈夫",
         pictureOptions = listOf(
-            PictureOption("u17_s2_p1_opt1", "anak laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s2_p1_opt2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u17_s2_p1_opt3", "ayah", "", R.drawable.art_fam_father, false),
-            PictureOption("u17_s2_p1_opt4", "ibu", "", R.drawable.ic_fam_mother, false)
+                        PictureOption("u17_s2_p1_p1_1", "suami", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s2_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u17_s2_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Anak laki-laki itu adalah siapa?)
     Exercise(
         id = "u17_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Anak laki-laki itu siapa?",
-        targetHanzi = "那个 男孩儿 是 谁？",
-        targetPinyin = "Nàge nánháiér shì shéi?",
-        wordChips = listOf("那个:nàge", "男孩儿:nánháiér", "是:shì", "谁？:shéi?", "女孩儿:nǚháiér"),
-        correctAnswer = "那个,男孩儿,是,谁？",
-        audioToSpeak = "那个男孩儿是谁？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        targetTranslation = "istri",
+        correctAnswer = "istri",
+        audioToSpeak = "妻子",
+        pictureOptions = listOf(
+                        PictureOption("u17_s2_p1_p2_1", "istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u17_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Laki-laki & Perempuan)
     Exercise(
         id = "u17_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u17_s2_p1_m1", "男孩儿", "nánháiér", "anak laki-laki"),
-            MatchPairItem("u17_s2_p1_m2", "女孩儿", "nǚháiér", "anak perempuan"),
-            MatchPairItem("u17_s2_p1_m3", "那个", "nàge", "yang itu"),
-            MatchPairItem("u17_s2_p1_m4", "漂亮", "piàoliang", "cantik")
+            MatchPairItem("u17_s2_p1_q3_1", "丈夫", "zhàngfu", "suami"),
+            MatchPairItem("u17_s2_p1_q3_2", "妻子", "qīzi", "istri"),
+            MatchPairItem("u17_s2_p1_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s2_p1_q3_4", "奶奶", "nǎinai", "nenek")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (anak laki-laki -> nánháiér)
     Exercise(
         id = "u17_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "anak laki-laki",
-        sentenceWithBlank = "男孩儿 (________)",
-        targetHanzi = "男孩儿",
-        targetPinyin = "nánháiér",
-        correctAnswer = "nanhair",
-        keyboardKeys = listOf("n", "a", "h", "i", "r", "e", "o", "u", "b", "d", "g", "j"),
-        audioToSpeak = "男孩儿"
+        targetTranslation = "suami",
+        sentenceWithBlank = "丈夫 (________)",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        correctAnswer = "zhangfu",
+        keyboardKeys = listOf("z", "h", "a", "n", "g", "f", "u", "e", "i", "o", "b", "d"),
+        audioToSpeak = "丈夫"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u17_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Anak perempuan itu sangat cantik.",
-        targetHanzi = "那个 女孩儿 很 漂亮。",
-        targetPinyin = "Nàge nǚháiér hěn piàoliang.",
-        wordChips = listOf("那个:nàge", "女孩儿:nǚháiér", "很:hěn", "漂亮。:piàoliang.", "男孩儿:nánháiér"),
-        correctAnswer = "那个,女孩儿,很,漂亮。",
-        illustrationRes = 0,
-        audioToSpeak = "那个女孩儿很漂亮。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "istri",
+        sentenceWithBlank = "妻子 (________)",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        correctAnswer = "qizi",
+        keyboardKeys = listOf("q", "i", "z", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "妻子"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u17_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "前面 有 一 个 小 女孩儿。",
-        targetPinyin = "Qiánmiàn yǒu yí gè xiǎo nǚháiér.",
-        targetTranslation = "Di depan ada seorang anak perempuan kecil.",
-        correctAnswer = "Qiánmiàn yǒu yí gè xiǎo nǚháiér.\n前面 有 一 个 小 女孩儿。",
+        targetHanzi = "她 丈夫 是 医生",
+        targetPinyin = "Tā zhàngfu shì yīshēng",
+        targetTranslation = "Suaminya adalah dokter.",
         options = listOf(
-            "Qiánmiàn yǒu yí gè xiǎo nǚháiér.\n前面 有 一 个 小 女孩儿。",
-            "Hòumiàn yǒu yí gè xiǎo nǚháiér.\n后面 有 一 个 小 女孩儿。",
-            "Qiánmiàn yǒu yí gè xiǎo nánháiér.\n前面 有 一 个 小 男孩儿。"
+            "Suaminya adalah dokter.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "前面有一个小女孩儿。"
+        correctAnswer = "Suaminya adalah dokter.",
+        audioToSpeak = "她丈夫是医生。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (女孩儿 -> anak perempuan)
     Exercise(
         id = "u17_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "女孩儿",
-        targetPinyin = "nǚháiér",
-        targetTranslation = "anak perempuan",
-        correctAnswer = "anak perempuan",
-        audioToSpeak = "女孩儿",
-        pictureOptions = listOf(
-            PictureOption("u17_s2_p1_opt7_1", "anak perempuan", "", R.drawable.art_child_girl, true),
-            PictureOption("u17_s2_p1_opt7_2", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u17_s2_p1_opt7_3", "ayah", "", R.drawable.art_fam_father, false),
-            PictureOption("u17_s2_p1_opt7_4", "ibu", "", R.drawable.ic_fam_mother, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 妻子 很 温柔",
+        targetPinyin = "Tā qīzi hěn wēnróu",
+        targetTranslation = "Istrinya sangat lembut.",
+        options = listOf(
+            "Istrinya sangat lembut.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Istrinya sangat lembut.",
+        audioToSpeak = "他妻子很温柔。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (anak perempuan -> nǚháiér)
     Exercise(
         id = "u17_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "anak perempuan",
-        sentenceWithBlank = "女孩儿 (________)",
-        targetHanzi = "女孩儿",
-        targetPinyin = "nǚháiér",
-        correctAnswer = "nvhair",
-        keyboardKeys = listOf("n", "v", "h", "a", "i", "r", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "女孩儿"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "她 丈夫 是 医生",
+        targetPinyin = "Tā zhàngfu shì yīshēng",
+        targetTranslation = "Suaminya adalah dokter.",
+        sentenceWithBlank = "Suaminya adalah dokter. (arti 丈夫 = ________)",
+        options = listOf("suami", "kakek", "nenek", "istri"),
+        correctAnswer = "suami",
+        audioToSpeak = "她丈夫是医生。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dua anak laki-laki sedang bermain sepak bola.)
     Exercise(
         id = "u17_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dua anak laki-laki bermain bola.",
-        targetHanzi = "两个 男孩儿 在 踢 足球。",
-        targetPinyin = "Liǎng gè nánháiér zài tī zúqiú.",
-        wordChips = listOf("两个:liǎng gè", "男孩儿:nánháiér", "在:zài", "踢:tī", "足球。:zúqiú.", "女孩儿:nǚháiér"),
-        correctAnswer = "两个,男孩儿,在,踢,足球。",
-        audioToSpeak = "两个男孩儿在踢足球。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Suaminya adalah dokter.",
+        targetHanzi = "她 丈夫 是 医生",
+        targetPinyin = "Tā zhàngfu shì yīshēng",
+        wordChips = listOf("她:Tā", "丈夫:zhàngfu", "是:shì", "医生:yīshēng"),
+        correctAnswer = "她,丈夫,是,医生",
+        illustrationRes = 0,
+        audioToSpeak = "她丈夫是医生。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Anak Laki & Perempuan)
     Exercise(
-        id = "u17_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u17_s2_p1_m10_1", "男孩儿", "nánháiér", "anak laki-laki"),
-            MatchPairItem("u17_s2_p1_m10_2", "女孩儿", "nǚháiér", "anak perempuan"),
-            MatchPairItem("u17_s2_p1_m10_3", "足球", "zúqiú", "sepak bola"),
-            MatchPairItem("u17_s2_p1_m10_4", "前面", "qiánmiàn", "di depan")
-        )
+        id = "u17_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Istrinya sangat lembut.",
+        targetHanzi = "他 妻子 很 温柔",
+        targetPinyin = "Tā qīzi hěn wēnróu",
+        wordChips = listOf("他:Tā", "妻子:qīzi", "很:hěn", "温柔:wēnróu"),
+        correctAnswer = "他,妻子,很,温柔",
+        audioToSpeak = "他妻子很温柔。"
     )
 )
 
 val bab17Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (小孩儿 -> anak kecil / bocah)
     Exercise(
         id = "u17_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "小孩儿",
-        targetPinyin = "xiǎoháiér",
-        targetTranslation = "anak kecil / bocah",
-        correctAnswer = "anak kecil / bocah",
-        audioToSpeak = "小孩儿",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        targetTranslation = "suami",
+        correctAnswer = "suami",
+        audioToSpeak = "丈夫",
         pictureOptions = listOf(
-            PictureOption("u17_s2_p2_opt1", "anak kecil", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s2_p2_opt2", "ayah", "", R.drawable.art_fam_father, false),
-            PictureOption("u17_s2_p2_opt3", "pria dewasa", "", R.drawable.art_work_gentleman, false),
-            PictureOption("u17_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u17_s2_p2_p1_1", "suami", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u17_s2_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Bocah itu sedang bermain di kamar.)
     Exercise(
         id = "u17_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Bocah itu bermain di kamar.",
-        targetHanzi = "小孩儿 在 房间 里 玩。",
-        targetPinyin = "Xiǎoháiér zài fángjiān lǐ wán.",
-        wordChips = listOf("小孩儿:xiǎoháiér", "在:zài", "房间:fángjiān", "里:lǐ", "玩。:wán.", "看书:kànshū"),
-        correctAnswer = "小孩儿,在,房间,里,玩。",
-        audioToSpeak = "小孩儿在房间里玩。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        targetTranslation = "istri",
+        correctAnswer = "istri",
+        audioToSpeak = "妻子",
+        pictureOptions = listOf(
+                        PictureOption("u17_s2_p2_p2_1", "istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s2_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u17_s2_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Bocah & Ruangan)
     Exercise(
-        id = "u17_s2_p2_m3",
+        id = "u17_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u17_s2_p2_m1", "小孩儿", "xiǎoháiér", "bocah / anak kecil"),
-            MatchPairItem("u17_s2_p2_m2", "房间", "fángjiān", "kamar / ruangan"),
-            MatchPairItem("u17_s2_p2_m3", "玩", "wán", "bermain"),
-            MatchPairItem("u17_s2_p2_m4", "很多", "hěn duō", "banyak")
+            MatchPairItem("u17_s2_p2_q3_1", "丈夫", "zhàngfu", "suami"),
+            MatchPairItem("u17_s2_p2_q3_2", "妻子", "qīzi", "istri"),
+            MatchPairItem("u17_s2_p2_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s2_p2_q3_4", "奶奶", "nǎinai", "nenek")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (anak kecil -> xiǎoháiér)
     Exercise(
         id = "u17_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "anak kecil / bocah",
-        sentenceWithBlank = "小孩儿 (________)",
-        targetHanzi = "小孩儿",
-        targetPinyin = "xiǎoháiér",
-        correctAnswer = "xiaohair",
-        keyboardKeys = listOf("x", "i", "a", "o", "h", "r", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "小孩儿"
+        targetTranslation = "suami",
+        sentenceWithBlank = "丈夫 (________)",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        correctAnswer = "zhangfu",
+        keyboardKeys = listOf("z", "h", "a", "n", "g", "f", "u", "e", "i", "o", "b", "d"),
+        audioToSpeak = "丈夫"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u17_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tiga bocah itu sangat senang.",
-        targetHanzi = "三个 小孩儿 都 很 高兴。",
-        targetPinyin = "Sān gè xiǎoháiér dōu hěn gāoxìng.",
-        wordChips = listOf("三个:sān gè", "小孩儿:xiǎoháiér", "都:dōu", "很:hěn", "高兴。:gāoxìng.", "一个:yí gè"),
-        correctAnswer = "三个,小孩儿,都,很,高兴。",
-        illustrationRes = 0,
-        audioToSpeak = "三个小孩儿都很高兴。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "istri",
+        sentenceWithBlank = "妻子 (________)",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        correctAnswer = "qizi",
+        keyboardKeys = listOf("q", "i", "z", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "妻子"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u17_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "公园 里 有 很多 小孩儿。",
-        targetPinyin = "Gōngyuán lǐ yǒu hěn duō xiǎoháiér.",
-        targetTranslation = "Di dalam taman ada banyak anak kecil.",
-        correctAnswer = "Gōngyuán lǐ yǒu hěn duō xiǎoháiér.\n公园 里 有 很多 小孩儿。",
+        targetHanzi = "王先生 和 妻子 一起 来 旅游",
+        targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
+        targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
         options = listOf(
-            "Gōngyuán lǐ yǒu hěn duō xiǎoháiér.\n公园 里 有 很多 小孩儿。",
-            "Gōngyuán lǐ méiyǒu xiǎoháiér.\n公园 里 没有 小孩儿。",
-            "Xuéxiào lǐ yǒu hěn duō xiǎoháiér.\n学校 里 有 很多 小孩儿。"
+            "Bapak Wang dan istrinya datang berwisata bersama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "公园里有很多小孩儿。"
+        correctAnswer = "Bapak Wang dan istrinya datang berwisata bersama.",
+        audioToSpeak = "王先生和妻子一起来旅游。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (小孩儿 -> anak kecil)
     Exercise(
         id = "u17_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "小孩儿",
-        targetPinyin = "xiǎoháiér",
-        targetTranslation = "anak kecil",
-        correctAnswer = "anak kecil",
-        audioToSpeak = "小孩儿",
-        pictureOptions = listOf(
-            PictureOption("u17_s2_p2_opt7_1", "anak kecil", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s2_p2_opt7_2", "wanita", "", R.drawable.ic_work_lady, false),
-            PictureOption("u17_s2_p2_opt7_3", "pria", "", R.drawable.art_work_gentleman, false),
-            PictureOption("u17_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她丈夫 每天 下班 后都 帮忙 做饭",
+        targetPinyin = "Tāzhàngfu měitiān xiàbān hòudōu bāngmáng zuòfàn",
+        targetTranslation = "Suaminya setiap pulang kerja selalu membantu memasak.",
+        options = listOf(
+            "Suaminya setiap pulang kerja selalu membantu memasak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Suaminya setiap pulang kerja selalu membantu memasak.",
+        audioToSpeak = "她丈夫每天下班后都帮忙做饭。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (anak kecil -> xiǎoháiér)
     Exercise(
         id = "u17_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "anak kecil",
-        sentenceWithBlank = "小孩儿 (________)",
-        targetHanzi = "小孩儿",
-        targetPinyin = "xiǎoháiér",
-        correctAnswer = "xiaohair",
-        keyboardKeys = listOf("x", "i", "a", "o", "h", "r", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "小孩儿"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "王先生 和 妻子 一起 来 旅游",
+        targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
+        targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
+        sentenceWithBlank = "Bapak Wang dan istrinya datang berwisata bersama. (arti 丈夫 = ________)",
+        options = listOf("suami", "kakek", "nenek", "istri"),
+        correctAnswer = "suami",
+        audioToSpeak = "王先生和妻子一起来旅游。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Anak kecil suka makan buah apel.)
     Exercise(
         id = "u17_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Anak kecil suka makan apel.",
-        targetHanzi = "小孩儿 喜欢 吃 苹果。",
-        targetPinyin = "Xiǎoháiér xǐhuan chī píngguǒ.",
-        wordChips = listOf("小孩儿:xiǎoháiér", "喜欢:xǐhuan", "吃:chī", "苹果。:píngguǒ.", "西瓜:xīguā"),
-        correctAnswer = "小孩儿,喜欢,吃,苹果。",
-        audioToSpeak = "小孩儿喜欢吃苹果。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
+        targetHanzi = "王先生 和 妻子 一起 来 旅游",
+        targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
+        wordChips = listOf("王先生:Wángxiānsheng", "和:hé", "妻子:qīzi", "一起:yìqǐ", "来:lái", "旅游:lǚyóu"),
+        correctAnswer = "王先生,和,妻子,一起,来,旅游",
+        illustrationRes = 0,
+        audioToSpeak = "王先生和妻子一起来旅游。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Generasi Anak)
     Exercise(
-        id = "u17_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u17_s2_p2_m10_1", "小孩儿", "xiǎoháiér", "anak kecil"),
-            MatchPairItem("u17_s2_p2_m10_2", "吃苹果", "chī píngguǒ", "makan apel"),
-            MatchPairItem("u17_s2_p2_m10_3", "在玩", "zài wán", "sedang main"),
-            MatchPairItem("u17_s2_p2_m10_4", "公园", "gōngyuán", "taman")
-        )
+        id = "u17_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Suaminya setiap pulang kerja selalu membantu memasak.",
+        targetHanzi = "她丈夫 每天 下班 后都 帮忙 做饭",
+        targetPinyin = "Tāzhàngfu měitiān xiàbān hòudōu bāngmáng zuòfàn",
+        wordChips = listOf("她丈夫:Tāzhàngfu", "每天:měitiān", "下班:xiàbān", "后都:hòudōu", "帮忙:bāngmáng", "做饭:zuòfàn"),
+        correctAnswer = "她丈夫,每天,下班,后都,帮忙,做饭",
+        audioToSpeak = "她丈夫每天下班后都帮忙做饭。"
     )
 )

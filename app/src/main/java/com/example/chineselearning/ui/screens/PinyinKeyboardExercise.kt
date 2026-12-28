@@ -402,7 +402,8 @@ fun PinyinKeyboardExercise(
                     text = exercise.targetTranslation,
                     preferredWords = preferredWords,
                     ttsManager = ttsManager,
-                    hidePinyin = true,
+                    hidePinyin = false,
+                    exerciseContext = exercise,
                     fontSize = 19.sp,
                     color = DeepNavy,
                     modifier = Modifier

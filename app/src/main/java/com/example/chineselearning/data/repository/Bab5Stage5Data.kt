@@ -1,105 +1,16 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 5 - Stage 5: Tidur & Beristirahat
+ * Kosakata: 睡觉 (shuìjiào), 睡 (shuì), 休息 (xiūxi)
+ */
 
 val bab5Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (早上 -> pagi)
     Exercise(
         id = "u5_s5_p1_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "早上",
-        targetPinyin = "zǎoshang",
-        targetTranslation = "pagi",
-        correctAnswer = "pagi",
-        audioToSpeak = "早上",
-        pictureOptions = listOf(
-            PictureOption("u5_s5_p1_opt1", "pagi", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s5_p1_opt2", "malam", "", R.drawable.ic_moon_night, false),
-            PictureOption("u5_s5_p1_opt3", "siang", "", R.drawable.ic_sun_noon, false),
-            PictureOption("u5_s5_p1_opt4", "sore", "", R.drawable.ic_sun_afternoon, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Saya jam tujuh pagi bangun tidur.)
-    Exercise(
-        id = "u5_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya jam tujuh pagi bangun.",
-        targetHanzi = "我 早上 七 点 起床。",
-        targetPinyin = "Wǒ zǎoshang qī diǎn qǐchuáng.",
-        wordChips = listOf("我:wǒ", "早上:zǎoshang", "七:qī", "点:diǎn", "起床:qǐchuáng", "晚上:wǎnshang"),
-        correctAnswer = "我,早上,七,点,起床",
-        audioToSpeak = "我早上七点起床。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman Waktu & Aksi Bab 5)
-    Exercise(
-        id = "u5_s5_p1_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u5_s5_p1_m1", "早上", "zǎoshang", "pagi"),
-            MatchPairItem("u5_s5_p1_m2", "中午", "zhōngwǔ", "siang"),
-            MatchPairItem("u5_s5_p1_m3", "晚上", "wǎnshang", "malam"),
-            MatchPairItem("u5_s5_p1_m4", "起床", "qǐchuáng", "bangun tidur")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (bangun tidur -> qǐchuáng)
-    Exercise(
-        id = "u5_s5_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bangun tidur",
-        sentenceWithBlank = "起床 (________)",
-        targetHanzi = "起床",
-        targetPinyin = "qǐchuáng",
-        correctAnswer = "qichuang",
-        keyboardKeys = listOf("q", "i", "c", "h", "u", "a", "n", "g", "e", "o", "b"),
-        audioToSpeak = "起床"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u5_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya sedang makan malam.",
-        targetHanzi = "我 正在 吃 晚饭。",
-        targetPinyin = "Wǒ zhèngzài chī wǎnfàn.",
-        wordChips = listOf("我:wǒ", "正在:zhèngzài", "吃:chī", "晚饭:wǎnfàn", "早饭:zǎofàn", "他:tā"),
-        correctAnswer = "我,正在,吃,晚饭",
-        illustrationRes = 0,
-        audioToSpeak = "我正在吃晚饭。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u5_s5_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 晚上 十 点 睡觉。",
-        targetPinyin = "Tā wǎnshang shí diǎn shuìjiào.",
-        targetTranslation = "Dia jam sepuluh malam tidur.",
-        correctAnswer = "Tā wǎnshang shí diǎn shuìjiào.\n他 晚上 十 点 睡觉。",
-        options = listOf(
-            "Tā wǎnshang shí diǎn shuìjiào.\n他 晚上 十 点 睡觉。",
-            "Wǒ wǎnshang shí diǎn shuìjiào.\n我 晚上 十 点 睡觉。",
-            "Tā zǎoshang shí diǎn qǐchuáng.\n他 早上 十 点 起床。"
-        ),
-        audioToSpeak = "他晚上十点睡觉。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (睡觉 -> tidur)
-    Exercise(
-        id = "u5_s5_p1_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "睡觉",
@@ -108,16 +19,40 @@ val bab5Stage5Part1Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡觉",
         pictureOptions = listOf(
-            PictureOption("u5_s5_p1_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
-            PictureOption("u5_s5_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u5_s5_p1_opt7_3", "minum", "", R.drawable.art_action_drink, false),
-            PictureOption("u5_s5_p1_opt7_4", "membaca buku", "", R.drawable.ic_action_reading, false)
+                        PictureOption("u5_s5_p1_p1_1", "tidur", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s5_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u5_s5_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tidur -> shuìjiào)
     Exercise(
-        id = "u5_s5_p1_q8",
+        id = "u5_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "睡",
+        targetPinyin = "shuì",
+        targetTranslation = "tidur (singkat)",
+        correctAnswer = "tidur (singkat)",
+        audioToSpeak = "睡",
+        pictureOptions = listOf(
+                        PictureOption("u5_s5_p1_p2_1", "tidur (singkat)", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s5_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u5_s5_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
+    ),
+    Exercise(
+        id = "u5_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u5_s5_p1_q3_1", "睡觉", "shuìjiào", "tidur"),
+            MatchPairItem("u5_s5_p1_q3_2", "睡", "shuì", "tidur (singkat)"),
+            MatchPairItem("u5_s5_p1_q3_3", "早上", "zǎoshang", "pagi hari"),
+            MatchPairItem("u5_s5_p1_q3_4", "早", "zǎo", "pagi / awal")
+        )
+    ),
+    Exercise(
+        id = "u5_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "tidur",
@@ -125,185 +60,222 @@ val bab5Stage5Part1Exercises = listOf(
         targetHanzi = "睡觉",
         targetPinyin = "shuìjiào",
         correctAnswer = "shuijiao",
-        keyboardKeys = listOf("s", "h", "u", "i", "j", "a", "o", "e", "b", "d", "g"),
+        keyboardKeys = listOf("s", "h", "u", "i", "j", "a", "o", "e", "b", "d", "g", "l"),
         audioToSpeak = "睡觉"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Siang jam dua belas makan siang.)
+    Exercise(
+        id = "u5_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidur (singkat)",
+        sentenceWithBlank = "睡 (________)",
+        targetHanzi = "睡",
+        targetPinyin = "shuì",
+        correctAnswer = "shui",
+        keyboardKeys = listOf("s", "h", "u", "i", "a", "e", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "睡"
+    ),
+    Exercise(
+        id = "u5_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "太 晚 了 快 睡觉",
+        targetPinyin = "Tài wǎn le kuài shuìjiào",
+        targetTranslation = "Sudah malam sekali, cepat tidur.",
+        options = listOf(
+            "Sudah malam sekali, cepat tidur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sudah malam sekali, cepat tidur.",
+        audioToSpeak = "太晚了快睡觉。"
+    ),
+    Exercise(
+        id = "u5_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "累 了 就 休息 吧",
+        targetPinyin = "Lèi le jiù xiūxi ba",
+        targetTranslation = "Kalau lelah istirahat saja ya.",
+        options = listOf(
+            "Kalau lelah istirahat saja ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kalau lelah istirahat saja ya.",
+        audioToSpeak = "累了就休息吧。"
+    ),
+    Exercise(
+        id = "u5_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "太 晚 了 快 睡觉",
+        targetPinyin = "Tài wǎn le kuài shuìjiào",
+        targetTranslation = "Sudah malam sekali, cepat tidur.",
+        sentenceWithBlank = "Sudah malam sekali, cepat tidur. (arti 睡觉 = ________)",
+        options = listOf("tidur", "pagi hari", "pagi", "pagi menjelang siang"),
+        correctAnswer = "tidur",
+        audioToSpeak = "太晚了快睡觉。"
+    ),
     Exercise(
         id = "u5_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Siang jam 12 makan siang.",
-        targetHanzi = "中午 十二 点 吃 午饭。",
-        targetPinyin = "Zhōngwǔ shí'èr diǎn chī wǔfàn.",
-        wordChips = listOf("中午:zhōngwǔ", "十二:shí'èr", "点:diǎn", "吃:chī", "午饭:wǔfàn", "晚上:wǎnshang"),
-        correctAnswer = "中午,十二,点,吃,午饭",
-        audioToSpeak = "中午十二点吃午饭。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sudah malam sekali, cepat tidur.",
+        targetHanzi = "太 晚 了 快 睡觉",
+        targetPinyin = "Tài wǎn le kuài shuìjiào",
+        wordChips = listOf("太:Tài", "晚:wǎn", "了:le", "快:kuài", "睡觉:shuìjiào"),
+        correctAnswer = "太,晚,了,快,睡觉",
+        illustrationRes = 0,
+        audioToSpeak = "太晚了快睡觉。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Harian)
     Exercise(
         id = "u5_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u5_s5_p1_m10_1", "睡觉", "shuìjiào", "tidur"),
-            MatchPairItem("u5_s5_p1_m10_2", "休息", "xiūxi", "istirahat"),
-            MatchPairItem("u5_s5_p1_m10_3", "早饭", "zǎofàn", "sarapan"),
-            MatchPairItem("u5_s5_p1_m10_4", "午饭", "wǔfàn", "makan siang")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kalau lelah istirahat saja ya.",
+        targetHanzi = "累 了 就 休息 吧",
+        targetPinyin = "Lèi le jiù xiūxi ba",
+        wordChips = listOf("累:Lèi", "了:le", "就:jiù", "休息:xiūxi", "吧:ba"),
+        correctAnswer = "累,了,就,休息,吧",
+        audioToSpeak = "累了就休息吧。"
     )
 )
 
 val bab5Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (早饭 -> sarapan)
     Exercise(
         id = "u5_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "早饭",
-        targetPinyin = "zǎofàn",
-        targetTranslation = "sarapan",
-        correctAnswer = "sarapan",
-        audioToSpeak = "早饭",
+        targetHanzi = "睡",
+        targetPinyin = "shuì",
+        targetTranslation = "tidur (singkat)",
+        correctAnswer = "tidur (singkat)",
+        audioToSpeak = "睡",
         pictureOptions = listOf(
-            PictureOption("u5_s5_p2_opt1", "sarapan", "", R.drawable.ic_meal_breakfast, true),
-            PictureOption("u5_s5_p2_opt2", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s5_p2_opt3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u5_s5_p2_opt4", "beristirahat", "", R.drawable.ic_action_rest, false)
+                        PictureOption("u5_s5_p2_p1_1", "tidur (singkat)", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s5_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u5_s5_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kamu sedang apa?)
     Exercise(
         id = "u5_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu sedang apa?",
-        targetHanzi = "你 正在 做 什么？",
-        targetPinyin = "Nǐ zhèngzài zuò shénme?",
-        wordChips = listOf("你:nǐ", "正在:zhèngzài", "做:zuò", "什么:shénme", "他:tā", "在:zài"),
-        correctAnswer = "你,正在,做,什么",
-        audioToSpeak = "你正在做什么？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "休息",
+        targetPinyin = "xiūxi",
+        targetTranslation = "istirahat",
+        correctAnswer = "istirahat",
+        audioToSpeak = "休息",
+        pictureOptions = listOf(
+                        PictureOption("u5_s5_p2_p2_1", "istirahat", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u5_s5_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman Akhir Bab 5)
     Exercise(
         id = "u5_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u5_s5_p2_m1", "正在", "zhèngzài", "sedang"),
-            MatchPairItem("u5_s5_p2_m2", "一下", "yíxià", "sebentar"),
-            MatchPairItem("u5_s5_p2_m3", "晚饭", "wǎnfàn", "makan malam"),
-            MatchPairItem("u5_s5_p2_m4", "看书", "kànshū", "membaca buku")
+            MatchPairItem("u5_s5_p2_q3_1", "睡", "shuì", "tidur (singkat)"),
+            MatchPairItem("u5_s5_p2_q3_2", "休息", "xiūxi", "istirahat"),
+            MatchPairItem("u5_s5_p2_q3_3", "早上", "zǎoshang", "pagi hari"),
+            MatchPairItem("u5_s5_p2_q3_4", "早", "zǎo", "pagi / awal")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sedang -> zhèngzài)
     Exercise(
         id = "u5_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sedang",
-        sentenceWithBlank = "正在 (________)",
-        targetHanzi = "正在",
-        targetPinyin = "zhèngzài",
-        correctAnswer = "zhengzai",
-        keyboardKeys = listOf("z", "h", "e", "n", "g", "a", "i", "o", "u", "b", "d"),
-        audioToSpeak = "正在"
+        targetTranslation = "tidur (singkat)",
+        sentenceWithBlank = "睡 (________)",
+        targetHanzi = "睡",
+        targetPinyin = "shuì",
+        correctAnswer = "shui",
+        keyboardKeys = listOf("s", "h", "u", "i", "a", "e", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "睡"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u5_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Istirahatlah sebentar.",
-        targetHanzi = "你 休息 一下 吧。",
-        targetPinyin = "Nǐ xiūxi yíxià ba.",
-        wordChips = listOf("你:nǐ", "休息:xiūxi", "一下:yíxià", "吧:ba", "我:wǒ", "去:qù"),
-        correctAnswer = "你,休息,一下,吧",
-        illustrationRes = 0,
-        audioToSpeak = "你休息一下吧。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "istirahat",
+        sentenceWithBlank = "休息 (________)",
+        targetHanzi = "休息",
+        targetPinyin = "xiūxi",
+        correctAnswer = "xiuxi",
+        keyboardKeys = listOf("x", "i", "u", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "休息"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u5_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 早上 八 点 吃 早饭。",
-        targetPinyin = "Wǒ zǎoshang bā diǎn chī zǎofàn.",
-        targetTranslation = "Saya jam delapan pagi makan sarapan.",
-        correctAnswer = "Wǒ zǎoshang bā diǎn chī zǎofàn.\n我 早上 八 点 吃 早饭。",
+        targetHanzi = "昨晚 我睡 了 八 个 小时",
+        targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
+        targetTranslation = "Semalam saya tidur delapan jam.",
         options = listOf(
-            "Wǒ zǎoshang bā diǎn chī zǎofàn.\n我 早上 八 点 吃 早饭。",
-            "Tā zǎoshang bā diǎn chī zǎofàn.\n他 早上 八 点 吃 早饭。",
-            "Wǒ wǎnshang bā diǎn chī wǎnfàn.\n我 晚上 八 点 吃 晚饭。"
+            "Semalam saya tidur delapan jam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我早上八点吃早饭。"
+        correctAnswer = "Semalam saya tidur delapan jam.",
+        audioToSpeak = "昨晚我睡了八个小时。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (休息 -> istirahat)
     Exercise(
         id = "u5_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "休息",
-        targetPinyin = "xiūxi",
-        targetTranslation = "beristirahat",
-        correctAnswer = "beristirahat",
-        audioToSpeak = "休息",
-        pictureOptions = listOf(
-            PictureOption("u5_s5_p2_opt7_1", "beristirahat", "", R.drawable.ic_action_rest, true),
-            PictureOption("u5_s5_p2_opt7_2", "bangun tidur", "", R.drawable.ic_action_wakeup, false),
-            PictureOption("u5_s5_p2_opt7_3", "membaca buku", "", R.drawable.ic_action_reading, false),
-            PictureOption("u5_s5_p2_opt7_4", "makan", "", R.drawable.art_action_eat, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "工作一 上午 了 休息 一会儿 吧",
+        targetPinyin = "Gōngzuòyí shàngwǔ le xiūxi yíhuìr ba",
+        targetTranslation = "Sudah bekerja sepanjang pagi, istirahat sebentar yuk.",
+        options = listOf(
+            "Sudah bekerja sepanjang pagi, istirahat sebentar yuk.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sudah bekerja sepanjang pagi, istirahat sebentar yuk.",
+        audioToSpeak = "工作一上午了休息一会儿吧。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sarapan -> zǎofàn)
     Exercise(
         id = "u5_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sarapan",
-        sentenceWithBlank = "早饭 (________)",
-        targetHanzi = "早饭",
-        targetPinyin = "zǎofàn",
-        correctAnswer = "zaofan",
-        keyboardKeys = listOf("z", "a", "o", "f", "n", "e", "i", "u", "b", "d", "g"),
-        audioToSpeak = "早饭"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "昨晚 我睡 了 八 个 小时",
+        targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
+        targetTranslation = "Semalam saya tidur delapan jam.",
+        sentenceWithBlank = "Semalam saya tidur delapan jam. (arti 睡 = ________)",
+        options = listOf("tidur (singkat)", "pagi hari", "pagi", "pagi menjelang siang"),
+        correctAnswer = "tidur (singkat)",
+        audioToSpeak = "昨晚我睡了八个小时。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Grand Evaluasi Aktivitas Harian)
     Exercise(
         id = "u5_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Malam ini kita makan malam bersama.",
-        targetHanzi = "今天 晚上 我们 吃 晚饭。",
-        targetPinyin = "Jīntiān wǎnshang wǒmen chī wǎnfàn.",
-        wordChips = listOf("今天:jīntiān", "晚上:wǎnshang", "我们:wǒmen", "吃:chī", "晚饭:wǎnfàn", "昨天:zuótiān"),
-        correctAnswer = "今天,晚上,我们,吃,晚饭",
-        audioToSpeak = "今天晚上我们吃晚饭。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semalam saya tidur delapan jam.",
+        targetHanzi = "昨晚 我睡 了 八 个 小时",
+        targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
+        wordChips = listOf("昨晚:Zuówǎn", "我睡:wǒshuì", "了:le", "八:bā", "个:gè", "小时:xiǎoshí"),
+        correctAnswer = "昨晚,我睡,了,八,个,小时",
+        illustrationRes = 0,
+        audioToSpeak = "昨晚我睡了八个小时。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Grand Review Bab 5)
     Exercise(
         id = "u5_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u5_s5_p2_m10_1", "起床", "qǐchuáng", "bangun tidur"),
-            MatchPairItem("u5_s5_p2_m10_2", "睡觉", "shuìjiào", "tidur"),
-            MatchPairItem("u5_s5_p2_m10_3", "吃早饭", "chī zǎofàn", "sarapan"),
-            MatchPairItem("u5_s5_p2_m10_4", "休息一下", "xiūxi yíxià", "istirahat sebentar")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sudah bekerja sepanjang pagi, istirahat sebentar yuk.",
+        targetHanzi = "工作一 上午 了 休息 一会儿 吧",
+        targetPinyin = "Gōngzuòyí shàngwǔ le xiūxi yíhuìr ba",
+        wordChips = listOf("工作一:Gōngzuòyí", "上午:shàngwǔ", "了:le", "休息:xiūxi", "一会儿:yíhuìr", "吧:ba"),
+        correctAnswer = "工作一,上午,了,休息,一会儿,吧",
+        audioToSpeak = "工作一上午了休息一会儿吧。"
     )
 )

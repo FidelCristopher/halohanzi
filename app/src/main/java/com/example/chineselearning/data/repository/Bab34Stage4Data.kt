@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 34 - Stage 4: Mangkuk, Sendok & Piring
+ * Kosakata: 碗 (wǎn), 勺子 (sháozi), 盘子 (pánzi)
+ */
 
 val bab34Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (瓶子 -> botol)
     Exercise(
         id = "u34_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "瓶子",
-        targetPinyin = "píngzi",
-        targetTranslation = "botol",
-        correctAnswer = "botol",
-        audioToSpeak = "瓶子",
+        targetHanzi = "碗",
+        targetPinyin = "wǎn",
+        targetTranslation = "mangkuk",
+        correctAnswer = "mangkuk",
+        audioToSpeak = "碗",
         pictureOptions = listOf(
-            PictureOption("u34_s4_p1_opt1", "botol", "", R.drawable.art_food_water, true),
-            PictureOption("u34_s4_p1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u34_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u34_s4_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
+                        PictureOption("u34_s4_p1_p1_1", "mangkuk", "", R.drawable.art_food_cup, true),
+            PictureOption("u34_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u34_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Buang botol kosong ke tempat sampah.)
     Exercise(
         id = "u34_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong buang botol kosong yang sudah diminum ke tong sampah.",
-        targetHanzi = "请 把 喝 完 的 空 瓶子 扔 进 垃圾桶 。",
-        targetPinyin = "Qǐng bǎ hē wán de kōng píngzi rēng jìn lājītǒng .",
-        wordChips = listOf("请:qǐng", "把:bǎ", "喝:hē", "完:wán", "的:de", "空:kōng", "瓶子:píngzi", "扔:rēng", "进:jìn", "垃圾桶:lājītǒng", "。:."),
-        correctAnswer = "请,把,喝,完,的,空,瓶子,扔,进,垃圾桶,。",
-        audioToSpeak = "请把喝完的空瓶子扔进垃圾桶。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "勺子",
+        targetPinyin = "sháozi",
+        targetTranslation = "sendok",
+        correctAnswer = "sendok",
+        audioToSpeak = "勺子",
+        pictureOptions = listOf(
+                        PictureOption("u34_s4_p1_p2_1", "sendok", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u34_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u34_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Botol & Minuman)
     Exercise(
         id = "u34_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u34_s4_p1_m1", "瓶子", "píngzi", "botol"),
-            MatchPairItem("u34_s4_p1_m2", "饮料", "yǐnliào", "minuman"),
-            MatchPairItem("u34_s4_p1_m3", "冰箱", "bīngxiāng", "kulkas"),
-            MatchPairItem("u34_s4_p1_m4", "果汁", "guǒzhī", "jus buah")
+            MatchPairItem("u34_s4_p1_q3_1", "碗", "wǎn", "mangkuk"),
+            MatchPairItem("u34_s4_p1_q3_2", "勺子", "sháozi", "sendok"),
+            MatchPairItem("u34_s4_p1_q3_3", "蛋糕", "dàngāo", "kue tart / cake"),
+            MatchPairItem("u34_s4_p1_q3_4", "饱", "bǎo", "kenyang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (botol -> píngzi)
     Exercise(
         id = "u34_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "botol",
-        sentenceWithBlank = "瓶子 (________)",
-        targetHanzi = "瓶子",
-        targetPinyin = "píngzi",
-        correctAnswer = "pingzi",
-        keyboardKeys = listOf("p", "i", "n", "g", "z", "a", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "瓶子"
+        targetTranslation = "mangkuk",
+        sentenceWithBlank = "碗 (________)",
+        targetHanzi = "碗",
+        targetPinyin = "wǎn",
+        correctAnswer = "wan",
+        keyboardKeys = listOf("w", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "碗"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u34_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di dalam kulkas ada jus buah dan bermacam-macam minuman.",
-        targetHanzi = "冰箱 里 有 果汁 和 各 种 各 样 的 饮料 。",
-        targetPinyin = "Bīngxiāng lǐ yǒu guǒzhī hé gè zhǒng gè yàng de yǐnliào .",
-        wordChips = listOf("冰箱:bīngxiāng", "里:lǐ", "有:yǒu", "果汁:guǒzhī", "和:hé", "各:gè", "种:zhǒng", "各:gè", "样:yàng", "的:de", "饮料:yǐnliào", "。:."),
-        correctAnswer = "冰箱,里,有,果汁,和,各,种,各,样,的,饮料,。",
-        illustrationRes = 0,
-        audioToSpeak = "冰箱里有果汁和各种各样的冷饮饮料。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sendok",
+        sentenceWithBlank = "勺子 (________)",
+        targetHanzi = "勺子",
+        targetPinyin = "sháozi",
+        correctAnswer = "shaozi",
+        keyboardKeys = listOf("s", "h", "a", "o", "z", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "勺子"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u34_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 想要 喝 什么 样 的 饮料 ？",
-        targetPinyin = "Nǐ xiǎngyào hē shénme yàng de yǐnliào ?",
-        targetTranslation = "Kamu ingin minum minuman jenis apa?",
-        correctAnswer = "Nǐ xiǎngyào hē shénme yàng de yǐnliào ?\n你 想要 喝 什么 样 的 饮料 ？",
+        targetHanzi = "请再 来 一 碗 汤",
+        targetPinyin = "Qǐngzài lái yì wǎn tāng",
+        targetTranslation = "Tolong tambah semangkuk sup lagi.",
         options = listOf(
-            "Nǐ xiǎngyào hē shénme yàng de yǐnliào ?\n你 想要 喝 什么 样 的 饮料 ？",
-            "Tā xiǎngyào chī shénme yàng de miànbāo ?\n他 想要 吃 什么 样 的 面包 ？",
-            "Nǐ xiǎngyào mǎi shénme yàng de yīfu ?\n你 想要 买 什么 样 的 衣服 ？"
+            "Tolong tambah semangkuk sup lagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你想要喝什么样的饮料？"
+        correctAnswer = "Tolong tambah semangkuk sup lagi.",
+        audioToSpeak = "请再来一碗汤。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (饮料 -> minuman)
     Exercise(
         id = "u34_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "饮料",
-        targetPinyin = "yǐnliào",
-        targetTranslation = "minuman",
-        correctAnswer = "minuman",
-        audioToSpeak = "饮料",
-        pictureOptions = listOf(
-            PictureOption("u34_s4_p1_opt7_1", "minuman", "", R.drawable.art_food_water, true),
-            PictureOption("u34_s4_p1_opt7_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u34_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u34_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "喝汤 用 勺子 更 方便",
+        targetPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
+        targetTranslation = "Minum sup memakai sendok lebih praktis.",
+        options = listOf(
+            "Minum sup memakai sendok lebih praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Minum sup memakai sendok lebih praktis.",
+        audioToSpeak = "喝汤用勺子更方便。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (minuman -> yǐnliào)
     Exercise(
         id = "u34_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "minuman",
-        sentenceWithBlank = "饮料 (________)",
-        targetHanzi = "饮料",
-        targetPinyin = "yǐnliào",
-        correctAnswer = "yinliao",
-        keyboardKeys = listOf("y", "i", "n", "l", "a", "o", "e", "u", "b", "d", "g", "h"),
-        audioToSpeak = "饮料"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请再 来 一 碗 汤",
+        targetPinyin = "Qǐngzài lái yì wǎn tāng",
+        targetTranslation = "Tolong tambah semangkuk sup lagi.",
+        sentenceWithBlank = "Tolong tambah semangkuk sup lagi. (arti 碗 = ________)",
+        options = listOf("mangkuk", "kue tart", "kenyang", "haus"),
+        correctAnswer = "mangkuk",
+        audioToSpeak = "请再来一碗汤。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di atas meja ada dua botol minuman segar.)
     Exercise(
         id = "u34_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di atas meja ada dua botol minuman segar.",
-        targetHanzi = "桌 上 放 着 两 瓶 新鲜 的 饮料 。",
-        targetPinyin = "Zhuō shang fàng zhe liǎng píng xīnxiān de yǐnliào .",
-        wordChips = listOf("桌:zhuō", "上:shang", "放:fàng", "着:zhe", "两:liǎng", "瓶:píng", "新鲜:xīnxiān", "的:de", "饮料:yǐnliào", "。:."),
-        correctAnswer = "桌,上,放,着,两,瓶,新鲜,的,饮料,。",
-        audioToSpeak = "桌上放着两瓶新鲜的饮料。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong tambah semangkuk sup lagi.",
+        targetHanzi = "请再 来 一 碗 汤",
+        targetPinyin = "Qǐngzài lái yì wǎn tāng",
+        wordChips = listOf("请再:Qǐngzài", "来:lái", "一:yì", "碗:wǎn", "汤:tāng"),
+        correctAnswer = "请再,来,一,碗,汤",
+        illustrationRes = 0,
+        audioToSpeak = "请再来一碗汤。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Botol & Minuman)
     Exercise(
-        id = "u34_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u34_s4_p1_m10_1", "瓶子", "píngzi", "botol"),
-            MatchPairItem("u34_s4_p1_m2", "饮料", "yǐnliào", "minuman"),
-            MatchPairItem("u34_s4_p1_m3", "垃圾桶", "lājītǒng", "tempat sampah"),
-            MatchPairItem("u34_s4_p1_m4", "新鲜", "xīnxiān", "segar")
-        )
+        id = "u34_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Minum sup memakai sendok lebih praktis.",
+        targetHanzi = "喝汤 用 勺子 更 方便",
+        targetPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
+        wordChips = listOf("喝汤:Hētāng", "用:yòng", "勺子:sháozi", "更:gèng", "方便:fāngbiàn"),
+        correctAnswer = "喝汤,用,勺子,更,方便",
+        audioToSpeak = "喝汤用勺子更方便。"
     )
 )
 
 val bab34Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (啤酒 -> bir)
     Exercise(
         id = "u34_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "啤酒",
-        targetPinyin = "píjiǔ",
-        targetTranslation = "bir",
-        correctAnswer = "bir",
-        audioToSpeak = "啤酒",
+        targetHanzi = "勺子",
+        targetPinyin = "sháozi",
+        targetTranslation = "sendok",
+        correctAnswer = "sendok",
+        audioToSpeak = "勺子",
         pictureOptions = listOf(
-            PictureOption("u34_s4_p2_opt1", "bir", "", R.drawable.art_food_tea, true),
-            PictureOption("u34_s4_p2_opt2", "kopi", "", R.drawable.ic_drink_coffee, false),
-            PictureOption("u34_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u34_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u34_s4_p2_p1_1", "sendok", "", R.drawable.art_edu_study, true),
+            PictureOption("u34_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u34_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Nonton bola minum bir dingin sangat nikmat.)
     Exercise(
         id = "u34_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saat nonton bola minum segelas bir dingin sangat nikmat.",
-        targetHanzi = "看 球赛 的 时候 喝 一 杯 冰 啤酒 很 过瘾 。",
-        targetPinyin = "Kàn qiúsài de shíhou hē yì bēi bīng píjiǔ hěn guòyǐn .",
-        wordChips = listOf("看:kàn", "球赛:qiúsài", "的:de", "时候:shíhou", "喝:hē", "一:yì", "杯:bēi", "冰:bīng", "啤酒:píjiǔ", "很:hěn", "过瘾:guòyǐn", "。:."),
-        correctAnswer = "看,球赛,的,时候,喝,一,杯,冰,啤酒,很,过瘾,。",
-        audioToSpeak = "看球赛的时候喝一杯冰啤酒很过瘾。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "盘子",
+        targetPinyin = "pánzi",
+        targetTranslation = "piring",
+        correctAnswer = "piring",
+        audioToSpeak = "盘子",
+        pictureOptions = listOf(
+                        PictureOption("u34_s4_p2_p2_1", "piring", "", R.drawable.art_food_cup, true),
+            PictureOption("u34_s4_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u34_s4_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Bir & Alkohol)
     Exercise(
         id = "u34_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u34_s4_p2_m1", "啤酒", "píjiǔ", "bir"),
-            MatchPairItem("u34_s4_p2_m2", "酒", "jiǔ", "arak / alkohol"),
-            MatchPairItem("u34_s4_p2_m3", "开车", "kāichē", "mengemudi mobil"),
-            MatchPairItem("u34_s4_p2_m4", "球赛", "qiúsài", "pertandingan bola")
+            MatchPairItem("u34_s4_p2_q3_1", "勺子", "sháozi", "sendok"),
+            MatchPairItem("u34_s4_p2_q3_2", "盘子", "pánzi", "piring"),
+            MatchPairItem("u34_s4_p2_q3_3", "蛋糕", "dàngāo", "kue tart / cake"),
+            MatchPairItem("u34_s4_p2_q3_4", "饱", "bǎo", "kenyang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (bir -> píjiǔ)
     Exercise(
         id = "u34_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bir",
-        sentenceWithBlank = "啤酒 (________)",
-        targetHanzi = "啤酒",
-        targetPinyin = "píjiǔ",
-        correctAnswer = "pijiu",
-        keyboardKeys = listOf("p", "i", "j", "u", "a", "e", "o", "b", "d", "g", "h", "l"),
-        audioToSpeak = "啤酒"
+        targetTranslation = "sendok",
+        sentenceWithBlank = "勺子 (________)",
+        targetHanzi = "勺子",
+        targetPinyin = "sháozi",
+        correctAnswer = "shaozi",
+        keyboardKeys = listOf("s", "h", "a", "o", "z", "i", "e", "u", "b", "d", "g", "j"),
+        audioToSpeak = "勺子"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u34_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
-        targetHanzi = "开车 的 时候 绝对 不 能 喝 含有 酒精 的 酒 。",
-        targetPinyin = "Kāichē de shíhou juéduì bù néng hē hányǒu jiǔjīng de jiǔ .",
-        wordChips = listOf("开车:kāichē", "的:de", "时候:shíhou", "绝对:juéduì", "不:bù", "能:néng", "喝:hē", "含有:hányǒu", "酒精:jiǔjīng", "的:de", "酒:jiǔ", "。:."),
-        correctAnswer = "开车,的,时候,绝对,不,能,喝,含有,酒精,的,酒,。",
-        illustrationRes = 0,
-        audioToSpeak = "开车的时候绝对不能喝含有酒精的酒。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "piring",
+        sentenceWithBlank = "盘子 (________)",
+        targetHanzi = "盘子",
+        targetPinyin = "pánzi",
+        correctAnswer = "panzi",
+        keyboardKeys = listOf("p", "a", "n", "z", "i", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "盘子"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u34_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "爸爸 在 婚礼 上 喝 了 一点儿 红酒 。",
-        targetPinyin = "Bàba zài hūnlǐ shang hē le yìdiǎnr hóngjiǔ .",
-        targetTranslation = "Ayah di pernikahan minum sedikit anggur merah.",
-        correctAnswer = "Bàba zài hūnlǐ shang hē le yìdiǎnr hóngjiǔ .\n爸爸 在 婚礼 上 喝 了 一点儿 红酒 。",
+        targetHanzi = "我把刚 洗好的 盘子 和碗 放进 橱柜里",
+        targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
+        targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
         options = listOf(
-            "Bàba zài hūnlǐ shang hē le yìdiǎnr hóngjiǔ .\n爸爸 在 婚礼 上 喝 了 一点儿 红酒 。",
-            "Gēge zài jùhuì shang hē le yìdiǎnr báijiǔ .\n哥哥 在 聚会 上 喝 了 一点儿 白酒 。",
-            "Yéye zài wǎnyàn shang hē le yìdiǎnr rèchá .\n爷爷 在 晚宴 上 喝 了 一点儿 热茶 。"
+            "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "爸爸在婚礼上喝了一点儿红酒。"
+        correctAnswer = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
+        audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (酒 -> minuman beralkohol)
     Exercise(
         id = "u34_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "酒",
-        targetPinyin = "jiǔ",
-        targetTranslation = "minuman beralkohol",
-        correctAnswer = "minuman beralkohol",
-        audioToSpeak = "酒",
-        pictureOptions = listOf(
-            PictureOption("u34_s4_p2_opt7_1", "minuman beralkohol", "", R.drawable.ic_drink_black_tea, true),
-            PictureOption("u34_s4_p2_opt7_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u34_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u34_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "服务员 请帮忙 多拿 一把 干净的 勺子",
+        targetPinyin = "Fúwùyuán qǐngbāngmáng duōná yìbǎ gānjìngde sháozi",
+        targetTranslation = "Pelayan, tolong ambilkan satu sendok bersih lagi.",
+        options = listOf(
+            "Pelayan, tolong ambilkan satu sendok bersih lagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pelayan, tolong ambilkan satu sendok bersih lagi.",
+        audioToSpeak = "服务员请帮忙多拿一把干净的勺子。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (alkohol -> jiǔ)
     Exercise(
         id = "u34_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "minuman beralkohol",
-        sentenceWithBlank = "酒 (________)",
-        targetHanzi = "酒",
-        targetPinyin = "jiǔ",
-        correctAnswer = "jiu",
-        keyboardKeys = listOf("j", "i", "u", "a", "e", "o", "b", "d", "g", "h", "l", "m"),
-        audioToSpeak = "酒"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我把刚 洗好的 盘子 和碗 放进 橱柜里",
+        targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
+        targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
+        sentenceWithBlank = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur. (arti 勺子 = ________)",
+        options = listOf("sendok", "kue tart", "kenyang", "haus"),
+        correctAnswer = "sendok",
+        audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Malam ini kami memesan dua botol bir dingin.)
     Exercise(
         id = "u34_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Malam ini kami memesan dua botol bir dingin.",
-        targetHanzi = "今天 晚上 我们 点 了 两 瓶 冰 啤酒 。",
-        targetPinyin = "Jīntiān wǎnshang wǒmen diǎn le liǎng píng bīng píjiǔ .",
-        wordChips = listOf("今天:jīntiān", "晚上:wǎnshang", "我们:wǒmen", "点:diǎn", "了:le", "两:liǎng", "瓶:píng", "冰:bīng", "啤酒:píjiǔ", "。:."),
-        correctAnswer = "今天,晚上,我们,点,了,两,瓶,冰,啤酒,。",
-        audioToSpeak = "今天晚上我们点了两瓶冰啤酒。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
+        targetHanzi = "我把刚 洗好的 盘子 和碗 放进 橱柜里",
+        targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
+        wordChips = listOf("我把刚:Wǒbǎgāng", "洗好的:xǐhǎode", "盘子:pánzi", "和碗:héwǎn", "放进:fàngjìn", "橱柜里:chúguìlǐ"),
+        correctAnswer = "我把刚,洗好的,盘子,和碗,放进,橱柜里",
+        illustrationRes = 0,
+        audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Bir & Alkohol)
     Exercise(
-        id = "u34_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u34_s4_p2_m10_1", "啤酒", "píjiǔ", "bir"),
-            MatchPairItem("u34_s4_p2_m10_2", "酒", "jiǔ", "minuman beralkohol"),
-            MatchPairItem("u34_s4_p2_m3", "绝对", "juéduì", "mutlak / sama sekali"),
-            MatchPairItem("u34_s4_p2_m4", "冰啤酒", "bīngpíjiǔ", "bir dingin es")
-        )
+        id = "u34_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pelayan, tolong ambilkan satu sendok bersih lagi.",
+        targetHanzi = "服务员 请帮忙 多拿 一把 干净的 勺子",
+        targetPinyin = "Fúwùyuán qǐngbāngmáng duōná yìbǎ gānjìngde sháozi",
+        wordChips = listOf("服务员:Fúwùyuán", "请帮忙:qǐngbāngmáng", "多拿:duōná", "一把:yìbǎ", "干净的:gānjìngde", "勺子:sháozi"),
+        correctAnswer = "服务员,请帮忙,多拿,一把,干净的,勺子",
+        audioToSpeak = "服务员请帮忙多拿一把干净的勺子。"
     )
 )

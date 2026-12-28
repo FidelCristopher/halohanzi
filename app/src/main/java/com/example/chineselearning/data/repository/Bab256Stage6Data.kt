@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 256 - Stage 6: Guru/Suhu, Desain Gaya & Larut Malam
+ * Kosakata: 师父 (shīfu), 造型 (zàoxíng), 深夜 (shēnyè)
+ */
+
+val bab256Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u256_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "师父",
+        targetPinyin = "shīfu",
+        targetTranslation = "guru seni/bela diri / suhu",
+        correctAnswer = "guru seni/bela diri / suhu",
+        audioToSpeak = "师父",
+        pictureOptions = listOf(
+                        PictureOption("u256_s6_p1_p1_1", "guru seni/bela diri / suhu", "", R.drawable.art_person_guru, true),
+            PictureOption("u256_s6_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u256_s6_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "造型",
+        targetPinyin = "zàoxíng",
+        targetTranslation = "desain bentuk / gaya",
+        correctAnswer = "desain bentuk / gaya",
+        audioToSpeak = "造型",
+        pictureOptions = listOf(
+                        PictureOption("u256_s6_p1_p2_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u256_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u256_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s6_p1_q3_1", "师父", "shīfu", "guru seni/bela diri / suhu"),
+            MatchPairItem("u256_s6_p1_q3_2", "造型", "zàoxíng", "desain bentuk / gaya"),
+            MatchPairItem("u256_s6_p1_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s6_p1_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "guru seni/bela diri / suhu",
+        sentenceWithBlank = "师父 (________)",
+        targetHanzi = "师父",
+        targetPinyin = "shīfu",
+        correctAnswer = "shifu",
+        keyboardKeys = listOf("s", "h", "i", "f", "u", "a", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "师父"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "desain bentuk / gaya",
+        sentenceWithBlank = "造型 (________)",
+        targetHanzi = "造型",
+        targetPinyin = "zàoxíng",
+        correctAnswer = "zaoxing",
+        keyboardKeys = listOf("z", "a", "o", "x", "i", "n", "g", "e", "u", "b", "d", "h"),
+        audioToSpeak = "造型"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 跟着 师父 学了 五年 传统 木雕 手艺",
+        targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        options = listOf(
+            "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座 新 博物馆 的 建筑 造型 非常 独特",
+        targetPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
+        targetTranslation = "Desain bentuk arsitektur museum baru ini sangat unik.",
+        options = listOf(
+            "Desain bentuk arsitektur museum baru ini sangat unik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Desain bentuk arsitektur museum baru ini sangat unik.",
+        audioToSpeak = "这座新博物馆的建筑造型非常独特。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 跟着 师父 学了 五年 传统 木雕 手艺",
+        targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        sentenceWithBlank = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya. (arti 师父 = ________)",
+        options = listOf("guru seni", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "guru seni",
+        audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        targetHanzi = "他 跟着 师父 学了 五年 传统 木雕 手艺",
+        targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        wordChips = listOf("他:Tā", "跟着:gēnzhe", "师父:shīfu", "学了:xuéle", "五年:wǔnián", "传统:chuántǒng", "木雕:mùdiāo", "手艺:shǒuyì"),
+        correctAnswer = "他,跟着,师父,学了,五年,传统,木雕,手艺",
+        illustrationRes = 0,
+        audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Desain bentuk arsitektur museum baru ini sangat unik.",
+        targetHanzi = "这座 新 博物馆 的 建筑 造型 非常 独特",
+        targetPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
+        wordChips = listOf("这座:Zhèzuò", "新:xīn", "博物馆:bówùguǎn", "的:de", "建筑:jiànzhù", "造型:zàoxíng", "非常:fēicháng", "独特:dútè"),
+        correctAnswer = "这座,新,博物馆,的,建筑,造型,非常,独特",
+        audioToSpeak = "这座新博物馆的建筑造型非常独特。"
+    )
+)
+
+val bab256Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u256_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "造型",
+        targetPinyin = "zàoxíng",
+        targetTranslation = "desain bentuk / gaya",
+        correctAnswer = "desain bentuk / gaya",
+        audioToSpeak = "造型",
+        pictureOptions = listOf(
+                        PictureOption("u256_s6_p2_p1_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u256_s6_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u256_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "深夜",
+        targetPinyin = "shēnyè",
+        targetTranslation = "larut malam",
+        correctAnswer = "larut malam",
+        audioToSpeak = "深夜",
+        pictureOptions = listOf(
+                        PictureOption("u256_s6_p2_p2_1", "larut malam", "", R.drawable.art_sun_morning, true),
+            PictureOption("u256_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u256_s6_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s6_p2_q3_1", "造型", "zàoxíng", "desain bentuk / gaya"),
+            MatchPairItem("u256_s6_p2_q3_2", "深夜", "shēnyè", "larut malam"),
+            MatchPairItem("u256_s6_p2_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s6_p2_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "desain bentuk / gaya",
+        sentenceWithBlank = "造型 (________)",
+        targetHanzi = "造型",
+        targetPinyin = "zàoxíng",
+        correctAnswer = "zaoxing",
+        keyboardKeys = listOf("z", "a", "o", "x", "i", "n", "g", "e", "u", "b", "d", "h"),
+        audioToSpeak = "造型"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "larut malam",
+        sentenceWithBlank = "深夜 (________)",
+        targetHanzi = "深夜",
+        targetPinyin = "shēnyè",
+        correctAnswer = "shenye",
+        keyboardKeys = listOf("s", "h", "e", "n", "y", "a", "i", "o", "u", "b", "d", "g"),
+        audioToSpeak = "深夜"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "已经 深夜 了 大家 都 早点 休息 吧",
+        targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
+        targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
+        options = listOf(
+            "Sudah larut malam, ayo semua segera beristirahat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sudah larut malam, ayo semua segera beristirahat.",
+        audioToSpeak = "已经深夜了大家都早点休息吧。"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "甜品店 的 小熊 造型 蛋糕 特别 可爱",
+        targetPinyin = "Tiánpǐndiàn de xiǎoxióng zàoxíng dàngāo tèbié kě'ài",
+        targetTranslation = "Kue berbentuk beruang kecil di toko kue itu sangat lucu.",
+        options = listOf(
+            "Kue berbentuk beruang kecil di toko kue itu sangat lucu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kue berbentuk beruang kecil di toko kue itu sangat lucu.",
+        audioToSpeak = "甜品店的小熊造型蛋糕特别可爱。"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "已经 深夜 了 大家 都 早点 休息 吧",
+        targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
+        targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
+        sentenceWithBlank = "Sudah larut malam, ayo semua segera beristirahat. (arti 造型 = ________)",
+        options = listOf("desain bentuk", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "desain bentuk",
+        audioToSpeak = "已经深夜了大家都早点休息吧。"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
+        targetHanzi = "已经 深夜 了 大家 都 早点 休息 吧",
+        targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
+        wordChips = listOf("已经:Yǐjīng", "深夜:shēnyè", "了:le", "大家:dàjiā", "都:dōu", "早点:zǎodiǎn", "休息:xiūxi", "吧:ba"),
+        correctAnswer = "已经,深夜,了,大家,都,早点,休息,吧",
+        illustrationRes = 0,
+        audioToSpeak = "已经深夜了大家都早点休息吧。"
+    ),
+    Exercise(
+        id = "u256_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kue berbentuk beruang kecil di toko kue itu sangat lucu.",
+        targetHanzi = "甜品店 的 小熊 造型 蛋糕 特别 可爱",
+        targetPinyin = "Tiánpǐndiàn de xiǎoxióng zàoxíng dàngāo tèbié kě'ài",
+        wordChips = listOf("甜品店:Tiánpǐndiàn", "的:de", "小熊:xiǎoxióng", "造型:zàoxíng", "蛋糕:dàngāo", "特别:tèbié", "可爱:kě'ài"),
+        correctAnswer = "甜品店,的,小熊,造型,蛋糕,特别,可爱",
+        audioToSpeak = "甜品店的小熊造型蛋糕特别可爱。"
+    )
+)

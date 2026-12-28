@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 238 - Stage 3: Investasi, Saham & Main Saham
+ * Kosakata: 投资 (tóuzī), 股票 (gǔpiào), 炒股 (chǎogǔ)
+ */
+
+val bab238Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u238_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "投资",
+        targetPinyin = "tóuzī",
+        targetTranslation = "investasi / berinvestasi",
+        correctAnswer = "investasi / berinvestasi",
+        audioToSpeak = "投资",
+        pictureOptions = listOf(
+                        PictureOption("u238_s3_p1_p1_1", "investasi / berinvestasi", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u238_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "股票",
+        targetPinyin = "gǔpiào",
+        targetTranslation = "saham",
+        correctAnswer = "saham",
+        audioToSpeak = "股票",
+        pictureOptions = listOf(
+                        PictureOption("u238_s3_p1_p2_1", "saham", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u238_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u238_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u238_s3_p1_q3_1", "投资", "tóuzī", "investasi / berinvestasi"),
+            MatchPairItem("u238_s3_p1_q3_2", "股票", "gǔpiào", "saham"),
+            MatchPairItem("u238_s3_p1_q3_3", "金融", "jīnróng", "keuangan / finansial"),
+            MatchPairItem("u238_s3_p1_q3_4", "财产", "cáichǎn", "harta / properti")
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "investasi / berinvestasi",
+        sentenceWithBlank = "投资 (________)",
+        targetHanzi = "投资",
+        targetPinyin = "tóuzī",
+        correctAnswer = "touzi",
+        keyboardKeys = listOf("t", "o", "u", "z", "i", "a", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "投资"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saham",
+        sentenceWithBlank = "股票 (________)",
+        targetHanzi = "股票",
+        targetPinyin = "gǔpiào",
+        correctAnswer = "gupiao",
+        keyboardKeys = listOf("g", "u", "p", "i", "a", "o", "e", "b", "d", "h", "j", "l"),
+        audioToSpeak = "股票"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "投资 有 风险 做 决定 前 要 谨慎",
+        targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        options = listOf(
+            "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        audioToSpeak = "投资有风险做决定前要谨慎。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 科技 公司 的 股票 最近 涨了",
+        targetPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
+        targetTranslation = "Saham perusahaan teknologi ini belakangan ini naik.",
+        options = listOf(
+            "Saham perusahaan teknologi ini belakangan ini naik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saham perusahaan teknologi ini belakangan ini naik.",
+        audioToSpeak = "这家科技公司的股票最近涨了。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "投资 有 风险 做 决定 前 要 谨慎",
+        targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        sentenceWithBlank = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan. (arti 投资 = ________)",
+        options = listOf("investasi", "keuangan", "harta", "kekayaan"),
+        correctAnswer = "investasi",
+        audioToSpeak = "投资有风险做决定前要谨慎。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        targetHanzi = "投资 有 风险 做 决定 前 要 谨慎",
+        targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        wordChips = listOf("投资:Tóuzī", "有:yǒu", "风险:fēngxiǎn", "做:zuò", "决定:juédìng", "前:qián", "要:yào", "谨慎:jǐnshèn"),
+        correctAnswer = "投资,有,风险,做,决定,前,要,谨慎",
+        illustrationRes = 0,
+        audioToSpeak = "投资有风险做决定前要谨慎。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saham perusahaan teknologi ini belakangan ini naik.",
+        targetHanzi = "这家 科技 公司 的 股票 最近 涨了",
+        targetPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
+        wordChips = listOf("这家:Zhèjiā", "科技:kējì", "公司:gōngsī", "的:de", "股票:gǔpiào", "最近:zuìjìn", "涨了:zhǎngle"),
+        correctAnswer = "这家,科技,公司,的,股票,最近,涨了",
+        audioToSpeak = "这家科技公司的股票最近涨了。"
+    )
+)
+
+val bab238Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u238_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "股票",
+        targetPinyin = "gǔpiào",
+        targetTranslation = "saham",
+        correctAnswer = "saham",
+        audioToSpeak = "股票",
+        pictureOptions = listOf(
+                        PictureOption("u238_s3_p2_p1_1", "saham", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u238_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u238_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "炒股",
+        targetPinyin = "chǎogǔ",
+        targetTranslation = "bermain saham",
+        correctAnswer = "bermain saham",
+        audioToSpeak = "炒股",
+        pictureOptions = listOf(
+                        PictureOption("u238_s3_p2_p2_1", "bermain saham", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u238_s3_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u238_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u238_s3_p2_q3_1", "股票", "gǔpiào", "saham"),
+            MatchPairItem("u238_s3_p2_q3_2", "炒股", "chǎogǔ", "bermain saham"),
+            MatchPairItem("u238_s3_p2_q3_3", "金融", "jīnróng", "keuangan / finansial"),
+            MatchPairItem("u238_s3_p2_q3_4", "财产", "cáichǎn", "harta / properti")
+        )
+    ),
+    Exercise(
+        id = "u238_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saham",
+        sentenceWithBlank = "股票 (________)",
+        targetHanzi = "股票",
+        targetPinyin = "gǔpiào",
+        correctAnswer = "gupiao",
+        keyboardKeys = listOf("g", "u", "p", "i", "a", "o", "e", "b", "d", "h", "j", "l"),
+        audioToSpeak = "股票"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bermain saham",
+        sentenceWithBlank = "炒股 (________)",
+        targetHanzi = "炒股",
+        targetPinyin = "chǎogǔ",
+        correctAnswer = "chaogu",
+        keyboardKeys = listOf("c", "h", "a", "o", "g", "u", "e", "i", "b", "d", "j", "l"),
+        audioToSpeak = "炒股"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "叔叔 退休 后 偶尔 用 闲钱 炒股",
+        targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
+        targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
+        options = listOf(
+            "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
+        audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "学习 新 技能 是 最 好的 自我 投资",
+        targetPinyin = "Xuéxí xīn jìnéng shì zuì hǎode zìwǒ tóuzī",
+        targetTranslation = "Mempelajari keterampilan baru adalah investasi diri terbaik.",
+        options = listOf(
+            "Mempelajari keterampilan baru adalah investasi diri terbaik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mempelajari keterampilan baru adalah investasi diri terbaik.",
+        audioToSpeak = "学习新技能是最好的自我投资。"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "叔叔 退休 后 偶尔 用 闲钱 炒股",
+        targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
+        targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
+        sentenceWithBlank = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin. (arti 股票 = ________)",
+        options = listOf("saham", "keuangan", "harta", "kekayaan"),
+        correctAnswer = "saham",
+        audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
+        targetHanzi = "叔叔 退休 后 偶尔 用 闲钱 炒股",
+        targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
+        wordChips = listOf("叔叔:Shūshu", "退休:tuìxiū", "后:hòu", "偶尔:ǒu'ěr", "用:yòng", "闲钱:xiánqián", "炒股:chǎogǔ"),
+        correctAnswer = "叔叔,退休,后,偶尔,用,闲钱,炒股",
+        illustrationRes = 0,
+        audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"
+    ),
+    Exercise(
+        id = "u238_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mempelajari keterampilan baru adalah investasi diri terbaik.",
+        targetHanzi = "学习 新 技能 是 最 好的 自我 投资",
+        targetPinyin = "Xuéxí xīn jìnéng shì zuì hǎode zìwǒ tóuzī",
+        wordChips = listOf("学习:Xuéxí", "新:xīn", "技能:jìnéng", "是:shì", "最:zuì", "好的:hǎode", "自我:zìwǒ", "投资:tóuzī"),
+        correctAnswer = "学习,新,技能,是,最,好的,自我,投资",
+        audioToSpeak = "学习新技能是最好的自我投资。"
+    )
+)

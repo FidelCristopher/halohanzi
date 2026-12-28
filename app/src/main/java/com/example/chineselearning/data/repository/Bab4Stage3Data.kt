@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 4 - Stage 3: Tahun & Pergantian Tahun
+ * Kosakata: 年 (nián), 今年 (jīnnián), 明年 (míngnián)
+ */
 
 val bab4Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (点 -> jam / pukul)
     Exercise(
         id = "u4_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "点",
-        targetPinyin = "diǎn",
-        targetTranslation = "jam (pukul)",
-        correctAnswer = "jam (pukul)",
-        audioToSpeak = "点",
+        targetHanzi = "年",
+        targetPinyin = "nián",
+        targetTranslation = "tahun",
+        correctAnswer = "tahun",
+        audioToSpeak = "年",
         pictureOptions = listOf(
-            PictureOption("u4_s3_p1_opt1", "jam (pukul)", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s3_p1_opt2", "menit", "", R.drawable.ic_stopwatch_min, false),
-            PictureOption("u4_s3_p1_opt3", "tanggal", "", R.drawable.ic_cal_date, false),
-            PictureOption("u4_s3_p1_opt4", "tahun", "", R.drawable.ic_cal_year, false)
+                        PictureOption("u4_s3_p1_p1_1", "tahun", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u4_s3_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u4_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Sekarang jam berapa?)
     Exercise(
         id = "u4_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sekarang jam berapa?",
-        targetHanzi = "现在 几 点？",
-        targetPinyin = "Xiànzài jǐ diǎn?",
-        wordChips = listOf("现在:xiànzài", "几:jǐ", "点:diǎn", "分:fēn", "什么时候:shénme shíhou"),
-        correctAnswer = "现在,几,点",
-        audioToSpeak = "现在几点？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "今年",
+        targetPinyin = "jīnnián",
+        targetTranslation = "tahun ini",
+        correctAnswer = "tahun ini",
+        audioToSpeak = "今年",
+        pictureOptions = listOf(
+                        PictureOption("u4_s3_p1_p2_1", "tahun ini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u4_s3_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u4_s3_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jam & Waktu Sekarang)
     Exercise(
         id = "u4_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u4_s3_p1_m1", "现在", "xiànzài", "sekarang"),
-            MatchPairItem("u4_s3_p1_m2", "点", "diǎn", "jam (pukul)"),
-            MatchPairItem("u4_s3_p1_m3", "半", "bàn", "setengah (30 menit)"),
-            MatchPairItem("u4_s3_p1_m4", "三点", "sāndiǎn", "jam tiga")
+            MatchPairItem("u4_s3_p1_q3_1", "年", "nián", "tahun"),
+            MatchPairItem("u4_s3_p1_q3_2", "今年", "jīnnián", "tahun ini"),
+            MatchPairItem("u4_s3_p1_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s3_p1_q3_4", "明天", "míngtiān", "besok")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sekarang -> xiànzài)
     Exercise(
         id = "u4_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sekarang",
-        sentenceWithBlank = "现在 (________)",
-        targetHanzi = "现在",
-        targetPinyin = "xiànzài",
-        correctAnswer = "xianzai",
-        keyboardKeys = listOf("x", "i", "a", "n", "z", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "现在"
+        targetTranslation = "tahun",
+        sentenceWithBlank = "年 (________)",
+        targetHanzi = "年",
+        targetPinyin = "nián",
+        correctAnswer = "nian",
+        keyboardKeys = listOf("n", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "年"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u4_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekarang jam delapan tepat.",
-        targetHanzi = "现在 八 点。",
-        targetPinyin = "Xiànzài bā diǎn.",
-        wordChips = listOf("现在:xiànzài", "八:bā", "点:diǎn", "九:jiǔ", "分:fēn"),
-        correctAnswer = "现在,八,点",
-        illustrationRes = 0,
-        audioToSpeak = "现在八点。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun ini",
+        sentenceWithBlank = "今年 (________)",
+        targetHanzi = "今年",
+        targetPinyin = "jīnnián",
+        correctAnswer = "jinnian",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "今年"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u4_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "现在 两 点 半。",
-        targetPinyin = "Xiànzài liǎng diǎn bàn.",
-        targetTranslation = "Sekarang jam setengah tiga (2:30).",
-        correctAnswer = "Xiànzài liǎng diǎn bàn.\n现在 两 点 半。",
+        targetHanzi = "我 来 中国 两 年",
+        targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        targetTranslation = "Saya sudah di Tiongkok dua tahun.",
         options = listOf(
-            "Xiànzài liǎng diǎn bàn.\n现在 两 点 半。",
-            "Xiànzài sān diǎn bàn.\n现在 三 点 半。",
-            "Xiànzài èr diǎn bàn.\n现在 二 点 半。"
+            "Saya sudah di Tiongkok dua tahun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "现在两点半。"
+        correctAnswer = "Saya sudah di Tiongkok dua tahun.",
+        audioToSpeak = "我来中国两年。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (半 -> setengah)
     Exercise(
         id = "u4_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "半",
-        targetPinyin = "bàn",
-        targetTranslation = "setengah / separuh",
-        correctAnswer = "setengah / separuh",
-        audioToSpeak = "半",
-        pictureOptions = listOf(
-            PictureOption("u4_s3_p1_opt7_1", "setengah / separuh", "", R.drawable.ic_clock_half, true),
-            PictureOption("u4_s3_p1_opt7_2", "jam (pukul)", "", R.drawable.art_time_clock, false),
-            PictureOption("u4_s3_p1_opt7_3", "menit", "", R.drawable.ic_stopwatch_min, false),
-            PictureOption("u4_s3_p1_opt7_4", "tanggal", "", R.drawable.ic_cal_date, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明年 我 想 毕业",
+        targetPinyin = "Míngnián wǒ xiǎng bìyè",
+        targetTranslation = "Tahun depan saya akan lulus.",
+        options = listOf(
+            "Tahun depan saya akan lulus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tahun depan saya akan lulus.",
+        audioToSpeak = "明年我想毕业。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (jam / pukul -> diǎn)
     Exercise(
         id = "u4_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jam (pukul)",
-        sentenceWithBlank = "点 (________)",
-        targetHanzi = "点",
-        targetPinyin = "diǎn",
-        correctAnswer = "dian",
-        keyboardKeys = listOf("d", "i", "a", "n", "e", "o", "u", "b", "g", "h", "j"),
-        audioToSpeak = "点"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 来 中国 两 年",
+        targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        targetTranslation = "Saya sudah di Tiongkok dua tahun.",
+        sentenceWithBlank = "Saya sudah di Tiongkok dua tahun. (arti 年 = ________)",
+        options = listOf("tahun", "hari ini", "besok", "kemarin"),
+        correctAnswer = "tahun",
+        audioToSpeak = "我来中国两年。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Sekarang jam sepuluh tiga puluh.)
     Exercise(
         id = "u4_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sekarang jam setengah sebelas.",
-        targetHanzi = "现在 十 点 半。",
-        targetPinyin = "Xiànzài shí diǎn bàn.",
-        wordChips = listOf("现在:xiànzài", "十:shí", "点:diǎn", "半:bàn", "八:bā", "分:fēn"),
-        correctAnswer = "现在,十,点,半",
-        audioToSpeak = "现在十点半。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya sudah di Tiongkok dua tahun.",
+        targetHanzi = "我 来 中国 两 年",
+        targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        wordChips = listOf("我:Wǒ", "来:lái", "中国:Zhōngguó", "两:liǎng", "年:nián"),
+        correctAnswer = "我,来,中国,两,年",
+        illustrationRes = 0,
+        audioToSpeak = "我来中国两年。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Pukul & Jam)
     Exercise(
         id = "u4_s3_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u4_s3_p1_m10_1", "两点", "liǎngdiǎn", "jam dua"),
-            MatchPairItem("u4_s3_p1_m10_2", "两点半", "liǎngdiǎnbàn", "jam setengah tiga"),
-            MatchPairItem("u4_s3_p1_m10_3", "五点", "wǔdiǎn", "jam lima"),
-            MatchPairItem("u4_s3_p1_m10_4", "十二点", "shí'èrdiǎn", "jam dua belas")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tahun depan saya akan lulus.",
+        targetHanzi = "明年 我 想 毕业",
+        targetPinyin = "Míngnián wǒ xiǎng bìyè",
+        wordChips = listOf("明年:Míngnián", "我:wǒ", "想:xiǎng", "毕业:bìyè"),
+        correctAnswer = "明年,我,想,毕业",
+        audioToSpeak = "明年我想毕业。"
     )
 )
 
 val bab4Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (分 -> menit)
     Exercise(
         id = "u4_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "分",
-        targetPinyin = "fēn",
-        targetTranslation = "menit",
-        correctAnswer = "menit",
-        audioToSpeak = "分",
+        targetHanzi = "今年",
+        targetPinyin = "jīnnián",
+        targetTranslation = "tahun ini",
+        correctAnswer = "tahun ini",
+        audioToSpeak = "今年",
         pictureOptions = listOf(
-            PictureOption("u4_s3_p2_opt1", "menit", "", R.drawable.ic_stopwatch_min, true),
-            PictureOption("u4_s3_p2_opt2", "jam (pukul)", "", R.drawable.art_time_clock, false),
-            PictureOption("u4_s3_p2_opt3", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
-            PictureOption("u4_s3_p2_opt4", "tanggal", "", R.drawable.ic_cal_date, false)
+                        PictureOption("u4_s3_p2_p1_1", "tahun ini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u4_s3_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u4_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Sekarang jam sembilan lewat sepuluh menit.)
     Exercise(
         id = "u4_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sekarang jam 09:10.",
-        targetHanzi = "现在 九 点 十 分。",
-        targetPinyin = "Xiànzài jiǔ diǎn shí fēn.",
-        wordChips = listOf("现在:xiànzài", "九:jiǔ", "点:diǎn", "十:shí", "分:fēn", "八:bā", "半:bàn"),
-        correctAnswer = "现在,九,点,十,分",
-        audioToSpeak = "现在九点十分。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "明年",
+        targetPinyin = "míngnián",
+        targetTranslation = "tahun depan",
+        correctAnswer = "tahun depan",
+        audioToSpeak = "明年",
+        pictureOptions = listOf(
+                        PictureOption("u4_s3_p2_p2_1", "tahun depan", "", R.drawable.art_pos_front, true),
+            PictureOption("u4_s3_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u4_s3_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menit & Pukul)
     Exercise(
         id = "u4_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u4_s3_p2_m1", "分", "fēn", "menit"),
-            MatchPairItem("u4_s3_p2_m2", "分钟", "fēnzhōng", "menit (durasi)"),
-            MatchPairItem("u4_s3_p2_m3", "十分钟", "shí fēnzhōng", "sepuluh menit"),
-            MatchPairItem("u4_s3_p2_m4", "三点零五分", "sān diǎn líng wǔ fēn", "jam 03:05")
+            MatchPairItem("u4_s3_p2_q3_1", "今年", "jīnnián", "tahun ini"),
+            MatchPairItem("u4_s3_p2_q3_2", "明年", "míngnián", "tahun depan"),
+            MatchPairItem("u4_s3_p2_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s3_p2_q3_4", "明天", "míngtiān", "besok")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (menit -> fēn)
     Exercise(
         id = "u4_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menit",
-        sentenceWithBlank = "分 (________)",
-        targetHanzi = "分",
-        targetPinyin = "fēn",
-        correctAnswer = "fen",
-        keyboardKeys = listOf("f", "e", "n", "a", "i", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "分"
+        targetTranslation = "tahun ini",
+        sentenceWithBlank = "今年 (________)",
+        targetHanzi = "今年",
+        targetPinyin = "jīnnián",
+        correctAnswer = "jinnian",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "今年"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u4_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekarang jam 07:15.",
-        targetHanzi = "现在 七 点 十五 分。",
-        targetPinyin = "Xiànzài qī diǎn shíwǔ fēn.",
-        wordChips = listOf("现在:xiànzài", "七:qī", "点:diǎn", "十五:shíwǔ", "分:fēn", "八:bā"),
-        correctAnswer = "现在,七,点,十五,分",
-        illustrationRes = 0,
-        audioToSpeak = "现在七点十五分。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun depan",
+        sentenceWithBlank = "明年 (________)",
+        targetHanzi = "明年",
+        targetPinyin = "míngnián",
+        correctAnswer = "mingnian",
+        keyboardKeys = listOf("m", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "明年"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u4_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "现在 四 点 零 五 分。",
-        targetPinyin = "Xiànzài sì diǎn líng wǔ fēn.",
-        targetTranslation = "Sekarang jam 04:05.",
-        correctAnswer = "Xiànzài sì diǎn líng wǔ fēn.\n现在 四 点 零 五 分。",
+        targetHanzi = "今年 夏天 比 往年 热 一点",
+        targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
+        targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
         options = listOf(
-            "Xiànzài sì diǎn líng wǔ fēn.\n现在 四 点 零 五 分。",
-            "Xiànzài wǔ diǎn líng sì fēn.\n现在 五 点 零 四 分。",
-            "Xiànzài sì diǎn bàn.\n现在 四 点 半。"
+            "Musim panas tahun ini sedikit lebih panas dari biasanya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "现在四点零五分。"
+        correctAnswer = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
+        audioToSpeak = "今年夏天比往年热一点。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (分钟 -> menit durasi)
     Exercise(
         id = "u4_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "分钟",
-        targetPinyin = "fēnzhōng",
-        targetTranslation = "menit (durasi)",
-        correctAnswer = "menit (durasi)",
-        audioToSpeak = "分钟",
-        pictureOptions = listOf(
-            PictureOption("u4_s3_p2_opt7_1", "menit (durasi)", "", R.drawable.ic_stopwatch_min, true),
-            PictureOption("u4_s3_p2_opt7_2", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
-            PictureOption("u4_s3_p2_opt7_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u4_s3_p2_opt7_4", "orang", "", R.drawable.art_person_single, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明年 春天我 打算 去 北京 旅游",
+        targetPinyin = "Míngnián chūntiānwǒ dǎsuàn qù Běijīng lǚyóu",
+        targetTranslation = "Musim semi tahun depan saya berencana wisata ke Beijing.",
+        options = listOf(
+            "Musim semi tahun depan saya berencana wisata ke Beijing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim semi tahun depan saya berencana wisata ke Beijing.",
+        audioToSpeak = "明年春天我打算去北京旅游。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (setengah / 30 menit -> bàn)
     Exercise(
         id = "u4_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "setengah / separuh",
-        sentenceWithBlank = "半 (________)",
-        targetHanzi = "半",
-        targetPinyin = "bàn",
-        correctAnswer = "ban",
-        keyboardKeys = listOf("b", "a", "n", "e", "i", "o", "u", "d", "g", "h", "j"),
-        audioToSpeak = "半"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今年 夏天 比 往年 热 一点",
+        targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
+        targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
+        sentenceWithBlank = "Musim panas tahun ini sedikit lebih panas dari biasanya. (arti 今年 = ________)",
+        options = listOf("tahun ini", "hari ini", "besok", "kemarin"),
+        correctAnswer = "tahun ini",
+        audioToSpeak = "今年夏天比往年热一点。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tunggu lima menit.)
     Exercise(
         id = "u4_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lima menit.",
-        targetHanzi = "五 分钟。",
-        targetPinyin = "Wǔ fēnzhōng.",
-        wordChips = listOf("五:wǔ", "分钟:fēnzhōng", "点:diǎn", "小时:xiǎoshí", "三:sān"),
-        correctAnswer = "五,分钟",
-        audioToSpeak = "五分钟。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
+        targetHanzi = "今年 夏天 比 往年 热 一点",
+        targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
+        wordChips = listOf("今年:Jīnnián", "夏天:xiàtiān", "比:bǐ", "往年:wǎngnián", "热:rè", "一点:yìdiǎn"),
+        correctAnswer = "今年,夏天,比,往年,热,一点",
+        illustrationRes = 0,
+        audioToSpeak = "今年夏天比往年热一点。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Waktu)
     Exercise(
         id = "u4_s3_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u4_s3_p2_m10_1", "现在", "xiànzài", "sekarang"),
-            MatchPairItem("u4_s3_p2_m10_2", "点", "diǎn", "jam (pukul)"),
-            MatchPairItem("u4_s3_p2_m10_3", "分", "fēn", "menit"),
-            MatchPairItem("u4_s3_p2_m10_4", "半", "bàn", "setengah")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim semi tahun depan saya berencana wisata ke Beijing.",
+        targetHanzi = "明年 春天我 打算 去 北京 旅游",
+        targetPinyin = "Míngnián chūntiānwǒ dǎsuàn qù Běijīng lǚyóu",
+        wordChips = listOf("明年:Míngnián", "春天我:chūntiānwǒ", "打算:dǎsuàn", "去:qù", "北京:Běijīng", "旅游:lǚyóu"),
+        correctAnswer = "明年,春天我,打算,去,北京,旅游",
+        audioToSpeak = "明年春天我打算去北京旅游。"
     )
 )

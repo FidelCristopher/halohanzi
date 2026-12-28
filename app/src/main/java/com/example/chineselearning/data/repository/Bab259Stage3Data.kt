@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 259 - Stage 3: Gembira, Menginspirasi & Suka Menolong
+ * Kosakata: 欢乐 (huānlè), 鼓舞 (gǔwǔ), 乐于 (lèyú)
+ */
+
+val bab259Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u259_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "欢乐",
+        targetPinyin = "huānlè",
+        targetTranslation = "riang gembira",
+        correctAnswer = "riang gembira",
+        audioToSpeak = "欢乐",
+        pictureOptions = listOf(
+                        PictureOption("u259_s3_p1_p1_1", "riang gembira", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u259_s3_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u259_s3_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鼓舞",
+        targetPinyin = "gǔwǔ",
+        targetTranslation = "menyemangati / menginspirasi",
+        correctAnswer = "menyemangati / menginspirasi",
+        audioToSpeak = "鼓舞",
+        pictureOptions = listOf(
+                        PictureOption("u259_s3_p1_p2_1", "menyemangati / menginspirasi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u259_s3_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u259_s3_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s3_p1_q3_1", "欢乐", "huānlè", "riang gembira"),
+            MatchPairItem("u259_s3_p1_q3_2", "鼓舞", "gǔwǔ", "menyemangati / menginspirasi"),
+            MatchPairItem("u259_s3_p1_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s3_p1_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "riang gembira",
+        sentenceWithBlank = "欢乐 (________)",
+        targetHanzi = "欢乐",
+        targetPinyin = "huānlè",
+        correctAnswer = "huanle",
+        keyboardKeys = listOf("h", "u", "a", "n", "l", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "欢乐"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyemangati / menginspirasi",
+        sentenceWithBlank = "鼓舞 (________)",
+        targetHanzi = "鼓舞",
+        targetPinyin = "gǔwǔ",
+        correctAnswer = "guwu",
+        keyboardKeys = listOf("g", "u", "w", "a", "e", "i", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "鼓舞"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "游乐园 里 到处 充满 了 孩子们的 欢乐 笑声",
+        targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        options = listOf(
+            "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "教练 的话 极大地 鼓舞 了 队员们 的 士气",
+        targetPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
+        targetTranslation = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+        options = listOf(
+            "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+        audioToSpeak = "教练的话极大地鼓舞了队员们的士气。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "游乐园 里 到处 充满 了 孩子们的 欢乐 笑声",
+        targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        sentenceWithBlank = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana. (arti 欢乐 = ________)",
+        options = listOf("riang gembira", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "riang gembira",
+        audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        targetHanzi = "游乐园 里 到处 充满 了 孩子们的 欢乐 笑声",
+        targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        wordChips = listOf("游乐园:Yóulèyuán", "里:lǐ", "到处:dàochù", "充满:chōngmǎn", "了:le", "孩子们的:háizimende", "欢乐:huānlè", "笑声:xiàoshēng"),
+        correctAnswer = "游乐园,里,到处,充满,了,孩子们的,欢乐,笑声",
+        illustrationRes = 0,
+        audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+        targetHanzi = "教练 的话 极大地 鼓舞 了 队员们 的 士气",
+        targetPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
+        wordChips = listOf("教练:Jiàoliàn", "的话:dehuà", "极大地:jídàde", "鼓舞:gǔwǔ", "了:le", "队员们:duìyuánmen", "的:de", "士气:shìqì"),
+        correctAnswer = "教练,的话,极大地,鼓舞,了,队员们,的,士气",
+        audioToSpeak = "教练的话极大地鼓舞了队员们的士气。"
+    )
+)
+
+val bab259Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u259_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鼓舞",
+        targetPinyin = "gǔwǔ",
+        targetTranslation = "menyemangati / menginspirasi",
+        correctAnswer = "menyemangati / menginspirasi",
+        audioToSpeak = "鼓舞",
+        pictureOptions = listOf(
+                        PictureOption("u259_s3_p2_p1_1", "menyemangati / menginspirasi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u259_s3_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u259_s3_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "乐于",
+        targetPinyin = "lèyú",
+        targetTranslation = "senang hati / bersedia",
+        correctAnswer = "senang hati / bersedia",
+        audioToSpeak = "乐于",
+        pictureOptions = listOf(
+                        PictureOption("u259_s3_p2_p2_1", "senang hati / bersedia", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u259_s3_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u259_s3_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s3_p2_q3_1", "鼓舞", "gǔwǔ", "menyemangati / menginspirasi"),
+            MatchPairItem("u259_s3_p2_q3_2", "乐于", "lèyú", "senang hati / bersedia"),
+            MatchPairItem("u259_s3_p2_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s3_p2_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyemangati / menginspirasi",
+        sentenceWithBlank = "鼓舞 (________)",
+        targetHanzi = "鼓舞",
+        targetPinyin = "gǔwǔ",
+        correctAnswer = "guwu",
+        keyboardKeys = listOf("g", "u", "w", "a", "e", "i", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "鼓舞"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "senang hati / bersedia",
+        sentenceWithBlank = "乐于 (________)",
+        targetHanzi = "乐于",
+        targetPinyin = "lèyú",
+        correctAnswer = "leyu",
+        keyboardKeys = listOf("l", "e", "y", "u", "a", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "乐于"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 性格 开朗 平时 总是 乐于 帮助 邻居",
+        targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
+        targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
+        options = listOf(
+            "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
+        audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家 一起 聚餐 度过了 一个 欢乐 的 周末",
+        targetPinyin = "Dàjiā yìqǐ jùcān dùguòle yígè huānlè de zhōumò",
+        targetTranslation = "Semua makan bersama melewati akhir pekan yang gembira.",
+        options = listOf(
+            "Semua makan bersama melewati akhir pekan yang gembira.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua makan bersama melewati akhir pekan yang gembira.",
+        audioToSpeak = "大家一起聚餐度过了一个欢乐的周末。"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 性格 开朗 平时 总是 乐于 帮助 邻居",
+        targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
+        targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
+        sentenceWithBlank = "Dia berkarakter ceria dan selalu senang hati membantu tetangga. (arti 鼓舞 = ________)",
+        options = listOf("menyemangati", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "menyemangati",
+        audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
+        targetHanzi = "他 性格 开朗 平时 总是 乐于 帮助 邻居",
+        targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
+        wordChips = listOf("他:Tā", "性格:xìnggé", "开朗:kāilǎng", "平时:píngshí", "总是:zǒngshì", "乐于:lèyú", "帮助:bāngzhù", "邻居:línjū"),
+        correctAnswer = "他,性格,开朗,平时,总是,乐于,帮助,邻居",
+        illustrationRes = 0,
+        audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"
+    ),
+    Exercise(
+        id = "u259_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Semua makan bersama melewati akhir pekan yang gembira.",
+        targetHanzi = "大家 一起 聚餐 度过了 一个 欢乐 的 周末",
+        targetPinyin = "Dàjiā yìqǐ jùcān dùguòle yígè huānlè de zhōumò",
+        wordChips = listOf("大家:Dàjiā", "一起:yìqǐ", "聚餐:jùcān", "度过了:dùguòle", "一个:yígè", "欢乐:huānlè", "的:de", "周末:zhōumò"),
+        correctAnswer = "大家,一起,聚餐,度过了,一个,欢乐,的,周末",
+        audioToSpeak = "大家一起聚餐度过了一个欢乐的周末。"
+    )
+)

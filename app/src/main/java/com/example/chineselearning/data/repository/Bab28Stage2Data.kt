@@ -1,63 +1,61 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 28 - Stage 2: Partikel Komplemen & Keterangan
+ * Kosakata: 得 (de), 地 (de)
+ */
 
 val bab28Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (得 -> partikel komplemen hasil)
     Exercise(
         id = "u28_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "得",
         targetPinyin = "de",
-        targetTranslation = "partikel komplemen derajat",
-        correctAnswer = "partikel komplemen derajat",
+        targetTranslation = "partikel derajat/komplemen",
+        correctAnswer = "partikel derajat/komplemen",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p1_opt1", "derajat", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u28_s2_p1_opt2", "timbangan", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s2_p1_opt3", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p1_opt4", "waktu", "", R.drawable.art_gram_future, false)
+                        PictureOption("u28_s2_p1_p1_1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u28_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Xiao Ming menulis karakter Hanzi dengan sangat indah.)
     Exercise(
         id = "u28_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Xiao Ming menulis Hanzi sangat indah.",
-        targetHanzi = "小明 汉字 写 得 很 漂亮。",
-        targetPinyin = "Xiǎomíng Hànzì xiě de hěn piàoliang.",
-        wordChips = listOf("小明:Xiǎomíng", "汉字:Hànzì", "写:xiě", "得:de", "很:hěn", "漂亮。:piàoliang.", "快:kuài"),
-        correctAnswer = "小明,汉字,写,得,很,漂亮。",
-        audioToSpeak = "小明汉字写得非常漂亮。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        targetTranslation = "partikel keterangan (-ly)",
+        correctAnswer = "partikel keterangan (-ly)",
+        audioToSpeak = "地",
+        pictureOptions = listOf(
+                        PictureOption("u28_s2_p1_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true),
+            PictureOption("u28_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u28_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Partikel 得)
     Exercise(
         id = "u28_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s2_p1_m1", "写得好", "xiě de hǎo", "menulis dengan baik"),
-            MatchPairItem("u28_s2_p1_m2", "跑得快", "pǎo de kuài", "berlari kencang"),
-            MatchPairItem("u28_s2_p1_m3", "起得早", "qǐ de zǎo", "bangun pagi"),
-            MatchPairItem("u28_s2_p1_m4", "吃得饱", "chī de bǎo", "makan kenyang")
+            MatchPairItem("u28_s2_p1_q3_1", "得", "de", "partikel derajat/komplemen"),
+            MatchPairItem("u28_s2_p1_q3_2", "地", "de", "partikel keterangan (-ly)"),
+            MatchPairItem("u28_s2_p1_q3_3", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s2_p1_q3_4", "最", "zuì", "paling")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (partikel komplemen -> de)
     Exercise(
         id = "u28_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "partikel derajat",
+        targetTranslation = "partikel derajat/komplemen",
         sentenceWithBlank = "得 (________)",
         targetHanzi = "得",
         targetPinyin = "de",
@@ -65,245 +63,219 @@ val bab28Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("d", "e", "a", "i", "o", "u", "b", "g", "h", "j", "l", "m"),
         audioToSpeak = "得"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u28_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Adik perempuan bernyanyi dengan sangat merdu.",
-        targetHanzi = "妹妹 唱歌 唱 得 很 好听。",
-        targetPinyin = "Mèimei chànggē chàng de hěn hǎotīng.",
-        wordChips = listOf("妹妹:mèimei", "唱歌:chànggē", "唱:chàng", "得:de", "很:hěn", "好听。:hǎotīng.", "快:kuài"),
-        correctAnswer = "妹妹,唱歌,唱,得,很,好听。",
-        illustrationRes = 0,
-        audioToSpeak = "妹妹唱歌唱得很好听。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "partikel keterangan (-ly)",
+        sentenceWithBlank = "地 (________)",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        correctAnswer = "de",
+        keyboardKeys = listOf("d", "e", "a", "i", "o", "u", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "地"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u28_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 汉语 讲 得 很 流利。",
-        targetPinyin = "Tā Hànyǔ jiǎng de hěn liúlì.",
-        targetTranslation = "Dia berbicara bahasa Mandarin dengan sangat lancar.",
-        correctAnswer = "Tā Hànyǔ jiǎng de hěn liúlì.\n他 汉语 讲 得 很 流利。",
+        targetHanzi = "你 中文 说得 真 好",
+        targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu fasih sekali.",
         options = listOf(
-            "Tā Hànyǔ jiǎng de hěn liúlì.\n他 汉语 讲 得 很 流利。",
-            "Tā Hànyǔ jiǎng de bù liúlì.\n他 汉语 讲 得 不 流利。",
-            "Wǒ Hànyǔ jiǎng de hěn liúlì.\n我 汉语 讲 得 很 流利。"
+            "Bahasa Mandarinmu fasih sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他汉语讲得很流利。"
+        correctAnswer = "Bahasa Mandarinmu fasih sekali.",
+        audioToSpeak = "你中文说得真好。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (写得好 -> menulis dengan elok)
     Exercise(
         id = "u28_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "写得好",
-        targetPinyin = "xiě de hǎo",
-        targetTranslation = "menulis dengan baik",
-        correctAnswer = "menulis dengan baik",
-        audioToSpeak = "写得好",
-        pictureOptions = listOf(
-            PictureOption("u28_s2_p1_opt7_1", "derajat baik", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u28_s2_p1_opt7_2", "berlari", "", R.drawable.ic_gram_manner_running, false),
-            PictureOption("u28_s2_p1_opt7_3", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p1_opt7_4", "timbangan", "", R.drawable.art_gram_compare_scale, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 认真 地 记 笔记",
+        targetPinyin = "Tā rènzhēn de jì bǐjì",
+        targetTranslation = "Dia mencatat dengan tekun.",
+        options = listOf(
+            "Dia mencatat dengan tekun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia mencatat dengan tekun.",
+        audioToSpeak = "他认真地记笔记。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (menulis dengan baik -> xiěde)
     Exercise(
         id = "u28_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menulis dengan baik",
-        sentenceWithBlank = "写的 (________)",
-        targetHanzi = "写的",
-        targetPinyin = "xiěde",
-        correctAnswer = "xiede",
-        keyboardKeys = listOf("x", "i", "e", "d", "a", "o", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "写的"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 中文 说得 真 好",
+        targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu fasih sekali.",
+        sentenceWithBlank = "Bahasa Mandarinmu fasih sekali. (arti 得 = ________)",
+        options = listOf("partikel derajat", "dibandingkan dengan", "paling", "partikel keterangan (-ly)"),
+        correctAnswer = "partikel derajat",
+        audioToSpeak = "你中文说得真好。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu memasak dengan sangat lezat.)
     Exercise(
         id = "u28_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu memasak dengan sangat lezat.",
-        targetHanzi = "妈妈 做饭 做 得 很 好吃。",
-        targetPinyin = "Māma zuòfàn zuò de hěn hǎochī.",
-        wordChips = listOf("妈妈:māma", "做饭:zuòfàn", "做:zuò", "得:de", "很:hěn", "好吃。:hǎochī.", "难吃:nánchī"),
-        correctAnswer = "妈妈,做饭,做,得,很,好吃。",
-        audioToSpeak = "妈妈做饭做得很好吃。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bahasa Mandarinmu fasih sekali.",
+        targetHanzi = "你 中文 说得 真 好",
+        targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        wordChips = listOf("你:Nǐ", "中文:Zhōngwén", "说得:shuōde", "真:zhēn", "好:hǎo"),
+        correctAnswer = "你,中文,说得,真,好",
+        illustrationRes = 0,
+        audioToSpeak = "你中文说得真好。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Komplemen Derajat)
     Exercise(
-        id = "u28_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s2_p1_m10_1", "做得好", "zuò de hǎo", "buat dengan bagus"),
-            MatchPairItem("u28_s2_p1_m2", "睡得香", "shuì de xiāng", "tidur lelap"),
-            MatchPairItem("u28_s2_p1_m3", "走得慢", "zǒu de màn", "jalan lambat"),
-            MatchPairItem("u28_s2_p1_m4", "玩得开心", "wán de kāixīn", "main gembira")
-        )
+        id = "u28_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia mencatat dengan tekun.",
+        targetHanzi = "他 认真 地 记 笔记",
+        targetPinyin = "Tā rènzhēn de jì bǐjì",
+        wordChips = listOf("他:Tā", "认真:rènzhēn", "地:de", "记:jì", "笔记:bǐjì"),
+        correctAnswer = "他,认真,地,记,笔记",
+        audioToSpeak = "他认真地记笔记。"
     )
 )
 
 val bab28Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (地 -> partikel penanda cara adverbial)
     Exercise(
         id = "u28_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "地",
+        targetHanzi = "得",
         targetPinyin = "de",
-        targetTranslation = "partikel adverbial cara",
-        correctAnswer = "partikel adverbial cara",
-        audioToSpeak = "地",
+        targetTranslation = "partikel derajat/komplemen",
+        correctAnswer = "partikel derajat/komplemen",
+        audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p2_opt1", "cara bertindak", "", R.drawable.ic_gram_manner_running, true),
-            PictureOption("u28_s2_p2_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s2_p2_opt3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s2_p2_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
+                        PictureOption("u28_s2_p2_p1_1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u28_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Para murid mendengarkan penjelasan guru dengan sungguh-sungguh.)
     Exercise(
         id = "u28_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Siswa mendengarkan guru dengan sungguh-sungguh.",
-        targetHanzi = "同学们 认真 地 听课。",
-        targetPinyin = "Tóngxuémen rènzhēn de tīngkè.",
-        wordChips = listOf("同学们:tóngxuémen", "认真:rènzhēn", "地:de", "听课。:tīngkè.", "玩:wán"),
-        correctAnswer = "同学们,认真,地,听课。",
-        audioToSpeak = "同学们认真地听课。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        targetTranslation = "partikel keterangan (-ly)",
+        correctAnswer = "partikel keterangan (-ly)",
+        audioToSpeak = "地",
+        pictureOptions = listOf(
+                        PictureOption("u28_s2_p2_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true),
+            PictureOption("u28_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u28_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Partikel Cara 地)
     Exercise(
-        id = "u28_s2_p2_m3",
+        id = "u28_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s2_p2_m1", "慢慢地", "mànmàn de", "dengan perlahan"),
-            MatchPairItem("u28_s2_p2_m2", "飞快地", "fēikuài de", "dengan melesat"),
-            MatchPairItem("u28_s2_p2_m3", "高兴地", "gāoxìng de", "dengan gembira"),
-            MatchPairItem("u28_s2_p2_m4", "认真地", "rènzhēn de", "dengan sungguh-sungguh")
+            MatchPairItem("u28_s2_p2_q3_1", "得", "de", "partikel derajat/komplemen"),
+            MatchPairItem("u28_s2_p2_q3_2", "地", "de", "partikel keterangan (-ly)"),
+            MatchPairItem("u28_s2_p2_q3_3", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s2_p2_q3_4", "最", "zuì", "paling")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (berlari dengan kencang -> pǎode)
     Exercise(
         id = "u28_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berlari kencang",
-        sentenceWithBlank = "跑的 (________)",
-        targetHanzi = "跑的",
-        targetPinyin = "pǎode",
-        correctAnswer = "paode",
-        keyboardKeys = listOf("p", "a", "o", "d", "e", "i", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "跑的"
+        targetTranslation = "partikel derajat/komplemen",
+        sentenceWithBlank = "得 (________)",
+        targetHanzi = "得",
+        targetPinyin = "de",
+        correctAnswer = "de",
+        keyboardKeys = listOf("d", "e", "a", "i", "o", "u", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "得"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u28_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kakek berjalan dengan perlahan-lahan.",
-        targetHanzi = "爷爷 慢慢 地 走。",
-        targetPinyin = "Yéye mànmàn de zǒu.",
-        wordChips = listOf("爷爷:yéye", "慢慢:mànmàn", "地:de", "走。:zǒu.", "快:kuài"),
-        correctAnswer = "爷爷,慢慢,地,走。",
-        illustrationRes = 0,
-        audioToSpeak = "爷爷慢慢地走。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "partikel keterangan (-ly)",
+        sentenceWithBlank = "地 (________)",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        correctAnswer = "de",
+        keyboardKeys = listOf("d", "e", "a", "i", "o", "u", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "地"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u28_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 高兴 地 笑 了 起来。",
-        targetPinyin = "Tā gāoxìng de xiào le qǐlai.",
-        targetTranslation = "Dia mulai tertawa dengan gembira.",
-        correctAnswer = "Tā gāoxìng de xiào le qǐlai.\n他 高兴 地 笑 了 起来。",
+        targetHanzi = "妈妈炒的 鸡蛋 炒饭 香得 让人 流口水",
+        targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
+        targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
         options = listOf(
-            "Tā gāoxìng de xiào le qǐlai.\n他 高兴 地 笑 了 起来。",
-            "Tā shāngxīn de kū le qǐlai.\n他 伤心 地 哭 了 起来。",
-            "Wǒ gāoxìng de xiào le qǐlai.\n我 高兴 地 笑 了 起来。"
+            "Nasi goreng telur buatan ibu harumnya bikin lapar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他高兴地笑了起来。"
+        correctAnswer = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
+        audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (慢慢地 -> berjalan perlahan)
     Exercise(
         id = "u28_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "慢慢地",
-        targetPinyin = "mànmàn de",
-        targetTranslation = "dengan perlahan",
-        correctAnswer = "dengan perlahan",
-        audioToSpeak = "慢慢地",
-        pictureOptions = listOf(
-            PictureOption("u28_s2_p2_opt7_1", "perlahan", "", R.drawable.ic_gram_manner_running, true),
-            PictureOption("u28_s2_p2_opt7_2", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p2_opt7_3", "skala", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s2_p2_opt7_4", "kecepatan", "", R.drawable.art_gram_speedometer, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "孩子们 高高兴兴 地 走进 了 校园",
+        targetPinyin = "Háizimen gāogāoxìngxìng de zǒujìn le xiàoyuán",
+        targetTranslation = "Anak-anak melangkah masuk ke sekolah dengan gembira.",
+        options = listOf(
+            "Anak-anak melangkah masuk ke sekolah dengan gembira.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak-anak melangkah masuk ke sekolah dengan gembira.",
+        audioToSpeak = "孩子们高高兴兴地走进了校园。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pelan-pelan -> mànmande)
     Exercise(
         id = "u28_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dengan pelan",
-        sentenceWithBlank = "慢的 (________)",
-        targetHanzi = "慢的",
-        targetPinyin = "mànde",
-        correctAnswer = "mande",
-        keyboardKeys = listOf("m", "a", "n", "d", "e", "i", "o", "u", "b", "g", "h", "j"),
-        audioToSpeak = "慢的"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妈妈炒的 鸡蛋 炒饭 香得 让人 流口水",
+        targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
+        targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
+        sentenceWithBlank = "Nasi goreng telur buatan ibu harumnya bikin lapar. (arti 得 = ________)",
+        options = listOf("partikel derajat", "dibandingkan dengan", "paling", "partikel keterangan (-ly)"),
+        correctAnswer = "partikel derajat",
+        audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Anak kecil bernyanyi dengan sangat gembira.)
     Exercise(
         id = "u28_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Anak kecil menyanyi dengan gembira.",
-        targetHanzi = "小孩儿 快乐 地 唱歌。",
-        targetPinyin = "Xiǎoháiér kuàilè de chànggē.",
-        wordChips = listOf("小孩儿:xiǎoháiér", "快乐:kuàilè", "地:de", "唱歌。:chànggē.", "哭:kū"),
-        correctAnswer = "小孩儿,快乐,地,唱歌。",
-        audioToSpeak = "小孩儿快乐地唱歌。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
+        targetHanzi = "妈妈炒的 鸡蛋 炒饭 香得 让人 流口水",
+        targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
+        wordChips = listOf("妈妈炒的:Māmachǎode", "鸡蛋:jīdàn", "炒饭:chǎofàn", "香得:xiāngde", "让人:ràngrén", "流口水:liúkǒushuǐ"),
+        correctAnswer = "妈妈炒的,鸡蛋,炒饭,香得,让人,流口水",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Cara & Sikap)
     Exercise(
-        id = "u28_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s2_p2_m10_1", "认真地", "rènzhēn de", "sungguh-sungguh"),
-            MatchPairItem("u28_s2_p2_m10_2", "慢慢地", "mànmàn de", "pelan-pelan"),
-            MatchPairItem("u28_s2_p2_m3", "快乐地", "kuàilè de", "dengan riang"),
-            MatchPairItem("u28_s2_p2_m4", "高声地", "gāoshēng de", "dengan lantang")
-        )
+        id = "u28_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anak-anak melangkah masuk ke sekolah dengan gembira.",
+        targetHanzi = "孩子们 高高兴兴 地 走进 了 校园",
+        targetPinyin = "Háizimen gāogāoxìngxìng de zǒujìn le xiàoyuán",
+        wordChips = listOf("孩子们:Háizimen", "高高兴兴:gāogāoxìngxìng", "地:de", "走进:zǒujìn", "了:le", "校园:xiàoyuán"),
+        correctAnswer = "孩子们,高高兴兴,地,走进,了,校园",
+        audioToSpeak = "孩子们高高兴兴地走进了校园。"
     )
 )

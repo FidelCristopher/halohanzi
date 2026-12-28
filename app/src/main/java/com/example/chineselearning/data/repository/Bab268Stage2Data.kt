@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 268 - Stage 2: Penuh, Cukup & Memadai
+ * Kosakata: 十足 (shízú), 足 (zú), 足以 (zúyǐ)
+ */
+
+val bab268Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u268_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "十足",
+        targetPinyin = "shízú",
+        targetTranslation = "penuh / seratus persen",
+        correctAnswer = "penuh / seratus persen",
+        audioToSpeak = "十足",
+        pictureOptions = listOf(
+                        PictureOption("u268_s2_p1_p1_1", "penuh / seratus persen", "", R.drawable.art_two_friends, true),
+            PictureOption("u268_s2_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u268_s2_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "足",
+        targetPinyin = "zú",
+        targetTranslation = "cukup / penuh",
+        correctAnswer = "cukup / penuh",
+        audioToSpeak = "足",
+        pictureOptions = listOf(
+                        PictureOption("u268_s2_p1_p2_1", "cukup / penuh", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u268_s2_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u268_s2_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u268_s2_p1_q3_1", "十足", "shízú", "penuh / seratus persen"),
+            MatchPairItem("u268_s2_p1_q3_2", "足", "zú", "cukup / penuh"),
+            MatchPairItem("u268_s2_p1_q3_3", "极为", "jíwéi", "sangat amat"),
+            MatchPairItem("u268_s2_p1_q3_4", "极端", "jíduān", "ekstrem")
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "penuh / seratus persen",
+        sentenceWithBlank = "十足 (________)",
+        targetHanzi = "十足",
+        targetPinyin = "shízú",
+        correctAnswer = "shizu",
+        keyboardKeys = listOf("s", "h", "i", "z", "u", "a", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "十足"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cukup / penuh",
+        sentenceWithBlank = "足 (________)",
+        targetHanzi = "足",
+        targetPinyin = "zú",
+        correctAnswer = "zu",
+        keyboardKeys = listOf("z", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "足"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "充分 准备 之后 他 上台 时 信心 十足",
+        targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        options = listOf(
+            "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        audioToSpeak = "充分准备之后他上台时信心十足。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这杯 鲜榨 橙汁 分量 很足 喝着 很 过瘾",
+        targetPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
+        targetTranslation = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+        options = listOf(
+            "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+        audioToSpeak = "这杯鲜榨橙汁分量很足喝着很过瘾。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "充分 准备 之后 他 上台 时 信心 十足",
+        targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        sentenceWithBlank = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh. (arti 十足 = ________)",
+        options = listOf("penuh", "sangat amat", "ekstrem", "hebat"),
+        correctAnswer = "penuh",
+        audioToSpeak = "充分准备之后他上台时信心十足。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        targetHanzi = "充分 准备 之后 他 上台 时 信心 十足",
+        targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        wordChips = listOf("充分:Chōngfèn", "准备:zhǔnbèi", "之后:zhīhòu", "他:tā", "上台:shàngtái", "时:shí", "信心:xìnxīn", "十足:shízú"),
+        correctAnswer = "充分,准备,之后,他,上台,时,信心,十足",
+        illustrationRes = 0,
+        audioToSpeak = "充分准备之后他上台时信心十足。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+        targetHanzi = "这杯 鲜榨 橙汁 分量 很足 喝着 很 过瘾",
+        targetPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
+        wordChips = listOf("这杯:Zhèbēi", "鲜榨:xiānzhà", "橙汁:chéngzhī", "分量:fènliàng", "很足:hěnzú", "喝着:hēzhe", "很:hěn", "过瘾:guòyǐn"),
+        correctAnswer = "这杯,鲜榨,橙汁,分量,很足,喝着,很,过瘾",
+        audioToSpeak = "这杯鲜榨橙汁分量很足喝着很过瘾。"
+    )
+)
+
+val bab268Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u268_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "足",
+        targetPinyin = "zú",
+        targetTranslation = "cukup / penuh",
+        correctAnswer = "cukup / penuh",
+        audioToSpeak = "足",
+        pictureOptions = listOf(
+                        PictureOption("u268_s2_p2_p1_1", "cukup / penuh", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u268_s2_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u268_s2_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "足以",
+        targetPinyin = "zúyǐ",
+        targetTranslation = "cukup untuk",
+        correctAnswer = "cukup untuk",
+        audioToSpeak = "足以",
+        pictureOptions = listOf(
+                        PictureOption("u268_s2_p2_p2_1", "cukup untuk", "", R.drawable.art_edu_study, true),
+            PictureOption("u268_s2_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u268_s2_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u268_s2_p2_q3_1", "足", "zú", "cukup / penuh"),
+            MatchPairItem("u268_s2_p2_q3_2", "足以", "zúyǐ", "cukup untuk"),
+            MatchPairItem("u268_s2_p2_q3_3", "极为", "jíwéi", "sangat amat"),
+            MatchPairItem("u268_s2_p2_q3_4", "极端", "jíduān", "ekstrem")
+        )
+    ),
+    Exercise(
+        id = "u268_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cukup / penuh",
+        sentenceWithBlank = "足 (________)",
+        targetHanzi = "足",
+        targetPinyin = "zú",
+        correctAnswer = "zu",
+        keyboardKeys = listOf("z", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "足"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cukup untuk",
+        sentenceWithBlank = "足以 (________)",
+        targetHanzi = "足以",
+        targetPinyin = "zúyǐ",
+        correctAnswer = "zuyi",
+        keyboardKeys = listOf("z", "u", "y", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "足以"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这些 证据 已经 足以 说明 事情 的 经过",
+        targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
+        targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
+        options = listOf(
+            "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
+        audioToSpeak = "这些证据已经足以说明事情的经过。"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "年轻人 精力 十足 熬夜 后 很快 就 恢复了",
+        targetPinyin = "Niánqīngrén jīnglì shízú áoyè hòu hěnkuài jiù huīfùle",
+        targetTranslation = "Anak muda tenaganya penuh, habis begadang cepat pulih lagi.",
+        options = listOf(
+            "Anak muda tenaganya penuh, habis begadang cepat pulih lagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak muda tenaganya penuh, habis begadang cepat pulih lagi.",
+        audioToSpeak = "年轻人精力十足熬夜后很快就恢复了。"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这些 证据 已经 足以 说明 事情 的 经过",
+        targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
+        targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
+        sentenceWithBlank = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa. (arti 足 = ________)",
+        options = listOf("cukup", "sangat amat", "ekstrem", "hebat"),
+        correctAnswer = "cukup",
+        audioToSpeak = "这些证据已经足以说明事情的经过。"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
+        targetHanzi = "这些 证据 已经 足以 说明 事情 的 经过",
+        targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
+        wordChips = listOf("这些:Zhèxiē", "证据:zhèngjù", "已经:yǐjīng", "足以:zúyǐ", "说明:shuōmíng", "事情:shìqing", "的:de", "经过:jīngguò"),
+        correctAnswer = "这些,证据,已经,足以,说明,事情,的,经过",
+        illustrationRes = 0,
+        audioToSpeak = "这些证据已经足以说明事情的经过。"
+    ),
+    Exercise(
+        id = "u268_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anak muda tenaganya penuh, habis begadang cepat pulih lagi.",
+        targetHanzi = "年轻人 精力 十足 熬夜 后 很快 就 恢复了",
+        targetPinyin = "Niánqīngrén jīnglì shízú áoyè hòu hěnkuài jiù huīfùle",
+        wordChips = listOf("年轻人:Niánqīngrén", "精力:jīnglì", "十足:shízú", "熬夜:áoyè", "后:hòu", "很快:hěnkuài", "就:jiù", "恢复了:huīfùle"),
+        correctAnswer = "年轻人,精力,十足,熬夜,后,很快,就,恢复了",
+        audioToSpeak = "年轻人精力十足熬夜后很快就恢复了。"
+    )
+)

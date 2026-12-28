@@ -1,309 +1,281 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 46 - Stage 5: Mengikuti, Bertahan Gigih & Menambah
+ * Kosakata: 参加 (cānjiā), 坚持 (jiānchí), 加 (jiā)
+ */
 
 val bab46Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (得到 -> meraih piala)
     Exercise(
         id = "u46_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "得到",
-        targetPinyin = "dédào",
-        targetTranslation = "meraih",
-        correctAnswer = "meraih",
-        audioToSpeak = "得到",
+        targetHanzi = "参加",
+        targetPinyin = "cānjiā",
+        targetTranslation = "mengikuti / berpartisipasi",
+        correctAnswer = "mengikuti / berpartisipasi",
+        audioToSpeak = "参加",
         pictureOptions = listOf(
-            PictureOption("u46_s5_p1_opt1", "meraih", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u46_s5_p1_opt2", "lari", "", R.drawable.art_sport_running, false),
-            PictureOption("u46_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u46_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u46_s5_p1_p1_1", "mengikuti / berpartisipasi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u46_s5_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u46_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Lewat kerja keras dia mendapatkan piala juara.)
     Exercise(
         id = "u46_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lewat usaha keras, dia akhirnya mendapatkan piala juara.",
-        targetHanzi = "通过 努力 ， 他 终于 得到 冠军 奖杯 。",
-        targetPinyin = "Tōngguò nǔlì , tā zhōngyú dédào guànjūn jiǎngbēi .",
-        wordChips = listOf("通过:Tōngguò", "努力:nǔlì", "，:,", "他:tā", "终于:zhōngyú", "得到:dédào", "冠军:guànjūn", "奖杯:jiǎngbēi", "。:."),
-        correctAnswer = "通过,努力,，,他,终于,得到,冠军,奖杯,。",
-        audioToSpeak = "经过不懈的奋斗，他终于得到了梦寐以求的冠军奖杯。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "坚持",
+        targetPinyin = "jiānchí",
+        targetTranslation = "bertahan gigih / konsisten",
+        correctAnswer = "bertahan gigih / konsisten",
+        audioToSpeak = "坚持",
+        pictureOptions = listOf(
+                        PictureOption("u46_s5_p1_p2_1", "bertahan gigih / konsisten", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u46_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u46_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Meraih & Memperoleh)
     Exercise(
         id = "u46_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u46_s5_p1_m1", "得到", "dédào", "meraih / mendapatkan"),
-            MatchPairItem("u46_s5_p1_m2", "得", "dé", "memperoleh (skor)"),
-            MatchPairItem("u46_s5_p1_m3", "冠军", "guànjūn", "juara satu"),
-            MatchPairItem("u46_s5_p1_m4", "一等奖", "yīděngjiǎng", "juara pertama")
+            MatchPairItem("u46_s5_p1_q3_1", "参加", "cānjiā", "mengikuti / berpartisipasi"),
+            MatchPairItem("u46_s5_p1_q3_2", "坚持", "jiānchí", "bertahan gigih / konsisten"),
+            MatchPairItem("u46_s5_p1_q3_3", "比赛", "bǐsài", "pertandingan / lomba"),
+            MatchPairItem("u46_s5_p1_q3_4", "运动会", "yùndònghuì", "pekan olahraga")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mendapatkan -> dédào)
     Exercise(
         id = "u46_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "meraih / mendapatkan",
-        sentenceWithBlank = "得到 (________)",
-        targetHanzi = "得到",
-        targetPinyin = "dédào",
-        correctAnswer = "dedao",
-        keyboardKeys = listOf("d", "e", "a", "o", "i", "u", "b", "g", "h", "j", "l", "m"),
-        audioToSpeak = "得到"
+        targetTranslation = "mengikuti / berpartisipasi",
+        sentenceWithBlank = "参加 (________)",
+        targetHanzi = "参加",
+        targetPinyin = "cānjiā",
+        correctAnswer = "canjia",
+        keyboardKeys = listOf("c", "a", "n", "j", "i", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "参加"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u46_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia dalam pertandingan meraih juara pertama.",
-        targetHanzi = "他 在 比赛 中 得 了 一等奖 。",
-        targetPinyin = "Tā zài bǐsài zhōng dé le yīděngjiǎng .",
-        wordChips = listOf("他:Tā", "在:zài", "比赛:bǐsài", "中:zhōng", "得:dé", "了:le", "一等奖:yīděngjiǎng", "。:."),
-        correctAnswer = "他,在,比赛,中,得,了,一等奖,。",
-        illustrationRes = 0,
-        audioToSpeak = "他在全省中学生物理竞赛中荣得一等奖。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bertahan gigih / konsisten",
+        sentenceWithBlank = "坚持 (________)",
+        targetHanzi = "坚持",
+        targetPinyin = "jiānchí",
+        correctAnswer = "jianchi",
+        keyboardKeys = listOf("j", "i", "a", "n", "c", "h", "e", "o", "u", "b", "d", "g"),
+        audioToSpeak = "坚持"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u46_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 的 努力 得到 了 大家 的 称赞 。",
-        targetPinyin = "Tā de nǔlì dédào le dàjiā de chēngzàn .",
-        targetTranslation = "Usaha kerasnya mendapatkan pujian dari semua orang.",
-        correctAnswer = "Tā de nǔlì dédào le dàjiā de chēngzàn .\n他 的 努力 得到 了 大家 的 称赞 。",
+        targetHanzi = "我报名 参加 了 公益 长跑",
+        targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
         options = listOf(
-            "Tā de nǔlì dédào le dàjiā de chēngzàn .\n他 的 努力 得到 了 大家 的 称赞 。",
-            "Tā de biǎoxiàn yíngdé le píngwěi de kěndìng .\n她 的 表现 赢得 了 评委 的 肯定 。",
-            "Tuánduì de pīnbó huànlái le guānzhòng de zhǎngshēng .\n团队 的 拼搏 换来 了 观众 的 掌声 。"
+            "Saya mendaftar mengikuti lari jarak jauh amal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他的努力得到了大家的称赞。"
+        correctAnswer = "Saya mendaftar mengikuti lari jarak jauh amal.",
+        audioToSpeak = "我报名参加了公益长跑。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (得 -> memperoleh)
     Exercise(
         id = "u46_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "得",
-        targetPinyin = "dé",
-        targetTranslation = "memperoleh",
-        correctAnswer = "memperoleh",
-        audioToSpeak = "得",
-        pictureOptions = listOf(
-            PictureOption("u46_s5_p1_opt7_1", "memperoleh", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u46_s5_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u46_s5_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u46_s5_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "只要 坚持就 一定 会 进步",
+        targetPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
+        targetTranslation = "Asalkan konsisten pasti akan mengalami kemajuan.",
+        options = listOf(
+            "Asalkan konsisten pasti akan mengalami kemajuan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Asalkan konsisten pasti akan mengalami kemajuan.",
+        audioToSpeak = "只要坚持就一定会进步。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (memperoleh -> dé)
     Exercise(
         id = "u46_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memperoleh (skor)",
-        sentenceWithBlank = "得 (________)",
-        targetHanzi = "得",
-        targetPinyin = "dé",
-        correctAnswer = "de",
-        keyboardKeys = listOf("d", "e", "a", "i", "o", "u", "b", "g", "h", "j", "l", "m"),
-        audioToSpeak = "得"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我报名 参加 了 公益 长跑",
+        targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
+        sentenceWithBlank = "Saya mendaftar mengikuti lari jarak jauh amal. (arti 参加 = ________)",
+        options = listOf("mengikuti", "pertandingan", "pekan olahraga", "atlet"),
+        correctAnswer = "mengikuti",
+        audioToSpeak = "我报名参加了公益长跑。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tim kami di lomba memperoleh nilai sempurna.)
     Exercise(
         id = "u46_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tim kami dalam pertandingan memperoleh nilai sempurna.",
-        targetHanzi = "我们 队 在 比赛 中 得 了 满分 。",
-        targetPinyin = "Wǒmen duì zài bǐsài zhōng dé le mǎnfēn .",
-        wordChips = listOf("我们:Wǒmen", "队:duì", "在:zài", "比赛:bǐsài", "中:zhōng", "得:dé", "了:le", "满分:mǎnfēn", "。:."),
-        correctAnswer = "我们,队,在,比赛,中,得,了,满分,。",
-        audioToSpeak = "我们队在比赛中得了满分。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
+        targetHanzi = "我报名 参加 了 公益 长跑",
+        targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        wordChips = listOf("我报名:Wǒbàomíng", "参加:cānjiā", "了:le", "公益:gōngyì", "长跑:chángpǎo"),
+        correctAnswer = "我报名,参加,了,公益,长跑",
+        illustrationRes = 0,
+        audioToSpeak = "我报名参加了公益长跑。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Prestasi & Skor)
     Exercise(
-        id = "u46_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u46_s5_p1_m10_1", "得到", "dédào", "mendapatkan"),
-            MatchPairItem("u46_s5_p1_m10_2", "得", "dé", "memperoleh"),
-            MatchPairItem("u46_s5_p1_m3", "满分", "mǎnfēn", "nilai sempurna"),
-            MatchPairItem("u46_s5_p1_m4", "奖杯", "jiǎngbēi", "piala")
-        )
+        id = "u46_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Asalkan konsisten pasti akan mengalami kemajuan.",
+        targetHanzi = "只要 坚持就 一定 会 进步",
+        targetPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
+        wordChips = listOf("只要:Zhǐyào", "坚持就:jiānchíjiù", "一定:yídìng", "会:huì", "进步:jìnbù"),
+        correctAnswer = "只要,坚持就,一定,会,进步",
+        audioToSpeak = "只要坚持就一定会进步。"
     )
 )
 
 val bab46Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (有名 -> terkenal)
     Exercise(
         id = "u46_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "有名",
-        targetPinyin = "yǒumíng",
-        targetTranslation = "terkenal",
-        correctAnswer = "terkenal",
-        audioToSpeak = "有名",
+        targetHanzi = "坚持",
+        targetPinyin = "jiānchí",
+        targetTranslation = "bertahan gigih / konsisten",
+        correctAnswer = "bertahan gigih / konsisten",
+        audioToSpeak = "坚持",
         pictureOptions = listOf(
-            PictureOption("u46_s5_p2_opt1", "terkenal", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u46_s5_p2_opt2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u46_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u46_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+                        PictureOption("u46_s5_p2_p1_1", "bertahan gigih / konsisten", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u46_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u46_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Atlet ini sangat terkenal di internasional.)
     Exercise(
         id = "u46_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Atlet ini di kancah internasional sangat terkenal.",
-        targetHanzi = "这 位 运动员 在 国际 上 非常 有名 。",
-        targetPinyin = "Zhè wèi yùndòngyuán zài guójì shang fēicháng yǒumíng .",
-        wordChips = listOf("这:Zhè", "位:wèi", "运动员:yùndòngyuán", "在:zài", "国际:guójì", "上:shang", "非常:fēicháng", "有名:yǒumíng", "。:."),
-        correctAnswer = "这,位,运动员,在,国际,上,非常,有名,。",
-        audioToSpeak = "这位体操运动员在国际体坛上享有极高的知名度，非常有名。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "加",
+        targetPinyin = "jiā",
+        targetTranslation = "menambah / meningkatkan",
+        correctAnswer = "menambah / meningkatkan",
+        audioToSpeak = "加",
+        pictureOptions = listOf(
+                        PictureOption("u46_s5_p2_p2_1", "menambah / meningkatkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u46_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u46_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Terkenal & Kuda)
     Exercise(
-        id = "u46_s5_p2_m3",
+        id = "u46_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u46_s5_p2_m1", "有名", "yǒumíng", "terkenal / masyhur"),
-            MatchPairItem("u46_s5_p2_m2", "马", "mǎ", "kuda"),
-            MatchPairItem("u46_s5_p2_m3_1", "国际", "guójì", "internasional"),
-            MatchPairItem("u46_s5_p2_m4", "草原", "cǎoyuán", "padang rumput")
+            MatchPairItem("u46_s5_p2_q3_1", "坚持", "jiānchí", "bertahan gigih / konsisten"),
+            MatchPairItem("u46_s5_p2_q3_2", "加", "jiā", "menambah / meningkatkan"),
+            MatchPairItem("u46_s5_p2_q3_3", "比赛", "bǐsài", "pertandingan / lomba"),
+            MatchPairItem("u46_s5_p2_q3_4", "运动会", "yùndònghuì", "pekan olahraga")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (terkenal -> yǒumíng)
     Exercise(
         id = "u46_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "terkenal / masyhur",
-        sentenceWithBlank = "有名 (________)",
-        targetHanzi = "有名",
-        targetPinyin = "yǒumíng",
-        correctAnswer = "youming",
-        keyboardKeys = listOf("y", "o", "u", "m", "i", "n", "g", "a", "e", "b", "d", "h"),
-        audioToSpeak = "有名"
+        targetTranslation = "bertahan gigih / konsisten",
+        sentenceWithBlank = "坚持 (________)",
+        targetHanzi = "坚持",
+        targetPinyin = "jiānchí",
+        correctAnswer = "jianchi",
+        keyboardKeys = listOf("j", "i", "a", "n", "c", "h", "e", "o", "u", "b", "d", "g"),
+        audioToSpeak = "坚持"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u46_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Penunggang kuda menunggang kuda berlari di padang rumput.",
-        targetHanzi = "骑手 骑 着 骏 马 在 草原 奔跑 。",
-        targetPinyin = "Qíshǒu qí zhe jùn mǎ zài cǎoyuán bēnpǎo .",
-        wordChips = listOf("骑手:Qíshǒu", "骑:qí", "着:zhe", "骏:jùn", "马:mǎ", "在:zài", "草原:cǎoyuán", "奔跑:bēnpǎo", "。:."),
-        correctAnswer = "骑手,骑,着,骏,马,在,草原,奔跑,。",
-        illustrationRes = 0,
-        audioToSpeak = "骑手骑着骏马在草原奔跑。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menambah / meningkatkan",
+        sentenceWithBlank = "加 (________)",
+        targetHanzi = "加",
+        targetPinyin = "jiā",
+        correctAnswer = "jia",
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "加"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u46_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 所 体育 学校 在 全国 很 有名 。",
-        targetPinyin = "Zhè suǒ tǐyù xuéxiào zài quánguó hěn yǒumíng .",
-        targetTranslation = "Sekolah olahraga ini sangat terkenal di seluruh negeri.",
-        correctAnswer = "Zhè suǒ tǐyù xuéxiào zài quánguó hěn yǒumíng .\n这 所 体育 学校 在 全国 很 有名 。",
+        targetHanzi = "想保持 良好体能 最难的 不是开始 而是每天 坚持下去",
+        targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
+        targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
         options = listOf(
-            "Zhè suǒ tǐyù xuéxiào zài quánguó hěn yǒumíng .\n这 所 体育 学校 在 全国 很 有名 。",
-            "Nà zuò zúqiú chǎngguǎn zài quánshì hěn zhīmíng .\n那 座 足球 场馆 在 全市 很 知名 。",
-            "Zhèwèi tiàoshuǐ míngjiàng zài tǐtán hěn zhùmíng .\n这位 跳水 名将 在 体坛 很 著名 。"
+            "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这所体育学校在全国很有名。"
+        correctAnswer = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
+        audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (马 -> kuda)
     Exercise(
         id = "u46_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "马",
-        targetPinyin = "mǎ",
-        targetTranslation = "kuda",
-        correctAnswer = "kuda",
-        audioToSpeak = "马",
-        pictureOptions = listOf(
-            PictureOption("u46_s5_p2_opt7_1", "kuda", "", R.drawable.art_child_boy, true),
-            PictureOption("u46_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
-            PictureOption("u46_s5_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u46_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "剧烈运动 后喝温水时 可以稍微加 一点点 盐补充 电解质",
+        targetPinyin = "Jùlièyùndòng hòuhēwēnshuǐshí kěyǐshāowēijiā yìdiǎndiǎn yánbǔchōng diànjiězhì",
+        targetTranslation = "Setelah olahraga berat, tambahkan sedikit garam di air hangat untuk elektrolit.",
+        options = listOf(
+            "Setelah olahraga berat, tambahkan sedikit garam di air hangat untuk elektrolit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah olahraga berat, tambahkan sedikit garam di air hangat untuk elektrolit.",
+        audioToSpeak = "剧烈运动后喝温水时可以稍微加一点点盐补充电解质。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kuda -> mǎ)
     Exercise(
         id = "u46_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kuda",
-        sentenceWithBlank = "马 (________)",
-        targetHanzi = "马",
-        targetPinyin = "mǎ",
-        correctAnswer = "ma",
-        keyboardKeys = listOf("m", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "马"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "想保持 良好体能 最难的 不是开始 而是每天 坚持下去",
+        targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
+        targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
+        sentenceWithBlank = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari. (arti 坚持 = ________)",
+        options = listOf("bertahan gigih", "pertandingan", "pekan olahraga", "atlet"),
+        correctAnswer = "bertahan gigih",
+        audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Lari secepat kuda adalah target kami.)
     Exercise(
         id = "u46_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berlari secepat kuda adalah targetnya.",
-        targetHanzi = "跑 得 像 马 一样 快 是 目标 。",
-        targetPinyin = "Pǎo de xiàng mǎ yíyàng kuài shì mùbiāo .",
-        wordChips = listOf("跑:Pǎo", "得:de", "像:xiàng", "马:mǎ", "一样:yíyàng", "快:kuài", "是:shì", "目标:mùbiāo", "。:."),
-        correctAnswer = "跑,得,像,马,一样,快,是,目标,。",
-        audioToSpeak = "跑得像马一样快是目标。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
+        targetHanzi = "想保持 良好体能 最难的 不是开始 而是每天 坚持下去",
+        targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
+        wordChips = listOf("想保持:Xiǎngbǎochí", "良好体能:liánghǎotǐnéng", "最难的:zuìnánde", "不是开始:búshìkāishǐ", "而是每天:érshìměitiān", "坚持下去:jiānchíxiàqù"),
+        correctAnswer = "想保持,良好体能,最难的,不是开始,而是每天,坚持下去",
+        illustrationRes = 0,
+        audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Olahraga & Kompetisi Bab 46)
     Exercise(
-        id = "u46_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u46_s5_p2_m10_1", "比赛", "bǐsài", "perlombaan"),
-            MatchPairItem("u46_s5_p2_m10_2", "体育馆", "tǐyùguǎn", "gedung olahraga"),
-            MatchPairItem("u46_s5_p2_m3", "有名", "yǒumíng", "terkenal"),
-            MatchPairItem("u46_s5_p2_m4", "马", "mǎ", "kuda")
-        )
+        id = "u46_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah olahraga berat, tambahkan sedikit garam di air hangat untuk elektrolit.",
+        targetHanzi = "剧烈运动 后喝温水时 可以稍微加 一点点 盐补充 电解质",
+        targetPinyin = "Jùlièyùndòng hòuhēwēnshuǐshí kěyǐshāowēijiā yìdiǎndiǎn yánbǔchōng diànjiězhì",
+        wordChips = listOf("剧烈运动:Jùlièyùndòng", "后喝温水时:hòuhēwēnshuǐshí", "可以稍微加:kěyǐshāowēijiā", "一点点:yìdiǎndiǎn", "盐补充:yánbǔchōng", "电解质:diànjiězhì"),
+        correctAnswer = "剧烈运动,后喝温水时,可以稍微加,一点点,盐补充,电解质",
+        audioToSpeak = "剧烈运动后喝温水时可以稍微加一点点盐补充电解质。"
     )
 )

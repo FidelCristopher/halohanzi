@@ -1,0 +1,281 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 274 - Stage 3: Mengetahui, Meninjau Kembali & Pemahaman
+ * Kosakata: 得知 (dézhī), 回顾 (huígù), 认知 (rènzhī)
+ */
+
+val bab274Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u274_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "得知",
+        targetPinyin = "dézhī",
+        targetTranslation = "mendengar kabar / mengetahui",
+        correctAnswer = "mendengar kabar / mengetahui",
+        audioToSpeak = "得知",
+        pictureOptions = listOf(
+                        PictureOption("u274_s3_p1_p1_1", "mendengar kabar / mengetahui", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u274_s3_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u274_s3_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "回顾",
+        targetPinyin = "huígù",
+        targetTranslation = "mengenang / meninjau kembali",
+        correctAnswer = "mengenang / meninjau kembali",
+        audioToSpeak = "回顾",
+        pictureOptions = listOf(
+                        PictureOption("u274_s3_p1_p2_1", "mengenang / meninjau kembali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u274_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u274_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s3_p1_q3_1", "得知", "dézhī", "mendengar kabar / mengetahui"),
+            MatchPairItem("u274_s3_p1_q3_2", "回顾", "huígù", "mengenang / meninjau kembali"),
+            MatchPairItem("u274_s3_p1_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s3_p1_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mendengar kabar / mengetahui",
+        sentenceWithBlank = "得知 (________)",
+        targetHanzi = "得知",
+        targetPinyin = "dézhī",
+        correctAnswer = "dezhi",
+        keyboardKeys = listOf("d", "e", "z", "h", "i", "a", "o", "u", "b", "g", "j", "l"),
+        audioToSpeak = "得知"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengenang / meninjau kembali",
+        sentenceWithBlank = "回顾 (________)",
+        targetHanzi = "回顾",
+        targetPinyin = "huígù",
+        correctAnswer = "huigu",
+        keyboardKeys = listOf("h", "u", "i", "g", "a", "e", "o", "b", "d", "j", "l", "m"),
+        audioToSpeak = "回顾"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "得知 好友 结婚的 好消息 我 立刻 送上 祝福",
+        targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        options = listOf(
+            "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "年底 回顾 这一年 我 收获 了 很多 成长",
+        targetPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
+        targetTranslation = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+        options = listOf(
+            "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+        audioToSpeak = "年底回顾这一年我收获了很多成长。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "得知 好友 结婚的 好消息 我 立刻 送上 祝福",
+        targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        sentenceWithBlank = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat. (arti 得知 = ________)",
+        options = listOf("mendengar kabar", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "mendengar kabar",
+        audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        targetHanzi = "得知 好友 结婚的 好消息 我 立刻 送上 祝福",
+        targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        wordChips = listOf("得知:Dézhī", "好友:hǎoyǒu", "结婚的:jiéhūnde", "好消息:hǎoxiāoxi", "我:wǒ", "立刻:lìkè", "送上:sòngshàng", "祝福:zhùfú"),
+        correctAnswer = "得知,好友,结婚的,好消息,我,立刻,送上,祝福",
+        illustrationRes = 0,
+        audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+        targetHanzi = "年底 回顾 这一年 我 收获 了 很多 成长",
+        targetPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
+        wordChips = listOf("年底:Niándǐ", "回顾:huígù", "这一年:zhèyìnián", "我:wǒ", "收获:shōuhuò", "了:le", "很多:hěnduō", "成长:chéngzhǎng"),
+        correctAnswer = "年底,回顾,这一年,我,收获,了,很多,成长",
+        audioToSpeak = "年底回顾这一年我收获了很多成长。"
+    )
+)
+
+val bab274Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u274_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "回顾",
+        targetPinyin = "huígù",
+        targetTranslation = "mengenang / meninjau kembali",
+        correctAnswer = "mengenang / meninjau kembali",
+        audioToSpeak = "回顾",
+        pictureOptions = listOf(
+                        PictureOption("u274_s3_p2_p1_1", "mengenang / meninjau kembali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u274_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u274_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认知",
+        targetPinyin = "rènzhī",
+        targetTranslation = "pemahaman / kognisi",
+        correctAnswer = "pemahaman / kognisi",
+        audioToSpeak = "认知",
+        pictureOptions = listOf(
+                        PictureOption("u274_s3_p2_p2_1", "pemahaman / kognisi", "", R.drawable.art_edu_study, true),
+            PictureOption("u274_s3_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u274_s3_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s3_p2_q3_1", "回顾", "huígù", "mengenang / meninjau kembali"),
+            MatchPairItem("u274_s3_p2_q3_2", "认知", "rènzhī", "pemahaman / kognisi"),
+            MatchPairItem("u274_s3_p2_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s3_p2_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengenang / meninjau kembali",
+        sentenceWithBlank = "回顾 (________)",
+        targetHanzi = "回顾",
+        targetPinyin = "huígù",
+        correctAnswer = "huigu",
+        keyboardKeys = listOf("h", "u", "i", "g", "a", "e", "o", "b", "d", "j", "l", "m"),
+        audioToSpeak = "回顾"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pemahaman / kognisi",
+        sentenceWithBlank = "认知 (________)",
+        targetHanzi = "认知",
+        targetPinyin = "rènzhī",
+        correctAnswer = "renzhi",
+        keyboardKeys = listOf("r", "e", "n", "z", "h", "i", "a", "o", "u", "b", "d", "g"),
+        audioToSpeak = "认知"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "多出去 旅游 可以 刷新 我们对 世界 的 认知",
+        targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
+        targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
+        options = listOf(
+            "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
+        audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "翻看 老照片 一起 回顾 童年 的 快乐 时光",
+        targetPinyin = "Fānkàn lǎozhàopiàn yìqǐ huígù tóngnián de kuàilè shíguāng",
+        targetTranslation = "Melihat album foto lama bersama-sama mengenang masa kecil yang bahagia.",
+        options = listOf(
+            "Melihat album foto lama bersama-sama mengenang masa kecil yang bahagia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melihat album foto lama bersama-sama mengenang masa kecil yang bahagia.",
+        audioToSpeak = "翻看老照片一起回顾童年的快乐时光。"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "多出去 旅游 可以 刷新 我们对 世界 的 认知",
+        targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
+        targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
+        sentenceWithBlank = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia. (arti 回顾 = ________)",
+        options = listOf("mengenang", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "mengenang",
+        audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
+        targetHanzi = "多出去 旅游 可以 刷新 我们对 世界 的 认知",
+        targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
+        wordChips = listOf("多出去:Duōchūqù", "旅游:lǚyóu", "可以:kěyǐ", "刷新:shuāxīn", "我们对:wǒmenduì", "世界:shìjiè", "的:de", "认知:rènzhī"),
+        correctAnswer = "多出去,旅游,可以,刷新,我们对,世界,的,认知",
+        illustrationRes = 0,
+        audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"
+    ),
+    Exercise(
+        id = "u274_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Melihat album foto lama bersama-sama mengenang masa kecil yang bahagia.",
+        targetHanzi = "翻看 老照片 一起 回顾 童年 的 快乐 时光",
+        targetPinyin = "Fānkàn lǎozhàopiàn yìqǐ huígù tóngnián de kuàilè shíguāng",
+        wordChips = listOf("翻看:Fānkàn", "老照片:lǎozhàopiàn", "一起:yìqǐ", "回顾:huígù", "童年:tóngnián", "的:de", "快乐:kuàilè", "时光:shíguāng"),
+        correctAnswer = "翻看,老照片,一起,回顾,童年,的,快乐,时光",
+        audioToSpeak = "翻看老照片一起回顾童年的快乐时光。"
+    )
+)
