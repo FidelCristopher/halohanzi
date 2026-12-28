@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab226Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u226_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "来临",
+        targetPinyin = "láilín",
+        targetTranslation = "tiba / datang (era/musim)",
+        correctAnswer = "tiba / datang (era/musim)",
+        audioToSpeak = "来临",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p1_opt1_1", "tiba / datang (era/musim)", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u226_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u226_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u226_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "近来",
+        targetPinyin = "jìnlái",
+        targetTranslation = "belakangan ini",
+        correctAnswer = "belakangan ini",
+        audioToSpeak = "近来",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p1_opt2_1", "belakangan ini", "", R.drawable.art_etq_bow, true),
+            PictureOption("u226_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u226_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u226_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u226_s3_p1_m3_1", "来临", "láilín", "tiba / datang (era/musim)"),
+            MatchPairItem("u226_s3_p1_m3_2", "近来", "jìnlái", "belakangan ini"),
+            MatchPairItem("u226_s3_p1_m3_3", "来往", "láiwǎng", "hilir mudik / berhubungan")
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tiba / datang (era/musim)",
+        sentenceWithBlank = "来临 (________)",
+        targetHanzi = "来临",
+        targetPinyin = "láilín",
+        correctAnswer = "lailin",
+        keyboardKeys = listOf("l", "a", "i", "n", "e", "o", "u", "g", "h", "s", "t", "m"),
+        audioToSpeak = "来临"
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "belakangan ini",
+        sentenceWithBlank = "近来 (________)",
+        targetHanzi = "近来",
+        targetPinyin = "jìnlái",
+        correctAnswer = "jinlai",
+        keyboardKeys = listOf("j", "i", "n", "l", "a", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "近来"
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "随着 春天 的 来临 公园 里 百花 盛开",
+        targetPinyin = "Suízhe chūntiān de láilín gōngyuán lǐ bǎihuā shèngkāi",
+        targetTranslation = "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+        correctAnswer = "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+        audioToSpeak = "随着春天的来临公园里百花盛开",
+        options = listOf(
+            "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+            "Sering bermain gim edukatif membantu mengembangkan kecerdasan anak.",
+            "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+            "Saat menyeberang jalan wajib perhatikan kendaraan lalu-lalang."
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "近来 工作 比较 忙 我 好久 没 去 健身房 了",
+        targetPinyin = "Jìnlái gōngzuò bǐjiào máng wǒ hǎojiǔ méi qù jiànshēnfáng le",
+        targetTranslation = "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+        correctAnswer = "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+        illustrationRes = 0,
+        audioToSpeak = "近来工作比较忙我好久没去健身房了",
+        options = listOf(
+            "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+            "Hubungan bisnis kedua perusahaan selalu berjalan sangat lancar.",
+            "Karena cuaca jadwal keberangkatan pesawat belum diumumkan.",
+            "Saya belum pernah melihat pemandangan matahari terbit semegah ini."
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+        targetHanzi = "随着 春天 的 来临 公园 里 百花 盛开",
+        targetPinyin = "Suízhe chūntiān de láilín gōngyuán lǐ bǎihuā shèngkāi",
+        wordChips = listOf("随着:Suízhe", "春天:chūntiān", "的:de", "来临:láilín", "公园:gōngyuán", "里:lǐ", "百花:bǎihuā", "盛开:shèngkāi"),
+        correctAnswer = "随着,春天,的,来临,公园,里,百花,盛开",
+        illustrationRes = 0,
+        audioToSpeak = "随着春天的来临公园里百花盛开"
+    ),
+
+    Exercise(
+        id = "u226_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+        targetHanzi = "近来 工作 比较 忙 我 好久 没 去 健身房 了",
+        targetPinyin = "Jìnlái gōngzuò bǐjiào máng wǒ hǎojiǔ méi qù jiànshēnfáng le",
+        wordChips = listOf("近来:Jìnlái", "工作:gōngzuò", "比较:bǐjiào", "忙:máng", "我:wǒ", "好久:hǎojiǔ", "没:méi", "去:qù", "健身房:jiànshēnfáng", "了:le"),
+        correctAnswer = "近来,工作,比较,忙,我,好久,没,去,健身房,了",
+        audioToSpeak = "近来工作比较忙我好久没去健身房了"
+    )
+)
+
+val bab226Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u226_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "近来",
+        targetPinyin = "jìnlái",
+        targetTranslation = "belakangan ini",
+        correctAnswer = "belakangan ini",
+        audioToSpeak = "近来",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p2_opt1_1", "belakangan ini", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u226_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u226_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u226_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "来往",
+        targetPinyin = "láiwǎng",
+        targetTranslation = "hilir mudik / berhubungan",
+        correctAnswer = "hilir mudik / berhubungan",
+        audioToSpeak = "来往",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p2_opt2_1", "hilir mudik / berhubungan", "", R.drawable.art_gram_future, true),
+            PictureOption("u226_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u226_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u226_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u226_s3_p2_m3_1", "来临", "láilín", "tiba / datang (era/musim)"),
+            MatchPairItem("u226_s3_p2_m3_2", "近来", "jìnlái", "belakangan ini"),
+            MatchPairItem("u226_s3_p2_m3_3", "来往", "láiwǎng", "hilir mudik / berhubungan")
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "belakangan ini",
+        sentenceWithBlank = "近来 (________)",
+        targetHanzi = "近来",
+        targetPinyin = "jìnlái",
+        correctAnswer = "jinlai",
+        keyboardKeys = listOf("j", "i", "n", "l", "a", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "近来"
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hilir mudik / berhubungan",
+        sentenceWithBlank = "来往 (________)",
+        targetHanzi = "来往",
+        targetPinyin = "láiwǎng",
+        correctAnswer = "laiwang",
+        keyboardKeys = listOf("l", "a", "i", "w", "n", "g", "e", "o", "u", "h", "s", "t"),
+        audioToSpeak = "来往"
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "过 马路 时 一定 要 注意 来往 车辆",
+        targetPinyin = "Guò mǎlù shí yídìng yào zhùyì láiwǎng chēliàng",
+        targetTranslation = "Saat menyeberang jalan wajib perhatikan kendaraan lalu-lalang.",
+        correctAnswer = "Saat menyeberang jalan wajib perhatikan kendaraan lalu-lalang.",
+        audioToSpeak = "过马路时一定要注意来往车辆",
+        options = listOf(
+            "Saat menyeberang jalan wajib perhatikan kendaraan lalu-lalang.",
+            "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+            "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+            "Kedua keluarga tetangga sering saling berkunjung, hubungannya sangat baik."
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "两 家 邻居 平时 经常 来往 关系 很 好",
+        targetPinyin = "Liǎng jiā línjū píngshí jīngcháng láiwǎng guānxi hěn hǎo",
+        targetTranslation = "Kedua keluarga tetangga sering saling berkunjung, hubungannya sangat baik.",
+        correctAnswer = "Kedua keluarga tetangga sering saling berkunjung, hubungannya sangat baik.",
+        illustrationRes = 0,
+        audioToSpeak = "两家邻居平时经常来往关系很好",
+        options = listOf(
+            "Kedua keluarga tetangga sering saling berkunjung, hubungannya sangat baik.",
+            "Karena cuaca jadwal keberangkatan pesawat belum diumumkan.",
+            "Saya belum pernah melihat pemandangan matahari terbit semegah ini.",
+            "Dia tidak pernah menyerah pada mimpinya menjadi penulis."
+        )
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat menyeberang jalan wajib perhatikan kendaraan lalu-lalang.",
+        targetHanzi = "过 马路 时 一定 要 注意 来往 车辆",
+        targetPinyin = "Guò mǎlù shí yídìng yào zhùyì láiwǎng chēliàng",
+        wordChips = listOf("过:Guò", "马路:mǎlù", "时:shí", "一定:yídìng", "要:yào", "注意:zhùyì", "来往:láiwǎng", "车辆:chēliàng"),
+        correctAnswer = "过,马路,时,一定,要,注意,来往,车辆",
+        illustrationRes = 0,
+        audioToSpeak = "过马路时一定要注意来往车辆"
+    ),
+
+    Exercise(
+        id = "u226_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Kedua keluarga tetangga sering saling berkunjung, hubungannya sangat baik.",
+        targetHanzi = "两 家 邻居 平时 经常 来往 关系 很 好",
+        targetPinyin = "Liǎng jiā línjū píngshí jīngcháng láiwǎng guānxi hěn hǎo",
+        wordChips = listOf("两:Liǎng", "家:jiā", "邻居:línjū", "平时:píngshí", "经常:jīngcháng", "来往:láiwǎng", "关系:guānxi", "很:hěn", "好:hǎo"),
+        correctAnswer = "两,家,邻居,平时,经常,来往,关系,很,好",
+        audioToSpeak = "两家邻居平时经常来往关系很好"
+    )
+)
