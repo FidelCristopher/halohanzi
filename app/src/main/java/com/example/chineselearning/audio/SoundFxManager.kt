@@ -5,6 +5,8 @@ import android.media.AudioFormat
 import android.media.AudioTrack
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.PI
 import kotlin.math.exp
@@ -17,7 +19,7 @@ import kotlin.math.sin
  */
 object SoundFxManager {
 
-    private val audioScope = CoroutineScope(Dispatchers.Default)
+    private val audioScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private const val SAMPLE_RATE = 44100
 
     private val correctChimePcm: ByteArray by lazy {
@@ -40,9 +42,10 @@ object SoundFxManager {
         }
     }
 
-    private fun playRawPcm(pcm: ByteArray) {
+    private suspend fun playRawPcm(pcm: ByteArray) {
+        var track: AudioTrack? = null
         try {
-            val track = AudioTrack.Builder()
+            track = AudioTrack.Builder()
                 .setAudioAttributes(
                     AudioAttributes.Builder()
                         .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
@@ -63,13 +66,14 @@ object SoundFxManager {
             track.write(pcm, 0, pcm.size)
             track.play()
 
-            // Lepaskan resource audio setelah selesai diputar
+            // Lepaskan resource audio setelah selesai diputar tanpa memblokir thread
             val durationMs = (pcm.size / 2 * 1000L) / SAMPLE_RATE + 60
-            Thread.sleep(durationMs)
-            track.stop()
-            track.release()
+            delay(durationMs)
         } catch (_: Exception) {
             // Ignore error jika audio device sedang sibuk
+        } finally {
+            runCatching { track?.stop() }
+            runCatching { track?.release() }
         }
     }
 
