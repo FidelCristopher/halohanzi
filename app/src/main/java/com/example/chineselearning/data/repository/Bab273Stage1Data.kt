@@ -19,7 +19,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
-                                                PictureOption("u273_s1_p1_p1_1", "idiom / peribahasa empat aksara", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u273_s1_p1_p1_1", "idiom / peribahasa empat aksara", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-                                                PictureOption("u273_s1_p1_p2_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true))))
+            PictureOption("u273_s1_p1_p2_1", "lancar jaya tanpa hambatan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u273_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-                                                PictureOption("u273_s1_p2_p1_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true))))
+            PictureOption("u273_s1_p2_p1_1", "lancar jaya tanpa hambatan", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "serba bisa / multitalenta",
         audioToSpeak = "多才多艺",
         pictureOptions = listOf(
-                                                PictureOption("u273_s1_p2_p2_1", "serba bisa / multitalenta", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u273_s1_p2_p2_1", "serba bisa / multitalenta", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u273_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

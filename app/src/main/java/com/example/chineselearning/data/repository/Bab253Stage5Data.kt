@@ -19,7 +19,10 @@ val bab253Stage5Part1Exercises = listOf(
         correctAnswer = "pekerja kantoran",
         audioToSpeak = "白领",
         pictureOptions = listOf(
-                                                PictureOption("u253_s5_p1_p1_1", "pekerja kantoran", "", R.drawable.art_work_office, true))))
+            PictureOption("u253_s5_p1_p1_1", "pekerja kantoran", "", R.drawable.art_work_office, true),
+            PictureOption("u253_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab253Stage5Part1Exercises = listOf(
         correctAnswer = "kamar mandi",
         audioToSpeak = "浴室",
         pictureOptions = listOf(
-                                                PictureOption("u253_s5_p1_p2_1", "kamar mandi", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u253_s5_p1_p2_1", "kamar mandi", "", R.drawable.art_fam_room, true),
+            PictureOption("u253_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab253Stage5Part2Exercises = listOf(
         correctAnswer = "kamar mandi",
         audioToSpeak = "浴室",
         pictureOptions = listOf(
-                                                PictureOption("u253_s5_p2_p1_1", "kamar mandi", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u253_s5_p2_p1_1", "kamar mandi", "", R.drawable.art_fam_room, true),
+            PictureOption("u253_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab253Stage5Part2Exercises = listOf(
         correctAnswer = "musim dingin yang beku",
         audioToSpeak = "寒冬",
         pictureOptions = listOf(
-                                                PictureOption("u253_s5_p2_p2_1", "musim dingin yang beku", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u253_s5_p2_p2_1", "musim dingin yang beku", "", R.drawable.art_weather_cold, true),
+            PictureOption("u253_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

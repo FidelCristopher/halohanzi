@@ -19,7 +19,10 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "akurat / presisi",
         audioToSpeak = "精准",
         pictureOptions = listOf(
-                                                PictureOption("u268_s5_p1_p1_1", "akurat / presisi", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u268_s5_p1_p1_1", "akurat / presisi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u268_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "lensa kamera / adegan",
         audioToSpeak = "镜头",
         pictureOptions = listOf(
-                                                PictureOption("u268_s5_p1_p2_1", "lensa kamera / adegan", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u268_s5_p1_p2_1", "lensa kamera / adegan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u268_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab268Stage5Part2Exercises = listOf(
         correctAnswer = "lensa kamera / adegan",
         audioToSpeak = "镜头",
         pictureOptions = listOf(
-                                                PictureOption("u268_s5_p2_p1_1", "lensa kamera / adegan", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u268_s5_p2_p1_1", "lensa kamera / adegan", "", R.drawable.art_edu_study, true),
+            PictureOption("u268_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab268Stage5Part2Exercises = listOf(
         correctAnswer = "kamera pengawas / webcam",
         audioToSpeak = "摄像头",
         pictureOptions = listOf(
-                                                PictureOption("u268_s5_p2_p2_1", "kamera pengawas / webcam", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u268_s5_p2_p2_1", "kamera pengawas / webcam", "", R.drawable.art_tour_travel, true),
+            PictureOption("u268_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab271Stage5Part1Exercises = listOf(
         correctAnswer = "pesimis",
         audioToSpeak = "悲观",
         pictureOptions = listOf(
-                                                PictureOption("u271_s5_p1_p1_1", "pesimis", "", R.drawable.art_expr_sigh, true))))
+            PictureOption("u271_s5_p1_p1_1", "pesimis", "", R.drawable.art_food_noodles, true),
+            PictureOption("u271_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab271Stage5Part1Exercises = listOf(
         correctAnswer = "memperberat / makin parah",
         audioToSpeak = "加重",
         pictureOptions = listOf(
-                                                PictureOption("u271_s5_p1_p2_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true))))
+            PictureOption("u271_s5_p1_p2_1", "memperberat / makin parah", "", R.drawable.art_edu_study, true),
+            PictureOption("u271_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab271Stage5Part2Exercises = listOf(
         correctAnswer = "memperberat / makin parah",
         audioToSpeak = "加重",
         pictureOptions = listOf(
-                                                PictureOption("u271_s5_p2_p1_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true))))
+            PictureOption("u271_s5_p2_p1_1", "memperberat / makin parah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u271_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab271Stage5Part2Exercises = listOf(
         correctAnswer = "meraih / merebut",
         audioToSpeak = "夺取",
         pictureOptions = listOf(
-                                                PictureOption("u271_s5_p2_p2_1", "meraih / merebut", "", R.drawable.art_eval_trophy, true))))
+            PictureOption("u271_s5_p2_p2_1", "meraih / merebut", "", R.drawable.art_two_friends, true),
+            PictureOption("u271_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

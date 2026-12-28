@@ -19,7 +19,10 @@ val bab234Stage7Part1Exercises = listOf(
         correctAnswer = "memotong / menyabit",
         audioToSpeak = "割",
         pictureOptions = listOf(
-                                                PictureOption("u234_s7_p1_p1_1", "memotong / menyabit", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u234_s7_p1_p1_1", "memotong / menyabit", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u234_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab234Stage7Part1Exercises = listOf(
         correctAnswer = "daun (pintu/jendela)",
         audioToSpeak = "扇",
         pictureOptions = listOf(
-                                                PictureOption("u234_s7_p1_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true))))
+            PictureOption("u234_s7_p1_p2_1", "daun (pintu/jendela)", "", R.drawable.art_edu_study, true),
+            PictureOption("u234_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab234Stage7Part2Exercises = listOf(
         correctAnswer = "memotong / menyabit",
         audioToSpeak = "割",
         pictureOptions = listOf(
-                                                PictureOption("u234_s7_p2_p1_1", "memotong / menyabit", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u234_s7_p2_p1_1", "memotong / menyabit", "", R.drawable.art_tour_travel, true),
+            PictureOption("u234_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab234Stage7Part2Exercises = listOf(
         correctAnswer = "daun (pintu/jendela)",
         audioToSpeak = "扇",
         pictureOptions = listOf(
-                                                PictureOption("u234_s7_p2_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true))))
+            PictureOption("u234_s7_p2_p2_1", "daun (pintu/jendela)", "", R.drawable.art_two_friends, true),
+            PictureOption("u234_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

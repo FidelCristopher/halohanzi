@@ -19,7 +19,10 @@ val bab35Stage1Part1Exercises = listOf(
         correctAnswer = "rumah / bangunan",
         audioToSpeak = "房子",
         pictureOptions = listOf(
-                                                PictureOption("u35_s1_p1_p1_1", "rumah / bangunan", "", R.drawable.art_fam_home, true))))
+            PictureOption("u35_s1_p1_p1_1", "rumah / bangunan", "", R.drawable.art_sun_morning, true),
+            PictureOption("u35_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u35_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u35_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab35Stage1Part1Exercises = listOf(
         correctAnswer = "ruangan / kamar",
         audioToSpeak = "屋子",
         pictureOptions = listOf(
-                                                PictureOption("u35_s1_p1_p2_1", "ruangan / kamar", "", R.drawable.art_fam_room, true))))
+            PictureOption("u35_s1_p1_p2_1", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u35_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u35_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab35Stage1Part2Exercises = listOf(
         correctAnswer = "ruangan / kamar",
         audioToSpeak = "屋子",
         pictureOptions = listOf(
-                                                PictureOption("u35_s1_p2_p1_1", "ruangan / kamar", "", R.drawable.art_fam_room, true))))
+            PictureOption("u35_s1_p2_p1_1", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u35_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u35_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab35Stage1Part2Exercises = listOf(
         correctAnswer = "kamar mandi / toilet",
         audioToSpeak = "卫生间",
         pictureOptions = listOf(
-                                                PictureOption("u35_s1_p2_p2_1", "kamar mandi / toilet", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u35_s1_p2_p2_1", "kamar mandi / toilet", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u35_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u35_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

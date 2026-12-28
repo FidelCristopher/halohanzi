@@ -19,7 +19,10 @@ val bab40Stage5Part1Exercises = listOf(
         correctAnswer = "kamus karakter",
         audioToSpeak = "字典",
         pictureOptions = listOf(
-                                                PictureOption("u40_s5_p1_p1_1", "kamus karakter", "", R.drawable.art_person_single, true))))
+            PictureOption("u40_s5_p1_p1_1", "kamus karakter", "", R.drawable.art_two_friends, true),
+            PictureOption("u40_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab40Stage5Part1Exercises = listOf(
         correctAnswer = "papan tulis",
         audioToSpeak = "黑板",
         pictureOptions = listOf(
-                                                PictureOption("u40_s5_p1_p2_1", "papan tulis", "", R.drawable.art_edu_classroom, true))))
+            PictureOption("u40_s5_p1_p2_1", "papan tulis", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u40_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab40Stage5Part2Exercises = listOf(
         correctAnswer = "papan tulis",
         audioToSpeak = "黑板",
         pictureOptions = listOf(
-                                                PictureOption("u40_s5_p2_p1_1", "papan tulis", "", R.drawable.art_edu_classroom, true))))
+            PictureOption("u40_s5_p2_p1_1", "papan tulis", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u40_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab40Stage5Part2Exercises = listOf(
         correctAnswer = "tugas PR",
         audioToSpeak = "作业",
         pictureOptions = listOf(
-                                                PictureOption("u40_s5_p2_p2_1", "tugas PR", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u40_s5_p2_p2_1", "tugas PR", "", R.drawable.art_edu_study, true),
+            PictureOption("u40_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

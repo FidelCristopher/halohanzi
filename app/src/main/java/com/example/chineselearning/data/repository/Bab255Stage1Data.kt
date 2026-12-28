@@ -19,7 +19,10 @@ val bab255Stage1Part1Exercises = listOf(
         correctAnswer = "media baru / digital",
         audioToSpeak = "新媒体",
         pictureOptions = listOf(
-                                                PictureOption("u255_s1_p1_p1_1", "media baru / digital", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u255_s1_p1_p1_1", "media baru / digital", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u255_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab255Stage1Part1Exercises = listOf(
         correctAnswer = "multimedia",
         audioToSpeak = "多媒体",
         pictureOptions = listOf(
-                                                PictureOption("u255_s1_p1_p2_1", "multimedia", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u255_s1_p1_p2_1", "multimedia", "", R.drawable.art_edu_study, true),
+            PictureOption("u255_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab255Stage1Part2Exercises = listOf(
         correctAnswer = "multimedia",
         audioToSpeak = "多媒体",
         pictureOptions = listOf(
-                                                PictureOption("u255_s1_p2_p1_1", "multimedia", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u255_s1_p2_p1_1", "multimedia", "", R.drawable.art_tour_travel, true),
+            PictureOption("u255_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab255Stage1Part2Exercises = listOf(
         correctAnswer = "penyiar / host live",
         audioToSpeak = "主播",
         pictureOptions = listOf(
-                                                PictureOption("u255_s1_p2_p2_1", "penyiar / host live", "", R.drawable.art_two_friends, true))))
+            PictureOption("u255_s1_p2_p2_1", "penyiar / host live", "", R.drawable.art_two_friends, true),
+            PictureOption("u255_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

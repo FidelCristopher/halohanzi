@@ -19,7 +19,10 @@ val bab248Stage5Part1Exercises = listOf(
         correctAnswer = "arah / posisi",
         audioToSpeak = "方位",
         pictureOptions = listOf(
-                                                PictureOption("u248_s5_p1_p1_1", "arah / posisi", "", R.drawable.art_gram_future, true))))
+            PictureOption("u248_s5_p1_p1_1", "arah / posisi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u248_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab248Stage5Part1Exercises = listOf(
         correctAnswer = "meter persegi",
         audioToSpeak = "平方米",
         pictureOptions = listOf(
-                                                PictureOption("u248_s5_p1_p2_1", "meter persegi", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u248_s5_p1_p2_1", "meter persegi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u248_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab248Stage5Part2Exercises = listOf(
         correctAnswer = "meter persegi",
         audioToSpeak = "平方米",
         pictureOptions = listOf(
-                                                PictureOption("u248_s5_p2_p1_1", "meter persegi", "", R.drawable.art_edu_study, true))))
+            PictureOption("u248_s5_p2_p1_1", "meter persegi", "", R.drawable.art_edu_study, true),
+            PictureOption("u248_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab248Stage5Part2Exercises = listOf(
         correctAnswer = "tempat yang jauh",
         audioToSpeak = "远方",
         pictureOptions = listOf(
-                                                PictureOption("u248_s5_p2_p2_1", "tempat yang jauh", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u248_s5_p2_p2_1", "tempat yang jauh", "", R.drawable.art_tour_travel, true),
+            PictureOption("u248_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

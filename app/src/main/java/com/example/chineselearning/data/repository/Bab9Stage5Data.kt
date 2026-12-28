@@ -19,7 +19,10 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "这儿",
         pictureOptions = listOf(
-                                                PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_edu_study, true))))
+            PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_edu_study, true),
+            PictureOption("u9_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di sini",
         audioToSpeak = "这里",
         pictureOptions = listOf(
-                                                PictureOption("u9_s5_p1_p2_1", "di sini", "", R.drawable.art_pos_in, true))))
+            PictureOption("u9_s5_p1_p2_1", "di sini", "", R.drawable.art_tour_travel, true),
+            PictureOption("u9_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "这儿",
         pictureOptions = listOf(
-                                                PictureOption("u9_s5_p2_p1_1", "di sini (lisan)", "", R.drawable.art_two_friends, true))))
+            PictureOption("u9_s5_p2_p1_1", "di sini (lisan)", "", R.drawable.art_two_friends, true),
+            PictureOption("u9_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di sini",
         audioToSpeak = "这里",
         pictureOptions = listOf(
-                                                PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_pos_in, true))))
+            PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u9_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

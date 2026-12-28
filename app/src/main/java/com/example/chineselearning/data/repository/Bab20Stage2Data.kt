@@ -19,7 +19,10 @@ val bab20Stage2Part1Exercises = listOf(
         correctAnswer = "kanan",
         audioToSpeak = "右",
         pictureOptions = listOf(
-                                                PictureOption("u20_s2_p1_p1_1", "kanan", "", R.drawable.art_pos_right, true))))
+            PictureOption("u20_s2_p1_p1_1", "kanan", "", R.drawable.art_pos_right, true),
+            PictureOption("u20_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab20Stage2Part1Exercises = listOf(
         correctAnswer = "sebelah kanan",
         audioToSpeak = "右边",
         pictureOptions = listOf(
-                                                PictureOption("u20_s2_p1_p2_1", "sebelah kanan", "", R.drawable.art_pos_left, true))))
+            PictureOption("u20_s2_p1_p2_1", "sebelah kanan", "", R.drawable.art_pos_right, true),
+            PictureOption("u20_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab20Stage2Part2Exercises = listOf(
         correctAnswer = "kanan",
         audioToSpeak = "右",
         pictureOptions = listOf(
-                                                PictureOption("u20_s2_p2_p1_1", "kanan", "", R.drawable.art_pos_right, true))))
+            PictureOption("u20_s2_p2_p1_1", "kanan", "", R.drawable.art_pos_right, true),
+            PictureOption("u20_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab20Stage2Part2Exercises = listOf(
         correctAnswer = "sebelah kanan",
         audioToSpeak = "右边",
         pictureOptions = listOf(
-                                                PictureOption("u20_s2_p2_p2_1", "sebelah kanan", "", R.drawable.art_pos_left, true))))
+            PictureOption("u20_s2_p2_p2_1", "sebelah kanan", "", R.drawable.art_pos_right, true),
+            PictureOption("u20_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

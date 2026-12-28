@@ -19,7 +19,10 @@ val bab23Stage2Part1Exercises = listOf(
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国",
         pictureOptions = listOf(
-                                                PictureOption("u23_s2_p1_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true))))
+            PictureOption("u23_s2_p1_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true),
+            PictureOption("u23_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab23Stage2Part1Exercises = listOf(
         correctAnswer = "bandara",
         audioToSpeak = "机场",
         pictureOptions = listOf(
-                                                PictureOption("u23_s2_p1_p2_1", "bandara", "", R.drawable.art_tour_airport, true))))
+            PictureOption("u23_s2_p1_p2_1", "bandara", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u23_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab23Stage2Part2Exercises = listOf(
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国",
         pictureOptions = listOf(
-                                                PictureOption("u23_s2_p2_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true))))
+            PictureOption("u23_s2_p2_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true),
+            PictureOption("u23_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab23Stage2Part2Exercises = listOf(
         correctAnswer = "bandara",
         audioToSpeak = "机场",
         pictureOptions = listOf(
-                                                PictureOption("u23_s2_p2_p2_1", "bandara", "", R.drawable.art_tour_airport, true))))
+            PictureOption("u23_s2_p2_p2_1", "bandara", "", R.drawable.art_edu_study, true),
+            PictureOption("u23_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

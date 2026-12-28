@@ -19,7 +19,10 @@ val bab258Stage1Part1Exercises = listOf(
         correctAnswer = "seni lukis / melukis",
         audioToSpeak = "绘画",
         pictureOptions = listOf(
-                                                PictureOption("u258_s1_p1_p1_1", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u258_s1_p1_p1_1", "seni lukis / melukis", "", R.drawable.art_edu_study, true),
+            PictureOption("u258_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab258Stage1Part1Exercises = listOf(
         correctAnswer = "komik / kartun",
         audioToSpeak = "漫画",
         pictureOptions = listOf(
-                                                PictureOption("u258_s1_p1_p2_1", "komik / kartun", "", R.drawable.art_tour_passport, true))))
+            PictureOption("u258_s1_p1_p2_1", "komik / kartun", "", R.drawable.art_food_noodles, true),
+            PictureOption("u258_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab258Stage1Part2Exercises = listOf(
         correctAnswer = "komik / kartun",
         audioToSpeak = "漫画",
         pictureOptions = listOf(
-                                                PictureOption("u258_s1_p2_p1_1", "komik / kartun", "", R.drawable.art_tour_passport, true))))
+            PictureOption("u258_s1_p2_p1_1", "komik / kartun", "", R.drawable.art_food_noodles, true),
+            PictureOption("u258_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab258Stage1Part2Exercises = listOf(
         correctAnswer = "kaligrafi dan lukisan",
         audioToSpeak = "书画",
         pictureOptions = listOf(
-                                                PictureOption("u258_s1_p2_p2_1", "kaligrafi dan lukisan", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u258_s1_p2_p2_1", "kaligrafi dan lukisan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u258_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

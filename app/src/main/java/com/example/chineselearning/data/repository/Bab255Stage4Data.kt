@@ -19,7 +19,10 @@ val bab255Stage4Part1Exercises = listOf(
         correctAnswer = "rakyat / warga",
         audioToSpeak = "民众",
         pictureOptions = listOf(
-                                                PictureOption("u255_s4_p1_p1_1", "rakyat / warga", "", R.drawable.art_rel_neighbor, true))))
+            PictureOption("u255_s4_p1_p1_1", "rakyat / warga", "", R.drawable.art_edu_study, true),
+            PictureOption("u255_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab255Stage4Part1Exercises = listOf(
         correctAnswer = "massa / masyarakat",
         audioToSpeak = "群众",
         pictureOptions = listOf(
-                                                PictureOption("u255_s4_p1_p2_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true))))
+            PictureOption("u255_s4_p1_p2_1", "massa / masyarakat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u255_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab255Stage4Part2Exercises = listOf(
         correctAnswer = "massa / masyarakat",
         audioToSpeak = "群众",
         pictureOptions = listOf(
-                                                PictureOption("u255_s4_p2_p1_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true))))
+            PictureOption("u255_s4_p2_p1_1", "massa / masyarakat", "", R.drawable.art_two_friends, true),
+            PictureOption("u255_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab255Stage4Part2Exercises = listOf(
         correctAnswer = "publik / adil",
         audioToSpeak = "公",
         pictureOptions = listOf(
-                                                PictureOption("u255_s4_p2_p2_1", "publik / adil", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u255_s4_p2_p2_1", "publik / adil", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u255_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

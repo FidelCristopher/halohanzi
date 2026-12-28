@@ -19,7 +19,10 @@ val bab5Stage4Part1Exercises = listOf(
         correctAnswer = "siang hari",
         audioToSpeak = "白天",
         pictureOptions = listOf(
-                                                PictureOption("u5_s4_p1_p1_1", "siang hari", "", R.drawable.art_sun_morning, true))))
+            PictureOption("u5_s4_p1_p1_1", "siang hari", "", R.drawable.art_cal_today, true),
+            PictureOption("u5_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab5Stage4Part1Exercises = listOf(
         correctAnswer = "bangun tidur",
         audioToSpeak = "起床",
         pictureOptions = listOf(
-                                                PictureOption("u5_s4_p1_p2_1", "bangun tidur", "", R.drawable.art_action_sleep, true))))
+            PictureOption("u5_s4_p1_p2_1", "bangun tidur", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab5Stage4Part2Exercises = listOf(
         correctAnswer = "siang hari",
         audioToSpeak = "白天",
         pictureOptions = listOf(
-                                                PictureOption("u5_s4_p2_p1_1", "siang hari", "", R.drawable.art_sun_morning, true))))
+            PictureOption("u5_s4_p2_p1_1", "siang hari", "", R.drawable.art_cal_today, true),
+            PictureOption("u5_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab5Stage4Part2Exercises = listOf(
         correctAnswer = "bangun tidur",
         audioToSpeak = "起床",
         pictureOptions = listOf(
-                                                PictureOption("u5_s4_p2_p2_1", "bangun tidur", "", R.drawable.art_action_sleep, true))))
+            PictureOption("u5_s4_p2_p2_1", "bangun tidur", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

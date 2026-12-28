@@ -19,7 +19,10 @@ val bab50Stage3Part1Exercises = listOf(
         correctAnswer = "tahun baru",
         audioToSpeak = "新年",
         pictureOptions = listOf(
-                                                PictureOption("u50_s3_p1_p1_1", "tahun baru", "", R.drawable.art_cul_hongbao, true))))
+            PictureOption("u50_s3_p1_p1_1", "tahun baru", "", R.drawable.art_cal_today, true),
+            PictureOption("u50_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab50Stage3Part1Exercises = listOf(
         correctAnswer = "akhir pekan",
         audioToSpeak = "周末",
         pictureOptions = listOf(
-                                                PictureOption("u50_s3_p1_p2_1", "akhir pekan", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u50_s3_p1_p2_1", "akhir pekan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u50_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab50Stage3Part2Exercises = listOf(
         correctAnswer = "akhir pekan",
         audioToSpeak = "周末",
         pictureOptions = listOf(
-                                                PictureOption("u50_s3_p2_p1_1", "akhir pekan", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u50_s3_p2_p1_1", "akhir pekan", "", R.drawable.art_edu_study, true),
+            PictureOption("u50_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab50Stage3Part2Exercises = listOf(
         correctAnswer = "seperempat jam (15 menit)",
         audioToSpeak = "刻",
         pictureOptions = listOf(
-                                                PictureOption("u50_s3_p2_p2_1", "seperempat jam (15 menit)", "", R.drawable.art_time_clock, true))))
+            PictureOption("u50_s3_p2_p2_1", "seperempat jam (15 menit)", "", R.drawable.art_time_clock, true),
+            PictureOption("u50_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

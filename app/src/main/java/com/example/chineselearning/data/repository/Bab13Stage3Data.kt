@@ -19,7 +19,10 @@ val bab13Stage3Part1Exercises = listOf(
         correctAnswer = "dingin",
         audioToSpeak = "冷",
         pictureOptions = listOf(
-                                                PictureOption("u13_s3_p1_p1_1", "dingin", "", R.drawable.art_weather_cold, true))))
+            PictureOption("u13_s3_p1_p1_1", "dingin", "", R.drawable.art_weather_cold, true),
+            PictureOption("u13_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab13Stage3Part1Exercises = listOf(
         correctAnswer = "hujan",
         audioToSpeak = "雨",
         pictureOptions = listOf(
-                                                PictureOption("u13_s3_p1_p2_1", "hujan", "", R.drawable.art_weather_rain, true))))
+            PictureOption("u13_s3_p1_p2_1", "hujan", "", R.drawable.art_weather_rain, true),
+            PictureOption("u13_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab13Stage3Part2Exercises = listOf(
         correctAnswer = "dingin",
         audioToSpeak = "冷",
         pictureOptions = listOf(
-                                                PictureOption("u13_s3_p2_p1_1", "dingin", "", R.drawable.art_weather_cold, true))))
+            PictureOption("u13_s3_p2_p1_1", "dingin", "", R.drawable.art_weather_cold, true),
+            PictureOption("u13_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab13Stage3Part2Exercises = listOf(
         correctAnswer = "hujan",
         audioToSpeak = "雨",
         pictureOptions = listOf(
-                                                PictureOption("u13_s3_p2_p2_1", "hujan", "", R.drawable.art_weather_rain, true))))
+            PictureOption("u13_s3_p2_p2_1", "hujan", "", R.drawable.art_weather_rain, true),
+            PictureOption("u13_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

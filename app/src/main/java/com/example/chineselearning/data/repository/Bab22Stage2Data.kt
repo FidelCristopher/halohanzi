@@ -19,7 +19,10 @@ val bab22Stage2Part1Exercises = listOf(
         correctAnswer = "halte / stasiun",
         audioToSpeak = "车站",
         pictureOptions = listOf(
-                                                PictureOption("u22_s2_p1_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true))))
+            PictureOption("u22_s2_p1_p1_1", "halte / stasiun", "", R.drawable.art_edu_study, true),
+            PictureOption("u22_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab22Stage2Part1Exercises = listOf(
         correctAnswer = "stasiun / pemberhentian / berdiri",
         audioToSpeak = "站",
         pictureOptions = listOf(
-                                                PictureOption("u22_s2_p1_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true))))
+            PictureOption("u22_s2_p1_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_tour_travel, true),
+            PictureOption("u22_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab22Stage2Part2Exercises = listOf(
         correctAnswer = "halte / stasiun",
         audioToSpeak = "车站",
         pictureOptions = listOf(
-                                                PictureOption("u22_s2_p2_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true))))
+            PictureOption("u22_s2_p2_p1_1", "halte / stasiun", "", R.drawable.art_two_friends, true),
+            PictureOption("u22_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab22Stage2Part2Exercises = listOf(
         correctAnswer = "stasiun / pemberhentian / berdiri",
         audioToSpeak = "站",
         pictureOptions = listOf(
-                                                PictureOption("u22_s2_p2_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true))))
+            PictureOption("u22_s2_p2_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u22_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

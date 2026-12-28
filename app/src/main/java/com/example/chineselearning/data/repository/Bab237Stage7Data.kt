@@ -19,7 +19,10 @@ val bab237Stage7Part1Exercises = listOf(
         correctAnswer = "kura-kura",
         audioToSpeak = "乌龟",
         pictureOptions = listOf(
-                                                PictureOption("u237_s7_p1_p1_1", "kura-kura", "", R.drawable.art_edu_study, true))))
+            PictureOption("u237_s7_p1_p1_1", "kura-kura", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab237Stage7Part1Exercises = listOf(
         correctAnswer = "menenggelamkan / merendam",
         audioToSpeak = "淹没",
         pictureOptions = listOf(
-                                                PictureOption("u237_s7_p1_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true))))
+            PictureOption("u237_s7_p1_p2_1", "menenggelamkan / merendam", "", R.drawable.art_tour_travel, true),
+            PictureOption("u237_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab237Stage7Part2Exercises = listOf(
         correctAnswer = "kura-kura",
         audioToSpeak = "乌龟",
         pictureOptions = listOf(
-                                                PictureOption("u237_s7_p2_p1_1", "kura-kura", "", R.drawable.art_two_friends, true))))
+            PictureOption("u237_s7_p2_p1_1", "kura-kura", "", R.drawable.art_two_friends, true),
+            PictureOption("u237_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab237Stage7Part2Exercises = listOf(
         correctAnswer = "menenggelamkan / merendam",
         audioToSpeak = "淹没",
         pictureOptions = listOf(
-                                                PictureOption("u237_s7_p2_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true))))
+            PictureOption("u237_s7_p2_p2_1", "menenggelamkan / merendam", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u237_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

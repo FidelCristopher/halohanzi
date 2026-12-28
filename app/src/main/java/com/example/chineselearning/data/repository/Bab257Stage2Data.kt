@@ -19,7 +19,10 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "naskah artikel",
         audioToSpeak = "稿件",
         pictureOptions = listOf(
-                                                PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_study, true),
+            PictureOption("u257_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-                                                PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true))))
+            PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u257_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-                                                PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true))))
+            PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_two_friends, true),
+            PictureOption("u257_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "naskah drama / skenario",
         audioToSpeak = "剧本",
         pictureOptions = listOf(
-                                                PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u257_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

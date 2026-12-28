@@ -19,7 +19,10 @@ val bab39Stage4Part1Exercises = listOf(
         correctAnswer = "berfoto",
         audioToSpeak = "照相",
         pictureOptions = listOf(
-                                                PictureOption("u39_s4_p1_p1_1", "berfoto", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u39_s4_p1_p1_1", "berfoto", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u39_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab39Stage4Part1Exercises = listOf(
         correctAnswer = "foto",
         audioToSpeak = "照片",
         pictureOptions = listOf(
-                                                PictureOption("u39_s4_p1_p2_1", "foto", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u39_s4_p1_p2_1", "foto", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u39_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab39Stage4Part2Exercises = listOf(
         correctAnswer = "foto",
         audioToSpeak = "照片",
         pictureOptions = listOf(
-                                                PictureOption("u39_s4_p2_p1_1", "foto", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u39_s4_p2_p1_1", "foto", "", R.drawable.art_edu_study, true),
+            PictureOption("u39_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab39Stage4Part2Exercises = listOf(
         correctAnswer = "kamera",
         audioToSpeak = "相机",
         pictureOptions = listOf(
-                                                PictureOption("u39_s4_p2_p2_1", "kamera", "", R.drawable.art_digi_camera, true))))
+            PictureOption("u39_s4_p2_p2_1", "kamera", "", R.drawable.art_tour_travel, true),
+            PictureOption("u39_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

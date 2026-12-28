@@ -19,7 +19,10 @@ val bab245Stage1Part1Exercises = listOf(
         correctAnswer = "gudang",
         audioToSpeak = "仓库",
         pictureOptions = listOf(
-                                                PictureOption("u245_s1_p1_p1_1", "gudang", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u245_s1_p1_p1_1", "gudang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab245Stage1Part1Exercises = listOf(
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "储存",
         pictureOptions = listOf(
-                                                PictureOption("u245_s1_p1_p2_1", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u245_s1_p1_p2_1", "menyimpan persediaan", "", R.drawable.art_edu_study, true),
+            PictureOption("u245_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab245Stage1Part2Exercises = listOf(
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "储存",
         pictureOptions = listOf(
-                                                PictureOption("u245_s1_p2_p1_1", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u245_s1_p2_p1_1", "menyimpan persediaan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u245_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab245Stage1Part2Exercises = listOf(
         correctAnswer = "menyimpan data",
         audioToSpeak = "存储",
         pictureOptions = listOf(
-                                                PictureOption("u245_s1_p2_p2_1", "menyimpan data", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u245_s1_p2_p2_1", "menyimpan data", "", R.drawable.art_two_friends, true),
+            PictureOption("u245_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

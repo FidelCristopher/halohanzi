@@ -19,7 +19,10 @@ val bab262Stage3Part1Exercises = listOf(
         correctAnswer = "jernih / jelas",
         audioToSpeak = "清",
         pictureOptions = listOf(
-                                                PictureOption("u262_s3_p1_p1_1", "jernih / jelas", "", R.drawable.art_two_friends, true))))
+            PictureOption("u262_s3_p1_p1_1", "jernih / jelas", "", R.drawable.art_two_friends, true),
+            PictureOption("u262_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab262Stage3Part1Exercises = listOf(
         correctAnswer = "jelas dan tajam",
         audioToSpeak = "清晰",
         pictureOptions = listOf(
-                                                PictureOption("u262_s3_p1_p2_1", "jelas dan tajam", "", R.drawable.art_time_clock, true))))
+            PictureOption("u262_s3_p1_p2_1", "jelas dan tajam", "", R.drawable.art_time_clock, true),
+            PictureOption("u262_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab262Stage3Part2Exercises = listOf(
         correctAnswer = "jelas dan tajam",
         audioToSpeak = "清晰",
         pictureOptions = listOf(
-                                                PictureOption("u262_s3_p2_p1_1", "jelas dan tajam", "", R.drawable.art_time_clock, true))))
+            PictureOption("u262_s3_p2_p1_1", "jelas dan tajam", "", R.drawable.art_time_clock, true),
+            PictureOption("u262_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab262Stage3Part2Exercises = listOf(
         correctAnswer = "cerah berawan bersih",
         audioToSpeak = "晴朗",
         pictureOptions = listOf(
-                                                PictureOption("u262_s3_p2_p2_1", "cerah berawan bersih", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u262_s3_p2_p2_1", "cerah berawan bersih", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u262_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

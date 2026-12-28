@@ -19,7 +19,10 @@ val bab250Stage2Part1Exercises = listOf(
         correctAnswer = "bendera nasional",
         audioToSpeak = "国旗",
         pictureOptions = listOf(
-                                                PictureOption("u250_s2_p1_p1_1", "bendera nasional", "", R.drawable.art_food_rice, true))))
+            PictureOption("u250_s2_p1_p1_1", "bendera nasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u250_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab250Stage2Part1Exercises = listOf(
         correctAnswer = "harta nasional",
         audioToSpeak = "国宝",
         pictureOptions = listOf(
-                                                PictureOption("u250_s2_p1_p2_1", "harta nasional", "", R.drawable.art_food_rice, true))))
+            PictureOption("u250_s2_p1_p2_1", "harta nasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u250_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab250Stage2Part2Exercises = listOf(
         correctAnswer = "harta nasional",
         audioToSpeak = "国宝",
         pictureOptions = listOf(
-                                                PictureOption("u250_s2_p2_p1_1", "harta nasional", "", R.drawable.art_food_rice, true))))
+            PictureOption("u250_s2_p2_p1_1", "harta nasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u250_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab250Stage2Part2Exercises = listOf(
         correctAnswer = "kondisi nasional",
         audioToSpeak = "国情",
         pictureOptions = listOf(
-                                                PictureOption("u250_s2_p2_p2_1", "kondisi nasional", "", R.drawable.art_food_rice, true))))
+            PictureOption("u250_s2_p2_p2_1", "kondisi nasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u250_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

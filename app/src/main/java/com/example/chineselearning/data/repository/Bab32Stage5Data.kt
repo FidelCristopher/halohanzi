@@ -19,7 +19,10 @@ val bab32Stage5Part1Exercises = listOf(
         correctAnswer = "suara",
         audioToSpeak = "声音",
         pictureOptions = listOf(
-                                                PictureOption("u32_s5_p1_p1_1", "suara", "", R.drawable.art_body_mouth, true))))
+            PictureOption("u32_s5_p1_p1_1", "suara", "", R.drawable.art_tour_travel, true),
+            PictureOption("u32_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab32Stage5Part1Exercises = listOf(
         correctAnswer = "bunyi / nada",
         audioToSpeak = "声",
         pictureOptions = listOf(
-                                                PictureOption("u32_s5_p1_p2_1", "bunyi / nada", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u32_s5_p1_p2_1", "bunyi / nada", "", R.drawable.art_two_friends, true),
+            PictureOption("u32_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab32Stage5Part2Exercises = listOf(
         correctAnswer = "bunyi / nada",
         audioToSpeak = "声",
         pictureOptions = listOf(
-                                                PictureOption("u32_s5_p2_p1_1", "bunyi / nada", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u32_s5_p2_p1_1", "bunyi / nada", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u32_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab32Stage5Part2Exercises = listOf(
         correctAnswer = "jelek / tidak enak dipandang",
         audioToSpeak = "难看",
         pictureOptions = listOf(
-                                                PictureOption("u32_s5_p2_p2_1", "jelek / tidak enak dipandang", "", R.drawable.art_food_chinese_cuisine, true))))
+            PictureOption("u32_s5_p2_p2_1", "jelek / tidak enak dipandang", "", R.drawable.art_action_eat, true),
+            PictureOption("u32_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

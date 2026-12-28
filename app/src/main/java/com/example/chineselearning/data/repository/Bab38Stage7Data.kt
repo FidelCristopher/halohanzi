@@ -19,7 +19,10 @@ val bab38Stage7Part1Exercises = listOf(
         correctAnswer = "arah / haluan",
         audioToSpeak = "方向",
         pictureOptions = listOf(
-                                                PictureOption("u38_s7_p1_p1_1", "arah / haluan", "", R.drawable.art_gram_future, true))))
+            PictureOption("u38_s7_p1_p1_1", "arah / haluan", "", R.drawable.art_two_friends, true),
+            PictureOption("u38_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab38Stage7Part1Exercises = listOf(
         correctAnswer = "menuju / ke arah",
         audioToSpeak = "向",
         pictureOptions = listOf(
-                                                PictureOption("u38_s7_p1_p2_1", "menuju / ke arah", "", R.drawable.art_gram_future, true))))
+            PictureOption("u38_s7_p1_p2_1", "menuju / ke arah", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u38_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab38Stage7Part2Exercises = listOf(
         correctAnswer = "arah / haluan",
         audioToSpeak = "方向",
         pictureOptions = listOf(
-                                                PictureOption("u38_s7_p2_p1_1", "arah / haluan", "", R.drawable.art_gram_future, true))))
+            PictureOption("u38_s7_p2_p1_1", "arah / haluan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u38_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab38Stage7Part2Exercises = listOf(
         correctAnswer = "menuju / ke arah",
         audioToSpeak = "向",
         pictureOptions = listOf(
-                                                PictureOption("u38_s7_p2_p2_1", "menuju / ke arah", "", R.drawable.art_gram_future, true))))
+            PictureOption("u38_s7_p2_p2_1", "menuju / ke arah", "", R.drawable.art_edu_study, true),
+            PictureOption("u38_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

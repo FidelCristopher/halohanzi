@@ -19,7 +19,10 @@ val bab241Stage7Part1Exercises = listOf(
         correctAnswer = "dada",
         audioToSpeak = "胸",
         pictureOptions = listOf(
-                                                PictureOption("u241_s7_p1_p1_1", "dada", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u241_s7_p1_p1_1", "dada", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u241_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab241Stage7Part1Exercises = listOf(
         correctAnswer = "pembuluh darah",
         audioToSpeak = "血管",
         pictureOptions = listOf(
-                                                PictureOption("u241_s7_p1_p2_1", "pembuluh darah", "", R.drawable.art_med_emergency, true))))
+            PictureOption("u241_s7_p1_p2_1", "pembuluh darah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u241_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab241Stage7Part2Exercises = listOf(
         correctAnswer = "dada",
         audioToSpeak = "胸",
         pictureOptions = listOf(
-                                                PictureOption("u241_s7_p2_p1_1", "dada", "", R.drawable.art_edu_study, true))))
+            PictureOption("u241_s7_p2_p1_1", "dada", "", R.drawable.art_edu_study, true),
+            PictureOption("u241_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab241Stage7Part2Exercises = listOf(
         correctAnswer = "pembuluh darah",
         audioToSpeak = "血管",
         pictureOptions = listOf(
-                                                PictureOption("u241_s7_p2_p2_1", "pembuluh darah", "", R.drawable.art_med_emergency, true))))
+            PictureOption("u241_s7_p2_p2_1", "pembuluh darah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u241_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

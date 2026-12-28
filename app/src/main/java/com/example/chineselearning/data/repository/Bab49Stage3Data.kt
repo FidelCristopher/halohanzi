@@ -19,7 +19,10 @@ val bab49Stage3Part1Exercises = listOf(
         correctAnswer = "musim dingin",
         audioToSpeak = "冬天",
         pictureOptions = listOf(
-                                                PictureOption("u49_s3_p1_p1_1", "musim dingin", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u49_s3_p1_p1_1", "musim dingin", "", R.drawable.art_weather_cold, true),
+            PictureOption("u49_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u49_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u49_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab49Stage3Part1Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-                                                PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_two_friends, true),
+            PictureOption("u49_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u49_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u49_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab49Stage3Part2Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-                                                PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u49_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u49_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab49Stage3Part2Exercises = listOf(
         correctAnswer = "musim",
         audioToSpeak = "季节",
         pictureOptions = listOf(
-                                                PictureOption("u49_s3_p2_p2_1", "musim", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u49_s3_p2_p2_1", "musim", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u49_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u49_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u49_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

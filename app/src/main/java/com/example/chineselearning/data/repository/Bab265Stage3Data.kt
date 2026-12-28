@@ -19,7 +19,10 @@ val bab265Stage3Part1Exercises = listOf(
         correctAnswer = "berjanji / komitmen",
         audioToSpeak = "承诺",
         pictureOptions = listOf(
-                                                PictureOption("u265_s3_p1_p1_1", "berjanji / komitmen", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u265_s3_p1_p1_1", "berjanji / komitmen", "", R.drawable.art_food_noodles, true),
+            PictureOption("u265_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab265Stage3Part1Exercises = listOf(
         correctAnswer = "sepakat transaksi / deal",
         audioToSpeak = "成交",
         pictureOptions = listOf(
-                                                PictureOption("u265_s3_p1_p2_1", "sepakat transaksi / deal", "", R.drawable.art_pay_cashier, true))))
+            PictureOption("u265_s3_p1_p2_1", "sepakat transaksi / deal", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u265_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab265Stage3Part2Exercises = listOf(
         correctAnswer = "sepakat transaksi / deal",
         audioToSpeak = "成交",
         pictureOptions = listOf(
-                                                PictureOption("u265_s3_p2_p1_1", "sepakat transaksi / deal", "", R.drawable.art_pay_cashier, true))))
+            PictureOption("u265_s3_p2_p1_1", "sepakat transaksi / deal", "", R.drawable.art_edu_study, true),
+            PictureOption("u265_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab265Stage3Part2Exercises = listOf(
         correctAnswer = "kelas satu / terbaik",
         audioToSpeak = "一流",
         pictureOptions = listOf(
-                                                PictureOption("u265_s3_p2_p2_1", "kelas satu / terbaik", "", R.drawable.art_edu_classroom, true))))
+            PictureOption("u265_s3_p2_p2_1", "kelas satu / terbaik", "", R.drawable.art_person_guru, true),
+            PictureOption("u265_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

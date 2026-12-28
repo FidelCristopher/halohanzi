@@ -19,7 +19,10 @@ val bab37Stage2Part1Exercises = listOf(
         correctAnswer = "arah barat / dunia barat",
         audioToSpeak = "西方",
         pictureOptions = listOf(
-                                                PictureOption("u37_s2_p1_p1_1", "arah barat / dunia barat", "", R.drawable.art_gram_future, true))))
+            PictureOption("u37_s2_p1_p1_1", "arah barat / dunia barat", "", R.drawable.art_edu_study, true),
+            PictureOption("u37_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab37Stage2Part1Exercises = listOf(
         correctAnswer = "selatan",
         audioToSpeak = "南",
         pictureOptions = listOf(
-                                                PictureOption("u37_s2_p1_p2_1", "selatan", "", R.drawable.art_pos_down, true))))
+            PictureOption("u37_s2_p1_p2_1", "selatan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u37_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab37Stage2Part2Exercises = listOf(
         correctAnswer = "selatan",
         audioToSpeak = "南",
         pictureOptions = listOf(
-                                                PictureOption("u37_s2_p2_p1_1", "selatan", "", R.drawable.art_pos_down, true))))
+            PictureOption("u37_s2_p2_p1_1", "selatan", "", R.drawable.art_two_friends, true),
+            PictureOption("u37_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab37Stage2Part2Exercises = listOf(
         correctAnswer = "daerah selatan",
         audioToSpeak = "南方",
         pictureOptions = listOf(
-                                                PictureOption("u37_s2_p2_p2_1", "daerah selatan", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u37_s2_p2_p2_1", "daerah selatan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u37_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

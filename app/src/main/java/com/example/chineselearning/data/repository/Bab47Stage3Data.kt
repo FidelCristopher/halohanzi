@@ -19,7 +19,10 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "perpustakaan",
         audioToSpeak = "图书馆",
         pictureOptions = listOf(
-                                                PictureOption("u47_s3_p1_p1_1", "perpustakaan", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u47_s3_p1_p1_1", "perpustakaan", "", R.drawable.art_two_friends, true),
+            PictureOption("u47_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "minat / hobi",
         audioToSpeak = "兴趣",
         pictureOptions = listOf(
-                                                PictureOption("u47_s3_p1_p2_1", "minat / hobi", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u47_s3_p1_p2_1", "minat / hobi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u47_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab47Stage3Part2Exercises = listOf(
         correctAnswer = "minat / hobi",
         audioToSpeak = "兴趣",
         pictureOptions = listOf(
-                                                PictureOption("u47_s3_p2_p1_1", "minat / hobi", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u47_s3_p2_p1_1", "minat / hobi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u47_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab47Stage3Part2Exercises = listOf(
         correctAnswer = "tertarik / berminat",
         audioToSpeak = "感兴趣",
         pictureOptions = listOf(
-                                                PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_food_noodles, true),
+            PictureOption("u47_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

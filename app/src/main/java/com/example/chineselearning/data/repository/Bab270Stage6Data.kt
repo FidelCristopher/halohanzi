@@ -19,7 +19,10 @@ val bab270Stage6Part1Exercises = listOf(
         correctAnswer = "memainkan alat musik",
         audioToSpeak = "演奏",
         pictureOptions = listOf(
-                                                PictureOption("u270_s6_p1_p1_1", "memainkan alat musik", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u270_s6_p1_p1_1", "memainkan alat musik", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u270_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab270Stage6Part1Exercises = listOf(
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "就读",
         pictureOptions = listOf(
-                                                PictureOption("u270_s6_p1_p2_1", "menempuh pendidikan di", "", R.drawable.art_edu_school, true))))
+            PictureOption("u270_s6_p1_p2_1", "menempuh pendidikan di", "", R.drawable.art_edu_study, true),
+            PictureOption("u270_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab270Stage6Part2Exercises = listOf(
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "就读",
         pictureOptions = listOf(
-                                                PictureOption("u270_s6_p2_p1_1", "menempuh pendidikan di", "", R.drawable.art_edu_school, true))))
+            PictureOption("u270_s6_p2_p1_1", "menempuh pendidikan di", "", R.drawable.art_tour_travel, true),
+            PictureOption("u270_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab270Stage6Part2Exercises = listOf(
         correctAnswer = "paman (kakak/adik ibu)",
         audioToSpeak = "舅舅",
         pictureOptions = listOf(
-                                                PictureOption("u270_s6_p2_p2_1", "paman (kakak/adik ibu)", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u270_s6_p2_p2_1", "paman (kakak/adik ibu)", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u270_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab237Stage3Part1Exercises = listOf(
         correctAnswer = "bekerja di bidang profesi",
         audioToSpeak = "从业",
         pictureOptions = listOf(
-                                                PictureOption("u237_s3_p1_p1_1", "bekerja di bidang profesi", "", R.drawable.art_work_office, true))))
+            PictureOption("u237_s3_p1_p1_1", "bekerja di bidang profesi", "", R.drawable.art_work_office, true),
+            PictureOption("u237_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab237Stage3Part1Exercises = listOf(
         correctAnswer = "peluang emas",
         audioToSpeak = "机遇",
         pictureOptions = listOf(
-                                                PictureOption("u237_s3_p1_p2_1", "peluang emas", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u237_s3_p1_p2_1", "peluang emas", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u237_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab237Stage3Part2Exercises = listOf(
         correctAnswer = "peluang emas",
         audioToSpeak = "机遇",
         pictureOptions = listOf(
-                                                PictureOption("u237_s3_p2_p1_1", "peluang emas", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u237_s3_p2_p1_1", "peluang emas", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u237_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab237Stage3Part2Exercises = listOf(
         correctAnswer = "momen yang tepat",
         audioToSpeak = "时机",
         pictureOptions = listOf(
-                                                PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_edu_study, true))))
+            PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u237_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u237_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

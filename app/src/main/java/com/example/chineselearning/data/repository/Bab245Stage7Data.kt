@@ -19,7 +19,10 @@ val bab245Stage7Part1Exercises = listOf(
         correctAnswer = "protein",
         audioToSpeak = "蛋白质",
         pictureOptions = listOf(
-                                                PictureOption("u245_s7_p1_p1_1", "protein", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u245_s7_p1_p1_1", "protein", "", R.drawable.art_tour_travel, true),
+            PictureOption("u245_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab245Stage7Part1Exercises = listOf(
         correctAnswer = "gatal",
         audioToSpeak = "痒",
         pictureOptions = listOf(
-                                                PictureOption("u245_s7_p1_p2_1", "gatal", "", R.drawable.art_two_friends, true))))
+            PictureOption("u245_s7_p1_p2_1", "gatal", "", R.drawable.art_two_friends, true),
+            PictureOption("u245_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "protein",
         audioToSpeak = "蛋白质",
         pictureOptions = listOf(
-                                                PictureOption("u245_s7_p2_p1_1", "protein", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u245_s7_p2_p1_1", "protein", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u245_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "gatal",
         audioToSpeak = "痒",
         pictureOptions = listOf(
-                                                PictureOption("u245_s7_p2_p2_1", "gatal", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u245_s7_p2_p2_1", "gatal", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab246Stage7Part1Exercises = listOf(
         correctAnswer = "menantu perempuan / istri",
         audioToSpeak = "媳妇",
         pictureOptions = listOf(
-                                                PictureOption("u246_s7_p1_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u246_s7_p1_p1_1", "menantu perempuan / istri", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u246_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab246Stage7Part1Exercises = listOf(
         correctAnswer = "bibi / tante",
         audioToSpeak = "姨",
         pictureOptions = listOf(
-                                                PictureOption("u246_s7_p1_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true))))
+            PictureOption("u246_s7_p1_p2_1", "bibi / tante", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab246Stage7Part2Exercises = listOf(
         correctAnswer = "menantu perempuan / istri",
         audioToSpeak = "媳妇",
         pictureOptions = listOf(
-                                                PictureOption("u246_s7_p2_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u246_s7_p2_p1_1", "menantu perempuan / istri", "", R.drawable.art_edu_study, true),
+            PictureOption("u246_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab246Stage7Part2Exercises = listOf(
         correctAnswer = "bibi / tante",
         audioToSpeak = "姨",
         pictureOptions = listOf(
-                                                PictureOption("u246_s7_p2_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true))))
+            PictureOption("u246_s7_p2_p2_1", "bibi / tante", "", R.drawable.art_tour_travel, true),
+            PictureOption("u246_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

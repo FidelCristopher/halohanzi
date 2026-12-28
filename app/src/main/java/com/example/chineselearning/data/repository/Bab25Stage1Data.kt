@@ -19,7 +19,10 @@ val bab25Stage1Part1Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-                                                PictureOption("u25_s1_p1_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true))))
+            PictureOption("u25_s1_p1_p1_1", "olahraga", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u25_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab25Stage1Part1Exercises = listOf(
         correctAnswer = "berlari",
         audioToSpeak = "跑",
         pictureOptions = listOf(
-                                                PictureOption("u25_s1_p1_p2_1", "berlari", "", R.drawable.art_sport_running, true))))
+            PictureOption("u25_s1_p1_p2_1", "berlari", "", R.drawable.art_edu_study, true),
+            PictureOption("u25_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab25Stage1Part2Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-                                                PictureOption("u25_s1_p2_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true))))
+            PictureOption("u25_s1_p2_p1_1", "olahraga", "", R.drawable.art_tour_travel, true),
+            PictureOption("u25_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab25Stage1Part2Exercises = listOf(
         correctAnswer = "berlari",
         audioToSpeak = "跑",
         pictureOptions = listOf(
-                                                PictureOption("u25_s1_p2_p2_1", "berlari", "", R.drawable.art_sport_running, true))))
+            PictureOption("u25_s1_p2_p2_1", "berlari", "", R.drawable.art_two_friends, true),
+            PictureOption("u25_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

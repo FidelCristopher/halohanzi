@@ -19,7 +19,10 @@ val bab44Stage2Part1Exercises = listOf(
         correctAnswer = "kartu",
         audioToSpeak = "卡",
         pictureOptions = listOf(
-                                                PictureOption("u44_s2_p1_p1_1", "kartu", "", R.drawable.art_tour_passport, true))))
+            PictureOption("u44_s2_p1_p1_1", "kartu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab44Stage2Part1Exercises = listOf(
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "斤",
         pictureOptions = listOf(
-                                                PictureOption("u44_s2_p1_p2_1", "jin (500 gram)", "", R.drawable.art_edu_study, true))))
+            PictureOption("u44_s2_p1_p2_1", "jin (500 gram)", "", R.drawable.art_edu_study, true),
+            PictureOption("u44_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab44Stage2Part2Exercises = listOf(
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "斤",
         pictureOptions = listOf(
-                                                PictureOption("u44_s2_p2_p1_1", "jin (500 gram)", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u44_s2_p2_p1_1", "jin (500 gram)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u44_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab44Stage2Part2Exercises = listOf(
         correctAnswer = "kilogram (kg)",
         audioToSpeak = "公斤",
         pictureOptions = listOf(
-                                                PictureOption("u44_s2_p2_p2_1", "kilogram (kg)", "", R.drawable.art_two_friends, true))))
+            PictureOption("u44_s2_p2_p2_1", "kilogram (kg)", "", R.drawable.art_two_friends, true),
+            PictureOption("u44_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

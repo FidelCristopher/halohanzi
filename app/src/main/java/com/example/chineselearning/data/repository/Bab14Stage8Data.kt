@@ -19,7 +19,10 @@ val bab14Stage8Part1Exercises = listOf(
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "只",
         pictureOptions = listOf(
-                                                PictureOption("u14_s8_p1_p1_1", "ekor (kata satuan hewan)", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u14_s8_p1_p1_1", "ekor (kata satuan hewan)", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s8_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s8_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s8_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab14Stage8Part1Exercises = listOf(
         correctAnswer = "cantik / indah",
         audioToSpeak = "漂亮",
         pictureOptions = listOf(
-                                                PictureOption("u14_s8_p1_p2_1", "cantik / indah", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u14_s8_p1_p2_1", "cantik / indah", "", R.drawable.art_two_friends, true),
+            PictureOption("u14_s8_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s8_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s8_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab14Stage8Part2Exercises = listOf(
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "只",
         pictureOptions = listOf(
-                                                PictureOption("u14_s8_p2_p1_1", "ekor (kata satuan hewan)", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u14_s8_p2_p1_1", "ekor (kata satuan hewan)", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s8_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s8_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s8_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab14Stage8Part2Exercises = listOf(
         correctAnswer = "cantik / indah",
         audioToSpeak = "漂亮",
         pictureOptions = listOf(
-                                                PictureOption("u14_s8_p2_p2_1", "cantik / indah", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u14_s8_p2_p2_1", "cantik / indah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u14_s8_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s8_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s8_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab10Stage3Part1Exercises = listOf(
         correctAnswer = "menyetir mobil",
         audioToSpeak = "开车",
         pictureOptions = listOf(
-                                                PictureOption("u10_s3_p1_p1_1", "menyetir mobil", "", R.drawable.art_trans_car, true))))
+            PictureOption("u10_s3_p1_p1_1", "menyetir mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab10Stage3Part1Exercises = listOf(
         correctAnswer = "kereta api",
         audioToSpeak = "火车",
         pictureOptions = listOf(
-                                                PictureOption("u10_s3_p1_p2_1", "kereta api", "", R.drawable.art_trans_train, true))))
+            PictureOption("u10_s3_p1_p2_1", "kereta api", "", R.drawable.art_trans_train, true),
+            PictureOption("u10_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab10Stage3Part2Exercises = listOf(
         correctAnswer = "menyetir mobil",
         audioToSpeak = "开车",
         pictureOptions = listOf(
-                                                PictureOption("u10_s3_p2_p1_1", "menyetir mobil", "", R.drawable.art_trans_car, true))))
+            PictureOption("u10_s3_p2_p1_1", "menyetir mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab10Stage3Part2Exercises = listOf(
         correctAnswer = "kereta api",
         audioToSpeak = "火车",
         pictureOptions = listOf(
-                                                PictureOption("u10_s3_p2_p2_1", "kereta api", "", R.drawable.art_trans_train, true))))
+            PictureOption("u10_s3_p2_p2_1", "kereta api", "", R.drawable.art_trans_train, true),
+            PictureOption("u10_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

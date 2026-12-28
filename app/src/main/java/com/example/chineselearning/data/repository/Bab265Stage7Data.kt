@@ -19,7 +19,10 @@ val bab265Stage7Part1Exercises = listOf(
         correctAnswer = "tulang leher (serviks)",
         audioToSpeak = "颈椎",
         pictureOptions = listOf(
-                                                PictureOption("u265_s7_p1_p1_1", "tulang leher (serviks)", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u265_s7_p1_p1_1", "tulang leher (serviks)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u265_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab265Stage7Part1Exercises = listOf(
         correctAnswer = "mabuk darat / kendaraan",
         audioToSpeak = "晕车",
         pictureOptions = listOf(
-                                                PictureOption("u265_s7_p1_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_action_drink, true))))
+            PictureOption("u265_s7_p1_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u265_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab265Stage7Part2Exercises = listOf(
         correctAnswer = "tulang leher (serviks)",
         audioToSpeak = "颈椎",
         pictureOptions = listOf(
-                                                PictureOption("u265_s7_p2_p1_1", "tulang leher (serviks)", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u265_s7_p2_p1_1", "tulang leher (serviks)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab265Stage7Part2Exercises = listOf(
         correctAnswer = "mabuk darat / kendaraan",
         audioToSpeak = "晕车",
         pictureOptions = listOf(
-                                                PictureOption("u265_s7_p2_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_action_drink, true))))
+            PictureOption("u265_s7_p2_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u265_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

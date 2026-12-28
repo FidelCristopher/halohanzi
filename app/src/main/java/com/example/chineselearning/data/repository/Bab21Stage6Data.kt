@@ -19,7 +19,10 @@ val bab21Stage6Part1Exercises = listOf(
         correctAnswer = "turun ke sana",
         audioToSpeak = "下去",
         pictureOptions = listOf(
-                                                PictureOption("u21_s6_p1_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true))))
+            PictureOption("u21_s6_p1_p1_1", "turun ke sana", "", R.drawable.art_tour_travel, true),
+            PictureOption("u21_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u21_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u21_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab21Stage6Part1Exercises = listOf(
         correctAnswer = "kemari / menyeberang ke sini",
         audioToSpeak = "过来",
         pictureOptions = listOf(
-                                                PictureOption("u21_s6_p1_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true))))
+            PictureOption("u21_s6_p1_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_two_friends, true),
+            PictureOption("u21_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u21_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u21_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab21Stage6Part2Exercises = listOf(
         correctAnswer = "turun ke sana",
         audioToSpeak = "下去",
         pictureOptions = listOf(
-                                                PictureOption("u21_s6_p2_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true))))
+            PictureOption("u21_s6_p2_p1_1", "turun ke sana", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u21_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u21_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u21_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab21Stage6Part2Exercises = listOf(
         correctAnswer = "kemari / menyeberang ke sini",
         audioToSpeak = "过来",
         pictureOptions = listOf(
-                                                PictureOption("u21_s6_p2_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true))))
+            PictureOption("u21_s6_p2_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u21_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u21_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u21_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

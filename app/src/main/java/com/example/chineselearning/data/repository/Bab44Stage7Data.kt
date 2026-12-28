@@ -19,7 +19,10 @@ val bab44Stage7Part1Exercises = listOf(
         correctAnswer = "sapi / lembu",
         audioToSpeak = "牛",
         pictureOptions = listOf(
-                                                PictureOption("u44_s7_p1_p1_1", "sapi / lembu", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u44_s7_p1_p1_1", "sapi / lembu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab44Stage7Part1Exercises = listOf(
         correctAnswer = "memilih",
         audioToSpeak = "选",
         pictureOptions = listOf(
-                                                PictureOption("u44_s7_p1_p2_1", "memilih", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u44_s7_p1_p2_1", "memilih", "", R.drawable.art_food_noodles, true),
+            PictureOption("u44_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab44Stage7Part2Exercises = listOf(
         correctAnswer = "sapi / lembu",
         audioToSpeak = "牛",
         pictureOptions = listOf(
-                                                PictureOption("u44_s7_p2_p1_1", "sapi / lembu", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u44_s7_p2_p1_1", "sapi / lembu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u44_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab44Stage7Part2Exercises = listOf(
         correctAnswer = "memilih",
         audioToSpeak = "选",
         pictureOptions = listOf(
-                                                PictureOption("u44_s7_p2_p2_1", "memilih", "", R.drawable.art_food_noodles, true))))
+            PictureOption("u44_s7_p2_p2_1", "memilih", "", R.drawable.art_food_noodles, true),
+            PictureOption("u44_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

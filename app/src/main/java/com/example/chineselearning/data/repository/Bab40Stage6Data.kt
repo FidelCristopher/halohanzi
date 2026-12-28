@@ -19,7 +19,10 @@ val bab40Stage6Part1Exercises = listOf(
         correctAnswer = "mengulang pelajaran",
         audioToSpeak = "复习",
         pictureOptions = listOf(
-                                                PictureOption("u40_s6_p1_p1_1", "mengulang pelajaran", "", R.drawable.art_edu_classroom, true))))
+            PictureOption("u40_s6_p1_p1_1", "mengulang pelajaran", "", R.drawable.art_person_guru, true),
+            PictureOption("u40_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab40Stage6Part1Exercises = listOf(
         correctAnswer = "soal sulit",
         audioToSpeak = "难题",
         pictureOptions = listOf(
-                                                PictureOption("u40_s6_p1_p2_1", "soal sulit", "", R.drawable.art_mod_wrong, true))))
+            PictureOption("u40_s6_p1_p2_1", "soal sulit", "", R.drawable.art_edu_study, true),
+            PictureOption("u40_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "soal sulit",
         audioToSpeak = "难题",
         pictureOptions = listOf(
-                                                PictureOption("u40_s6_p2_p1_1", "soal sulit", "", R.drawable.art_mod_wrong, true))))
+            PictureOption("u40_s6_p2_p1_1", "soal sulit", "", R.drawable.art_tour_travel, true),
+            PictureOption("u40_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "matematika",
         audioToSpeak = "数学",
         pictureOptions = listOf(
-                                                PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_edu_study, true))))
+            PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_two_friends, true),
+            PictureOption("u40_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

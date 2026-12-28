@@ -19,7 +19,10 @@ val bab23Stage6Part1Exercises = listOf(
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "过年",
         pictureOptions = listOf(
-                                                PictureOption("u23_s6_p1_p1_1", "merayakan Tahun Baru Imlek", "", R.drawable.art_social_party, true))))
+            PictureOption("u23_s6_p1_p1_1", "merayakan Tahun Baru Imlek", "", R.drawable.art_cal_today, true),
+            PictureOption("u23_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab23Stage6Part1Exercises = listOf(
         correctAnswer = "mempersiapkan / bersiap",
         audioToSpeak = "准备",
         pictureOptions = listOf(
-                                                PictureOption("u23_s6_p1_p2_1", "mempersiapkan / bersiap", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u23_s6_p1_p2_1", "mempersiapkan / bersiap", "", R.drawable.art_tour_travel, true),
+            PictureOption("u23_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab23Stage6Part2Exercises = listOf(
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "过年",
         pictureOptions = listOf(
-                                                PictureOption("u23_s6_p2_p1_1", "merayakan Tahun Baru Imlek", "", R.drawable.art_social_party, true))))
+            PictureOption("u23_s6_p2_p1_1", "merayakan Tahun Baru Imlek", "", R.drawable.art_cal_today, true),
+            PictureOption("u23_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab23Stage6Part2Exercises = listOf(
         correctAnswer = "mempersiapkan / bersiap",
         audioToSpeak = "准备",
         pictureOptions = listOf(
-                                                PictureOption("u23_s6_p2_p2_1", "mempersiapkan / bersiap", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u23_s6_p2_p2_1", "mempersiapkan / bersiap", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u23_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u23_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u23_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

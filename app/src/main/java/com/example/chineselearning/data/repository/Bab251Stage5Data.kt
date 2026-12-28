@@ -19,7 +19,10 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "khas / tipikal",
         audioToSpeak = "典型",
         pictureOptions = listOf(
-                                                PictureOption("u251_s5_p1_p1_1", "khas / tipikal", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u251_s5_p1_p1_1", "khas / tipikal", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u251_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-                                                PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_edu_study, true))))
+            PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_edu_study, true),
+            PictureOption("u251_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-                                                PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_tour_travel, true),
+            PictureOption("u251_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "sama besar / setara",
         audioToSpeak = "相等",
         pictureOptions = listOf(
-                                                PictureOption("u251_s5_p2_p2_1", "sama besar / setara", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u251_s5_p2_p2_1", "sama besar / setara", "", R.drawable.art_two_friends, true),
+            PictureOption("u251_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

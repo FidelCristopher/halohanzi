@@ -19,7 +19,10 @@ val bab44Stage1Part1Exercises = listOf(
         correctAnswer = "bank",
         audioToSpeak = "银行",
         pictureOptions = listOf(
-                                                PictureOption("u44_s1_p1_p1_1", "bank", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u44_s1_p1_p1_1", "bank", "", R.drawable.art_two_friends, true),
+            PictureOption("u44_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab44Stage1Part1Exercises = listOf(
         correctAnswer = "kartu bank / debit",
         audioToSpeak = "银行卡",
         pictureOptions = listOf(
-                                                PictureOption("u44_s1_p1_p2_1", "kartu bank / debit", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u44_s1_p1_p2_1", "kartu bank / debit", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u44_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab44Stage1Part2Exercises = listOf(
         correctAnswer = "kartu bank / debit",
         audioToSpeak = "银行卡",
         pictureOptions = listOf(
-                                                PictureOption("u44_s1_p2_p1_1", "kartu bank / debit", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u44_s1_p2_p1_1", "kartu bank / debit", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab44Stage1Part2Exercises = listOf(
         correctAnswer = "kartu kredit",
         audioToSpeak = "信用卡",
         pictureOptions = listOf(
-                                                PictureOption("u44_s1_p2_p2_1", "kartu kredit", "", R.drawable.art_pay_cashier, true))))
+            PictureOption("u44_s1_p2_p2_1", "kartu kredit", "", R.drawable.art_edu_study, true),
+            PictureOption("u44_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab235Stage7Part1Exercises = listOf(
         correctAnswer = "di masa depan / kelak",
         audioToSpeak = "日后",
         pictureOptions = listOf(
-                                                PictureOption("u235_s7_p1_p1_1", "di masa depan / kelak", "", R.drawable.art_pos_front, true))))
+            PictureOption("u235_s7_p1_p1_1", "di masa depan / kelak", "", R.drawable.art_pos_front, true),
+            PictureOption("u235_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab235Stage7Part1Exercises = listOf(
         correctAnswer = "pada / di",
         audioToSpeak = "于",
         pictureOptions = listOf(
-                                                PictureOption("u235_s7_p1_p2_1", "pada / di", "", R.drawable.art_two_friends, true))))
+            PictureOption("u235_s7_p1_p2_1", "pada / di", "", R.drawable.art_two_friends, true),
+            PictureOption("u235_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab235Stage7Part2Exercises = listOf(
         correctAnswer = "di masa depan / kelak",
         audioToSpeak = "日后",
         pictureOptions = listOf(
-                                                PictureOption("u235_s7_p2_p1_1", "di masa depan / kelak", "", R.drawable.art_pos_front, true))))
+            PictureOption("u235_s7_p2_p1_1", "di masa depan / kelak", "", R.drawable.art_pos_front, true),
+            PictureOption("u235_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab235Stage7Part2Exercises = listOf(
         correctAnswer = "pada / di",
         audioToSpeak = "于",
         pictureOptions = listOf(
-                                                PictureOption("u235_s7_p2_p2_1", "pada / di", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u235_s7_p2_p2_1", "pada / di", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u235_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

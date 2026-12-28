@@ -19,7 +19,10 @@ val bab38Stage6Part1Exercises = listOf(
         correctAnswer = "lampu lalu lintas",
         audioToSpeak = "红绿灯",
         pictureOptions = listOf(
-                                                PictureOption("u38_s6_p1_p1_1", "lampu lalu lintas", "", R.drawable.art_fam_table, true))))
+            PictureOption("u38_s6_p1_p1_1", "lampu lalu lintas", "", R.drawable.art_edu_study, true),
+            PictureOption("u38_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab38Stage6Part1Exercises = listOf(
         correctAnswer = "periksa tiket",
         audioToSpeak = "检票",
         pictureOptions = listOf(
-                                                PictureOption("u38_s6_p1_p2_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true))))
+            PictureOption("u38_s6_p1_p2_1", "periksa tiket", "", R.drawable.art_tour_travel, true),
+            PictureOption("u38_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab38Stage6Part2Exercises = listOf(
         correctAnswer = "periksa tiket",
         audioToSpeak = "检票",
         pictureOptions = listOf(
-                                                PictureOption("u38_s6_p2_p1_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true))))
+            PictureOption("u38_s6_p2_p1_1", "periksa tiket", "", R.drawable.art_two_friends, true),
+            PictureOption("u38_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab38Stage6Part2Exercises = listOf(
         correctAnswer = "delay / telat jadwal",
         audioToSpeak = "晚点",
         pictureOptions = listOf(
-                                                PictureOption("u38_s6_p2_p2_1", "delay / telat jadwal", "", R.drawable.art_cal_today, true))))
+            PictureOption("u38_s6_p2_p2_1", "delay / telat jadwal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u38_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u38_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

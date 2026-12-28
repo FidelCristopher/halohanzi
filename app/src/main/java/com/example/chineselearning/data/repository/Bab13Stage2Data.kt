@@ -19,7 +19,10 @@ val bab13Stage2Part1Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么样",
         pictureOptions = listOf(
-                                                PictureOption("u13_s2_p1_p1_1", "bagaimana", "", R.drawable.art_log_question, true))))
+            PictureOption("u13_s2_p1_p1_1", "bagaimana", "", R.drawable.art_two_friends, true),
+            PictureOption("u13_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab13Stage2Part1Exercises = listOf(
         correctAnswer = "panas",
         audioToSpeak = "热",
         pictureOptions = listOf(
-                                                PictureOption("u13_s2_p1_p2_1", "panas", "", R.drawable.art_gram_speedometer, true))))
+            PictureOption("u13_s2_p1_p2_1", "panas", "", R.drawable.art_weather_hot, true),
+            PictureOption("u13_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab13Stage2Part2Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么样",
         pictureOptions = listOf(
-                                                PictureOption("u13_s2_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true))))
+            PictureOption("u13_s2_p2_p1_1", "bagaimana", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u13_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab13Stage2Part2Exercises = listOf(
         correctAnswer = "panas",
         audioToSpeak = "热",
         pictureOptions = listOf(
-                                                PictureOption("u13_s2_p2_p2_1", "panas", "", R.drawable.art_gram_speedometer, true))))
+            PictureOption("u13_s2_p2_p2_1", "panas", "", R.drawable.art_weather_hot, true),
+            PictureOption("u13_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

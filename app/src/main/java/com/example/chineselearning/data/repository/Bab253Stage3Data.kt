@@ -19,7 +19,10 @@ val bab253Stage3Part1Exercises = listOf(
         correctAnswer = "memimpin / membimbing",
         audioToSpeak = "带领",
         pictureOptions = listOf(
-                                                PictureOption("u253_s3_p1_p1_1", "memimpin / membimbing", "", R.drawable.art_person_guru, true))))
+            PictureOption("u253_s3_p1_p1_1", "memimpin / membimbing", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab253Stage3Part1Exercises = listOf(
         correctAnswer = "memimpin rombongan/tim",
         audioToSpeak = "率领",
         pictureOptions = listOf(
-                                                PictureOption("u253_s3_p1_p2_1", "memimpin rombongan/tim", "", R.drawable.art_sport_soccer, true))))
+            PictureOption("u253_s3_p1_p2_1", "memimpin rombongan/tim", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab253Stage3Part2Exercises = listOf(
         correctAnswer = "memimpin rombongan/tim",
         audioToSpeak = "率领",
         pictureOptions = listOf(
-                                                PictureOption("u253_s3_p2_p1_1", "memimpin rombongan/tim", "", R.drawable.art_sport_soccer, true))))
+            PictureOption("u253_s3_p2_p1_1", "memimpin rombongan/tim", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab253Stage3Part2Exercises = listOf(
         correctAnswer = "asosiasi / perkumpulan",
         audioToSpeak = "协会",
         pictureOptions = listOf(
-                                                PictureOption("u253_s3_p2_p2_1", "asosiasi / perkumpulan", "", R.drawable.art_two_friends, true))))
+            PictureOption("u253_s3_p2_p2_1", "asosiasi / perkumpulan", "", R.drawable.art_two_friends, true),
+            PictureOption("u253_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

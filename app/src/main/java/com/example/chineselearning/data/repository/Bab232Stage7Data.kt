@@ -19,7 +19,10 @@ val bab232Stage7Part1Exercises = listOf(
         correctAnswer = "bahan",
         audioToSpeak = "料",
         pictureOptions = listOf(
-                                                PictureOption("u232_s7_p1_p1_1", "bahan", "", R.drawable.art_edu_study, true))))
+            PictureOption("u232_s7_p1_p1_1", "bahan", "", R.drawable.art_edu_study, true),
+            PictureOption("u232_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u232_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u232_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab232Stage7Part1Exercises = listOf(
         correctAnswer = "memperkirakan",
         audioToSpeak = "料到",
         pictureOptions = listOf(
-                                                PictureOption("u232_s7_p1_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true))))
+            PictureOption("u232_s7_p1_p2_1", "memperkirakan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u232_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u232_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u232_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab232Stage7Part2Exercises = listOf(
         correctAnswer = "bahan",
         audioToSpeak = "料",
         pictureOptions = listOf(
-                                                PictureOption("u232_s7_p2_p1_1", "bahan", "", R.drawable.art_two_friends, true))))
+            PictureOption("u232_s7_p2_p1_1", "bahan", "", R.drawable.art_two_friends, true),
+            PictureOption("u232_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u232_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u232_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab232Stage7Part2Exercises = listOf(
         correctAnswer = "memperkirakan",
         audioToSpeak = "料到",
         pictureOptions = listOf(
-                                                PictureOption("u232_s7_p2_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true))))
+            PictureOption("u232_s7_p2_p2_1", "memperkirakan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u232_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u232_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u232_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

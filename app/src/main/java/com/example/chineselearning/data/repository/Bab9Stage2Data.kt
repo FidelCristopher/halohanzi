@@ -19,7 +19,10 @@ val bab9Stage2Part1Exercises = listOf(
         correctAnswer = "dalam",
         audioToSpeak = "里",
         pictureOptions = listOf(
-                                                PictureOption("u9_s2_p1_p1_1", "dalam", "", R.drawable.art_pos_in, true))))
+            PictureOption("u9_s2_p1_p1_1", "dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u9_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab9Stage2Part1Exercises = listOf(
         correctAnswer = "luar",
         audioToSpeak = "外边",
         pictureOptions = listOf(
-                                                PictureOption("u9_s2_p1_p2_1", "luar", "", R.drawable.art_pos_out, true))))
+            PictureOption("u9_s2_p1_p2_1", "luar", "", R.drawable.art_pos_out, true),
+            PictureOption("u9_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab9Stage2Part2Exercises = listOf(
         correctAnswer = "dalam",
         audioToSpeak = "里",
         pictureOptions = listOf(
-                                                PictureOption("u9_s2_p2_p1_1", "dalam", "", R.drawable.art_pos_in, true))))
+            PictureOption("u9_s2_p2_p1_1", "dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u9_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab9Stage2Part2Exercises = listOf(
         correctAnswer = "luar",
         audioToSpeak = "外边",
         pictureOptions = listOf(
-                                                PictureOption("u9_s2_p2_p2_1", "luar", "", R.drawable.art_pos_out, true))))
+            PictureOption("u9_s2_p2_p2_1", "luar", "", R.drawable.art_pos_out, true),
+            PictureOption("u9_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

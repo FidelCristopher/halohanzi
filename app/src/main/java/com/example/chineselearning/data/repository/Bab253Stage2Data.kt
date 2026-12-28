@@ -19,7 +19,10 @@ val bab253Stage2Part1Exercises = listOf(
         correctAnswer = "keluar negeri / imigrasi keluar",
         audioToSpeak = "出境",
         pictureOptions = listOf(
-                                                PictureOption("u253_s2_p1_p1_1", "keluar negeri / imigrasi keluar", "", R.drawable.art_pos_out, true))))
+            PictureOption("u253_s2_p1_p1_1", "keluar negeri / imigrasi keluar", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab253Stage2Part1Exercises = listOf(
         correctAnswer = "masuk negeri / imigrasi masuk",
         audioToSpeak = "入境",
         pictureOptions = listOf(
-                                                PictureOption("u253_s2_p1_p2_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true))))
+            PictureOption("u253_s2_p1_p2_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab253Stage2Part2Exercises = listOf(
         correctAnswer = "masuk negeri / imigrasi masuk",
         audioToSpeak = "入境",
         pictureOptions = listOf(
-                                                PictureOption("u253_s2_p2_p1_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true))))
+            PictureOption("u253_s2_p2_p1_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab253Stage2Part2Exercises = listOf(
         correctAnswer = "sekitar kawasan",
         audioToSpeak = "一带",
         pictureOptions = listOf(
-                                                PictureOption("u253_s2_p2_p2_1", "sekitar kawasan", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u253_s2_p2_p2_1", "sekitar kawasan", "", R.drawable.art_edu_study, true),
+            PictureOption("u253_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

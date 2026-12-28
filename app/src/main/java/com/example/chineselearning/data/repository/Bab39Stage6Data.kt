@@ -19,7 +19,10 @@ val bab39Stage6Part1Exercises = listOf(
         correctAnswer = "luar kota",
         audioToSpeak = "外地",
         pictureOptions = listOf(
-                                                PictureOption("u39_s6_p1_p1_1", "luar kota", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u39_s6_p1_p1_1", "luar kota", "", R.drawable.art_pos_out, true),
+            PictureOption("u39_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab39Stage6Part1Exercises = listOf(
         correctAnswer = "masa liburan",
         audioToSpeak = "假期",
         pictureOptions = listOf(
-                                                PictureOption("u39_s6_p1_p2_1", "masa liburan", "", R.drawable.art_time_clock, true))))
+            PictureOption("u39_s6_p1_p2_1", "masa liburan", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u39_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab39Stage6Part2Exercises = listOf(
         correctAnswer = "masa liburan",
         audioToSpeak = "假期",
         pictureOptions = listOf(
-                                                PictureOption("u39_s6_p2_p1_1", "masa liburan", "", R.drawable.art_time_clock, true))))
+            PictureOption("u39_s6_p2_p1_1", "masa liburan", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u39_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab39Stage6Part2Exercises = listOf(
         correctAnswer = "mulai libur",
         audioToSpeak = "放假",
         pictureOptions = listOf(
-                                                PictureOption("u39_s6_p2_p2_1", "mulai libur", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u39_s6_p2_p2_1", "mulai libur", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u39_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u39_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u39_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

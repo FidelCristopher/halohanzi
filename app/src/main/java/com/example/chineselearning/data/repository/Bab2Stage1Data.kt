@@ -19,7 +19,10 @@ val bab2Stage1Part1Exercises = listOf(
         correctAnswer = "teman sekelas",
         audioToSpeak = "同学",
         pictureOptions = listOf(
-                                                PictureOption("u2_s1_p1_p1_1", "teman sekelas", "", R.drawable.art_two_friends, true))))
+            PictureOption("u2_s1_p1_p1_1", "teman sekelas", "", R.drawable.art_person_guru, true),
+            PictureOption("u2_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab2Stage1Part1Exercises = listOf(
         correctAnswer = "teman",
         audioToSpeak = "朋友",
         pictureOptions = listOf(
-                                                PictureOption("u2_s1_p1_p2_1", "teman", "", R.drawable.art_two_friends, true))))
+            PictureOption("u2_s1_p1_p2_1", "teman", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab2Stage1Part2Exercises = listOf(
         correctAnswer = "teman sekelas",
         audioToSpeak = "同学",
         pictureOptions = listOf(
-                                                PictureOption("u2_s1_p2_p1_1", "teman sekelas", "", R.drawable.art_two_friends, true))))
+            PictureOption("u2_s1_p2_p1_1", "teman sekelas", "", R.drawable.art_person_guru, true),
+            PictureOption("u2_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab2Stage1Part2Exercises = listOf(
         correctAnswer = "teman",
         audioToSpeak = "朋友",
         pictureOptions = listOf(
-                                                PictureOption("u2_s1_p2_p2_1", "teman", "", R.drawable.art_two_friends, true))))
+            PictureOption("u2_s1_p2_p2_1", "teman", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab248Stage4Part1Exercises = listOf(
         correctAnswer = "tanah air",
         audioToSpeak = "祖国",
         pictureOptions = listOf(
-                                                PictureOption("u248_s4_p1_p1_1", "tanah air", "", R.drawable.art_food_water, true))))
+            PictureOption("u248_s4_p1_p1_1", "tanah air", "", R.drawable.art_food_water, true),
+            PictureOption("u248_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab248Stage4Part1Exercises = listOf(
         correctAnswer = "lagu kebangsaan",
         audioToSpeak = "国歌",
         pictureOptions = listOf(
-                                                PictureOption("u248_s4_p1_p2_1", "lagu kebangsaan", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u248_s4_p1_p2_1", "lagu kebangsaan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u248_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab248Stage4Part2Exercises = listOf(
         correctAnswer = "lagu kebangsaan",
         audioToSpeak = "国歌",
         pictureOptions = listOf(
-                                                PictureOption("u248_s4_p2_p1_1", "lagu kebangsaan", "", R.drawable.art_digi_music_sing, true))))
+            PictureOption("u248_s4_p2_p1_1", "lagu kebangsaan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u248_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab248Stage4Part2Exercises = listOf(
         correctAnswer = "negara bagian / prefektur",
         audioToSpeak = "州",
         pictureOptions = listOf(
-                                                PictureOption("u248_s4_p2_p2_1", "negara bagian / prefektur", "", R.drawable.art_law_court, true))))
+            PictureOption("u248_s4_p2_p2_1", "negara bagian / prefektur", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u248_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

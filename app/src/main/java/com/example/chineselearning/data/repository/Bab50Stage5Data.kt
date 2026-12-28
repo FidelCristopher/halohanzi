@@ -19,7 +19,10 @@ val bab50Stage5Part1Exercises = listOf(
         correctAnswer = "lusa mendatang",
         audioToSpeak = "后天",
         pictureOptions = listOf(
-                                                PictureOption("u50_s5_p1_p1_1", "lusa mendatang", "", R.drawable.art_cal_today, true))))
+            PictureOption("u50_s5_p1_p1_1", "lusa mendatang", "", R.drawable.art_two_friends, true),
+            PictureOption("u50_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab50Stage5Part1Exercises = listOf(
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "后年",
         pictureOptions = listOf(
-                                                PictureOption("u50_s5_p1_p2_1", "dua tahun lagi", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u50_s5_p1_p2_1", "dua tahun lagi", "", R.drawable.art_cal_today, true),
+            PictureOption("u50_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab50Stage5Part2Exercises = listOf(
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "后年",
         pictureOptions = listOf(
-                                                PictureOption("u50_s5_p2_p1_1", "dua tahun lagi", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u50_s5_p2_p1_1", "dua tahun lagi", "", R.drawable.art_cal_today, true),
+            PictureOption("u50_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab50Stage5Part2Exercises = listOf(
         correctAnswer = "baru saja / tadi",
         audioToSpeak = "刚才",
         pictureOptions = listOf(
-                                                PictureOption("u50_s5_p2_p2_1", "baru saja / tadi", "", R.drawable.art_time_clock, true))))
+            PictureOption("u50_s5_p2_p2_1", "baru saja / tadi", "", R.drawable.art_edu_study, true),
+            PictureOption("u50_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

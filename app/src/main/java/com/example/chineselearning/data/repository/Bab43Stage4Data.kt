@@ -19,7 +19,10 @@ val bab43Stage4Part1Exercises = listOf(
         correctAnswer = "menyalakan gawai",
         audioToSpeak = "开机",
         pictureOptions = listOf(
-                                                PictureOption("u43_s4_p1_p1_1", "menyalakan gawai", "", R.drawable.art_nature_flower, true))))
+            PictureOption("u43_s4_p1_p1_1", "menyalakan gawai", "", R.drawable.art_tour_travel, true),
+            PictureOption("u43_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab43Stage4Part1Exercises = listOf(
         correctAnswer = "mematikan gawai",
         audioToSpeak = "关机",
         pictureOptions = listOf(
-                                                PictureOption("u43_s4_p1_p2_1", "mematikan gawai", "", R.drawable.art_two_friends, true))))
+            PictureOption("u43_s4_p1_p2_1", "mematikan gawai", "", R.drawable.art_two_friends, true),
+            PictureOption("u43_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab43Stage4Part2Exercises = listOf(
         correctAnswer = "mematikan gawai",
         audioToSpeak = "关机",
         pictureOptions = listOf(
-                                                PictureOption("u43_s4_p2_p1_1", "mematikan gawai", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u43_s4_p2_p1_1", "mematikan gawai", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u43_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab43Stage4Part2Exercises = listOf(
         correctAnswer = "nomor telepon",
         audioToSpeak = "号码",
         pictureOptions = listOf(
-                                                PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

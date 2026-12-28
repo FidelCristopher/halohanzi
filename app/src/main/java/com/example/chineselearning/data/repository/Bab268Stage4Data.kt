@@ -19,7 +19,10 @@ val bab268Stage4Part1Exercises = listOf(
         correctAnswer = "keterbatasan / terbatas",
         audioToSpeak = "局限",
         pictureOptions = listOf(
-                                                PictureOption("u268_s4_p1_p1_1", "keterbatasan / terbatas", "", R.drawable.art_pos_up, true))))
+            PictureOption("u268_s4_p1_p1_1", "keterbatasan / terbatas", "", R.drawable.art_pos_up, true),
+            PictureOption("u268_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab268Stage4Part1Exercises = listOf(
         correctAnswer = "batas waktu / tenggat",
         audioToSpeak = "期限",
         pictureOptions = listOf(
-                                                PictureOption("u268_s4_p1_p2_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true))))
+            PictureOption("u268_s4_p1_p2_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
+            PictureOption("u268_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab268Stage4Part2Exercises = listOf(
         correctAnswer = "batas waktu / tenggat",
         audioToSpeak = "期限",
         pictureOptions = listOf(
-                                                PictureOption("u268_s4_p2_p1_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true))))
+            PictureOption("u268_s4_p2_p1_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
+            PictureOption("u268_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab268Stage4Part2Exercises = listOf(
         correctAnswer = "lengkap serba ada",
         audioToSpeak = "齐全",
         pictureOptions = listOf(
-                                                PictureOption("u268_s4_p2_p2_1", "lengkap serba ada", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u268_s4_p2_p2_1", "lengkap serba ada", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u268_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

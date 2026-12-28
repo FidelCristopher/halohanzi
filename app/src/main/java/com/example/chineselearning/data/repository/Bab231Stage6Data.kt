@@ -19,7 +19,10 @@ val bab231Stage6Part1Exercises = listOf(
         correctAnswer = "toko serba ada",
         audioToSpeak = "百货",
         pictureOptions = listOf(
-                                                PictureOption("u231_s6_p1_p1_1", "toko serba ada", "", R.drawable.art_shop_store, true))))
+            PictureOption("u231_s6_p1_p1_1", "toko serba ada", "", R.drawable.art_shop_mall, true),
+            PictureOption("u231_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab231Stage6Part1Exercises = listOf(
         correctAnswer = "mata uang",
         audioToSpeak = "货币",
         pictureOptions = listOf(
-                                                PictureOption("u231_s6_p1_p2_1", "mata uang", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u231_s6_p1_p2_1", "mata uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u231_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab231Stage6Part2Exercises = listOf(
         correctAnswer = "mata uang",
         audioToSpeak = "货币",
         pictureOptions = listOf(
-                                                PictureOption("u231_s6_p2_p1_1", "mata uang", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u231_s6_p2_p1_1", "mata uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u231_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab231Stage6Part2Exercises = listOf(
         correctAnswer = "stok siap kirim",
         audioToSpeak = "现货",
         pictureOptions = listOf(
-                                                PictureOption("u231_s6_p2_p2_1", "stok siap kirim", "", R.drawable.art_shop_store, true))))
+            PictureOption("u231_s6_p2_p2_1", "stok siap kirim", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u231_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

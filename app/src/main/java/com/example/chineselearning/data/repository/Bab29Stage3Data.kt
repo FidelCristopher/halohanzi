@@ -19,7 +19,10 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "tetapi",
         audioToSpeak = "但是",
         pictureOptions = listOf(
-                                                PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u29_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u29_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u29_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "tapi",
         audioToSpeak = "但",
         pictureOptions = listOf(
-                                                PictureOption("u29_s3_p1_p2_1", "tapi", "", R.drawable.art_two_friends, true))))
+            PictureOption("u29_s3_p1_p2_1", "tapi", "", R.drawable.art_two_friends, true),
+            PictureOption("u29_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u29_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u29_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "tapi",
         audioToSpeak = "但",
         pictureOptions = listOf(
-                                                PictureOption("u29_s3_p2_p1_1", "tapi", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u29_s3_p2_p1_1", "tapi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u29_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u29_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u29_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "atau (tanya) / tetap",
         audioToSpeak = "还是",
         pictureOptions = listOf(
-                                                PictureOption("u29_s3_p2_p2_1", "atau (tanya) / tetap", "", R.drawable.art_log_question, true))))
+            PictureOption("u29_s3_p2_p2_1", "atau (tanya) / tetap", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u29_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u29_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u29_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "tetangga",
         audioToSpeak = "邻居",
         pictureOptions = listOf(
-                                                PictureOption("u31_s5_p1_p1_1", "tetangga", "", R.drawable.art_rel_neighbor, true))))
+            PictureOption("u31_s5_p1_p1_1", "tetangga", "", R.drawable.art_two_friends, true),
+            PictureOption("u31_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u31_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u31_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "orang lain",
         audioToSpeak = "别人",
         pictureOptions = listOf(
-                                                PictureOption("u31_s5_p1_p2_1", "orang lain", "", R.drawable.art_person_single, true))))
+            PictureOption("u31_s5_p1_p2_1", "orang lain", "", R.drawable.art_edu_study, true),
+            PictureOption("u31_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u31_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u31_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "orang lain",
         audioToSpeak = "别人",
         pictureOptions = listOf(
-                                                PictureOption("u31_s5_p2_p1_1", "orang lain", "", R.drawable.art_person_single, true))))
+            PictureOption("u31_s5_p2_p1_1", "orang lain", "", R.drawable.art_tour_travel, true),
+            PictureOption("u31_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u31_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u31_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "kita (akrab)",
         audioToSpeak = "咱们",
         pictureOptions = listOf(
-                                                PictureOption("u31_s5_p2_p2_1", "kita (akrab)", "", R.drawable.art_two_friends, true))))
+            PictureOption("u31_s5_p2_p2_1", "kita (akrab)", "", R.drawable.art_two_friends, true),
+            PictureOption("u31_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u31_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u31_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

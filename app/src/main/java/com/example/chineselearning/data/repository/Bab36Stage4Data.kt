@@ -19,7 +19,10 @@ val bab36Stage4Part1Exercises = listOf(
         correctAnswer = "lokasi / titik tempat",
         audioToSpeak = "地点",
         pictureOptions = listOf(
-                                                PictureOption("u36_s4_p1_p1_1", "lokasi / titik tempat", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u36_s4_p1_p1_1", "lokasi / titik tempat", "", R.drawable.art_two_friends, true),
+            PictureOption("u36_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab36Stage4Part1Exercises = listOf(
         correctAnswer = "taman / kebun",
         audioToSpeak = "园",
         pictureOptions = listOf(
-                                                PictureOption("u36_s4_p1_p2_1", "taman / kebun", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u36_s4_p1_p2_1", "taman / kebun", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u36_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab36Stage4Part2Exercises = listOf(
         correctAnswer = "taman / kebun",
         audioToSpeak = "园",
         pictureOptions = listOf(
-                                                PictureOption("u36_s4_p2_p1_1", "taman / kebun", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u36_s4_p2_p1_1", "taman / kebun", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u36_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab36Stage4Part2Exercises = listOf(
         correctAnswer = "taman bunga",
         audioToSpeak = "花园",
         pictureOptions = listOf(
-                                                PictureOption("u36_s4_p2_p2_1", "taman bunga", "", R.drawable.art_city_plaza, true))))
+            PictureOption("u36_s4_p2_p2_1", "taman bunga", "", R.drawable.art_edu_study, true),
+            PictureOption("u36_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

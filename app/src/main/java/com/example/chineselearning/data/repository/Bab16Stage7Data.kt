@@ -19,7 +19,10 @@ val bab16Stage7Part1Exercises = listOf(
         correctAnswer = "semua orang",
         audioToSpeak = "大家",
         pictureOptions = listOf(
-                                                PictureOption("u16_s7_p1_p1_1", "semua orang", "", R.drawable.art_person_single, true))))
+            PictureOption("u16_s7_p1_p1_1", "semua orang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u16_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab16Stage7Part1Exercises = listOf(
         correctAnswer = "sebagian / ada yang",
         audioToSpeak = "有的",
         pictureOptions = listOf(
-                                                PictureOption("u16_s7_p1_p2_1", "sebagian / ada yang", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u16_s7_p1_p2_1", "sebagian / ada yang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u16_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab16Stage7Part2Exercises = listOf(
         correctAnswer = "sebagian / ada yang",
         audioToSpeak = "有的",
         pictureOptions = listOf(
-                                                PictureOption("u16_s7_p2_p1_1", "sebagian / ada yang", "", R.drawable.art_edu_study, true))))
+            PictureOption("u16_s7_p2_p1_1", "sebagian / ada yang", "", R.drawable.art_edu_study, true),
+            PictureOption("u16_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab16Stage7Part2Exercises = listOf(
         correctAnswer = "semuanya",
         audioToSpeak = "都",
         pictureOptions = listOf(
-                                                PictureOption("u16_s7_p2_p2_1", "semuanya", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u16_s7_p2_p2_1", "semuanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u16_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

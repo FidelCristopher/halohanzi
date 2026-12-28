@@ -19,7 +19,10 @@ val bab33Stage7Part1Exercises = listOf(
         correctAnswer = "sikat gigi",
         audioToSpeak = "牙刷",
         pictureOptions = listOf(
-                                                PictureOption("u33_s7_p1_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true))))
+            PictureOption("u33_s7_p1_p1_1", "sikat gigi", "", R.drawable.art_two_friends, true),
+            PictureOption("u33_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab33Stage7Part1Exercises = listOf(
         correctAnswer = "mandi",
         audioToSpeak = "洗澡",
         pictureOptions = listOf(
-                                                PictureOption("u33_s7_p1_p2_1", "mandi", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u33_s7_p1_p2_1", "mandi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u33_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab33Stage7Part2Exercises = listOf(
         correctAnswer = "sikat gigi",
         audioToSpeak = "牙刷",
         pictureOptions = listOf(
-                                                PictureOption("u33_s7_p2_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true))))
+            PictureOption("u33_s7_p2_p1_1", "sikat gigi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u33_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab33Stage7Part2Exercises = listOf(
         correctAnswer = "mandi",
         audioToSpeak = "洗澡",
         pictureOptions = listOf(
-                                                PictureOption("u33_s7_p2_p2_1", "mandi", "", R.drawable.art_clean_bath, true))))
+            PictureOption("u33_s7_p2_p2_1", "mandi", "", R.drawable.art_edu_study, true),
+            PictureOption("u33_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

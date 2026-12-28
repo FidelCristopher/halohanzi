@@ -19,7 +19,10 @@ val bab246Stage1Part1Exercises = listOf(
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "法定",
         pictureOptions = listOf(
-                                                PictureOption("u246_s1_p1_p1_1", "resmi menurut hukum", "", R.drawable.art_law_court, true))))
+            PictureOption("u246_s1_p1_p1_1", "resmi menurut hukum", "", R.drawable.art_food_noodles, true),
+            PictureOption("u246_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab246Stage1Part1Exercises = listOf(
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "法规",
         pictureOptions = listOf(
-                                                PictureOption("u246_s1_p1_p2_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true))))
+            PictureOption("u246_s1_p1_p2_1", "peraturan perundang-undangan", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab246Stage1Part2Exercises = listOf(
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "法规",
         pictureOptions = listOf(
-                                                PictureOption("u246_s1_p2_p1_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true))))
+            PictureOption("u246_s1_p2_p1_1", "peraturan perundang-undangan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u246_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab246Stage1Part2Exercises = listOf(
         correctAnswer = "standar / menertibkan",
         audioToSpeak = "规范",
         pictureOptions = listOf(
-                                                PictureOption("u246_s1_p2_p2_1", "standar / menertibkan", "", R.drawable.art_edu_exam_test, true))))
+            PictureOption("u246_s1_p2_p2_1", "standar / menertibkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

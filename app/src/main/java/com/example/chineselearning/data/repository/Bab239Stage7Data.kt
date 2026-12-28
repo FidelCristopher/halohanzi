@@ -19,7 +19,10 @@ val bab239Stage7Part1Exercises = listOf(
         correctAnswer = "raja",
         audioToSpeak = "国王",
         pictureOptions = listOf(
-                                                PictureOption("u239_s7_p1_p1_1", "raja", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u239_s7_p1_p1_1", "raja", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u239_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab239Stage7Part1Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-                                                PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true))))
+            PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_food_noodles, true),
+            PictureOption("u239_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab239Stage7Part2Exercises = listOf(
         correctAnswer = "raja",
         audioToSpeak = "国王",
         pictureOptions = listOf(
-                                                PictureOption("u239_s7_p2_p1_1", "raja", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u239_s7_p2_p1_1", "raja", "", R.drawable.art_tour_travel, true),
+            PictureOption("u239_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab239Stage7Part2Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-                                                PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true))))
+            PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_food_noodles, true),
+            PictureOption("u239_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

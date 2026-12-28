@@ -19,7 +19,10 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-                                                PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true))))
+            PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_edu_study, true),
+            PictureOption("u17_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
-                                                PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_person_single, true))))
+            PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_tour_travel, true),
+            PictureOption("u17_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-                                                PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true))))
+            PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_two_friends, true),
+            PictureOption("u17_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
-                                                PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_person_single, true))))
+            PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u17_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

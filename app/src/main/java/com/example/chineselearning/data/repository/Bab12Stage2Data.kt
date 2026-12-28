@@ -19,7 +19,10 @@ val bab12Stage2Part1Exercises = listOf(
         correctAnswer = "berangkat kerja",
         audioToSpeak = "上班",
         pictureOptions = listOf(
-                                                PictureOption("u12_s2_p1_p1_1", "berangkat kerja", "", R.drawable.art_pos_out, true))))
+            PictureOption("u12_s2_p1_p1_1", "berangkat kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u12_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u12_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab12Stage2Part1Exercises = listOf(
         correctAnswer = "pulang kerja",
         audioToSpeak = "下班",
         pictureOptions = listOf(
-                                                PictureOption("u12_s2_p1_p2_1", "pulang kerja", "", R.drawable.art_fam_home, true))))
+            PictureOption("u12_s2_p1_p2_1", "pulang kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u12_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u12_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab12Stage2Part2Exercises = listOf(
         correctAnswer = "berangkat kerja",
         audioToSpeak = "上班",
         pictureOptions = listOf(
-                                                PictureOption("u12_s2_p2_p1_1", "berangkat kerja", "", R.drawable.art_pos_out, true))))
+            PictureOption("u12_s2_p2_p1_1", "berangkat kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u12_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u12_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab12Stage2Part2Exercises = listOf(
         correctAnswer = "pulang kerja",
         audioToSpeak = "下班",
         pictureOptions = listOf(
-                                                PictureOption("u12_s2_p2_p2_1", "pulang kerja", "", R.drawable.art_fam_home, true))))
+            PictureOption("u12_s2_p2_p2_1", "pulang kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u12_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u12_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

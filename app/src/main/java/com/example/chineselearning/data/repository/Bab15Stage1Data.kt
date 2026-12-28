@@ -19,7 +19,10 @@ val bab15Stage1Part1Exercises = listOf(
         correctAnswer = "telepon",
         audioToSpeak = "电话",
         pictureOptions = listOf(
-                                                PictureOption("u15_s1_p1_p1_1", "telepon", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u15_s1_p1_p1_1", "telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab15Stage1Part1Exercises = listOf(
         correctAnswer = "ponsel / HP",
         audioToSpeak = "手机",
         pictureOptions = listOf(
-                                                PictureOption("u15_s1_p1_p2_1", "ponsel / HP", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u15_s1_p1_p2_1", "ponsel / HP", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab15Stage1Part2Exercises = listOf(
         correctAnswer = "telepon",
         audioToSpeak = "电话",
         pictureOptions = listOf(
-                                                PictureOption("u15_s1_p2_p1_1", "telepon", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u15_s1_p2_p1_1", "telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab15Stage1Part2Exercises = listOf(
         correctAnswer = "ponsel / HP",
         audioToSpeak = "手机",
         pictureOptions = listOf(
-                                                PictureOption("u15_s1_p2_p2_1", "ponsel / HP", "", R.drawable.art_digi_internet, true))))
+            PictureOption("u15_s1_p2_p2_1", "ponsel / HP", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

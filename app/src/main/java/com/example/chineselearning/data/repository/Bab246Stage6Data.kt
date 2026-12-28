@@ -19,7 +19,10 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "pulpen tinta",
         audioToSpeak = "钢笔",
         pictureOptions = listOf(
-                                                PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_edu_pen_pencil, true))))
+            PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_tour_travel, true),
+            PictureOption("u246_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-                                                PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_acc_wristwatch, true))))
+            PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-                                                PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_acc_wristwatch, true))))
+            PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u246_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "jurusan ilmu sosial/sastra",
         audioToSpeak = "文科",
         pictureOptions = listOf(
-                                                PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_two_friends, true))))
+            PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

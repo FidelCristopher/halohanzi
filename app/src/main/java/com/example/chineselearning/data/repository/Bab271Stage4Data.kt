@@ -19,7 +19,10 @@ val bab271Stage4Part1Exercises = listOf(
         correctAnswer = "prioritas / diutamakan",
         audioToSpeak = "优先",
         pictureOptions = listOf(
-                                                PictureOption("u271_s4_p1_p1_1", "prioritas / diutamakan", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u271_s4_p1_p1_1", "prioritas / diutamakan", "", R.drawable.art_action_eat, true),
+            PictureOption("u271_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab271Stage4Part1Exercises = listOf(
         correctAnswer = "berkaitan / terhubung",
         audioToSpeak = "关联",
         pictureOptions = listOf(
-                                                PictureOption("u271_s4_p1_p2_1", "berkaitan / terhubung", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u271_s4_p1_p2_1", "berkaitan / terhubung", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u271_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab271Stage4Part2Exercises = listOf(
         correctAnswer = "berkaitan / terhubung",
         audioToSpeak = "关联",
         pictureOptions = listOf(
-                                                PictureOption("u271_s4_p2_p1_1", "berkaitan / terhubung", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u271_s4_p2_p1_1", "berkaitan / terhubung", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u271_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab271Stage4Part2Exercises = listOf(
         correctAnswer = "hingga (waktu tertentu)",
         audioToSpeak = "截至",
         pictureOptions = listOf(
-                                                PictureOption("u271_s4_p2_p2_1", "hingga (waktu tertentu)", "", R.drawable.art_time_clock, true))))
+            PictureOption("u271_s4_p2_p2_1", "hingga (waktu tertentu)", "", R.drawable.art_time_clock, true),
+            PictureOption("u271_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

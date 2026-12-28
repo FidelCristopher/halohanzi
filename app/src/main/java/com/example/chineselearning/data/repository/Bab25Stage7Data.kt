@@ -19,7 +19,10 @@ val bab25Stage7Part1Exercises = listOf(
         correctAnswer = "bergerak",
         audioToSpeak = "动",
         pictureOptions = listOf(
-                                                PictureOption("u25_s7_p1_p1_1", "bergerak", "", R.drawable.art_sport_fitness, true))))
+            PictureOption("u25_s7_p1_p1_1", "bergerak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u25_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab25Stage7Part1Exercises = listOf(
         correctAnswer = "tubuh / kesehatan",
         audioToSpeak = "身体",
         pictureOptions = listOf(
-                                                PictureOption("u25_s7_p1_p2_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true))))
+            PictureOption("u25_s7_p1_p2_1", "tubuh / kesehatan", "", R.drawable.art_two_friends, true),
+            PictureOption("u25_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab25Stage7Part2Exercises = listOf(
         correctAnswer = "tubuh / kesehatan",
         audioToSpeak = "身体",
         pictureOptions = listOf(
-                                                PictureOption("u25_s7_p2_p1_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true))))
+            PictureOption("u25_s7_p2_p1_1", "tubuh / kesehatan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u25_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab25Stage7Part2Exercises = listOf(
         correctAnswer = "lelah / capek",
         audioToSpeak = "累",
         pictureOptions = listOf(
-                                                PictureOption("u25_s7_p2_p2_1", "lelah / capek", "", R.drawable.art_med_bed_rest, true))))
+            PictureOption("u25_s7_p2_p2_1", "lelah / capek", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u25_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u25_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

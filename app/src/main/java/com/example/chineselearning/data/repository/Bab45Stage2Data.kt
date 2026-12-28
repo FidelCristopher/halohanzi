@@ -19,7 +19,10 @@ val bab45Stage2Part1Exercises = listOf(
         correctAnswer = "sehat / kesehatan",
         audioToSpeak = "健康",
         pictureOptions = listOf(
-                                                PictureOption("u45_s2_p1_p1_1", "sehat / kesehatan", "", R.drawable.art_med_healthy, true))))
+            PictureOption("u45_s2_p1_p1_1", "sehat / kesehatan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u45_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab45Stage2Part1Exercises = listOf(
         correctAnswer = "demam tinggi",
         audioToSpeak = "发烧",
         pictureOptions = listOf(
-                                                PictureOption("u45_s2_p1_p2_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true))))
+            PictureOption("u45_s2_p1_p2_1", "demam tinggi", "", R.drawable.art_two_friends, true),
+            PictureOption("u45_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab45Stage2Part2Exercises = listOf(
         correctAnswer = "demam tinggi",
         audioToSpeak = "发烧",
         pictureOptions = listOf(
-                                                PictureOption("u45_s2_p2_p1_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true))))
+            PictureOption("u45_s2_p2_p1_1", "demam tinggi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u45_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab45Stage2Part2Exercises = listOf(
         correctAnswer = "flu / masuk angin",
         audioToSpeak = "感冒",
         pictureOptions = listOf(
-                                                PictureOption("u45_s2_p2_p2_1", "flu / masuk angin", "", R.drawable.art_med_diagnosis, true))))
+            PictureOption("u45_s2_p2_p2_1", "flu / masuk angin", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u45_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

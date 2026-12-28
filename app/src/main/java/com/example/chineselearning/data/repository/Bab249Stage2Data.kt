@@ -19,7 +19,10 @@ val bab249Stage2Part1Exercises = listOf(
         correctAnswer = "buatan dalam negeri",
         audioToSpeak = "国产",
         pictureOptions = listOf(
-                                                PictureOption("u249_s2_p1_p1_1", "buatan dalam negeri", "", R.drawable.art_pos_in, true))))
+            PictureOption("u249_s2_p1_p1_1", "buatan dalam negeri", "", R.drawable.art_pos_in, true),
+            PictureOption("u249_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab249Stage2Part1Exercises = listOf(
         correctAnswer = "rekan seprofesi",
         audioToSpeak = "同行",
         pictureOptions = listOf(
-                                                PictureOption("u249_s2_p1_p2_1", "rekan seprofesi", "", R.drawable.art_rel_handshake, true))))
+            PictureOption("u249_s2_p1_p2_1", "rekan seprofesi", "", R.drawable.art_work_office, true),
+            PictureOption("u249_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab249Stage2Part2Exercises = listOf(
         correctAnswer = "rekan seprofesi",
         audioToSpeak = "同行",
         pictureOptions = listOf(
-                                                PictureOption("u249_s2_p2_p1_1", "rekan seprofesi", "", R.drawable.art_rel_handshake, true))))
+            PictureOption("u249_s2_p2_p1_1", "rekan seprofesi", "", R.drawable.art_work_office, true),
+            PictureOption("u249_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab249Stage2Part2Exercises = listOf(
         correctAnswer = "bagian dalam dan luar",
         audioToSpeak = "内外",
         pictureOptions = listOf(
-                                                PictureOption("u249_s2_p2_p2_1", "bagian dalam dan luar", "", R.drawable.art_pos_in, true))))
+            PictureOption("u249_s2_p2_p2_1", "bagian dalam dan luar", "", R.drawable.art_pos_in, true),
+            PictureOption("u249_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

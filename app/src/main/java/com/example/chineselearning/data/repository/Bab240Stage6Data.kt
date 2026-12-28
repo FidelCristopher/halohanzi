@@ -19,7 +19,10 @@ val bab240Stage6Part1Exercises = listOf(
         correctAnswer = "simetris",
         audioToSpeak = "对称",
         pictureOptions = listOf(
-                                                PictureOption("u240_s6_p1_p1_1", "simetris", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u240_s6_p1_p1_1", "simetris", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u240_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab240Stage6Part1Exercises = listOf(
         correctAnswer = "bubuk / merah muda",
         audioToSpeak = "粉",
         pictureOptions = listOf(
-                                                PictureOption("u240_s6_p1_p2_1", "bubuk / merah muda", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u240_s6_p1_p2_1", "bubuk / merah muda", "", R.drawable.art_edu_study, true),
+            PictureOption("u240_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab240Stage6Part2Exercises = listOf(
         correctAnswer = "bubuk / merah muda",
         audioToSpeak = "粉",
         pictureOptions = listOf(
-                                                PictureOption("u240_s6_p2_p1_1", "bubuk / merah muda", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u240_s6_p2_p1_1", "bubuk / merah muda", "", R.drawable.art_tour_travel, true),
+            PictureOption("u240_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab240Stage6Part2Exercises = listOf(
         correctAnswer = "menempel / merekat",
         audioToSpeak = "粘",
         pictureOptions = listOf(
-                                                PictureOption("u240_s6_p2_p2_1", "menempel / merekat", "", R.drawable.art_shop_mall, true))))
+            PictureOption("u240_s6_p2_p2_1", "menempel / merekat", "", R.drawable.art_two_friends, true),
+            PictureOption("u240_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

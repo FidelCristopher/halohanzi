@@ -19,7 +19,10 @@ val bab262Stage5Part1Exercises = listOf(
         correctAnswer = "perumpamaan / contoh",
         audioToSpeak = "比方",
         pictureOptions = listOf(
-                                                PictureOption("u262_s5_p1_p1_1", "perumpamaan / contoh", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u262_s5_p1_p1_1", "perumpamaan / contoh", "", R.drawable.art_tour_travel, true),
+            PictureOption("u262_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab262Stage5Part1Exercises = listOf(
         correctAnswer = "memanjang / meluas",
         audioToSpeak = "延伸",
         pictureOptions = listOf(
-                                                PictureOption("u262_s5_p1_p2_1", "memanjang / meluas", "", R.drawable.art_two_friends, true))))
+            PictureOption("u262_s5_p1_p2_1", "memanjang / meluas", "", R.drawable.art_two_friends, true),
+            PictureOption("u262_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab262Stage5Part2Exercises = listOf(
         correctAnswer = "memanjang / meluas",
         audioToSpeak = "延伸",
         pictureOptions = listOf(
-                                                PictureOption("u262_s5_p2_p1_1", "memanjang / meluas", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u262_s5_p2_p1_1", "memanjang / meluas", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u262_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab262Stage5Part2Exercises = listOf(
         correctAnswer = "persentase / proporsi",
         audioToSpeak = "占比",
         pictureOptions = listOf(
-                                                PictureOption("u262_s5_p2_p2_1", "persentase / proporsi", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u262_s5_p2_p2_1", "persentase / proporsi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u262_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab16Stage1Part1Exercises = listOf(
         correctAnswer = "sakit",
         audioToSpeak = "生病",
         pictureOptions = listOf(
-                                                PictureOption("u16_s1_p1_p1_1", "sakit", "", R.drawable.art_med_bed_rest, true))))
+            PictureOption("u16_s1_p1_p1_1", "sakit", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab16Stage1Part1Exercises = listOf(
         correctAnswer = "berobat / periksa dokter",
         audioToSpeak = "看病",
         pictureOptions = listOf(
-                                                PictureOption("u16_s1_p1_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true))))
+            PictureOption("u16_s1_p1_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab16Stage1Part2Exercises = listOf(
         correctAnswer = "sakit",
         audioToSpeak = "生病",
         pictureOptions = listOf(
-                                                PictureOption("u16_s1_p2_p1_1", "sakit", "", R.drawable.art_med_bed_rest, true))))
+            PictureOption("u16_s1_p2_p1_1", "sakit", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab16Stage1Part2Exercises = listOf(
         correctAnswer = "berobat / periksa dokter",
         audioToSpeak = "看病",
         pictureOptions = listOf(
-                                                PictureOption("u16_s1_p2_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true))))
+            PictureOption("u16_s1_p2_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

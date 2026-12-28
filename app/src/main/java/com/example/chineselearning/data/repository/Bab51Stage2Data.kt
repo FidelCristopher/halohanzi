@@ -19,7 +19,10 @@ val bab51Stage2Part1Exercises = listOf(
         correctAnswer = "cemas tergesa",
         audioToSpeak = "着急",
         pictureOptions = listOf(
-                                                PictureOption("u51_s2_p1_p1_1", "cemas tergesa", "", R.drawable.art_emotion_worry, true))))
+            PictureOption("u51_s2_p1_p1_1", "cemas tergesa", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u51_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab51Stage2Part1Exercises = listOf(
         correctAnswer = "takut waswas",
         audioToSpeak = "害怕",
         pictureOptions = listOf(
-                                                PictureOption("u51_s2_p1_p2_1", "takut waswas", "", R.drawable.art_emotion_worry, true))))
+            PictureOption("u51_s2_p1_p2_1", "takut waswas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u51_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab51Stage2Part2Exercises = listOf(
         correctAnswer = "takut waswas",
         audioToSpeak = "害怕",
         pictureOptions = listOf(
-                                                PictureOption("u51_s2_p2_p1_1", "takut waswas", "", R.drawable.art_emotion_worry, true))))
+            PictureOption("u51_s2_p2_p1_1", "takut waswas", "", R.drawable.art_edu_study, true),
+            PictureOption("u51_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab51Stage2Part2Exercises = listOf(
         correctAnswer = "takut pada",
         audioToSpeak = "怕",
         pictureOptions = listOf(
-                                                PictureOption("u51_s2_p2_p2_1", "takut pada", "", R.drawable.art_emotion_worry, true))))
+            PictureOption("u51_s2_p2_p2_1", "takut pada", "", R.drawable.art_tour_travel, true),
+            PictureOption("u51_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

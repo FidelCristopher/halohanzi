@@ -19,7 +19,10 @@ val bab273Stage2Part1Exercises = listOf(
         correctAnswer = "beribu-ribu / sangat banyak",
         audioToSpeak = "成千上万",
         pictureOptions = listOf(
-                                                PictureOption("u273_s2_p1_p1_1", "beribu-ribu / sangat banyak", "", R.drawable.art_pos_up, true))))
+            PictureOption("u273_s2_p1_p1_1", "beribu-ribu / sangat banyak", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u273_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab273Stage2Part1Exercises = listOf(
         correctAnswer = "setiap rumah tangga",
         audioToSpeak = "家家户户",
         pictureOptions = listOf(
-                                                PictureOption("u273_s2_p1_p2_1", "setiap rumah tangga", "", R.drawable.art_fam_room, true))))
+            PictureOption("u273_s2_p1_p2_1", "setiap rumah tangga", "", R.drawable.art_fam_home, true),
+            PictureOption("u273_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab273Stage2Part2Exercises = listOf(
         correctAnswer = "setiap rumah tangga",
         audioToSpeak = "家家户户",
         pictureOptions = listOf(
-                                                PictureOption("u273_s2_p2_p1_1", "setiap rumah tangga", "", R.drawable.art_fam_room, true))))
+            PictureOption("u273_s2_p2_p1_1", "setiap rumah tangga", "", R.drawable.art_fam_home, true),
+            PictureOption("u273_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab273Stage2Part2Exercises = listOf(
         correctAnswer = "sama persis / identik",
         audioToSpeak = "一模一样",
         pictureOptions = listOf(
-                                                PictureOption("u273_s2_p2_p2_1", "sama persis / identik", "", R.drawable.art_gram_compare_scale, true))))
+            PictureOption("u273_s2_p2_p2_1", "sama persis / identik", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

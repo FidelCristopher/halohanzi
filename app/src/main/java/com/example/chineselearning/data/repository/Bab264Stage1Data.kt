@@ -19,7 +19,10 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "jiwa / batin",
         audioToSpeak = "心灵",
         pictureOptions = listOf(
-                                                PictureOption("u264_s1_p1_p1_1", "jiwa / batin", "", R.drawable.art_two_friends, true))))
+            PictureOption("u264_s1_p1_p1_1", "jiwa / batin", "", R.drawable.art_two_friends, true),
+            PictureOption("u264_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-                                                PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true))))
+            PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u264_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-                                                PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true))))
+            PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u264_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "ajaib / menakjubkan",
         audioToSpeak = "神奇",
         pictureOptions = listOf(
-                                                PictureOption("u264_s1_p2_p2_1", "ajaib / menakjubkan", "", R.drawable.art_expr_wow, true))))
+            PictureOption("u264_s1_p2_p2_1", "ajaib / menakjubkan", "", R.drawable.art_action_eat, true),
+            PictureOption("u264_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

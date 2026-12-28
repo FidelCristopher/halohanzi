@@ -19,7 +19,10 @@ val bab6Stage1Part1Exercises = listOf(
         correctAnswer = "ayah",
         audioToSpeak = "爸爸",
         pictureOptions = listOf(
-                                                PictureOption("u6_s1_p1_p1_1", "ayah", "", R.drawable.art_fam_father, true))))
+            PictureOption("u6_s1_p1_p1_1", "ayah", "", R.drawable.art_fam_father, true),
+            PictureOption("u6_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab6Stage1Part1Exercises = listOf(
         correctAnswer = "ibu",
         audioToSpeak = "妈妈",
         pictureOptions = listOf(
-                                                PictureOption("u6_s1_p1_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u6_s1_p1_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u6_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab6Stage1Part2Exercises = listOf(
         correctAnswer = "ayah",
         audioToSpeak = "爸爸",
         pictureOptions = listOf(
-                                                PictureOption("u6_s1_p2_p1_1", "ayah", "", R.drawable.art_fam_father, true))))
+            PictureOption("u6_s1_p2_p1_1", "ayah", "", R.drawable.art_fam_father, true),
+            PictureOption("u6_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab6Stage1Part2Exercises = listOf(
         correctAnswer = "ibu",
         audioToSpeak = "妈妈",
         pictureOptions = listOf(
-                                                PictureOption("u6_s1_p2_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true))))
+            PictureOption("u6_s1_p2_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u6_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

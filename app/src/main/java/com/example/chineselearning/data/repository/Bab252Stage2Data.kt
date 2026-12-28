@@ -19,7 +19,10 @@ val bab252Stage2Part1Exercises = listOf(
         correctAnswer = "berjumlah total",
         audioToSpeak = "共计",
         pictureOptions = listOf(
-                                                PictureOption("u252_s2_p1_p1_1", "berjumlah total", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u252_s2_p1_p1_1", "berjumlah total", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u252_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab252Stage2Part1Exercises = listOf(
         correctAnswer = "total keseluruhan",
         audioToSpeak = "总计",
         pictureOptions = listOf(
-                                                PictureOption("u252_s2_p1_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u252_s2_p1_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u252_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab252Stage2Part2Exercises = listOf(
         correctAnswer = "total keseluruhan",
         audioToSpeak = "总计",
         pictureOptions = listOf(
-                                                PictureOption("u252_s2_p2_p1_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u252_s2_p2_p1_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u252_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab252Stage2Part2Exercises = listOf(
         correctAnswer = "saldo tersisa",
         audioToSpeak = "余额",
         pictureOptions = listOf(
-                                                PictureOption("u252_s2_p2_p2_1", "saldo tersisa", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u252_s2_p2_p2_1", "saldo tersisa", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u252_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab245Stage5Part1Exercises = listOf(
         correctAnswer = "mendadak / darurat",
         audioToSpeak = "突发",
         pictureOptions = listOf(
-                                                PictureOption("u245_s5_p1_p1_1", "mendadak / darurat", "", R.drawable.art_emotion_surprise, true))))
+            PictureOption("u245_s5_p1_p1_1", "mendadak / darurat", "", R.drawable.art_two_friends, true),
+            PictureOption("u245_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab245Stage5Part1Exercises = listOf(
         correctAnswer = "meledak / pecah",
         audioToSpeak = "爆发",
         pictureOptions = listOf(
-                                                PictureOption("u245_s5_p1_p2_1", "meledak / pecah", "", R.drawable.art_body_hair, true))))
+            PictureOption("u245_s5_p1_p2_1", "meledak / pecah", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u245_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab245Stage5Part2Exercises = listOf(
         correctAnswer = "meledak / pecah",
         audioToSpeak = "爆发",
         pictureOptions = listOf(
-                                                PictureOption("u245_s5_p2_p1_1", "meledak / pecah", "", R.drawable.art_body_hair, true))))
+            PictureOption("u245_s5_p2_p1_1", "meledak / pecah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab245Stage5Part2Exercises = listOf(
         correctAnswer = "efek / dampak berantai",
         audioToSpeak = "效应",
         pictureOptions = listOf(
-                                                PictureOption("u245_s5_p2_p2_1", "efek / dampak berantai", "", R.drawable.art_edu_study, true))))
+            PictureOption("u245_s5_p2_p2_1", "efek / dampak berantai", "", R.drawable.art_edu_study, true),
+            PictureOption("u245_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -19,7 +19,10 @@ val bab8Stage5Part1Exercises = listOf(
         correctAnswer = "terlalu / sangat",
         audioToSpeak = "太",
         pictureOptions = listOf(
-                                                PictureOption("u8_s5_p1_p1_1", "terlalu / sangat", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u8_s5_p1_p1_1", "terlalu / sangat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u8_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab8Stage5Part1Exercises = listOf(
         correctAnswer = "pakaian / baju",
         audioToSpeak = "衣服",
         pictureOptions = listOf(
-                                                PictureOption("u8_s5_p1_p2_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true))))
+            PictureOption("u8_s5_p1_p2_1", "pakaian / baju", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u8_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab8Stage5Part2Exercises = listOf(
         correctAnswer = "pakaian / baju",
         audioToSpeak = "衣服",
         pictureOptions = listOf(
-                                                PictureOption("u8_s5_p2_p1_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true))))
+            PictureOption("u8_s5_p2_p1_1", "pakaian / baju", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u8_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab8Stage5Part2Exercises = listOf(
         correctAnswer = "memakai (baju)",
         audioToSpeak = "穿",
         pictureOptions = listOf(
-                                                PictureOption("u8_s5_p2_p2_1", "memakai (baju)", "", R.drawable.art_cloth_coat, true))))
+            PictureOption("u8_s5_p2_p2_1", "memakai (baju)", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u8_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

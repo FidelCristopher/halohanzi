@@ -19,7 +19,10 @@ val bab10Stage5Part1Exercises = listOf(
         correctAnswer = "datang",
         audioToSpeak = "来",
         pictureOptions = listOf(
-                                                PictureOption("u10_s5_p1_p1_1", "datang", "", R.drawable.art_trans_go, true))))
+            PictureOption("u10_s5_p1_p1_1", "datang", "", R.drawable.art_two_friends, true),
+            PictureOption("u10_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab10Stage5Part1Exercises = listOf(
         correctAnswer = "pulang / kembali",
         audioToSpeak = "回",
         pictureOptions = listOf(
-                                                PictureOption("u10_s5_p1_p2_1", "pulang / kembali", "", R.drawable.art_fam_home, true))))
+            PictureOption("u10_s5_p1_p2_1", "pulang / kembali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u10_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab10Stage5Part2Exercises = listOf(
         correctAnswer = "datang",
         audioToSpeak = "来",
         pictureOptions = listOf(
-                                                PictureOption("u10_s5_p2_p1_1", "datang", "", R.drawable.art_trans_go, true))))
+            PictureOption("u10_s5_p2_p1_1", "datang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u10_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab10Stage5Part2Exercises = listOf(
         correctAnswer = "pulang / kembali",
         audioToSpeak = "回",
         pictureOptions = listOf(
-                                                PictureOption("u10_s5_p2_p2_1", "pulang / kembali", "", R.drawable.art_fam_home, true))))
+            PictureOption("u10_s5_p2_p2_1", "pulang / kembali", "", R.drawable.art_edu_study, true),
+            PictureOption("u10_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

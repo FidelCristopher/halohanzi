@@ -19,7 +19,10 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "terjadi / berlangsung",
         audioToSpeak = "发生",
         pictureOptions = listOf(
-                                                PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true))))
+            PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_two_friends, true),
+            PictureOption("u45_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-                                                PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true))))
+            PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u45_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-                                                PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true))))
+            PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u45_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "khawatir / cemas",
         audioToSpeak = "担心",
         pictureOptions = listOf(
-                                                PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_emotion_worry, true))))
+            PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_edu_study, true),
+            PictureOption("u45_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u45_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u45_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

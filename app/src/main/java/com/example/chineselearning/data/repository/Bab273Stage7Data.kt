@@ -19,7 +19,10 @@ val bab273Stage7Part1Exercises = listOf(
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "未成年人",
         pictureOptions = listOf(
-                                                PictureOption("u273_s7_p1_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true))))
+            PictureOption("u273_s7_p1_p1_1", "anak di bawah umur", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab273Stage7Part1Exercises = listOf(
         correctAnswer = "karbon dioksida",
         audioToSpeak = "二氧化碳",
         pictureOptions = listOf(
-                                                PictureOption("u273_s7_p1_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true))))
+            PictureOption("u273_s7_p1_p2_1", "karbon dioksida", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u273_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab273Stage7Part2Exercises = listOf(
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "未成年人",
         pictureOptions = listOf(
-                                                PictureOption("u273_s7_p2_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true))))
+            PictureOption("u273_s7_p2_p1_1", "anak di bawah umur", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab273Stage7Part2Exercises = listOf(
         correctAnswer = "karbon dioksida",
         audioToSpeak = "二氧化碳",
         pictureOptions = listOf(
-                                                PictureOption("u273_s7_p2_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true))))
+            PictureOption("u273_s7_p2_p2_1", "karbon dioksida", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

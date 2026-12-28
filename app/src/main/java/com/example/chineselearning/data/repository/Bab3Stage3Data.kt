@@ -19,7 +19,10 @@ val bab3Stage3Part1Exercises = listOf(
         correctAnswer = "lima",
         audioToSpeak = "五",
         pictureOptions = listOf(
-                                                PictureOption("u3_s3_p1_p1_1", "lima", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u3_s3_p1_p1_1", "lima", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u3_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab3Stage3Part1Exercises = listOf(
         correctAnswer = "buah / orang (kata satuan)",
         audioToSpeak = "个",
         pictureOptions = listOf(
-                                                PictureOption("u3_s3_p1_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_tomato, true))))
+            PictureOption("u3_s3_p1_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_cake, true),
+            PictureOption("u3_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab3Stage3Part2Exercises = listOf(
         correctAnswer = "lima",
         audioToSpeak = "五",
         pictureOptions = listOf(
-                                                PictureOption("u3_s3_p2_p1_1", "lima", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u3_s3_p2_p1_1", "lima", "", R.drawable.art_tour_travel, true),
+            PictureOption("u3_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab3Stage3Part2Exercises = listOf(
         correctAnswer = "buah / orang (kata satuan)",
         audioToSpeak = "个",
         pictureOptions = listOf(
-                                                PictureOption("u3_s3_p2_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_tomato, true))))
+            PictureOption("u3_s3_p2_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_cake, true),
+            PictureOption("u3_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

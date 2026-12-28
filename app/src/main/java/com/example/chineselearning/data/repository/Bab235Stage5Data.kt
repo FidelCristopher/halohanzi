@@ -19,7 +19,10 @@ val bab235Stage5Part1Exercises = listOf(
         correctAnswer = "poli anak / pediatri",
         audioToSpeak = "儿科",
         pictureOptions = listOf(
-                                                PictureOption("u235_s5_p1_p1_1", "poli anak / pediatri", "", R.drawable.art_two_friends, true))))
+            PictureOption("u235_s5_p1_p1_1", "poli anak / pediatri", "", R.drawable.art_two_friends, true),
+            PictureOption("u235_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab235Stage5Part1Exercises = listOf(
         correctAnswer = "penyakit dalam",
         audioToSpeak = "内科",
         pictureOptions = listOf(
-                                                PictureOption("u235_s5_p1_p2_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true))))
+            PictureOption("u235_s5_p1_p2_1", "penyakit dalam", "", R.drawable.art_person_dokter, true),
+            PictureOption("u235_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab235Stage5Part2Exercises = listOf(
         correctAnswer = "penyakit dalam",
         audioToSpeak = "内科",
         pictureOptions = listOf(
-                                                PictureOption("u235_s5_p2_p1_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true))))
+            PictureOption("u235_s5_p2_p1_1", "penyakit dalam", "", R.drawable.art_person_dokter, true),
+            PictureOption("u235_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab235Stage5Part2Exercises = listOf(
         correctAnswer = "mililiter",
         audioToSpeak = "毫升",
         pictureOptions = listOf(
-                                                PictureOption("u235_s5_p2_p2_1", "mililiter", "", R.drawable.art_pos_up, true))))
+            PictureOption("u235_s5_p2_p2_1", "mililiter", "", R.drawable.art_food_noodles, true),
+            PictureOption("u235_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

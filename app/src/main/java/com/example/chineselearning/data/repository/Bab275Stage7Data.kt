@@ -19,7 +19,10 @@ val bab275Stage7Part1Exercises = listOf(
         correctAnswer = "lah / deh (partikel ceria)",
         audioToSpeak = "啦",
         pictureOptions = listOf(
-                                                PictureOption("u275_s7_p1_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_expr_cheer_yay, true))))
+            PictureOption("u275_s7_p1_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u275_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab275Stage7Part1Exercises = listOf(
         correctAnswer = "dong / kan (partikel penegas)",
         audioToSpeak = "嘛",
         pictureOptions = listOf(
-                                                PictureOption("u275_s7_p1_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_expr_cheer_yay, true))))
+            PictureOption("u275_s7_p1_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_two_friends, true),
+            PictureOption("u275_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab275Stage7Part2Exercises = listOf(
         correctAnswer = "lah / deh (partikel ceria)",
         audioToSpeak = "啦",
         pictureOptions = listOf(
-                                                PictureOption("u275_s7_p2_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_expr_cheer_yay, true))))
+            PictureOption("u275_s7_p2_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab275Stage7Part2Exercises = listOf(
         correctAnswer = "dong / kan (partikel penegas)",
         audioToSpeak = "嘛",
         pictureOptions = listOf(
-                                                PictureOption("u275_s7_p2_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_expr_cheer_yay, true))))
+            PictureOption("u275_s7_p2_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u275_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

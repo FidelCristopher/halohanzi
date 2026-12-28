@@ -19,7 +19,10 @@ val bab52Stage5Part1Exercises = listOf(
         correctAnswer = "kemajuan / berkembang",
         audioToSpeak = "发展",
         pictureOptions = listOf(
-                                                PictureOption("u52_s5_p1_p1_1", "kemajuan / berkembang", "", R.drawable.art_gram_future, true))))
+            PictureOption("u52_s5_p1_p1_1", "kemajuan / berkembang", "", R.drawable.art_tour_travel, true),
+            PictureOption("u52_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab52Stage5Part1Exercises = listOf(
         correctAnswer = "metode / cara kerja",
         audioToSpeak = "方法",
         pictureOptions = listOf(
-                                                PictureOption("u52_s5_p1_p2_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u52_s5_p1_p2_1", "metode / cara kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u52_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab52Stage5Part2Exercises = listOf(
         correctAnswer = "metode / cara kerja",
         audioToSpeak = "方法",
         pictureOptions = listOf(
-                                                PictureOption("u52_s5_p2_p1_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u52_s5_p2_p1_1", "metode / cara kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u52_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab52Stage5Part2Exercises = listOf(
         correctAnswer = "sederhana / ringkas",
         audioToSpeak = "简单",
         pictureOptions = listOf(
-                                                PictureOption("u52_s5_p2_p2_1", "sederhana / ringkas", "", R.drawable.art_work_clipboard, true))))
+            PictureOption("u52_s5_p2_p2_1", "sederhana / ringkas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u52_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

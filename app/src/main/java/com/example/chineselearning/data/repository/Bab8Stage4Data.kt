@@ -19,7 +19,10 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "total / semuanya",
         audioToSpeak = "一共",
         pictureOptions = listOf(
-                                                PictureOption("u8_s4_p1_p1_1", "total / semuanya", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u8_s4_p1_p1_1", "total / semuanya", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "mahal",
         audioToSpeak = "贵",
         pictureOptions = listOf(
-                                                PictureOption("u8_s4_p1_p2_1", "mahal", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u8_s4_p1_p2_1", "mahal", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "mahal",
         audioToSpeak = "贵",
         pictureOptions = listOf(
-                                                PictureOption("u8_s4_p2_p1_1", "mahal", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u8_s4_p2_p1_1", "mahal", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "murah",
         audioToSpeak = "便宜",
         pictureOptions = listOf(
-                                                PictureOption("u8_s4_p2_p2_1", "murah", "", R.drawable.art_yuan_currency, true))))
+            PictureOption("u8_s4_p2_p2_1", "murah", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

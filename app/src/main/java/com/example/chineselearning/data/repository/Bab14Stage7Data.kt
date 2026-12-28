@@ -19,7 +19,10 @@ val bab14Stage7Part1Exercises = listOf(
         correctAnswer = "anjing",
         audioToSpeak = "狗",
         pictureOptions = listOf(
-                                                PictureOption("u14_s7_p1_p1_1", "anjing", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u14_s7_p1_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab14Stage7Part1Exercises = listOf(
         correctAnswer = "kucing",
         audioToSpeak = "猫",
         pictureOptions = listOf(
-                                                PictureOption("u14_s7_p1_p2_1", "kucing", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u14_s7_p1_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab14Stage7Part2Exercises = listOf(
         correctAnswer = "anjing",
         audioToSpeak = "狗",
         pictureOptions = listOf(
-                                                PictureOption("u14_s7_p2_p1_1", "anjing", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u14_s7_p2_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab14Stage7Part2Exercises = listOf(
         correctAnswer = "kucing",
         audioToSpeak = "猫",
         pictureOptions = listOf(
-                                                PictureOption("u14_s7_p2_p2_1", "kucing", "", R.drawable.art_nature_bird, true))))
+            PictureOption("u14_s7_p2_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

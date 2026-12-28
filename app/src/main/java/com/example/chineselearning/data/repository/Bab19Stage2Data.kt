@@ -19,7 +19,10 @@ val bab19Stage2Part1Exercises = listOf(
         correctAnswer = "daging",
         audioToSpeak = "肉",
         pictureOptions = listOf(
-                                                PictureOption("u19_s2_p1_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true))))
+            PictureOption("u19_s2_p1_p1_1", "daging", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u19_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u19_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab19Stage2Part1Exercises = listOf(
         correctAnswer = "ikan",
         audioToSpeak = "鱼",
         pictureOptions = listOf(
-                                                PictureOption("u19_s2_p1_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true))))
+            PictureOption("u19_s2_p1_p2_1", "ikan", "", R.drawable.art_edu_study, true),
+            PictureOption("u19_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u19_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab19Stage2Part2Exercises = listOf(
         correctAnswer = "daging",
         audioToSpeak = "肉",
         pictureOptions = listOf(
-                                                PictureOption("u19_s2_p2_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true))))
+            PictureOption("u19_s2_p2_p1_1", "daging", "", R.drawable.art_tour_travel, true),
+            PictureOption("u19_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u19_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab19Stage2Part2Exercises = listOf(
         correctAnswer = "ikan",
         audioToSpeak = "鱼",
         pictureOptions = listOf(
-                                                PictureOption("u19_s2_p2_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true))))
+            PictureOption("u19_s2_p2_p2_1", "ikan", "", R.drawable.art_two_friends, true),
+            PictureOption("u19_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u19_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

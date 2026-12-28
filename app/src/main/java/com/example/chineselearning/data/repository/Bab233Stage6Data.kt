@@ -19,7 +19,10 @@ val bab233Stage6Part1Exercises = listOf(
         correctAnswer = "gedung (satuan)",
         audioToSpeak = "栋",
         pictureOptions = listOf(
-                                                PictureOption("u233_s6_p1_p1_1", "gedung (satuan)", "", R.drawable.art_city_construction, true))))
+            PictureOption("u233_s6_p1_p1_1", "gedung (satuan)", "", R.drawable.art_edu_study, true),
+            PictureOption("u233_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab233Stage6Part1Exercises = listOf(
         correctAnswer = "kali / babak",
         audioToSpeak = "番",
         pictureOptions = listOf(
-                                                PictureOption("u233_s6_p1_p2_1", "kali / babak", "", R.drawable.art_tour_travel, true))))
+            PictureOption("u233_s6_p1_p2_1", "kali / babak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u233_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab233Stage6Part2Exercises = listOf(
         correctAnswer = "kali / babak",
         audioToSpeak = "番",
         pictureOptions = listOf(
-                                                PictureOption("u233_s6_p2_p1_1", "kali / babak", "", R.drawable.art_two_friends, true))))
+            PictureOption("u233_s6_p2_p1_1", "kali / babak", "", R.drawable.art_two_friends, true),
+            PictureOption("u233_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab233Stage6Part2Exercises = listOf(
         correctAnswer = "putaran / giliran",
         audioToSpeak = "轮",
         pictureOptions = listOf(
-                                                PictureOption("u233_s6_p2_p2_1", "putaran / giliran", "", R.drawable.art_cal_week_cycle, true))))
+            PictureOption("u233_s6_p2_p2_1", "putaran / giliran", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u233_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

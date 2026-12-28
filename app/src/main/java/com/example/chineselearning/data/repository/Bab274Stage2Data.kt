@@ -19,7 +19,10 @@ val bab274Stage2Part1Exercises = listOf(
         correctAnswer = "sangat terkejut",
         audioToSpeak = "大吃一惊",
         pictureOptions = listOf(
-                                                PictureOption("u274_s2_p1_p1_1", "sangat terkejut", "", R.drawable.art_emotion_surprise, true))))
+            PictureOption("u274_s2_p1_p1_1", "sangat terkejut", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u274_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab274Stage2Part1Exercises = listOf(
         correctAnswer = "lautan manusia / ramai sekali",
         audioToSpeak = "人山人海",
         pictureOptions = listOf(
-                                                PictureOption("u274_s2_p1_p2_1", "lautan manusia / ramai sekali", "", R.drawable.art_person_single, true))))
+            PictureOption("u274_s2_p1_p2_1", "lautan manusia / ramai sekali", "", R.drawable.art_edu_study, true),
+            PictureOption("u274_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab274Stage2Part2Exercises = listOf(
         correctAnswer = "lautan manusia / ramai sekali",
         audioToSpeak = "人山人海",
         pictureOptions = listOf(
-                                                PictureOption("u274_s2_p2_p1_1", "lautan manusia / ramai sekali", "", R.drawable.art_person_single, true))))
+            PictureOption("u274_s2_p2_p1_1", "lautan manusia / ramai sekali", "", R.drawable.art_tour_travel, true),
+            PictureOption("u274_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab274Stage2Part2Exercises = listOf(
         correctAnswer = "berbicara sendiri",
         audioToSpeak = "自言自语",
         pictureOptions = listOf(
-                                                PictureOption("u274_s2_p2_p2_1", "berbicara sendiri", "", R.drawable.art_person_single, true))))
+            PictureOption("u274_s2_p2_p2_1", "berbicara sendiri", "", R.drawable.art_two_friends, true),
+            PictureOption("u274_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

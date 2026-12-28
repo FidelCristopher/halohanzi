@@ -19,7 +19,10 @@ val bab27Stage1Part1Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-                                                PictureOption("u27_s1_p1_p1_1", "hobi", "", R.drawable.art_rel_couple, true))))
+            PictureOption("u27_s1_p1_p1_1", "hobi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u27_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u27_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab27Stage1Part1Exercises = listOf(
         correctAnswer = "melukis / lukisan",
         audioToSpeak = "画",
         pictureOptions = listOf(
-                                                PictureOption("u27_s1_p1_p2_1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u27_s1_p1_p2_1", "melukis / lukisan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u27_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u27_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab27Stage1Part2Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-                                                PictureOption("u27_s1_p2_p1_1", "hobi", "", R.drawable.art_rel_couple, true))))
+            PictureOption("u27_s1_p2_p1_1", "hobi", "", R.drawable.art_edu_study, true),
+            PictureOption("u27_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u27_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab27Stage1Part2Exercises = listOf(
         correctAnswer = "melukis / lukisan",
         audioToSpeak = "画",
         pictureOptions = listOf(
-                                                PictureOption("u27_s1_p2_p2_1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true))))
+            PictureOption("u27_s1_p2_p2_1", "melukis / lukisan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u27_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u27_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

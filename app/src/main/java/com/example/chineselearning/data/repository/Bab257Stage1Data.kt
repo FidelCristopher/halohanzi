@@ -19,7 +19,10 @@ val bab257Stage1Part1Exercises = listOf(
         correctAnswer = "puisi klasik",
         audioToSpeak = "诗词",
         pictureOptions = listOf(
-                                                PictureOption("u257_s1_p1_p1_1", "puisi klasik", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u257_s1_p1_p1_1", "puisi klasik", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u257_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -32,7 +35,10 @@ val bab257Stage1Part1Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
-                                                PictureOption("u257_s1_p1_p2_1", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u257_s1_p1_p2_1", "puisi / sajak", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u257_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -151,7 +157,10 @@ val bab257Stage1Part2Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
-                                                PictureOption("u257_s1_p2_p1_1", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u257_s1_p2_p1_1", "puisi / sajak", "", R.drawable.art_edu_study, true),
+            PictureOption("u257_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -164,7 +173,10 @@ val bab257Stage1Part2Exercises = listOf(
         correctAnswer = "prosa / esai sastra",
         audioToSpeak = "散文",
         pictureOptions = listOf(
-                                                PictureOption("u257_s1_p2_p2_1", "prosa / esai sastra", "", R.drawable.art_edu_book_chinese, true))))
+            PictureOption("u257_s1_p2_p2_1", "prosa / esai sastra", "", R.drawable.art_tour_travel, true),
+            PictureOption("u257_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
