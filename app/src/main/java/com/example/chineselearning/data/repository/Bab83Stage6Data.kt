@@ -17,10 +17,10 @@ val bab83Stage6Part1Exercises = listOf(
         correctAnswer = "Penginapan / hotel",
         audioToSpeak = "旅馆",
         pictureOptions = listOf(
-            PictureOption("u83_s6_p1_opt1_1", "Penginapan / hotel", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u83_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u83_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u83_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u83_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u83_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u83_s6_p1_opt1_1", "Penginapan / hotel", "", R.drawable.art_tour_hotel, true)
         )
     ),
 
@@ -51,8 +51,8 @@ val bab83Stage6Part1Exercises = listOf(
         correctAnswer = "Ruang tamu",
         audioToSpeak = "客厅",
         pictureOptions = listOf(
-            PictureOption("u83_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u83_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u83_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u83_s6_p1_q3_pc1_opt3", "Ruang tamu", "", R.drawable.art_yuan_currency, true),
             PictureOption("u83_s6_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
@@ -184,10 +184,10 @@ val bab83Stage6Part2Exercises = listOf(
         correctAnswer = "Ruang tamu",
         audioToSpeak = "客厅",
         pictureOptions = listOf(
-            PictureOption("u83_s6_p2_opt2_1", "Ruang tamu", "", R.drawable.art_yuan_currency, true),
             PictureOption("u83_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u83_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u83_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u83_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u83_s6_p2_opt2_1", "Ruang tamu", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u83_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab83Stage6Part2Exercises = listOf(
         correctAnswer = "Penginapan / hotel",
         audioToSpeak = "旅馆",
         pictureOptions = listOf(
-            PictureOption("u83_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u83_s6_p2_q3_pc1_opt2", "Penginapan / hotel", "", R.drawable.art_tour_hotel, true),
             PictureOption("u83_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u83_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u83_s6_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),

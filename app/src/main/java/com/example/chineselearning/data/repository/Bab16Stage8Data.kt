@@ -19,10 +19,10 @@ val bab16Stage8Part1Exercises = listOf(
         correctAnswer = "juga",
         audioToSpeak = "也",
         pictureOptions = listOf(
-            PictureOption("u16_s8_p1_p1_1", "juga", "", R.drawable.art_edu_study, true),
             PictureOption("u16_s8_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u16_s8_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u16_s8_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u16_s8_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s8_p1_p1_1", "juga", "", R.drawable.art_edu_study, true),
+            PictureOption("u16_s8_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab16Stage8Part1Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么",
         pictureOptions = listOf(
-            PictureOption("u16_s8_p1_p2_1", "bagaimana", "", R.drawable.art_log_question, true),
             PictureOption("u16_s8_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u16_s8_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u16_s8_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u16_s8_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u16_s8_p1_p2_1", "bagaimana", "", R.drawable.art_log_question, true)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab16Stage8Part1Exercises = listOf(
         audioToSpeak = "生病",
         pictureOptions = listOf(
             PictureOption("u16_s8_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u16_s8_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u16_s8_p1_q3_pc1_opt3", "sakit", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u16_s8_p1_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u16_s8_p1_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u16_s8_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab16Stage8Part1Exercises = listOf(
         correctAnswer = "berobat / periksa dokter",
         audioToSpeak = "看病",
         pictureOptions = listOf(
-            PictureOption("u16_s8_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u16_s8_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u16_s8_p1_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u16_s8_p1_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true)
+            PictureOption("u16_s8_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s8_p1_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s8_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab16Stage8Part2Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么",
         pictureOptions = listOf(
-            PictureOption("u16_s8_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true),
             PictureOption("u16_s8_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u16_s8_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u16_s8_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u16_s8_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u16_s8_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab16Stage8Part2Exercises = listOf(
         correctAnswer = "sampai jumpa",
         audioToSpeak = "再见",
         pictureOptions = listOf(
-            PictureOption("u16_s8_p2_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true),
             PictureOption("u16_s8_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u16_s8_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u16_s8_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u16_s8_p2_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true),
+            PictureOption("u16_s8_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u16_s8_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -223,8 +223,8 @@ val bab16Stage8Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s8_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u16_s8_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u16_s8_p2_q3_pc1_opt3", "sakit", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u16_s8_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u16_s8_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u16_s8_p2_q3_pc1_opt3", "sakit", "", R.drawable.art_med_bed_rest, true)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab16Stage8Part2Exercises = listOf(
         audioToSpeak = "看病",
         pictureOptions = listOf(
             PictureOption("u16_s8_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u16_s8_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u16_s8_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u16_s8_p2_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true)
+            PictureOption("u16_s8_p2_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s8_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

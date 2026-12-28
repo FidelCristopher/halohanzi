@@ -35,9 +35,9 @@ val bab125Stage4Part1Exercises = listOf(
         audioToSpeak = "包装",
         pictureOptions = listOf(
             PictureOption("u125_s4_p1_opt2_1", "Kemasan / mengemas", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u125_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u125_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u125_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u125_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u125_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab125Stage4Part1Exercises = listOf(
         correctAnswer = "Mengirim lewat pos",
         audioToSpeak = "邮寄",
         pictureOptions = listOf(
-            PictureOption("u125_s4_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u125_s4_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u125_s4_p1_q3_pc1_opt3", "Mengirim lewat pos", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u125_s4_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u125_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab125Stage4Part2Exercises = listOf(
         correctAnswer = "Kemasan / mengemas",
         audioToSpeak = "包装",
         pictureOptions = listOf(
-            PictureOption("u125_s4_p2_opt1_1", "Kemasan / mengemas", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u125_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u125_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u125_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u125_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u125_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u125_s4_p2_opt1_1", "Kemasan / mengemas", "", R.drawable.art_cloth_bag, true)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab125Stage4Part2Exercises = listOf(
         audioToSpeak = "邮寄",
         pictureOptions = listOf(
             PictureOption("u125_s4_p2_opt2_1", "Mengirim lewat pos", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u125_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u125_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u125_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u125_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u125_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 

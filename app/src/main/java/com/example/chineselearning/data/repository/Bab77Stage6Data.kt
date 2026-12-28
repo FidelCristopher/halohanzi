@@ -34,10 +34,10 @@ val bab77Stage6Part1Exercises = listOf(
         correctAnswer = "Mengganggu",
         audioToSpeak = "打扰",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p1_opt2_1", "Mengganggu", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u77_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u77_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u77_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u77_s6_p1_opt2_1", "Mengganggu", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u77_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u77_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab77Stage6Part1Exercises = listOf(
         correctAnswer = "Tidak suka / menyebalkan",
         audioToSpeak = "讨厌",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u77_s6_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u77_s6_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u77_s6_p1_q3_pc1_opt4", "Tidak suka / menyebalkan", "", R.drawable.art_cal_today, true)
+            PictureOption("u77_s6_p1_q3_pc1_opt4", "Tidak suka / menyebalkan", "", R.drawable.art_cal_today, true),
+            PictureOption("u77_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u77_s6_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab77Stage6Part2Exercises = listOf(
         correctAnswer = "Mengganggu",
         audioToSpeak = "打扰",
         pictureOptions = listOf(
+            PictureOption("u77_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u77_s6_p2_opt1_1", "Mengganggu", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u77_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u77_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u77_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u77_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab77Stage6Part2Exercises = listOf(
         correctAnswer = "Tidak suka / menyebalkan",
         audioToSpeak = "讨厌",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p2_opt2_1", "Tidak suka / menyebalkan", "", R.drawable.art_cal_today, true),
             PictureOption("u77_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u77_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u77_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u77_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u77_s6_p2_opt2_1", "Tidak suka / menyebalkan", "", R.drawable.art_cal_today, true),
+            PictureOption("u77_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 

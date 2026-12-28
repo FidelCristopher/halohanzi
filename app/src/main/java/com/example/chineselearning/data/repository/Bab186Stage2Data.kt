@@ -17,10 +17,10 @@ val bab186Stage2Part1Exercises = listOf(
         correctAnswer = "gairah / semangat membara",
         audioToSpeak = "激情",
         pictureOptions = listOf(
-            PictureOption("u186_s2_p1_opt1_1", "gairah / semangat membara", "", R.drawable.art_gram_future, true),
-            PictureOption("u186_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u186_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u186_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u186_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u186_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u186_s2_p1_opt1_1", "gairah / semangat membara", "", R.drawable.art_gram_future, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab186Stage2Part1Exercises = listOf(
         correctAnswer = "makna mendalam / substansi",
         audioToSpeak = "内涵",
         pictureOptions = listOf(
-            PictureOption("u186_s2_p1_q3_pc1_opt1", "makna mendalam / substansi", "", R.drawable.art_pos_in, true),
-            PictureOption("u186_s2_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u186_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u186_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u186_s2_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u186_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u186_s2_p1_q3_pc1_opt1", "makna mendalam / substansi", "", R.drawable.art_pos_in, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab186Stage2Part2Exercises = listOf(
         correctAnswer = "inti / pusat",
         audioToSpeak = "核心",
         pictureOptions = listOf(
-            PictureOption("u186_s2_p2_opt1_1", "inti / pusat", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u186_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u186_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u186_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u186_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u186_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u186_s2_p2_opt1_1", "inti / pusat", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab186Stage2Part2Exercises = listOf(
         correctAnswer = "makna mendalam / substansi",
         audioToSpeak = "内涵",
         pictureOptions = listOf(
-            PictureOption("u186_s2_p2_opt2_1", "makna mendalam / substansi", "", R.drawable.art_pos_in, true),
-            PictureOption("u186_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u186_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u186_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u186_s2_p2_opt2_1", "makna mendalam / substansi", "", R.drawable.art_pos_in, true),
             PictureOption("u186_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab186Stage2Part2Exercises = listOf(
         correctAnswer = "gairah / semangat membara",
         audioToSpeak = "激情",
         pictureOptions = listOf(
+            PictureOption("u186_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u186_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u186_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u186_s2_p2_q3_pc1_opt3", "gairah / semangat membara", "", R.drawable.art_gram_future, true),
-            PictureOption("u186_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u186_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

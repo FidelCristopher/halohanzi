@@ -17,10 +17,10 @@ val bab82Stage7Part1Exercises = listOf(
         correctAnswer = "Makanan cepat saji",
         audioToSpeak = "快餐",
         pictureOptions = listOf(
+            PictureOption("u82_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u82_s7_p1_opt1_1", "Makanan cepat saji", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u82_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u82_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u82_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u82_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab82Stage7Part1Exercises = listOf(
         correctAnswer = "Selamat malam",
         audioToSpeak = "晚安",
         pictureOptions = listOf(
-            PictureOption("u82_s7_p1_opt2_1", "Selamat malam", "", R.drawable.art_time_clock, true),
             PictureOption("u82_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u82_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u82_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u82_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u82_s7_p1_opt2_1", "Selamat malam", "", R.drawable.art_time_clock, true),
+            PictureOption("u82_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab82Stage7Part2Exercises = listOf(
         correctAnswer = "Selamat malam",
         audioToSpeak = "晚安",
         pictureOptions = listOf(
-            PictureOption("u82_s7_p2_opt1_1", "Selamat malam", "", R.drawable.art_time_clock, true),
             PictureOption("u82_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u82_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u82_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u82_s7_p2_opt1_1", "Selamat malam", "", R.drawable.art_time_clock, true),
+            PictureOption("u82_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u82_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab82Stage7Part2Exercises = listOf(
         correctAnswer = "Makanan cepat saji",
         audioToSpeak = "快餐",
         pictureOptions = listOf(
-            PictureOption("u82_s7_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u82_s7_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u82_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u82_s7_p2_q2_pc1_opt3", "Makanan cepat saji", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u82_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u82_s7_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

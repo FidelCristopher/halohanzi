@@ -17,9 +17,9 @@ val bab128Stage6Part1Exercises = listOf(
         correctAnswer = "terbalik, menentang",
         audioToSpeak = "反",
         pictureOptions = listOf(
-            PictureOption("u128_s6_p1_opt1_1", "terbalik, menentang", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u128_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u128_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u128_s6_p1_opt1_1", "terbalik, menentang", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u128_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab128Stage6Part1Exercises = listOf(
         correctAnswer = "sebaliknya, malah",
         audioToSpeak = "反而",
         pictureOptions = listOf(
-            PictureOption("u128_s6_p1_opt2_1", "sebaliknya, malah", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u128_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u128_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u128_s6_p1_opt2_1", "sebaliknya, malah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u128_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab128Stage6Part1Exercises = listOf(
         correctAnswer = "melanggar",
         audioToSpeak = "违反",
         pictureOptions = listOf(
-            PictureOption("u128_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u128_s6_p1_q3_pc1_opt2", "melanggar", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u128_s6_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u128_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u128_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u128_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u128_s6_p1_q3_pc1_opt2", "melanggar", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab128Stage6Part2Exercises = listOf(
         correctAnswer = "sebaliknya, malah",
         audioToSpeak = "反而",
         pictureOptions = listOf(
-            PictureOption("u128_s6_p2_opt1_1", "sebaliknya, malah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u128_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u128_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u128_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u128_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u128_s6_p2_opt1_1", "sebaliknya, malah", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab128Stage6Part2Exercises = listOf(
         correctAnswer = "melanggar",
         audioToSpeak = "违反",
         pictureOptions = listOf(
-            PictureOption("u128_s6_p2_opt2_1", "melanggar", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u128_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u128_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u128_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u128_s6_p2_opt2_1", "melanggar", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u128_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -203,8 +203,8 @@ val bab128Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u128_s6_p2_q3_pc1_opt1", "terbalik, menentang", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u128_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u128_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u128_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u128_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u128_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

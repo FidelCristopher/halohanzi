@@ -19,10 +19,10 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "sungai",
         audioToSpeak = "河",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_p1_1", "sungai", "", R.drawable.art_food_water, true),
+            PictureOption("u48_s4_p1_p1_4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u48_s4_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u48_s4_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u48_s4_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u48_s4_p1_p1_1", "sungai", "", R.drawable.art_food_water, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "laut / samudra",
         audioToSpeak = "海",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_p2_1", "laut / samudra", "", R.drawable.art_food_water, true),
+            PictureOption("u48_s4_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u48_s4_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u48_s4_p1_p2_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u48_s4_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u48_s4_p1_p2_1", "laut / samudra", "", R.drawable.art_food_water, true),
+            PictureOption("u48_s4_p1_p2_3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "hewan / satwa",
         audioToSpeak = "动物",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u48_s4_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u48_s4_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u48_s4_p1_q3_pc1_opt4", "hewan / satwa", "", R.drawable.art_nature_bird, true)
+            PictureOption("u48_s4_p1_q3_pc1_opt4", "hewan / satwa", "", R.drawable.art_nature_bird, true),
+            PictureOption("u48_s4_p1_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "kebun binatang",
         audioToSpeak = "动物园",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u48_s4_p1_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u48_s4_p1_q3_pc2_opt3", "kebun binatang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s4_p1_q3_pc2_opt4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u48_s4_p1_q3_pc2_opt4", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u48_s4_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab48Stage4Part2Exercises = listOf(
         correctAnswer = "laut / samudra",
         audioToSpeak = "海",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p2_p1_1", "laut / samudra", "", R.drawable.art_food_water, true),
             PictureOption("u48_s4_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u48_s4_p2_p1_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u48_s4_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u48_s4_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u48_s4_p2_p1_1", "laut / samudra", "", R.drawable.art_food_water, true),
+            PictureOption("u48_s4_p2_p1_3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab48Stage4Part2Exercises = listOf(
         correctAnswer = "tanah / daratan",
         audioToSpeak = "地",
         pictureOptions = listOf(
+            PictureOption("u48_s4_p2_p2_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u48_s4_p2_p2_1", "tanah / daratan", "", R.drawable.art_city_village, true),
-            PictureOption("u48_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u48_s4_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u48_s4_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u48_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab48Stage4Part2Exercises = listOf(
         audioToSpeak = "动物",
         pictureOptions = listOf(
             PictureOption("u48_s4_p2_q3_pc1_opt1", "hewan / satwa", "", R.drawable.art_nature_bird, true),
+            PictureOption("u48_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u48_s4_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u48_s4_p2_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u48_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u48_s4_p2_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -239,8 +239,8 @@ val bab48Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u48_s4_p2_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u48_s4_p2_q3_pc2_opt2", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u48_s4_p2_q3_pc2_opt3", "kebun binatang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s4_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u48_s4_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u48_s4_p2_q3_pc2_opt3", "kebun binatang", "", R.drawable.art_nature_bird, true)
         )
     ),
     Exercise(

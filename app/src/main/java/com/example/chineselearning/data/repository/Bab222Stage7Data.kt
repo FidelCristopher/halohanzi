@@ -17,10 +17,10 @@ val bab222Stage7Part1Exercises = listOf(
         correctAnswer = "ganti kendaraan / transit",
         audioToSpeak = "倒车",
         pictureOptions = listOf(
-            PictureOption("u222_s7_p1_opt1_1", "ganti kendaraan / transit", "", R.drawable.art_trans_car, true),
             PictureOption("u222_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u222_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u222_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u222_s7_p1_opt1_1", "ganti kendaraan / transit", "", R.drawable.art_trans_car, true),
+            PictureOption("u222_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u222_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab222Stage7Part1Exercises = listOf(
         correctAnswer = "keripik kentang",
         audioToSpeak = "薯片",
         pictureOptions = listOf(
-            PictureOption("u222_s7_p1_opt2_1", "keripik kentang", "", R.drawable.art_food_bread, true),
-            PictureOption("u222_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u222_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u222_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u222_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u222_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u222_s7_p1_opt2_1", "keripik kentang", "", R.drawable.art_food_bread, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab222Stage7Part2Exercises = listOf(
         correctAnswer = "keripik kentang",
         audioToSpeak = "薯片",
         pictureOptions = listOf(
-            PictureOption("u222_s7_p2_opt1_1", "keripik kentang", "", R.drawable.art_food_bread, true),
             PictureOption("u222_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u222_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u222_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u222_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u222_s7_p2_opt1_1", "keripik kentang", "", R.drawable.art_food_bread, true),
+            PictureOption("u222_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab222Stage7Part2Exercises = listOf(
         correctAnswer = "ganti kendaraan / transit",
         audioToSpeak = "倒车",
         pictureOptions = listOf(
-            PictureOption("u222_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u222_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u222_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u222_s7_p2_q2_pc1_opt3", "ganti kendaraan / transit", "", R.drawable.art_trans_car, true),
-            PictureOption("u222_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u222_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

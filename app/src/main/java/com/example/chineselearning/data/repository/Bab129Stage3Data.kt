@@ -17,10 +17,10 @@ val bab129Stage3Part1Exercises = listOf(
         correctAnswer = "obat-obatan, farmasi",
         audioToSpeak = "药品",
         pictureOptions = listOf(
-            PictureOption("u129_s3_p1_opt1_1", "obat-obatan, farmasi", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u129_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u129_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u129_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u129_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u129_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u129_s3_p1_opt1_1", "obat-obatan, farmasi", "", R.drawable.art_med_pharmacy, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab129Stage3Part1Exercises = listOf(
         correctAnswer = "obat, pengobatan",
         audioToSpeak = "药物",
         pictureOptions = listOf(
-            PictureOption("u129_s3_p1_opt2_1", "obat, pengobatan", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u129_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u129_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u129_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u129_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u129_s3_p1_opt2_1", "obat, pengobatan", "", R.drawable.art_med_pharmacy, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab129Stage3Part1Exercises = listOf(
         correctAnswer = "mengandung",
         audioToSpeak = "含有",
         pictureOptions = listOf(
+            PictureOption("u129_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u129_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u129_s3_p1_q3_pc1_opt2", "mengandung", "", R.drawable.art_pos_in, true),
             PictureOption("u129_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u129_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u129_s3_p1_q3_pc1_opt2", "mengandung", "", R.drawable.art_pos_in, true)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab129Stage3Part2Exercises = listOf(
         audioToSpeak = "药物",
         pictureOptions = listOf(
             PictureOption("u129_s3_p2_opt1_1", "obat, pengobatan", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u129_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u129_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u129_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u129_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u129_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -203,8 +203,8 @@ val bab129Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u129_s3_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u129_s3_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u129_s3_p2_q3_pc1_opt3", "obat-obatan, farmasi", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u129_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u129_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u129_s3_p2_q3_pc1_opt3", "obat-obatan, farmasi", "", R.drawable.art_med_pharmacy, true)
         )
     ),
     Exercise(

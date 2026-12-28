@@ -17,8 +17,8 @@ val bab140Stage6Part1Exercises = listOf(
         correctAnswer = "sendirian",
         audioToSpeak = "独自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p1_opt1_1", "sendirian", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u140_s6_p1_opt1_1", "sendirian", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u140_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
@@ -34,9 +34,9 @@ val bab140Stage6Part1Exercises = listOf(
         correctAnswer = "sendiri, secara langsung",
         audioToSpeak = "亲自",
         pictureOptions = listOf(
+            PictureOption("u140_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u140_s6_p1_opt2_1", "sendiri, secara langsung", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u140_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u140_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -52,8 +52,8 @@ val bab140Stage6Part1Exercises = listOf(
         audioToSpeak = "自动",
         pictureOptions = listOf(
             PictureOption("u140_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u140_s6_p1_q3_pc1_opt2", "otomatis", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u140_s6_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u140_s6_p1_q3_pc1_opt2", "otomatis", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u140_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab140Stage6Part2Exercises = listOf(
         correctAnswer = "sendiri, secara langsung",
         audioToSpeak = "亲自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p2_opt1_1", "sendiri, secara langsung", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u140_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u140_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u140_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u140_s6_p2_opt1_1", "sendiri, secara langsung", "", R.drawable.art_person_single, true),
+            PictureOption("u140_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab140Stage6Part2Exercises = listOf(
         correctAnswer = "otomatis",
         audioToSpeak = "自动",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p2_opt2_1", "otomatis", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u140_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u140_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u140_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u140_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u140_s6_p2_opt2_1", "otomatis", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u140_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab140Stage6Part2Exercises = listOf(
         correctAnswer = "sendirian",
         audioToSpeak = "独自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p2_q3_pc1_opt1", "sendirian", "", R.drawable.art_person_single, true),
+            PictureOption("u140_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u140_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u140_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u140_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u140_s6_p2_q3_pc1_opt1", "sendirian", "", R.drawable.art_person_single, true),
+            PictureOption("u140_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

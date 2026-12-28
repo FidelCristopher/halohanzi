@@ -17,10 +17,10 @@ val bab218Stage1Part1Exercises = listOf(
         correctAnswer = "lahan pertanian / sawah",
         audioToSpeak = "农田",
         pictureOptions = listOf(
-            PictureOption("u218_s1_p1_opt1_1", "lahan pertanian / sawah", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u218_s1_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false),
             PictureOption("u218_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u218_s1_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false)
+            PictureOption("u218_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u218_s1_p1_opt1_1", "lahan pertanian / sawah", "", R.drawable.art_nature_flower, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab218Stage1Part1Exercises = listOf(
         correctAnswer = "tanah (pertanian)",
         audioToSpeak = "土壤",
         pictureOptions = listOf(
-            PictureOption("u218_s1_p1_opt2_1", "tanah (pertanian)", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u218_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u218_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u218_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u218_s1_p1_opt2_1", "tanah (pertanian)", "", R.drawable.art_nature_flower, true),
+            PictureOption("u218_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -169,8 +169,8 @@ val bab218Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u218_s1_p2_opt1_1", "tanah (pertanian)", "", R.drawable.art_nature_flower, true),
             PictureOption("u218_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u218_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u218_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u218_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u218_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab218Stage1Part2Exercises = listOf(
         audioToSpeak = "丰收",
         pictureOptions = listOf(
             PictureOption("u218_s1_p2_opt2_1", "panen raya / melimpah", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u218_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u218_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u218_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u218_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab218Stage1Part2Exercises = listOf(
         correctAnswer = "lahan pertanian / sawah",
         audioToSpeak = "农田",
         pictureOptions = listOf(
-            PictureOption("u218_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_food_tea, false),
             PictureOption("u218_s1_p2_q3_pc1_opt2", "lahan pertanian / sawah", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u218_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u218_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u218_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_food_tea, false),
+            PictureOption("u218_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

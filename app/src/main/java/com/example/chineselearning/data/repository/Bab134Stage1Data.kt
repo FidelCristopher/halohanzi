@@ -17,10 +17,10 @@ val bab134Stage1Part1Exercises = listOf(
         correctAnswer = "tumbuh dewasa",
         audioToSpeak = "成长",
         pictureOptions = listOf(
-            PictureOption("u134_s1_p1_opt1_1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
-            PictureOption("u134_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u134_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u134_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u134_s1_p1_opt1_1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
+            PictureOption("u134_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab134Stage1Part1Exercises = listOf(
         correctAnswer = "dewasa, matang",
         audioToSpeak = "成熟",
         pictureOptions = listOf(
-            PictureOption("u134_s1_p1_q3_pc1_opt1", "dewasa, matang", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u134_s1_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u134_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u134_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u134_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u134_s1_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u134_s1_p1_q3_pc1_opt1", "dewasa, matang", "", R.drawable.art_eval_trophy, true)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab134Stage1Part2Exercises = listOf(
         audioToSpeak = "成年",
         pictureOptions = listOf(
             PictureOption("u134_s1_p2_opt1_1", "mencapai usia dewasa", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u134_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u134_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u134_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u134_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u134_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab134Stage1Part2Exercises = listOf(
         correctAnswer = "dewasa, matang",
         audioToSpeak = "成熟",
         pictureOptions = listOf(
-            PictureOption("u134_s1_p2_opt2_1", "dewasa, matang", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u134_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u134_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u134_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u134_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u134_s1_p2_opt2_1", "dewasa, matang", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab134Stage1Part2Exercises = listOf(
         correctAnswer = "tumbuh dewasa",
         audioToSpeak = "成长",
         pictureOptions = listOf(
-            PictureOption("u134_s1_p2_q3_pc1_opt1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
             PictureOption("u134_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u134_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u134_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u134_s1_p2_q3_pc1_opt1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
+            PictureOption("u134_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u134_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

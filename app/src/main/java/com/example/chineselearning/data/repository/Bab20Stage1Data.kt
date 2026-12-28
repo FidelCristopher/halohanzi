@@ -19,10 +19,10 @@ val bab20Stage1Part1Exercises = listOf(
         correctAnswer = "kiri",
         audioToSpeak = "左",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p1_p1_1", "kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s1_p1_p1_2", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u20_s1_p1_p1_4", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u20_s1_p1_p1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u20_s1_p1_p1_4", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u20_s1_p1_p1_2", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u20_s1_p1_p1_1", "kiri", "", R.drawable.art_pos_left, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab20Stage1Part1Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p1_p2_1", "sebelah kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s1_p1_p2_2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u20_s1_p1_p2_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s1_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u20_s1_p1_p2_1", "sebelah kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s1_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s1_p1_p2_2", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(
@@ -51,9 +51,9 @@ val bab20Stage1Part1Exercises = listOf(
         correctAnswer = "kanan",
         audioToSpeak = "右",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s1_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u20_s1_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s1_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u20_s1_p1_q3_pc1_opt4", "kanan", "", R.drawable.art_pos_right, true)
         )
     ),
@@ -67,9 +67,9 @@ val bab20Stage1Part1Exercises = listOf(
         correctAnswer = "sebelah kanan",
         audioToSpeak = "右边",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u20_s1_p1_q3_pc2_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u20_s1_p1_q3_pc2_opt3", "sebelah kanan", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s1_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u20_s1_p1_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab20Stage1Part2Exercises = listOf(
         correctAnswer = "kiri",
         audioToSpeak = "左",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p2_p1_1", "kiri", "", R.drawable.art_pos_left, true),
             PictureOption("u20_s1_p2_p1_2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u20_s1_p2_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s1_p2_p1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u20_s1_p2_p1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s1_p2_p1_1", "kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s1_p2_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab20Stage1Part2Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p2_p2_1", "sebelah kiri", "", R.drawable.art_pos_left, true),
             PictureOption("u20_s1_p2_p2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u20_s1_p2_p2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u20_s1_p2_p2_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u20_s1_p2_p2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u20_s1_p2_p2_1", "sebelah kiri", "", R.drawable.art_pos_left, true)
         )
     ),
     Exercise(
@@ -221,8 +221,8 @@ val bab20Stage1Part2Exercises = listOf(
         correctAnswer = "kanan",
         audioToSpeak = "右",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u20_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s1_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u20_s1_p2_q3_pc1_opt4", "kanan", "", R.drawable.art_pos_right, true)
         )
@@ -238,8 +238,8 @@ val bab20Stage1Part2Exercises = listOf(
         audioToSpeak = "右边",
         pictureOptions = listOf(
             PictureOption("u20_s1_p2_q3_pc2_opt1", "sebelah kanan", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s1_p2_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u20_s1_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u20_s1_p2_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u20_s1_p2_q3_pc2_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),

@@ -17,10 +17,10 @@ val bab147Stage4Part1Exercises = listOf(
         correctAnswer = "Struktur",
         audioToSpeak = "结构",
         pictureOptions = listOf(
-            PictureOption("u147_s4_p1_opt1_1", "Struktur", "", R.drawable.art_etq_gift, true),
-            PictureOption("u147_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u147_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u147_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u147_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u147_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u147_s4_p1_opt1_1", "Struktur", "", R.drawable.art_etq_gift, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab147Stage4Part1Exercises = listOf(
         correctAnswer = "Membentuk / komposisi",
         audioToSpeak = "构成",
         pictureOptions = listOf(
-            PictureOption("u147_s4_p1_opt2_1", "Membentuk / komposisi", "", R.drawable.art_work_office, true),
-            PictureOption("u147_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u147_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u147_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u147_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u147_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u147_s4_p1_opt2_1", "Membentuk / komposisi", "", R.drawable.art_work_office, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab147Stage4Part1Exercises = listOf(
         correctAnswer = "Mencatat / catatan",
         audioToSpeak = "记录",
         pictureOptions = listOf(
-            PictureOption("u147_s4_p1_q3_pc1_opt1", "Mencatat / catatan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u147_s4_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u147_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u147_s4_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u147_s4_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u147_s4_p1_q3_pc1_opt1", "Mencatat / catatan", "", R.drawable.art_edu_notebook, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab147Stage4Part2Exercises = listOf(
         correctAnswer = "Membentuk / komposisi",
         audioToSpeak = "构成",
         pictureOptions = listOf(
-            PictureOption("u147_s4_p2_opt1_1", "Membentuk / komposisi", "", R.drawable.art_work_office, true),
-            PictureOption("u147_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u147_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u147_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u147_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u147_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u147_s4_p2_opt1_1", "Membentuk / komposisi", "", R.drawable.art_work_office, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab147Stage4Part2Exercises = listOf(
         correctAnswer = "Mencatat / catatan",
         audioToSpeak = "记录",
         pictureOptions = listOf(
+            PictureOption("u147_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u147_s4_p2_opt2_1", "Mencatat / catatan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u147_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u147_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u147_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u147_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab147Stage4Part2Exercises = listOf(
         correctAnswer = "Struktur",
         audioToSpeak = "结构",
         pictureOptions = listOf(
-            PictureOption("u147_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u147_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u147_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u147_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u147_s4_p2_q3_pc1_opt4", "Struktur", "", R.drawable.art_etq_gift, true)
         )

@@ -19,10 +19,10 @@ val bab260Stage4Part1Exercises = listOf(
         correctAnswer = "panjang pendeknya",
         audioToSpeak = "长短",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p1_p1_1", "panjang pendeknya", "", R.drawable.art_body_height, true),
-            PictureOption("u260_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u260_s4_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u260_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u260_s4_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u260_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u260_s4_p1_p1_1", "panjang pendeknya", "", R.drawable.art_body_height, true)
         )
     ),
     Exercise(
@@ -37,8 +37,8 @@ val bab260Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u260_s4_p1_p2_1", "panjang umur", "", R.drawable.art_med_healthy, true),
             PictureOption("u260_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u260_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u260_s4_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u260_s4_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u260_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab260Stage4Part1Exercises = listOf(
         correctAnswer = "peradaban / beradab",
         audioToSpeak = "文明",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p1_q3_pc1_opt1", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
             PictureOption("u260_s4_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u260_s4_p1_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u260_s4_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u260_s4_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u260_s4_p1_q3_pc1_opt1", "peradaban / beradab", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab260Stage4Part1Exercises = listOf(
         correctAnswer = "benda cagar budaya / artefak",
         audioToSpeak = "文物",
         pictureOptions = listOf(
+            PictureOption("u260_s4_p1_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u260_s4_p1_q3_pc2_opt1", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
             PictureOption("u260_s4_p1_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u260_s4_p1_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u260_s4_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab260Stage4Part2Exercises = listOf(
         correctAnswer = "panjang umur",
         audioToSpeak = "长寿",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p2_p1_1", "panjang umur", "", R.drawable.art_med_healthy, true),
             PictureOption("u260_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u260_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u260_s4_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u260_s4_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u260_s4_p2_p1_1", "panjang umur", "", R.drawable.art_med_healthy, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab260Stage4Part2Exercises = listOf(
         correctAnswer = "sangat panjang / lama",
         audioToSpeak = "漫长",
         pictureOptions = listOf(
+            PictureOption("u260_s4_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u260_s4_p2_p2_1", "sangat panjang / lama", "", R.drawable.art_time_clock, true),
-            PictureOption("u260_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u260_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u260_s4_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u260_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab260Stage4Part2Exercises = listOf(
         audioToSpeak = "文明",
         pictureOptions = listOf(
             PictureOption("u260_s4_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u260_s4_p2_q3_pc1_opt4", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
             PictureOption("u260_s4_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u260_s4_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u260_s4_p2_q3_pc1_opt4", "peradaban / beradab", "", R.drawable.art_work_clipboard, true)
+            PictureOption("u260_s4_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab260Stage4Part2Exercises = listOf(
         correctAnswer = "benda cagar budaya / artefak",
         audioToSpeak = "文物",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u260_s4_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u260_s4_p2_q3_pc2_opt3", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u260_s4_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u260_s4_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u260_s4_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),

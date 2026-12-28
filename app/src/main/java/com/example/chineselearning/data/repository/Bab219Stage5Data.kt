@@ -17,10 +17,10 @@ val bab219Stage5Part1Exercises = listOf(
         correctAnswer = "teladan / panutan",
         audioToSpeak = "榜样",
         pictureOptions = listOf(
-            PictureOption("u219_s5_p1_opt1_1", "teladan / panutan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u219_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u219_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u219_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u219_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u219_s5_p1_opt1_1", "teladan / panutan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u219_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab219Stage5Part1Exercises = listOf(
         correctAnswer = "pasif",
         audioToSpeak = "被动",
         pictureOptions = listOf(
-            PictureOption("u219_s5_p1_opt2_1", "pasif", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u219_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u219_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u219_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u219_s5_p1_opt2_1", "pasif", "", R.drawable.art_nature_bird, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab219Stage5Part1Exercises = listOf(
         correctAnswer = "impulsif / terbawa emosi",
         audioToSpeak = "冲动",
         pictureOptions = listOf(
-            PictureOption("u219_s5_p1_q3_pc1_opt1", "impulsif / terbawa emosi", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u219_s5_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u219_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u219_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u219_s5_p1_q3_pc1_opt1", "impulsif / terbawa emosi", "", R.drawable.art_nature_bird, true)
         )
     ),
     Exercise(
@@ -169,8 +169,8 @@ val bab219Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u219_s5_p2_opt1_1", "pasif", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u219_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u219_s5_p2_opt1_4", "burung", "", R.drawable.art_food_cake, false)
+            PictureOption("u219_s5_p2_opt1_4", "burung", "", R.drawable.art_food_cake, false),
+            PictureOption("u219_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab219Stage5Part2Exercises = listOf(
         correctAnswer = "impulsif / terbawa emosi",
         audioToSpeak = "冲动",
         pictureOptions = listOf(
-            PictureOption("u219_s5_p2_opt2_1", "impulsif / terbawa emosi", "", R.drawable.art_nature_bird, true),
-            PictureOption("u219_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u219_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u219_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u219_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u219_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u219_s5_p2_opt2_1", "impulsif / terbawa emosi", "", R.drawable.art_nature_bird, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab219Stage5Part2Exercises = listOf(
         correctAnswer = "teladan / panutan",
         audioToSpeak = "榜样",
         pictureOptions = listOf(
-            PictureOption("u219_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u219_s5_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u219_s5_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u219_s5_p2_q3_pc1_opt4", "teladan / panutan", "", R.drawable.art_eval_trophy, true)
+            PictureOption("u219_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u219_s5_p2_q3_pc1_opt4", "teladan / panutan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u219_s5_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

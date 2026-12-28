@@ -19,8 +19,8 @@ val bab4Stage2Part1Exercises = listOf(
         correctAnswer = "pekan / hari",
         audioToSpeak = "星期",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p1_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
             PictureOption("u4_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u4_s2_p1_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
             PictureOption("u4_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u4_s2_p1_p1_4", "meja", "", R.drawable.art_fam_table, false)
         )
@@ -35,10 +35,10 @@ val bab4Stage2Part1Exercises = listOf(
         correctAnswer = "hari Minggu",
         audioToSpeak = "星期天",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p1_p2_1", "hari Minggu", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u4_s2_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u4_s2_p1_p2_4", "berlari", "", R.drawable.art_sport_running, false)
+            PictureOption("u4_s2_p1_p2_1", "hari Minggu", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p1_p2_4", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u4_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab4Stage2Part1Exercises = listOf(
         correctAnswer = "besok",
         audioToSpeak = "明天",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u4_s2_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u4_s2_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s2_p1_q3_pc2_opt3", "besok", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s2_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u4_s2_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u4_s2_p1_q3_pc2_opt3", "besok", "", R.drawable.art_cal_today, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab4Stage2Part2Exercises = listOf(
         correctAnswer = "pekan / hari",
         audioToSpeak = "星期",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p2_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
             PictureOption("u4_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u4_s2_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u4_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u4_s2_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u4_s2_p2_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab4Stage2Part2Exercises = listOf(
         correctAnswer = "hari Minggu",
         audioToSpeak = "星期天",
         pictureOptions = listOf(
+            PictureOption("u4_s2_p2_p2_4", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u4_s2_p2_p2_1", "hari Minggu", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u4_s2_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u4_s2_p2_p2_4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u4_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab4Stage2Part2Exercises = listOf(
         correctAnswer = "besok",
         audioToSpeak = "明天",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p2_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u4_s2_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u4_s2_p2_q3_pc2_opt3", "besok", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u4_s2_p2_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u4_s2_p2_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),

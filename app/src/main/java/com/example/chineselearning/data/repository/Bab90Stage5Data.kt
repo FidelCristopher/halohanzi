@@ -18,8 +18,8 @@ val bab90Stage5Part1Exercises = listOf(
         audioToSpeak = "适合",
         pictureOptions = listOf(
             PictureOption("u90_s5_p1_opt1_1", "Cocok / sesuai", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u90_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u90_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u90_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u90_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab90Stage5Part1Exercises = listOf(
         correctAnswer = "Sesuai / cocok",
         audioToSpeak = "符合",
         pictureOptions = listOf(
-            PictureOption("u90_s5_p1_opt2_1", "Sesuai / cocok", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u90_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u90_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u90_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u90_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u90_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u90_s5_p1_opt2_1", "Sesuai / cocok", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -169,8 +169,8 @@ val bab90Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u90_s5_p2_opt1_1", "Sesuai / cocok", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u90_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u90_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u90_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u90_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u90_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab90Stage5Part2Exercises = listOf(
         correctAnswer = "Beradaptasi",
         audioToSpeak = "适应",
         pictureOptions = listOf(
-            PictureOption("u90_s5_p2_opt2_1", "Beradaptasi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u90_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u90_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u90_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u90_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u90_s5_p2_opt2_1", "Beradaptasi", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab90Stage5Part2Exercises = listOf(
         correctAnswer = "Cocok / sesuai",
         audioToSpeak = "适合",
         pictureOptions = listOf(
-            PictureOption("u90_s5_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u90_s5_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u90_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u90_s5_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u90_s5_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u90_s5_p2_q3_pc1_opt4", "Cocok / sesuai", "", R.drawable.art_gram_compare_scale, true)
         )
     ),

@@ -19,10 +19,10 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "satu",
         audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_p1_1", "satu", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u3_s1_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u3_s1_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u3_s1_p1_p1_1", "satu", "", R.drawable.art_num_digits, true),
+            PictureOption("u3_s1_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u3_s1_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "dua",
         audioToSpeak = "二",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_p2_1", "dua", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u3_s1_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u3_s1_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u3_s1_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u3_s1_p1_p2_1", "dua", "", R.drawable.art_num_digits, true),
+            PictureOption("u3_s1_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "tiga",
         audioToSpeak = "三",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u3_s1_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u3_s1_p1_q3_pc1_opt4", "tiga", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u3_s1_p1_q3_pc1_opt4", "tiga", "", R.drawable.art_num_digits, true)
+            PictureOption("u3_s1_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u3_s1_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "empat",
         audioToSpeak = "四",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u3_s1_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u3_s1_p1_q3_pc2_opt3", "empat", "", R.drawable.art_num_digits, true),
+            PictureOption("u3_s1_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u3_s1_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s1_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab3Stage1Part2Exercises = listOf(
         correctAnswer = "satu",
         audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_p1_1", "satu", "", R.drawable.art_num_digits, true),
-            PictureOption("u3_s1_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u3_s1_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u3_s1_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u3_s1_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u3_s1_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u3_s1_p2_p1_1", "satu", "", R.drawable.art_num_digits, true)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab3Stage1Part2Exercises = listOf(
         correctAnswer = "dua",
         audioToSpeak = "二",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_p2_1", "dua", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s1_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u3_s1_p2_p2_1", "dua", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p2_p2_4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab3Stage1Part2Exercises = listOf(
         correctAnswer = "tiga",
         audioToSpeak = "三",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u3_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u3_s1_p2_q3_pc1_opt3", "tiga", "", R.drawable.art_num_digits, true),
-            PictureOption("u3_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u3_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u3_s1_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u3_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -238,8 +238,8 @@ val bab3Stage1Part2Exercises = listOf(
         audioToSpeak = "四",
         pictureOptions = listOf(
             PictureOption("u3_s1_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u3_s1_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s1_p2_q3_pc2_opt3", "empat", "", R.drawable.art_num_digits, true),
+            PictureOption("u3_s1_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s1_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),

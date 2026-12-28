@@ -19,8 +19,8 @@ val bab117Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u117_s5_p1_opt1_1", "Rapi / teratur", "", R.drawable.art_weather_hot, true),
             PictureOption("u117_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u117_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u117_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u117_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u117_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab117Stage5Part1Exercises = listOf(
         correctAnswer = "Rapi / lengkap",
         audioToSpeak = "齐",
         pictureOptions = listOf(
-            PictureOption("u117_s5_p1_opt2_1", "Rapi / lengkap", "", R.drawable.art_weather_hot, true),
             PictureOption("u117_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u117_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u117_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u117_s5_p1_opt2_1", "Rapi / lengkap", "", R.drawable.art_weather_hot, true),
+            PictureOption("u117_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u117_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,8 +51,8 @@ val bab117Stage5Part1Exercises = listOf(
         correctAnswer = "Penuh / genap",
         audioToSpeak = "整整",
         pictureOptions = listOf(
-            PictureOption("u117_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u117_s5_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u117_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u117_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u117_s5_p1_q3_pc1_opt4", "Penuh / genap", "", R.drawable.art_med_healthy, true)
         )
@@ -167,10 +167,10 @@ val bab117Stage5Part2Exercises = listOf(
         correctAnswer = "Rapi / lengkap",
         audioToSpeak = "齐",
         pictureOptions = listOf(
-            PictureOption("u117_s5_p2_opt1_1", "Rapi / lengkap", "", R.drawable.art_weather_hot, true),
-            PictureOption("u117_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u117_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u117_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u117_s5_p2_opt1_1", "Rapi / lengkap", "", R.drawable.art_weather_hot, true),
+            PictureOption("u117_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u117_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab117Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u117_s5_p2_opt2_1", "Penuh / genap", "", R.drawable.art_med_healthy, true),
             PictureOption("u117_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u117_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u117_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u117_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u117_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab117Stage5Part2Exercises = listOf(
         correctAnswer = "Rapi / teratur",
         audioToSpeak = "整齐",
         pictureOptions = listOf(
-            PictureOption("u117_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u117_s5_p2_q3_pc1_opt2", "Rapi / teratur", "", R.drawable.art_weather_hot, true),
             PictureOption("u117_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u117_s5_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u117_s5_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u117_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u117_s5_p2_q3_pc1_opt2", "Rapi / teratur", "", R.drawable.art_weather_hot, true)
         )
     ),
     Exercise(

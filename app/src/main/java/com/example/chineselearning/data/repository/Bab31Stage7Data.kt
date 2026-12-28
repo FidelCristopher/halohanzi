@@ -20,8 +20,8 @@ val bab31Stage7Part1Exercises = listOf(
         audioToSpeak = "关心",
         pictureOptions = listOf(
             PictureOption("u31_s7_p1_p1_1", "peduli / memperhatikan", "", R.drawable.art_rel_care, true),
-            PictureOption("u31_s7_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u31_s7_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u31_s7_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u31_s7_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab31Stage7Part1Exercises = listOf(
         correctAnswer = "hubungan",
         audioToSpeak = "关系",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p1_p2_1", "hubungan", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s7_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u31_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u31_s7_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u31_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u31_s7_p1_p2_1", "hubungan", "", R.drawable.art_two_friends, true)
         )
     ),
     Exercise(
@@ -51,8 +51,8 @@ val bab31Stage7Part1Exercises = listOf(
         correctAnswer = "pasangan hidup",
         audioToSpeak = "爱人",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p1_q3_pc1_opt1", "pasangan hidup", "", R.drawable.art_rel_couple, true),
             PictureOption("u31_s7_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u31_s7_p1_q3_pc1_opt1", "pasangan hidup", "", R.drawable.art_rel_couple, true),
             PictureOption("u31_s7_p1_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u31_s7_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
@@ -67,9 +67,9 @@ val bab31Stage7Part1Exercises = listOf(
         correctAnswer = "suami istri",
         audioToSpeak = "夫妻",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p1_q3_pc2_opt1", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u31_s7_p1_q3_pc2_opt2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u31_s7_p1_q3_pc2_opt3", "suami istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u31_s7_p1_q3_pc2_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u31_s7_p1_q3_pc2_opt1", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u31_s7_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab31Stage7Part2Exercises = listOf(
         correctAnswer = "peduli / memperhatikan",
         audioToSpeak = "关心",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p2_p1_1", "peduli / memperhatikan", "", R.drawable.art_rel_care, true),
             PictureOption("u31_s7_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u31_s7_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u31_s7_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u31_s7_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u31_s7_p2_p1_1", "peduli / memperhatikan", "", R.drawable.art_rel_care, true),
+            PictureOption("u31_s7_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab31Stage7Part2Exercises = listOf(
         correctAnswer = "hubungan",
         audioToSpeak = "关系",
         pictureOptions = listOf(
+            PictureOption("u31_s7_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u31_s7_p2_p2_1", "hubungan", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s7_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u31_s7_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u31_s7_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab31Stage7Part2Exercises = listOf(
         correctAnswer = "pasangan hidup",
         audioToSpeak = "爱人",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u31_s7_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u31_s7_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u31_s7_p2_q3_pc1_opt4", "pasangan hidup", "", R.drawable.art_rel_couple, true)
+            PictureOption("u31_s7_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u31_s7_p2_q3_pc1_opt4", "pasangan hidup", "", R.drawable.art_rel_couple, true),
+            PictureOption("u31_s7_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -237,8 +237,8 @@ val bab31Stage7Part2Exercises = listOf(
         correctAnswer = "suami istri",
         audioToSpeak = "夫妻",
         pictureOptions = listOf(
-            PictureOption("u31_s7_p2_q3_pc2_opt1", "suami istri", "", R.drawable.art_rel_couple, true),
             PictureOption("u31_s7_p2_q3_pc2_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u31_s7_p2_q3_pc2_opt1", "suami istri", "", R.drawable.art_rel_couple, true),
             PictureOption("u31_s7_p2_q3_pc2_opt3", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u31_s7_p2_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
         )

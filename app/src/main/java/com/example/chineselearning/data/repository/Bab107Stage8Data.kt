@@ -17,10 +17,10 @@ val bab107Stage8Part1Exercises = listOf(
         correctAnswer = "Flu / influenza",
         audioToSpeak = "流感",
         pictureOptions = listOf(
-            PictureOption("u107_s8_p1_opt1_1", "Flu / influenza", "", R.drawable.art_rel_care, true),
+            PictureOption("u107_s8_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u107_s8_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u107_s8_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u107_s8_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u107_s8_p1_opt1_1", "Flu / influenza", "", R.drawable.art_rel_care, true),
+            PictureOption("u107_s8_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab107Stage8Part1Exercises = listOf(
         correctAnswer = "Sebagai berikut",
         audioToSpeak = "如下",
         pictureOptions = listOf(
-            PictureOption("u107_s8_p1_opt2_1", "Sebagai berikut", "", R.drawable.art_pos_down, true),
             PictureOption("u107_s8_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u107_s8_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u107_s8_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u107_s8_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u107_s8_p1_opt2_1", "Sebagai berikut", "", R.drawable.art_pos_down, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab107Stage8Part2Exercises = listOf(
         correctAnswer = "Sebagai berikut",
         audioToSpeak = "如下",
         pictureOptions = listOf(
-            PictureOption("u107_s8_p2_opt1_1", "Sebagai berikut", "", R.drawable.art_pos_down, true),
-            PictureOption("u107_s8_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u107_s8_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u107_s8_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u107_s8_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u107_s8_p2_opt1_1", "Sebagai berikut", "", R.drawable.art_pos_down, true),
+            PictureOption("u107_s8_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab107Stage8Part2Exercises = listOf(
         correctAnswer = "Flu / influenza",
         audioToSpeak = "流感",
         pictureOptions = listOf(
-            PictureOption("u107_s8_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u107_s8_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u107_s8_p2_q2_pc1_opt3", "Flu / influenza", "", R.drawable.art_rel_care, true),
-            PictureOption("u107_s8_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u107_s8_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u107_s8_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u107_s8_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

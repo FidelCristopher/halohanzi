@@ -17,9 +17,9 @@ val bab209Stage6Part1Exercises = listOf(
         correctAnswer = "ahli / jagoan",
         audioToSpeak = "高手",
         pictureOptions = listOf(
-            PictureOption("u209_s6_p1_opt1_1", "ahli / jagoan", "", R.drawable.art_person_guru, true),
             PictureOption("u209_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u209_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u209_s6_p1_opt1_1", "ahli / jagoan", "", R.drawable.art_person_guru, true),
             PictureOption("u209_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -35,8 +35,8 @@ val bab209Stage6Part1Exercises = listOf(
         audioToSpeak = "理科",
         pictureOptions = listOf(
             PictureOption("u209_s6_p1_opt2_1", "jurusan IPA / sains", "", R.drawable.art_edu_study, true),
-            PictureOption("u209_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u209_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u209_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u209_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab209Stage6Part1Exercises = listOf(
         correctAnswer = "perdana menteri",
         audioToSpeak = "总理",
         pictureOptions = listOf(
-            PictureOption("u209_s6_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u209_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u209_s6_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u209_s6_p1_q3_pc1_opt3", "perdana menteri", "", R.drawable.art_rel_uncle, true),
-            PictureOption("u209_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u209_s6_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab209Stage6Part2Exercises = listOf(
         correctAnswer = "jurusan IPA / sains",
         audioToSpeak = "理科",
         pictureOptions = listOf(
-            PictureOption("u209_s6_p2_opt1_1", "jurusan IPA / sains", "", R.drawable.art_edu_study, true),
             PictureOption("u209_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u209_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u209_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u209_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u209_s6_p2_opt1_1", "jurusan IPA / sains", "", R.drawable.art_edu_study, true),
+            PictureOption("u209_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab209Stage6Part2Exercises = listOf(
         audioToSpeak = "总理",
         pictureOptions = listOf(
             PictureOption("u209_s6_p2_opt2_1", "perdana menteri", "", R.drawable.art_rel_uncle, true),
-            PictureOption("u209_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u209_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u209_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u209_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u209_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab209Stage6Part2Exercises = listOf(
         correctAnswer = "ahli / jagoan",
         audioToSpeak = "高手",
         pictureOptions = listOf(
-            PictureOption("u209_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u209_s6_p2_q3_pc1_opt2", "ahli / jagoan", "", R.drawable.art_person_guru, true),
+            PictureOption("u209_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u209_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u209_s6_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )

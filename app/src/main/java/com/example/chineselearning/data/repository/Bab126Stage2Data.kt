@@ -17,10 +17,10 @@ val bab126Stage2Part1Exercises = listOf(
         correctAnswer = "punggung; menggendong",
         audioToSpeak = "背",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_opt1_1", "punggung; menggendong", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u126_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u126_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u126_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u126_s2_p1_opt1_1", "punggung; menggendong", "", R.drawable.art_med_healthy, true),
+            PictureOption("u126_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab126Stage2Part1Exercises = listOf(
         correctAnswer = "pinggang",
         audioToSpeak = "腰",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_opt2_1", "pinggang", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u126_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u126_s2_p1_opt2_1", "pinggang", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab126Stage2Part1Exercises = listOf(
         correctAnswer = "lambung, perut",
         audioToSpeak = "胃",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u126_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u126_s2_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u126_s2_p1_q3_pc1_opt3", "lambung, perut", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u126_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u126_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -169,8 +169,8 @@ val bab126Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u126_s2_p2_opt1_1", "pinggang", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u126_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u126_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u126_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u126_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u126_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab126Stage2Part2Exercises = listOf(
         correctAnswer = "lambung, perut",
         audioToSpeak = "胃",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p2_opt2_1", "lambung, perut", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u126_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u126_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u126_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u126_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u126_s2_p2_opt2_1", "lambung, perut", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u126_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab126Stage2Part2Exercises = listOf(
         correctAnswer = "punggung; menggendong",
         audioToSpeak = "背",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u126_s2_p2_q3_pc1_opt2", "punggung; menggendong", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s2_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u126_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u126_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u126_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u126_s2_p2_q3_pc1_opt2", "punggung; menggendong", "", R.drawable.art_med_healthy, true)
         )
     ),
     Exercise(

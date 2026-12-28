@@ -17,10 +17,10 @@ val bab136Stage7Part1Exercises = listOf(
         correctAnswer = "menggunting, memotong",
         audioToSpeak = "剪",
         pictureOptions = listOf(
-            PictureOption("u136_s7_p1_opt1_1", "menggunting, memotong", "", R.drawable.art_edu_classroom, true),
             PictureOption("u136_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u136_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u136_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u136_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u136_s7_p1_opt1_1", "menggunting, memotong", "", R.drawable.art_edu_classroom, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab136Stage7Part1Exercises = listOf(
         correctAnswer = "menggigit",
         audioToSpeak = "咬",
         pictureOptions = listOf(
+            PictureOption("u136_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u136_s7_p1_opt2_1", "menggigit", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u136_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u136_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u136_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u136_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab136Stage7Part2Exercises = listOf(
         correctAnswer = "menggunting, memotong",
         audioToSpeak = "剪",
         pictureOptions = listOf(
-            PictureOption("u136_s7_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u136_s7_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u136_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u136_s7_p2_q2_pc1_opt4", "menggunting, memotong", "", R.drawable.art_edu_classroom, true)
+            PictureOption("u136_s7_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u136_s7_p2_q2_pc1_opt4", "menggunting, memotong", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u136_s7_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

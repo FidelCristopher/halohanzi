@@ -18,9 +18,9 @@ val bab215Stage5Part1Exercises = listOf(
         audioToSpeak = "不耐烦",
         pictureOptions = listOf(
             PictureOption("u215_s5_p1_opt1_1", "tidak sabaran / jengkel", "", R.drawable.art_rel_care, true),
-            PictureOption("u215_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u215_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u215_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u215_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u215_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab215Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u215_s5_p1_opt2_1", "mengalami", "", R.drawable.art_nature_flower, true),
             PictureOption("u215_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u215_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u215_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u215_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u215_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab215Stage5Part1Exercises = listOf(
         correctAnswer = "menggoda / menghibur",
         audioToSpeak = "逗",
         pictureOptions = listOf(
-            PictureOption("u215_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u215_s5_p1_q3_pc1_opt2", "menggoda / menghibur", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u215_s5_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u215_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u215_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u215_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab215Stage5Part2Exercises = listOf(
         correctAnswer = "mengalami",
         audioToSpeak = "遭受",
         pictureOptions = listOf(
-            PictureOption("u215_s5_p2_opt1_1", "mengalami", "", R.drawable.art_nature_flower, true),
-            PictureOption("u215_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u215_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u215_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u215_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u215_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u215_s5_p2_opt1_1", "mengalami", "", R.drawable.art_nature_flower, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab215Stage5Part2Exercises = listOf(
         correctAnswer = "menggoda / menghibur",
         audioToSpeak = "逗",
         pictureOptions = listOf(
-            PictureOption("u215_s5_p2_opt2_1", "menggoda / menghibur", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u215_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u215_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u215_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u215_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u215_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u215_s5_p2_opt2_1", "menggoda / menghibur", "", R.drawable.art_trophy_celebration, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab215Stage5Part2Exercises = listOf(
         correctAnswer = "tidak sabaran / jengkel",
         audioToSpeak = "不耐烦",
         pictureOptions = listOf(
-            PictureOption("u215_s5_p2_q3_pc1_opt1", "tidak sabaran / jengkel", "", R.drawable.art_rel_care, true),
+            PictureOption("u215_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u215_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u215_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u215_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u215_s5_p2_q3_pc1_opt1", "tidak sabaran / jengkel", "", R.drawable.art_rel_care, true),
+            PictureOption("u215_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

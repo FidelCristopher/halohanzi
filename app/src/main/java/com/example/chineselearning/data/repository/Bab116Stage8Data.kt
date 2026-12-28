@@ -17,9 +17,9 @@ val bab116Stage8Part1Exercises = listOf(
         correctAnswer = "Setelan jas",
         audioToSpeak = "西装",
         pictureOptions = listOf(
-            PictureOption("u116_s8_p1_opt1_1", "Setelan jas", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u116_s8_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u116_s8_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u116_s8_p1_opt1_1", "Setelan jas", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u116_s8_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -34,8 +34,8 @@ val bab116Stage8Part1Exercises = listOf(
         correctAnswer = "Malam hari",
         audioToSpeak = "夜间",
         pictureOptions = listOf(
-            PictureOption("u116_s8_p1_opt2_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u116_s8_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u116_s8_p1_opt2_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u116_s8_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u116_s8_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -150,10 +150,10 @@ val bab116Stage8Part2Exercises = listOf(
         correctAnswer = "Malam hari",
         audioToSpeak = "夜间",
         pictureOptions = listOf(
-            PictureOption("u116_s8_p2_opt1_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u116_s8_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u116_s8_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u116_s8_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u116_s8_p2_opt1_1", "Malam hari", "", R.drawable.art_time_clock, true),
+            PictureOption("u116_s8_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u116_s8_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab116Stage8Part2Exercises = listOf(
         audioToSpeak = "西装",
         pictureOptions = listOf(
             PictureOption("u116_s8_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u116_s8_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u116_s8_p2_q2_pc1_opt2", "Setelan jas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u116_s8_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u116_s8_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u116_s8_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

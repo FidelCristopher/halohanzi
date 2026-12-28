@@ -18,9 +18,9 @@ val bab68Stage5Part1Exercises = listOf(
         audioToSpeak = "部分",
         pictureOptions = listOf(
             PictureOption("u68_s5_p1_opt1_1", "Bagian / porsi", "", R.drawable.art_time_clock, true),
+            PictureOption("u68_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u68_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u68_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u68_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u68_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab68Stage5Part1Exercises = listOf(
         correctAnswer = "Dibagi menjadi",
         audioToSpeak = "分为",
         pictureOptions = listOf(
-            PictureOption("u68_s5_p1_opt2_1", "Dibagi menjadi", "", R.drawable.art_time_clock, true),
-            PictureOption("u68_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u68_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u68_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u68_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u68_s5_p1_opt2_1", "Dibagi menjadi", "", R.drawable.art_time_clock, true),
+            PictureOption("u68_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab68Stage5Part1Exercises = listOf(
         correctAnswer = "Menetapkan / memesan",
         audioToSpeak = "定",
         pictureOptions = listOf(
-            PictureOption("u68_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u68_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u68_s5_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u68_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u68_s5_p1_q3_pc1_opt4", "Menetapkan / memesan", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -167,10 +167,10 @@ val bab68Stage5Part2Exercises = listOf(
         correctAnswer = "Dibagi menjadi",
         audioToSpeak = "分为",
         pictureOptions = listOf(
-            PictureOption("u68_s5_p2_opt1_1", "Dibagi menjadi", "", R.drawable.art_time_clock, true),
-            PictureOption("u68_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u68_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u68_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u68_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u68_s5_p2_opt1_1", "Dibagi menjadi", "", R.drawable.art_time_clock, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab68Stage5Part2Exercises = listOf(
         correctAnswer = "Menetapkan / memesan",
         audioToSpeak = "定",
         pictureOptions = listOf(
+            PictureOption("u68_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u68_s5_p2_opt2_1", "Menetapkan / memesan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u68_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u68_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u68_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u68_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab68Stage5Part2Exercises = listOf(
         audioToSpeak = "部分",
         pictureOptions = listOf(
             PictureOption("u68_s5_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u68_s5_p2_q3_pc1_opt2", "Bagian / porsi", "", R.drawable.art_time_clock, true),
             PictureOption("u68_s5_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u68_s5_p2_q3_pc1_opt2", "Bagian / porsi", "", R.drawable.art_time_clock, true),
             PictureOption("u68_s5_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
         )
     ),

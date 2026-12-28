@@ -20,8 +20,8 @@ val bab275Stage2Part1Exercises = listOf(
         audioToSpeak = "高峰",
         pictureOptions = listOf(
             PictureOption("u275_s2_p1_p1_1", "puncak / jam sibuk", "", R.drawable.art_city_village, true),
-            PictureOption("u275_s2_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u275_s2_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u275_s2_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u275_s2_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab275Stage2Part1Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山峰",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p1_p2_1", "puncak gunung", "", R.drawable.art_city_village, true),
-            PictureOption("u275_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u275_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u275_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u275_s2_p1_p2_1", "puncak gunung", "", R.drawable.art_city_village, true),
             PictureOption("u275_s2_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
@@ -67,10 +67,10 @@ val bab275Stage2Part1Exercises = listOf(
         correctAnswer = "konsisten / selalu",
         audioToSpeak = "一贯",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u275_s2_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u275_s2_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u275_s2_p1_q3_pc2_opt4", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true)
+            PictureOption("u275_s2_p1_q3_pc2_opt4", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s2_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山峰",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p2_p1_1", "puncak gunung", "", R.drawable.art_city_village, true),
             PictureOption("u275_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u275_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u275_s2_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u275_s2_p2_p1_1", "puncak gunung", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s2_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u275_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "titik akhir / garis finis",
         audioToSpeak = "终点",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_target_goal, true),
             PictureOption("u275_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u275_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u275_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_target_goal, true),
+            PictureOption("u275_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u275_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "menguasai dengan mahir",
         audioToSpeak = "精通",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p2_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u275_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u275_s2_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u275_s2_p2_q3_pc1_opt3", "menguasai dengan mahir", "", R.drawable.art_edu_study, true),
-            PictureOption("u275_s2_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u275_s2_p2_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u275_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "konsisten / selalu",
         audioToSpeak = "一贯",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p2_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u275_s2_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u275_s2_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u275_s2_p2_q3_pc2_opt4", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true)
+            PictureOption("u275_s2_p2_q3_pc2_opt4", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s2_p2_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u275_s2_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(

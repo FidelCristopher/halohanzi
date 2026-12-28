@@ -17,9 +17,9 @@ val bab168Stage1Part1Exercises = listOf(
         correctAnswer = "Sah / legal",
         audioToSpeak = "合法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p1_opt1_1", "Sah / legal", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u168_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u168_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u168_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u168_s1_p1_opt1_1", "Sah / legal", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u168_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab168Stage1Part1Exercises = listOf(
         correctAnswer = "Melanggar hukum",
         audioToSpeak = "违法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p1_opt2_1", "Melanggar hukum", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u168_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u168_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u168_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u168_s1_p1_opt2_1", "Melanggar hukum", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u168_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab168Stage1Part1Exercises = listOf(
         audioToSpeak = "罚",
         pictureOptions = listOf(
             PictureOption("u168_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u168_s1_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u168_s1_p1_q3_pc1_opt3", "Menghukum / mendenda", "", R.drawable.art_rel_couple, true),
-            PictureOption("u168_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u168_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u168_s1_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab168Stage1Part2Exercises = listOf(
         correctAnswer = "Melanggar hukum",
         audioToSpeak = "违法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p2_opt1_1", "Melanggar hukum", "", R.drawable.art_rel_care, true),
             PictureOption("u168_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u168_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u168_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u168_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u168_s1_p2_opt1_1", "Melanggar hukum", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab168Stage1Part2Exercises = listOf(
         audioToSpeak = "罚",
         pictureOptions = listOf(
             PictureOption("u168_s1_p2_opt2_1", "Menghukum / mendenda", "", R.drawable.art_rel_couple, true),
-            PictureOption("u168_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u168_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab168Stage1Part2Exercises = listOf(
         correctAnswer = "Sah / legal",
         audioToSpeak = "合法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u168_s1_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u168_s1_p2_q3_pc1_opt3", "Sah / legal", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u168_s1_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u168_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u168_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),

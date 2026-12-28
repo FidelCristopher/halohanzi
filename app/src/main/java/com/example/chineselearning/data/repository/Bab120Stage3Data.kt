@@ -18,9 +18,9 @@ val bab120Stage3Part1Exercises = listOf(
         audioToSpeak = "打断",
         pictureOptions = listOf(
             PictureOption("u120_s3_p1_opt1_1", "Menyela / memutus", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u120_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u120_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u120_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u120_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u120_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab120Stage3Part1Exercises = listOf(
         correctAnswer = "Memecahkan / mematahkan",
         audioToSpeak = "打破",
         pictureOptions = listOf(
-            PictureOption("u120_s3_p1_opt2_1", "Memecahkan / mematahkan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u120_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u120_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u120_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u120_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u120_s3_p1_opt2_1", "Memecahkan / mematahkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u120_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab120Stage3Part2Exercises = listOf(
         audioToSpeak = "打断",
         pictureOptions = listOf(
             PictureOption("u120_s3_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u120_s3_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u120_s3_p2_q2_pc1_opt2", "Menyela / memutus", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u120_s3_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u120_s3_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u120_s3_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab226Stage5Part1Exercises = listOf(
         correctAnswer = "belum tentu",
         audioToSpeak = "未必",
         pictureOptions = listOf(
-            PictureOption("u226_s5_p1_opt1_1", "belum tentu", "", R.drawable.art_gram_future, true),
             PictureOption("u226_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u226_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u226_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u226_s5_p1_opt1_1", "belum tentu", "", R.drawable.art_gram_future, true),
+            PictureOption("u226_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u226_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab226Stage5Part1Exercises = listOf(
         audioToSpeak = "算是",
         pictureOptions = listOf(
             PictureOption("u226_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u226_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u226_s5_p1_q3_pc1_opt4", "terhitung / bisa dibilang", "", R.drawable.art_edu_study, true),
             PictureOption("u226_s5_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u226_s5_p1_q3_pc1_opt4", "terhitung / bisa dibilang", "", R.drawable.art_edu_study, true)
+            PictureOption("u226_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab226Stage5Part2Exercises = listOf(
         correctAnswer = "sudahlah / lupakan saja",
         audioToSpeak = "算了",
         pictureOptions = listOf(
-            PictureOption("u226_s5_p2_opt1_1", "sudahlah / lupakan saja", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u226_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u226_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u226_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u226_s5_p2_opt1_1", "sudahlah / lupakan saja", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u226_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u226_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab226Stage5Part2Exercises = listOf(
         audioToSpeak = "算是",
         pictureOptions = listOf(
             PictureOption("u226_s5_p2_opt2_1", "terhitung / bisa dibilang", "", R.drawable.art_edu_study, true),
-            PictureOption("u226_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u226_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u226_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u226_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u226_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab226Stage5Part2Exercises = listOf(
         correctAnswer = "belum tentu",
         audioToSpeak = "未必",
         pictureOptions = listOf(
+            PictureOption("u226_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u226_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u226_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u226_s5_p2_q3_pc1_opt3", "belum tentu", "", R.drawable.art_gram_future, true),
-            PictureOption("u226_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u226_s5_p2_q3_pc1_opt3", "belum tentu", "", R.drawable.art_gram_future, true)
         )
     ),
     Exercise(

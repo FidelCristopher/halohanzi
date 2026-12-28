@@ -17,9 +17,9 @@ val bab72Stage4Part1Exercises = listOf(
         correctAnswer = "Memasuki / masuk",
         audioToSpeak = "进入",
         pictureOptions = listOf(
-            PictureOption("u72_s4_p1_opt1_1", "Memasuki / masuk", "", R.drawable.art_pos_in, true),
             PictureOption("u72_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u72_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u72_s4_p1_opt1_1", "Memasuki / masuk", "", R.drawable.art_pos_in, true),
             PictureOption("u72_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab72Stage4Part1Exercises = listOf(
         correctAnswer = "Melaksanakan / berlangsung",
         audioToSpeak = "进行",
         pictureOptions = listOf(
+            PictureOption("u72_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u72_s4_p1_opt2_1", "Melaksanakan / berlangsung", "", R.drawable.art_trans_go, true),
             PictureOption("u72_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u72_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u72_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab72Stage4Part1Exercises = listOf(
         correctAnswer = "Berbagai tempat",
         audioToSpeak = "各地",
         pictureOptions = listOf(
-            PictureOption("u72_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u72_s4_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u72_s4_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u72_s4_p1_q3_pc1_opt3", "Berbagai tempat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u72_s4_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u72_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab72Stage4Part2Exercises = listOf(
         correctAnswer = "Berbagai tempat",
         audioToSpeak = "各地",
         pictureOptions = listOf(
-            PictureOption("u72_s4_p2_opt2_1", "Berbagai tempat", "", R.drawable.art_tour_travel, true),
             PictureOption("u72_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u72_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u72_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u72_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u72_s4_p2_opt2_1", "Berbagai tempat", "", R.drawable.art_tour_travel, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab72Stage4Part2Exercises = listOf(
         correctAnswer = "Memasuki / masuk",
         audioToSpeak = "进入",
         pictureOptions = listOf(
-            PictureOption("u72_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u72_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u72_s4_p2_q3_pc1_opt2", "Memasuki / masuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u72_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u72_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u72_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u72_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

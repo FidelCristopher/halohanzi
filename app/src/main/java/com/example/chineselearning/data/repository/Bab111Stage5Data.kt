@@ -17,10 +17,10 @@ val bab111Stage5Part1Exercises = listOf(
         correctAnswer = "Bibi / ibu paruh baya",
         audioToSpeak = "大妈",
         pictureOptions = listOf(
-            PictureOption("u111_s5_p1_opt1_1", "Bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u111_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u111_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u111_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u111_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u111_s5_p1_opt1_1", "Bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u111_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab111Stage5Part1Exercises = listOf(
         correctAnswer = "Paman / kakek",
         audioToSpeak = "大爷",
         pictureOptions = listOf(
-            PictureOption("u111_s5_p1_opt2_1", "Paman / kakek", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u111_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u111_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u111_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u111_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u111_s5_p1_opt2_1", "Paman / kakek", "", R.drawable.art_fam_grandfather, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab111Stage5Part1Exercises = listOf(
         correctAnswer = "Kakek (pihak ibu)",
         audioToSpeak = "姥爷",
         pictureOptions = listOf(
-            PictureOption("u111_s5_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u111_s5_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u111_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u111_s5_p1_q3_pc1_opt4", "Kakek (pihak ibu)", "", R.drawable.art_fam_grandfather, true)
+            PictureOption("u111_s5_p1_q3_pc1_opt4", "Kakek (pihak ibu)", "", R.drawable.art_fam_grandfather, true),
+            PictureOption("u111_s5_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u111_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab111Stage5Part2Exercises = listOf(
         correctAnswer = "Kakek (pihak ibu)",
         audioToSpeak = "姥爷",
         pictureOptions = listOf(
+            PictureOption("u111_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u111_s5_p2_opt2_1", "Kakek (pihak ibu)", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u111_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u111_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u111_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u111_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab111Stage5Part2Exercises = listOf(
         correctAnswer = "Bibi / ibu paruh baya",
         audioToSpeak = "大妈",
         pictureOptions = listOf(
+            PictureOption("u111_s5_p2_q3_pc1_opt3", "Bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
             PictureOption("u111_s5_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u111_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u111_s5_p2_q3_pc1_opt3", "Bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
             PictureOption("u111_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),

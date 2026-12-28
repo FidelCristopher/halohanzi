@@ -19,10 +19,10 @@ val bab241Stage4Part1Exercises = listOf(
         correctAnswer = "memadukan / kombinasi",
         audioToSpeak = "搭配",
         pictureOptions = listOf(
-            PictureOption("u241_s4_p1_p1_1", "memadukan / kombinasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u241_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u241_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u241_s4_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u241_s4_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u241_s4_p1_p1_1", "memadukan / kombinasi", "", R.drawable.art_food_rice, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab241Stage4Part1Exercises = listOf(
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "配备",
         pictureOptions = listOf(
-            PictureOption("u241_s4_p1_p2_1", "melengkapi fasilitas", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u241_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u241_s4_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u241_s4_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u241_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u241_s4_p1_p2_1", "melengkapi fasilitas", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u241_s4_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -53,8 +53,8 @@ val bab241Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u241_s4_p1_q3_pc1_opt1", "pembagian kerja", "", R.drawable.art_work_office, true),
             PictureOption("u241_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u241_s4_p1_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u241_s4_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u241_s4_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u241_s4_p1_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab241Stage4Part1Exercises = listOf(
         audioToSpeak = "协调",
         pictureOptions = listOf(
             PictureOption("u241_s4_p1_q3_pc2_opt1", "berkoordinasi", "", R.drawable.art_social_discussion, true),
-            PictureOption("u241_s4_p1_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u241_s4_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u241_s4_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u241_s4_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u241_s4_p1_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab241Stage4Part2Exercises = listOf(
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "配备",
         pictureOptions = listOf(
-            PictureOption("u241_s4_p2_p1_1", "melengkapi fasilitas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u241_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u241_s4_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u241_s4_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u241_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u241_s4_p2_p1_1", "melengkapi fasilitas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u241_s4_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab241Stage4Part2Exercises = listOf(
         audioToSpeak = "分工",
         pictureOptions = listOf(
             PictureOption("u241_s4_p2_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u241_s4_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u241_s4_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u241_s4_p2_q3_pc1_opt3", "pembagian kerja", "", R.drawable.art_work_office, true),
-            PictureOption("u241_s4_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u241_s4_p2_q3_pc1_opt3", "pembagian kerja", "", R.drawable.art_work_office, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab241Stage4Part2Exercises = listOf(
         correctAnswer = "berkoordinasi",
         audioToSpeak = "协调",
         pictureOptions = listOf(
-            PictureOption("u241_s4_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u241_s4_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u241_s4_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u241_s4_p2_q3_pc2_opt3", "berkoordinasi", "", R.drawable.art_social_discussion, true),
-            PictureOption("u241_s4_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u241_s4_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u241_s4_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

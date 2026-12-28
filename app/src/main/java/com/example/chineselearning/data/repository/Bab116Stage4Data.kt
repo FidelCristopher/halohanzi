@@ -17,10 +17,10 @@ val bab116Stage4Part1Exercises = listOf(
         correctAnswer = "Dinding / tembok",
         audioToSpeak = "墙",
         pictureOptions = listOf(
-            PictureOption("u116_s4_p1_opt1_1", "Dinding / tembok", "", R.drawable.art_fam_home, true),
+            PictureOption("u116_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u116_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u116_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u116_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u116_s4_p1_opt1_1", "Dinding / tembok", "", R.drawable.art_fam_home, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab116Stage4Part1Exercises = listOf(
         correctAnswer = "Ambang jendela",
         audioToSpeak = "窗台",
         pictureOptions = listOf(
-            PictureOption("u116_s4_p1_opt2_1", "Ambang jendela", "", R.drawable.art_fam_room, true),
             PictureOption("u116_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u116_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u116_s4_p1_opt2_1", "Ambang jendela", "", R.drawable.art_fam_room, true),
             PictureOption("u116_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab116Stage4Part1Exercises = listOf(
         correctAnswer = "Bagian dalam / internal",
         audioToSpeak = "内部",
         pictureOptions = listOf(
-            PictureOption("u116_s4_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u116_s4_p1_q3_pc1_opt4", "Bagian dalam / internal", "", R.drawable.art_pos_in, true),
             PictureOption("u116_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u116_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u116_s4_p1_q3_pc1_opt4", "Bagian dalam / internal", "", R.drawable.art_pos_in, true)
+            PictureOption("u116_s4_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u116_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab116Stage4Part2Exercises = listOf(
         correctAnswer = "Ambang jendela",
         audioToSpeak = "窗台",
         pictureOptions = listOf(
-            PictureOption("u116_s4_p2_opt1_1", "Ambang jendela", "", R.drawable.art_fam_room, true),
-            PictureOption("u116_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u116_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u116_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u116_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u116_s4_p2_opt1_1", "Ambang jendela", "", R.drawable.art_fam_room, true),
+            PictureOption("u116_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab116Stage4Part2Exercises = listOf(
         correctAnswer = "Bagian dalam / internal",
         audioToSpeak = "内部",
         pictureOptions = listOf(
+            PictureOption("u116_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u116_s4_p2_opt2_1", "Bagian dalam / internal", "", R.drawable.art_pos_in, true),
             PictureOption("u116_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u116_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u116_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u116_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab116Stage4Part2Exercises = listOf(
         correctAnswer = "Dinding / tembok",
         audioToSpeak = "墙",
         pictureOptions = listOf(
-            PictureOption("u116_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u116_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u116_s4_p2_q3_pc1_opt2", "Dinding / tembok", "", R.drawable.art_fam_home, true),
             PictureOption("u116_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u116_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u116_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

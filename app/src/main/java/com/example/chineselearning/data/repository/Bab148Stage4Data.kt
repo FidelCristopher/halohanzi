@@ -17,10 +17,10 @@ val bab148Stage4Part1Exercises = listOf(
         correctAnswer = "Kaligrafi",
         audioToSpeak = "书法",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p1_opt1_1", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u148_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u148_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u148_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u148_s4_p1_opt1_1", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u148_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u148_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab148Stage4Part1Exercises = listOf(
         correctAnswer = "Membalik / menerjemahkan",
         audioToSpeak = "翻",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p1_opt2_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u148_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u148_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u148_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u148_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u148_s4_p1_opt2_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u148_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab148Stage4Part1Exercises = listOf(
         correctAnswer = "Khas / unik milik",
         audioToSpeak = "特有",
         pictureOptions = listOf(
+            PictureOption("u148_s4_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_cake, false),
             PictureOption("u148_s4_p1_q3_pc1_opt1", "Khas / unik milik", "", R.drawable.art_food_noodles, true),
             PictureOption("u148_s4_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u148_s4_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u148_s4_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_cake, false)
+            PictureOption("u148_s4_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab148Stage4Part2Exercises = listOf(
         correctAnswer = "Membalik / menerjemahkan",
         audioToSpeak = "翻",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p2_opt1_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u148_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u148_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u148_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u148_s4_p2_opt1_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u148_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab148Stage4Part2Exercises = listOf(
         correctAnswer = "Kaligrafi",
         audioToSpeak = "书法",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u148_s4_p2_q3_pc1_opt2", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u148_s4_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u148_s4_p2_q3_pc1_opt2", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u148_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u148_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),

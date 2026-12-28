@@ -17,10 +17,10 @@ val bab210Stage7Part1Exercises = listOf(
         correctAnswer = "lumpur / tanah liat",
         audioToSpeak = "泥",
         pictureOptions = listOf(
-            PictureOption("u210_s7_p1_opt1_1", "lumpur / tanah liat", "", R.drawable.art_nature_flower, true),
             PictureOption("u210_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u210_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u210_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u210_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u210_s7_p1_opt1_1", "lumpur / tanah liat", "", R.drawable.art_nature_flower, true),
+            PictureOption("u210_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab210Stage7Part1Exercises = listOf(
         correctAnswer = "menyiram / memercikkan air",
         audioToSpeak = "泼",
         pictureOptions = listOf(
-            PictureOption("u210_s7_p1_opt2_1", "menyiram / memercikkan air", "", R.drawable.art_weather_rain, true),
+            PictureOption("u210_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u210_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u210_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u210_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u210_s7_p1_opt2_1", "menyiram / memercikkan air", "", R.drawable.art_weather_rain, true),
+            PictureOption("u210_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -150,9 +150,9 @@ val bab210Stage7Part2Exercises = listOf(
         correctAnswer = "menyiram / memercikkan air",
         audioToSpeak = "泼",
         pictureOptions = listOf(
+            PictureOption("u210_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u210_s7_p2_opt1_1", "menyiram / memercikkan air", "", R.drawable.art_weather_rain, true),
             PictureOption("u210_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u210_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u210_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab210Stage7Part2Exercises = listOf(
         correctAnswer = "lumpur / tanah liat",
         audioToSpeak = "泥",
         pictureOptions = listOf(
-            PictureOption("u210_s7_p2_q2_pc1_opt1", "lumpur / tanah liat", "", R.drawable.art_nature_flower, true),
-            PictureOption("u210_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u210_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u210_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u210_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u210_s7_p2_q2_pc1_opt1", "lumpur / tanah liat", "", R.drawable.art_nature_flower, true),
+            PictureOption("u210_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

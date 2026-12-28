@@ -17,10 +17,10 @@ val bab128Stage3Part1Exercises = listOf(
         correctAnswer = "kurang, tidak cukup",
         audioToSpeak = "不足",
         pictureOptions = listOf(
-            PictureOption("u128_s3_p1_opt1_1", "kurang, tidak cukup", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u128_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u128_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u128_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u128_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u128_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u128_s3_p1_opt1_1", "kurang, tidak cukup", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab128Stage3Part1Exercises = listOf(
         correctAnswer = "buruk, tidak sehat",
         audioToSpeak = "不良",
         pictureOptions = listOf(
+            PictureOption("u128_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u128_s3_p1_opt2_1", "buruk, tidak sehat", "", R.drawable.art_med_healthy, true),
             PictureOption("u128_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u128_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u128_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u128_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab128Stage3Part1Exercises = listOf(
         audioToSpeak = "不符",
         pictureOptions = listOf(
             PictureOption("u128_s3_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u128_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u128_s3_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u128_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u128_s3_p1_q3_pc1_opt4", "tidak sesuai", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
@@ -168,9 +168,9 @@ val bab128Stage3Part2Exercises = listOf(
         audioToSpeak = "不良",
         pictureOptions = listOf(
             PictureOption("u128_s3_p2_opt1_1", "buruk, tidak sehat", "", R.drawable.art_med_healthy, true),
-            PictureOption("u128_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u128_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u128_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u128_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u128_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab128Stage3Part2Exercises = listOf(
         correctAnswer = "tidak sesuai",
         audioToSpeak = "不符",
         pictureOptions = listOf(
-            PictureOption("u128_s3_p2_opt2_1", "tidak sesuai", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u128_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u128_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u128_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u128_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u128_s3_p2_opt2_1", "tidak sesuai", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u128_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab128Stage3Part2Exercises = listOf(
         correctAnswer = "kurang, tidak cukup",
         audioToSpeak = "不足",
         pictureOptions = listOf(
-            PictureOption("u128_s3_p2_q3_pc1_opt1", "kurang, tidak cukup", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u128_s3_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u128_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u128_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u128_s3_p2_q3_pc1_opt1", "kurang, tidak cukup", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u128_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u128_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

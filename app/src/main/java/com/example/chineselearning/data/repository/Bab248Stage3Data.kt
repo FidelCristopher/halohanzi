@@ -35,9 +35,9 @@ val bab248Stage3Part1Exercises = listOf(
         correctAnswer = "merenovasi / mengubah",
         audioToSpeak = "改造",
         pictureOptions = listOf(
-            PictureOption("u248_s3_p1_p2_1", "merenovasi / mengubah", "", R.drawable.art_edu_study, true),
-            PictureOption("u248_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u248_s3_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u248_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u248_s3_p1_p2_1", "merenovasi / mengubah", "", R.drawable.art_edu_study, true),
             PictureOption("u248_s3_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab248Stage3Part1Exercises = listOf(
         correctAnswer = "kebijakan",
         audioToSpeak = "政策",
         pictureOptions = listOf(
-            PictureOption("u248_s3_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u248_s3_p1_q3_pc1_opt2", "kebijakan", "", R.drawable.art_law_court, true),
             PictureOption("u248_s3_p1_q3_pc1_opt3", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u248_s3_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u248_s3_p1_q3_pc1_opt2", "kebijakan", "", R.drawable.art_law_court, true),
+            PictureOption("u248_s3_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u248_s3_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab248Stage3Part1Exercises = listOf(
         correctAnswer = "resmi (pemerintah/lembaga)",
         audioToSpeak = "官方",
         pictureOptions = listOf(
-            PictureOption("u248_s3_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u248_s3_p1_q3_pc2_opt2", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u248_s3_p1_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u248_s3_p1_q3_pc2_opt4", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true)
+            PictureOption("u248_s3_p1_q3_pc2_opt4", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true),
+            PictureOption("u248_s3_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab248Stage3Part2Exercises = listOf(
         audioToSpeak = "改造",
         pictureOptions = listOf(
             PictureOption("u248_s3_p2_p1_1", "merenovasi / mengubah", "", R.drawable.art_tour_travel, true),
-            PictureOption("u248_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u248_s3_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u248_s3_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u248_s3_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u248_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab248Stage3Part2Exercises = listOf(
         audioToSpeak = "推测",
         pictureOptions = listOf(
             PictureOption("u248_s3_p2_p2_1", "memperkirakan / menduga", "", R.drawable.art_two_friends, true),
+            PictureOption("u248_s3_p2_p2_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u248_s3_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u248_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u248_s3_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u248_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab248Stage3Part2Exercises = listOf(
         correctAnswer = "kebijakan",
         audioToSpeak = "政策",
         pictureOptions = listOf(
-            PictureOption("u248_s3_p2_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u248_s3_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u248_s3_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u248_s3_p2_q3_pc1_opt3", "kebijakan", "", R.drawable.art_law_court, true),
-            PictureOption("u248_s3_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u248_s3_p2_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u248_s3_p2_q3_pc1_opt3", "kebijakan", "", R.drawable.art_law_court, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab248Stage3Part2Exercises = listOf(
         correctAnswer = "resmi (pemerintah/lembaga)",
         audioToSpeak = "官方",
         pictureOptions = listOf(
+            PictureOption("u248_s3_p2_q3_pc2_opt4", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u248_s3_p2_q3_pc2_opt1", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true),
             PictureOption("u248_s3_p2_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u248_s3_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u248_s3_p2_q3_pc2_opt4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u248_s3_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

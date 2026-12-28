@@ -18,9 +18,9 @@ val bab145Stage3Part1Exercises = listOf(
         audioToSpeak = "红",
         pictureOptions = listOf(
             PictureOption("u145_s3_p1_opt1_1", "merah", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u145_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u145_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u145_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u145_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u145_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab145Stage3Part1Exercises = listOf(
         correctAnswer = "timun",
         audioToSpeak = "黄瓜",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u145_s3_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u145_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u145_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u145_s3_p1_q3_pc1_opt4", "timun", "", R.drawable.art_med_healthy, true)
         )
     ),
@@ -167,10 +167,10 @@ val bab145Stage3Part2Exercises = listOf(
         correctAnswer = "ungu",
         audioToSpeak = "紫",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p2_opt1_1", "ungu", "", R.drawable.art_med_healthy, true),
+            PictureOption("u145_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u145_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u145_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u145_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u145_s3_p2_opt1_1", "ungu", "", R.drawable.art_med_healthy, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab145Stage3Part2Exercises = listOf(
         correctAnswer = "timun",
         audioToSpeak = "黄瓜",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p2_opt2_1", "timun", "", R.drawable.art_med_healthy, true),
-            PictureOption("u145_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u145_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u145_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u145_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u145_s3_p2_opt2_1", "timun", "", R.drawable.art_med_healthy, true),
+            PictureOption("u145_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab145Stage3Part2Exercises = listOf(
         correctAnswer = "merah",
         audioToSpeak = "红",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u145_s3_p2_q3_pc1_opt2", "merah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u145_s3_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u145_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u145_s3_p2_q3_pc1_opt2", "merah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u145_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u145_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

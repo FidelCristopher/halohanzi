@@ -19,8 +19,8 @@ val bab187Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u187_s6_p1_opt1_1", "belum pernah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u187_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u187_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u187_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u187_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u187_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab187Stage6Part1Exercises = listOf(
         correctAnswer = "tiada henti / amat sangat",
         audioToSpeak = "不已",
         pictureOptions = listOf(
-            PictureOption("u187_s6_p1_opt2_1", "tiada henti / amat sangat", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u187_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u187_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u187_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u187_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u187_s6_p1_opt2_1", "tiada henti / amat sangat", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab187Stage6Part1Exercises = listOf(
         correctAnswer = "tidak berhasil / masa sih",
         audioToSpeak = "不成",
         pictureOptions = listOf(
-            PictureOption("u187_s6_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u187_s6_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u187_s6_p1_q3_pc1_opt3", "tidak berhasil / masa sih", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u187_s6_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u187_s6_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u187_s6_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u187_s6_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab187Stage6Part2Exercises = listOf(
         correctAnswer = "tiada henti / amat sangat",
         audioToSpeak = "不已",
         pictureOptions = listOf(
-            PictureOption("u187_s6_p2_opt1_1", "tiada henti / amat sangat", "", R.drawable.art_rel_care, true),
             PictureOption("u187_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u187_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u187_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u187_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u187_s6_p2_opt1_1", "tiada henti / amat sangat", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab187Stage6Part2Exercises = listOf(
         correctAnswer = "tidak berhasil / masa sih",
         audioToSpeak = "不成",
         pictureOptions = listOf(
-            PictureOption("u187_s6_p2_opt2_1", "tidak berhasil / masa sih", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u187_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u187_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u187_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u187_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u187_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u187_s6_p2_opt2_1", "tidak berhasil / masa sih", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab187Stage6Part2Exercises = listOf(
         correctAnswer = "belum pernah",
         audioToSpeak = "不曾",
         pictureOptions = listOf(
+            PictureOption("u187_s6_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u187_s6_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u187_s6_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u187_s6_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u187_s6_p2_q3_pc1_opt4", "belum pernah", "", R.drawable.art_expr_oh_my, true)
         )
     ),

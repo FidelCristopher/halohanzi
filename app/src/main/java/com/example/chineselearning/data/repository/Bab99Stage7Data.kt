@@ -17,10 +17,10 @@ val bab99Stage7Part1Exercises = listOf(
         correctAnswer = "Ini",
         audioToSpeak = "此",
         pictureOptions = listOf(
-            PictureOption("u99_s7_p1_opt1_1", "Ini", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u99_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u99_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u99_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u99_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u99_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u99_s7_p1_opt1_1", "Ini", "", R.drawable.art_edu_notebook, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab99Stage7Part1Exercises = listOf(
         correctAnswer = "Anggur",
         audioToSpeak = "葡萄",
         pictureOptions = listOf(
-            PictureOption("u99_s7_p1_opt2_1", "Anggur", "", R.drawable.art_edu_study, true),
-            PictureOption("u99_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u99_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u99_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u99_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u99_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u99_s7_p1_opt2_1", "Anggur", "", R.drawable.art_edu_study, true)
         )
     ),
 
@@ -152,8 +152,8 @@ val bab99Stage7Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u99_s7_p2_opt1_1", "Anggur", "", R.drawable.art_edu_classroom, true),
             PictureOption("u99_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u99_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u99_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u99_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u99_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab99Stage7Part2Exercises = listOf(
         correctAnswer = "Ini",
         audioToSpeak = "此",
         pictureOptions = listOf(
-            PictureOption("u99_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u99_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u99_s7_p2_q2_pc1_opt3", "Ini", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u99_s7_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u99_s7_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u99_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u99_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

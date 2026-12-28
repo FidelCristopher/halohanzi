@@ -18,9 +18,9 @@ val bab229Stage6Part1Exercises = listOf(
         audioToSpeak = "不安",
         pictureOptions = listOf(
             PictureOption("u229_s6_p1_opt1_1", "gelisah / tidak tenang", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u229_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u229_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u229_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u229_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u229_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab229Stage6Part1Exercises = listOf(
         correctAnswer = "di mana-mana / di segala hal",
         audioToSpeak = "处处",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p1_opt2_1", "di mana-mana / di segala hal", "", R.drawable.art_rel_care, true),
             PictureOption("u229_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u229_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u229_s6_p1_opt2_1", "di mana-mana / di segala hal", "", R.drawable.art_rel_care, true),
             PictureOption("u229_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab229Stage6Part1Exercises = listOf(
         correctAnswer = "diam-diam",
         audioToSpeak = "偷偷",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u229_s6_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u229_s6_p1_q3_pc1_opt4", "diam-diam", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u229_s6_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u229_s6_p1_q3_pc1_opt4", "diam-diam", "", R.drawable.art_expr_shh_quiet, true)
+            PictureOption("u229_s6_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab229Stage6Part2Exercises = listOf(
         correctAnswer = "di mana-mana / di segala hal",
         audioToSpeak = "处处",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p2_opt1_1", "di mana-mana / di segala hal", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u229_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u229_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u229_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u229_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u229_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u229_s6_p2_opt1_1", "di mana-mana / di segala hal", "", R.drawable.art_rel_neighbor, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab229Stage6Part2Exercises = listOf(
         correctAnswer = "diam-diam",
         audioToSpeak = "偷偷",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p2_opt2_1", "diam-diam", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u229_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u229_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u229_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u229_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u229_s6_p2_opt2_1", "diam-diam", "", R.drawable.art_expr_shh_quiet, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab229Stage6Part2Exercises = listOf(
         correctAnswer = "gelisah / tidak tenang",
         audioToSpeak = "不安",
         pictureOptions = listOf(
+            PictureOption("u229_s6_p2_q3_pc1_opt3", "gelisah / tidak tenang", "", R.drawable.art_emotion_worry, true),
             PictureOption("u229_s6_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u229_s6_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u229_s6_p2_q3_pc1_opt3", "gelisah / tidak tenang", "", R.drawable.art_emotion_worry, true),
             PictureOption("u229_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),

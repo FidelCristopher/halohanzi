@@ -19,10 +19,10 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "es / dingin",
         audioToSpeak = "冰",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p1_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u34_s7_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u34_s7_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u34_s7_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u34_s7_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u34_s7_p1_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "es krim",
         audioToSpeak = "冰激凌",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p1_p2_1", "es krim", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s7_p1_p2_4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u34_s7_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u34_s7_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u34_s7_p1_p2_4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u34_s7_p1_p2_1", "es krim", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s7_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "kue tart / cake",
         audioToSpeak = "蛋糕",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p1_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u34_s7_p1_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u34_s7_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u34_s7_p1_q3_pc1_opt3", "kue tart / cake", "", R.drawable.art_food_cake, true),
-            PictureOption("u34_s7_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u34_s7_p1_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u34_s7_p1_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "kenyang",
         audioToSpeak = "饱",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p1_q3_pc2_opt1", "kenyang", "", R.drawable.art_action_eat, true),
-            PictureOption("u34_s7_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u34_s7_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u34_s7_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u34_s7_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u34_s7_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u34_s7_p1_q3_pc2_opt1", "kenyang", "", R.drawable.art_action_eat, true)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "es / dingin",
         audioToSpeak = "冰",
         pictureOptions = listOf(
+            PictureOption("u34_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u34_s7_p2_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u34_s7_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u34_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u34_s7_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "es krim",
         audioToSpeak = "冰激凌",
         pictureOptions = listOf(
+            PictureOption("u34_s7_p2_p2_4", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u34_s7_p2_p2_1", "es krim", "", R.drawable.art_food_cake, true),
-            PictureOption("u34_s7_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u34_s7_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u34_s7_p2_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u34_s7_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "kue tart / cake",
         audioToSpeak = "蛋糕",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p2_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u34_s7_p2_q3_pc1_opt2", "kue tart / cake", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s7_p2_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u34_s7_p2_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u34_s7_p2_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u34_s7_p2_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u34_s7_p2_q3_pc1_opt2", "kue tart / cake", "", R.drawable.art_food_cake, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "kenyang",
         audioToSpeak = "饱",
         pictureOptions = listOf(
-            PictureOption("u34_s7_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u34_s7_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u34_s7_p2_q3_pc2_opt3", "kenyang", "", R.drawable.art_action_eat, true),
-            PictureOption("u34_s7_p2_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u34_s7_p2_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u34_s7_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u34_s7_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

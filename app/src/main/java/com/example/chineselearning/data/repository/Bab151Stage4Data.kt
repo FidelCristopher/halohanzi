@@ -17,10 +17,10 @@ val bab151Stage4Part1Exercises = listOf(
         correctAnswer = "Mendaftar / mencatat",
         audioToSpeak = "登记",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p1_opt1_1", "Mendaftar / mencatat", "", R.drawable.art_edu_notebook, true),
             PictureOption("u151_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u151_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u151_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u151_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u151_s4_p1_opt1_1", "Mendaftar / mencatat", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u151_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab151Stage4Part1Exercises = listOf(
         correctAnswer = "Mendaftar akun / registrasi",
         audioToSpeak = "注册",
         pictureOptions = listOf(
+            PictureOption("u151_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u151_s4_p1_opt2_1", "Mendaftar akun / registrasi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u151_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u151_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u151_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u151_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab151Stage4Part1Exercises = listOf(
         correctAnswer = "Mencatat sejarah",
         audioToSpeak = "记载",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u151_s4_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u151_s4_p1_q3_pc1_opt3", "Mencatat sejarah", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u151_s4_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u151_s4_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u151_s4_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u151_s4_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab151Stage4Part2Exercises = listOf(
         correctAnswer = "Mendaftar akun / registrasi",
         audioToSpeak = "注册",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt1_1", "Mendaftar akun / registrasi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u151_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u151_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u151_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u151_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u151_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u151_s4_p2_opt1_1", "Mendaftar akun / registrasi", "", R.drawable.art_work_clipboard, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab151Stage4Part2Exercises = listOf(
         correctAnswer = "Mencatat sejarah",
         audioToSpeak = "记载",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt2_1", "Mencatat sejarah", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u151_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u151_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u151_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u151_s4_p2_opt2_1", "Mencatat sejarah", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u151_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u151_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab151Stage4Part2Exercises = listOf(
         correctAnswer = "Mendaftar / mencatat",
         audioToSpeak = "登记",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u151_s4_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u151_s4_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u151_s4_p2_q3_pc1_opt4", "Mendaftar / mencatat", "", R.drawable.art_edu_notebook, true)
+            PictureOption("u151_s4_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u151_s4_p2_q3_pc1_opt4", "Mendaftar / mencatat", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u151_s4_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

@@ -17,9 +17,9 @@ val bab157Stage5Part1Exercises = listOf(
         correctAnswer = "Magang",
         audioToSpeak = "实习",
         pictureOptions = listOf(
+            PictureOption("u157_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u157_s5_p1_opt1_1", "Magang", "", R.drawable.art_edu_study, true),
             PictureOption("u157_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u157_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u157_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab157Stage5Part1Exercises = listOf(
         correctAnswer = "Mengoperasikan",
         audioToSpeak = "操作",
         pictureOptions = listOf(
+            PictureOption("u157_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u157_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u157_s5_p1_q3_pc1_opt2", "Mengoperasikan", "", R.drawable.art_sport_soccer, true),
             PictureOption("u157_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u157_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u157_s5_p1_q3_pc1_opt2", "Mengoperasikan", "", R.drawable.art_sport_soccer, true)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab157Stage5Part2Exercises = listOf(
         correctAnswer = "Mengoperasikan",
         audioToSpeak = "操作",
         pictureOptions = listOf(
-            PictureOption("u157_s5_p2_opt2_1", "Mengoperasikan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u157_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u157_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u157_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u157_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u157_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u157_s5_p2_opt2_1", "Mengoperasikan", "", R.drawable.art_sport_soccer, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab157Stage5Part2Exercises = listOf(
         correctAnswer = "Magang",
         audioToSpeak = "实习",
         pictureOptions = listOf(
-            PictureOption("u157_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u157_s5_p2_q3_pc1_opt2", "Magang", "", R.drawable.art_edu_study, true),
             PictureOption("u157_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u157_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u157_s5_p2_q3_pc1_opt2", "Magang", "", R.drawable.art_edu_study, true),
+            PictureOption("u157_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u157_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

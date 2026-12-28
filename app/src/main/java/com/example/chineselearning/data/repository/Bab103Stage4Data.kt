@@ -17,10 +17,10 @@ val bab103Stage4Part1Exercises = listOf(
         correctAnswer = "Jika / seandainya",
         audioToSpeak = "要是",
         pictureOptions = listOf(
-            PictureOption("u103_s4_p1_opt1_1", "Jika / seandainya", "", R.drawable.art_digi_internet, true),
-            PictureOption("u103_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u103_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u103_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u103_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u103_s4_p1_opt1_1", "Jika / seandainya", "", R.drawable.art_digi_internet, true),
+            PictureOption("u103_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab103Stage4Part1Exercises = listOf(
         correctAnswer = "Jika tidak",
         audioToSpeak = "否则",
         pictureOptions = listOf(
-            PictureOption("u103_s4_p1_opt2_1", "Jika tidak", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u103_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u103_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u103_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u103_s4_p1_opt2_1", "Jika tidak", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u103_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u103_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab103Stage4Part1Exercises = listOf(
         audioToSpeak = "不管",
         pictureOptions = listOf(
             PictureOption("u103_s4_p1_q3_pc1_opt1", "Bagaimanapun / tak peduli", "", R.drawable.art_rel_care, true),
+            PictureOption("u103_s4_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s4_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u103_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u103_s4_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u103_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab103Stage4Part2Exercises = listOf(
         correctAnswer = "Jika tidak",
         audioToSpeak = "否则",
         pictureOptions = listOf(
+            PictureOption("u103_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s4_p2_opt1_1", "Jika tidak", "", R.drawable.art_edu_school, true),
             PictureOption("u103_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u103_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -185,8 +185,8 @@ val bab103Stage4Part2Exercises = listOf(
         audioToSpeak = "不管",
         pictureOptions = listOf(
             PictureOption("u103_s4_p2_opt2_1", "Bagaimanapun / tak peduli", "", R.drawable.art_rel_care, true),
-            PictureOption("u103_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u103_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab103Stage4Part2Exercises = listOf(
         correctAnswer = "Jika / seandainya",
         audioToSpeak = "要是",
         pictureOptions = listOf(
-            PictureOption("u103_s4_p2_q3_pc1_opt1", "Jika / seandainya", "", R.drawable.art_digi_internet, true),
+            PictureOption("u103_s4_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u103_s4_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u103_s4_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u103_s4_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u103_s4_p2_q3_pc1_opt1", "Jika / seandainya", "", R.drawable.art_digi_internet, true),
+            PictureOption("u103_s4_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

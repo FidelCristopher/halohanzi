@@ -17,10 +17,10 @@ val bab206Stage7Part1Exercises = listOf(
         correctAnswer = "karena / sebab",
         audioToSpeak = "因",
         pictureOptions = listOf(
-            PictureOption("u206_s7_p1_opt1_1", "karena / sebab", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u206_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u206_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u206_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u206_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u206_s7_p1_opt1_1", "karena / sebab", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u206_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab206Stage7Part2Exercises = listOf(
         correctAnswer = "bab (buku) / stempel",
         audioToSpeak = "章",
         pictureOptions = listOf(
+            PictureOption("u206_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u206_s7_p2_opt1_1", "bab (buku) / stempel", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u206_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u206_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u206_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u206_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab206Stage7Part2Exercises = listOf(
         correctAnswer = "karena / sebab",
         audioToSpeak = "因",
         pictureOptions = listOf(
-            PictureOption("u206_s7_p2_q2_pc1_opt1", "karena / sebab", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u206_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u206_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u206_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u206_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u206_s7_p2_q2_pc1_opt1", "karena / sebab", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u206_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

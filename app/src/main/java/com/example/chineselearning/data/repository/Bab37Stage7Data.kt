@@ -19,9 +19,9 @@ val bab37Stage7Part1Exercises = listOf(
         correctAnswer = "tepi jalan",
         audioToSpeak = "路边",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p1_p1_1", "tepi jalan", "", R.drawable.art_city_plaza, true),
             PictureOption("u37_s7_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u37_s7_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u37_s7_p1_p1_1", "tepi jalan", "", R.drawable.art_city_plaza, true),
             PictureOption("u37_s7_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab37Stage7Part1Exercises = listOf(
         correctAnswer = "persimpangan",
         audioToSpeak = "路口",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p1_p2_1", "persimpangan", "", R.drawable.art_city_plaza, true),
             PictureOption("u37_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u37_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u37_s7_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u37_s7_p1_p2_4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u37_s7_p1_p2_1", "persimpangan", "", R.drawable.art_city_plaza, true),
+            PictureOption("u37_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab37Stage7Part1Exercises = listOf(
         correctAnswer = "timur",
         audioToSpeak = "东",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u37_s7_p1_q3_pc1_opt4", "timur", "", R.drawable.art_pos_right, true),
             PictureOption("u37_s7_p1_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u37_s7_p1_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u37_s7_p1_q3_pc1_opt4", "timur", "", R.drawable.art_pos_right, true)
+            PictureOption("u37_s7_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab37Stage7Part1Exercises = listOf(
         audioToSpeak = "东方",
         pictureOptions = listOf(
             PictureOption("u37_s7_p1_q3_pc2_opt1", "arah timur", "", R.drawable.art_gram_future, true),
+            PictureOption("u37_s7_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u37_s7_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u37_s7_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u37_s7_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u37_s7_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab37Stage7Part2Exercises = listOf(
         correctAnswer = "tepi jalan",
         audioToSpeak = "路边",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p2_p1_1", "tepi jalan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u37_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u37_s7_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u37_s7_p2_p1_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u37_s7_p2_p1_1", "tepi jalan", "", R.drawable.art_city_plaza, true),
+            PictureOption("u37_s7_p2_p1_4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u37_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab37Stage7Part2Exercises = listOf(
         correctAnswer = "persimpangan",
         audioToSpeak = "路口",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p2_p2_1", "persimpangan", "", R.drawable.art_city_plaza, true),
             PictureOption("u37_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u37_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u37_s7_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
+            PictureOption("u37_s7_p2_p2_1", "persimpangan", "", R.drawable.art_city_plaza, true),
+            PictureOption("u37_s7_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u37_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab37Stage7Part2Exercises = listOf(
         correctAnswer = "timur",
         audioToSpeak = "东",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p2_q3_pc1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u37_s7_p2_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u37_s7_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u37_s7_p2_q3_pc1_opt3", "timur", "", R.drawable.art_pos_right, true),
-            PictureOption("u37_s7_p2_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+            PictureOption("u37_s7_p2_q3_pc1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u37_s7_p2_q3_pc1_opt3", "timur", "", R.drawable.art_pos_right, true)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab37Stage7Part2Exercises = listOf(
         correctAnswer = "arah timur",
         audioToSpeak = "东方",
         pictureOptions = listOf(
-            PictureOption("u37_s7_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u37_s7_p2_q3_pc2_opt2", "arah timur", "", R.drawable.art_gram_future, true),
             PictureOption("u37_s7_p2_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u37_s7_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u37_s7_p2_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),

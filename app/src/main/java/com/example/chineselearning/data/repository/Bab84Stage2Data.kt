@@ -17,10 +17,10 @@ val bab84Stage2Part1Exercises = listOf(
         correctAnswer = "Desa",
         audioToSpeak = "村",
         pictureOptions = listOf(
-            PictureOption("u84_s2_p1_opt1_1", "Desa", "", R.drawable.art_fam_home, true),
             PictureOption("u84_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u84_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u84_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u84_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u84_s2_p1_opt1_1", "Desa", "", R.drawable.art_fam_home, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab84Stage2Part1Exercises = listOf(
         audioToSpeak = "厨房",
         pictureOptions = listOf(
             PictureOption("u84_s2_p1_opt2_1", "Dapur", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u84_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u84_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u84_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u84_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u84_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab84Stage2Part1Exercises = listOf(
         correctAnswer = "Halaman rumah",
         audioToSpeak = "院子",
         pictureOptions = listOf(
-            PictureOption("u84_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u84_s2_p1_q3_pc1_opt2", "Halaman rumah", "", R.drawable.art_edu_school, true),
             PictureOption("u84_s2_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u84_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u84_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u84_s2_p1_q3_pc1_opt2", "Halaman rumah", "", R.drawable.art_edu_school, true),
+            PictureOption("u84_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab84Stage2Part2Exercises = listOf(
         correctAnswer = "Dapur",
         audioToSpeak = "厨房",
         pictureOptions = listOf(
-            PictureOption("u84_s2_p2_opt1_1", "Dapur", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u84_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u84_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u84_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u84_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u84_s2_p2_opt1_1", "Dapur", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u84_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab84Stage2Part2Exercises = listOf(
         correctAnswer = "Halaman rumah",
         audioToSpeak = "院子",
         pictureOptions = listOf(
-            PictureOption("u84_s2_p2_opt2_1", "Halaman rumah", "", R.drawable.art_edu_school, true),
             PictureOption("u84_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u84_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u84_s2_p2_opt2_1", "Halaman rumah", "", R.drawable.art_edu_school, true),
             PictureOption("u84_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab84Stage2Part2Exercises = listOf(
         correctAnswer = "Desa",
         audioToSpeak = "村",
         pictureOptions = listOf(
+            PictureOption("u84_s2_p2_q3_pc1_opt4", "Desa", "", R.drawable.art_fam_home, true),
             PictureOption("u84_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u84_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u84_s2_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u84_s2_p2_q3_pc1_opt4", "Desa", "", R.drawable.art_fam_home, true)
+            PictureOption("u84_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

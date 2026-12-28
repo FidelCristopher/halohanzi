@@ -17,10 +17,10 @@ val bab97Stage3Part1Exercises = listOf(
         correctAnswer = "Jenis kelamin",
         audioToSpeak = "性别",
         pictureOptions = listOf(
-            PictureOption("u97_s3_p1_opt1_1", "Jenis kelamin", "", R.drawable.art_food_noodles, true),
-            PictureOption("u97_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u97_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u97_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u97_s3_p1_opt1_1", "Jenis kelamin", "", R.drawable.art_food_noodles, true),
+            PictureOption("u97_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u97_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab97Stage3Part1Exercises = listOf(
         correctAnswer = "Pria / laki-laki",
         audioToSpeak = "男性",
         pictureOptions = listOf(
-            PictureOption("u97_s3_p1_opt2_1", "Pria / laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u97_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u97_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u97_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u97_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u97_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u97_s3_p1_opt2_1", "Pria / laki-laki", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab97Stage3Part1Exercises = listOf(
         correctAnswer = "Wanita / perempuan",
         audioToSpeak = "女性",
         pictureOptions = listOf(
+            PictureOption("u97_s3_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u97_s3_p1_q3_pc1_opt1", "Wanita / perempuan", "", R.drawable.art_child_girl, true),
             PictureOption("u97_s3_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u97_s3_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u97_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab97Stage3Part2Exercises = listOf(
         correctAnswer = "Pria / laki-laki",
         audioToSpeak = "男性",
         pictureOptions = listOf(
-            PictureOption("u97_s3_p2_opt1_1", "Pria / laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u97_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u97_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u97_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u97_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u97_s3_p2_opt1_1", "Pria / laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u97_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab97Stage3Part2Exercises = listOf(
         correctAnswer = "Wanita / perempuan",
         audioToSpeak = "女性",
         pictureOptions = listOf(
-            PictureOption("u97_s3_p2_opt2_1", "Wanita / perempuan", "", R.drawable.art_child_girl, true),
-            PictureOption("u97_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u97_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u97_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u97_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u97_s3_p2_opt2_1", "Wanita / perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u97_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab97Stage3Part2Exercises = listOf(
         correctAnswer = "Jenis kelamin",
         audioToSpeak = "性别",
         pictureOptions = listOf(
+            PictureOption("u97_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u97_s3_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u97_s3_p2_q3_pc1_opt2", "Jenis kelamin", "", R.drawable.art_food_noodles, true),
             PictureOption("u97_s3_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u97_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u97_s3_p2_q3_pc1_opt2", "Jenis kelamin", "", R.drawable.art_food_noodles, true)
         )
     ),
     Exercise(

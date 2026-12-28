@@ -17,10 +17,10 @@ val bab94Stage4Part1Exercises = listOf(
         correctAnswer = "Alam semesta",
         audioToSpeak = "大自然",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p1_opt1_1", "Alam semesta", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u94_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u94_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u94_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u94_s4_p1_opt1_1", "Alam semesta", "", R.drawable.art_nature_flower, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab94Stage4Part1Exercises = listOf(
         correctAnswer = "Awan",
         audioToSpeak = "云",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p1_opt2_1", "Awan", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u94_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u94_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u94_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u94_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u94_s4_p1_opt2_1", "Awan", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u94_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab94Stage4Part1Exercises = listOf(
         audioToSpeak = "吹",
         pictureOptions = listOf(
             PictureOption("u94_s4_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u94_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u94_s4_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u94_s4_p1_q3_pc1_opt3", "Bertiup / meniup", "", R.drawable.art_etq_bow, true),
-            PictureOption("u94_s4_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u94_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -169,8 +169,8 @@ val bab94Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u94_s4_p2_opt1_1", "Awan", "", R.drawable.art_weather_sunny, true),
             PictureOption("u94_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u94_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u94_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u94_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u94_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab94Stage4Part2Exercises = listOf(
         correctAnswer = "Bertiup / meniup",
         audioToSpeak = "吹",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p2_opt2_1", "Bertiup / meniup", "", R.drawable.art_etq_bow, true),
             PictureOption("u94_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u94_s4_p2_opt2_1", "Bertiup / meniup", "", R.drawable.art_etq_bow, true),
             PictureOption("u94_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u94_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -201,8 +201,8 @@ val bab94Stage4Part2Exercises = listOf(
         correctAnswer = "Alam semesta",
         audioToSpeak = "大自然",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u94_s4_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u94_s4_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u94_s4_p2_q3_pc1_opt3", "Alam semesta", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )

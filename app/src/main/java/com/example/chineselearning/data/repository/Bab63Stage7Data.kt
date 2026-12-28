@@ -17,10 +17,10 @@ val bab63Stage7Part1Exercises = listOf(
         correctAnswer = "Orang tua",
         audioToSpeak = "父母",
         pictureOptions = listOf(
-            PictureOption("u63_s7_p1_opt1_1", "Orang tua", "", R.drawable.art_fam_father, true),
-            PictureOption("u63_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u63_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u63_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u63_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u63_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u63_s7_p1_opt1_1", "Orang tua", "", R.drawable.art_fam_father, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab63Stage7Part1Exercises = listOf(
         correctAnswer = "Satuan 50 gram (tael)",
         audioToSpeak = "两",
         pictureOptions = listOf(
-            PictureOption("u63_s7_p1_opt2_1", "Satuan 50 gram (tael)", "", R.drawable.art_pos_left, true),
-            PictureOption("u63_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u63_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u63_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u63_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u63_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u63_s7_p1_opt2_1", "Satuan 50 gram (tael)", "", R.drawable.art_pos_left, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab63Stage7Part2Exercises = listOf(
         correctAnswer = "Orang tua",
         audioToSpeak = "父母",
         pictureOptions = listOf(
+            PictureOption("u63_s7_p2_q2_pc1_opt4", "Orang tua", "", R.drawable.art_fam_father, true),
             PictureOption("u63_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u63_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u63_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u63_s7_p2_q2_pc1_opt4", "Orang tua", "", R.drawable.art_fam_father, true)
+            PictureOption("u63_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab112Stage4Part1Exercises = listOf(
         correctAnswer = "Memuji",
         audioToSpeak = "称赞",
         pictureOptions = listOf(
-            PictureOption("u112_s4_p1_opt1_1", "Memuji", "", R.drawable.art_eval_trophy, true),
             PictureOption("u112_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u112_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u112_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u112_s4_p1_opt1_1", "Memuji", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u112_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u112_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab112Stage4Part1Exercises = listOf(
         correctAnswer = "Antarpribadi",
         audioToSpeak = "人际",
         pictureOptions = listOf(
-            PictureOption("u112_s4_p1_opt2_1", "Antarpribadi", "", R.drawable.art_rel_care, true),
-            PictureOption("u112_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u112_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u112_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u112_s4_p1_opt2_1", "Antarpribadi", "", R.drawable.art_rel_care, true),
+            PictureOption("u112_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u112_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab112Stage4Part2Exercises = listOf(
         audioToSpeak = "人际",
         pictureOptions = listOf(
             PictureOption("u112_s4_p2_opt1_1", "Antarpribadi", "", R.drawable.art_rel_care, true),
-            PictureOption("u112_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u112_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u112_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u112_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u112_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 

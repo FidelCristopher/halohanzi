@@ -35,10 +35,10 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s2_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u261_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u261_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u261_s2_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "konsep / prinsip",
         audioToSpeak = "理念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s2_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u261_s2_p1_q3_pc1_opt2", "konsep / prinsip", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s2_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u261_s2_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u261_s2_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s2_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "alur pemikiran",
         audioToSpeak = "思路",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p1_q3_pc2_opt1", "alur pemikiran", "", R.drawable.art_edu_study, true),
             PictureOption("u261_s2_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s2_p1_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u261_s2_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+            PictureOption("u261_s2_p1_q3_pc2_opt1", "alur pemikiran", "", R.drawable.art_edu_study, true),
+            PictureOption("u261_s2_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u261_s2_p1_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u261_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u261_s2_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s2_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u261_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "berkhayal / fantasi",
         audioToSpeak = "幻想",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u261_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u261_s2_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u261_s2_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "konsep / prinsip",
         audioToSpeak = "理念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u261_s2_p2_q3_pc1_opt2", "konsep / prinsip", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s2_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u261_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u261_s2_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u261_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s2_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "alur pemikiran",
         audioToSpeak = "思路",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s2_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u261_s2_p2_q3_pc2_opt3", "alur pemikiran", "", R.drawable.art_edu_study, true),
-            PictureOption("u261_s2_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+            PictureOption("u261_s2_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u261_s2_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s2_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(

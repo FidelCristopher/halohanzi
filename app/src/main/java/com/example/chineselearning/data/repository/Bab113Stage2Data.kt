@@ -17,10 +17,10 @@ val bab113Stage2Part1Exercises = listOf(
         correctAnswer = "Konflik / kontradiksi",
         audioToSpeak = "矛盾",
         pictureOptions = listOf(
+            PictureOption("u113_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u113_s2_p1_opt1_1", "Konflik / kontradiksi", "", R.drawable.art_mod_wrong, true),
             PictureOption("u113_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u113_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u113_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u113_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab113Stage2Part1Exercises = listOf(
         correctAnswer = "Menyalahkan / aneh",
         audioToSpeak = "怪",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p1_opt2_1", "Menyalahkan / aneh", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u113_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u113_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u113_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u113_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u113_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u113_s2_p1_opt2_1", "Menyalahkan / aneh", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab113Stage2Part1Exercises = listOf(
         correctAnswer = "Meredakan / meringankan",
         audioToSpeak = "缓解",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u113_s2_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u113_s2_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u113_s2_p1_q3_pc1_opt3", "Meredakan / meringankan", "", R.drawable.art_action_eat, true),
-            PictureOption("u113_s2_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u113_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab113Stage2Part2Exercises = listOf(
         correctAnswer = "Meredakan / meringankan",
         audioToSpeak = "缓解",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p2_opt2_1", "Meredakan / meringankan", "", R.drawable.art_action_eat, true),
             PictureOption("u113_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u113_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u113_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u113_s2_p2_opt2_1", "Meredakan / meringankan", "", R.drawable.art_action_eat, true),
+            PictureOption("u113_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u113_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab113Stage2Part2Exercises = listOf(
         correctAnswer = "Konflik / kontradiksi",
         audioToSpeak = "矛盾",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p2_q3_pc1_opt1", "Konflik / kontradiksi", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u113_s2_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u113_s2_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u113_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u113_s2_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u113_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u113_s2_p2_q3_pc1_opt1", "Konflik / kontradiksi", "", R.drawable.art_mod_wrong, true)
         )
     ),
     Exercise(

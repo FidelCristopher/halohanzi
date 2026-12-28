@@ -18,9 +18,9 @@ val bab139Stage3Part1Exercises = listOf(
         audioToSpeak = "宠物",
         pictureOptions = listOf(
             PictureOption("u139_s3_p1_opt1_1", "hewan peliharaan", "", R.drawable.art_nature_bird, true),
-            PictureOption("u139_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u139_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u139_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u139_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u139_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab139Stage3Part1Exercises = listOf(
         correctAnswer = "ular",
         audioToSpeak = "蛇",
         pictureOptions = listOf(
+            PictureOption("u139_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u139_s3_p1_opt2_1", "ular", "", R.drawable.art_cal_today, true),
-            PictureOption("u139_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u139_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u139_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u139_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab139Stage3Part1Exercises = listOf(
         audioToSpeak = "灵活",
         pictureOptions = listOf(
             PictureOption("u139_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u139_s3_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u139_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u139_s3_p1_q3_pc1_opt4", "lincah, gesit, fleksibel", "", R.drawable.art_gram_speedometer, true)
+            PictureOption("u139_s3_p1_q3_pc1_opt4", "lincah, gesit, fleksibel", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u139_s3_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab139Stage3Part2Exercises = listOf(
         correctAnswer = "ular",
         audioToSpeak = "蛇",
         pictureOptions = listOf(
-            PictureOption("u139_s3_p2_opt1_1", "ular", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u139_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u139_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u139_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u139_s3_p2_opt1_1", "ular", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u139_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u139_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab139Stage3Part2Exercises = listOf(
         correctAnswer = "lincah, gesit, fleksibel",
         audioToSpeak = "灵活",
         pictureOptions = listOf(
-            PictureOption("u139_s3_p2_opt2_1", "lincah, gesit, fleksibel", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u139_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u139_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u139_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u139_s3_p2_opt2_1", "lincah, gesit, fleksibel", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u139_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),

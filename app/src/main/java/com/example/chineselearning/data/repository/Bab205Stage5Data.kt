@@ -17,10 +17,10 @@ val bab205Stage5Part1Exercises = listOf(
         correctAnswer = "lokasi",
         audioToSpeak = "场地",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p1_opt1_1", "lokasi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u205_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u205_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u205_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u205_s5_p1_opt1_1", "lokasi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u205_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u205_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab205Stage5Part1Exercises = listOf(
         correctAnswer = "bagian (tubuh/benda)",
         audioToSpeak = "部位",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p1_opt2_1", "bagian (tubuh/benda)", "", R.drawable.art_med_healthy, true),
+            PictureOption("u205_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u205_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u205_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u205_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u205_s5_p1_opt2_1", "bagian (tubuh/benda)", "", R.drawable.art_med_healthy, true),
+            PictureOption("u205_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -51,8 +51,8 @@ val bab205Stage5Part1Exercises = listOf(
         correctAnswer = "benturan",
         audioToSpeak = "碰撞",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u205_s5_p1_q3_pc1_opt2", "benturan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u205_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u205_s5_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u205_s5_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -167,10 +167,10 @@ val bab205Stage5Part2Exercises = listOf(
         correctAnswer = "bagian (tubuh/benda)",
         audioToSpeak = "部位",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p2_opt1_1", "bagian (tubuh/benda)", "", R.drawable.art_med_healthy, true),
             PictureOption("u205_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u205_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u205_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u205_s5_p2_opt1_1", "bagian (tubuh/benda)", "", R.drawable.art_med_healthy, true),
+            PictureOption("u205_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u205_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab205Stage5Part2Exercises = listOf(
         correctAnswer = "benturan",
         audioToSpeak = "碰撞",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p2_opt2_1", "benturan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u205_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u205_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u205_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u205_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u205_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u205_s5_p2_opt2_1", "benturan", "", R.drawable.art_edu_notebook, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab205Stage5Part2Exercises = listOf(
         correctAnswer = "lokasi",
         audioToSpeak = "场地",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p2_q3_pc1_opt1", "lokasi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u205_s5_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u205_s5_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u205_s5_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u205_s5_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u205_s5_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u205_s5_p2_q3_pc1_opt1", "lokasi", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(

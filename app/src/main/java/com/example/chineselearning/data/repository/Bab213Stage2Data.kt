@@ -17,10 +17,10 @@ val bab213Stage2Part1Exercises = listOf(
         correctAnswer = "medali",
         audioToSpeak = "奖牌",
         pictureOptions = listOf(
-            PictureOption("u213_s2_p1_opt1_1", "medali", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u213_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u213_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u213_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u213_s2_p1_opt1_1", "medali", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u213_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u213_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab213Stage2Part1Exercises = listOf(
         correctAnswer = "juara ketiga",
         audioToSpeak = "季军",
         pictureOptions = listOf(
-            PictureOption("u213_s2_p1_opt2_1", "juara ketiga", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u213_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u213_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u213_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u213_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u213_s2_p1_opt2_1", "juara ketiga", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u213_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab213Stage2Part1Exercises = listOf(
         correctAnswer = "senam (olahraga)",
         audioToSpeak = "体操",
         pictureOptions = listOf(
-            PictureOption("u213_s2_p1_q3_pc1_opt1", "senam (olahraga)", "", R.drawable.art_sport_soccer, true),
             PictureOption("u213_s2_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u213_s2_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u213_s2_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u213_s2_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u213_s2_p1_q3_pc1_opt1", "senam (olahraga)", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u213_s2_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab213Stage2Part2Exercises = listOf(
         audioToSpeak = "季军",
         pictureOptions = listOf(
             PictureOption("u213_s2_p2_opt1_1", "juara ketiga", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u213_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u213_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u213_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u213_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab213Stage2Part2Exercises = listOf(
         audioToSpeak = "体操",
         pictureOptions = listOf(
             PictureOption("u213_s2_p2_opt2_1", "senam (olahraga)", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u213_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u213_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u213_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u213_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u213_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab213Stage2Part2Exercises = listOf(
         correctAnswer = "medali",
         audioToSpeak = "奖牌",
         pictureOptions = listOf(
+            PictureOption("u213_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u213_s2_p2_q3_pc1_opt1", "medali", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u213_s2_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u213_s2_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u213_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u213_s2_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

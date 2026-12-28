@@ -17,10 +17,10 @@ val bab83Stage2Part1Exercises = listOf(
         correctAnswer = "Bepergian / berwisata",
         audioToSpeak = "旅行",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p1_opt1_1", "Bepergian / berwisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u83_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u83_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u83_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u83_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u83_s2_p1_opt1_1", "Bepergian / berwisata", "", R.drawable.art_tour_travel, true),
+            PictureOption("u83_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab83Stage2Part1Exercises = listOf(
         audioToSpeak = "度假",
         pictureOptions = listOf(
             PictureOption("u83_s2_p1_opt2_1", "Berlibur", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u83_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u83_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u83_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u83_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u83_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab83Stage2Part1Exercises = listOf(
         correctAnswer = "Pemandu wisata",
         audioToSpeak = "导游",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u83_s2_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u83_s2_p1_q3_pc1_opt4", "Pemandu wisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u83_s2_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u83_s2_p1_q3_pc1_opt4", "Pemandu wisata", "", R.drawable.art_tour_travel, true)
+            PictureOption("u83_s2_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u83_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab83Stage2Part2Exercises = listOf(
         correctAnswer = "Pemandu wisata",
         audioToSpeak = "导游",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p2_opt2_1", "Pemandu wisata", "", R.drawable.art_tour_travel, true),
+            PictureOption("u83_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u83_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u83_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u83_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u83_s2_p2_opt2_1", "Pemandu wisata", "", R.drawable.art_tour_travel, true),
+            PictureOption("u83_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab83Stage2Part2Exercises = listOf(
         correctAnswer = "Bepergian / berwisata",
         audioToSpeak = "旅行",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p2_q3_pc1_opt1", "Bepergian / berwisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u83_s2_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u83_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u83_s2_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u83_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u83_s2_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u83_s2_p2_q3_pc1_opt1", "Bepergian / berwisata", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(

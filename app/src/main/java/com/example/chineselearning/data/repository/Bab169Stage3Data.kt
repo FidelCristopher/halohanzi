@@ -17,10 +17,10 @@ val bab169Stage3Part1Exercises = listOf(
         correctAnswer = "Reformasi / pembaruan",
         audioToSpeak = "改革",
         pictureOptions = listOf(
-            PictureOption("u169_s3_p1_opt1_1", "Reformasi / pembaruan", "", R.drawable.art_etq_bow, true),
-            PictureOption("u169_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u169_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u169_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u169_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u169_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u169_s3_p1_opt1_1", "Reformasi / pembaruan", "", R.drawable.art_etq_bow, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab169Stage3Part1Exercises = listOf(
         audioToSpeak = "改进",
         pictureOptions = listOf(
             PictureOption("u169_s3_p1_opt2_1", "Menyempurnakan", "", R.drawable.art_pos_in, true),
-            PictureOption("u169_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u169_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u169_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u169_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u169_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab169Stage3Part2Exercises = listOf(
         correctAnswer = "Menyempurnakan",
         audioToSpeak = "改进",
         pictureOptions = listOf(
-            PictureOption("u169_s3_p2_opt1_1", "Menyempurnakan", "", R.drawable.art_pos_in, true),
             PictureOption("u169_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u169_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u169_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u169_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u169_s3_p2_opt1_1", "Menyempurnakan", "", R.drawable.art_pos_in, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab169Stage3Part2Exercises = listOf(
         correctAnswer = "Memperbaiki kondisi",
         audioToSpeak = "改善",
         pictureOptions = listOf(
-            PictureOption("u169_s3_p2_opt2_1", "Memperbaiki kondisi", "", R.drawable.art_digi_internet, true),
             PictureOption("u169_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u169_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u169_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u169_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u169_s3_p2_opt2_1", "Memperbaiki kondisi", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab169Stage3Part2Exercises = listOf(
         audioToSpeak = "改革",
         pictureOptions = listOf(
             PictureOption("u169_s3_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u169_s3_p2_q3_pc1_opt2", "Reformasi / pembaruan", "", R.drawable.art_etq_bow, true),
             PictureOption("u169_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u169_s3_p2_q3_pc1_opt2", "Reformasi / pembaruan", "", R.drawable.art_etq_bow, true),
             PictureOption("u169_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

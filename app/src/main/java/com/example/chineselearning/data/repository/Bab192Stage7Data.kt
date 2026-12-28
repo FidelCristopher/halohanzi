@@ -17,9 +17,9 @@ val bab192Stage7Part1Exercises = listOf(
         correctAnswer = "busuk / empuk sekali / rusak",
         audioToSpeak = "烂",
         pictureOptions = listOf(
-            PictureOption("u192_s7_p1_opt1_1", "busuk / empuk sekali / rusak", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u192_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u192_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u192_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u192_s7_p1_opt1_1", "busuk / empuk sekali / rusak", "", R.drawable.art_mod_wrong, true),
             PictureOption("u192_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab192Stage7Part1Exercises = listOf(
         correctAnswer = "menangkap",
         audioToSpeak = "捉",
         pictureOptions = listOf(
-            PictureOption("u192_s7_p1_opt2_1", "menangkap", "", R.drawable.art_eval_trophy, true),
             PictureOption("u192_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u192_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u192_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u192_s7_p1_opt2_1", "menangkap", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u192_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u192_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -150,9 +150,9 @@ val bab192Stage7Part2Exercises = listOf(
         correctAnswer = "menangkap",
         audioToSpeak = "捉",
         pictureOptions = listOf(
-            PictureOption("u192_s7_p2_opt1_1", "menangkap", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u192_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u192_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u192_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u192_s7_p2_opt1_1", "menangkap", "", R.drawable.art_eval_trophy, true),
             PictureOption("u192_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -167,8 +167,8 @@ val bab192Stage7Part2Exercises = listOf(
         correctAnswer = "busuk / empuk sekali / rusak",
         audioToSpeak = "烂",
         pictureOptions = listOf(
-            PictureOption("u192_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u192_s7_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u192_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u192_s7_p2_q2_pc1_opt3", "busuk / empuk sekali / rusak", "", R.drawable.art_mod_wrong, true),
             PictureOption("u192_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )

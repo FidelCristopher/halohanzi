@@ -17,10 +17,10 @@ val bab138Stage5Part1Exercises = listOf(
         correctAnswer = "begitu, demikian",
         audioToSpeak = "如此",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p1_opt1_1", "begitu, demikian", "", R.drawable.art_food_noodles, true),
             PictureOption("u138_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u138_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u138_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u138_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u138_s5_p1_opt1_1", "begitu, demikian", "", R.drawable.art_food_noodles, true)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab138Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u138_s5_p1_opt2_1", "kemudian, tak lama kemudian", "", R.drawable.art_edu_notebook, true),
             PictureOption("u138_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u138_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u138_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u138_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u138_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab138Stage5Part1Exercises = listOf(
         correctAnswer = "asing, tidak dikenal",
         audioToSpeak = "陌生",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p1_q3_pc1_opt1", "asing, tidak dikenal", "", R.drawable.art_person_murid, true),
             PictureOption("u138_s5_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u138_s5_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u138_s5_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u138_s5_p1_q3_pc1_opt1", "asing, tidak dikenal", "", R.drawable.art_person_murid, true),
+            PictureOption("u138_s5_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u138_s5_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab138Stage5Part2Exercises = listOf(
         correctAnswer = "kemudian, tak lama kemudian",
         audioToSpeak = "随后",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p2_opt1_1", "kemudian, tak lama kemudian", "", R.drawable.art_edu_school, true),
-            PictureOption("u138_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u138_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u138_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u138_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u138_s5_p2_opt1_1", "kemudian, tak lama kemudian", "", R.drawable.art_edu_school, true),
+            PictureOption("u138_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab138Stage5Part2Exercises = listOf(
         correctAnswer = "asing, tidak dikenal",
         audioToSpeak = "陌生",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p2_opt2_1", "asing, tidak dikenal", "", R.drawable.art_person_murid, true),
-            PictureOption("u138_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u138_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u138_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u138_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u138_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u138_s5_p2_opt2_1", "asing, tidak dikenal", "", R.drawable.art_person_murid, true)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab138Stage5Part2Exercises = listOf(
         audioToSpeak = "如此",
         pictureOptions = listOf(
             PictureOption("u138_s5_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u138_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u138_s5_p2_q3_pc1_opt2", "begitu, demikian", "", R.drawable.art_food_noodles, true),
-            PictureOption("u138_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u138_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u138_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

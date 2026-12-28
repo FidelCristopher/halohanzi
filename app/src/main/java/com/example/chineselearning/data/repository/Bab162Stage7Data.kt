@@ -17,9 +17,9 @@ val bab162Stage7Part1Exercises = listOf(
         correctAnswer = "Gang tradisional / hutong",
         audioToSpeak = "胡同",
         pictureOptions = listOf(
-            PictureOption("u162_s7_p1_opt1_1", "Gang tradisional / hutong", "", R.drawable.art_body_face, true),
             PictureOption("u162_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u162_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u162_s7_p1_opt1_1", "Gang tradisional / hutong", "", R.drawable.art_body_face, true),
             PictureOption("u162_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab162Stage7Part1Exercises = listOf(
         correctAnswer = "Jelek / buruk rupa",
         audioToSpeak = "丑",
         pictureOptions = listOf(
-            PictureOption("u162_s7_p1_opt2_1", "Jelek / buruk rupa", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u162_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u162_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u162_s7_p1_opt2_1", "Jelek / buruk rupa", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u162_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -150,8 +150,8 @@ val bab162Stage7Part2Exercises = listOf(
         correctAnswer = "Jelek / buruk rupa",
         audioToSpeak = "丑",
         pictureOptions = listOf(
-            PictureOption("u162_s7_p2_opt1_1", "Jelek / buruk rupa", "", R.drawable.art_digi_internet, true),
             PictureOption("u162_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u162_s7_p2_opt1_1", "Jelek / buruk rupa", "", R.drawable.art_digi_internet, true),
             PictureOption("u162_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u162_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -167,10 +167,10 @@ val bab162Stage7Part2Exercises = listOf(
         correctAnswer = "Gang tradisional / hutong",
         audioToSpeak = "胡同",
         pictureOptions = listOf(
-            PictureOption("u162_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u162_s7_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u162_s7_p2_q2_pc1_opt4", "Gang tradisional / hutong", "", R.drawable.art_body_face, true),
             PictureOption("u162_s7_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u162_s7_p2_q2_pc1_opt4", "Gang tradisional / hutong", "", R.drawable.art_body_face, true)
+            PictureOption("u162_s7_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u162_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

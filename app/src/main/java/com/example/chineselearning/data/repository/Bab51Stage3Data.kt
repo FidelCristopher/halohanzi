@@ -19,10 +19,10 @@ val bab51Stage3Part1Exercises = listOf(
         correctAnswer = "mendesak / buru-buru",
         audioToSpeak = "急",
         pictureOptions = listOf(
-            PictureOption("u51_s3_p1_p1_1", "mendesak / buru-buru", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u51_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u51_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u51_s3_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u51_s3_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u51_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u51_s3_p1_p1_1", "mendesak / buru-buru", "", R.drawable.art_gram_speedometer, true)
         )
     ),
     Exercise(
@@ -35,8 +35,8 @@ val bab51Stage3Part1Exercises = listOf(
         correctAnswer = "menangis",
         audioToSpeak = "哭",
         pictureOptions = listOf(
-            PictureOption("u51_s3_p1_p2_1", "menangis", "", R.drawable.art_body_mouth, true),
             PictureOption("u51_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u51_s3_p1_p2_1", "menangis", "", R.drawable.art_body_mouth, true),
             PictureOption("u51_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u51_s3_p1_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
@@ -53,8 +53,8 @@ val bab51Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u51_s3_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u51_s3_p1_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u51_s3_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u51_s3_p1_q3_pc1_opt4", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true)
+            PictureOption("u51_s3_p1_q3_pc1_opt4", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u51_s3_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab51Stage3Part1Exercises = listOf(
         correctAnswer = "sedih / duka",
         audioToSpeak = "难过",
         pictureOptions = listOf(
+            PictureOption("u51_s3_p1_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u51_s3_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u51_s3_p1_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u51_s3_p1_q3_pc2_opt3", "sedih / duka", "", R.drawable.art_expr_sigh, true),
-            PictureOption("u51_s3_p1_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u51_s3_p1_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab51Stage3Part2Exercises = listOf(
         correctAnswer = "menangis",
         audioToSpeak = "哭",
         pictureOptions = listOf(
+            PictureOption("u51_s3_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u51_s3_p2_p1_1", "menangis", "", R.drawable.art_body_mouth, true),
-            PictureOption("u51_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u51_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u51_s3_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u51_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab51Stage3Part2Exercises = listOf(
         correctAnswer = "sedih / duka",
         audioToSpeak = "难过",
         pictureOptions = listOf(
-            PictureOption("u51_s3_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u51_s3_p2_q3_pc2_opt2", "sedih / duka", "", R.drawable.art_expr_sigh, true),
-            PictureOption("u51_s3_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u51_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u51_s3_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u51_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u51_s3_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(

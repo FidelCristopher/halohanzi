@@ -19,10 +19,10 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "mengklik",
         audioToSpeak = "点击",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p1_p1_1", "mengklik", "", R.drawable.art_time_clock, true),
-            PictureOption("u269_s5_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u269_s5_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u269_s5_p1_p1_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u269_s5_p1_p1_4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u269_s5_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u269_s5_p1_p1_1", "mengklik", "", R.drawable.art_time_clock, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "menyalakan api / membakar semangat",
         audioToSpeak = "点燃",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p1_p2_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u269_s5_p1_p2_4", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u269_s5_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u269_s5_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u269_s5_p1_p2_4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u269_s5_p1_p2_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "masa kini / zaman sekarang",
         audioToSpeak = "当今",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u269_s5_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u269_s5_p1_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u269_s5_p1_q3_pc1_opt4", "masa kini / zaman sekarang", "", R.drawable.art_time_clock, true)
+            PictureOption("u269_s5_p1_q3_pc1_opt4", "masa kini / zaman sekarang", "", R.drawable.art_time_clock, true),
+            PictureOption("u269_s5_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u269_s5_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -67,8 +67,8 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "sepanjang tahun",
         audioToSpeak = "常年",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u269_s5_p1_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u269_s5_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u269_s5_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u269_s5_p1_q3_pc2_opt4", "sepanjang tahun", "", R.drawable.art_cal_week_cycle, true)
         )
@@ -189,10 +189,10 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "menyalakan api / membakar semangat",
         audioToSpeak = "点燃",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p2_p1_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true),
-            PictureOption("u269_s5_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u269_s5_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u269_s5_p2_p1_4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u269_s5_p2_p1_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u269_s5_p2_p1_4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u269_s5_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "masa remaja / pubertas",
         audioToSpeak = "青春期",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p2_p2_1", "masa remaja / pubertas", "", R.drawable.art_child_boy, true),
             PictureOption("u269_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s5_p2_p2_3", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u269_s5_p2_p2_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+            PictureOption("u269_s5_p2_p2_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u269_s5_p2_p2_1", "masa remaja / pubertas", "", R.drawable.art_child_boy, true),
+            PictureOption("u269_s5_p2_p2_3", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "masa kini / zaman sekarang",
         audioToSpeak = "当今",
         pictureOptions = listOf(
-            PictureOption("u269_s5_p2_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u269_s5_p2_q3_pc1_opt2", "masa kini / zaman sekarang", "", R.drawable.art_time_clock, true),
             PictureOption("u269_s5_p2_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u269_s5_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u269_s5_p2_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u269_s5_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u269_s5_p2_q3_pc1_opt2", "masa kini / zaman sekarang", "", R.drawable.art_time_clock, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "sepanjang tahun",
         audioToSpeak = "常年",
         pictureOptions = listOf(
+            PictureOption("u269_s5_p2_q3_pc2_opt4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u269_s5_p2_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u269_s5_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u269_s5_p2_q3_pc2_opt3", "sepanjang tahun", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u269_s5_p2_q3_pc2_opt4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u269_s5_p2_q3_pc2_opt3", "sepanjang tahun", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
     Exercise(

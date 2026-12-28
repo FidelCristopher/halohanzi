@@ -17,10 +17,10 @@ val bab128Stage1Part1Exercises = listOf(
         correctAnswer = "penyakit",
         audioToSpeak = "疾病",
         pictureOptions = listOf(
-            PictureOption("u128_s1_p1_opt1_1", "penyakit", "", R.drawable.art_med_headache, true),
             PictureOption("u128_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u128_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u128_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u128_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u128_s1_p1_opt1_1", "penyakit", "", R.drawable.art_med_headache, true),
+            PictureOption("u128_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab128Stage1Part1Exercises = listOf(
         correctAnswer = "kondisi penyakit",
         audioToSpeak = "病情",
         pictureOptions = listOf(
-            PictureOption("u128_s1_p1_opt2_1", "kondisi penyakit", "", R.drawable.art_med_headache, true),
-            PictureOption("u128_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u128_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u128_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u128_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u128_s1_p1_opt2_1", "kondisi penyakit", "", R.drawable.art_med_headache, true),
+            PictureOption("u128_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab128Stage1Part1Exercises = listOf(
         correctAnswer = "nyeri, rasa sakit",
         audioToSpeak = "疼痛",
         pictureOptions = listOf(
+            PictureOption("u128_s1_p1_q3_pc1_opt3", "nyeri, rasa sakit", "", R.drawable.art_med_headache, true),
             PictureOption("u128_s1_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u128_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u128_s1_p1_q3_pc1_opt3", "nyeri, rasa sakit", "", R.drawable.art_med_headache, true),
             PictureOption("u128_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -168,9 +168,9 @@ val bab128Stage1Part2Exercises = listOf(
         audioToSpeak = "病情",
         pictureOptions = listOf(
             PictureOption("u128_s1_p2_opt1_1", "kondisi penyakit", "", R.drawable.art_med_headache, true),
-            PictureOption("u128_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u128_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u128_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u128_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u128_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab128Stage1Part2Exercises = listOf(
         correctAnswer = "nyeri, rasa sakit",
         audioToSpeak = "疼痛",
         pictureOptions = listOf(
-            PictureOption("u128_s1_p2_opt2_1", "nyeri, rasa sakit", "", R.drawable.art_med_headache, true),
             PictureOption("u128_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u128_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u128_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u128_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u128_s1_p2_opt2_1", "nyeri, rasa sakit", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab128Stage1Part2Exercises = listOf(
         correctAnswer = "penyakit",
         audioToSpeak = "疾病",
         pictureOptions = listOf(
-            PictureOption("u128_s1_p2_q3_pc1_opt1", "penyakit", "", R.drawable.art_med_headache, true),
-            PictureOption("u128_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u128_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u128_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u128_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s1_p2_q3_pc1_opt1", "penyakit", "", R.drawable.art_med_headache, true)
         )
     ),
     Exercise(

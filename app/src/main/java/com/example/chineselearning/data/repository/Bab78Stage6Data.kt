@@ -18,9 +18,9 @@ val bab78Stage6Part1Exercises = listOf(
         audioToSpeak = "本科",
         pictureOptions = listOf(
             PictureOption("u78_s6_p1_opt1_1", "Program sarjana S1", "", R.drawable.art_edu_school, true),
-            PictureOption("u78_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u78_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u78_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u78_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u78_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab78Stage6Part1Exercises = listOf(
         correctAnswer = "Pria / tuan",
         audioToSpeak = "男士",
         pictureOptions = listOf(
-            PictureOption("u78_s6_p1_opt2_1", "Pria / tuan", "", R.drawable.art_child_boy, true),
-            PictureOption("u78_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u78_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u78_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u78_s6_p1_opt2_1", "Pria / tuan", "", R.drawable.art_child_boy, true),
+            PictureOption("u78_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u78_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab78Stage6Part1Exercises = listOf(
         audioToSpeak = "难道",
         pictureOptions = listOf(
             PictureOption("u78_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u78_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u78_s6_p1_q3_pc1_opt4", "Mungkinkah / masakan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u78_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u78_s6_p1_q3_pc1_opt4", "Mungkinkah / masakan", "", R.drawable.art_food_restaurant, true)
+            PictureOption("u78_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab78Stage6Part2Exercises = listOf(
         correctAnswer = "Mungkinkah / masakan",
         audioToSpeak = "难道",
         pictureOptions = listOf(
-            PictureOption("u78_s6_p2_opt2_1", "Mungkinkah / masakan", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u78_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u78_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u78_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u78_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u78_s6_p2_opt2_1", "Mungkinkah / masakan", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u78_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab78Stage6Part2Exercises = listOf(
         correctAnswer = "Program sarjana S1",
         audioToSpeak = "本科",
         pictureOptions = listOf(
-            PictureOption("u78_s6_p2_q3_pc1_opt1", "Program sarjana S1", "", R.drawable.art_edu_school, true),
-            PictureOption("u78_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u78_s6_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u78_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u78_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u78_s6_p2_q3_pc1_opt1", "Program sarjana S1", "", R.drawable.art_edu_school, true),
+            PictureOption("u78_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

@@ -18,9 +18,9 @@ val bab73Stage7Part1Exercises = listOf(
         audioToSpeak = "点头",
         pictureOptions = listOf(
             PictureOption("u73_s7_p1_opt1_1", "Mengangguk", "", R.drawable.art_time_clock, true),
+            PictureOption("u73_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u73_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u73_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u73_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u73_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab73Stage7Part1Exercises = listOf(
         audioToSpeak = "推",
         pictureOptions = listOf(
             PictureOption("u73_s7_p1_opt2_1", "Mendorong", "", R.drawable.art_trans_go, true),
-            PictureOption("u73_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u73_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -150,9 +150,9 @@ val bab73Stage7Part2Exercises = listOf(
         correctAnswer = "Mendorong",
         audioToSpeak = "推",
         pictureOptions = listOf(
+            PictureOption("u73_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u73_s7_p2_opt1_1", "Mendorong", "", R.drawable.art_trans_go, true),
             PictureOption("u73_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u73_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u73_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab73Stage7Part2Exercises = listOf(
         correctAnswer = "Mengangguk",
         audioToSpeak = "点头",
         pictureOptions = listOf(
-            PictureOption("u73_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u73_s7_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u73_s7_p2_q2_pc1_opt3", "Mengangguk", "", R.drawable.art_time_clock, true),
-            PictureOption("u73_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u73_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u73_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u73_s7_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

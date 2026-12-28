@@ -17,10 +17,10 @@ val bab187Stage2Part1Exercises = listOf(
         correctAnswer = "gigih / pantang menyerah",
         audioToSpeak = "顽强",
         pictureOptions = listOf(
-            PictureOption("u187_s2_p1_opt1_1", "gigih / pantang menyerah", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u187_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u187_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u187_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u187_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u187_s2_p1_opt1_1", "gigih / pantang menyerah", "", R.drawable.art_sport_fitness, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab187Stage2Part1Exercises = listOf(
         correctAnswer = "hakikat / substansi",
         audioToSpeak = "实质",
         pictureOptions = listOf(
-            PictureOption("u187_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u187_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u187_s2_p1_q3_pc1_opt2", "hakikat / substansi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u187_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u187_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u187_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab187Stage2Part2Exercises = listOf(
         correctAnswer = "kuat / kekar",
         audioToSpeak = "强壮",
         pictureOptions = listOf(
+            PictureOption("u187_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u187_s2_p2_opt1_1", "kuat / kekar", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u187_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u187_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u187_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u187_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab187Stage2Part2Exercises = listOf(
         correctAnswer = "hakikat / substansi",
         audioToSpeak = "实质",
         pictureOptions = listOf(
-            PictureOption("u187_s2_p2_opt2_1", "hakikat / substansi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u187_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u187_s2_p2_opt2_1", "hakikat / substansi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u187_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u187_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -202,9 +202,9 @@ val bab187Stage2Part2Exercises = listOf(
         audioToSpeak = "顽强",
         pictureOptions = listOf(
             PictureOption("u187_s2_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u187_s2_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u187_s2_p2_q3_pc1_opt3", "gigih / pantang menyerah", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u187_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u187_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u187_s2_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

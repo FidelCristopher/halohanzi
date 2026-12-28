@@ -17,10 +17,10 @@ val bab152Stage2Part1Exercises = listOf(
         correctAnswer = "Fisika",
         audioToSpeak = "物理",
         pictureOptions = listOf(
-            PictureOption("u152_s2_p1_opt1_1", "Fisika", "", R.drawable.art_edu_study, true),
-            PictureOption("u152_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u152_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u152_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u152_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u152_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u152_s2_p1_opt1_1", "Fisika", "", R.drawable.art_edu_study, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab152Stage2Part1Exercises = listOf(
         correctAnswer = "Kimia",
         audioToSpeak = "化学",
         pictureOptions = listOf(
-            PictureOption("u152_s2_p1_opt2_1", "Kimia", "", R.drawable.art_edu_study, true),
             PictureOption("u152_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u152_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u152_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u152_s2_p1_opt2_1", "Kimia", "", R.drawable.art_edu_study, true),
+            PictureOption("u152_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u152_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab152Stage2Part1Exercises = listOf(
         correctAnswer = "Disiplin ilmu",
         audioToSpeak = "学科",
         pictureOptions = listOf(
-            PictureOption("u152_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u152_s2_p1_q3_pc1_opt2", "Disiplin ilmu", "", R.drawable.art_edu_study, true),
             PictureOption("u152_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u152_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u152_s2_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab152Stage2Part2Exercises = listOf(
         correctAnswer = "Kimia",
         audioToSpeak = "化学",
         pictureOptions = listOf(
+            PictureOption("u152_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u152_s2_p2_opt1_1", "Kimia", "", R.drawable.art_edu_study, true),
-            PictureOption("u152_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u152_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u152_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u152_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab152Stage2Part2Exercises = listOf(
         correctAnswer = "Disiplin ilmu",
         audioToSpeak = "学科",
         pictureOptions = listOf(
+            PictureOption("u152_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u152_s2_p2_opt2_1", "Disiplin ilmu", "", R.drawable.art_edu_study, true),
-            PictureOption("u152_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u152_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u152_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u152_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab152Stage2Part2Exercises = listOf(
         correctAnswer = "Fisika",
         audioToSpeak = "物理",
         pictureOptions = listOf(
+            PictureOption("u152_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u152_s2_p2_q3_pc1_opt1", "Fisika", "", R.drawable.art_edu_study, true),
             PictureOption("u152_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u152_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u152_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),

@@ -17,9 +17,9 @@ val bab91Stage7Part1Exercises = listOf(
         correctAnswer = "Berdasarkan / sesuai",
         audioToSpeak = "按照",
         pictureOptions = listOf(
-            PictureOption("u91_s7_p1_opt1_1", "Berdasarkan / sesuai", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u91_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u91_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u91_s7_p1_opt1_1", "Berdasarkan / sesuai", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u91_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -35,8 +35,8 @@ val bab91Stage7Part1Exercises = listOf(
         audioToSpeak = "作为",
         pictureOptions = listOf(
             PictureOption("u91_s7_p1_opt2_1", "Sebagai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u91_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u91_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u91_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u91_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -51,9 +51,9 @@ val bab91Stage7Part1Exercises = listOf(
         correctAnswer = "Menjadi / sebagai",
         audioToSpeak = "为",
         pictureOptions = listOf(
+            PictureOption("u91_s7_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s7_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u91_s7_p1_q3_pc1_opt2", "Menjadi / sebagai", "", R.drawable.art_food_noodles, true),
-            PictureOption("u91_s7_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s7_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab91Stage7Part2Exercises = listOf(
         correctAnswer = "Sebagai",
         audioToSpeak = "作为",
         pictureOptions = listOf(
-            PictureOption("u91_s7_p2_opt1_1", "Sebagai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u91_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u91_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u91_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u91_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u91_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u91_s7_p2_opt1_1", "Sebagai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab91Stage7Part2Exercises = listOf(
         correctAnswer = "Menjadi / sebagai",
         audioToSpeak = "为",
         pictureOptions = listOf(
-            PictureOption("u91_s7_p2_opt2_1", "Menjadi / sebagai", "", R.drawable.art_digi_internet, true),
             PictureOption("u91_s7_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s7_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u91_s7_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u91_s7_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u91_s7_p2_opt2_1", "Menjadi / sebagai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab91Stage7Part2Exercises = listOf(
         correctAnswer = "Berdasarkan / sesuai",
         audioToSpeak = "按照",
         pictureOptions = listOf(
+            PictureOption("u91_s7_p2_q3_pc1_opt4", "Berdasarkan / sesuai", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u91_s7_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u91_s7_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s7_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u91_s7_p2_q3_pc1_opt4", "Berdasarkan / sesuai", "", R.drawable.art_gram_compare_scale, true)
+            PictureOption("u91_s7_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

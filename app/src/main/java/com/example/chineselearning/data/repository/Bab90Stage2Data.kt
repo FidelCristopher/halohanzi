@@ -17,10 +17,10 @@ val bab90Stage2Part1Exercises = listOf(
         correctAnswer = "Memakai aksesori",
         audioToSpeak = "戴",
         pictureOptions = listOf(
-            PictureOption("u90_s2_p1_opt1_1", "Memakai aksesori", "", R.drawable.art_weather_snow, true),
-            PictureOption("u90_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u90_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u90_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u90_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u90_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u90_s2_p1_opt1_1", "Memakai aksesori", "", R.drawable.art_weather_snow, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab90Stage2Part1Exercises = listOf(
         audioToSpeak = "帽子",
         pictureOptions = listOf(
             PictureOption("u90_s2_p1_opt2_1", "Topi", "", R.drawable.art_child_boy, true),
-            PictureOption("u90_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u90_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u90_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u90_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u90_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab90Stage2Part1Exercises = listOf(
         correctAnswer = "Kacamata",
         audioToSpeak = "眼镜",
         pictureOptions = listOf(
-            PictureOption("u90_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u90_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u90_s2_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u90_s2_p1_q3_pc1_opt3", "Kacamata", "", R.drawable.art_edu_school, true),
-            PictureOption("u90_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u90_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u90_s2_p1_q3_pc1_opt3", "Kacamata", "", R.drawable.art_edu_school, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab90Stage2Part2Exercises = listOf(
         correctAnswer = "Topi",
         audioToSpeak = "帽子",
         pictureOptions = listOf(
-            PictureOption("u90_s2_p2_opt1_1", "Topi", "", R.drawable.art_child_boy, true),
-            PictureOption("u90_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u90_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u90_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u90_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u90_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u90_s2_p2_opt1_1", "Topi", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab90Stage2Part2Exercises = listOf(
         audioToSpeak = "眼镜",
         pictureOptions = listOf(
             PictureOption("u90_s2_p2_opt2_1", "Kacamata", "", R.drawable.art_edu_school, true),
-            PictureOption("u90_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u90_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u90_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u90_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab90Stage2Part2Exercises = listOf(
         correctAnswer = "Memakai aksesori",
         audioToSpeak = "戴",
         pictureOptions = listOf(
-            PictureOption("u90_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u90_s2_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u90_s2_p2_q3_pc1_opt3", "Memakai aksesori", "", R.drawable.art_weather_snow, true),
-            PictureOption("u90_s2_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u90_s2_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u90_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

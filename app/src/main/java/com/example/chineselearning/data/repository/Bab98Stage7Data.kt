@@ -18,9 +18,9 @@ val bab98Stage7Part1Exercises = listOf(
         audioToSpeak = "困",
         pictureOptions = listOf(
             PictureOption("u98_s7_p1_opt1_1", "Mengantuk / terjebak", "", R.drawable.art_action_sleep, true),
-            PictureOption("u98_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u98_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u98_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u98_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u98_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab98Stage7Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u98_s7_p1_opt2_1", "Hmm / ya", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u98_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u98_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u98_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u98_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u98_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab98Stage7Part2Exercises = listOf(
         correctAnswer = "Hmm / ya",
         audioToSpeak = "嗯",
         pictureOptions = listOf(
-            PictureOption("u98_s7_p2_opt1_1", "Hmm / ya", "", R.drawable.art_expr_hmm_think, true),
+            PictureOption("u98_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u98_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u98_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u98_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u98_s7_p2_opt1_1", "Hmm / ya", "", R.drawable.art_expr_hmm_think, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab98Stage7Part2Exercises = listOf(
         correctAnswer = "Mengantuk / terjebak",
         audioToSpeak = "困",
         pictureOptions = listOf(
-            PictureOption("u98_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u98_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u98_s7_p2_q2_pc1_opt2", "Mengantuk / terjebak", "", R.drawable.art_action_sleep, true),
-            PictureOption("u98_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u98_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u98_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u98_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

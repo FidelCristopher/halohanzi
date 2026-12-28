@@ -36,9 +36,9 @@ val bab20Stage3Part1Exercises = listOf(
         audioToSpeak = "后面",
         pictureOptions = listOf(
             PictureOption("u20_s3_p1_p2_1", "di belakang", "", R.drawable.art_pos_back, true),
-            PictureOption("u20_s3_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u20_s3_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u20_s3_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u20_s3_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u20_s3_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab20Stage3Part1Exercises = listOf(
         audioToSpeak = "左",
         pictureOptions = listOf(
             PictureOption("u20_s3_p1_q3_pc1_opt1", "kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u20_s3_p1_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u20_s3_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u20_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u20_s3_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab20Stage3Part1Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s3_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s3_p1_q3_pc2_opt3", "sebelah kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s3_p1_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u20_s3_p1_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u20_s3_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s3_p1_q3_pc2_opt3", "sebelah kiri", "", R.drawable.art_pos_left, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p2_p1_1", "di depan", "", R.drawable.art_pos_front, true),
+            PictureOption("u20_s3_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u20_s3_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u20_s3_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u20_s3_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u20_s3_p2_p1_1", "di depan", "", R.drawable.art_pos_front, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "di belakang",
         audioToSpeak = "后面",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p2_p2_1", "di belakang", "", R.drawable.art_pos_back, true),
             PictureOption("u20_s3_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u20_s3_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u20_s3_p2_p2_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u20_s3_p2_p2_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u20_s3_p2_p2_1", "di belakang", "", R.drawable.art_pos_back, true)
         )
     ),
     Exercise(
@@ -238,8 +238,8 @@ val bab20Stage3Part2Exercises = listOf(
         audioToSpeak = "左边",
         pictureOptions = listOf(
             PictureOption("u20_s3_p2_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s3_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s3_p2_q3_pc2_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u20_s3_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u20_s3_p2_q3_pc2_opt4", "sebelah kiri", "", R.drawable.art_pos_left, true)
         )
     ),

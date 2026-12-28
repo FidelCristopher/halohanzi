@@ -17,10 +17,10 @@ val bab133Stage7Part1Exercises = listOf(
         correctAnswer = "syal",
         audioToSpeak = "围巾",
         pictureOptions = listOf(
-            PictureOption("u133_s7_p1_opt1_1", "syal", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u133_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u133_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u133_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u133_s7_p1_opt1_1", "syal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u133_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u133_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab133Stage7Part1Exercises = listOf(
         audioToSpeak = "甲",
         pictureOptions = listOf(
             PictureOption("u133_s7_p1_opt2_1", "pertama (pihak A); kuku/baja", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u133_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u133_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u133_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u133_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u133_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -151,8 +151,8 @@ val bab133Stage7Part2Exercises = listOf(
         audioToSpeak = "甲",
         pictureOptions = listOf(
             PictureOption("u133_s7_p2_opt1_1", "pertama (pihak A); kuku/baja", "", R.drawable.art_cal_today, true),
-            PictureOption("u133_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u133_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u133_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u133_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab133Stage7Part2Exercises = listOf(
         correctAnswer = "syal",
         audioToSpeak = "围巾",
         pictureOptions = listOf(
-            PictureOption("u133_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u133_s7_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u133_s7_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u133_s7_p2_q2_pc1_opt4", "syal", "", R.drawable.art_gram_speedometer, true)
+            PictureOption("u133_s7_p2_q2_pc1_opt4", "syal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u133_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

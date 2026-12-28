@@ -861,7 +861,10 @@ fun LessonExerciseScreen(
                     verticalArrangement = Arrangement.spacedBy(14.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    val rows = exercise.pictureOptions.chunked(2)
+                    val displayedPictureOptions = remember(exercise.id, exercise.pictureOptions) {
+                        shufflePictureOptions(exercise.id, exercise.pictureOptions)
+                    }
+                    val rows = displayedPictureOptions.chunked(2)
                     rows.forEach { rowOptions ->
                         Row(
                             horizontalArrangement = Arrangement.spacedBy(14.dp),
@@ -2334,4 +2337,16 @@ private fun shuffleWordChipsNonIdentity(
     }
     val reversed = chips.reversed()
     return if (!matchesAnswer(reversed)) reversed else chips.drop(1) + chips.first()
+}
+
+/**
+ * Deterministically shuffles PICTURE_CHOICE options using exercise.id so that the
+ * correct answer is distributed evenly across positions 0..size-1 rather than biased to index 0.
+ */
+private fun shufflePictureOptions(
+    exerciseId: String,
+    options: List<PictureOption>
+): List<PictureOption> {
+    if (options.size <= 1) return options
+    return options.shuffled(kotlin.random.Random(exerciseId.hashCode()))
 }

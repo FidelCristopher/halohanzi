@@ -17,10 +17,10 @@ val bab205Stage7Part1Exercises = listOf(
         correctAnswer = "xiangsheng (komedi dialog t.",
         audioToSpeak = "相声",
         pictureOptions = listOf(
-            PictureOption("u205_s7_p1_opt1_1", "xiangsheng (komedi dialog t.", "", R.drawable.art_art_actor, true),
             PictureOption("u205_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u205_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u205_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u205_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u205_s7_p1_opt1_1", "xiangsheng (komedi dialog t.", "", R.drawable.art_art_actor, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab205Stage7Part1Exercises = listOf(
         correctAnswer = "lebah madu",
         audioToSpeak = "蜜蜂",
         pictureOptions = listOf(
-            PictureOption("u205_s7_p1_opt2_1", "lebah madu", "", R.drawable.art_nature_bird, true),
-            PictureOption("u205_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u205_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u205_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u205_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u205_s7_p1_opt2_1", "lebah madu", "", R.drawable.art_nature_bird, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab205Stage7Part2Exercises = listOf(
         correctAnswer = "lebah madu",
         audioToSpeak = "蜜蜂",
         pictureOptions = listOf(
-            PictureOption("u205_s7_p2_opt1_1", "lebah madu", "", R.drawable.art_nature_bird, true),
-            PictureOption("u205_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u205_s7_p2_opt1_4", "burung", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u205_s7_p2_opt1_4", "burung", "", R.drawable.art_food_cake, false)
+            PictureOption("u205_s7_p2_opt1_1", "lebah madu", "", R.drawable.art_nature_bird, true),
+            PictureOption("u205_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab205Stage7Part2Exercises = listOf(
         correctAnswer = "xiangsheng (komedi dialog t.",
         audioToSpeak = "相声",
         pictureOptions = listOf(
-            PictureOption("u205_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u205_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u205_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u205_s7_p2_q2_pc1_opt3", "xiangsheng (komedi dialog t.", "", R.drawable.art_art_actor, true),
-            PictureOption("u205_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u205_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u205_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

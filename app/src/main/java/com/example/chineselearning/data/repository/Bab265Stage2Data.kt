@@ -19,10 +19,10 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "beragam / multikultural",
         audioToSpeak = "多元",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_p1_1", "beragam / multikultural", "", R.drawable.art_yuan_currency, true),
             PictureOption("u265_s2_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u265_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u265_s2_p1_p1_4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u265_s2_p1_p1_1", "beragam / multikultural", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u265_s2_p1_p1_4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u265_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "berpadu / melebur",
         audioToSpeak = "融合",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_p2_1", "berpadu / melebur", "", R.drawable.art_two_friends, true),
             PictureOption("u265_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u265_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u265_s2_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u265_s2_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u265_s2_p1_p2_1", "berpadu / melebur", "", R.drawable.art_two_friends, true),
+            PictureOption("u265_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "传承",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u265_s2_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u265_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u265_s2_p1_q3_pc1_opt3", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u265_s2_p1_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u265_s2_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "mewarisi",
         audioToSpeak = "继承",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u265_s2_p1_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u265_s2_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u265_s2_p1_q3_pc2_opt3", "mewarisi", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s2_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u265_s2_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u265_s2_p1_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab265Stage2Part2Exercises = listOf(
         correctAnswer = "berpadu / melebur",
         audioToSpeak = "融合",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p2_p1_1", "berpadu / melebur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s2_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u265_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u265_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u265_s2_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u265_s2_p2_p1_1", "berpadu / melebur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab265Stage2Part2Exercises = listOf(
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "传承",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p2_q3_pc1_opt1", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s2_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u265_s2_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u265_s2_p2_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u265_s2_p2_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u265_s2_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u265_s2_p2_q3_pc1_opt1", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab265Stage2Part2Exercises = listOf(
         correctAnswer = "mewarisi",
         audioToSpeak = "继承",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u265_s2_p2_q3_pc2_opt2", "mewarisi", "", R.drawable.art_edu_study, true),
             PictureOption("u265_s2_p2_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u265_s2_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u265_s2_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u265_s2_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u265_s2_p2_q3_pc2_opt2", "mewarisi", "", R.drawable.art_edu_study, true)
         )
     ),
     Exercise(

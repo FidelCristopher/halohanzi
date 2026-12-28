@@ -18,9 +18,9 @@ val bab69Stage1Part1Exercises = listOf(
         audioToSpeak = "办理",
         pictureOptions = listOf(
             PictureOption("u69_s1_p1_opt1_1", "Mengurus / memproses", "", R.drawable.art_edu_study, true),
+            PictureOption("u69_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u69_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u69_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u69_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u69_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab69Stage1Part1Exercises = listOf(
         correctAnswer = "Mengurus pekerjaan",
         audioToSpeak = "办事",
         pictureOptions = listOf(
+            PictureOption("u69_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u69_s1_p1_opt2_1", "Mengurus pekerjaan", "", R.drawable.art_work_office, true),
             PictureOption("u69_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u69_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u69_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab69Stage1Part1Exercises = listOf(
         audioToSpeak = "过程",
         pictureOptions = listOf(
             PictureOption("u69_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u69_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u69_s1_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u69_s1_p1_q3_pc1_opt4", "Proses", "", R.drawable.art_calendar_clock, true)
+            PictureOption("u69_s1_p1_q3_pc1_opt4", "Proses", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u69_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab69Stage1Part2Exercises = listOf(
         correctAnswer = "Mengurus pekerjaan",
         audioToSpeak = "办事",
         pictureOptions = listOf(
+            PictureOption("u69_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u69_s1_p2_opt1_1", "Mengurus pekerjaan", "", R.drawable.art_work_office, true),
-            PictureOption("u69_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u69_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u69_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u69_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab69Stage1Part2Exercises = listOf(
         correctAnswer = "Mengurus / memproses",
         audioToSpeak = "办理",
         pictureOptions = listOf(
-            PictureOption("u69_s1_p2_q3_pc1_opt1", "Mengurus / memproses", "", R.drawable.art_edu_study, true),
+            PictureOption("u69_s1_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u69_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u69_s1_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u69_s1_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u69_s1_p2_q3_pc1_opt1", "Mengurus / memproses", "", R.drawable.art_edu_study, true),
+            PictureOption("u69_s1_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

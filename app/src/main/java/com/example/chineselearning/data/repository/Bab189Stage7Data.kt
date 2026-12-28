@@ -17,10 +17,10 @@ val bab189Stage7Part1Exercises = listOf(
         correctAnswer = "cabai",
         audioToSpeak = "辣椒",
         pictureOptions = listOf(
-            PictureOption("u189_s7_p1_opt1_1", "cabai", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u189_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u189_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u189_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u189_s7_p1_opt1_1", "cabai", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u189_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u189_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab189Stage7Part2Exercises = listOf(
         correctAnswer = "air keran / air ledeng",
         audioToSpeak = "自来水",
         pictureOptions = listOf(
+            PictureOption("u189_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u189_s7_p2_opt1_1", "air keran / air ledeng", "", R.drawable.art_food_water, true),
-            PictureOption("u189_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u189_s7_p2_opt1_3", "air", "", R.drawable.art_food_cake, false),
-            PictureOption("u189_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u189_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab189Stage7Part2Exercises = listOf(
         correctAnswer = "cabai",
         audioToSpeak = "辣椒",
         pictureOptions = listOf(
+            PictureOption("u189_s7_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u189_s7_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u189_s7_p2_q2_pc1_opt2", "cabai", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u189_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u189_s7_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u189_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

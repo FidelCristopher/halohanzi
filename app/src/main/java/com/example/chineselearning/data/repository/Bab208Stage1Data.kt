@@ -17,10 +17,10 @@ val bab208Stage1Part1Exercises = listOf(
         correctAnswer = "virus",
         audioToSpeak = "病毒",
         pictureOptions = listOf(
-            PictureOption("u208_s1_p1_opt1_1", "virus", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u208_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u208_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u208_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u208_s1_p1_opt1_1", "virus", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab208Stage1Part1Exercises = listOf(
         correctAnswer = "bakteri",
         audioToSpeak = "细菌",
         pictureOptions = listOf(
-            PictureOption("u208_s1_p1_opt2_1", "bakteri", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u208_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u208_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u208_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u208_s1_p1_opt2_1", "bakteri", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,8 +51,8 @@ val bab208Stage1Part1Exercises = listOf(
         correctAnswer = "terinfeksi / menulari",
         audioToSpeak = "感染",
         pictureOptions = listOf(
-            PictureOption("u208_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s1_p1_q3_pc1_opt2", "terinfeksi / menulari", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s1_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u208_s1_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -169,8 +169,8 @@ val bab208Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u208_s1_p2_opt1_1", "bakteri", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u208_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u208_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u208_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u208_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab208Stage1Part2Exercises = listOf(
         correctAnswer = "terinfeksi / menulari",
         audioToSpeak = "感染",
         pictureOptions = listOf(
-            PictureOption("u208_s1_p2_opt2_1", "terinfeksi / menulari", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u208_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u208_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u208_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u208_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u208_s1_p2_opt2_1", "terinfeksi / menulari", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab208Stage1Part2Exercises = listOf(
         audioToSpeak = "病毒",
         pictureOptions = listOf(
             PictureOption("u208_s1_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u208_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u208_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u208_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u208_s1_p2_q3_pc1_opt4", "virus", "", R.drawable.art_med_headache, true)
         )
     ),

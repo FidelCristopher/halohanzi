@@ -17,10 +17,10 @@ val bab171Stage4Part1Exercises = listOf(
         correctAnswer = "Teknologi tinggi",
         audioToSpeak = "高科技",
         pictureOptions = listOf(
+            PictureOption("u171_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u171_s4_p1_opt1_1", "Teknologi tinggi", "", R.drawable.art_digi_internet, true),
             PictureOption("u171_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u171_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u171_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u171_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab171Stage4Part1Exercises = listOf(
         correctAnswer = "Cerdas / pintar",
         audioToSpeak = "智能",
         pictureOptions = listOf(
-            PictureOption("u171_s4_p1_opt2_1", "Cerdas / pintar", "", R.drawable.art_digi_internet, true),
+            PictureOption("u171_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u171_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u171_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u171_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u171_s4_p1_opt2_1", "Cerdas / pintar", "", R.drawable.art_digi_internet, true),
+            PictureOption("u171_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab171Stage4Part2Exercises = listOf(
         correctAnswer = "Cerdas / pintar",
         audioToSpeak = "智能",
         pictureOptions = listOf(
-            PictureOption("u171_s4_p2_opt1_1", "Cerdas / pintar", "", R.drawable.art_digi_internet, true),
-            PictureOption("u171_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u171_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u171_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u171_s4_p2_opt1_1", "Cerdas / pintar", "", R.drawable.art_digi_internet, true),
+            PictureOption("u171_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u171_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab171Stage4Part2Exercises = listOf(
         correctAnswer = "Teknologi tinggi",
         audioToSpeak = "高科技",
         pictureOptions = listOf(
+            PictureOption("u171_s4_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u171_s4_p2_q2_pc1_opt1", "Teknologi tinggi", "", R.drawable.art_digi_internet, true),
             PictureOption("u171_s4_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u171_s4_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u171_s4_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u171_s4_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

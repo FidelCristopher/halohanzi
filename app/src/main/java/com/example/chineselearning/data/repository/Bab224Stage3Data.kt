@@ -17,10 +17,10 @@ val bab224Stage3Part1Exercises = listOf(
         correctAnswer = "penyelamatan / tim SAR",
         audioToSpeak = "救援",
         pictureOptions = listOf(
-            PictureOption("u224_s3_p1_opt1_1", "penyelamatan / tim SAR", "", R.drawable.art_person_dokter, true),
-            PictureOption("u224_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u224_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u224_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u224_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u224_s3_p1_opt1_1", "penyelamatan / tim SAR", "", R.drawable.art_person_dokter, true),
+            PictureOption("u224_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab224Stage3Part1Exercises = listOf(
         correctAnswer = "penanggulangan bencana",
         audioToSpeak = "救灾",
         pictureOptions = listOf(
-            PictureOption("u224_s3_p1_opt2_1", "penanggulangan bencana", "", R.drawable.art_mod_wrong, true),
             PictureOption("u224_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u224_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u224_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u224_s3_p1_opt2_1", "penanggulangan bencana", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u224_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u224_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab224Stage3Part1Exercises = listOf(
         audioToSpeak = "受灾",
         pictureOptions = listOf(
             PictureOption("u224_s3_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u224_s3_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u224_s3_p1_q3_pc1_opt3", "terdampak bencana", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u224_s3_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u224_s3_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u224_s3_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab224Stage3Part2Exercises = listOf(
         correctAnswer = "penanggulangan bencana",
         audioToSpeak = "救灾",
         pictureOptions = listOf(
-            PictureOption("u224_s3_p2_opt1_1", "penanggulangan bencana", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u224_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u224_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u224_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u224_s3_p2_opt1_1", "penanggulangan bencana", "", R.drawable.art_mod_wrong, true),
             PictureOption("u224_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab224Stage3Part2Exercises = listOf(
         correctAnswer = "terdampak bencana",
         audioToSpeak = "受灾",
         pictureOptions = listOf(
-            PictureOption("u224_s3_p2_opt2_1", "terdampak bencana", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u224_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u224_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u224_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u224_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u224_s3_p2_opt2_1", "terdampak bencana", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u224_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab224Stage3Part2Exercises = listOf(
         correctAnswer = "penyelamatan / tim SAR",
         audioToSpeak = "救援",
         pictureOptions = listOf(
-            PictureOption("u224_s3_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u224_s3_p2_q3_pc1_opt2", "penyelamatan / tim SAR", "", R.drawable.art_person_dokter, true),
             PictureOption("u224_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u224_s3_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u224_s3_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u224_s3_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u224_s3_p2_q3_pc1_opt2", "penyelamatan / tim SAR", "", R.drawable.art_person_dokter, true)
         )
     ),
     Exercise(

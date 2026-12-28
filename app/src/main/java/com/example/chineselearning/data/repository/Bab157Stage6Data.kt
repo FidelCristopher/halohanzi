@@ -17,10 +17,10 @@ val bab157Stage6Part1Exercises = listOf(
         correctAnswer = "Menganggap sebagai",
         audioToSpeak = "当作",
         pictureOptions = listOf(
-            PictureOption("u157_s6_p1_opt1_1", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u157_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u157_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u157_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u157_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u157_s6_p1_opt1_1", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u157_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab157Stage6Part1Exercises = listOf(
         audioToSpeak = "看作",
         pictureOptions = listOf(
             PictureOption("u157_s6_p1_opt2_1", "Memandang sebagai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u157_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u157_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u157_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u157_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u157_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab157Stage6Part2Exercises = listOf(
         correctAnswer = "Memandang sebagai",
         audioToSpeak = "看作",
         pictureOptions = listOf(
-            PictureOption("u157_s6_p2_opt1_1", "Memandang sebagai", "", R.drawable.art_digi_internet, true),
             PictureOption("u157_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u157_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u157_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u157_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u157_s6_p2_opt1_1", "Memandang sebagai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab157Stage6Part2Exercises = listOf(
         correctAnswer = "Menyintesis / menyeluruh",
         audioToSpeak = "综合",
         pictureOptions = listOf(
-            PictureOption("u157_s6_p2_opt2_1", "Menyintesis / menyeluruh", "", R.drawable.art_edu_author, true),
-            PictureOption("u157_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u157_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u157_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u157_s6_p2_opt2_1", "Menyintesis / menyeluruh", "", R.drawable.art_edu_author, true),
+            PictureOption("u157_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u157_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab157Stage6Part2Exercises = listOf(
         correctAnswer = "Menganggap sebagai",
         audioToSpeak = "当作",
         pictureOptions = listOf(
-            PictureOption("u157_s6_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u157_s6_p2_q3_pc1_opt2", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
             PictureOption("u157_s6_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u157_s6_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u157_s6_p2_q3_pc1_opt2", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u157_s6_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u157_s6_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

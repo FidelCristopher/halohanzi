@@ -17,9 +17,9 @@ val bab106Stage4Part1Exercises = listOf(
         correctAnswer = "Hari ini (formal)",
         audioToSpeak = "今日",
         pictureOptions = listOf(
-            PictureOption("u106_s4_p1_opt1_1", "Hari ini (formal)", "", R.drawable.art_cal_today, true),
             PictureOption("u106_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u106_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u106_s4_p1_opt1_1", "Hari ini (formal)", "", R.drawable.art_cal_today, true),
             PictureOption("u106_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab106Stage4Part1Exercises = listOf(
         correctAnswer = "Kalender",
         audioToSpeak = "日历",
         pictureOptions = listOf(
-            PictureOption("u106_s4_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u106_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u106_s4_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u106_s4_p1_q3_pc1_opt4", "Kalender", "", R.drawable.art_calendar_clock, true)
+            PictureOption("u106_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u106_s4_p1_q3_pc1_opt4", "Kalender", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u106_s4_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab106Stage4Part2Exercises = listOf(
         audioToSpeak = "近日",
         pictureOptions = listOf(
             PictureOption("u106_s4_p2_opt1_1", "Baru-baru ini", "", R.drawable.art_cal_today, true),
-            PictureOption("u106_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u106_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u106_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u106_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u106_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab106Stage4Part2Exercises = listOf(
         correctAnswer = "Hari ini (formal)",
         audioToSpeak = "今日",
         pictureOptions = listOf(
-            PictureOption("u106_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u106_s4_p2_q3_pc1_opt2", "Hari ini (formal)", "", R.drawable.art_cal_today, true),
+            PictureOption("u106_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u106_s4_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u106_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u106_s4_p2_q3_pc1_opt2", "Hari ini (formal)", "", R.drawable.art_cal_today, true),
+            PictureOption("u106_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

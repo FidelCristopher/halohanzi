@@ -17,10 +17,10 @@ val bab68Stage7Part1Exercises = listOf(
         correctAnswer = "Sejak saat itu",
         audioToSpeak = "从此",
         pictureOptions = listOf(
-            PictureOption("u68_s7_p1_opt1_1", "Sejak saat itu", "", R.drawable.art_edu_study, true),
-            PictureOption("u68_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u68_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u68_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u68_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u68_s7_p1_opt1_1", "Sejak saat itu", "", R.drawable.art_edu_study, true),
+            PictureOption("u68_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab68Stage7Part1Exercises = listOf(
         correctAnswer = "Mendengarkan siaran",
         audioToSpeak = "收听",
         pictureOptions = listOf(
+            PictureOption("u68_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u68_s7_p1_opt2_1", "Mendengarkan siaran", "", R.drawable.art_body_ear, true),
-            PictureOption("u68_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u68_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u68_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -151,8 +151,8 @@ val bab68Stage7Part2Exercises = listOf(
         audioToSpeak = "收听",
         pictureOptions = listOf(
             PictureOption("u68_s7_p2_opt1_1", "Mendengarkan siaran", "", R.drawable.art_body_ear, true),
-            PictureOption("u68_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u68_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u68_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u68_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -167,8 +167,8 @@ val bab68Stage7Part2Exercises = listOf(
         correctAnswer = "Sejak saat itu",
         audioToSpeak = "从此",
         pictureOptions = listOf(
-            PictureOption("u68_s7_p2_q2_pc1_opt1", "Sejak saat itu", "", R.drawable.art_edu_study, true),
             PictureOption("u68_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u68_s7_p2_q2_pc1_opt1", "Sejak saat itu", "", R.drawable.art_edu_study, true),
             PictureOption("u68_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u68_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )

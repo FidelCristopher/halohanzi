@@ -17,9 +17,9 @@ val bab71Stage4Part1Exercises = listOf(
         correctAnswer = "Membayar",
         audioToSpeak = "付",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p1_opt1_1", "Membayar", "", R.drawable.art_pay_cashier, true),
-            PictureOption("u71_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u71_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u71_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u71_s4_p1_opt1_1", "Membayar", "", R.drawable.art_pay_cashier, true),
             PictureOption("u71_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab71Stage4Part1Exercises = listOf(
         correctAnswer = "Membayar tagihan / kasir",
         audioToSpeak = "结账",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p1_opt2_1", "Membayar tagihan / kasir", "", R.drawable.art_pay_cashier, true),
             PictureOption("u71_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u71_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u71_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u71_s4_p1_opt2_1", "Membayar tagihan / kasir", "", R.drawable.art_pay_cashier, true),
+            PictureOption("u71_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u71_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab71Stage4Part1Exercises = listOf(
         correctAnswer = "Uang tunai",
         audioToSpeak = "现金",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p1_q3_pc1_opt1", "Uang tunai", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u71_s4_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u71_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u71_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u71_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u71_s4_p1_q3_pc1_opt1", "Uang tunai", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u71_s4_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab71Stage4Part2Exercises = listOf(
         correctAnswer = "Membayar tagihan / kasir",
         audioToSpeak = "结账",
         pictureOptions = listOf(
+            PictureOption("u71_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u71_s4_p2_opt1_1", "Membayar tagihan / kasir", "", R.drawable.art_pay_cashier, true),
             PictureOption("u71_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u71_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u71_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab71Stage4Part2Exercises = listOf(
         correctAnswer = "Uang tunai",
         audioToSpeak = "现金",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p2_opt2_1", "Uang tunai", "", R.drawable.art_eval_trophy, true),
             PictureOption("u71_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u71_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u71_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u71_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u71_s4_p2_opt2_1", "Uang tunai", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab71Stage4Part2Exercises = listOf(
         correctAnswer = "Membayar",
         audioToSpeak = "付",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u71_s4_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u71_s4_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u71_s4_p2_q3_pc1_opt4", "Membayar", "", R.drawable.art_pay_cashier, true)
+            PictureOption("u71_s4_p2_q3_pc1_opt4", "Membayar", "", R.drawable.art_pay_cashier, true),
+            PictureOption("u71_s4_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u71_s4_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab167Stage2Part1Exercises = listOf(
         correctAnswer = "Kendaraan",
         audioToSpeak = "车辆",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p1_opt1_1", "Kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u167_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u167_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u167_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u167_s2_p1_opt1_1", "Kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u167_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab167Stage2Part1Exercises = listOf(
         correctAnswer = "Pemilik kendaraan",
         audioToSpeak = "车主",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p1_opt2_1", "Pemilik kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u167_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u167_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u167_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u167_s2_p1_opt2_1", "Pemilik kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u167_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab167Stage2Part1Exercises = listOf(
         audioToSpeak = "驾驶",
         pictureOptions = listOf(
             PictureOption("u167_s2_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u167_s2_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u167_s2_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u167_s2_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u167_s2_p1_q3_pc1_opt4", "Mengemudi", "", R.drawable.art_med_healthy, true)
         )
     ),
@@ -169,8 +169,8 @@ val bab167Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u167_s2_p2_opt1_1", "Pemilik kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u167_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u167_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u167_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u167_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab167Stage2Part2Exercises = listOf(
         audioToSpeak = "驾驶",
         pictureOptions = listOf(
             PictureOption("u167_s2_p2_opt2_1", "Mengemudi", "", R.drawable.art_med_healthy, true),
-            PictureOption("u167_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u167_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u167_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u167_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u167_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab167Stage2Part2Exercises = listOf(
         correctAnswer = "Kendaraan",
         audioToSpeak = "车辆",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u167_s2_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u167_s2_p2_q3_pc1_opt3", "Kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u167_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u167_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),

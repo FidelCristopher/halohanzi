@@ -35,9 +35,9 @@ val bab239Stage4Part1Exercises = listOf(
         correctAnswer = "mudah untuk",
         audioToSpeak = "易于",
         pictureOptions = listOf(
-            PictureOption("u239_s4_p1_p2_1", "mudah untuk", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u239_s4_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u239_s4_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u239_s4_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u239_s4_p1_p2_1", "mudah untuk", "", R.drawable.art_work_clipboard, true),
             PictureOption("u239_s4_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
@@ -51,9 +51,9 @@ val bab239Stage4Part1Exercises = listOf(
         correctAnswer = "perdagangan",
         audioToSpeak = "贸易",
         pictureOptions = listOf(
-            PictureOption("u239_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u239_s4_p1_q3_pc1_opt2", "perdagangan", "", R.drawable.art_shop_mall, true),
             PictureOption("u239_s4_p1_q3_pc1_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u239_s4_p1_q3_pc1_opt2", "perdagangan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u239_s4_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
@@ -190,9 +190,9 @@ val bab239Stage4Part2Exercises = listOf(
         audioToSpeak = "易于",
         pictureOptions = listOf(
             PictureOption("u239_s4_p2_p1_1", "mudah untuk", "", R.drawable.art_edu_study, true),
+            PictureOption("u239_s4_p2_p1_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u239_s4_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u239_s4_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u239_s4_p2_p1_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u239_s4_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab239Stage4Part2Exercises = listOf(
         correctAnswer = "mengirim uang / berkumpul",
         audioToSpeak = "汇",
         pictureOptions = listOf(
-            PictureOption("u239_s4_p2_p2_1", "mengirim uang / berkumpul", "", R.drawable.art_social_party, true),
             PictureOption("u239_s4_p2_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u239_s4_p2_p2_3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u239_s4_p2_p2_1", "mengirim uang / berkumpul", "", R.drawable.art_social_party, true),
             PictureOption("u239_s4_p2_p2_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -221,8 +221,8 @@ val bab239Stage4Part2Exercises = listOf(
         correctAnswer = "perdagangan",
         audioToSpeak = "贸易",
         pictureOptions = listOf(
-            PictureOption("u239_s4_p2_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u239_s4_p2_q3_pc1_opt2", "perdagangan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s4_p2_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u239_s4_p2_q3_pc1_opt3", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u239_s4_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
@@ -239,8 +239,8 @@ val bab239Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u239_s4_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u239_s4_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u239_s4_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u239_s4_p2_q3_pc2_opt4", "merek dagang", "", R.drawable.art_shop_mall, true)
+            PictureOption("u239_s4_p2_q3_pc2_opt4", "merek dagang", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s4_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(

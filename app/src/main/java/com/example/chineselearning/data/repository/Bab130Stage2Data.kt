@@ -18,9 +18,9 @@ val bab130Stage2Part1Exercises = listOf(
         audioToSpeak = "呼吸",
         pictureOptions = listOf(
             PictureOption("u130_s2_p1_opt1_1", "bernapas", "", R.drawable.art_log_question, true),
+            PictureOption("u130_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u130_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u130_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u130_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u130_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab130Stage2Part1Exercises = listOf(
         correctAnswer = "lintasan lari",
         audioToSpeak = "跑道",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p1_opt2_1", "lintasan lari", "", R.drawable.art_sport_running, true),
             PictureOption("u130_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u130_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u130_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u130_s2_p1_opt2_1", "lintasan lari", "", R.drawable.art_sport_running, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab130Stage2Part1Exercises = listOf(
         correctAnswer = "sedotan",
         audioToSpeak = "吸管",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p1_q3_pc1_opt1", "sedotan", "", R.drawable.art_rel_care, true),
-            PictureOption("u130_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u130_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u130_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u130_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u130_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u130_s2_p1_q3_pc1_opt1", "sedotan", "", R.drawable.art_rel_care, true)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab130Stage2Part2Exercises = listOf(
         audioToSpeak = "跑道",
         pictureOptions = listOf(
             PictureOption("u130_s2_p2_opt1_1", "lintasan lari", "", R.drawable.art_sport_running, true),
-            PictureOption("u130_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u130_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u130_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u130_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab130Stage2Part2Exercises = listOf(
         correctAnswer = "sedotan",
         audioToSpeak = "吸管",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p2_opt2_1", "sedotan", "", R.drawable.art_rel_care, true),
+            PictureOption("u130_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u130_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u130_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u130_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u130_s2_p2_opt2_1", "sedotan", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab130Stage2Part2Exercises = listOf(
         correctAnswer = "bernapas",
         audioToSpeak = "呼吸",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p2_q3_pc1_opt1", "bernapas", "", R.drawable.art_log_question, true),
             PictureOption("u130_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u130_s2_p2_q3_pc1_opt1", "bernapas", "", R.drawable.art_log_question, true),
             PictureOption("u130_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u130_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )

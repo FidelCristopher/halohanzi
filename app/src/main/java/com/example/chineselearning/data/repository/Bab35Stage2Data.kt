@@ -19,8 +19,8 @@ val bab35Stage2Part1Exercises = listOf(
         correctAnswer = "ruang (kantor/kelas/tidur)",
         audioToSpeak = "室",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p1_p1_1", "ruang (kantor/kelas/tidur)", "", R.drawable.art_action_sleep, true),
             PictureOption("u35_s2_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s2_p1_p1_1", "ruang (kantor/kelas/tidur)", "", R.drawable.art_action_sleep, true),
             PictureOption("u35_s2_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u35_s2_p1_p1_4", "teh", "", R.drawable.art_food_tea, false)
         )
@@ -35,10 +35,10 @@ val bab35Stage2Part1Exercises = listOf(
         correctAnswer = "sofa",
         audioToSpeak = "沙发",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p1_p2_1", "sofa", "", R.drawable.art_fam_chair, true),
-            PictureOption("u35_s2_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u35_s2_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u35_s2_p1_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u35_s2_p1_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u35_s2_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u35_s2_p1_p2_1", "sofa", "", R.drawable.art_fam_chair, true)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab35Stage2Part1Exercises = listOf(
         correctAnswer = "rumah / bangunan",
         audioToSpeak = "房子",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u35_s2_p1_q3_pc1_opt2", "rumah / bangunan", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s2_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u35_s2_p1_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+            PictureOption("u35_s2_p1_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u35_s2_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s2_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab35Stage2Part1Exercises = listOf(
         correctAnswer = "ruangan / kamar",
         audioToSpeak = "屋子",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p1_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u35_s2_p1_q3_pc2_opt2", "ruangan / kamar", "", R.drawable.art_fam_room, true),
             PictureOption("u35_s2_p1_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u35_s2_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u35_s2_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s2_p1_q3_pc2_opt2", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s2_p1_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -190,8 +190,8 @@ val bab35Stage2Part2Exercises = listOf(
         audioToSpeak = "沙发",
         pictureOptions = listOf(
             PictureOption("u35_s2_p2_p1_1", "sofa", "", R.drawable.art_fam_chair, true),
-            PictureOption("u35_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u35_s2_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u35_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u35_s2_p2_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
@@ -206,9 +206,9 @@ val bab35Stage2Part2Exercises = listOf(
         audioToSpeak = "灯",
         pictureOptions = listOf(
             PictureOption("u35_s2_p2_p2_1", "lampu", "", R.drawable.art_fam_table, true),
-            PictureOption("u35_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u35_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u35_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u35_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u35_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab35Stage2Part2Exercises = listOf(
         correctAnswer = "rumah / bangunan",
         audioToSpeak = "房子",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p2_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u35_s2_p2_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u35_s2_p2_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u35_s2_p2_q3_pc1_opt4", "rumah / bangunan", "", R.drawable.art_fam_home, true)
+            PictureOption("u35_s2_p2_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s2_p2_q3_pc1_opt4", "rumah / bangunan", "", R.drawable.art_fam_home, true),
+            PictureOption("u35_s2_p2_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab35Stage2Part2Exercises = listOf(
         correctAnswer = "ruangan / kamar",
         audioToSpeak = "屋子",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u35_s2_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u35_s2_p2_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u35_s2_p2_q3_pc2_opt4", "ruangan / kamar", "", R.drawable.art_fam_room, true)
+            PictureOption("u35_s2_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u35_s2_p2_q3_pc2_opt4", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s2_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

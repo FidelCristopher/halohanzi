@@ -35,9 +35,9 @@ val bab166Stage4Part1Exercises = listOf(
         audioToSpeak = "大厦",
         pictureOptions = listOf(
             PictureOption("u166_s4_p1_opt2_1", "Gedung bertingkat", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u166_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u166_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u166_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u166_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u166_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab166Stage4Part1Exercises = listOf(
         correctAnswer = "Alun-alun / lapangan",
         audioToSpeak = "广场",
         pictureOptions = listOf(
-            PictureOption("u166_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u166_s4_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u166_s4_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u166_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u166_s4_p1_q3_pc1_opt4", "Alun-alun / lapangan", "", R.drawable.art_sport_soccer, true)
         )
     ),
@@ -167,10 +167,10 @@ val bab166Stage4Part2Exercises = listOf(
         correctAnswer = "Gedung bertingkat",
         audioToSpeak = "大厦",
         pictureOptions = listOf(
-            PictureOption("u166_s4_p2_opt1_1", "Gedung bertingkat", "", R.drawable.art_work_gentleman, true),
             PictureOption("u166_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u166_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u166_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u166_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u166_s4_p2_opt1_1", "Gedung bertingkat", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u166_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab166Stage4Part2Exercises = listOf(
         audioToSpeak = "广场",
         pictureOptions = listOf(
             PictureOption("u166_s4_p2_opt2_1", "Alun-alun / lapangan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u166_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u166_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u166_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u166_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab166Stage4Part2Exercises = listOf(
         correctAnswer = "Bangunan / arsitektur",
         audioToSpeak = "建筑",
         pictureOptions = listOf(
-            PictureOption("u166_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u166_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u166_s4_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u166_s4_p2_q3_pc1_opt4", "Bangunan / arsitektur", "", R.drawable.art_fam_home, true)
+            PictureOption("u166_s4_p2_q3_pc1_opt4", "Bangunan / arsitektur", "", R.drawable.art_fam_home, true),
+            PictureOption("u166_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u166_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

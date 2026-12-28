@@ -19,10 +19,10 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "tinggi badan",
         audioToSpeak = "身高",
         pictureOptions = listOf(
+            PictureOption("u32_s2_p1_p1_4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u32_s2_p1_p1_1", "tinggi badan", "", R.drawable.art_body_height, true),
             PictureOption("u32_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u32_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u32_s2_p1_p1_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u32_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "rambut",
         audioToSpeak = "头发",
         pictureOptions = listOf(
+            PictureOption("u32_s2_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u32_s2_p1_p2_1", "rambut", "", R.drawable.art_body_hair, true),
-            PictureOption("u32_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u32_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u32_s2_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u32_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -51,8 +51,8 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "矮",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u32_s2_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u32_s2_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u32_s2_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u32_s2_p1_q3_pc1_opt4", "pendek (tinggi)", "", R.drawable.art_body_height, true)
         )
@@ -67,10 +67,10 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "gemuk",
         audioToSpeak = "胖",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u32_s2_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u32_s2_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u32_s2_p1_q3_pc2_opt4", "gemuk", "", R.drawable.art_body_height, true)
+            PictureOption("u32_s2_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u32_s2_p1_q3_pc2_opt4", "gemuk", "", R.drawable.art_body_height, true),
+            PictureOption("u32_s2_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "rambut",
         audioToSpeak = "头发",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p2_p1_1", "rambut", "", R.drawable.art_body_hair, true),
+            PictureOption("u32_s2_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u32_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u32_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u32_s2_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u32_s2_p2_p1_1", "rambut", "", R.drawable.art_body_hair, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "wajah",
         audioToSpeak = "脸",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p2_p2_1", "wajah", "", R.drawable.art_body_face, true),
-            PictureOption("u32_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u32_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u32_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u32_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u32_s2_p2_p2_1", "wajah", "", R.drawable.art_body_face, true),
+            PictureOption("u32_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "矮",
         pictureOptions = listOf(
+            PictureOption("u32_s2_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u32_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u32_s2_p2_q3_pc1_opt2", "pendek (tinggi)", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s2_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u32_s2_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u32_s2_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "gemuk",
         audioToSpeak = "胖",
         pictureOptions = listOf(
+            PictureOption("u32_s2_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u32_s2_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u32_s2_p2_q3_pc2_opt2", "gemuk", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s2_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u32_s2_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),

@@ -17,10 +17,10 @@ val bab72Stage2Part1Exercises = listOf(
         correctAnswer = "Memindai kode QR",
         audioToSpeak = "扫码",
         pictureOptions = listOf(
-            PictureOption("u72_s2_p1_opt1_1", "Memindai kode QR", "", R.drawable.art_digi_internet, true),
             PictureOption("u72_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u72_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u72_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u72_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u72_s2_p1_opt1_1", "Memindai kode QR", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab72Stage2Part1Exercises = listOf(
         correctAnswer = "Memboroskan",
         audioToSpeak = "浪费",
         pictureOptions = listOf(
-            PictureOption("u72_s2_p1_opt2_1", "Memboroskan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u72_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u72_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u72_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u72_s2_p1_opt2_1", "Memboroskan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u72_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u72_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab72Stage2Part1Exercises = listOf(
         correctAnswer = "Akurat / tepat",
         audioToSpeak = "准确",
         pictureOptions = listOf(
+            PictureOption("u72_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u72_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u72_s2_p1_q3_pc1_opt2", "Akurat / tepat", "", R.drawable.art_work_clipboard, true),
             PictureOption("u72_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u72_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u72_s2_p1_q3_pc1_opt2", "Akurat / tepat", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab72Stage2Part2Exercises = listOf(
         correctAnswer = "Memboroskan",
         audioToSpeak = "浪费",
         pictureOptions = listOf(
+            PictureOption("u72_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u72_s2_p2_opt1_1", "Memboroskan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u72_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u72_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u72_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab72Stage2Part2Exercises = listOf(
         correctAnswer = "Akurat / tepat",
         audioToSpeak = "准确",
         pictureOptions = listOf(
+            PictureOption("u72_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u72_s2_p2_opt2_1", "Akurat / tepat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u72_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u72_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u72_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u72_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab72Stage2Part2Exercises = listOf(
         correctAnswer = "Memindai kode QR",
         audioToSpeak = "扫码",
         pictureOptions = listOf(
-            PictureOption("u72_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u72_s2_p2_q3_pc1_opt2", "Memindai kode QR", "", R.drawable.art_digi_internet, true),
             PictureOption("u72_s2_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u72_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u72_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u72_s2_p2_q3_pc1_opt2", "Memindai kode QR", "", R.drawable.art_digi_internet, true),
+            PictureOption("u72_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

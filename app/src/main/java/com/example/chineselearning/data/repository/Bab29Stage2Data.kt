@@ -19,9 +19,9 @@ val bab29Stage2Part1Exercises = listOf(
         correctAnswer = "mengapa / kenapa",
         audioToSpeak = "为什么",
         pictureOptions = listOf(
+            PictureOption("u29_s2_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u29_s2_p1_p1_1", "mengapa / kenapa", "", R.drawable.art_log_question, true),
             PictureOption("u29_s2_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u29_s2_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u29_s2_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab29Stage2Part1Exercises = listOf(
         correctAnswer = "meskipun / walaupun",
         audioToSpeak = "虽然",
         pictureOptions = listOf(
+            PictureOption("u29_s2_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u29_s2_p1_p2_1", "meskipun / walaupun", "", R.drawable.art_edu_study, true),
             PictureOption("u29_s2_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u29_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u29_s2_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u29_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab29Stage2Part1Exercises = listOf(
         correctAnswer = "karena",
         audioToSpeak = "因为",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u29_s2_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u29_s2_p1_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u29_s2_p1_q3_pc1_opt4", "karena", "", R.drawable.art_two_friends, true)
+            PictureOption("u29_s2_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u29_s2_p1_q3_pc1_opt4", "karena", "", R.drawable.art_two_friends, true),
+            PictureOption("u29_s2_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab29Stage2Part1Exercises = listOf(
         correctAnswer = "maka / jadi",
         audioToSpeak = "所以",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u29_s2_p1_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s2_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u29_s2_p1_q3_pc2_opt3", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u29_s2_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u29_s2_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u29_s2_p1_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab29Stage2Part2Exercises = listOf(
         correctAnswer = "mengapa / kenapa",
         audioToSpeak = "为什么",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p2_p1_1", "mengapa / kenapa", "", R.drawable.art_log_question, true),
             PictureOption("u29_s2_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u29_s2_p2_p1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u29_s2_p2_p1_1", "mengapa / kenapa", "", R.drawable.art_log_question, true),
             PictureOption("u29_s2_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab29Stage2Part2Exercises = listOf(
         correctAnswer = "meskipun / walaupun",
         audioToSpeak = "虽然",
         pictureOptions = listOf(
-            PictureOption("u29_s2_p2_p2_1", "meskipun / walaupun", "", R.drawable.art_two_friends, true),
             PictureOption("u29_s2_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u29_s2_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u29_s2_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u29_s2_p2_p2_1", "meskipun / walaupun", "", R.drawable.art_two_friends, true),
+            PictureOption("u29_s2_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u29_s2_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab29Stage2Part2Exercises = listOf(
         correctAnswer = "karena",
         audioToSpeak = "因为",
         pictureOptions = listOf(
+            PictureOption("u29_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u29_s2_p2_q3_pc1_opt1", "karena", "", R.drawable.art_two_friends, true),
             PictureOption("u29_s2_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u29_s2_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u29_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u29_s2_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab29Stage2Part2Exercises = listOf(
         audioToSpeak = "所以",
         pictureOptions = listOf(
             PictureOption("u29_s2_p2_q3_pc2_opt1", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u29_s2_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u29_s2_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u29_s2_p2_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u29_s2_p2_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u29_s2_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

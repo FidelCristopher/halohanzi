@@ -17,10 +17,10 @@ val bab230Stage2Part1Exercises = listOf(
         correctAnswer = "lokasi proyek / konstruksi",
         audioToSpeak = "工地",
         pictureOptions = listOf(
+            PictureOption("u230_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u230_s2_p1_opt1_1", "lokasi proyek / konstruksi", "", R.drawable.art_fam_home, true),
-            PictureOption("u230_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u230_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u230_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u230_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab230Stage2Part1Exercises = listOf(
         correctAnswer = "semen",
         audioToSpeak = "水泥",
         pictureOptions = listOf(
-            PictureOption("u230_s2_p1_opt2_1", "semen", "", R.drawable.art_food_water, true),
+            PictureOption("u230_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u230_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u230_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u230_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u230_s2_p1_opt2_1", "semen", "", R.drawable.art_food_water, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab230Stage2Part1Exercises = listOf(
         correctAnswer = "mendirikan (tenda)",
         audioToSpeak = "搭",
         pictureOptions = listOf(
+            PictureOption("u230_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u230_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u230_s2_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u230_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u230_s2_p1_q3_pc1_opt4", "mendirikan (tenda)", "", R.drawable.art_nature_bird, true)
         )
     ),
@@ -167,9 +167,9 @@ val bab230Stage2Part2Exercises = listOf(
         correctAnswer = "semen",
         audioToSpeak = "水泥",
         pictureOptions = listOf(
-            PictureOption("u230_s2_p2_opt1_1", "semen", "", R.drawable.art_food_water, true),
-            PictureOption("u230_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u230_s2_p2_opt1_3", "air", "", R.drawable.art_food_cake, false),
+            PictureOption("u230_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u230_s2_p2_opt1_1", "semen", "", R.drawable.art_food_water, true),
             PictureOption("u230_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab230Stage2Part2Exercises = listOf(
         correctAnswer = "mendirikan (tenda)",
         audioToSpeak = "搭",
         pictureOptions = listOf(
-            PictureOption("u230_s2_p2_opt2_1", "mendirikan (tenda)", "", R.drawable.art_nature_bird, true),
             PictureOption("u230_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u230_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u230_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u230_s2_p2_opt2_1", "mendirikan (tenda)", "", R.drawable.art_nature_bird, true),
+            PictureOption("u230_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u230_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab230Stage2Part2Exercises = listOf(
         audioToSpeak = "工地",
         pictureOptions = listOf(
             PictureOption("u230_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u230_s2_p2_q3_pc1_opt2", "lokasi proyek / konstruksi", "", R.drawable.art_fam_home, true),
             PictureOption("u230_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u230_s2_p2_q3_pc1_opt2", "lokasi proyek / konstruksi", "", R.drawable.art_fam_home, true),
             PictureOption("u230_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

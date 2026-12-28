@@ -18,8 +18,8 @@ val bab176Stage2Part1Exercises = listOf(
         audioToSpeak = "此时",
         pictureOptions = listOf(
             PictureOption("u176_s2_p1_opt1_1", "saat ini, pada saat ini", "", R.drawable.art_time_clock, true),
-            PictureOption("u176_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u176_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u176_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u176_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab176Stage2Part1Exercises = listOf(
         correctAnswer = "setelah ini, sejak saat itu",
         audioToSpeak = "此后",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p1_opt2_1", "setelah ini, sejak saat itu", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u176_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u176_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u176_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u176_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u176_s2_p1_opt2_1", "setelah ini, sejak saat itu", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u176_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab176Stage2Part1Exercises = listOf(
         correctAnswer = "belakangan ini",
         audioToSpeak = "近期",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u176_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u176_s2_p1_q3_pc1_opt2", "belakangan ini", "", R.drawable.art_cal_today, true),
-            PictureOption("u176_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u176_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u176_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u176_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab176Stage2Part2Exercises = listOf(
         correctAnswer = "setelah ini, sejak saat itu",
         audioToSpeak = "此后",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p2_opt1_1", "setelah ini, sejak saat itu", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u176_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u176_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u176_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u176_s2_p2_opt1_1", "setelah ini, sejak saat itu", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u176_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u176_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab176Stage2Part2Exercises = listOf(
         correctAnswer = "belakangan ini",
         audioToSpeak = "近期",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p2_opt2_1", "belakangan ini", "", R.drawable.art_cal_today, true),
+            PictureOption("u176_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u176_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u176_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u176_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u176_s2_p2_opt2_1", "belakangan ini", "", R.drawable.art_cal_today, true),
+            PictureOption("u176_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 

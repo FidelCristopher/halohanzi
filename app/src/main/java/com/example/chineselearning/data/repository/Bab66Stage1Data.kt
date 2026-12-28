@@ -17,9 +17,9 @@ val bab66Stage1Part1Exercises = listOf(
         correctAnswer = "Merekrut / lowongan",
         audioToSpeak = "招聘",
         pictureOptions = listOf(
-            PictureOption("u66_s1_p1_opt1_1", "Merekrut / lowongan", "", R.drawable.art_edu_school, true),
             PictureOption("u66_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u66_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u66_s1_p1_opt1_1", "Merekrut / lowongan", "", R.drawable.art_edu_school, true),
             PictureOption("u66_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab66Stage1Part1Exercises = listOf(
         correctAnswer = "Melamar pekerjaan",
         audioToSpeak = "应聘",
         pictureOptions = listOf(
-            PictureOption("u66_s1_p1_opt2_1", "Melamar pekerjaan", "", R.drawable.art_rel_wedding, true),
             PictureOption("u66_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u66_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u66_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u66_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u66_s1_p1_opt2_1", "Melamar pekerjaan", "", R.drawable.art_rel_wedding, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab66Stage1Part1Exercises = listOf(
         audioToSpeak = "职业",
         pictureOptions = listOf(
             PictureOption("u66_s1_p1_q3_pc1_opt1", "Profesi / pekerjaan", "", R.drawable.art_work_office, true),
-            PictureOption("u66_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u66_s1_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u66_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u66_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u66_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab66Stage1Part2Exercises = listOf(
         correctAnswer = "Melamar pekerjaan",
         audioToSpeak = "应聘",
         pictureOptions = listOf(
-            PictureOption("u66_s1_p2_opt1_1", "Melamar pekerjaan", "", R.drawable.art_rel_wedding, true),
-            PictureOption("u66_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u66_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u66_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u66_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u66_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u66_s1_p2_opt1_1", "Melamar pekerjaan", "", R.drawable.art_rel_wedding, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab66Stage1Part2Exercises = listOf(
         correctAnswer = "Profesi / pekerjaan",
         audioToSpeak = "职业",
         pictureOptions = listOf(
-            PictureOption("u66_s1_p2_opt2_1", "Profesi / pekerjaan", "", R.drawable.art_work_office, true),
-            PictureOption("u66_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u66_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u66_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u66_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u66_s1_p2_opt2_1", "Profesi / pekerjaan", "", R.drawable.art_work_office, true),
+            PictureOption("u66_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab66Stage1Part2Exercises = listOf(
         correctAnswer = "Merekrut / lowongan",
         audioToSpeak = "招聘",
         pictureOptions = listOf(
-            PictureOption("u66_s1_p2_q3_pc1_opt1", "Merekrut / lowongan", "", R.drawable.art_edu_school, true),
             PictureOption("u66_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u66_s1_p2_q3_pc1_opt1", "Merekrut / lowongan", "", R.drawable.art_edu_school, true),
             PictureOption("u66_s1_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u66_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )

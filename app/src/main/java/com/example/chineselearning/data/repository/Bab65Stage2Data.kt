@@ -18,9 +18,9 @@ val bab65Stage2Part1Exercises = listOf(
         audioToSpeak = "想法",
         pictureOptions = listOf(
             PictureOption("u65_s2_p1_opt1_1", "Gagasan / pemikiran", "", R.drawable.art_food_noodles, true),
-            PictureOption("u65_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u65_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u65_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u65_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u65_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab65Stage2Part1Exercises = listOf(
         correctAnswer = "Ide / rencana",
         audioToSpeak = "主意",
         pictureOptions = listOf(
+            PictureOption("u65_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u65_s2_p1_opt2_1", "Ide / rencana", "", R.drawable.art_target_goal, true),
             PictureOption("u65_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u65_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u65_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u65_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab65Stage2Part1Exercises = listOf(
         correctAnswer = "Mempertimbangkan",
         audioToSpeak = "考虑",
         pictureOptions = listOf(
+            PictureOption("u65_s2_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u65_s2_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u65_s2_p1_q3_pc1_opt2", "Mempertimbangkan", "", R.drawable.art_expr_hmm_think, true),
-            PictureOption("u65_s2_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u65_s2_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -168,9 +168,9 @@ val bab65Stage2Part2Exercises = listOf(
         audioToSpeak = "主意",
         pictureOptions = listOf(
             PictureOption("u65_s2_p2_opt1_1", "Ide / rencana", "", R.drawable.art_target_goal, true),
-            PictureOption("u65_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u65_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u65_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u65_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u65_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab65Stage2Part2Exercises = listOf(
         correctAnswer = "Mempertimbangkan",
         audioToSpeak = "考虑",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_expr_hmm_think, true),
-            PictureOption("u65_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u65_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u65_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u65_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u65_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_expr_hmm_think, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab65Stage2Part2Exercises = listOf(
         correctAnswer = "Gagasan / pemikiran",
         audioToSpeak = "想法",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u65_s2_p2_q3_pc1_opt2", "Gagasan / pemikiran", "", R.drawable.art_food_noodles, true),
-            PictureOption("u65_s2_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u65_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u65_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u65_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u65_s2_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

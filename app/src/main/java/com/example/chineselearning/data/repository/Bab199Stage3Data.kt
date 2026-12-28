@@ -18,9 +18,9 @@ val bab199Stage3Part1Exercises = listOf(
         audioToSpeak = "规划",
         pictureOptions = listOf(
             PictureOption("u199_s3_p1_opt1_1", "perencanaan / merancang", "", R.drawable.art_target_goal, true),
+            PictureOption("u199_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u199_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u199_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u199_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u199_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab199Stage3Part1Exercises = listOf(
         audioToSpeak = "划分",
         pictureOptions = listOf(
             PictureOption("u199_s3_p1_opt2_1", "membagi / mengelompokkan", "", R.drawable.art_time_clock, true),
-            PictureOption("u199_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u199_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u199_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u199_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u199_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab199Stage3Part1Exercises = listOf(
         audioToSpeak = "分级",
         pictureOptions = listOf(
             PictureOption("u199_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u199_s3_p1_q3_pc1_opt2", "membagi tingkatan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u199_s3_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u199_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u199_s3_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u199_s3_p1_q3_pc1_opt2", "membagi tingkatan", "", R.drawable.art_edu_exam_test, true)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab199Stage3Part2Exercises = listOf(
         audioToSpeak = "划分",
         pictureOptions = listOf(
             PictureOption("u199_s3_p2_opt1_1", "membagi / mengelompokkan", "", R.drawable.art_time_clock, true),
-            PictureOption("u199_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u199_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u199_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u199_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab199Stage3Part2Exercises = listOf(
         audioToSpeak = "分级",
         pictureOptions = listOf(
             PictureOption("u199_s3_p2_opt2_1", "membagi tingkatan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u199_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u199_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u199_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u199_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u199_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab199Stage3Part2Exercises = listOf(
         correctAnswer = "perencanaan / merancang",
         audioToSpeak = "规划",
         pictureOptions = listOf(
+            PictureOption("u199_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u199_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u199_s3_p2_q3_pc1_opt2", "perencanaan / merancang", "", R.drawable.art_target_goal, true),
-            PictureOption("u199_s3_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u199_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u199_s3_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

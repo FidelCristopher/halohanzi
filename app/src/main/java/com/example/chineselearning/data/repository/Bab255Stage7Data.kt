@@ -19,9 +19,9 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "teko / ketel",
         audioToSpeak = "壶",
         pictureOptions = listOf(
-            PictureOption("u255_s7_p1_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true),
             PictureOption("u255_s7_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u255_s7_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u255_s7_p1_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true),
             PictureOption("u255_s7_p1_p1_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "menjepit / mengambil dengan sumpit",
         audioToSpeak = "夹",
         pictureOptions = listOf(
-            PictureOption("u255_s7_p1_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u255_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u255_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u255_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u255_s7_p1_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u255_s7_p1_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
@@ -51,9 +51,9 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "media baru / digital",
         audioToSpeak = "新媒体",
         pictureOptions = listOf(
+            PictureOption("u255_s7_p1_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u255_s7_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u255_s7_p1_q3_pc1_opt2", "media baru / digital", "", R.drawable.art_digi_camera, true),
-            PictureOption("u255_s7_p1_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u255_s7_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
@@ -67,10 +67,10 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "multimedia",
         audioToSpeak = "多媒体",
         pictureOptions = listOf(
-            PictureOption("u255_s7_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u255_s7_p1_q3_pc2_opt2", "multimedia", "", R.drawable.art_digi_camera, true),
             PictureOption("u255_s7_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u255_s7_p1_q3_pc2_opt4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u255_s7_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u255_s7_p1_q3_pc2_opt4", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u255_s7_p1_q3_pc2_opt2", "multimedia", "", R.drawable.art_digi_camera, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab255Stage7Part2Exercises = listOf(
         correctAnswer = "teko / ketel",
         audioToSpeak = "壶",
         pictureOptions = listOf(
+            PictureOption("u255_s7_p2_p1_4", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u255_s7_p2_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true),
             PictureOption("u255_s7_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u255_s7_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u255_s7_p2_p1_4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u255_s7_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab255Stage7Part2Exercises = listOf(
         audioToSpeak = "夹",
         pictureOptions = listOf(
             PictureOption("u255_s7_p2_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u255_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u255_s7_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u255_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u255_s7_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
+            PictureOption("u255_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab255Stage7Part2Exercises = listOf(
         correctAnswer = "media baru / digital",
         audioToSpeak = "新媒体",
         pictureOptions = listOf(
-            PictureOption("u255_s7_p2_q3_pc1_opt1", "media baru / digital", "", R.drawable.art_digi_camera, true),
             PictureOption("u255_s7_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u255_s7_p2_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u255_s7_p2_q3_pc1_opt1", "media baru / digital", "", R.drawable.art_digi_camera, true),
             PictureOption("u255_s7_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
@@ -237,9 +237,9 @@ val bab255Stage7Part2Exercises = listOf(
         correctAnswer = "multimedia",
         audioToSpeak = "多媒体",
         pictureOptions = listOf(
+            PictureOption("u255_s7_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u255_s7_p2_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u255_s7_p2_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u255_s7_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u255_s7_p2_q3_pc2_opt4", "multimedia", "", R.drawable.art_digi_camera, true)
         )
     ),

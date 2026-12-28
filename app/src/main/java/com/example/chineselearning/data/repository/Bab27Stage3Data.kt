@@ -19,10 +19,10 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "berselancar internet",
         audioToSpeak = "上网",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u27_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u27_s3_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u27_s3_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u27_s3_p1_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
+            PictureOption("u27_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "di internet / daring",
         audioToSpeak = "网上",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u27_s3_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u27_s3_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u27_s3_p1_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true),
+            PictureOption("u27_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u27_s3_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u27_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u27_s3_p1_q3_pc1_opt3", "hobi", "", R.drawable.art_emotion_like, true),
-            PictureOption("u27_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u27_s3_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u27_s3_p1_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "melukis / lukisan",
         audioToSpeak = "画",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_q3_pc2_opt1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u27_s3_p1_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u27_s3_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u27_s3_p1_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u27_s3_p1_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false)
+            PictureOption("u27_s3_p1_q3_pc2_opt1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "berselancar internet",
         audioToSpeak = "上网",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u27_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u27_s3_p2_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "di internet / daring",
         audioToSpeak = "网上",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u27_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u27_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u27_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u27_s3_p2_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_q3_pc1_opt1", "hobi", "", R.drawable.art_emotion_like, true),
-            PictureOption("u27_s3_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u27_s3_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u27_s3_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u27_s3_p2_q3_pc1_opt1", "hobi", "", R.drawable.art_emotion_like, true),
             PictureOption("u27_s3_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "melukis / lukisan",
         audioToSpeak = "画",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u27_s3_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u27_s3_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u27_s3_p2_q3_pc2_opt4", "melukis / lukisan", "", R.drawable.art_hobby_painting, true)
+            PictureOption("u27_s3_p2_q3_pc2_opt4", "melukis / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u27_s3_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s3_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(

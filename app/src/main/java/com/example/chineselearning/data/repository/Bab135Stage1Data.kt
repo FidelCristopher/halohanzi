@@ -17,10 +17,10 @@ val bab135Stage1Part1Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡眠",
         pictureOptions = listOf(
+            PictureOption("u135_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u135_s1_p1_opt1_1", "tidur", "", R.drawable.art_action_sleep, true),
-            PictureOption("u135_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u135_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u135_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u135_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab135Stage1Part1Exercises = listOf(
         correctAnswer = "insomnia, susah tidur",
         audioToSpeak = "失眠",
         pictureOptions = listOf(
-            PictureOption("u135_s1_p1_opt2_1", "insomnia, susah tidur", "", R.drawable.art_action_sleep, true),
-            PictureOption("u135_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u135_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u135_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u135_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u135_s1_p1_opt2_1", "insomnia, susah tidur", "", R.drawable.art_action_sleep, true),
+            PictureOption("u135_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab135Stage1Part1Exercises = listOf(
         audioToSpeak = "恢复",
         pictureOptions = listOf(
             PictureOption("u135_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u135_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u135_s1_p1_q3_pc1_opt3", "pulih, memulihkan", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u135_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u135_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u135_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab135Stage1Part2Exercises = listOf(
         correctAnswer = "insomnia, susah tidur",
         audioToSpeak = "失眠",
         pictureOptions = listOf(
-            PictureOption("u135_s1_p2_opt1_1", "insomnia, susah tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u135_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u135_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u135_s1_p2_opt1_1", "insomnia, susah tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u135_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab135Stage1Part2Exercises = listOf(
         correctAnswer = "pulih, memulihkan",
         audioToSpeak = "恢复",
         pictureOptions = listOf(
-            PictureOption("u135_s1_p2_opt2_1", "pulih, memulihkan", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u135_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u135_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u135_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u135_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u135_s1_p2_opt2_1", "pulih, memulihkan", "", R.drawable.art_med_bed_rest, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab135Stage1Part2Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡眠",
         pictureOptions = listOf(
-            PictureOption("u135_s1_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u135_s1_p2_q3_pc1_opt2", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u135_s1_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u135_s1_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u135_s1_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u135_s1_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u135_s1_p2_q3_pc1_opt2", "tidur", "", R.drawable.art_action_sleep, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab218Stage5Part1Exercises = listOf(
         correctAnswer = "segala makhluk",
         audioToSpeak = "万物",
         pictureOptions = listOf(
-            PictureOption("u218_s5_p1_opt1_1", "segala makhluk", "", R.drawable.art_eval_trophy, true),
             PictureOption("u218_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u218_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u218_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u218_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u218_s5_p1_opt1_1", "segala makhluk", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab218Stage5Part1Exercises = listOf(
         correctAnswer = "batang (kata bantu bilangan.",
         audioToSpeak = "株",
         pictureOptions = listOf(
-            PictureOption("u218_s5_p1_opt2_1", "batang (kata bantu bilangan.", "", R.drawable.art_body_mouth, true),
-            PictureOption("u218_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u218_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u218_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u218_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u218_s5_p1_opt2_1", "batang (kata bantu bilangan.", "", R.drawable.art_body_mouth, true),
+            PictureOption("u218_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab218Stage5Part1Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "招收",
         pictureOptions = listOf(
-            PictureOption("u218_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u218_s5_p1_q3_pc1_opt2", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u218_s5_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u218_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u218_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u218_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u218_s5_p1_q3_pc1_opt2", "menerima", "", R.drawable.art_etq_gift, true)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab218Stage5Part2Exercises = listOf(
         audioToSpeak = "株",
         pictureOptions = listOf(
             PictureOption("u218_s5_p2_opt1_1", "batang (kata bantu bilangan.", "", R.drawable.art_body_mouth, true),
+            PictureOption("u218_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u218_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u218_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u218_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u218_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab218Stage5Part2Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "招收",
         pictureOptions = listOf(
-            PictureOption("u218_s5_p2_opt2_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u218_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u218_s5_p2_opt2_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u218_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u218_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -201,10 +201,10 @@ val bab218Stage5Part2Exercises = listOf(
         correctAnswer = "segala makhluk",
         audioToSpeak = "万物",
         pictureOptions = listOf(
+            PictureOption("u218_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u218_s5_p2_q3_pc1_opt1", "segala makhluk", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u218_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u218_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u218_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u218_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

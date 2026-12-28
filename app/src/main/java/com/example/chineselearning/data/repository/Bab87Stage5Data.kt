@@ -17,10 +17,10 @@ val bab87Stage5Part1Exercises = listOf(
         correctAnswer = "Menang",
         audioToSpeak = "赢",
         pictureOptions = listOf(
-            PictureOption("u87_s5_p1_opt1_1", "Menang", "", R.drawable.art_eval_trophy, true),
             PictureOption("u87_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u87_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u87_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u87_s5_p1_opt1_1", "Menang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u87_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u87_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab87Stage5Part1Exercises = listOf(
         audioToSpeak = "赢得",
         pictureOptions = listOf(
             PictureOption("u87_s5_p1_opt2_1", "Memenangkan / meraih", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u87_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u87_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u87_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u87_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u87_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab87Stage5Part1Exercises = listOf(
         correctAnswer = "Mengalahkan",
         audioToSpeak = "打败",
         pictureOptions = listOf(
-            PictureOption("u87_s5_p1_q3_pc1_opt1", "Mengalahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u87_s5_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u87_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u87_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u87_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u87_s5_p1_q3_pc1_opt1", "Mengalahkan", "", R.drawable.art_expr_oh_my, true)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab87Stage5Part2Exercises = listOf(
         correctAnswer = "Memenangkan / meraih",
         audioToSpeak = "赢得",
         pictureOptions = listOf(
-            PictureOption("u87_s5_p2_opt1_1", "Memenangkan / meraih", "", R.drawable.art_eval_trophy, true),
             PictureOption("u87_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u87_s5_p2_opt1_1", "Memenangkan / meraih", "", R.drawable.art_eval_trophy, true),
             PictureOption("u87_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u87_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -184,10 +184,10 @@ val bab87Stage5Part2Exercises = listOf(
         correctAnswer = "Mengalahkan",
         audioToSpeak = "打败",
         pictureOptions = listOf(
-            PictureOption("u87_s5_p2_opt2_1", "Mengalahkan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u87_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u87_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u87_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u87_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u87_s5_p2_opt2_1", "Mengalahkan", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab87Stage5Part2Exercises = listOf(
         correctAnswer = "Menang",
         audioToSpeak = "赢",
         pictureOptions = listOf(
+            PictureOption("u87_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u87_s5_p2_q3_pc1_opt1", "Menang", "", R.drawable.art_eval_trophy, true),
             PictureOption("u87_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u87_s5_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u87_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u87_s5_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

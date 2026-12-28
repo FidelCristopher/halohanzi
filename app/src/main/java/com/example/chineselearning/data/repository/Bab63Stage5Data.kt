@@ -17,10 +17,10 @@ val bab63Stage5Part1Exercises = listOf(
         correctAnswer = "Buku harian",
         audioToSpeak = "日记",
         pictureOptions = listOf(
+            PictureOption("u63_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u63_s5_p1_opt1_1", "Buku harian", "", R.drawable.art_cal_today, true),
-            PictureOption("u63_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u63_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u63_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u63_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab63Stage5Part2Exercises = listOf(
         correctAnswer = "Hari / kehidupan",
         audioToSpeak = "日子",
         pictureOptions = listOf(
-            PictureOption("u63_s5_p2_opt2_1", "Hari / kehidupan", "", R.drawable.art_cal_today, true),
+            PictureOption("u63_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u63_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u63_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u63_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u63_s5_p2_opt2_1", "Hari / kehidupan", "", R.drawable.art_cal_today, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab63Stage5Part2Exercises = listOf(
         correctAnswer = "Buku harian",
         audioToSpeak = "日记",
         pictureOptions = listOf(
+            PictureOption("u63_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u63_s5_p2_q3_pc1_opt1", "Buku harian", "", R.drawable.art_cal_today, true),
             PictureOption("u63_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u63_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u63_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),

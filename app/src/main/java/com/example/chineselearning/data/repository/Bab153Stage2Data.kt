@@ -17,10 +17,10 @@ val bab153Stage2Part1Exercises = listOf(
         correctAnswer = "Proporsi / rasio",
         audioToSpeak = "比例",
         pictureOptions = listOf(
-            PictureOption("u153_s2_p1_opt1_1", "Proporsi / rasio", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u153_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u153_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u153_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u153_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u153_s2_p1_opt1_1", "Proporsi / rasio", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u153_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab153Stage2Part1Exercises = listOf(
         correctAnswer = "Rata-rata",
         audioToSpeak = "平均",
         pictureOptions = listOf(
-            PictureOption("u153_s2_p1_opt2_1", "Rata-rata", "", R.drawable.art_edu_school, true),
-            PictureOption("u153_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u153_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u153_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u153_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u153_s2_p1_opt2_1", "Rata-rata", "", R.drawable.art_edu_school, true),
+            PictureOption("u153_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab153Stage2Part1Exercises = listOf(
         correctAnswer = "Seimbang / menyeimbangkan",
         audioToSpeak = "平衡",
         pictureOptions = listOf(
-            PictureOption("u153_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u153_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u153_s2_p1_q3_pc1_opt2", "Seimbang / menyeimbangkan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u153_s2_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u153_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u153_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u153_s2_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab153Stage2Part2Exercises = listOf(
         audioToSpeak = "平均",
         pictureOptions = listOf(
             PictureOption("u153_s2_p2_opt1_1", "Rata-rata", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u153_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u153_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u153_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u153_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -184,9 +184,9 @@ val bab153Stage2Part2Exercises = listOf(
         correctAnswer = "Seimbang / menyeimbangkan",
         audioToSpeak = "平衡",
         pictureOptions = listOf(
-            PictureOption("u153_s2_p2_opt2_1", "Seimbang / menyeimbangkan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u153_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u153_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u153_s2_p2_opt2_1", "Seimbang / menyeimbangkan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u153_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab153Stage2Part2Exercises = listOf(
         correctAnswer = "Proporsi / rasio",
         audioToSpeak = "比例",
         pictureOptions = listOf(
-            PictureOption("u153_s2_p2_q3_pc1_opt1", "Proporsi / rasio", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u153_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u153_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u153_s2_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u153_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u153_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u153_s2_p2_q3_pc1_opt1", "Proporsi / rasio", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
     Exercise(

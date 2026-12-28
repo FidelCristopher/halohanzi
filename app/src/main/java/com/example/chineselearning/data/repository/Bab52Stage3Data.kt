@@ -19,9 +19,9 @@ val bab52Stage3Part1Exercises = listOf(
         correctAnswer = "bertemu kebetulan",
         audioToSpeak = "遇见",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p1_p1_1", "bertemu kebetulan", "", R.drawable.art_two_friends, true),
             PictureOption("u52_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u52_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u52_s3_p1_p1_1", "bertemu kebetulan", "", R.drawable.art_two_friends, true),
             PictureOption("u52_s3_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab52Stage3Part1Exercises = listOf(
         correctAnswer = "bangkit / bangun",
         audioToSpeak = "起",
         pictureOptions = listOf(
+            PictureOption("u52_s3_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u52_s3_p1_p2_1", "bangkit / bangun", "", R.drawable.art_sun_morning, true),
-            PictureOption("u52_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u52_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u52_s3_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u52_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab52Stage3Part1Exercises = listOf(
         audioToSpeak = "把",
         pictureOptions = listOf(
             PictureOption("u52_s3_p1_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u52_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u52_s3_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u52_s3_p1_q3_pc1_opt3", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u52_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u52_s3_p1_q3_pc1_opt3", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
     Exercise(
@@ -69,8 +69,8 @@ val bab52Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u52_s3_p1_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u52_s3_p1_q3_pc2_opt2", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u52_s3_p1_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u52_s3_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u52_s3_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u52_s3_p1_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab52Stage3Part2Exercises = listOf(
         correctAnswer = "bangkit / bangun",
         audioToSpeak = "起",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p2_p1_1", "bangkit / bangun", "", R.drawable.art_sun_morning, true),
+            PictureOption("u52_s3_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u52_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u52_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u52_s3_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u52_s3_p2_p1_1", "bangkit / bangun", "", R.drawable.art_sun_morning, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab52Stage3Part2Exercises = listOf(
         correctAnswer = "bekerja / mengerjakan",
         audioToSpeak = "干",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p2_p2_1", "bekerja / mengerjakan", "", R.drawable.art_work_office, true),
             PictureOption("u52_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u52_s3_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u52_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u52_s3_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u52_s3_p2_p2_1", "bekerja / mengerjakan", "", R.drawable.art_work_office, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab52Stage3Part2Exercises = listOf(
         correctAnswer = "partikel disposisi bǎ",
         audioToSpeak = "把",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u52_s3_p2_q3_pc1_opt2", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u52_s3_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u52_s3_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u52_s3_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u52_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u52_s3_p2_q3_pc1_opt2", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab52Stage3Part2Exercises = listOf(
         correctAnswer = "oleh (penanda pasif)",
         audioToSpeak = "被",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u52_s3_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u52_s3_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u52_s3_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u52_s3_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u52_s3_p2_q3_pc2_opt4", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),

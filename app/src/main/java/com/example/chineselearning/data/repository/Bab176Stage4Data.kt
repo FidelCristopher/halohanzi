@@ -19,8 +19,8 @@ val bab176Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u176_s4_p1_opt1_1", "selama, periode", "", R.drawable.art_calendar_clock, true),
             PictureOption("u176_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u176_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u176_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u176_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u176_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab176Stage4Part1Exercises = listOf(
         audioToSpeak = "时差",
         pictureOptions = listOf(
             PictureOption("u176_s4_p1_opt2_1", "perbedaan waktu, jet lag", "", R.drawable.art_time_clock, true),
-            PictureOption("u176_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u176_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u176_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u176_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab176Stage4Part1Exercises = listOf(
         audioToSpeak = "早晚",
         pictureOptions = listOf(
             PictureOption("u176_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u176_s4_p1_q3_pc1_opt2", "pagi dan malam", "", R.drawable.art_time_clock, true),
             PictureOption("u176_s4_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u176_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u176_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u176_s4_p1_q3_pc1_opt2", "pagi dan malam", "", R.drawable.art_time_clock, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab176Stage4Part2Exercises = listOf(
         correctAnswer = "perbedaan waktu, jet lag",
         audioToSpeak = "时差",
         pictureOptions = listOf(
-            PictureOption("u176_s4_p2_opt1_1", "perbedaan waktu, jet lag", "", R.drawable.art_time_clock, true),
+            PictureOption("u176_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u176_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u176_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u176_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u176_s4_p2_opt1_1", "perbedaan waktu, jet lag", "", R.drawable.art_time_clock, true),
+            PictureOption("u176_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab176Stage4Part2Exercises = listOf(
         correctAnswer = "pagi dan malam",
         audioToSpeak = "早晚",
         pictureOptions = listOf(
-            PictureOption("u176_s4_p2_opt2_1", "pagi dan malam", "", R.drawable.art_time_clock, true),
-            PictureOption("u176_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u176_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u176_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u176_s4_p2_opt2_1", "pagi dan malam", "", R.drawable.art_time_clock, true),
+            PictureOption("u176_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u176_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab176Stage4Part2Exercises = listOf(
         correctAnswer = "selama, periode",
         audioToSpeak = "期间",
         pictureOptions = listOf(
-            PictureOption("u176_s4_p2_q3_pc1_opt1", "selama, periode", "", R.drawable.art_calendar_clock, true),
             PictureOption("u176_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u176_s4_p2_q3_pc1_opt1", "selama, periode", "", R.drawable.art_calendar_clock, true),
             PictureOption("u176_s4_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u176_s4_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )

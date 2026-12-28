@@ -150,10 +150,10 @@ val bab87Stage7Part2Exercises = listOf(
         correctAnswer = "Ditambah lagi",
         audioToSpeak = "加上",
         pictureOptions = listOf(
+            PictureOption("u87_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u87_s7_p2_opt1_1", "Ditambah lagi", "", R.drawable.art_pos_up, true),
-            PictureOption("u87_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u87_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u87_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u87_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 

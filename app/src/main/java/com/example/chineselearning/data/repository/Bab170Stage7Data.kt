@@ -18,9 +18,9 @@ val bab170Stage7Part1Exercises = listOf(
         audioToSpeak = "立即",
         pictureOptions = listOf(
             PictureOption("u170_s7_p1_opt1_1", "Segera / langsung", "", R.drawable.art_cal_today, true),
-            PictureOption("u170_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u170_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u170_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u170_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u170_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab170Stage7Part2Exercises = listOf(
         correctAnswer = "Ini / saat ini / aslinya",
         audioToSpeak = "本",
         pictureOptions = listOf(
-            PictureOption("u170_s7_p2_opt1_1", "Ini / saat ini / aslinya", "", R.drawable.art_rel_care, true),
+            PictureOption("u170_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u170_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u170_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u170_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u170_s7_p2_opt1_1", "Ini / saat ini / aslinya", "", R.drawable.art_rel_care, true),
+            PictureOption("u170_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab170Stage7Part2Exercises = listOf(
         correctAnswer = "Segera / langsung",
         audioToSpeak = "立即",
         pictureOptions = listOf(
+            PictureOption("u170_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u170_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u170_s7_p2_q2_pc1_opt2", "Segera / langsung", "", R.drawable.art_cal_today, true),
-            PictureOption("u170_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u170_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u170_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

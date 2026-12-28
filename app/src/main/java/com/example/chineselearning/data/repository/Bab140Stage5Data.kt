@@ -17,10 +17,10 @@ val bab140Stage5Part1Exercises = listOf(
         correctAnswer = "jelas, nyata",
         audioToSpeak = "显然",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p1_opt1_1", "jelas, nyata", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u140_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u140_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u140_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u140_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u140_s5_p1_opt1_1", "jelas, nyata", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u140_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab140Stage5Part1Exercises = listOf(
         audioToSpeak = "依然",
         pictureOptions = listOf(
             PictureOption("u140_s5_p1_opt2_1", "masih tetap", "", R.drawable.art_etq_bow, true),
-            PictureOption("u140_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u140_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u140_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u140_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab140Stage5Part1Exercises = listOf(
         correctAnswer = "negatif, pesimis",
         audioToSpeak = "消极",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u140_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u140_s5_p1_q3_pc1_opt3", "negatif, pesimis", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u140_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u140_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u140_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u140_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab140Stage5Part2Exercises = listOf(
         correctAnswer = "masih tetap",
         audioToSpeak = "依然",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p2_opt1_1", "masih tetap", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u140_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u140_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u140_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u140_s5_p2_opt1_1", "masih tetap", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u140_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u140_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab140Stage5Part2Exercises = listOf(
         correctAnswer = "negatif, pesimis",
         audioToSpeak = "消极",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p2_opt2_1", "negatif, pesimis", "", R.drawable.art_mod_wrong, true),
             PictureOption("u140_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u140_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u140_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u140_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u140_s5_p2_opt2_1", "negatif, pesimis", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab140Stage5Part2Exercises = listOf(
         correctAnswer = "jelas, nyata",
         audioToSpeak = "显然",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u140_s5_p2_q3_pc1_opt2", "jelas, nyata", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u140_s5_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u140_s5_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u140_s5_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u140_s5_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u140_s5_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

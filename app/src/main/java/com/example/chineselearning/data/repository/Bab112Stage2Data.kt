@@ -17,10 +17,10 @@ val bab112Stage2Part1Exercises = listOf(
         correctAnswer = "Menyambut / menghadap",
         audioToSpeak = "迎",
         pictureOptions = listOf(
+            PictureOption("u112_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u112_s2_p1_opt1_1", "Menyambut / menghadap", "", R.drawable.art_etq_bow, true),
-            PictureOption("u112_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u112_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u112_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u112_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab112Stage2Part1Exercises = listOf(
         correctAnswer = "Menyambut / menyongsong",
         audioToSpeak = "迎接",
         pictureOptions = listOf(
-            PictureOption("u112_s2_p1_opt2_1", "Menyambut / menyongsong", "", R.drawable.art_etq_bow, true),
             PictureOption("u112_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u112_s2_p1_opt2_1", "Menyambut / menyongsong", "", R.drawable.art_etq_bow, true),
             PictureOption("u112_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u112_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -51,10 +51,10 @@ val bab112Stage2Part1Exercises = listOf(
         correctAnswer = "Menjamu / menerima tamu",
         audioToSpeak = "接待",
         pictureOptions = listOf(
-            PictureOption("u112_s2_p1_q3_pc1_opt1", "Menjamu / menerima tamu", "", R.drawable.art_etq_bow, true),
             PictureOption("u112_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u112_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u112_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u112_s2_p1_q3_pc1_opt1", "Menjamu / menerima tamu", "", R.drawable.art_etq_bow, true),
+            PictureOption("u112_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u112_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab112Stage2Part2Exercises = listOf(
         audioToSpeak = "迎接",
         pictureOptions = listOf(
             PictureOption("u112_s2_p2_opt1_1", "Menyambut / menyongsong", "", R.drawable.art_etq_bow, true),
-            PictureOption("u112_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u112_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u112_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u112_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u112_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab112Stage2Part2Exercises = listOf(
         correctAnswer = "Menjamu / menerima tamu",
         audioToSpeak = "接待",
         pictureOptions = listOf(
-            PictureOption("u112_s2_p2_opt2_1", "Menjamu / menerima tamu", "", R.drawable.art_etq_bow, true),
             PictureOption("u112_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u112_s2_p2_opt2_1", "Menjamu / menerima tamu", "", R.drawable.art_etq_bow, true),
             PictureOption("u112_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u112_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -202,9 +202,9 @@ val bab112Stage2Part2Exercises = listOf(
         audioToSpeak = "迎",
         pictureOptions = listOf(
             PictureOption("u112_s2_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u112_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u112_s2_p2_q3_pc1_opt2", "Menyambut / menghadap", "", R.drawable.art_etq_bow, true),
-            PictureOption("u112_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u112_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u112_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

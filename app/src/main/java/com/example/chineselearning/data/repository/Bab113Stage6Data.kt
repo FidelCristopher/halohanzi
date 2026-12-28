@@ -19,8 +19,8 @@ val bab113Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u113_s6_p1_opt1_1", "Jenis / tipe", "", R.drawable.art_work_clipboard, true),
             PictureOption("u113_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u113_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u113_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u113_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u113_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab113Stage6Part1Exercises = listOf(
         correctAnswer = "Milik / termasuk",
         audioToSpeak = "属于",
         pictureOptions = listOf(
+            PictureOption("u113_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u113_s6_p1_opt2_1", "Milik / termasuk", "", R.drawable.art_pos_in, true),
             PictureOption("u113_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u113_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u113_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -151,9 +151,9 @@ val bab113Stage6Part2Exercises = listOf(
         audioToSpeak = "属于",
         pictureOptions = listOf(
             PictureOption("u113_s6_p2_opt1_1", "Milik / termasuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u113_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u113_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u113_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u113_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u113_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -168,8 +168,8 @@ val bab113Stage6Part2Exercises = listOf(
         audioToSpeak = "类型",
         pictureOptions = listOf(
             PictureOption("u113_s6_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u113_s6_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u113_s6_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u113_s6_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u113_s6_p2_q2_pc1_opt4", "Jenis / tipe", "", R.drawable.art_work_clipboard, true)
         )
     ),

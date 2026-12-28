@@ -17,9 +17,9 @@ val bab73Stage4Part1Exercises = listOf(
         correctAnswer = "Menyerah",
         audioToSpeak = "放弃",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p1_opt1_1", "Menyerah", "", R.drawable.art_digi_camera, true),
             PictureOption("u73_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u73_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u73_s4_p1_opt1_1", "Menyerah", "", R.drawable.art_digi_camera, true),
             PictureOption("u73_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab73Stage4Part1Exercises = listOf(
         correctAnswer = "Akhirnya / final",
         audioToSpeak = "最终",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p1_opt2_1", "Akhirnya / final", "", R.drawable.art_target_goal, true),
-            PictureOption("u73_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u73_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u73_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u73_s4_p1_opt2_1", "Akhirnya / final", "", R.drawable.art_target_goal, true),
+            PictureOption("u73_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u73_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab73Stage4Part1Exercises = listOf(
         correctAnswer = "Lebih rendah dari",
         audioToSpeak = "低于",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s4_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u73_s4_p1_q3_pc1_opt3", "Lebih rendah dari", "", R.drawable.art_pos_down, true),
-            PictureOption("u73_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u73_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u73_s4_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab73Stage4Part2Exercises = listOf(
         audioToSpeak = "最终",
         pictureOptions = listOf(
             PictureOption("u73_s4_p2_opt1_1", "Akhirnya / final", "", R.drawable.art_target_goal, true),
-            PictureOption("u73_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u73_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u73_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u73_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab73Stage4Part2Exercises = listOf(
         correctAnswer = "Menyerah",
         audioToSpeak = "放弃",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u73_s4_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u73_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u73_s4_p2_q3_pc1_opt4", "Menyerah", "", R.drawable.art_digi_camera, true)
+            PictureOption("u73_s4_p2_q3_pc1_opt4", "Menyerah", "", R.drawable.art_digi_camera, true),
+            PictureOption("u73_s4_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u73_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

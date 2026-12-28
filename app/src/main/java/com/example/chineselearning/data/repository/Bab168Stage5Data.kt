@@ -17,10 +17,10 @@ val bab168Stage5Part1Exercises = listOf(
         correctAnswer = "Pramugara / kru",
         audioToSpeak = "乘务员",
         pictureOptions = listOf(
-            PictureOption("u168_s5_p1_opt1_1", "Pramugara / kru", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u168_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u168_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u168_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u168_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u168_s5_p1_opt1_1", "Pramugara / kru", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab168Stage5Part1Exercises = listOf(
         correctAnswer = "Bertemu kebetulan",
         audioToSpeak = "碰见",
         pictureOptions = listOf(
+            PictureOption("u168_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u168_s5_p1_opt2_1", "Bertemu kebetulan", "", R.drawable.art_rel_care, true),
             PictureOption("u168_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u168_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u168_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u168_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab168Stage5Part2Exercises = listOf(
         audioToSpeak = "碰见",
         pictureOptions = listOf(
             PictureOption("u168_s5_p2_opt1_1", "Bertemu kebetulan", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u168_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u168_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u168_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u168_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u168_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab168Stage5Part2Exercises = listOf(
         correctAnswer = "Pramugara / kru",
         audioToSpeak = "乘务员",
         pictureOptions = listOf(
+            PictureOption("u168_s5_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s5_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u168_s5_p2_q2_pc1_opt2", "Pramugara / kru", "", R.drawable.art_calendar_clock, true),
             PictureOption("u168_s5_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u168_s5_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u168_s5_p2_q2_pc1_opt2", "Pramugara / kru", "", R.drawable.art_calendar_clock, true)
         )
     ),
     Exercise(

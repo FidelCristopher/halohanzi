@@ -17,10 +17,10 @@ val bab167Stage6Part1Exercises = listOf(
         correctAnswer = "Biro perjalanan",
         audioToSpeak = "旅行社",
         pictureOptions = listOf(
-            PictureOption("u167_s6_p1_opt1_1", "Biro perjalanan", "", R.drawable.art_fam_home, true),
             PictureOption("u167_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u167_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u167_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u167_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u167_s6_p1_opt1_1", "Biro perjalanan", "", R.drawable.art_fam_home, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab167Stage6Part1Exercises = listOf(
         correctAnswer = "Daring / online",
         audioToSpeak = "在线",
         pictureOptions = listOf(
-            PictureOption("u167_s6_p1_opt2_1", "Daring / online", "", R.drawable.art_log_question, true),
-            PictureOption("u167_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u167_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u167_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u167_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u167_s6_p1_opt2_1", "Daring / online", "", R.drawable.art_log_question, true),
+            PictureOption("u167_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab167Stage6Part1Exercises = listOf(
         correctAnswer = "Kalau-kalau / berjaga-jaga",
         audioToSpeak = "万一",
         pictureOptions = listOf(
-            PictureOption("u167_s6_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u167_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u167_s6_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u167_s6_p1_q3_pc1_opt4", "Kalau-kalau / berjaga-jaga", "", R.drawable.art_edu_book_chinese, true)
+            PictureOption("u167_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u167_s6_p1_q3_pc1_opt4", "Kalau-kalau / berjaga-jaga", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u167_s6_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab167Stage6Part2Exercises = listOf(
         correctAnswer = "Daring / online",
         audioToSpeak = "在线",
         pictureOptions = listOf(
-            PictureOption("u167_s6_p2_opt1_1", "Daring / online", "", R.drawable.art_log_question, true),
-            PictureOption("u167_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u167_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u167_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u167_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u167_s6_p2_opt1_1", "Daring / online", "", R.drawable.art_log_question, true),
+            PictureOption("u167_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab167Stage6Part2Exercises = listOf(
         correctAnswer = "Kalau-kalau / berjaga-jaga",
         audioToSpeak = "万一",
         pictureOptions = listOf(
-            PictureOption("u167_s6_p2_opt2_1", "Kalau-kalau / berjaga-jaga", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u167_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u167_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u167_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u167_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u167_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u167_s6_p2_opt2_1", "Kalau-kalau / berjaga-jaga", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab167Stage6Part2Exercises = listOf(
         correctAnswer = "Biro perjalanan",
         audioToSpeak = "旅行社",
         pictureOptions = listOf(
+            PictureOption("u167_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u167_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u167_s6_p2_q3_pc1_opt2", "Biro perjalanan", "", R.drawable.art_fam_home, true),
-            PictureOption("u167_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u167_s6_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),

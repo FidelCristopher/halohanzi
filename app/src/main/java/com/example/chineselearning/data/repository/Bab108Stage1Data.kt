@@ -17,10 +17,10 @@ val bab108Stage1Part1Exercises = listOf(
         correctAnswer = "Air mata",
         audioToSpeak = "泪",
         pictureOptions = listOf(
-            PictureOption("u108_s1_p1_opt1_1", "Air mata", "", R.drawable.art_weather_rain, true),
+            PictureOption("u108_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u108_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u108_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u108_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u108_s1_p1_opt1_1", "Air mata", "", R.drawable.art_weather_rain, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab108Stage1Part1Exercises = listOf(
         correctAnswer = "Linangan air mata",
         audioToSpeak = "泪水",
         pictureOptions = listOf(
+            PictureOption("u108_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u108_s1_p1_opt2_1", "Linangan air mata", "", R.drawable.art_food_water, true),
             PictureOption("u108_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u108_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u108_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab108Stage1Part1Exercises = listOf(
         correctAnswer = "Air mata",
         audioToSpeak = "眼泪",
         pictureOptions = listOf(
-            PictureOption("u108_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u108_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u108_s1_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s1_p1_q3_pc1_opt3", "Air mata", "", R.drawable.art_weather_rain, true),
-            PictureOption("u108_s1_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u108_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u108_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab108Stage1Part2Exercises = listOf(
         correctAnswer = "Linangan air mata",
         audioToSpeak = "泪水",
         pictureOptions = listOf(
-            PictureOption("u108_s1_p2_opt1_1", "Linangan air mata", "", R.drawable.art_food_water, true),
-            PictureOption("u108_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u108_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u108_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u108_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u108_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u108_s1_p2_opt1_1", "Linangan air mata", "", R.drawable.art_food_water, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab108Stage1Part2Exercises = listOf(
         correctAnswer = "Air mata",
         audioToSpeak = "眼泪",
         pictureOptions = listOf(
+            PictureOption("u108_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s1_p2_opt2_1", "Air mata", "", R.drawable.art_weather_rain, true),
             PictureOption("u108_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u108_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab108Stage1Part2Exercises = listOf(
         correctAnswer = "Air mata",
         audioToSpeak = "泪",
         pictureOptions = listOf(
+            PictureOption("u108_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u108_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u108_s1_p2_q3_pc1_opt2", "Air mata", "", R.drawable.art_weather_rain, true),
             PictureOption("u108_s1_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u108_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u108_s1_p2_q3_pc1_opt2", "Air mata", "", R.drawable.art_weather_rain, true)
         )
     ),
     Exercise(

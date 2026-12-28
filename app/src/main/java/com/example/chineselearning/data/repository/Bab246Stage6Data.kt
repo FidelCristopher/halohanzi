@@ -19,10 +19,10 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "pulpen tinta",
         audioToSpeak = "钢笔",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u246_s6_p1_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u246_s6_p1_p1_4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u246_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u246_s6_p1_p1_4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_acc_wristwatch, true),
-            PictureOption("u246_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u246_s6_p1_p2_4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u246_s6_p1_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u246_s6_p1_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u246_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_acc_wristwatch, true)
         )
     ),
     Exercise(
@@ -51,9 +51,9 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "法定",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u246_s6_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u246_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u246_s6_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u246_s6_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u246_s6_p1_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true)
         )
     ),
@@ -67,10 +67,10 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "法规",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u246_s6_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u246_s6_p1_q3_pc2_opt3", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
-            PictureOption("u246_s6_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u246_s6_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u246_s6_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u246_s6_p1_q3_pc2_opt3", "peraturan perundang-undangan", "", R.drawable.art_law_court, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_acc_wristwatch, true),
             PictureOption("u246_s6_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u246_s6_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u246_s6_p2_p1_4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_acc_wristwatch, true),
+            PictureOption("u246_s6_p2_p1_4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u246_s6_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "jurusan ilmu sosial/sastra",
         audioToSpeak = "文科",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_two_friends, true),
             PictureOption("u246_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u246_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u246_s6_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
+            PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s6_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u246_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "法定",
         pictureOptions = listOf(
-            PictureOption("u246_s6_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u246_s6_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u246_s6_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u246_s6_p2_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true)
+            PictureOption("u246_s6_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u246_s6_p2_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true),
+            PictureOption("u246_s6_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab246Stage6Part2Exercises = listOf(
         audioToSpeak = "法规",
         pictureOptions = listOf(
             PictureOption("u246_s6_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u246_s6_p2_q3_pc2_opt2", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
             PictureOption("u246_s6_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u246_s6_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u246_s6_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u246_s6_p2_q3_pc2_opt2", "peraturan perundang-undangan", "", R.drawable.art_law_court, true)
         )
     ),
     Exercise(

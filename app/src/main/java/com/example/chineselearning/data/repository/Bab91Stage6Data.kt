@@ -36,8 +36,8 @@ val bab91Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u91_s6_p1_opt2_1", "Terus-menerus", "", R.drawable.art_digi_internet, true),
             PictureOption("u91_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u91_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u91_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u91_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u91_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab91Stage6Part1Exercises = listOf(
         audioToSpeak = "起到",
         pictureOptions = listOf(
             PictureOption("u91_s6_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u91_s6_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u91_s6_p1_q3_pc1_opt4", "Berperan / memberikan efek", "", R.drawable.art_work_clipboard, true),
             PictureOption("u91_s6_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u91_s6_p1_q3_pc1_opt4", "Berperan / memberikan efek", "", R.drawable.art_work_clipboard, true)
+            PictureOption("u91_s6_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab91Stage6Part2Exercises = listOf(
         correctAnswer = "Terus-menerus",
         audioToSpeak = "不断",
         pictureOptions = listOf(
-            PictureOption("u91_s6_p2_opt1_1", "Terus-menerus", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u91_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u91_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u91_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u91_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u91_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u91_s6_p2_opt1_1", "Terus-menerus", "", R.drawable.art_digi_music_sing, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab91Stage6Part2Exercises = listOf(
         correctAnswer = "Berperan / memberikan efek",
         audioToSpeak = "起到",
         pictureOptions = listOf(
-            PictureOption("u91_s6_p2_opt2_1", "Berperan / memberikan efek", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u91_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u91_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u91_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u91_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u91_s6_p2_opt2_1", "Berperan / memberikan efek", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u91_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab91Stage6Part2Exercises = listOf(
         correctAnswer = "Penampilan / menunjukkan",
         audioToSpeak = "表现",
         pictureOptions = listOf(
-            PictureOption("u91_s6_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u91_s6_p2_q3_pc1_opt2", "Penampilan / menunjukkan", "", R.drawable.art_time_clock, true),
             PictureOption("u91_s6_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u91_s6_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u91_s6_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u91_s6_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u91_s6_p2_q3_pc1_opt2", "Penampilan / menunjukkan", "", R.drawable.art_time_clock, true)
         )
     ),
     Exercise(

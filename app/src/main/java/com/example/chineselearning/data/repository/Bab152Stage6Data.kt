@@ -17,10 +17,10 @@ val bab152Stage6Part1Exercises = listOf(
         correctAnswer = "Menurut / berdasarkan",
         audioToSpeak = "据",
         pictureOptions = listOf(
-            PictureOption("u152_s6_p1_opt1_1", "Menurut / berdasarkan", "", R.drawable.art_fam_home, true),
             PictureOption("u152_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u152_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u152_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u152_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u152_s6_p1_opt1_1", "Menurut / berdasarkan", "", R.drawable.art_fam_home, true),
+            PictureOption("u152_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab152Stage6Part1Exercises = listOf(
         correctAnswer = "Pada awalnya",
         audioToSpeak = "最初",
         pictureOptions = listOf(
-            PictureOption("u152_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u152_s6_p1_q3_pc1_opt2", "Pada awalnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u152_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u152_s6_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u152_s6_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u152_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u152_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab152Stage6Part2Exercises = listOf(
         correctAnswer = "Semaksimal mungkin",
         audioToSpeak = "尽量",
         pictureOptions = listOf(
+            PictureOption("u152_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u152_s6_p2_opt1_1", "Semaksimal mungkin", "", R.drawable.art_body_height, true),
             PictureOption("u152_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u152_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u152_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab152Stage6Part2Exercises = listOf(
         audioToSpeak = "最初",
         pictureOptions = listOf(
             PictureOption("u152_s6_p2_opt2_1", "Pada awalnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u152_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u152_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u152_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u152_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u152_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab152Stage6Part2Exercises = listOf(
         correctAnswer = "Menurut / berdasarkan",
         audioToSpeak = "据",
         pictureOptions = listOf(
-            PictureOption("u152_s6_p2_q3_pc1_opt1", "Menurut / berdasarkan", "", R.drawable.art_fam_home, true),
             PictureOption("u152_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u152_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u152_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u152_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u152_s6_p2_q3_pc1_opt1", "Menurut / berdasarkan", "", R.drawable.art_fam_home, true),
+            PictureOption("u152_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

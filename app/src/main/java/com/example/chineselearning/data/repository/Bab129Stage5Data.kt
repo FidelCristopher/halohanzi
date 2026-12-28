@@ -17,10 +17,10 @@ val bab129Stage5Part1Exercises = listOf(
         correctAnswer = "berjabat tangan",
         audioToSpeak = "握手",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p1_opt1_1", "berjabat tangan", "", R.drawable.art_digi_internet, true),
             PictureOption("u129_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u129_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u129_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u129_s5_p1_opt1_1", "berjabat tangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u129_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u129_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab129Stage5Part1Exercises = listOf(
         correctAnswer = "bekas, tangan kedua",
         audioToSpeak = "二手",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u129_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u129_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u129_s5_p1_q3_pc1_opt3", "bekas, tangan kedua", "", R.drawable.art_etq_bow, true),
-            PictureOption("u129_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u129_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u129_s5_p1_q3_pc1_opt3", "bekas, tangan kedua", "", R.drawable.art_etq_bow, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab129Stage5Part2Exercises = listOf(
         correctAnswer = "cara, metode",
         audioToSpeak = "手段",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p2_opt1_1", "cara, metode", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u129_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u129_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u129_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u129_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u129_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u129_s5_p2_opt1_1", "cara, metode", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab129Stage5Part2Exercises = listOf(
         correctAnswer = "bekas, tangan kedua",
         audioToSpeak = "二手",
         pictureOptions = listOf(
+            PictureOption("u129_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u129_s5_p2_opt2_1", "bekas, tangan kedua", "", R.drawable.art_etq_bow, true),
-            PictureOption("u129_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u129_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u129_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u129_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab129Stage5Part2Exercises = listOf(
         audioToSpeak = "握手",
         pictureOptions = listOf(
             PictureOption("u129_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u129_s5_p2_q3_pc1_opt2", "berjabat tangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u129_s5_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u129_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u129_s5_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u129_s5_p2_q3_pc1_opt2", "berjabat tangan", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab195Stage3Part1Exercises = listOf(
         correctAnswer = "mengurai / memecahkan",
         audioToSpeak = "解",
         pictureOptions = listOf(
-            PictureOption("u195_s3_p1_opt1_1", "mengurai / memecahkan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u195_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u195_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u195_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u195_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u195_s3_p1_opt1_1", "mengurai / memecahkan", "", R.drawable.art_edu_exam_test, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab195Stage3Part1Exercises = listOf(
         correctAnswer = "menjawab / menjelaskan",
         audioToSpeak = "解答",
         pictureOptions = listOf(
-            PictureOption("u195_s3_p1_opt2_1", "menjawab / menjelaskan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u195_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u195_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u195_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u195_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u195_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u195_s3_p1_opt2_1", "menjawab / menjelaskan", "", R.drawable.art_edu_exam_test, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab195Stage3Part1Exercises = listOf(
         audioToSpeak = "还原",
         pictureOptions = listOf(
             PictureOption("u195_s3_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u195_s3_p1_q3_pc1_opt2", "mengembalikan ke semula", "", R.drawable.art_pos_front, true),
+            PictureOption("u195_s3_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u195_s3_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u195_s3_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u195_s3_p1_q3_pc1_opt2", "mengembalikan ke semula", "", R.drawable.art_pos_front, true)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab195Stage3Part2Exercises = listOf(
         correctAnswer = "mengembalikan ke semula",
         audioToSpeak = "还原",
         pictureOptions = listOf(
-            PictureOption("u195_s3_p2_opt2_1", "mengembalikan ke semula", "", R.drawable.art_pos_front, true),
             PictureOption("u195_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u195_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u195_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u195_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u195_s3_p2_opt2_1", "mengembalikan ke semula", "", R.drawable.art_pos_front, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab195Stage3Part2Exercises = listOf(
         correctAnswer = "mengurai / memecahkan",
         audioToSpeak = "解",
         pictureOptions = listOf(
-            PictureOption("u195_s3_p2_q3_pc1_opt1", "mengurai / memecahkan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u195_s3_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u195_s3_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u195_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u195_s3_p2_q3_pc1_opt1", "mengurai / memecahkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u195_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u195_s3_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

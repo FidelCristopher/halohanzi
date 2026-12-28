@@ -17,10 +17,10 @@ val bab118Stage7Part1Exercises = listOf(
         correctAnswer = "Kontribusi / menyumbang",
         audioToSpeak = "贡献",
         pictureOptions = listOf(
+            PictureOption("u118_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u118_s7_p1_opt1_1", "Kontribusi / menyumbang", "", R.drawable.art_rel_aunt, true),
             PictureOption("u118_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u118_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u118_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u118_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab118Stage7Part1Exercises = listOf(
         correctAnswer = "Rela / tidak sayang",
         audioToSpeak = "舍得",
         pictureOptions = listOf(
+            PictureOption("u118_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u118_s7_p1_opt2_1", "Rela / tidak sayang", "", R.drawable.art_rel_care, true),
-            PictureOption("u118_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u118_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u118_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u118_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab118Stage7Part2Exercises = listOf(
         correctAnswer = "Rela / tidak sayang",
         audioToSpeak = "舍得",
         pictureOptions = listOf(
-            PictureOption("u118_s7_p2_opt1_1", "Rela / tidak sayang", "", R.drawable.art_rel_care, true),
+            PictureOption("u118_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u118_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u118_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u118_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u118_s7_p2_opt1_1", "Rela / tidak sayang", "", R.drawable.art_rel_care, true),
+            PictureOption("u118_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab118Stage7Part2Exercises = listOf(
         correctAnswer = "Kontribusi / menyumbang",
         audioToSpeak = "贡献",
         pictureOptions = listOf(
-            PictureOption("u118_s7_p2_q2_pc1_opt1", "Kontribusi / menyumbang", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u118_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u118_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u118_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u118_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u118_s7_p2_q2_pc1_opt1", "Kontribusi / menyumbang", "", R.drawable.art_rel_aunt, true)
         )
     ),
     Exercise(

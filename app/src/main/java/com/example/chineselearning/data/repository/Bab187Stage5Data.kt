@@ -17,9 +17,9 @@ val bab187Stage5Part1Exercises = listOf(
         correctAnswer = "tidak boleh / dilarang",
         audioToSpeak = "不得",
         pictureOptions = listOf(
-            PictureOption("u187_s5_p1_opt1_1", "tidak boleh / dilarang", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u187_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u187_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u187_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u187_s5_p1_opt1_1", "tidak boleh / dilarang", "", R.drawable.art_mod_wrong, true),
             PictureOption("u187_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -53,8 +53,8 @@ val bab187Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u187_s5_p1_q3_pc1_opt1", "tidak cocok", "", R.drawable.art_mod_wrong, true),
             PictureOption("u187_s5_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u187_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u187_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u187_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u187_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab187Stage5Part2Exercises = listOf(
         correctAnswer = "tidak diizinkan / dilarang",
         audioToSpeak = "不许",
         pictureOptions = listOf(
-            PictureOption("u187_s5_p2_opt1_1", "tidak diizinkan / dilarang", "", R.drawable.art_mod_wrong, true),
             PictureOption("u187_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u187_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u187_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u187_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u187_s5_p2_opt1_1", "tidak diizinkan / dilarang", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab187Stage5Part2Exercises = listOf(
         correctAnswer = "tidak cocok",
         audioToSpeak = "不宜",
         pictureOptions = listOf(
-            PictureOption("u187_s5_p2_opt2_1", "tidak cocok", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u187_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u187_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u187_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u187_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u187_s5_p2_opt2_1", "tidak cocok", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u187_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab187Stage5Part2Exercises = listOf(
         audioToSpeak = "不得",
         pictureOptions = listOf(
             PictureOption("u187_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u187_s5_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u187_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u187_s5_p2_q3_pc1_opt4", "tidak boleh / dilarang", "", R.drawable.art_mod_wrong, true)
+            PictureOption("u187_s5_p2_q3_pc1_opt4", "tidak boleh / dilarang", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u187_s5_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

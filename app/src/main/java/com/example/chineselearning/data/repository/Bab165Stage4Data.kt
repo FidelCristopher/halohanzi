@@ -17,9 +17,9 @@ val bab165Stage4Part1Exercises = listOf(
         correctAnswer = "Mengerahkan tenaga",
         audioToSpeak = "用力",
         pictureOptions = listOf(
+            PictureOption("u165_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u165_s4_p1_opt1_1", "Mengerahkan tenaga", "", R.drawable.art_sport_running, true),
             PictureOption("u165_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u165_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u165_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab165Stage4Part1Exercises = listOf(
         correctAnswer = "Dengan giat / kuat",
         audioToSpeak = "大力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p1_opt2_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u165_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u165_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u165_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u165_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u165_s4_p1_opt2_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u165_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab165Stage4Part1Exercises = listOf(
         correctAnswer = "Serius / tegas",
         audioToSpeak = "严肃",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u165_s4_p1_q3_pc1_opt2", "Serius / tegas", "", R.drawable.art_edu_study, true),
             PictureOption("u165_s4_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u165_s4_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u165_s4_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u165_s4_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u165_s4_p1_q3_pc1_opt2", "Serius / tegas", "", R.drawable.art_edu_study, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab165Stage4Part2Exercises = listOf(
         correctAnswer = "Dengan giat / kuat",
         audioToSpeak = "大力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p2_opt1_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u165_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u165_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u165_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u165_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u165_s4_p2_opt1_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u165_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab165Stage4Part2Exercises = listOf(
         correctAnswer = "Serius / tegas",
         audioToSpeak = "严肃",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p2_opt2_1", "Serius / tegas", "", R.drawable.art_edu_study, true),
-            PictureOption("u165_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u165_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u165_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u165_s4_p2_opt2_1", "Serius / tegas", "", R.drawable.art_edu_study, true),
+            PictureOption("u165_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u165_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab165Stage4Part2Exercises = listOf(
         correctAnswer = "Mengerahkan tenaga",
         audioToSpeak = "用力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u165_s4_p2_q3_pc1_opt2", "Mengerahkan tenaga", "", R.drawable.art_sport_running, true),
             PictureOption("u165_s4_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u165_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u165_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u165_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u165_s4_p2_q3_pc1_opt2", "Mengerahkan tenaga", "", R.drawable.art_sport_running, true)
         )
     ),
     Exercise(

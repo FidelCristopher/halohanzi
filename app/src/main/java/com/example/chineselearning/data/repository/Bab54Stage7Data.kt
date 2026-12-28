@@ -19,10 +19,10 @@ val bab54Stage7Part1Exercises = listOf(
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "遍",
         pictureOptions = listOf(
-            PictureOption("u54_s7_p1_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u54_s7_p1_p1_4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u54_s7_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u54_s7_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u54_s7_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u54_s7_p1_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab54Stage7Part1Exercises = listOf(
         audioToSpeak = "以上",
         pictureOptions = listOf(
             PictureOption("u54_s7_p1_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u54_s7_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u54_s7_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u54_s7_p1_p2_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u54_s7_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u54_s7_p1_p2_3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab54Stage7Part1Exercises = listOf(
         correctAnswer = "harus / wajib mutlak",
         audioToSpeak = "必须",
         pictureOptions = listOf(
-            PictureOption("u54_s7_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u54_s7_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u54_s7_p1_q3_pc1_opt4", "harus / wajib mutlak", "", R.drawable.art_two_friends, true),
             PictureOption("u54_s7_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u54_s7_p1_q3_pc1_opt4", "harus / wajib mutlak", "", R.drawable.art_two_friends, true)
+            PictureOption("u54_s7_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u54_s7_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab54Stage7Part1Exercises = listOf(
         correctAnswer = "seharusnya",
         audioToSpeak = "应该",
         pictureOptions = listOf(
-            PictureOption("u54_s7_p1_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u54_s7_p1_q3_pc2_opt2", "seharusnya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u54_s7_p1_q3_pc2_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u54_s7_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u54_s7_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u54_s7_p1_q3_pc2_opt2", "seharusnya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u54_s7_p1_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab54Stage7Part2Exercises = listOf(
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "遍",
         pictureOptions = listOf(
-            PictureOption("u54_s7_p2_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_tour_travel, true),
-            PictureOption("u54_s7_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u54_s7_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u54_s7_p2_p1_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u54_s7_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u54_s7_p2_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u54_s7_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab54Stage7Part2Exercises = listOf(
         correctAnswer = "ke atas / lebih dari",
         audioToSpeak = "以上",
         pictureOptions = listOf(
-            PictureOption("u54_s7_p2_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u54_s7_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u54_s7_p2_p2_4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u54_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u54_s7_p2_p2_4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u54_s7_p2_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab54Stage7Part2Exercises = listOf(
         audioToSpeak = "必须",
         pictureOptions = listOf(
             PictureOption("u54_s7_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u54_s7_p2_q3_pc1_opt4", "harus / wajib mutlak", "", R.drawable.art_two_friends, true),
             PictureOption("u54_s7_p2_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u54_s7_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u54_s7_p2_q3_pc1_opt4", "harus / wajib mutlak", "", R.drawable.art_two_friends, true)
+            PictureOption("u54_s7_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab54Stage7Part2Exercises = listOf(
         audioToSpeak = "应该",
         pictureOptions = listOf(
             PictureOption("u54_s7_p2_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u54_s7_p2_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u54_s7_p2_q3_pc2_opt4", "seharusnya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u54_s7_p2_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u54_s7_p2_q3_pc2_opt4", "seharusnya", "", R.drawable.art_cal_week_cycle, true)
+            PictureOption("u54_s7_p2_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(

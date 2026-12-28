@@ -17,10 +17,10 @@ val bab221Stage5Part1Exercises = listOf(
         correctAnswer = "mengakui / menyetujui",
         audioToSpeak = "认可",
         pictureOptions = listOf(
+            PictureOption("u221_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u221_s5_p1_opt1_1", "mengakui / menyetujui", "", R.drawable.art_pos_right, true),
             PictureOption("u221_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u221_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u221_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u221_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab221Stage5Part1Exercises = listOf(
         correctAnswer = "izin / mengizinkan",
         audioToSpeak = "许可",
         pictureOptions = listOf(
-            PictureOption("u221_s5_p1_opt2_1", "izin / mengizinkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u221_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u221_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u221_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u221_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u221_s5_p1_opt2_1", "izin / mengizinkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u221_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab221Stage5Part1Exercises = listOf(
         correctAnswer = "berulang kali",
         audioToSpeak = "一再",
         pictureOptions = listOf(
-            PictureOption("u221_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u221_s5_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u221_s5_p1_q3_pc1_opt3", "berulang kali", "", R.drawable.art_edu_school, true),
+            PictureOption("u221_s5_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u221_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u221_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
@@ -168,9 +168,9 @@ val bab221Stage5Part2Exercises = listOf(
         audioToSpeak = "许可",
         pictureOptions = listOf(
             PictureOption("u221_s5_p2_opt1_1", "izin / mengizinkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u221_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u221_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u221_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u221_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u221_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab221Stage5Part2Exercises = listOf(
         correctAnswer = "berulang kali",
         audioToSpeak = "一再",
         pictureOptions = listOf(
-            PictureOption("u221_s5_p2_opt2_1", "berulang kali", "", R.drawable.art_edu_school, true),
+            PictureOption("u221_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u221_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u221_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u221_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u221_s5_p2_opt2_1", "berulang kali", "", R.drawable.art_edu_school, true),
+            PictureOption("u221_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab221Stage5Part2Exercises = listOf(
         correctAnswer = "mengakui / menyetujui",
         audioToSpeak = "认可",
         pictureOptions = listOf(
-            PictureOption("u221_s5_p2_q3_pc1_opt1", "mengakui / menyetujui", "", R.drawable.art_pos_right, true),
+            PictureOption("u221_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u221_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u221_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u221_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u221_s5_p2_q3_pc1_opt1", "mengakui / menyetujui", "", R.drawable.art_pos_right, true)
         )
     ),
     Exercise(

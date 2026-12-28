@@ -17,10 +17,10 @@ val bab66Stage6Part1Exercises = listOf(
         correctAnswer = "Secara signifikan",
         audioToSpeak = "大大",
         pictureOptions = listOf(
-            PictureOption("u66_s6_p1_opt1_1", "Secara signifikan", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u66_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u66_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u66_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u66_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u66_s6_p1_opt1_1", "Secara signifikan", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u66_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab66Stage6Part1Exercises = listOf(
         correctAnswer = "Rendah",
         audioToSpeak = "低",
         pictureOptions = listOf(
-            PictureOption("u66_s6_p1_opt2_1", "Rendah", "", R.drawable.art_pos_down, true),
             PictureOption("u66_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u66_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u66_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u66_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u66_s6_p1_opt2_1", "Rendah", "", R.drawable.art_pos_down, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab66Stage6Part1Exercises = listOf(
         correctAnswer = "Mengucapkan selamat",
         audioToSpeak = "祝贺",
         pictureOptions = listOf(
-            PictureOption("u66_s6_p1_q3_pc1_opt1", "Mengucapkan selamat", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u66_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u66_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u66_s6_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u66_s6_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u66_s6_p1_q3_pc1_opt1", "Mengucapkan selamat", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u66_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab66Stage6Part2Exercises = listOf(
         correctAnswer = "Rendah",
         audioToSpeak = "低",
         pictureOptions = listOf(
-            PictureOption("u66_s6_p2_opt1_1", "Rendah", "", R.drawable.art_pos_down, true),
+            PictureOption("u66_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u66_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u66_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u66_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u66_s6_p2_opt1_1", "Rendah", "", R.drawable.art_pos_down, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab66Stage6Part2Exercises = listOf(
         correctAnswer = "Mengucapkan selamat",
         audioToSpeak = "祝贺",
         pictureOptions = listOf(
-            PictureOption("u66_s6_p2_opt2_1", "Mengucapkan selamat", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u66_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u66_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u66_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u66_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u66_s6_p2_opt2_1", "Mengucapkan selamat", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u66_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 

@@ -17,10 +17,10 @@ val bab177Stage7Part1Exercises = listOf(
         correctAnswer = "mengganti, menukar",
         audioToSpeak = "更换",
         pictureOptions = listOf(
+            PictureOption("u177_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u177_s7_p1_opt1_1", "mengganti, menukar", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u177_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u177_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u177_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u177_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab177Stage7Part1Exercises = listOf(
         correctAnswer = "curah hujan, presipitasi",
         audioToSpeak = "降水",
         pictureOptions = listOf(
-            PictureOption("u177_s7_p1_opt2_1", "curah hujan, presipitasi", "", R.drawable.art_weather_rain, true),
             PictureOption("u177_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u177_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u177_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u177_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u177_s7_p1_opt2_1", "curah hujan, presipitasi", "", R.drawable.art_weather_rain, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab177Stage7Part2Exercises = listOf(
         correctAnswer = "curah hujan, presipitasi",
         audioToSpeak = "降水",
         pictureOptions = listOf(
-            PictureOption("u177_s7_p2_opt1_1", "curah hujan, presipitasi", "", R.drawable.art_weather_rain, true),
-            PictureOption("u177_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u177_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u177_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u177_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u177_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u177_s7_p2_opt1_1", "curah hujan, presipitasi", "", R.drawable.art_weather_rain, true)
         )
     ),
 
@@ -167,9 +167,9 @@ val bab177Stage7Part2Exercises = listOf(
         correctAnswer = "mengganti, menukar",
         audioToSpeak = "更换",
         pictureOptions = listOf(
-            PictureOption("u177_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u177_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u177_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u177_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u177_s7_p2_q2_pc1_opt4", "mengganti, menukar", "", R.drawable.art_edu_notebook, true)
         )
     ),

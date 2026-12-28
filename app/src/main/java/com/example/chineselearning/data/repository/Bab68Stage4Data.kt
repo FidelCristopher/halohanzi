@@ -17,10 +17,10 @@ val bab68Stage4Part1Exercises = listOf(
         correctAnswer = "Memeriksa / melihat",
         audioToSpeak = "查看",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p1_opt1_1", "Memeriksa / melihat", "", R.drawable.art_search_magnifier, true),
             PictureOption("u68_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u68_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u68_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u68_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u68_s4_p1_opt1_1", "Memeriksa / melihat", "", R.drawable.art_search_magnifier, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab68Stage4Part1Exercises = listOf(
         correctAnswer = "Mencari data",
         audioToSpeak = "查找",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p1_opt2_1", "Mencari data", "", R.drawable.art_digi_internet, true),
             PictureOption("u68_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u68_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u68_s4_p1_opt2_1", "Mencari data", "", R.drawable.art_digi_internet, true),
             PictureOption("u68_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -53,8 +53,8 @@ val bab68Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u68_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u68_s4_p1_q3_pc1_opt3", "Buku petunjuk / manual", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u68_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u68_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u68_s4_p1_q3_pc1_opt3", "Buku petunjuk / manual", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab68Stage4Part2Exercises = listOf(
         correctAnswer = "Mencari data",
         audioToSpeak = "查找",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p2_opt1_1", "Mencari data", "", R.drawable.art_digi_internet, true),
-            PictureOption("u68_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u68_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u68_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u68_s4_p2_opt1_1", "Mencari data", "", R.drawable.art_digi_internet, true),
+            PictureOption("u68_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u68_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab68Stage4Part2Exercises = listOf(
         correctAnswer = "Buku petunjuk / manual",
         audioToSpeak = "说明书",
         pictureOptions = listOf(
+            PictureOption("u68_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u68_s4_p2_opt2_1", "Buku petunjuk / manual", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u68_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u68_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u68_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab68Stage4Part2Exercises = listOf(
         correctAnswer = "Memeriksa / melihat",
         audioToSpeak = "查看",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u68_s4_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u68_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u68_s4_p2_q3_pc1_opt4", "Memeriksa / melihat", "", R.drawable.art_search_magnifier, true)
+            PictureOption("u68_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u68_s4_p2_q3_pc1_opt4", "Memeriksa / melihat", "", R.drawable.art_search_magnifier, true),
+            PictureOption("u68_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

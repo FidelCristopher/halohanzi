@@ -17,8 +17,8 @@ val bab118Stage3Part1Exercises = listOf(
         correctAnswer = "Tahu",
         audioToSpeak = "豆腐",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_opt1_1", "Tahu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u118_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u118_s3_p1_opt1_1", "Tahu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u118_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u118_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -34,10 +34,10 @@ val bab118Stage3Part1Exercises = listOf(
         correctAnswer = "Susu kedelai",
         audioToSpeak = "豆浆",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_opt2_1", "Susu kedelai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u118_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u118_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u118_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u118_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u118_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u118_s3_p1_opt2_1", "Susu kedelai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab118Stage3Part1Exercises = listOf(
         correctAnswer = "Cakwe / adonan goreng",
         audioToSpeak = "油条",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u118_s3_p1_q3_pc1_opt2", "Cakwe / adonan goreng", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u118_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u118_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u118_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u118_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u118_s3_p1_q3_pc1_opt2", "Cakwe / adonan goreng", "", R.drawable.art_calendar_clock, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab118Stage3Part2Exercises = listOf(
         correctAnswer = "Susu kedelai",
         audioToSpeak = "豆浆",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p2_opt1_1", "Susu kedelai", "", R.drawable.art_digi_internet, true),
             PictureOption("u118_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u118_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u118_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u118_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u118_s3_p2_opt1_1", "Susu kedelai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab118Stage3Part2Exercises = listOf(
         correctAnswer = "Cakwe / adonan goreng",
         audioToSpeak = "油条",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p2_opt2_1", "Cakwe / adonan goreng", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u118_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u118_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u118_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u118_s3_p2_opt2_1", "Cakwe / adonan goreng", "", R.drawable.art_calendar_clock, true),
             PictureOption("u118_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab118Stage3Part2Exercises = listOf(
         correctAnswer = "Tahu",
         audioToSpeak = "豆腐",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u118_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u118_s3_p2_q3_pc1_opt3", "Tahu", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u118_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u118_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u118_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u118_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

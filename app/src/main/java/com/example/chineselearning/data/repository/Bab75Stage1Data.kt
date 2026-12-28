@@ -17,10 +17,10 @@ val bab75Stage1Part1Exercises = listOf(
         correctAnswer = "Ekonomi / ekonomis",
         audioToSpeak = "经济",
         pictureOptions = listOf(
-            PictureOption("u75_s1_p1_opt1_1", "Ekonomi / ekonomis", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u75_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u75_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u75_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u75_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u75_s1_p1_opt1_1", "Ekonomi / ekonomis", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u75_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab75Stage1Part1Exercises = listOf(
         audioToSpeak = "收入",
         pictureOptions = listOf(
             PictureOption("u75_s1_p1_opt2_1", "Pendapatan / pemasukan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u75_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u75_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u75_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u75_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u75_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab75Stage1Part1Exercises = listOf(
         correctAnswer = "Bertumbuh / meningkat",
         audioToSpeak = "增长",
         pictureOptions = listOf(
-            PictureOption("u75_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u75_s1_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u75_s1_p1_q3_pc1_opt3", "Bertumbuh / meningkat", "", R.drawable.art_body_height, true),
-            PictureOption("u75_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u75_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u75_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u75_s1_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab75Stage1Part2Exercises = listOf(
         correctAnswer = "Pendapatan / pemasukan",
         audioToSpeak = "收入",
         pictureOptions = listOf(
-            PictureOption("u75_s1_p2_opt1_1", "Pendapatan / pemasukan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u75_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u75_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u75_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u75_s1_p2_opt1_1", "Pendapatan / pemasukan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u75_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u75_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab75Stage1Part2Exercises = listOf(
         correctAnswer = "Bertumbuh / meningkat",
         audioToSpeak = "增长",
         pictureOptions = listOf(
+            PictureOption("u75_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u75_s1_p2_opt2_1", "Bertumbuh / meningkat", "", R.drawable.art_body_height, true),
             PictureOption("u75_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u75_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u75_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab75Stage1Part2Exercises = listOf(
         correctAnswer = "Ekonomi / ekonomis",
         audioToSpeak = "经济",
         pictureOptions = listOf(
-            PictureOption("u75_s1_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u75_s1_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u75_s1_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s1_p2_q3_pc1_opt4", "Ekonomi / ekonomis", "", R.drawable.art_work_gentleman, true)
         )
     ),

@@ -17,9 +17,9 @@ val bab115Stage6Part1Exercises = listOf(
         correctAnswer = "Jeruk manis",
         audioToSpeak = "橙子",
         pictureOptions = listOf(
-            PictureOption("u115_s6_p1_opt1_1", "Jeruk manis", "", R.drawable.art_food_cake, true),
             PictureOption("u115_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u115_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u115_s6_p1_opt1_1", "Jeruk manis", "", R.drawable.art_food_cake, true),
             PictureOption("u115_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab115Stage6Part1Exercises = listOf(
         correctAnswer = "Jeruk mandarin",
         audioToSpeak = "橘子",
         pictureOptions = listOf(
+            PictureOption("u115_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u115_s6_p1_opt2_1", "Jeruk mandarin", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u115_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u115_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,9 +51,9 @@ val bab115Stage6Part1Exercises = listOf(
         correctAnswer = "Bambu",
         audioToSpeak = "竹子",
         pictureOptions = listOf(
-            PictureOption("u115_s6_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u115_s6_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u115_s6_p1_q3_pc1_opt3", "Bambu", "", R.drawable.art_child_boy, true),
+            PictureOption("u115_s6_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u115_s6_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab115Stage6Part2Exercises = listOf(
         correctAnswer = "Jeruk mandarin",
         audioToSpeak = "橘子",
         pictureOptions = listOf(
-            PictureOption("u115_s6_p2_opt1_1", "Jeruk mandarin", "", R.drawable.art_child_boy, true),
-            PictureOption("u115_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u115_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u115_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u115_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u115_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u115_s6_p2_opt1_1", "Jeruk mandarin", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab115Stage6Part2Exercises = listOf(
         correctAnswer = "Bambu",
         audioToSpeak = "竹子",
         pictureOptions = listOf(
-            PictureOption("u115_s6_p2_opt2_1", "Bambu", "", R.drawable.art_child_boy, true),
-            PictureOption("u115_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u115_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u115_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u115_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u115_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u115_s6_p2_opt2_1", "Bambu", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab115Stage6Part2Exercises = listOf(
         correctAnswer = "Jeruk manis",
         audioToSpeak = "橙子",
         pictureOptions = listOf(
+            PictureOption("u115_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u115_s6_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u115_s6_p2_q3_pc1_opt2", "Jeruk manis", "", R.drawable.art_food_cake, true),
             PictureOption("u115_s6_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u115_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u115_s6_p2_q3_pc1_opt2", "Jeruk manis", "", R.drawable.art_food_cake, true)
         )
     ),
     Exercise(

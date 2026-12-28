@@ -17,10 +17,10 @@ val bab99Stage1Part1Exercises = listOf(
         correctAnswer = "Mengubah / merevisi",
         audioToSpeak = "改",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p1_opt1_1", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u99_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u99_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u99_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u99_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u99_s1_p1_opt1_1", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab99Stage1Part1Exercises = listOf(
         audioToSpeak = "改变",
         pictureOptions = listOf(
             PictureOption("u99_s1_p1_opt2_1", "Berubah / mengubah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u99_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u99_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u99_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u99_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u99_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab99Stage1Part1Exercises = listOf(
         correctAnswer = "Berbelok / beralih",
         audioToSpeak = "转",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u99_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u99_s1_p1_q3_pc1_opt3", "Berbelok / beralih", "", R.drawable.art_city_plaza, true),
-            PictureOption("u99_s1_p1_q3_pc1_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u99_s1_p1_q3_pc1_opt4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u99_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u99_s1_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab99Stage1Part2Exercises = listOf(
         audioToSpeak = "改变",
         pictureOptions = listOf(
             PictureOption("u99_s1_p2_opt1_1", "Berubah / mengubah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u99_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u99_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u99_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u99_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u99_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab99Stage1Part2Exercises = listOf(
         correctAnswer = "Berbelok / beralih",
         audioToSpeak = "转",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p2_opt2_1", "Berbelok / beralih", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u99_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u99_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u99_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u99_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u99_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u99_s1_p2_opt2_1", "Berbelok / beralih", "", R.drawable.art_gram_speedometer, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab99Stage1Part2Exercises = listOf(
         correctAnswer = "Mengubah / merevisi",
         audioToSpeak = "改",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u99_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u99_s1_p2_q3_pc1_opt2", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u99_s1_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u99_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u99_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

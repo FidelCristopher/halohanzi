@@ -35,10 +35,10 @@ val bab2Stage3Part1Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u2_s3_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u2_s3_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u2_s3_p1_p2_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u2_s3_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u2_s3_p1_p2_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u2_s3_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab2Stage3Part1Exercises = listOf(
         correctAnswer = "teman sekelas",
         audioToSpeak = "同学",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p1_q3_pc1_opt1", "teman sekelas", "", R.drawable.art_two_friends, true),
             PictureOption("u2_s3_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u2_s3_p1_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u2_s3_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u2_s3_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u2_s3_p1_q3_pc1_opt1", "teman sekelas", "", R.drawable.art_two_friends, true)
         )
     ),
     Exercise(
@@ -68,8 +68,8 @@ val bab2Stage3Part1Exercises = listOf(
         audioToSpeak = "朋友",
         pictureOptions = listOf(
             PictureOption("u2_s3_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u2_s3_p1_q3_pc2_opt2", "teman", "", R.drawable.art_two_friends, true),
             PictureOption("u2_s3_p1_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u2_s3_p1_q3_pc2_opt2", "teman", "", R.drawable.art_two_friends, true),
             PictureOption("u2_s3_p1_q3_pc2_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab2Stage3Part2Exercises = listOf(
         correctAnswer = "pacar perempuan",
         audioToSpeak = "女朋友",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p2_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true),
             PictureOption("u2_s3_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u2_s3_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u2_s3_p2_p1_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u2_s3_p2_p1_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u2_s3_p2_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab2Stage3Part2Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p2_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
             PictureOption("u2_s3_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u2_s3_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u2_s3_p2_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
             PictureOption("u2_s3_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab2Stage3Part2Exercises = listOf(
         correctAnswer = "teman sekelas",
         audioToSpeak = "同学",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u2_s3_p2_q3_pc1_opt4", "teman sekelas", "", R.drawable.art_two_friends, true),
             PictureOption("u2_s3_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u2_s3_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u2_s3_p2_q3_pc1_opt4", "teman sekelas", "", R.drawable.art_two_friends, true)
+            PictureOption("u2_s3_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab2Stage3Part2Exercises = listOf(
         audioToSpeak = "朋友",
         pictureOptions = listOf(
             PictureOption("u2_s3_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u2_s3_p2_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u2_s3_p2_q3_pc2_opt4", "teman", "", R.drawable.art_two_friends, true),
             PictureOption("u2_s3_p2_q3_pc2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u2_s3_p2_q3_pc2_opt4", "teman", "", R.drawable.art_two_friends, true)
+            PictureOption("u2_s3_p2_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

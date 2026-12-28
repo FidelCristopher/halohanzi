@@ -17,10 +17,10 @@ val bab107Stage6Part1Exercises = listOf(
         correctAnswer = "Adegan / situasi",
         audioToSpeak = "情景",
         pictureOptions = listOf(
-            PictureOption("u107_s6_p1_opt1_1", "Adegan / situasi", "", R.drawable.art_digi_camera, true),
-            PictureOption("u107_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u107_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u107_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u107_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u107_s6_p1_opt1_1", "Adegan / situasi", "", R.drawable.art_digi_camera, true),
+            PictureOption("u107_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab107Stage6Part1Exercises = listOf(
         correctAnswer = "Makmur / berkembang pesat",
         audioToSpeak = "繁荣",
         pictureOptions = listOf(
-            PictureOption("u107_s6_p1_q3_pc1_opt1", "Makmur / berkembang pesat", "", R.drawable.art_weather_snow, true),
             PictureOption("u107_s6_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u107_s6_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u107_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u107_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u107_s6_p1_q3_pc1_opt1", "Makmur / berkembang pesat", "", R.drawable.art_weather_snow, true),
+            PictureOption("u107_s6_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab107Stage6Part2Exercises = listOf(
         correctAnswer = "Film dokumenter",
         audioToSpeak = "纪录片",
         pictureOptions = listOf(
-            PictureOption("u107_s6_p2_opt1_1", "Film dokumenter", "", R.drawable.art_edu_notebook, true),
             PictureOption("u107_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u107_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u107_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u107_s6_p2_opt1_1", "Film dokumenter", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u107_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u107_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab107Stage6Part2Exercises = listOf(
         correctAnswer = "Adegan / situasi",
         audioToSpeak = "情景",
         pictureOptions = listOf(
-            PictureOption("u107_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u107_s6_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u107_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u107_s6_p2_q3_pc1_opt4", "Adegan / situasi", "", R.drawable.art_digi_camera, true)
+            PictureOption("u107_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u107_s6_p2_q3_pc1_opt4", "Adegan / situasi", "", R.drawable.art_digi_camera, true),
+            PictureOption("u107_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

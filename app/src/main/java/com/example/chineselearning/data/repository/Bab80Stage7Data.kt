@@ -17,10 +17,10 @@ val bab80Stage7Part1Exercises = listOf(
         correctAnswer = "Gembira / menyenangkan",
         audioToSpeak = "愉快",
         pictureOptions = listOf(
-            PictureOption("u80_s7_p1_opt1_1", "Gembira / menyenangkan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u80_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u80_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u80_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u80_s7_p1_opt1_1", "Gembira / menyenangkan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u80_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u80_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab80Stage7Part1Exercises = listOf(
         correctAnswer = "Tak tahan",
         audioToSpeak = "受不了",
         pictureOptions = listOf(
-            PictureOption("u80_s7_p1_opt2_1", "Tak tahan", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u80_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u80_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u80_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s7_p1_opt2_1", "Tak tahan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u80_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -150,10 +150,10 @@ val bab80Stage7Part2Exercises = listOf(
         correctAnswer = "Tak tahan",
         audioToSpeak = "受不了",
         pictureOptions = listOf(
-            PictureOption("u80_s7_p2_opt1_1", "Tak tahan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u80_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u80_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u80_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u80_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u80_s7_p2_opt1_1", "Tak tahan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u80_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab80Stage7Part2Exercises = listOf(
         correctAnswer = "Gembira / menyenangkan",
         audioToSpeak = "愉快",
         pictureOptions = listOf(
-            PictureOption("u80_s7_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u80_s7_p2_q2_pc1_opt2", "Gembira / menyenangkan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u80_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u80_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u80_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u80_s7_p2_q2_pc1_opt2", "Gembira / menyenangkan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u80_s7_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

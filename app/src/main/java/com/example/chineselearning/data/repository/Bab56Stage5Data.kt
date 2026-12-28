@@ -17,10 +17,10 @@ val bab56Stage5Part1Exercises = listOf(
         correctAnswer = "Cucu laki-laki",
         audioToSpeak = "孙子",
         pictureOptions = listOf(
-            PictureOption("u56_s5_p1_opt1_1", "Cucu laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u56_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u56_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u56_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u56_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u56_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u56_s5_p1_opt1_1", "Cucu laki-laki", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab56Stage5Part1Exercises = listOf(
         correctAnswer = "Cucu perempuan",
         audioToSpeak = "孙女",
         pictureOptions = listOf(
-            PictureOption("u56_s5_p1_opt2_1", "Cucu perempuan", "", R.drawable.art_child_girl, true),
-            PictureOption("u56_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u56_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u56_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u56_s5_p1_opt2_1", "Cucu perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u56_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u56_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab56Stage5Part2Exercises = listOf(
         audioToSpeak = "孙女",
         pictureOptions = listOf(
             PictureOption("u56_s5_p2_opt1_1", "Cucu perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u56_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u56_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u56_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u56_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u56_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab56Stage5Part2Exercises = listOf(
         correctAnswer = "Cucu laki-laki",
         audioToSpeak = "孙子",
         pictureOptions = listOf(
-            PictureOption("u56_s5_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u56_s5_p2_q2_pc1_opt2", "Cucu laki-laki", "", R.drawable.art_child_boy, true),
             PictureOption("u56_s5_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u56_s5_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u56_s5_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u56_s5_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u56_s5_p2_q2_pc1_opt2", "Cucu laki-laki", "", R.drawable.art_child_boy, true)
         )
     ),
     Exercise(

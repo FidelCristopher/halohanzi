@@ -18,9 +18,9 @@ val bab142Stage3Part1Exercises = listOf(
         audioToSpeak = "本质",
         pictureOptions = listOf(
             PictureOption("u142_s3_p1_opt1_1", "hakikat, esensi", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u142_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u142_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u142_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u142_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u142_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab142Stage3Part1Exercises = listOf(
         audioToSpeak = "性质",
         pictureOptions = listOf(
             PictureOption("u142_s3_p1_opt2_1", "sifat, karakteristik", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u142_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u142_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u142_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u142_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u142_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab142Stage3Part1Exercises = listOf(
         correctAnswer = "unik, khas",
         audioToSpeak = "独特",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u142_s3_p1_q3_pc1_opt2", "unik, khas", "", R.drawable.art_person_single, true),
+            PictureOption("u142_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u142_s3_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u142_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u142_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u142_s3_p1_q3_pc1_opt2", "unik, khas", "", R.drawable.art_person_single, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab142Stage3Part2Exercises = listOf(
         correctAnswer = "sifat, karakteristik",
         audioToSpeak = "性质",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p2_opt1_1", "sifat, karakteristik", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u142_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u142_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u142_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u142_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u142_s3_p2_opt1_1", "sifat, karakteristik", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab142Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u142_s3_p2_opt2_1", "unik, khas", "", R.drawable.art_person_single, true),
             PictureOption("u142_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u142_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u142_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u142_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u142_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab142Stage3Part2Exercises = listOf(
         audioToSpeak = "本质",
         pictureOptions = listOf(
             PictureOption("u142_s3_p2_q3_pc1_opt1", "hakikat, esensi", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u142_s3_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u142_s3_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u142_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u142_s3_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u142_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

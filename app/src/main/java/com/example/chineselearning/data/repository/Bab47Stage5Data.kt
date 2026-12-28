@@ -19,8 +19,8 @@ val bab47Stage5Part1Exercises = listOf(
         correctAnswer = "jam pelajaran / sesi",
         audioToSpeak = "节",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_p1_1", "jam pelajaran / sesi", "", R.drawable.art_edu_classroom, true),
             PictureOption("u47_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u47_s5_p1_p1_1", "jam pelajaran / sesi", "", R.drawable.art_edu_classroom, true),
             PictureOption("u47_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u47_s5_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
@@ -35,10 +35,10 @@ val bab47Stage5Part1Exercises = listOf(
         correctAnswer = "tokoh ternama",
         audioToSpeak = "名人",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_p2_1", "tokoh ternama", "", R.drawable.art_shop_store, true),
             PictureOption("u47_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u47_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u47_s5_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u47_s5_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u47_s5_p1_p2_1", "tokoh ternama", "", R.drawable.art_shop_store, true)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab47Stage5Part1Exercises = listOf(
         audioToSpeak = "音乐",
         pictureOptions = listOf(
             PictureOption("u47_s5_p1_q3_pc1_opt1", "musik / melodi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s5_p1_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u47_s5_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u47_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u47_s5_p1_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u47_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab47Stage5Part1Exercises = listOf(
         correctAnswer = "pesta gala malam",
         audioToSpeak = "晚会",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u47_s5_p1_q3_pc2_opt2", "pesta gala malam", "", R.drawable.art_social_party, true),
-            PictureOption("u47_s5_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u47_s5_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u47_s5_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u47_s5_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u47_s5_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "tokoh ternama",
         audioToSpeak = "名人",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_p1_1", "tokoh ternama", "", R.drawable.art_shop_store, true),
             PictureOption("u47_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u47_s5_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u47_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u47_s5_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u47_s5_p2_p1_1", "tokoh ternama", "", R.drawable.art_shop_store, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "lembar / keping",
         audioToSpeak = "张",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_p2_1", "lembar / keping", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u47_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u47_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u47_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u47_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u47_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u47_s5_p2_p2_1", "lembar / keping", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "musik / melodi",
         audioToSpeak = "音乐",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u47_s5_p2_q3_pc1_opt2", "musik / melodi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u47_s5_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u47_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u47_s5_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u47_s5_p2_q3_pc1_opt2", "musik / melodi", "", R.drawable.art_digi_music_sing, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "pesta gala malam",
         audioToSpeak = "晚会",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u47_s5_p2_q3_pc2_opt2", "pesta gala malam", "", R.drawable.art_social_party, true),
+            PictureOption("u47_s5_p2_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u47_s5_p2_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u47_s5_p2_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u47_s5_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u47_s5_p2_q3_pc2_opt2", "pesta gala malam", "", R.drawable.art_social_party, true)
         )
     ),
     Exercise(

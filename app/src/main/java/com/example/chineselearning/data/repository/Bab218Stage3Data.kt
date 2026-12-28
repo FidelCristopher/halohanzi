@@ -17,10 +17,10 @@ val bab218Stage3Part1Exercises = listOf(
         correctAnswer = "produk pertanian",
         audioToSpeak = "农产品",
         pictureOptions = listOf(
-            PictureOption("u218_s3_p1_opt1_1", "produk pertanian", "", R.drawable.art_nature_flower, true),
             PictureOption("u218_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u218_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u218_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u218_s3_p1_opt1_1", "produk pertanian", "", R.drawable.art_nature_flower, true),
+            PictureOption("u218_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u218_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab218Stage3Part1Exercises = listOf(
         correctAnswer = "kayu (bahan bangunan)",
         audioToSpeak = "木材",
         pictureOptions = listOf(
+            PictureOption("u218_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u218_s3_p1_opt2_1", "kayu (bahan bangunan)", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u218_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u218_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u218_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab218Stage3Part1Exercises = listOf(
         correctAnswer = "bunga plum (Meihua)",
         audioToSpeak = "梅花",
         pictureOptions = listOf(
-            PictureOption("u218_s3_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u218_s3_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_food_tea, false),
-            PictureOption("u218_s3_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u218_s3_p1_q3_pc1_opt4", "bunga plum (Meihua)", "", R.drawable.art_nature_flower, true)
+            PictureOption("u218_s3_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u218_s3_p1_q3_pc1_opt4", "bunga plum (Meihua)", "", R.drawable.art_nature_flower, true),
+            PictureOption("u218_s3_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab218Stage3Part2Exercises = listOf(
         audioToSpeak = "木材",
         pictureOptions = listOf(
             PictureOption("u218_s3_p2_opt1_1", "kayu (bahan bangunan)", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u218_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u218_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u218_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u218_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab218Stage3Part2Exercises = listOf(
         correctAnswer = "bunga plum (Meihua)",
         audioToSpeak = "梅花",
         pictureOptions = listOf(
-            PictureOption("u218_s3_p2_opt2_1", "bunga plum (Meihua)", "", R.drawable.art_nature_flower, true),
-            PictureOption("u218_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u218_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u218_s3_p2_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
+            PictureOption("u218_s3_p2_opt2_1", "bunga plum (Meihua)", "", R.drawable.art_nature_flower, true),
+            PictureOption("u218_s3_p2_opt2_4", "bunga", "", R.drawable.art_food_tea, false),
+            PictureOption("u218_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab218Stage3Part2Exercises = listOf(
         correctAnswer = "produk pertanian",
         audioToSpeak = "农产品",
         pictureOptions = listOf(
-            PictureOption("u218_s3_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u218_s3_p2_q3_pc1_opt2", "produk pertanian", "", R.drawable.art_nature_flower, true),
             PictureOption("u218_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u218_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u218_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u218_s3_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u218_s3_p2_q3_pc1_opt2", "produk pertanian", "", R.drawable.art_nature_flower, true)
         )
     ),
     Exercise(

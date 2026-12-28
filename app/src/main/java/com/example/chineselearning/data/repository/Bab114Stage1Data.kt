@@ -17,10 +17,10 @@ val bab114Stage1Part1Exercises = listOf(
         correctAnswer = "Damai / tenang / menenangkan",
         audioToSpeak = "安",
         pictureOptions = listOf(
-            PictureOption("u114_s1_p1_opt1_1", "Damai / tenang / menenangkan", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u114_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u114_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u114_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u114_s1_p1_opt1_1", "Damai / tenang / menenangkan", "", R.drawable.art_expr_shh_quiet, true),
+            PictureOption("u114_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u114_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab114Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u114_s1_p1_opt2_1", "Menghibur", "", R.drawable.art_rel_aunt, true),
             PictureOption("u114_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u114_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u114_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u114_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u114_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab114Stage1Part1Exercises = listOf(
         correctAnswer = "Bersimpati",
         audioToSpeak = "同情",
         pictureOptions = listOf(
+            PictureOption("u114_s1_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u114_s1_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u114_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u114_s1_p1_q3_pc1_opt3", "Bersimpati", "", R.drawable.art_two_friends, true),
-            PictureOption("u114_s1_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u114_s1_p1_q3_pc1_opt3", "Bersimpati", "", R.drawable.art_two_friends, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab114Stage1Part2Exercises = listOf(
         correctAnswer = "Menghibur",
         audioToSpeak = "安慰",
         pictureOptions = listOf(
-            PictureOption("u114_s1_p2_opt1_1", "Menghibur", "", R.drawable.art_rel_aunt, true),
-            PictureOption("u114_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u114_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u114_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u114_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u114_s1_p2_opt1_1", "Menghibur", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u114_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 

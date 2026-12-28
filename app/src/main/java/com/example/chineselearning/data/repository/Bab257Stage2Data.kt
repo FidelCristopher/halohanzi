@@ -19,10 +19,10 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "naskah artikel",
         audioToSpeak = "稿件",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u257_s2_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u257_s2_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u257_s2_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u257_s2_p1_p1_4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u257_s2_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -35,9 +35,9 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u257_s2_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u257_s2_p1_p2_3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s2_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u257_s2_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "puisi klasik",
         audioToSpeak = "诗词",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u257_s2_p1_q3_pc1_opt2", "puisi klasik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u257_s2_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u257_s2_p1_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u257_s2_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u257_s2_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u257_s2_p1_q3_pc1_opt2", "puisi klasik", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p1_q3_pc2_opt1", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u257_s2_p1_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u257_s2_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u257_s2_p1_q3_pc2_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u257_s2_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u257_s2_p1_q3_pc2_opt1", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u257_s2_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u257_s2_p2_p1_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u257_s2_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false)
+            PictureOption("u257_s2_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u257_s2_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "naskah drama / skenario",
         audioToSpeak = "剧本",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_art_actor, true),
-            PictureOption("u257_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u257_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u257_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u257_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_art_actor, true),
+            PictureOption("u257_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "puisi klasik",
         audioToSpeak = "诗词",
         pictureOptions = listOf(
-            PictureOption("u257_s2_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u257_s2_p2_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u257_s2_p2_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u257_s2_p2_q3_pc1_opt4", "puisi klasik", "", R.drawable.art_edu_book_chinese, true)
+            PictureOption("u257_s2_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u257_s2_p2_q3_pc1_opt4", "puisi klasik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u257_s2_p2_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
+            PictureOption("u257_s2_p2_q3_pc2_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u257_s2_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u257_s2_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u257_s2_p2_q3_pc2_opt3", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u257_s2_p2_q3_pc2_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u257_s2_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

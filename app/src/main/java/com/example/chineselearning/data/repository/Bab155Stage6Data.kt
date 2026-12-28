@@ -17,10 +17,10 @@ val bab155Stage6Part1Exercises = listOf(
         correctAnswer = "Kantor pusat / markas besar",
         audioToSpeak = "总部",
         pictureOptions = listOf(
+            PictureOption("u155_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u155_s6_p1_opt1_1", "Kantor pusat / markas besar", "", R.drawable.art_work_office, true),
             PictureOption("u155_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u155_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u155_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u155_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab155Stage6Part1Exercises = listOf(
         correctAnswer = "Presiden",
         audioToSpeak = "总统",
         pictureOptions = listOf(
-            PictureOption("u155_s6_p1_opt2_1", "Presiden", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u155_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u155_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u155_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u155_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u155_s6_p1_opt2_1", "Presiden", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u155_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab155Stage6Part2Exercises = listOf(
         audioToSpeak = "总统",
         pictureOptions = listOf(
             PictureOption("u155_s6_p2_opt1_1", "Presiden", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u155_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u155_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u155_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u155_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u155_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab155Stage6Part2Exercises = listOf(
         correctAnswer = "Kantor pusat / markas besar",
         audioToSpeak = "总部",
         pictureOptions = listOf(
+            PictureOption("u155_s6_p2_q3_pc1_opt4", "Kantor pusat / markas besar", "", R.drawable.art_work_office, true),
             PictureOption("u155_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u155_s6_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u155_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u155_s6_p2_q3_pc1_opt4", "Kantor pusat / markas besar", "", R.drawable.art_work_office, true)
+            PictureOption("u155_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

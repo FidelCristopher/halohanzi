@@ -17,10 +17,10 @@ val bab104Stage4Part1Exercises = listOf(
         correctAnswer = "Sangat / amat",
         audioToSpeak = "十分",
         pictureOptions = listOf(
-            PictureOption("u104_s4_p1_opt1_1", "Sangat / amat", "", R.drawable.art_time_clock, true),
+            PictureOption("u104_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u104_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u104_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u104_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u104_s4_p1_opt1_1", "Sangat / amat", "", R.drawable.art_time_clock, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab104Stage4Part1Exercises = listOf(
         correctAnswer = "Sepenuhnya / mutlak",
         audioToSpeak = "完全",
         pictureOptions = listOf(
+            PictureOption("u104_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u104_s4_p1_opt2_1", "Sepenuhnya / mutlak", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u104_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u104_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u104_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -52,8 +52,8 @@ val bab104Stage4Part1Exercises = listOf(
         audioToSpeak = "全",
         pictureOptions = listOf(
             PictureOption("u104_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u104_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u104_s4_p1_q3_pc1_opt3", "Seluruhnya / lengkap", "", R.drawable.art_med_healthy, true),
+            PictureOption("u104_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u104_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -168,8 +168,8 @@ val bab104Stage4Part2Exercises = listOf(
         audioToSpeak = "完全",
         pictureOptions = listOf(
             PictureOption("u104_s4_p2_opt1_1", "Sepenuhnya / mutlak", "", R.drawable.art_digi_camera, true),
-            PictureOption("u104_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u104_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u104_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u104_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab104Stage4Part2Exercises = listOf(
         correctAnswer = "Seluruhnya / lengkap",
         audioToSpeak = "全",
         pictureOptions = listOf(
-            PictureOption("u104_s4_p2_opt2_1", "Seluruhnya / lengkap", "", R.drawable.art_med_healthy, true),
             PictureOption("u104_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u104_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u104_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u104_s4_p2_opt2_1", "Seluruhnya / lengkap", "", R.drawable.art_med_healthy, true),
+            PictureOption("u104_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u104_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab104Stage4Part2Exercises = listOf(
         correctAnswer = "Sangat / amat",
         audioToSpeak = "十分",
         pictureOptions = listOf(
-            PictureOption("u104_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s4_p2_q3_pc1_opt2", "Sangat / amat", "", R.drawable.art_time_clock, true),
-            PictureOption("u104_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u104_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u104_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u104_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u104_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

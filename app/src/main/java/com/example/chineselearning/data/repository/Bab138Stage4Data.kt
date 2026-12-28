@@ -18,9 +18,9 @@ val bab138Stage4Part1Exercises = listOf(
         audioToSpeak = "种类",
         pictureOptions = listOf(
             PictureOption("u138_s4_p1_opt1_1", "jenis, macam", "", R.drawable.art_nature_flower, true),
-            PictureOption("u138_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u138_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u138_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u138_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u138_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab138Stage4Part1Exercises = listOf(
         audioToSpeak = "品种",
         pictureOptions = listOf(
             PictureOption("u138_s4_p1_opt2_1", "varietas, jenis", "", R.drawable.art_nature_flower, true),
-            PictureOption("u138_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u138_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u138_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u138_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab138Stage4Part1Exercises = listOf(
         correctAnswer = "mendasar; sama sekali",
         audioToSpeak = "根本",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u138_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u138_s4_p1_q3_pc1_opt3", "mendasar; sama sekali", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u138_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u138_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u138_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u138_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab138Stage4Part2Exercises = listOf(
         correctAnswer = "varietas, jenis",
         audioToSpeak = "品种",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p2_opt1_1", "varietas, jenis", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u138_s4_p2_opt1_1", "varietas, jenis", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u138_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -184,10 +184,10 @@ val bab138Stage4Part2Exercises = listOf(
         correctAnswer = "mendasar; sama sekali",
         audioToSpeak = "根本",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p2_opt2_1", "mendasar; sama sekali", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u138_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u138_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u138_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u138_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u138_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u138_s4_p2_opt2_1", "mendasar; sama sekali", "", R.drawable.art_rel_neighbor, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab138Stage4Part2Exercises = listOf(
         correctAnswer = "jenis, macam",
         audioToSpeak = "种类",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u138_s4_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u138_s4_p2_q3_pc1_opt3", "jenis, macam", "", R.drawable.art_nature_flower, true),
-            PictureOption("u138_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u138_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u138_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u138_s4_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

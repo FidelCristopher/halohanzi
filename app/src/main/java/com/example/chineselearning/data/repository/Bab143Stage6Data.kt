@@ -17,10 +17,10 @@ val bab143Stage6Part1Exercises = listOf(
         correctAnswer = "sangat lama, kuno",
         audioToSpeak = "久远",
         pictureOptions = listOf(
-            PictureOption("u143_s6_p1_opt1_1", "sangat lama, kuno", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u143_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u143_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u143_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u143_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u143_s6_p1_opt1_1", "sangat lama, kuno", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab143Stage6Part1Exercises = listOf(
         correctAnswer = "mendalam, berdampak luas",
         audioToSpeak = "深远",
         pictureOptions = listOf(
+            PictureOption("u143_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u143_s6_p1_opt2_1", "mendalam, berdampak luas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u143_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u143_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u143_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -53,8 +53,8 @@ val bab143Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u143_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u143_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u143_s6_p1_q3_pc1_opt3", "menyeluruh, tuntas", "", R.drawable.art_pos_in, true),
-            PictureOption("u143_s6_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u143_s6_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u143_s6_p1_q3_pc1_opt3", "menyeluruh, tuntas", "", R.drawable.art_pos_in, true)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab143Stage6Part2Exercises = listOf(
         correctAnswer = "mendalam, berdampak luas",
         audioToSpeak = "深远",
         pictureOptions = listOf(
+            PictureOption("u143_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u143_s6_p2_opt1_1", "mendalam, berdampak luas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u143_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u143_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab143Stage6Part2Exercises = listOf(
         correctAnswer = "menyeluruh, tuntas",
         audioToSpeak = "彻底",
         pictureOptions = listOf(
+            PictureOption("u143_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u143_s6_p2_opt2_1", "menyeluruh, tuntas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u143_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u143_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u143_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 

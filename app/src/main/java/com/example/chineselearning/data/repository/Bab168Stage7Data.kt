@@ -18,9 +18,9 @@ val bab168Stage7Part1Exercises = listOf(
         audioToSpeak = "从前",
         pictureOptions = listOf(
             PictureOption("u168_s7_p1_opt1_1", "Dahulu / sebelumnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u168_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u168_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u168_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u168_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u168_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab168Stage7Part1Exercises = listOf(
         correctAnswer = "Seolah-olah",
         audioToSpeak = "仿佛",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p1_opt2_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u168_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u168_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u168_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u168_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u168_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u168_s7_p1_opt2_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab168Stage7Part1Exercises = listOf(
         correctAnswer = "Sebagaimana / persis seperti",
         audioToSpeak = "正如",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s7_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u168_s7_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u168_s7_p1_q3_pc1_opt3", "Sebagaimana / persis seperti", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u168_s7_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u168_s7_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab168Stage7Part2Exercises = listOf(
         correctAnswer = "Seolah-olah",
         audioToSpeak = "仿佛",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p2_opt1_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u168_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u168_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u168_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u168_s7_p2_opt1_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u168_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u168_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab168Stage7Part2Exercises = listOf(
         correctAnswer = "Sebagaimana / persis seperti",
         audioToSpeak = "正如",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p2_opt2_1", "Sebagaimana / persis seperti", "", R.drawable.art_work_clipboard, true),
             PictureOption("u168_s7_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u168_s7_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u168_s7_p2_opt2_1", "Sebagaimana / persis seperti", "", R.drawable.art_work_clipboard, true),
             PictureOption("u168_s7_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab168Stage7Part2Exercises = listOf(
         correctAnswer = "Dahulu / sebelumnya",
         audioToSpeak = "从前",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u168_s7_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u168_s7_p2_q3_pc1_opt3", "Dahulu / sebelumnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u168_s7_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u168_s7_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u168_s7_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u168_s7_p2_q3_pc1_opt3", "Dahulu / sebelumnya", "", R.drawable.art_pos_front, true)
         )
     ),
     Exercise(

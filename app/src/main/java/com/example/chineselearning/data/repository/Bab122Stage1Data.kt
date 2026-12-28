@@ -17,10 +17,10 @@ val bab122Stage1Part1Exercises = listOf(
         correctAnswer = "Minimarket / toko serba ada",
         audioToSpeak = "便利店",
         pictureOptions = listOf(
-            PictureOption("u122_s1_p1_opt1_1", "Minimarket / toko serba ada", "", R.drawable.art_fam_home, true),
             PictureOption("u122_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u122_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u122_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u122_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u122_s1_p1_opt1_1", "Minimarket / toko serba ada", "", R.drawable.art_fam_home, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab122Stage1Part1Exercises = listOf(
         correctAnswer = "Jual beli / bisnis",
         audioToSpeak = "买卖",
         pictureOptions = listOf(
-            PictureOption("u122_s1_p1_opt2_1", "Jual beli / bisnis", "", R.drawable.art_work_office, true),
-            PictureOption("u122_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u122_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u122_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u122_s1_p1_opt2_1", "Jual beli / bisnis", "", R.drawable.art_work_office, true),
+            PictureOption("u122_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u122_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab122Stage1Part1Exercises = listOf(
         correctAnswer = "Memilih",
         audioToSpeak = "挑选",
         pictureOptions = listOf(
-            PictureOption("u122_s1_p1_q3_pc1_opt1", "Memilih", "", R.drawable.art_food_noodles, true),
-            PictureOption("u122_s1_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u122_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u122_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u122_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u122_s1_p1_q3_pc1_opt1", "Memilih", "", R.drawable.art_food_noodles, true),
+            PictureOption("u122_s1_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab122Stage1Part2Exercises = listOf(
         audioToSpeak = "买卖",
         pictureOptions = listOf(
             PictureOption("u122_s1_p2_opt1_1", "Jual beli / bisnis", "", R.drawable.art_work_office, true),
-            PictureOption("u122_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u122_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u122_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u122_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u122_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab122Stage1Part2Exercises = listOf(
         correctAnswer = "Memilih",
         audioToSpeak = "挑选",
         pictureOptions = listOf(
-            PictureOption("u122_s1_p2_opt2_1", "Memilih", "", R.drawable.art_food_noodles, true),
-            PictureOption("u122_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u122_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u122_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u122_s1_p2_opt2_1", "Memilih", "", R.drawable.art_food_noodles, true),
             PictureOption("u122_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab122Stage1Part2Exercises = listOf(
         correctAnswer = "Minimarket / toko serba ada",
         audioToSpeak = "便利店",
         pictureOptions = listOf(
-            PictureOption("u122_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u122_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u122_s1_p2_q3_pc1_opt3", "Minimarket / toko serba ada", "", R.drawable.art_fam_home, true),
-            PictureOption("u122_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u122_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u122_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u122_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

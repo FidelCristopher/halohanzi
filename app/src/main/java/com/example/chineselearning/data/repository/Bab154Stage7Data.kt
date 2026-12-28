@@ -17,10 +17,10 @@ val bab154Stage7Part1Exercises = listOf(
         correctAnswer = "Kebutuhan / permintaan",
         audioToSpeak = "需求",
         pictureOptions = listOf(
-            PictureOption("u154_s7_p1_opt1_1", "Kebutuhan / permintaan", "", R.drawable.art_food_noodles, true),
-            PictureOption("u154_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u154_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u154_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u154_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u154_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u154_s7_p1_opt1_1", "Kebutuhan / permintaan", "", R.drawable.art_food_noodles, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab154Stage7Part1Exercises = listOf(
         correctAnswer = "Tetikus / mouse",
         audioToSpeak = "鼠标",
         pictureOptions = listOf(
-            PictureOption("u154_s7_p1_opt2_1", "Tetikus / mouse", "", R.drawable.art_nature_bird, true),
             PictureOption("u154_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u154_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u154_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u154_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u154_s7_p1_opt2_1", "Tetikus / mouse", "", R.drawable.art_nature_bird, true),
+            PictureOption("u154_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab154Stage7Part2Exercises = listOf(
         correctAnswer = "Kebutuhan / permintaan",
         audioToSpeak = "需求",
         pictureOptions = listOf(
-            PictureOption("u154_s7_p2_q2_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u154_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u154_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u154_s7_p2_q2_pc1_opt3", "Kebutuhan / permintaan", "", R.drawable.art_food_noodles, true),
-            PictureOption("u154_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u154_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u154_s7_p2_q2_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

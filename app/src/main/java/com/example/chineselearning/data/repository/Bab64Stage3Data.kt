@@ -17,10 +17,10 @@ val bab64Stage3Part1Exercises = listOf(
         correctAnswer = "Kemampuan / kapabilitas",
         audioToSpeak = "能力",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p1_opt1_1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true),
-            PictureOption("u64_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u64_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u64_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u64_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u64_s3_p1_opt1_1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true),
+            PictureOption("u64_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab64Stage3Part1Exercises = listOf(
         correctAnswer = "Mampu / dapat",
         audioToSpeak = "能够",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p1_opt2_1", "Mampu / dapat", "", R.drawable.art_digi_internet, true),
-            PictureOption("u64_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u64_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u64_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u64_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u64_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u64_s3_p1_opt2_1", "Mampu / dapat", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab64Stage3Part1Exercises = listOf(
         correctAnswer = "Tidak mampu / tak dapat",
         audioToSpeak = "无法",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p1_q3_pc1_opt1", "Tidak mampu / tak dapat", "", R.drawable.art_eval_trophy, true),
             PictureOption("u64_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u64_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u64_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u64_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u64_s3_p1_q3_pc1_opt1", "Tidak mampu / tak dapat", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab64Stage3Part2Exercises = listOf(
         audioToSpeak = "能够",
         pictureOptions = listOf(
             PictureOption("u64_s3_p2_opt1_1", "Mampu / dapat", "", R.drawable.art_digi_internet, true),
+            PictureOption("u64_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u64_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u64_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u64_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u64_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab64Stage3Part2Exercises = listOf(
         correctAnswer = "Tidak mampu / tak dapat",
         audioToSpeak = "无法",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p2_opt2_1", "Tidak mampu / tak dapat", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u64_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u64_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u64_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u64_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u64_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u64_s3_p2_opt2_1", "Tidak mampu / tak dapat", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab64Stage3Part2Exercises = listOf(
         correctAnswer = "Kemampuan / kapabilitas",
         audioToSpeak = "能力",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p2_q3_pc1_opt1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true),
             PictureOption("u64_s3_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u64_s3_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u64_s3_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u64_s3_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u64_s3_p2_q3_pc1_opt1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true)
         )
     ),
     Exercise(

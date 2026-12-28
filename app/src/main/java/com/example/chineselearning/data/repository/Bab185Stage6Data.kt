@@ -17,10 +17,10 @@ val bab185Stage6Part1Exercises = listOf(
         correctAnswer = "satu-satunya, tunggal",
         audioToSpeak = "唯一",
         pictureOptions = listOf(
-            PictureOption("u185_s6_p1_opt1_1", "satu-satunya, tunggal", "", R.drawable.art_digi_camera, true),
-            PictureOption("u185_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u185_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u185_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u185_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u185_s6_p1_opt1_1", "satu-satunya, tunggal", "", R.drawable.art_digi_camera, true),
+            PictureOption("u185_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab185Stage6Part1Exercises = listOf(
         correctAnswer = "tunggal, monoton",
         audioToSpeak = "单一",
         pictureOptions = listOf(
+            PictureOption("u185_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u185_s6_p1_opt2_1", "tunggal, monoton", "", R.drawable.art_edu_notebook, true),
             PictureOption("u185_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u185_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u185_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u185_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab185Stage6Part1Exercises = listOf(
         correctAnswer = "menyeluruh, komprehensif",
         audioToSpeak = "全面",
         pictureOptions = listOf(
+            PictureOption("u185_s6_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u185_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u185_s6_p1_q3_pc1_opt2", "menyeluruh, komprehensif", "", R.drawable.art_food_noodles, true),
-            PictureOption("u185_s6_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u185_s6_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
@@ -169,8 +169,8 @@ val bab185Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u185_s6_p2_opt1_1", "tunggal, monoton", "", R.drawable.art_edu_notebook, true),
             PictureOption("u185_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u185_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u185_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u185_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u185_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab185Stage6Part2Exercises = listOf(
         correctAnswer = "menyeluruh, komprehensif",
         audioToSpeak = "全面",
         pictureOptions = listOf(
+            PictureOption("u185_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u185_s6_p2_opt2_1", "menyeluruh, komprehensif", "", R.drawable.art_food_noodles, true),
             PictureOption("u185_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u185_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u185_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -201,8 +201,8 @@ val bab185Stage6Part2Exercises = listOf(
         correctAnswer = "satu-satunya, tunggal",
         audioToSpeak = "唯一",
         pictureOptions = listOf(
-            PictureOption("u185_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u185_s6_p2_q3_pc1_opt2", "satu-satunya, tunggal", "", R.drawable.art_digi_camera, true),
+            PictureOption("u185_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u185_s6_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u185_s6_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )

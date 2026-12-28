@@ -17,10 +17,10 @@ val bab150Stage1Part1Exercises = listOf(
         correctAnswer = "Menciptakan",
         audioToSpeak = "创造",
         pictureOptions = listOf(
-            PictureOption("u150_s1_p1_opt1_1", "Menciptakan", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u150_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u150_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u150_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u150_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u150_s1_p1_opt1_1", "Menciptakan", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab150Stage1Part1Exercises = listOf(
         correctAnswer = "Berkarya / mencipta karya",
         audioToSpeak = "创作",
         pictureOptions = listOf(
-            PictureOption("u150_s1_p1_opt2_1", "Berkarya / mencipta karya", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u150_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u150_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u150_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u150_s1_p1_opt2_1", "Berkarya / mencipta karya", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u150_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u150_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -53,8 +53,8 @@ val bab150Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u150_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u150_s1_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u150_s1_p1_q3_pc1_opt3", "Menemukan / penemuan", "", R.drawable.art_sun_morning, true),
-            PictureOption("u150_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u150_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u150_s1_p1_q3_pc1_opt3", "Menemukan / penemuan", "", R.drawable.art_sun_morning, true)
         )
     ),
     Exercise(
@@ -169,8 +169,8 @@ val bab150Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u150_s1_p2_opt1_1", "Berkarya / mencipta karya", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u150_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u150_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u150_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u150_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u150_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab150Stage1Part2Exercises = listOf(
         correctAnswer = "Menemukan / penemuan",
         audioToSpeak = "发明",
         pictureOptions = listOf(
-            PictureOption("u150_s1_p2_opt2_1", "Menemukan / penemuan", "", R.drawable.art_sun_morning, true),
-            PictureOption("u150_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u150_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u150_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u150_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u150_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u150_s1_p2_opt2_1", "Menemukan / penemuan", "", R.drawable.art_sun_morning, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab150Stage1Part2Exercises = listOf(
         audioToSpeak = "创造",
         pictureOptions = listOf(
             PictureOption("u150_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u150_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u150_s1_p2_q3_pc1_opt3", "Menciptakan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u150_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u150_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),

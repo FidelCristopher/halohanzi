@@ -17,10 +17,10 @@ val bab159Stage1Part1Exercises = listOf(
         correctAnswer = "Perusahaan / korporasi",
         audioToSpeak = "企业",
         pictureOptions = listOf(
-            PictureOption("u159_s1_p1_opt1_1", "Perusahaan / korporasi", "", R.drawable.art_work_office, true),
             PictureOption("u159_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u159_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u159_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u159_s1_p1_opt1_1", "Perusahaan / korporasi", "", R.drawable.art_work_office, true),
+            PictureOption("u159_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u159_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab159Stage1Part1Exercises = listOf(
         correctAnswer = "Industri / sektor usaha",
         audioToSpeak = "产业",
         pictureOptions = listOf(
-            PictureOption("u159_s1_p1_opt2_1", "Industri / sektor usaha", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u159_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u159_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u159_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u159_s1_p1_opt2_1", "Industri / sektor usaha", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u159_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u159_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab159Stage1Part1Exercises = listOf(
         correctAnswer = "Industri manufaktur",
         audioToSpeak = "工业",
         pictureOptions = listOf(
-            PictureOption("u159_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u159_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u159_s1_p1_q3_pc1_opt3", "Industri manufaktur", "", R.drawable.art_edu_school, true),
-            PictureOption("u159_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u159_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u159_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u159_s1_p1_q3_pc1_opt3", "Industri manufaktur", "", R.drawable.art_edu_school, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab159Stage1Part2Exercises = listOf(
         correctAnswer = "Industri / sektor usaha",
         audioToSpeak = "产业",
         pictureOptions = listOf(
-            PictureOption("u159_s1_p2_opt1_1", "Industri / sektor usaha", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u159_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u159_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u159_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u159_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u159_s1_p2_opt1_1", "Industri / sektor usaha", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab159Stage1Part2Exercises = listOf(
         correctAnswer = "Industri manufaktur",
         audioToSpeak = "工业",
         pictureOptions = listOf(
+            PictureOption("u159_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u159_s1_p2_opt2_1", "Industri manufaktur", "", R.drawable.art_edu_school, true),
-            PictureOption("u159_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u159_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u159_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u159_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab159Stage1Part2Exercises = listOf(
         correctAnswer = "Perusahaan / korporasi",
         audioToSpeak = "企业",
         pictureOptions = listOf(
+            PictureOption("u159_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u159_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u159_s1_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u159_s1_p2_q3_pc1_opt3", "Perusahaan / korporasi", "", R.drawable.art_work_office, true),
-            PictureOption("u159_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u159_s1_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

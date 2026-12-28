@@ -33,10 +33,10 @@ val stage3Part1Exercises = listOf<Exercise>(
         correctAnswer = "bos",
         audioToSpeak = "老板",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p1_q2_opt1", "(perempuan) pacar", "女朋友", R.drawable.ill_cartoon_dia_perempuan, false),
-            PictureOption("u2_s3_p1_q2_opt2", "bos", "老板", R.drawable.ill_cartoon_guru, true),
             PictureOption("u2_s3_p1_q2_opt3", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-            PictureOption("u2_s3_p1_q2_opt4", "rekan kerja, kolega", "同事", R.drawable.ill_cartoon_teman_sekolah, false)
+            PictureOption("u2_s3_p1_q2_opt1", "(perempuan) pacar", "女朋友", R.drawable.ill_cartoon_dia_perempuan, false),
+            PictureOption("u2_s3_p1_q2_opt4", "rekan kerja, kolega", "同事", R.drawable.ill_cartoon_teman_sekolah, false),
+            PictureOption("u2_s3_p1_q2_opt2", "bos", "老板", R.drawable.ill_cartoon_guru, true)
         )
     ),
 

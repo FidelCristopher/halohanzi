@@ -17,10 +17,10 @@ val bab222Stage4Part1Exercises = listOf(
         correctAnswer = "minyak bumi",
         audioToSpeak = "石油",
         pictureOptions = listOf(
-            PictureOption("u222_s4_p1_opt1_1", "minyak bumi", "", R.drawable.art_food_noodles, true),
             PictureOption("u222_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u222_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u222_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u222_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u222_s4_p1_opt1_1", "minyak bumi", "", R.drawable.art_food_noodles, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab222Stage4Part1Exercises = listOf(
         correctAnswer = "bahan bakar",
         audioToSpeak = "燃料",
         pictureOptions = listOf(
-            PictureOption("u222_s4_p1_opt2_1", "bahan bakar", "", R.drawable.art_weather_hot, true),
             PictureOption("u222_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u222_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u222_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u222_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u222_s4_p1_opt2_1", "bahan bakar", "", R.drawable.art_weather_hot, true),
+            PictureOption("u222_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab222Stage4Part1Exercises = listOf(
         correctAnswer = "cadangan / untuk jaga-jaga",
         audioToSpeak = "备用",
         pictureOptions = listOf(
-            PictureOption("u222_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u222_s4_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u222_s4_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u222_s4_p1_q3_pc1_opt4", "cadangan / untuk jaga-jaga", "", R.drawable.art_edu_notebook, true)
+            PictureOption("u222_s4_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u222_s4_p1_q3_pc1_opt4", "cadangan / untuk jaga-jaga", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u222_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab222Stage4Part2Exercises = listOf(
         correctAnswer = "bahan bakar",
         audioToSpeak = "燃料",
         pictureOptions = listOf(
+            PictureOption("u222_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u222_s4_p2_opt1_1", "bahan bakar", "", R.drawable.art_weather_hot, true),
             PictureOption("u222_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u222_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u222_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab222Stage4Part2Exercises = listOf(
         correctAnswer = "cadangan / untuk jaga-jaga",
         audioToSpeak = "备用",
         pictureOptions = listOf(
+            PictureOption("u222_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u222_s4_p2_opt2_1", "cadangan / untuk jaga-jaga", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u222_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u222_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u222_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u222_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab222Stage4Part2Exercises = listOf(
         correctAnswer = "minyak bumi",
         audioToSpeak = "石油",
         pictureOptions = listOf(
-            PictureOption("u222_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u222_s4_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u222_s4_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u222_s4_p2_q3_pc1_opt4", "minyak bumi", "", R.drawable.art_food_noodles, true)
+            PictureOption("u222_s4_p2_q3_pc1_opt4", "minyak bumi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u222_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u222_s4_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

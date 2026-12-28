@@ -18,8 +18,8 @@ val bab145Stage2Part1Exercises = listOf(
         audioToSpeak = "暗",
         pictureOptions = listOf(
             PictureOption("u145_s2_p1_opt1_1", "gelap, redup", "", R.drawable.art_gram_future, true),
-            PictureOption("u145_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u145_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u145_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u145_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab145Stage2Part1Exercises = listOf(
         correctAnswer = "hitam, gelap",
         audioToSpeak = "黑",
         pictureOptions = listOf(
-            PictureOption("u145_s2_p1_opt2_1", "hitam, gelap", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u145_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u145_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u145_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u145_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u145_s2_p1_opt2_1", "hitam, gelap", "", R.drawable.art_gram_speedometer, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab145Stage2Part1Exercises = listOf(
         audioToSpeak = "白",
         pictureOptions = listOf(
             PictureOption("u145_s2_p1_q3_pc1_opt1", "putih; sia-sia", "", R.drawable.art_cal_today, true),
-            PictureOption("u145_s2_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u145_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u145_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u145_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u145_s2_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab145Stage2Part2Exercises = listOf(
         correctAnswer = "hitam, gelap",
         audioToSpeak = "黑",
         pictureOptions = listOf(
-            PictureOption("u145_s2_p2_opt1_1", "hitam, gelap", "", R.drawable.art_log_question, true),
             PictureOption("u145_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u145_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u145_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u145_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u145_s2_p2_opt1_1", "hitam, gelap", "", R.drawable.art_log_question, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab145Stage2Part2Exercises = listOf(
         correctAnswer = "putih; sia-sia",
         audioToSpeak = "白",
         pictureOptions = listOf(
-            PictureOption("u145_s2_p2_opt2_1", "putih; sia-sia", "", R.drawable.art_cal_today, true),
             PictureOption("u145_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u145_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u145_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u145_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u145_s2_p2_opt2_1", "putih; sia-sia", "", R.drawable.art_cal_today, true),
+            PictureOption("u145_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab145Stage2Part2Exercises = listOf(
         audioToSpeak = "暗",
         pictureOptions = listOf(
             PictureOption("u145_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u145_s2_p2_q3_pc1_opt2", "gelap, redup", "", R.drawable.art_gram_future, true),
+            PictureOption("u145_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u145_s2_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u145_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u145_s2_p2_q3_pc1_opt2", "gelap, redup", "", R.drawable.art_gram_future, true)
         )
     ),
     Exercise(

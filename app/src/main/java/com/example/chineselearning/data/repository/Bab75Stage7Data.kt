@@ -34,10 +34,10 @@ val bab75Stage7Part1Exercises = listOf(
         correctAnswer = "Setidaknya",
         audioToSpeak = "至少",
         pictureOptions = listOf(
-            PictureOption("u75_s7_p1_opt2_1", "Setidaknya", "", R.drawable.art_person_murid, true),
+            PictureOption("u75_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u75_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u75_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u75_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u75_s7_p1_opt2_1", "Setidaknya", "", R.drawable.art_person_murid, true),
+            PictureOption("u75_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab75Stage7Part2Exercises = listOf(
         audioToSpeak = "至少",
         pictureOptions = listOf(
             PictureOption("u75_s7_p2_opt1_1", "Setidaknya", "", R.drawable.art_person_murid, true),
-            PictureOption("u75_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u75_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u75_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u75_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u75_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -167,9 +167,9 @@ val bab75Stage7Part2Exercises = listOf(
         correctAnswer = "Di dalam / dalam kurun",
         audioToSpeak = "内",
         pictureOptions = listOf(
-            PictureOption("u75_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u75_s7_p2_q2_pc1_opt3", "Di dalam / dalam kurun", "", R.drawable.art_pos_in, true),
+            PictureOption("u75_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

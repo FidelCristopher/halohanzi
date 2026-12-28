@@ -35,9 +35,9 @@ val bab90Stage7Part1Exercises = listOf(
         audioToSpeak = "缺少",
         pictureOptions = listOf(
             PictureOption("u90_s7_p1_opt2_1", "Kekurangan", "", R.drawable.art_person_murid, true),
-            PictureOption("u90_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u90_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u90_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u90_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u90_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab90Stage7Part2Exercises = listOf(
         audioToSpeak = "眼前",
         pictureOptions = listOf(
             PictureOption("u90_s7_p2_q2_pc1_opt1", "Di depan mata", "", R.drawable.art_pos_front, true),
-            PictureOption("u90_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u90_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u90_s7_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u90_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u90_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

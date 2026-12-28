@@ -18,9 +18,9 @@ val bab182Stage4Part1Exercises = listOf(
         audioToSpeak = "连接",
         pictureOptions = listOf(
             PictureOption("u182_s4_p1_opt1_1", "menghubungkan, menyambung", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u182_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u182_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u182_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u182_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u182_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab182Stage4Part1Exercises = listOf(
         correctAnswer = "mendekati, hampir",
         audioToSpeak = "接近",
         pictureOptions = listOf(
-            PictureOption("u182_s4_p1_opt2_1", "mendekati, hampir", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u182_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u182_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u182_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u182_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u182_s4_p1_opt2_1", "mendekati, hampir", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u182_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab182Stage4Part1Exercises = listOf(
         correctAnswer = "mendorong, menggerakkan",
         audioToSpeak = "带动",
         pictureOptions = listOf(
-            PictureOption("u182_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u182_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u182_s4_p1_q3_pc1_opt3", "mendorong, menggerakkan", "", R.drawable.art_trans_go, true),
-            PictureOption("u182_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u182_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u182_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u182_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab182Stage4Part2Exercises = listOf(
         correctAnswer = "mendekati, hampir",
         audioToSpeak = "接近",
         pictureOptions = listOf(
-            PictureOption("u182_s4_p2_opt1_1", "mendekati, hampir", "", R.drawable.art_digi_camera, true),
             PictureOption("u182_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u182_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u182_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u182_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u182_s4_p2_opt1_1", "mendekati, hampir", "", R.drawable.art_digi_camera, true),
+            PictureOption("u182_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab182Stage4Part2Exercises = listOf(
         correctAnswer = "mendorong, menggerakkan",
         audioToSpeak = "带动",
         pictureOptions = listOf(
-            PictureOption("u182_s4_p2_opt2_1", "mendorong, menggerakkan", "", R.drawable.art_trans_go, true),
-            PictureOption("u182_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u182_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u182_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u182_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u182_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u182_s4_p2_opt2_1", "mendorong, menggerakkan", "", R.drawable.art_trans_go, true)
         )
     ),
 

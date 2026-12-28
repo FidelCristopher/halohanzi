@@ -17,9 +17,9 @@ val bab134Stage3Part1Exercises = listOf(
         correctAnswer = "tahap, fase",
         audioToSpeak = "阶段",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p1_opt1_1", "tahap, fase", "", R.drawable.art_calendar_clock, true),
             PictureOption("u134_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u134_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u134_s3_p1_opt1_1", "tahap, fase", "", R.drawable.art_calendar_clock, true),
             PictureOption("u134_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab134Stage3Part1Exercises = listOf(
         correctAnswer = "tumbuh, berkembang",
         audioToSpeak = "生长",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p1_opt2_1", "tumbuh, berkembang", "", R.drawable.art_body_height, true),
+            PictureOption("u134_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u134_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u134_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u134_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u134_s3_p1_opt2_1", "tumbuh, berkembang", "", R.drawable.art_body_height, true),
+            PictureOption("u134_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab134Stage3Part1Exercises = listOf(
         correctAnswer = "memperpanjang",
         audioToSpeak = "延长",
         pictureOptions = listOf(
+            PictureOption("u134_s3_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s3_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u134_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u134_s3_p1_q3_pc1_opt3", "memperpanjang", "", R.drawable.art_body_height, true),
-            PictureOption("u134_s3_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u134_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab134Stage3Part2Exercises = listOf(
         audioToSpeak = "生长",
         pictureOptions = listOf(
             PictureOption("u134_s3_p2_opt1_1", "tumbuh, berkembang", "", R.drawable.art_body_height, true),
-            PictureOption("u134_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u134_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u134_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u134_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u134_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab134Stage3Part2Exercises = listOf(
         correctAnswer = "memperpanjang",
         audioToSpeak = "延长",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p2_opt2_1", "memperpanjang", "", R.drawable.art_body_height, true),
             PictureOption("u134_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u134_s3_p2_opt2_1", "memperpanjang", "", R.drawable.art_body_height, true),
             PictureOption("u134_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab134Stage3Part2Exercises = listOf(
         correctAnswer = "tahap, fase",
         audioToSpeak = "阶段",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u134_s3_p2_q3_pc1_opt2", "tahap, fase", "", R.drawable.art_calendar_clock, true),
             PictureOption("u134_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u134_s3_p2_q3_pc1_opt2", "tahap, fase", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u134_s3_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u134_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),

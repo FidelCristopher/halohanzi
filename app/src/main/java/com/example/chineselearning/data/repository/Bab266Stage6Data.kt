@@ -19,9 +19,9 @@ val bab266Stage6Part1Exercises = listOf(
         correctAnswer = "perselisihan / sengketa",
         audioToSpeak = "纠纷",
         pictureOptions = listOf(
+            PictureOption("u266_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u266_s6_p1_p1_1", "perselisihan / sengketa", "", R.drawable.art_tour_travel, true),
             PictureOption("u266_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u266_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u266_s6_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab266Stage6Part1Exercises = listOf(
         correctAnswer = "duta besar",
         audioToSpeak = "大使",
         pictureOptions = listOf(
-            PictureOption("u266_s6_p1_p2_1", "duta besar", "", R.drawable.art_two_friends, true),
-            PictureOption("u266_s6_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u266_s6_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u266_s6_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u266_s6_p1_p2_1", "duta besar", "", R.drawable.art_two_friends, true),
             PictureOption("u266_s6_p1_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab266Stage6Part1Exercises = listOf(
         correctAnswer = "syarat utama / premis",
         audioToSpeak = "前提",
         pictureOptions = listOf(
-            PictureOption("u266_s6_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u266_s6_p1_q3_pc1_opt2", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u266_s6_p1_q3_pc1_opt3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u266_s6_p1_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u266_s6_p1_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s6_p1_q3_pc1_opt2", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u266_s6_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab266Stage6Part1Exercises = listOf(
         audioToSpeak = "假设",
         pictureOptions = listOf(
             PictureOption("u266_s6_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u266_s6_p1_q3_pc2_opt4", "andaikan / hipotesis", "", R.drawable.art_two_friends, true),
             PictureOption("u266_s6_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u266_s6_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u266_s6_p1_q3_pc2_opt4", "andaikan / hipotesis", "", R.drawable.art_two_friends, true)
+            PictureOption("u266_s6_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "duta besar",
         audioToSpeak = "大使",
         pictureOptions = listOf(
+            PictureOption("u266_s6_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u266_s6_p2_p1_1", "duta besar", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u266_s6_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u266_s6_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u266_s6_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
+            PictureOption("u266_s6_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "mengerahkan tenaga",
         audioToSpeak = "使劲",
         pictureOptions = listOf(
-            PictureOption("u266_s6_p2_p2_1", "mengerahkan tenaga", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u266_s6_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u266_s6_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u266_s6_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u266_s6_p2_p2_1", "mengerahkan tenaga", "", R.drawable.art_sport_fitness, true),
             PictureOption("u266_s6_p2_p2_4", "apotek", "", R.drawable.art_med_pharmacy, false)
         )
     ),
@@ -221,9 +221,9 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "syarat utama / premis",
         audioToSpeak = "前提",
         pictureOptions = listOf(
-            PictureOption("u266_s6_p2_q3_pc1_opt1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u266_s6_p2_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u266_s6_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u266_s6_p2_q3_pc1_opt1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u266_s6_p2_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "andaikan / hipotesis",
         audioToSpeak = "假设",
         pictureOptions = listOf(
-            PictureOption("u266_s6_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u266_s6_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u266_s6_p2_q3_pc2_opt4", "andaikan / hipotesis", "", R.drawable.art_two_friends, true),
             PictureOption("u266_s6_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u266_s6_p2_q3_pc2_opt4", "andaikan / hipotesis", "", R.drawable.art_two_friends, true)
+            PictureOption("u266_s6_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u266_s6_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

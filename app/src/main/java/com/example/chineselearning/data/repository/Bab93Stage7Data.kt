@@ -18,9 +18,9 @@ val bab93Stage7Part1Exercises = listOf(
         audioToSpeak = "不如",
         pictureOptions = listOf(
             PictureOption("u93_s7_p1_opt1_1", "Tidak sebaik / lebih baik", "", R.drawable.art_digi_internet, true),
-            PictureOption("u93_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u93_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u93_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u93_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u93_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab93Stage7Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u93_s7_p1_opt2_1", "Menimbulkan / menarik", "", R.drawable.art_trans_go, true),
             PictureOption("u93_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u93_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u93_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u93_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u93_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab93Stage7Part2Exercises = listOf(
         correctAnswer = "Menimbulkan / menarik",
         audioToSpeak = "引起",
         pictureOptions = listOf(
-            PictureOption("u93_s7_p2_opt1_1", "Menimbulkan / menarik", "", R.drawable.art_trans_go, true),
-            PictureOption("u93_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u93_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u93_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u93_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u93_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u93_s7_p2_opt1_1", "Menimbulkan / menarik", "", R.drawable.art_trans_go, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab93Stage7Part2Exercises = listOf(
         correctAnswer = "Tidak sebaik / lebih baik",
         audioToSpeak = "不如",
         pictureOptions = listOf(
-            PictureOption("u93_s7_p2_q2_pc1_opt1", "Tidak sebaik / lebih baik", "", R.drawable.art_digi_internet, true),
-            PictureOption("u93_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u93_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u93_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u93_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u93_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u93_s7_p2_q2_pc1_opt1", "Tidak sebaik / lebih baik", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

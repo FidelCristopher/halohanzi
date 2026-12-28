@@ -17,9 +17,9 @@ val bab189Stage6Part1Exercises = listOf(
         correctAnswer = "daya penglihatan",
         audioToSpeak = "视力",
         pictureOptions = listOf(
+            PictureOption("u189_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u189_s6_p1_opt1_1", "daya penglihatan", "", R.drawable.art_sport_running, true),
             PictureOption("u189_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u189_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u189_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -36,8 +36,8 @@ val bab189Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u189_s6_p1_opt2_1", "rabun jauh / minus", "", R.drawable.art_med_headache, true),
             PictureOption("u189_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u189_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u189_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u189_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u189_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab189Stage6Part1Exercises = listOf(
         correctAnswer = "hati (organ tubuh)",
         audioToSpeak = "肝",
         pictureOptions = listOf(
-            PictureOption("u189_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u189_s6_p1_q3_pc1_opt2", "hati (organ tubuh)", "", R.drawable.art_med_healthy, true),
             PictureOption("u189_s6_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u189_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u189_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u189_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab189Stage6Part2Exercises = listOf(
         correctAnswer = "rabun jauh / minus",
         audioToSpeak = "近视",
         pictureOptions = listOf(
-            PictureOption("u189_s6_p2_opt1_1", "rabun jauh / minus", "", R.drawable.art_med_headache, true),
             PictureOption("u189_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u189_s6_p2_opt1_1", "rabun jauh / minus", "", R.drawable.art_med_headache, true),
             PictureOption("u189_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u189_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -186,8 +186,8 @@ val bab189Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u189_s6_p2_opt2_1", "hati (organ tubuh)", "", R.drawable.art_med_healthy, true),
             PictureOption("u189_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u189_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u189_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u189_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u189_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab189Stage6Part2Exercises = listOf(
         correctAnswer = "daya penglihatan",
         audioToSpeak = "视力",
         pictureOptions = listOf(
-            PictureOption("u189_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u189_s6_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u189_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u189_s6_p2_q3_pc1_opt3", "daya penglihatan", "", R.drawable.art_sport_running, true),
             PictureOption("u189_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )

@@ -19,10 +19,10 @@ val bab256Stage4Part1Exercises = listOf(
         correctAnswer = "membangun / menciptakan",
         audioToSpeak = "打造",
         pictureOptions = listOf(
+            PictureOption("u256_s4_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u256_s4_p1_p1_1", "membangun / menciptakan", "", R.drawable.art_city_construction, true),
-            PictureOption("u256_s4_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u256_s4_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u256_s4_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u256_s4_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab256Stage4Part1Exercises = listOf(
         correctAnswer = "gelar akademik",
         audioToSpeak = "学位",
         pictureOptions = listOf(
-            PictureOption("u256_s4_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s4_p1_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u256_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u256_s4_p1_q3_pc1_opt3", "gelar akademik", "", R.drawable.art_edu_school, true),
-            PictureOption("u256_s4_p1_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u256_s4_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s4_p1_q3_pc1_opt3", "gelar akademik", "", R.drawable.art_edu_school, true)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab256Stage4Part1Exercises = listOf(
         audioToSpeak = "导师",
         pictureOptions = listOf(
             PictureOption("u256_s4_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u256_s4_p1_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u256_s4_p1_q3_pc2_opt4", "dosen pembimbing", "", R.drawable.art_person_guru, true),
             PictureOption("u256_s4_p1_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u256_s4_p1_q3_pc2_opt4", "dosen pembimbing", "", R.drawable.art_person_guru, true)
+            PictureOption("u256_s4_p1_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab256Stage4Part2Exercises = listOf(
         correctAnswer = "populer / ramai diminati",
         audioToSpeak = "热门",
         pictureOptions = listOf(
-            PictureOption("u256_s4_p2_p1_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true),
             PictureOption("u256_s4_p2_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u256_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s4_p2_p1_4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u256_s4_p2_p1_4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u256_s4_p2_p1_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true)
         )
     ),
     Exercise(
@@ -205,8 +205,8 @@ val bab256Stage4Part2Exercises = listOf(
         correctAnswer = "jabatan / lowongan posisi",
         audioToSpeak = "职位",
         pictureOptions = listOf(
-            PictureOption("u256_s4_p2_p2_1", "jabatan / lowongan posisi", "", R.drawable.art_work_office, true),
             PictureOption("u256_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u256_s4_p2_p2_1", "jabatan / lowongan posisi", "", R.drawable.art_work_office, true),
             PictureOption("u256_s4_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u256_s4_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -221,10 +221,10 @@ val bab256Stage4Part2Exercises = listOf(
         correctAnswer = "gelar akademik",
         audioToSpeak = "学位",
         pictureOptions = listOf(
-            PictureOption("u256_s4_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u256_s4_p2_q3_pc1_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u256_s4_p2_q3_pc1_opt3", "gelar akademik", "", R.drawable.art_edu_school, true),
-            PictureOption("u256_s4_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u256_s4_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u256_s4_p2_q3_pc1_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u256_s4_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(

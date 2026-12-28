@@ -17,9 +17,9 @@ val bab120Stage7Part1Exercises = listOf(
         correctAnswer = "Mencari",
         audioToSpeak = "搜",
         pictureOptions = listOf(
-            PictureOption("u120_s7_p1_opt1_1", "Mencari", "", R.drawable.art_edu_study, true),
             PictureOption("u120_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u120_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u120_s7_p1_opt1_1", "Mencari", "", R.drawable.art_edu_study, true),
             PictureOption("u120_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab120Stage7Part1Exercises = listOf(
         correctAnswer = "Berguling",
         audioToSpeak = "滚",
         pictureOptions = listOf(
-            PictureOption("u120_s7_p1_opt2_1", "Berguling", "", R.drawable.art_edu_school, true),
-            PictureOption("u120_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u120_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u120_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u120_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u120_s7_p1_opt2_1", "Berguling", "", R.drawable.art_edu_school, true),
+            PictureOption("u120_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab120Stage7Part1Exercises = listOf(
         correctAnswer = "Nakal / usil",
         audioToSpeak = "调皮",
         pictureOptions = listOf(
-            PictureOption("u120_s7_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u120_s7_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u120_s7_p1_q3_pc1_opt3", "Nakal / usil", "", R.drawable.art_child_boy, true),
-            PictureOption("u120_s7_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u120_s7_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u120_s7_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u120_s7_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab120Stage7Part2Exercises = listOf(
         audioToSpeak = "滚",
         pictureOptions = listOf(
             PictureOption("u120_s7_p2_opt1_1", "Berguling", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u120_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u120_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u120_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u120_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab120Stage7Part2Exercises = listOf(
         correctAnswer = "Nakal / usil",
         audioToSpeak = "调皮",
         pictureOptions = listOf(
-            PictureOption("u120_s7_p2_opt2_1", "Nakal / usil", "", R.drawable.art_child_boy, true),
             PictureOption("u120_s7_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u120_s7_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u120_s7_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u120_s7_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u120_s7_p2_opt2_1", "Nakal / usil", "", R.drawable.art_child_boy, true)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab120Stage7Part2Exercises = listOf(
         audioToSpeak = "搜",
         pictureOptions = listOf(
             PictureOption("u120_s7_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u120_s7_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u120_s7_p2_q3_pc1_opt4", "Mencari", "", R.drawable.art_edu_study, true),
             PictureOption("u120_s7_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u120_s7_p2_q3_pc1_opt4", "Mencari", "", R.drawable.art_edu_study, true)
+            PictureOption("u120_s7_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

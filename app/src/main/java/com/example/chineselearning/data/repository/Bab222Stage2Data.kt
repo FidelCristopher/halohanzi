@@ -17,10 +17,10 @@ val bab222Stage2Part1Exercises = listOf(
         correctAnswer = "tenaga listrik",
         audioToSpeak = "电力",
         pictureOptions = listOf(
-            PictureOption("u222_s2_p1_opt1_1", "tenaga listrik", "", R.drawable.art_digi_internet, true),
-            PictureOption("u222_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u222_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u222_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u222_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u222_s2_p1_opt1_1", "tenaga listrik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u222_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab222Stage2Part1Exercises = listOf(
         correctAnswer = "sumber daya listrik / power",
         audioToSpeak = "电源",
         pictureOptions = listOf(
-            PictureOption("u222_s2_p1_opt2_1", "sumber daya listrik / power", "", R.drawable.art_digi_internet, true),
             PictureOption("u222_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u222_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u222_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u222_s2_p1_opt2_1", "sumber daya listrik / power", "", R.drawable.art_digi_internet, true),
+            PictureOption("u222_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u222_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab222Stage2Part1Exercises = listOf(
         correctAnswer = "membangkitkan listrik",
         audioToSpeak = "发电",
         pictureOptions = listOf(
-            PictureOption("u222_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u222_s2_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u222_s2_p1_q3_pc1_opt3", "membangkitkan listrik", "", R.drawable.art_digi_internet, true),
-            PictureOption("u222_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u222_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u222_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u222_s2_p1_q3_pc1_opt3", "membangkitkan listrik", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab222Stage2Part2Exercises = listOf(
         correctAnswer = "sumber daya listrik / power",
         audioToSpeak = "电源",
         pictureOptions = listOf(
+            PictureOption("u222_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u222_s2_p2_opt1_1", "sumber daya listrik / power", "", R.drawable.art_digi_internet, true),
             PictureOption("u222_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u222_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u222_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u222_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab222Stage2Part2Exercises = listOf(
         correctAnswer = "membangkitkan listrik",
         audioToSpeak = "发电",
         pictureOptions = listOf(
-            PictureOption("u222_s2_p2_opt2_1", "membangkitkan listrik", "", R.drawable.art_digi_internet, true),
-            PictureOption("u222_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u222_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u222_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u222_s2_p2_opt2_1", "membangkitkan listrik", "", R.drawable.art_digi_internet, true),
             PictureOption("u222_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab222Stage2Part2Exercises = listOf(
         correctAnswer = "tenaga listrik",
         audioToSpeak = "电力",
         pictureOptions = listOf(
-            PictureOption("u222_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u222_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u222_s2_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u222_s2_p2_q3_pc1_opt4", "tenaga listrik", "", R.drawable.art_digi_internet, true)
+            PictureOption("u222_s2_p2_q3_pc1_opt4", "tenaga listrik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u222_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

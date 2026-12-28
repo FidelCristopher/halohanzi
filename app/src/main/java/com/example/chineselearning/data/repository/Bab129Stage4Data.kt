@@ -17,9 +17,9 @@ val bab129Stage4Part1Exercises = listOf(
         correctAnswer = "operasi, pembedahan",
         audioToSpeak = "手术",
         pictureOptions = listOf(
+            PictureOption("u129_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u129_s4_p1_opt1_1", "operasi, pembedahan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u129_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u129_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u129_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab129Stage4Part1Exercises = listOf(
         correctAnswer = "sarung tangan",
         audioToSpeak = "手套",
         pictureOptions = listOf(
-            PictureOption("u129_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u129_s4_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u129_s4_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u129_s4_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u129_s4_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u129_s4_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u129_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab129Stage4Part2Exercises = listOf(
         correctAnswer = "prosedur, administrasi",
         audioToSpeak = "手续",
         pictureOptions = listOf(
-            PictureOption("u129_s4_p2_opt1_1", "prosedur, administrasi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u129_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u129_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u129_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u129_s4_p2_opt1_1", "prosedur, administrasi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u129_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u129_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab129Stage4Part2Exercises = listOf(
         correctAnswer = "sarung tangan",
         audioToSpeak = "手套",
         pictureOptions = listOf(
+            PictureOption("u129_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u129_s4_p2_opt2_1", "sarung tangan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u129_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u129_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u129_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -202,9 +202,9 @@ val bab129Stage4Part2Exercises = listOf(
         audioToSpeak = "手术",
         pictureOptions = listOf(
             PictureOption("u129_s4_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u129_s4_p2_q3_pc1_opt2", "operasi, pembedahan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u129_s4_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u129_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u129_s4_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u129_s4_p2_q3_pc1_opt2", "operasi, pembedahan", "", R.drawable.art_expr_oh_my, true)
         )
     ),
     Exercise(

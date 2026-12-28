@@ -19,10 +19,10 @@ val bab256Stage6Part1Exercises = listOf(
         correctAnswer = "guru seni/bela diri / suhu",
         audioToSpeak = "师父",
         pictureOptions = listOf(
-            PictureOption("u256_s6_p1_p1_1", "guru seni/bela diri / suhu", "", R.drawable.art_person_guru, true),
+            PictureOption("u256_s6_p1_p1_4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u256_s6_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u256_s6_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u256_s6_p1_p1_4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u256_s6_p1_p1_1", "guru seni/bela diri / suhu", "", R.drawable.art_person_guru, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab256Stage6Part1Exercises = listOf(
         correctAnswer = "desain bentuk / gaya",
         audioToSpeak = "造型",
         pictureOptions = listOf(
-            PictureOption("u256_s6_p1_p2_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
             PictureOption("u256_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u256_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u256_s6_p1_p2_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u256_s6_p1_p2_4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u256_s6_p1_p2_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u256_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -69,8 +69,8 @@ val bab256Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u256_s6_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u256_s6_p1_q3_pc2_opt2", "dosen pembimbing", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s6_p1_q3_pc2_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u256_s6_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u256_s6_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u256_s6_p1_q3_pc2_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab256Stage6Part2Exercises = listOf(
         correctAnswer = "desain bentuk / gaya",
         audioToSpeak = "造型",
         pictureOptions = listOf(
-            PictureOption("u256_s6_p2_p1_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
             PictureOption("u256_s6_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u256_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u256_s6_p2_p1_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u256_s6_p2_p1_4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u256_s6_p2_p1_1", "desain bentuk / gaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u256_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab256Stage6Part2Exercises = listOf(
         correctAnswer = "larut malam",
         audioToSpeak = "深夜",
         pictureOptions = listOf(
-            PictureOption("u256_s6_p2_p2_1", "larut malam", "", R.drawable.art_sun_morning, true),
-            PictureOption("u256_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u256_s6_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u256_s6_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
+            PictureOption("u256_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u256_s6_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u256_s6_p2_p2_1", "larut malam", "", R.drawable.art_sun_morning, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab256Stage6Part2Exercises = listOf(
         correctAnswer = "dosen pembimbing",
         audioToSpeak = "导师",
         pictureOptions = listOf(
-            PictureOption("u256_s6_p2_q3_pc2_opt1", "dosen pembimbing", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s6_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u256_s6_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u256_s6_p2_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u256_s6_p2_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u256_s6_p2_q3_pc2_opt1", "dosen pembimbing", "", R.drawable.art_person_guru, true),
+            PictureOption("u256_s6_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

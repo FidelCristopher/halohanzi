@@ -17,9 +17,9 @@ val bab121Stage5Part1Exercises = listOf(
         correctAnswer = "Orang berbakat / talenta",
         audioToSpeak = "人才",
         pictureOptions = listOf(
-            PictureOption("u121_s5_p1_opt1_1", "Orang berbakat / talenta", "", R.drawable.art_edu_study, true),
             PictureOption("u121_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u121_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u121_s5_p1_opt1_1", "Orang berbakat / talenta", "", R.drawable.art_edu_study, true),
             PictureOption("u121_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab121Stage5Part1Exercises = listOf(
         audioToSpeak = "人工",
         pictureOptions = listOf(
             PictureOption("u121_s5_p1_opt2_1", "Buatan / tenaga manusia", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u121_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u121_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u121_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u121_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u121_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab121Stage5Part2Exercises = listOf(
         correctAnswer = "Buatan / tenaga manusia",
         audioToSpeak = "人工",
         pictureOptions = listOf(
-            PictureOption("u121_s5_p2_opt1_1", "Buatan / tenaga manusia", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u121_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u121_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u121_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u121_s5_p2_opt1_1", "Buatan / tenaga manusia", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u121_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u121_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab121Stage5Part2Exercises = listOf(
         correctAnswer = "Orang berbakat / talenta",
         audioToSpeak = "人才",
         pictureOptions = listOf(
-            PictureOption("u121_s5_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u121_s5_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u121_s5_p2_q2_pc1_opt4", "Orang berbakat / talenta", "", R.drawable.art_edu_study, true),
             PictureOption("u121_s5_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u121_s5_p2_q2_pc1_opt4", "Orang berbakat / talenta", "", R.drawable.art_edu_study, true)
+            PictureOption("u121_s5_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u121_s5_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

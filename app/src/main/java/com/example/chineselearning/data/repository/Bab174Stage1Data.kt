@@ -19,8 +19,8 @@ val bab174Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u174_s1_p1_opt1_1", "Kuno", "", R.drawable.art_rel_couple, true),
             PictureOption("u174_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u174_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u174_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u174_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u174_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab174Stage1Part1Exercises = listOf(
         correctAnswer = "Zaman kuno",
         audioToSpeak = "古代",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p1_opt2_1", "Zaman kuno", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u174_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u174_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u174_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u174_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u174_s1_p1_opt2_1", "Zaman kuno", "", R.drawable.art_rel_neighbor, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab174Stage1Part1Exercises = listOf(
         correctAnswer = "Kuno / tua",
         audioToSpeak = "古老",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u174_s1_p1_q3_pc1_opt4", "Kuno / tua", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u174_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s1_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u174_s1_p1_q3_pc1_opt4", "Kuno / tua", "", R.drawable.art_fam_grandfather, true)
+            PictureOption("u174_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab174Stage1Part2Exercises = listOf(
         correctAnswer = "Zaman kuno",
         audioToSpeak = "古代",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p2_opt1_1", "Zaman kuno", "", R.drawable.art_fam_home, true),
             PictureOption("u174_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u174_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u174_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u174_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u174_s1_p2_opt1_1", "Zaman kuno", "", R.drawable.art_fam_home, true),
+            PictureOption("u174_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab174Stage1Part2Exercises = listOf(
         correctAnswer = "Kuno / tua",
         audioToSpeak = "古老",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p2_opt2_1", "Kuno / tua", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u174_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u174_s1_p2_opt2_1", "Kuno / tua", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u174_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab174Stage1Part2Exercises = listOf(
         correctAnswer = "Kuno",
         audioToSpeak = "古",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u174_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u174_s1_p2_q3_pc1_opt3", "Kuno", "", R.drawable.art_rel_couple, true),
+            PictureOption("u174_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u174_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),

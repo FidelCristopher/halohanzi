@@ -19,10 +19,10 @@ val bab25Stage4Part1Exercises = listOf(
         correctAnswer = "bola",
         audioToSpeak = "球",
         pictureOptions = listOf(
-            PictureOption("u25_s4_p1_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u25_s4_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u25_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u25_s4_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u25_s4_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u25_s4_p1_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u25_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab25Stage4Part1Exercises = listOf(
         audioToSpeak = "打",
         pictureOptions = listOf(
             PictureOption("u25_s4_p1_p2_1", "bermain (olahraga tangan) / menelepon", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u25_s4_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u25_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u25_s4_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u25_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab25Stage4Part1Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-            PictureOption("u25_s4_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u25_s4_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u25_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u25_s4_p1_q3_pc1_opt4", "olahraga", "", R.drawable.art_sport_fitness, true)
+            PictureOption("u25_s4_p1_q3_pc1_opt4", "olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u25_s4_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u25_s4_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(
@@ -69,8 +69,8 @@ val bab25Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u25_s4_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u25_s4_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u25_s4_p1_q3_pc2_opt3", "berlari", "", R.drawable.art_sport_running, true),
-            PictureOption("u25_s4_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u25_s4_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u25_s4_p1_q3_pc2_opt3", "berlari", "", R.drawable.art_sport_running, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab25Stage4Part2Exercises = listOf(
         correctAnswer = "bola",
         audioToSpeak = "球",
         pictureOptions = listOf(
-            PictureOption("u25_s4_p2_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u25_s4_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u25_s4_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u25_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u25_s4_p2_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u25_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u25_s4_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab25Stage4Part2Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-            PictureOption("u25_s4_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u25_s4_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u25_s4_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u25_s4_p2_q3_pc1_opt3", "olahraga", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s4_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u25_s4_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u25_s4_p2_q3_pc1_opt3", "olahraga", "", R.drawable.art_sport_fitness, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab25Stage4Part2Exercises = listOf(
         correctAnswer = "berlari",
         audioToSpeak = "跑",
         pictureOptions = listOf(
-            PictureOption("u25_s4_p2_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u25_s4_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, true),
-            PictureOption("u25_s4_p2_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u25_s4_p2_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u25_s4_p2_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u25_s4_p2_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u25_s4_p2_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(

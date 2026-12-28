@@ -18,8 +18,8 @@ val bab103Stage7Part1Exercises = listOf(
         audioToSpeak = "按",
         pictureOptions = listOf(
             PictureOption("u103_s7_p1_opt1_1", "Menurut / sesuai / menekan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u103_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u103_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab103Stage7Part1Exercises = listOf(
         audioToSpeak = "管",
         pictureOptions = listOf(
             PictureOption("u103_s7_p1_opt2_1", "Mengelola / mengurus", "", R.drawable.art_person_guru, true),
-            PictureOption("u103_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u103_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u103_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u103_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab103Stage7Part2Exercises = listOf(
         correctAnswer = "Mengelola / mengurus",
         audioToSpeak = "管",
         pictureOptions = listOf(
-            PictureOption("u103_s7_p2_opt1_1", "Mengelola / mengurus", "", R.drawable.art_person_guru, true),
-            PictureOption("u103_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u103_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u103_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u103_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u103_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u103_s7_p2_opt1_1", "Mengelola / mengurus", "", R.drawable.art_person_guru, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab103Stage7Part2Exercises = listOf(
         correctAnswer = "Menurut / sesuai / menekan",
         audioToSpeak = "按",
         pictureOptions = listOf(
+            PictureOption("u103_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u103_s7_p2_q2_pc1_opt2", "Menurut / sesuai / menekan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u103_s7_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u103_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u103_s7_p2_q2_pc1_opt2", "Menurut / sesuai / menekan", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
     Exercise(

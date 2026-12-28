@@ -19,8 +19,8 @@ val bab133Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u133_s2_p1_opt1_1", "ambulans", "", R.drawable.art_person_dokter, true),
             PictureOption("u133_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u133_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u133_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u133_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u133_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab133Stage2Part1Exercises = listOf(
         correctAnswer = "unit gawat darurat (UGD)",
         audioToSpeak = "急诊",
         pictureOptions = listOf(
-            PictureOption("u133_s2_p1_opt2_1", "unit gawat darurat (UGD)", "", R.drawable.art_digi_internet, true),
-            PictureOption("u133_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u133_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u133_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u133_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u133_s2_p1_opt2_1", "unit gawat darurat (UGD)", "", R.drawable.art_digi_internet, true),
+            PictureOption("u133_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab133Stage2Part1Exercises = listOf(
         correctAnswer = "menyelamatkan (darurat)",
         audioToSpeak = "抢救",
         pictureOptions = listOf(
-            PictureOption("u133_s2_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u133_s2_p1_q3_pc1_opt2", "menyelamatkan (darurat)", "", R.drawable.art_person_dokter, true),
             PictureOption("u133_s2_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u133_s2_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u133_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -167,9 +167,9 @@ val bab133Stage2Part2Exercises = listOf(
         correctAnswer = "unit gawat darurat (UGD)",
         audioToSpeak = "急诊",
         pictureOptions = listOf(
+            PictureOption("u133_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u133_s2_p2_opt1_1", "unit gawat darurat (UGD)", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u133_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u133_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u133_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -184,8 +184,8 @@ val bab133Stage2Part2Exercises = listOf(
         correctAnswer = "menyelamatkan (darurat)",
         audioToSpeak = "抢救",
         pictureOptions = listOf(
-            PictureOption("u133_s2_p2_opt2_1", "menyelamatkan (darurat)", "", R.drawable.art_person_dokter, true),
             PictureOption("u133_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u133_s2_p2_opt2_1", "menyelamatkan (darurat)", "", R.drawable.art_person_dokter, true),
             PictureOption("u133_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u133_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -201,9 +201,9 @@ val bab133Stage2Part2Exercises = listOf(
         correctAnswer = "ambulans",
         audioToSpeak = "救护车",
         pictureOptions = listOf(
+            PictureOption("u133_s2_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u133_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u133_s2_p2_q3_pc1_opt2", "ambulans", "", R.drawable.art_person_dokter, true),
-            PictureOption("u133_s2_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u133_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),

@@ -19,10 +19,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
+            PictureOption("u273_s1_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u273_s1_p1_p1_1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
-            PictureOption("u273_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u273_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s1_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u273_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p1_p2_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u273_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u273_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u273_s1_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u273_s1_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s1_p1_p2_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u273_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "serba bisa / multitalenta",
         audioToSpeak = "多才多艺",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p1_q3_pc1_opt1", "serba bisa / multitalenta", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u273_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u273_s1_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u273_s1_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u273_s1_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u273_s1_p1_q3_pc1_opt1", "serba bisa / multitalenta", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u273_s1_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -67,8 +67,8 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "beribu-ribu / sangat banyak",
         audioToSpeak = "成千上万",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u273_s1_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s1_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u273_s1_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u273_s1_p1_q3_pc2_opt4", "beribu-ribu / sangat banyak", "", R.drawable.art_num_digits, true)
         )
@@ -189,10 +189,10 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p2_p1_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u273_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u273_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u273_s1_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u273_s1_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s1_p2_p1_1", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "serba bisa / multitalenta",
         audioToSpeak = "多才多艺",
         pictureOptions = listOf(
+            PictureOption("u273_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u273_s1_p2_p2_1", "serba bisa / multitalenta", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u273_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u273_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u273_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p2_q3_pc1_opt1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
-            PictureOption("u273_s1_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s1_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u273_s1_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s1_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u273_s1_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s1_p2_q3_pc1_opt1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab273Stage1Part2Exercises = listOf(
         correctAnswer = "beribu-ribu / sangat banyak",
         audioToSpeak = "成千上万",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s1_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u273_s1_p2_q3_pc2_opt2", "beribu-ribu / sangat banyak", "", R.drawable.art_num_digits, true),
             PictureOption("u273_s1_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u273_s1_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u273_s1_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(

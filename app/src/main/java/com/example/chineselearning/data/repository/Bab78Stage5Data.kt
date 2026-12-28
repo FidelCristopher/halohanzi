@@ -17,10 +17,10 @@ val bab78Stage5Part1Exercises = listOf(
         correctAnswer = "Bepergian",
         audioToSpeak = "出行",
         pictureOptions = listOf(
-            PictureOption("u78_s5_p1_opt1_1", "Bepergian", "", R.drawable.art_trans_go, true),
-            PictureOption("u78_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u78_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u78_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u78_s5_p1_opt1_1", "Bepergian", "", R.drawable.art_trans_go, true),
+            PictureOption("u78_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u78_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab78Stage5Part1Exercises = listOf(
         correctAnswer = "Destinasi / tujuan",
         audioToSpeak = "目的地",
         pictureOptions = listOf(
-            PictureOption("u78_s5_p1_opt2_1", "Destinasi / tujuan", "", R.drawable.art_target_goal, true),
             PictureOption("u78_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u78_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u78_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u78_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u78_s5_p1_opt2_1", "Destinasi / tujuan", "", R.drawable.art_target_goal, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab78Stage5Part1Exercises = listOf(
         correctAnswer = "Jalan / cara / satuan soal",
         audioToSpeak = "道",
         pictureOptions = listOf(
+            PictureOption("u78_s5_p1_q3_pc1_opt3", "Jalan / cara / satuan soal", "", R.drawable.art_trans_train_station, true),
             PictureOption("u78_s5_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u78_s5_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u78_s5_p1_q3_pc1_opt3", "Jalan / cara / satuan soal", "", R.drawable.art_trans_train_station, true),
             PictureOption("u78_s5_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -167,9 +167,9 @@ val bab78Stage5Part2Exercises = listOf(
         correctAnswer = "Destinasi / tujuan",
         audioToSpeak = "目的地",
         pictureOptions = listOf(
-            PictureOption("u78_s5_p2_opt1_1", "Destinasi / tujuan", "", R.drawable.art_target_goal, true),
             PictureOption("u78_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u78_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u78_s5_p2_opt1_1", "Destinasi / tujuan", "", R.drawable.art_target_goal, true),
             PictureOption("u78_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab78Stage5Part2Exercises = listOf(
         audioToSpeak = "道",
         pictureOptions = listOf(
             PictureOption("u78_s5_p2_opt2_1", "Jalan / cara / satuan soal", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u78_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u78_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u78_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u78_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u78_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab78Stage5Part2Exercises = listOf(
         audioToSpeak = "出行",
         pictureOptions = listOf(
             PictureOption("u78_s5_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u78_s5_p2_q3_pc1_opt2", "Bepergian", "", R.drawable.art_trans_go, true),
+            PictureOption("u78_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u78_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u78_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u78_s5_p2_q3_pc1_opt2", "Bepergian", "", R.drawable.art_trans_go, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab94Stage7Part1Exercises = listOf(
         correctAnswer = "Tiba-tiba",
         audioToSpeak = "忽然",
         pictureOptions = listOf(
-            PictureOption("u94_s7_p1_opt1_1", "Tiba-tiba", "", R.drawable.art_rel_care, true),
             PictureOption("u94_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u94_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u94_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u94_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u94_s7_p1_opt1_1", "Tiba-tiba", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab94Stage7Part1Exercises = listOf(
         correctAnswer = "Justru / sebaliknya",
         audioToSpeak = "倒",
         pictureOptions = listOf(
-            PictureOption("u94_s7_p1_opt2_1", "Justru / sebaliknya", "", R.drawable.art_trans_car, true),
             PictureOption("u94_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u94_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u94_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u94_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u94_s7_p1_opt2_1", "Justru / sebaliknya", "", R.drawable.art_trans_car, true)
         )
     ),
 
@@ -150,9 +150,9 @@ val bab94Stage7Part2Exercises = listOf(
         correctAnswer = "Justru / sebaliknya",
         audioToSpeak = "倒",
         pictureOptions = listOf(
-            PictureOption("u94_s7_p2_opt1_1", "Justru / sebaliknya", "", R.drawable.art_trans_car, true),
             PictureOption("u94_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u94_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u94_s7_p2_opt1_1", "Justru / sebaliknya", "", R.drawable.art_trans_car, true),
             PictureOption("u94_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab94Stage7Part2Exercises = listOf(
         correctAnswer = "Tiba-tiba",
         audioToSpeak = "忽然",
         pictureOptions = listOf(
-            PictureOption("u94_s7_p2_q2_pc1_opt1", "Tiba-tiba", "", R.drawable.art_rel_care, true),
-            PictureOption("u94_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u94_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u94_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u94_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u94_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u94_s7_p2_q2_pc1_opt1", "Tiba-tiba", "", R.drawable.art_rel_care, true)
         )
     ),
     Exercise(

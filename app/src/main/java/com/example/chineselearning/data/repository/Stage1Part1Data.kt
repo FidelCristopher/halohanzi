@@ -16,8 +16,8 @@ val stage1Part1Exercises = listOf<Exercise>(
         audioToSpeak = "同学",
         pictureOptions = listOf(
             PictureOption("u2_p1_q1_opt1", "guru", iconRes = R.drawable.ill_cartoon_guru, isCorrect = false),
-            PictureOption("u2_p1_q1_opt2", "teman sekolah", iconRes = R.drawable.ill_cartoon_teman_sekolah, isCorrect = true),
             PictureOption("u2_p1_q1_opt3", "murid", iconRes = R.drawable.ill_cartoon_murid, isCorrect = false),
+            PictureOption("u2_p1_q1_opt2", "teman sekolah", iconRes = R.drawable.ill_cartoon_teman_sekolah, isCorrect = true),
             PictureOption("u2_p1_q1_opt4", "teman", iconRes = R.drawable.ill_cartoon_teman, isCorrect = false)
         )
     ),
@@ -34,8 +34,8 @@ val stage1Part1Exercises = listOf<Exercise>(
         audioToSpeak = "朋友",
         pictureOptions = listOf(
             PictureOption("u2_p1_q2_opt1", "murid", iconRes = R.drawable.ill_cartoon_murid, isCorrect = false),
-            PictureOption("u2_p1_q2_opt2", "teman", iconRes = R.drawable.ill_cartoon_teman, isCorrect = true),
             PictureOption("u2_p1_q2_opt3", "guru", iconRes = R.drawable.ill_cartoon_guru, isCorrect = false),
+            PictureOption("u2_p1_q2_opt2", "teman", iconRes = R.drawable.ill_cartoon_teman, isCorrect = true),
             PictureOption("u2_p1_q2_opt4", "teman sekolah", iconRes = R.drawable.ill_cartoon_teman_sekolah, isCorrect = false)
         )
     ),

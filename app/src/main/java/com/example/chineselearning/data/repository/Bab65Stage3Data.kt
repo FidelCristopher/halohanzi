@@ -17,10 +17,10 @@ val bab65Stage3Part1Exercises = listOf(
         correctAnswer = "Menebak",
         audioToSpeak = "猜",
         pictureOptions = listOf(
-            PictureOption("u65_s3_p1_opt1_1", "Menebak", "", R.drawable.art_log_question, true),
+            PictureOption("u65_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u65_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u65_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u65_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u65_s3_p1_opt1_1", "Menebak", "", R.drawable.art_log_question, true),
+            PictureOption("u65_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab65Stage3Part1Exercises = listOf(
         correctAnswer = "Memperkirakan",
         audioToSpeak = "估计",
         pictureOptions = listOf(
-            PictureOption("u65_s3_p1_opt2_1", "Memperkirakan", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u65_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u65_s3_p1_opt2_1", "Memperkirakan", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u65_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u65_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -51,10 +51,10 @@ val bab65Stage3Part1Exercises = listOf(
         correctAnswer = "Menilai / menentukan",
         audioToSpeak = "判断",
         pictureOptions = listOf(
-            PictureOption("u65_s3_p1_q3_pc1_opt1", "Menilai / menentukan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u65_s3_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u65_s3_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u65_s3_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u65_s3_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u65_s3_p1_q3_pc1_opt1", "Menilai / menentukan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u65_s3_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -184,8 +184,8 @@ val bab65Stage3Part2Exercises = listOf(
         correctAnswer = "Menilai / menentukan",
         audioToSpeak = "判断",
         pictureOptions = listOf(
-            PictureOption("u65_s3_p2_opt2_1", "Menilai / menentukan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u65_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u65_s3_p2_opt2_1", "Menilai / menentukan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u65_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u65_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -201,9 +201,9 @@ val bab65Stage3Part2Exercises = listOf(
         correctAnswer = "Menebak",
         audioToSpeak = "猜",
         pictureOptions = listOf(
-            PictureOption("u65_s3_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u65_s3_p2_q3_pc1_opt2", "Menebak", "", R.drawable.art_log_question, true),
             PictureOption("u65_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u65_s3_p2_q3_pc1_opt2", "Menebak", "", R.drawable.art_log_question, true),
+            PictureOption("u65_s3_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u65_s3_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),

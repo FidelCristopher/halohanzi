@@ -17,8 +17,8 @@ val bab194Stage5Part1Exercises = listOf(
         correctAnswer = "tentara / prajurit",
         audioToSpeak = "军人",
         pictureOptions = listOf(
-            PictureOption("u194_s5_p1_opt1_1", "tentara / prajurit", "", R.drawable.art_person_single, true),
             PictureOption("u194_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u194_s5_p1_opt1_1", "tentara / prajurit", "", R.drawable.art_person_single, true),
             PictureOption("u194_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u194_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -52,9 +52,9 @@ val bab194Stage5Part1Exercises = listOf(
         audioToSpeak = "游人",
         pictureOptions = listOf(
             PictureOption("u194_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u194_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u194_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u194_s5_p1_q3_pc1_opt3", "wisatawan / pengunjung", "", R.drawable.art_tour_travel, true),
-            PictureOption("u194_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u194_s5_p1_q3_pc1_opt3", "wisatawan / pengunjung", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab194Stage5Part2Exercises = listOf(
         correctAnswer = "tunanetra",
         audioToSpeak = "盲人",
         pictureOptions = listOf(
-            PictureOption("u194_s5_p2_opt1_1", "tunanetra", "", R.drawable.art_person_single, true),
-            PictureOption("u194_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u194_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u194_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u194_s5_p2_opt1_1", "tunanetra", "", R.drawable.art_person_single, true),
+            PictureOption("u194_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u194_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab194Stage5Part2Exercises = listOf(
         correctAnswer = "wisatawan / pengunjung",
         audioToSpeak = "游人",
         pictureOptions = listOf(
-            PictureOption("u194_s5_p2_opt2_1", "wisatawan / pengunjung", "", R.drawable.art_tour_travel, true),
-            PictureOption("u194_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u194_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u194_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u194_s5_p2_opt2_1", "wisatawan / pengunjung", "", R.drawable.art_tour_travel, true),
             PictureOption("u194_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab194Stage5Part2Exercises = listOf(
         correctAnswer = "tentara / prajurit",
         audioToSpeak = "军人",
         pictureOptions = listOf(
-            PictureOption("u194_s5_p2_q3_pc1_opt1", "tentara / prajurit", "", R.drawable.art_person_single, true),
             PictureOption("u194_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u194_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u194_s5_p2_q3_pc1_opt1", "tentara / prajurit", "", R.drawable.art_person_single, true),
             PictureOption("u194_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),

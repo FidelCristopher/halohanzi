@@ -34,10 +34,10 @@ val bab79Stage3Part1Exercises = listOf(
         correctAnswer = "Dalam batas / di dalam",
         audioToSpeak = "以内",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p1_opt2_1", "Dalam batas / di dalam", "", R.drawable.art_pos_in, true),
             PictureOption("u79_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u79_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u79_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u79_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u79_s3_p1_opt2_1", "Dalam batas / di dalam", "", R.drawable.art_pos_in, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab79Stage3Part1Exercises = listOf(
         correctAnswer = "Yang ada saat ini",
         audioToSpeak = "现有",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u79_s3_p1_q3_pc1_opt2", "Yang ada saat ini", "", R.drawable.art_digi_internet, true),
             PictureOption("u79_s3_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u79_s3_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u79_s3_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab79Stage3Part2Exercises = listOf(
         audioToSpeak = "现有",
         pictureOptions = listOf(
             PictureOption("u79_s3_p2_opt2_1", "Yang ada saat ini", "", R.drawable.art_digi_internet, true),
-            PictureOption("u79_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u79_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u79_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u79_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u79_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab79Stage3Part2Exercises = listOf(
         correctAnswer = "Jumlah / kuantitas",
         audioToSpeak = "数量",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p2_q3_pc1_opt1", "Jumlah / kuantitas", "", R.drawable.art_body_height, true),
+            PictureOption("u79_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u79_s3_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u79_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u79_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u79_s3_p2_q3_pc1_opt1", "Jumlah / kuantitas", "", R.drawable.art_body_height, true)
         )
     ),
     Exercise(

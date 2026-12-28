@@ -19,8 +19,8 @@ val bab104Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u104_s6_p1_opt1_1", "Khususnya / terutama", "", R.drawable.art_pos_front, true),
             PictureOption("u104_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u104_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u104_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u104_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u104_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab104Stage6Part1Exercises = listOf(
         audioToSpeak = "就是",
         pictureOptions = listOf(
             PictureOption("u104_s6_p1_opt2_1", "Justru / persis", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u104_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u104_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u104_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u104_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u104_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab104Stage6Part1Exercises = listOf(
         correctAnswer = "Alami / tentu saja",
         audioToSpeak = "自然",
         pictureOptions = listOf(
-            PictureOption("u104_s6_p1_q3_pc1_opt1", "Alami / tentu saja", "", R.drawable.art_nature_flower, true),
-            PictureOption("u104_s6_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s6_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u104_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u104_s6_p1_q3_pc1_opt1", "Alami / tentu saja", "", R.drawable.art_nature_flower, true),
+            PictureOption("u104_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u104_s6_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab104Stage6Part2Exercises = listOf(
         correctAnswer = "Justru / persis",
         audioToSpeak = "就是",
         pictureOptions = listOf(
-            PictureOption("u104_s6_p2_opt1_1", "Justru / persis", "", R.drawable.art_rel_couple, true),
-            PictureOption("u104_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u104_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u104_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u104_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u104_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u104_s6_p2_opt1_1", "Justru / persis", "", R.drawable.art_rel_couple, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab104Stage6Part2Exercises = listOf(
         correctAnswer = "Alami / tentu saja",
         audioToSpeak = "自然",
         pictureOptions = listOf(
+            PictureOption("u104_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s6_p2_opt2_1", "Alami / tentu saja", "", R.drawable.art_nature_flower, true),
             PictureOption("u104_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u104_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab104Stage6Part2Exercises = listOf(
         correctAnswer = "Khususnya / terutama",
         audioToSpeak = "尤其",
         pictureOptions = listOf(
+            PictureOption("u104_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u104_s6_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u104_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u104_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u104_s6_p2_q3_pc1_opt4", "Khususnya / terutama", "", R.drawable.art_pos_front, true)
         )
     ),

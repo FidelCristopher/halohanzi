@@ -17,9 +17,9 @@ val bab91Stage5Part1Exercises = listOf(
         correctAnswer = "Berekreasi / jalan-jalan",
         audioToSpeak = "游玩",
         pictureOptions = listOf(
-            PictureOption("u91_s5_p1_opt1_1", "Berekreasi / jalan-jalan", "", R.drawable.art_tour_travel, true),
             PictureOption("u91_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u91_s5_p1_opt1_1", "Berekreasi / jalan-jalan", "", R.drawable.art_tour_travel, true),
             PictureOption("u91_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab91Stage5Part1Exercises = listOf(
         correctAnswer = "Bintang",
         audioToSpeak = "星星",
         pictureOptions = listOf(
-            PictureOption("u91_s5_p1_opt2_1", "Bintang", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u91_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u91_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u91_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u91_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u91_s5_p1_opt2_1", "Bintang", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u91_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab91Stage5Part2Exercises = listOf(
         correctAnswer = "Bintang",
         audioToSpeak = "星星",
         pictureOptions = listOf(
-            PictureOption("u91_s5_p2_opt1_1", "Bintang", "", R.drawable.art_edu_study, true),
             PictureOption("u91_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u91_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u91_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u91_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u91_s5_p2_opt1_1", "Bintang", "", R.drawable.art_edu_study, true)
         )
     ),
 
@@ -167,9 +167,9 @@ val bab91Stage5Part2Exercises = listOf(
         correctAnswer = "Berekreasi / jalan-jalan",
         audioToSpeak = "游玩",
         pictureOptions = listOf(
+            PictureOption("u91_s5_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u91_s5_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s5_p2_q2_pc1_opt2", "Berekreasi / jalan-jalan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u91_s5_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u91_s5_p2_q2_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),

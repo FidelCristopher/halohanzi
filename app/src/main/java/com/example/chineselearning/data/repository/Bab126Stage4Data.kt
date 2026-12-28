@@ -17,10 +17,10 @@ val bab126Stage4Part1Exercises = listOf(
         correctAnswer = "di belakang",
         audioToSpeak = "背后",
         pictureOptions = listOf(
-            PictureOption("u126_s4_p1_opt1_1", "di belakang", "", R.drawable.art_etq_bow, true),
             PictureOption("u126_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u126_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u126_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u126_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u126_s4_p1_opt1_1", "di belakang", "", R.drawable.art_etq_bow, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab126Stage4Part1Exercises = listOf(
         correctAnswer = "di dalam",
         audioToSpeak = "里头",
         pictureOptions = listOf(
-            PictureOption("u126_s4_p1_opt2_1", "di dalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u126_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u126_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u126_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u126_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u126_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u126_s4_p1_opt2_1", "di dalam", "", R.drawable.art_pos_in, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab126Stage4Part1Exercises = listOf(
         audioToSpeak = "头",
         pictureOptions = listOf(
             PictureOption("u126_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u126_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u126_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u126_s4_p1_q3_pc1_opt3", "akhiran kata benda", "", R.drawable.art_body_mouth, true),
-            PictureOption("u126_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u126_s4_p1_q3_pc1_opt3", "akhiran kata benda", "", R.drawable.art_body_mouth, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab126Stage4Part2Exercises = listOf(
         correctAnswer = "di dalam",
         audioToSpeak = "里头",
         pictureOptions = listOf(
-            PictureOption("u126_s4_p2_opt1_1", "di dalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u126_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u126_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u126_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u126_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u126_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u126_s4_p2_opt1_1", "di dalam", "", R.drawable.art_pos_in, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab126Stage4Part2Exercises = listOf(
         correctAnswer = "akhiran kata benda",
         audioToSpeak = "头",
         pictureOptions = listOf(
+            PictureOption("u126_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u126_s4_p2_opt2_1", "akhiran kata benda", "", R.drawable.art_body_mouth, true),
             PictureOption("u126_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u126_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u126_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u126_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab126Stage4Part2Exercises = listOf(
         correctAnswer = "di belakang",
         audioToSpeak = "背后",
         pictureOptions = listOf(
-            PictureOption("u126_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u126_s4_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u126_s4_p2_q3_pc1_opt4", "di belakang", "", R.drawable.art_etq_bow, true),
             PictureOption("u126_s4_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u126_s4_p2_q3_pc1_opt4", "di belakang", "", R.drawable.art_etq_bow, true)
+            PictureOption("u126_s4_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u126_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

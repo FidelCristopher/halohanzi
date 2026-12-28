@@ -19,8 +19,8 @@ val bab123Stage8Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u123_s8_p1_opt1_1", "Mengeluarkan potensi", "", R.drawable.art_body_hair, true),
             PictureOption("u123_s8_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u123_s8_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u123_s8_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u123_s8_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u123_s8_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab123Stage8Part1Exercises = listOf(
         correctAnswer = "Eropa",
         audioToSpeak = "欧洲",
         pictureOptions = listOf(
-            PictureOption("u123_s8_p1_opt2_1", "Eropa", "", R.drawable.art_tour_travel, true),
+            PictureOption("u123_s8_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u123_s8_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u123_s8_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u123_s8_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u123_s8_p1_opt2_1", "Eropa", "", R.drawable.art_tour_travel, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab123Stage8Part2Exercises = listOf(
         correctAnswer = "Mengeluarkan potensi",
         audioToSpeak = "发挥",
         pictureOptions = listOf(
-            PictureOption("u123_s8_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u123_s8_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u123_s8_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u123_s8_p2_q2_pc1_opt3", "Mengeluarkan potensi", "", R.drawable.art_body_hair, true),
-            PictureOption("u123_s8_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u123_s8_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

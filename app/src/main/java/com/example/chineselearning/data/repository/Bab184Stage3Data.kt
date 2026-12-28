@@ -17,10 +17,10 @@ val bab184Stage3Part1Exercises = listOf(
         correctAnswer = "menyetujui (dokumen)",
         audioToSpeak = "批",
         pictureOptions = listOf(
-            PictureOption("u184_s3_p1_opt1_1", "menyetujui (dokumen)", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u184_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u184_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u184_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u184_s3_p1_opt1_1", "menyetujui (dokumen)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u184_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u184_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab184Stage3Part1Exercises = listOf(
         audioToSpeak = "批准",
         pictureOptions = listOf(
             PictureOption("u184_s3_p1_opt2_1", "menyetujui, mengesahkan", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u184_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u184_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u184_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u184_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u184_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab184Stage3Part1Exercises = listOf(
         correctAnswer = "menyukai, memberi jempol",
         audioToSpeak = "点赞",
         pictureOptions = listOf(
+            PictureOption("u184_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u184_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u184_s3_p1_q3_pc1_opt2", "menyukai, memberi jempol", "", R.drawable.art_time_clock, true),
-            PictureOption("u184_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u184_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
@@ -167,8 +167,8 @@ val bab184Stage3Part2Exercises = listOf(
         correctAnswer = "menyetujui, mengesahkan",
         audioToSpeak = "批准",
         pictureOptions = listOf(
-            PictureOption("u184_s3_p2_opt1_1", "menyetujui, mengesahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u184_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u184_s3_p2_opt1_1", "menyetujui, mengesahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u184_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u184_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -201,10 +201,10 @@ val bab184Stage3Part2Exercises = listOf(
         correctAnswer = "menyetujui (dokumen)",
         audioToSpeak = "批",
         pictureOptions = listOf(
-            PictureOption("u184_s3_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u184_s3_p2_q3_pc1_opt2", "menyetujui (dokumen)", "", R.drawable.art_body_mouth, true),
-            PictureOption("u184_s3_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u184_s3_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u184_s3_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u184_s3_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u184_s3_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

@@ -19,8 +19,8 @@ val bab142Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u142_s5_p1_opt1_1", "hijau muda, biru kehijauan", "", R.drawable.art_calendar_clock, true),
             PictureOption("u142_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u142_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u142_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u142_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u142_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab142Stage5Part1Exercises = listOf(
         correctAnswer = "bebas; kebebasan",
         audioToSpeak = "自由",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p1_opt2_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
-            PictureOption("u142_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u142_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u142_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u142_s5_p1_opt2_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
             PictureOption("u142_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab142Stage5Part1Exercises = listOf(
         correctAnswer = "berasal dari",
         audioToSpeak = "出自",
         pictureOptions = listOf(
+            PictureOption("u142_s5_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u142_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u142_s5_p1_q3_pc1_opt2", "berasal dari", "", R.drawable.art_food_rice, true),
             PictureOption("u142_s5_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u142_s5_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u142_s5_p1_q3_pc1_opt2", "berasal dari", "", R.drawable.art_food_rice, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab142Stage5Part2Exercises = listOf(
         correctAnswer = "bebas; kebebasan",
         audioToSpeak = "自由",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p2_opt1_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
             PictureOption("u142_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u142_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u142_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u142_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u142_s5_p2_opt1_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
+            PictureOption("u142_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab142Stage5Part2Exercises = listOf(
         correctAnswer = "berasal dari",
         audioToSpeak = "出自",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p2_opt2_1", "berasal dari", "", R.drawable.art_food_rice, true),
             PictureOption("u142_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u142_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u142_s5_p2_opt2_1", "berasal dari", "", R.drawable.art_food_rice, true),
             PictureOption("u142_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab142Stage5Part2Exercises = listOf(
         correctAnswer = "hijau muda, biru kehijauan",
         audioToSpeak = "青",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u142_s5_p2_q3_pc1_opt4", "hijau muda, biru kehijauan", "", R.drawable.art_calendar_clock, true),
             PictureOption("u142_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u142_s5_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u142_s5_p2_q3_pc1_opt4", "hijau muda, biru kehijauan", "", R.drawable.art_calendar_clock, true)
+            PictureOption("u142_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u142_s5_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

@@ -18,9 +18,9 @@ val bab153Stage7Part1Exercises = listOf(
         audioToSpeak = "减肥",
         pictureOptions = listOf(
             PictureOption("u153_s7_p1_opt1_1", "Menurunkan berat badan", "", R.drawable.art_body_height, true),
-            PictureOption("u153_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u153_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u153_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u153_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u153_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab153Stage7Part1Exercises = listOf(
         correctAnswer = "Malam Tahun Baru Imlek",
         audioToSpeak = "除夕",
         pictureOptions = listOf(
+            PictureOption("u153_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u153_s7_p1_opt2_1", "Malam Tahun Baru Imlek", "", R.drawable.art_time_clock, true),
             PictureOption("u153_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u153_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u153_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u153_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab153Stage7Part2Exercises = listOf(
         correctAnswer = "Menurunkan berat badan",
         audioToSpeak = "减肥",
         pictureOptions = listOf(
-            PictureOption("u153_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u153_s7_p2_q2_pc1_opt2", "Menurunkan berat badan", "", R.drawable.art_body_height, true),
-            PictureOption("u153_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u153_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u153_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u153_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u153_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

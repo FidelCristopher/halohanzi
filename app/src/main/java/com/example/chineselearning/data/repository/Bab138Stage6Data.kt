@@ -17,10 +17,10 @@ val bab138Stage6Part1Exercises = listOf(
         correctAnswer = "puas; memenuhi",
         audioToSpeak = "满足",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p1_opt1_1", "puas; memenuhi", "", R.drawable.art_expr_cheer_yay, true),
-            PictureOption("u138_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u138_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u138_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u138_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u138_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u138_s6_p1_opt1_1", "puas; memenuhi", "", R.drawable.art_expr_cheer_yay, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab138Stage6Part1Exercises = listOf(
         correctAnswer = "memeluk",
         audioToSpeak = "拥抱",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p1_opt2_1", "memeluk", "", R.drawable.art_digi_camera, true),
             PictureOption("u138_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u138_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u138_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u138_s6_p1_opt2_1", "memeluk", "", R.drawable.art_digi_camera, true),
+            PictureOption("u138_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u138_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab138Stage6Part1Exercises = listOf(
         correctAnswer = "menyumbang",
         audioToSpeak = "捐",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p1_q3_pc1_opt1", "menyumbang", "", R.drawable.art_rel_care, true),
+            PictureOption("u138_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u138_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u138_s6_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u138_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u138_s6_p1_q3_pc1_opt1", "menyumbang", "", R.drawable.art_rel_care, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab138Stage6Part2Exercises = listOf(
         correctAnswer = "memeluk",
         audioToSpeak = "拥抱",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p2_opt1_1", "memeluk", "", R.drawable.art_eval_trophy, true),
             PictureOption("u138_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u138_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u138_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u138_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u138_s6_p2_opt1_1", "memeluk", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab138Stage6Part2Exercises = listOf(
         correctAnswer = "menyumbang",
         audioToSpeak = "捐",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p2_opt2_1", "menyumbang", "", R.drawable.art_rel_care, true),
+            PictureOption("u138_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u138_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u138_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u138_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u138_s6_p2_opt2_1", "menyumbang", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab138Stage6Part2Exercises = listOf(
         correctAnswer = "puas; memenuhi",
         audioToSpeak = "满足",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u138_s6_p2_q3_pc1_opt2", "puas; memenuhi", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u138_s6_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u138_s6_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u138_s6_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u138_s6_p2_q3_pc1_opt2", "puas; memenuhi", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u138_s6_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

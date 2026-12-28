@@ -17,10 +17,10 @@ val bab96Stage3Part1Exercises = listOf(
         correctAnswer = "Benar / tepat",
         audioToSpeak = "正确",
         pictureOptions = listOf(
-            PictureOption("u96_s3_p1_opt1_1", "Benar / tepat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u96_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u96_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u96_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u96_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u96_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u96_s3_p1_opt1_1", "Benar / tepat", "", R.drawable.art_work_clipboard, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab96Stage3Part1Exercises = listOf(
         audioToSpeak = "正常",
         pictureOptions = listOf(
             PictureOption("u96_s3_p1_opt2_1", "Normal / teratur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u96_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u96_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u96_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u96_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u96_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab96Stage3Part1Exercises = listOf(
         correctAnswer = "Urutan / antrean",
         audioToSpeak = "顺序",
         pictureOptions = listOf(
-            PictureOption("u96_s3_p1_q3_pc1_opt1", "Urutan / antrean", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u96_s3_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u96_s3_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u96_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u96_s3_p1_q3_pc1_opt1", "Urutan / antrean", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u96_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u96_s3_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab96Stage3Part2Exercises = listOf(
         audioToSpeak = "正常",
         pictureOptions = listOf(
             PictureOption("u96_s3_p2_opt1_1", "Normal / teratur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u96_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u96_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u96_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u96_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u96_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab96Stage3Part2Exercises = listOf(
         correctAnswer = "Urutan / antrean",
         audioToSpeak = "顺序",
         pictureOptions = listOf(
-            PictureOption("u96_s3_p2_opt2_1", "Urutan / antrean", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u96_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u96_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u96_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u96_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u96_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u96_s3_p2_opt2_1", "Urutan / antrean", "", R.drawable.art_trans_train_station, true)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab96Stage3Part2Exercises = listOf(
         audioToSpeak = "正确",
         pictureOptions = listOf(
             PictureOption("u96_s3_p2_q3_pc1_opt1", "Benar / tepat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u96_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u96_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u96_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u96_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u96_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

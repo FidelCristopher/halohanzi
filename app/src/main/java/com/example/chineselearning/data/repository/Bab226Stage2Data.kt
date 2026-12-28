@@ -17,10 +17,10 @@ val bab226Stage2Part1Exercises = listOf(
         correctAnswer = "kecerdasan / intelektualitas",
         audioToSpeak = "智力",
         pictureOptions = listOf(
-            PictureOption("u226_s2_p1_opt1_1", "kecerdasan / intelektualitas", "", R.drawable.art_edu_study, true),
-            PictureOption("u226_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u226_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u226_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u226_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u226_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u226_s2_p1_opt1_1", "kecerdasan / intelektualitas", "", R.drawable.art_edu_study, true)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab226Stage2Part1Exercises = listOf(
         correctAnswer = "jumlah / angka",
         audioToSpeak = "数目",
         pictureOptions = listOf(
-            PictureOption("u226_s2_p1_opt2_1", "jumlah / angka", "", R.drawable.art_digi_internet, true),
             PictureOption("u226_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u226_s2_p1_opt2_1", "jumlah / angka", "", R.drawable.art_digi_internet, true),
             PictureOption("u226_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u226_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -51,10 +51,10 @@ val bab226Stage2Part1Exercises = listOf(
         correctAnswer = "jumlah kali / frekuensi",
         audioToSpeak = "次数",
         pictureOptions = listOf(
-            PictureOption("u226_s2_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u226_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u226_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u226_s2_p1_q3_pc1_opt3", "jumlah kali / frekuensi", "", R.drawable.art_digi_internet, true),
-            PictureOption("u226_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u226_s2_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u226_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab226Stage2Part2Exercises = listOf(
         correctAnswer = "jumlah / angka",
         audioToSpeak = "数目",
         pictureOptions = listOf(
-            PictureOption("u226_s2_p2_opt1_1", "jumlah / angka", "", R.drawable.art_digi_internet, true),
+            PictureOption("u226_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u226_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u226_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u226_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u226_s2_p2_opt1_1", "jumlah / angka", "", R.drawable.art_digi_internet, true),
+            PictureOption("u226_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab226Stage2Part2Exercises = listOf(
         audioToSpeak = "次数",
         pictureOptions = listOf(
             PictureOption("u226_s2_p2_opt2_1", "jumlah kali / frekuensi", "", R.drawable.art_digi_internet, true),
-            PictureOption("u226_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u226_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u226_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u226_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u226_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab226Stage2Part2Exercises = listOf(
         correctAnswer = "kecerdasan / intelektualitas",
         audioToSpeak = "智力",
         pictureOptions = listOf(
-            PictureOption("u226_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u226_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u226_s2_p2_q3_pc1_opt3", "kecerdasan / intelektualitas", "", R.drawable.art_edu_study, true),
-            PictureOption("u226_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u226_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u226_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u226_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

@@ -17,8 +17,8 @@ val bab125Stage2Part1Exercises = listOf(
         correctAnswer = "Kunci / mengunci",
         audioToSpeak = "锁",
         pictureOptions = listOf(
-            PictureOption("u125_s2_p1_opt1_1", "Kunci / mengunci", "", R.drawable.art_cal_today, true),
             PictureOption("u125_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u125_s2_p1_opt1_1", "Kunci / mengunci", "", R.drawable.art_cal_today, true),
             PictureOption("u125_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u125_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -34,10 +34,10 @@ val bab125Stage2Part1Exercises = listOf(
         correctAnswer = "Bocor",
         audioToSpeak = "漏",
         pictureOptions = listOf(
-            PictureOption("u125_s2_p1_opt2_1", "Bocor", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u125_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u125_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u125_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u125_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u125_s2_p1_opt2_1", "Bocor", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u125_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab125Stage2Part1Exercises = listOf(
         correctAnswer = "Memperbaiki / perawatan",
         audioToSpeak = "维修",
         pictureOptions = listOf(
+            PictureOption("u125_s2_p1_q3_pc1_opt3", "Memperbaiki / perawatan", "", R.drawable.art_digi_internet, true),
             PictureOption("u125_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u125_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u125_s2_p1_q3_pc1_opt3", "Memperbaiki / perawatan", "", R.drawable.art_digi_internet, true),
             PictureOption("u125_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab125Stage2Part2Exercises = listOf(
         correctAnswer = "Bocor",
         audioToSpeak = "漏",
         pictureOptions = listOf(
+            PictureOption("u125_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u125_s2_p2_opt1_1", "Bocor", "", R.drawable.art_rel_care, true),
             PictureOption("u125_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u125_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u125_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u125_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab125Stage2Part2Exercises = listOf(
         correctAnswer = "Memperbaiki / perawatan",
         audioToSpeak = "维修",
         pictureOptions = listOf(
+            PictureOption("u125_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u125_s2_p2_opt2_1", "Memperbaiki / perawatan", "", R.drawable.art_digi_internet, true),
             PictureOption("u125_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u125_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u125_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab125Stage2Part2Exercises = listOf(
         correctAnswer = "Kunci / mengunci",
         audioToSpeak = "锁",
         pictureOptions = listOf(
-            PictureOption("u125_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u125_s2_p2_q3_pc1_opt2", "Kunci / mengunci", "", R.drawable.art_cal_today, true),
             PictureOption("u125_s2_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u125_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u125_s2_p2_q3_pc1_opt2", "Kunci / mengunci", "", R.drawable.art_cal_today, true),
+            PictureOption("u125_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u125_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

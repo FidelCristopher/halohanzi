@@ -17,8 +17,8 @@ val bab95Stage6Part1Exercises = listOf(
         correctAnswer = "Melahirkan / tumbuh",
         audioToSpeak = "生",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p1_opt1_1", "Melahirkan / tumbuh", "", R.drawable.art_person_murid, true),
             PictureOption("u95_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u95_s6_p1_opt1_1", "Melahirkan / tumbuh", "", R.drawable.art_person_murid, true),
             PictureOption("u95_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u95_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -34,9 +34,9 @@ val bab95Stage6Part1Exercises = listOf(
         correctAnswer = "Seumur hidup",
         audioToSpeak = "一生",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p1_opt2_1", "Seumur hidup", "", R.drawable.art_calendar_clock, true),
             PictureOption("u95_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u95_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u95_s6_p1_opt2_1", "Seumur hidup", "", R.drawable.art_calendar_clock, true),
             PictureOption("u95_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab95Stage6Part1Exercises = listOf(
         correctAnswer = "Usia / umur",
         audioToSpeak = "年龄",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p1_q3_pc1_opt1", "Usia / umur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u95_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u95_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u95_s6_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u95_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u95_s6_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u95_s6_p1_q3_pc1_opt1", "Usia / umur", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab95Stage6Part2Exercises = listOf(
         correctAnswer = "Seumur hidup",
         audioToSpeak = "一生",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p2_opt1_1", "Seumur hidup", "", R.drawable.art_calendar_clock, true),
             PictureOption("u95_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u95_s6_p2_opt1_1", "Seumur hidup", "", R.drawable.art_calendar_clock, true),
             PictureOption("u95_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u95_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
@@ -184,10 +184,10 @@ val bab95Stage6Part2Exercises = listOf(
         correctAnswer = "Usia / umur",
         audioToSpeak = "年龄",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p2_opt2_1", "Usia / umur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u95_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u95_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u95_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u95_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u95_s6_p2_opt2_1", "Usia / umur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u95_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab95Stage6Part2Exercises = listOf(
         correctAnswer = "Melahirkan / tumbuh",
         audioToSpeak = "生",
         pictureOptions = listOf(
-            PictureOption("u95_s6_p2_q3_pc1_opt1", "Melahirkan / tumbuh", "", R.drawable.art_person_murid, true),
-            PictureOption("u95_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u95_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u95_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u95_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u95_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u95_s6_p2_q3_pc1_opt1", "Melahirkan / tumbuh", "", R.drawable.art_person_murid, true)
         )
     ),
     Exercise(

@@ -18,9 +18,9 @@ val bab207Stage2Part1Exercises = listOf(
         audioToSpeak = "卷",
         pictureOptions = listOf(
             PictureOption("u207_s2_p1_opt1_1", "menggulung", "", R.drawable.art_etq_gift, true),
-            PictureOption("u207_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u207_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u207_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u207_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u207_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab207Stage2Part1Exercises = listOf(
         correctAnswer = "menyampirkan di bahu",
         audioToSpeak = "披",
         pictureOptions = listOf(
-            PictureOption("u207_s2_p1_opt2_1", "menyampirkan di bahu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u207_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u207_s2_p1_opt2_1", "menyampirkan di bahu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u207_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u207_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -51,10 +51,10 @@ val bab207Stage2Part1Exercises = listOf(
         correctAnswer = "berlutut",
         audioToSpeak = "跪",
         pictureOptions = listOf(
-            PictureOption("u207_s2_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u207_s2_p1_q3_pc1_opt4", "berlutut", "", R.drawable.art_etq_bow, true),
             PictureOption("u207_s2_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u207_s2_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u207_s2_p1_q3_pc1_opt4", "berlutut", "", R.drawable.art_etq_bow, true)
+            PictureOption("u207_s2_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab207Stage2Part2Exercises = listOf(
         correctAnswer = "menyampirkan di bahu",
         audioToSpeak = "披",
         pictureOptions = listOf(
-            PictureOption("u207_s2_p2_opt1_1", "menyampirkan di bahu", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u207_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u207_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u207_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u207_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u207_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u207_s2_p2_opt1_1", "menyampirkan di bahu", "", R.drawable.art_expr_oh_my, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab207Stage2Part2Exercises = listOf(
         correctAnswer = "berlutut",
         audioToSpeak = "跪",
         pictureOptions = listOf(
-            PictureOption("u207_s2_p2_opt2_1", "berlutut", "", R.drawable.art_etq_bow, true),
             PictureOption("u207_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u207_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u207_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u207_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u207_s2_p2_opt2_1", "berlutut", "", R.drawable.art_etq_bow, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab207Stage2Part2Exercises = listOf(
         correctAnswer = "menggulung",
         audioToSpeak = "卷",
         pictureOptions = listOf(
+            PictureOption("u207_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u207_s2_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u207_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u207_s2_p2_q3_pc1_opt3", "menggulung", "", R.drawable.art_etq_gift, true),
-            PictureOption("u207_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u207_s2_p2_q3_pc1_opt3", "menggulung", "", R.drawable.art_etq_gift, true)
         )
     ),
     Exercise(

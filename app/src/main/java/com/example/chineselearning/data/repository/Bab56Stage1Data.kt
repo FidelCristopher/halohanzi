@@ -17,8 +17,8 @@ val bab56Stage1Part1Exercises = listOf(
         correctAnswer = "Cinta",
         audioToSpeak = "爱情",
         pictureOptions = listOf(
-            PictureOption("u56_s1_p1_opt1_1", "Cinta", "", R.drawable.art_rel_couple, true),
             PictureOption("u56_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u56_s1_p1_opt1_1", "Cinta", "", R.drawable.art_rel_couple, true),
             PictureOption("u56_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u56_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -36,8 +36,8 @@ val bab56Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u56_s1_p1_opt2_1", "Kasih sayang", "", R.drawable.art_rel_care, true),
             PictureOption("u56_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u56_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u56_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u56_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u56_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab56Stage1Part1Exercises = listOf(
         correctAnswer = "Bahagia",
         audioToSpeak = "幸福",
         pictureOptions = listOf(
+            PictureOption("u56_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u56_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u56_s1_p1_q3_pc1_opt2", "Bahagia", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u56_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u56_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u56_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab56Stage1Part2Exercises = listOf(
         correctAnswer = "Kasih sayang",
         audioToSpeak = "爱心",
         pictureOptions = listOf(
-            PictureOption("u56_s1_p2_opt1_1", "Kasih sayang", "", R.drawable.art_rel_care, true),
-            PictureOption("u56_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u56_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u56_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u56_s1_p2_opt1_1", "Kasih sayang", "", R.drawable.art_rel_care, true),
+            PictureOption("u56_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u56_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab56Stage1Part2Exercises = listOf(
         audioToSpeak = "幸福",
         pictureOptions = listOf(
             PictureOption("u56_s1_p2_opt2_1", "Bahagia", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u56_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u56_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u56_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u56_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u56_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab56Stage1Part2Exercises = listOf(
         correctAnswer = "Cinta",
         audioToSpeak = "爱情",
         pictureOptions = listOf(
-            PictureOption("u56_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u56_s1_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u56_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u56_s1_p2_q3_pc1_opt4", "Cinta", "", R.drawable.art_rel_couple, true)
+            PictureOption("u56_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u56_s1_p2_q3_pc1_opt4", "Cinta", "", R.drawable.art_rel_couple, true),
+            PictureOption("u56_s1_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab176Stage6Part1Exercises = listOf(
         correctAnswer = "berturut-turut",
         audioToSpeak = "先后",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p1_opt1_1", "berturut-turut", "", R.drawable.art_pos_front, true),
             PictureOption("u176_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u176_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u176_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u176_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u176_s6_p1_opt1_1", "berturut-turut", "", R.drawable.art_pos_front, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab176Stage6Part1Exercises = listOf(
         correctAnswer = "kedua (urutan B)",
         audioToSpeak = "乙",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p1_opt2_1", "kedua (urutan B)", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u176_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u176_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u176_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u176_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u176_s6_p1_opt2_1", "kedua (urutan B)", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u176_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab176Stage6Part1Exercises = listOf(
         correctAnswer = "lancar, searah, berurutan",
         audioToSpeak = "顺",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u176_s6_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u176_s6_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u176_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u176_s6_p1_q3_pc1_opt4", "lancar, searah, berurutan", "", R.drawable.art_expr_oh_my, true)
         )
     ),
@@ -167,9 +167,9 @@ val bab176Stage6Part2Exercises = listOf(
         correctAnswer = "kedua (urutan B)",
         audioToSpeak = "乙",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p2_opt1_1", "kedua (urutan B)", "", R.drawable.art_cal_today, true),
             PictureOption("u176_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u176_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u176_s6_p2_opt1_1", "kedua (urutan B)", "", R.drawable.art_cal_today, true),
             PictureOption("u176_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab176Stage6Part2Exercises = listOf(
         correctAnswer = "lancar, searah, berurutan",
         audioToSpeak = "顺",
         pictureOptions = listOf(
+            PictureOption("u176_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u176_s6_p2_opt2_1", "lancar, searah, berurutan", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u176_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u176_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u176_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u176_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab176Stage6Part2Exercises = listOf(
         correctAnswer = "berturut-turut",
         audioToSpeak = "先后",
         pictureOptions = listOf(
+            PictureOption("u176_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u176_s6_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u176_s6_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u176_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u176_s6_p2_q3_pc1_opt4", "berturut-turut", "", R.drawable.art_pos_front, true)
         )
     ),

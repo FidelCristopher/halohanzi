@@ -19,9 +19,9 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "扮演",
         pictureOptions = listOf(
+            PictureOption("u259_s1_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u259_s1_p1_p1_1", "memerankan tokoh", "", R.drawable.art_shop_store, true),
             PictureOption("u259_s1_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u259_s1_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u259_s1_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
-            PictureOption("u259_s1_p1_p2_1", "pemeran utama / membintangi", "", R.drawable.art_art_actor, true),
-            PictureOption("u259_s1_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u259_s1_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u259_s1_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u259_s1_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u259_s1_p1_p2_1", "pemeran utama / membintangi", "", R.drawable.art_art_actor, true),
+            PictureOption("u259_s1_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "naik ke atas panggung",
         audioToSpeak = "上台",
         pictureOptions = listOf(
-            PictureOption("u259_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u259_s1_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u259_s1_p1_q3_pc1_opt3", "naik ke atas panggung", "", R.drawable.art_art_actor, true),
-            PictureOption("u259_s1_p1_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+            PictureOption("u259_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u259_s1_p1_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u259_s1_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "opera tradisional Tiongkok",
         audioToSpeak = "戏曲",
         pictureOptions = listOf(
+            PictureOption("u259_s1_p1_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true),
             PictureOption("u259_s1_p1_q3_pc2_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u259_s1_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u259_s1_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u259_s1_p1_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true)
+            PictureOption("u259_s1_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
+            PictureOption("u259_s1_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u259_s1_p2_p1_1", "pemeran utama / membintangi", "", R.drawable.art_art_actor, true),
             PictureOption("u259_s1_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u259_s1_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u259_s1_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "naik ke atas panggung",
         audioToSpeak = "上台",
         pictureOptions = listOf(
-            PictureOption("u259_s1_p2_p2_1", "naik ke atas panggung", "", R.drawable.art_art_actor, true),
             PictureOption("u259_s1_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u259_s1_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u259_s1_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u259_s1_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u259_s1_p2_p2_1", "naik ke atas panggung", "", R.drawable.art_art_actor, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "扮演",
         pictureOptions = listOf(
+            PictureOption("u259_s1_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u259_s1_p2_q3_pc1_opt1", "memerankan tokoh", "", R.drawable.art_shop_store, true),
-            PictureOption("u259_s1_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u259_s1_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u259_s1_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u259_s1_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "opera tradisional Tiongkok",
         audioToSpeak = "戏曲",
         pictureOptions = listOf(
-            PictureOption("u259_s1_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u259_s1_p2_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u259_s1_p2_q3_pc2_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u259_s1_p2_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true)
+            PictureOption("u259_s1_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p2_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true),
+            PictureOption("u259_s1_p2_q3_pc2_opt3", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

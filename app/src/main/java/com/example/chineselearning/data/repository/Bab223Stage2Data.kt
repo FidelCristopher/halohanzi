@@ -17,10 +17,10 @@ val bab223Stage2Part1Exercises = listOf(
         correctAnswer = "mencair / meleleh",
         audioToSpeak = "融化",
         pictureOptions = listOf(
-            PictureOption("u223_s2_p1_opt1_1", "mencair / meleleh", "", R.drawable.art_weather_snow, true),
+            PictureOption("u223_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u223_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u223_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u223_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u223_s2_p1_opt1_1", "mencair / meleleh", "", R.drawable.art_weather_snow, true),
+            PictureOption("u223_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab223Stage2Part1Exercises = listOf(
         audioToSpeak = "常温",
         pictureOptions = listOf(
             PictureOption("u223_s2_p1_opt2_1", "suhu ruang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u223_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u223_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u223_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u223_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab223Stage2Part1Exercises = listOf(
         correctAnswer = "basi / rusak mutunya",
         audioToSpeak = "变质",
         pictureOptions = listOf(
-            PictureOption("u223_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u223_s2_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u223_s2_p1_q3_pc1_opt3", "basi / rusak mutunya", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u223_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u223_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u223_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u223_s2_p1_q3_pc1_opt3", "basi / rusak mutunya", "", R.drawable.art_mod_wrong, true)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab223Stage2Part2Exercises = listOf(
         correctAnswer = "suhu ruang",
         audioToSpeak = "常温",
         pictureOptions = listOf(
+            PictureOption("u223_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u223_s2_p2_opt1_1", "suhu ruang", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u223_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u223_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u223_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab223Stage2Part2Exercises = listOf(
         correctAnswer = "basi / rusak mutunya",
         audioToSpeak = "变质",
         pictureOptions = listOf(
-            PictureOption("u223_s2_p2_opt2_1", "basi / rusak mutunya", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u223_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u223_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u223_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u223_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u223_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u223_s2_p2_opt2_1", "basi / rusak mutunya", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab223Stage2Part2Exercises = listOf(
         correctAnswer = "mencair / meleleh",
         audioToSpeak = "融化",
         pictureOptions = listOf(
-            PictureOption("u223_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u223_s2_p2_q3_pc1_opt2", "mencair / meleleh", "", R.drawable.art_weather_snow, true),
             PictureOption("u223_s2_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u223_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u223_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),

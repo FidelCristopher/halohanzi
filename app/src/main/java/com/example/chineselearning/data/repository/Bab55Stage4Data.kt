@@ -19,10 +19,10 @@ val bab55Stage4Part1Exercises = listOf(
         correctAnswer = "hari-hari biasa",
         audioToSpeak = "平时",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p1_p1_1", "hari-hari biasa", "", R.drawable.art_cal_today, true),
-            PictureOption("u55_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u55_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u55_s4_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u55_s4_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u55_s4_p1_p1_1", "hari-hari biasa", "", R.drawable.art_cal_today, true),
+            PictureOption("u55_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab55Stage4Part1Exercises = listOf(
         correctAnswer = "sering kali",
         audioToSpeak = "常常",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p1_p2_1", "sering kali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u55_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u55_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u55_s4_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u55_s4_p1_p2_1", "sering kali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u55_s4_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u55_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab55Stage4Part1Exercises = listOf(
         audioToSpeak = "主要",
         pictureOptions = listOf(
             PictureOption("u55_s4_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u55_s4_p1_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u55_s4_p1_q3_pc1_opt2", "utama / pokok", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u55_s4_p1_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u55_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -67,8 +67,8 @@ val bab55Stage4Part1Exercises = listOf(
         correctAnswer = "umumnya / biasanya",
         audioToSpeak = "一般",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u55_s4_p1_q3_pc2_opt2", "umumnya / biasanya", "", R.drawable.art_num_digits, true),
+            PictureOption("u55_s4_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u55_s4_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u55_s4_p1_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
@@ -189,8 +189,8 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "sering kali",
         audioToSpeak = "常常",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_p1_1", "sering kali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u55_s4_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u55_s4_p2_p1_1", "sering kali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u55_s4_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u55_s4_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
@@ -205,10 +205,10 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "sering / lazim",
         audioToSpeak = "常",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_p2_1", "sering / lazim", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u55_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u55_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u55_s4_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u55_s4_p2_p2_1", "sering / lazim", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u55_s4_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u55_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "utama / pokok",
         audioToSpeak = "主要",
         pictureOptions = listOf(
+            PictureOption("u55_s4_p2_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u55_s4_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u55_s4_p2_q3_pc1_opt2", "utama / pokok", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s4_p2_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u55_s4_p2_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "umumnya / biasanya",
         audioToSpeak = "一般",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_q3_pc2_opt1", "umumnya / biasanya", "", R.drawable.art_num_digits, true),
             PictureOption("u55_s4_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u55_s4_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u55_s4_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u55_s4_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u55_s4_p2_q3_pc2_opt1", "umumnya / biasanya", "", R.drawable.art_num_digits, true)
         )
     ),
     Exercise(

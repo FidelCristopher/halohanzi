@@ -15,10 +15,10 @@ val stage3Part2Exercises = listOf<Exercise>(
         correctAnswer = "tetangga",
         audioToSpeak = "邻居",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p2_q1_opt1", "tetangga", "邻居", R.drawable.ill_cartoon_guru, true),
             PictureOption("u2_s3_p2_q1_opt2", "teman", "朋友", R.drawable.ill_cartoon_teman, false),
             PictureOption("u2_s3_p2_q1_opt3", "teman online", "网友", R.drawable.ill_cartoon_murid, false),
-            PictureOption("u2_s3_p2_q1_opt4", "teman sekamar", "室友", R.drawable.ill_cartoon_teman_sekolah, false)
+            PictureOption("u2_s3_p2_q1_opt4", "teman sekamar", "室友", R.drawable.ill_cartoon_teman_sekolah, false),
+            PictureOption("u2_s3_p2_q1_opt1", "tetangga", "邻居", R.drawable.ill_cartoon_guru, true)
         )
     ),
 
@@ -33,9 +33,9 @@ val stage3Part2Exercises = listOf<Exercise>(
         correctAnswer = "teman online",
         audioToSpeak = "网友",
         pictureOptions = listOf(
-            PictureOption("u2_s3_p2_q2_opt1", "teman online", "网友", R.drawable.ill_cartoon_murid, true),
             PictureOption("u2_s3_p2_q2_opt2", "tetangga", "邻居", R.drawable.ill_cartoon_guru, false),
             PictureOption("u2_s3_p2_q2_opt3", "teman sekamar", "室友", R.drawable.ill_cartoon_teman_sekolah, false),
+            PictureOption("u2_s3_p2_q2_opt1", "teman online", "网友", R.drawable.ill_cartoon_murid, true),
             PictureOption("u2_s3_p2_q2_opt4", "teman sekolah", "同学", R.drawable.ill_cartoon_teman_sekolah, false)
         )
     ),
@@ -96,10 +96,10 @@ val stage3Part2Exercises = listOf<Exercise>(
         correctAnswer = "teman sekamar",
         audioToSpeak = "室友",
         pictureOptions = listOf(
+            PictureOption("u2_s3_p2_q6_opt4", "tetangga", "邻居", R.drawable.ill_cartoon_guru, false),
             PictureOption("u2_s3_p2_q6_opt1", "teman online", "网友", R.drawable.ill_cartoon_murid, false),
             PictureOption("u2_s3_p2_q6_opt2", "(laki-laki) pacar", "男朋友", R.drawable.ill_cartoon_dia_pria, false),
-            PictureOption("u2_s3_p2_q6_opt3", "teman sekamar", "室友", R.drawable.ill_cartoon_teman_sekolah, true),
-            PictureOption("u2_s3_p2_q6_opt4", "tetangga", "邻居", R.drawable.ill_cartoon_guru, false)
+            PictureOption("u2_s3_p2_q6_opt3", "teman sekamar", "室友", R.drawable.ill_cartoon_teman_sekolah, true)
         )
     ),
 

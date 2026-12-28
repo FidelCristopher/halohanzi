@@ -17,10 +17,10 @@ val bab209Stage1Part1Exercises = listOf(
         correctAnswer = "medis dan farmasi",
         audioToSpeak = "医药",
         pictureOptions = listOf(
-            PictureOption("u209_s1_p1_opt1_1", "medis dan farmasi", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u209_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u209_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u209_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u209_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u209_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u209_s1_p1_opt1_1", "medis dan farmasi", "", R.drawable.art_med_pharmacy, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab209Stage1Part1Exercises = listOf(
         correctAnswer = "pulih / sembuh total",
         audioToSpeak = "康复",
         pictureOptions = listOf(
-            PictureOption("u209_s1_p1_opt2_1", "pulih / sembuh total", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u209_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u209_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u209_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u209_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u209_s1_p1_opt2_1", "pulih / sembuh total", "", R.drawable.art_med_bed_rest, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab209Stage1Part1Exercises = listOf(
         correctAnswer = "prinsip / cara kerja",
         audioToSpeak = "原理",
         pictureOptions = listOf(
-            PictureOption("u209_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u209_s1_p1_q3_pc1_opt2", "prinsip / cara kerja", "", R.drawable.art_edu_study, true),
+            PictureOption("u209_s1_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u209_s1_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u209_s1_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u209_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab209Stage1Part2Exercises = listOf(
         correctAnswer = "pulih / sembuh total",
         audioToSpeak = "康复",
         pictureOptions = listOf(
-            PictureOption("u209_s1_p2_opt1_1", "pulih / sembuh total", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u209_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u209_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u209_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u209_s1_p2_opt1_1", "pulih / sembuh total", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u209_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u209_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab209Stage1Part2Exercises = listOf(
         correctAnswer = "medis dan farmasi",
         audioToSpeak = "医药",
         pictureOptions = listOf(
+            PictureOption("u209_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u209_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u209_s1_p2_q3_pc1_opt2", "medis dan farmasi", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u209_s1_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u209_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u209_s1_p2_q3_pc1_opt2", "medis dan farmasi", "", R.drawable.art_med_pharmacy, true)
         )
     ),
     Exercise(

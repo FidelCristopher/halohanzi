@@ -19,8 +19,8 @@ val bab81Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u81_s3_p1_opt1_1", "Pemeriksaan keamanan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u81_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u81_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u81_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u81_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u81_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab81Stage3Part1Exercises = listOf(
         correctAnswer = "Naik pesawat",
         audioToSpeak = "登机",
         pictureOptions = listOf(
-            PictureOption("u81_s3_p1_opt2_1", "Naik pesawat", "", R.drawable.art_tour_airport, true),
             PictureOption("u81_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u81_s3_p1_opt2_1", "Naik pesawat", "", R.drawable.art_tour_airport, true),
             PictureOption("u81_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u81_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -51,10 +51,10 @@ val bab81Stage3Part1Exercises = listOf(
         correctAnswer = "Kursi / tempat duduk",
         audioToSpeak = "座位",
         pictureOptions = listOf(
+            PictureOption("u81_s3_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u81_s3_p1_q3_pc1_opt1", "Kursi / tempat duduk", "", R.drawable.art_fam_chair, true),
             PictureOption("u81_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_food_cake, false),
-            PictureOption("u81_s3_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u81_s3_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u81_s3_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab81Stage3Part2Exercises = listOf(
         correctAnswer = "Naik pesawat",
         audioToSpeak = "登机",
         pictureOptions = listOf(
-            PictureOption("u81_s3_p2_opt1_1", "Naik pesawat", "", R.drawable.art_tour_airport, true),
             PictureOption("u81_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u81_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u81_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u81_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u81_s3_p2_opt1_1", "Naik pesawat", "", R.drawable.art_tour_airport, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab81Stage3Part2Exercises = listOf(
         correctAnswer = "Kursi / tempat duduk",
         audioToSpeak = "座位",
         pictureOptions = listOf(
-            PictureOption("u81_s3_p2_opt2_1", "Kursi / tempat duduk", "", R.drawable.art_fam_chair, true),
-            PictureOption("u81_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u81_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u81_s3_p2_opt2_4", "kursi", "", R.drawable.art_food_cake, false)
+            PictureOption("u81_s3_p2_opt2_1", "Kursi / tempat duduk", "", R.drawable.art_fam_chair, true),
+            PictureOption("u81_s3_p2_opt2_4", "kursi", "", R.drawable.art_food_cake, false),
+            PictureOption("u81_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab81Stage3Part2Exercises = listOf(
         correctAnswer = "Pemeriksaan keamanan",
         audioToSpeak = "安检",
         pictureOptions = listOf(
-            PictureOption("u81_s3_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u81_s3_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u81_s3_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u81_s3_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u81_s3_p2_q3_pc1_opt4", "Pemeriksaan keamanan", "", R.drawable.art_gram_compare_scale, true)
         )
     ),

@@ -18,9 +18,9 @@ val bab226Stage7Part1Exercises = listOf(
         audioToSpeak = "潮湿",
         pictureOptions = listOf(
             PictureOption("u226_s7_p1_opt1_1", "lembap", "", R.drawable.art_weather_rain, true),
-            PictureOption("u226_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u226_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u226_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u226_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u226_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab226Stage7Part1Exercises = listOf(
         audioToSpeak = "汤圆",
         pictureOptions = listOf(
             PictureOption("u226_s7_p1_opt2_1", "ronde", "", R.drawable.art_food_rice, true),
-            PictureOption("u226_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_cake, false),
+            PictureOption("u226_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u226_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u226_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u226_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -152,8 +152,8 @@ val bab226Stage7Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u226_s7_p2_opt1_1", "ronde", "", R.drawable.art_food_rice, true),
             PictureOption("u226_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u226_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u226_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u226_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u226_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab226Stage7Part2Exercises = listOf(
         correctAnswer = "lembap",
         audioToSpeak = "潮湿",
         pictureOptions = listOf(
+            PictureOption("u226_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u226_s7_p2_q2_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u226_s7_p2_q2_pc1_opt2", "lembap", "", R.drawable.art_weather_rain, true),
             PictureOption("u226_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u226_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u226_s7_p2_q2_pc1_opt2", "lembap", "", R.drawable.art_weather_rain, true)
         )
     ),
     Exercise(

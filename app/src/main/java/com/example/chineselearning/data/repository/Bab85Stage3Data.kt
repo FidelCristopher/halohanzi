@@ -17,10 +17,10 @@ val bab85Stage3Part1Exercises = listOf(
         correctAnswer = "Ibu kota",
         audioToSpeak = "首都",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p1_opt1_1", "Ibu kota", "", R.drawable.art_pos_front, true),
-            PictureOption("u85_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u85_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u85_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u85_s3_p1_opt1_1", "Ibu kota", "", R.drawable.art_pos_front, true),
+            PictureOption("u85_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u85_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab85Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u85_s3_p1_opt2_1", "Provinsi", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u85_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u85_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u85_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u85_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab85Stage3Part1Exercises = listOf(
         correctAnswer = "Distrik / wilayah",
         audioToSpeak = "区",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u85_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u85_s3_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u85_s3_p1_q3_pc1_opt3", "Distrik / wilayah", "", R.drawable.art_tour_travel, true),
-            PictureOption("u85_s3_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u85_s3_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Provinsi",
         audioToSpeak = "省",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_opt1_1", "Provinsi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u85_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u85_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u85_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u85_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u85_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u85_s3_p2_opt1_1", "Provinsi", "", R.drawable.art_tour_travel, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Distrik / wilayah",
         audioToSpeak = "区",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_tour_travel, true),
-            PictureOption("u85_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u85_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u85_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u85_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u85_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Ibu kota",
         audioToSpeak = "首都",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u85_s3_p2_q3_pc1_opt2", "Ibu kota", "", R.drawable.art_pos_front, true),
+            PictureOption("u85_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u85_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u85_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u85_s3_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u85_s3_p2_q3_pc1_opt2", "Ibu kota", "", R.drawable.art_pos_front, true)
         )
     ),
     Exercise(

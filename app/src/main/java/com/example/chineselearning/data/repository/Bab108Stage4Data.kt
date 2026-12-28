@@ -17,10 +17,10 @@ val bab108Stage4Part1Exercises = listOf(
         correctAnswer = "Kesalahan / kelalaian",
         audioToSpeak = "失误",
         pictureOptions = listOf(
+            PictureOption("u108_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u108_s4_p1_opt1_1", "Kesalahan / kelalaian", "", R.drawable.art_mod_wrong, true),
             PictureOption("u108_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u108_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u108_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u108_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -150,8 +150,8 @@ val bab108Stage4Part2Exercises = listOf(
         correctAnswer = "Meskipun / sekalipun",
         audioToSpeak = "哪怕",
         pictureOptions = listOf(
-            PictureOption("u108_s4_p2_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
             PictureOption("u108_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u108_s4_p2_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
             PictureOption("u108_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u108_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -167,10 +167,10 @@ val bab108Stage4Part2Exercises = listOf(
         correctAnswer = "Kesalahan / kelalaian",
         audioToSpeak = "失误",
         pictureOptions = listOf(
-            PictureOption("u108_s4_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u108_s4_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u108_s4_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u108_s4_p2_q2_pc1_opt4", "Kesalahan / kelalaian", "", R.drawable.art_mod_wrong, true)
+            PictureOption("u108_s4_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u108_s4_p2_q2_pc1_opt4", "Kesalahan / kelalaian", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u108_s4_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

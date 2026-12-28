@@ -17,10 +17,10 @@ val bab154Stage6Part1Exercises = listOf(
         correctAnswer = "Mengejar",
         audioToSpeak = "追",
         pictureOptions = listOf(
-            PictureOption("u154_s6_p1_opt1_1", "Mengejar", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u154_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u154_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u154_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u154_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u154_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u154_s6_p1_opt1_1", "Mengejar", "", R.drawable.art_digi_music_sing, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab154Stage6Part1Exercises = listOf(
         correctAnswer = "Mengupayakan / mengejar",
         audioToSpeak = "追求",
         pictureOptions = listOf(
-            PictureOption("u154_s6_p1_opt2_1", "Mengupayakan / mengejar", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u154_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u154_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u154_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u154_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u154_s6_p1_opt2_1", "Mengupayakan / mengejar", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u154_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab154Stage6Part1Exercises = listOf(
         correctAnswer = "Tim / barisan",
         audioToSpeak = "队伍",
         pictureOptions = listOf(
-            PictureOption("u154_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u154_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u154_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u154_s6_p1_q3_pc1_opt3", "Tim / barisan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u154_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u154_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u154_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -169,8 +169,8 @@ val bab154Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u154_s6_p2_opt1_1", "Mengupayakan / mengejar", "", R.drawable.art_etq_gift, true),
             PictureOption("u154_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u154_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u154_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u154_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u154_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab154Stage6Part2Exercises = listOf(
         correctAnswer = "Tim / barisan",
         audioToSpeak = "队伍",
         pictureOptions = listOf(
-            PictureOption("u154_s6_p2_opt2_1", "Tim / barisan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u154_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u154_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u154_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u154_s6_p2_opt2_1", "Tim / barisan", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u154_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u154_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab154Stage6Part2Exercises = listOf(
         correctAnswer = "Mengejar",
         audioToSpeak = "追",
         pictureOptions = listOf(
+            PictureOption("u154_s6_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u154_s6_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u154_s6_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u154_s6_p2_q3_pc1_opt3", "Mengejar", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u154_s6_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u154_s6_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

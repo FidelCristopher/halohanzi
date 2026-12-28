@@ -17,10 +17,10 @@ val bab93Stage6Part1Exercises = listOf(
         correctAnswer = "Dokter / tabib",
         audioToSpeak = "大夫",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p1_opt1_1", "Dokter / tabib", "", R.drawable.art_person_dokter, true),
+            PictureOption("u93_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u93_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u93_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u93_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u93_s6_p1_opt1_1", "Dokter / tabib", "", R.drawable.art_person_dokter, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab93Stage6Part1Exercises = listOf(
         correctAnswer = "Tidak praktis / merepotkan",
         audioToSpeak = "不便",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p1_opt2_1", "Tidak praktis / merepotkan", "", R.drawable.art_log_question, true),
-            PictureOption("u93_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u93_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u93_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u93_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u93_s6_p1_opt2_1", "Tidak praktis / merepotkan", "", R.drawable.art_log_question, true),
+            PictureOption("u93_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab93Stage6Part1Exercises = listOf(
         correctAnswer = "Menjauhi / jauh dari",
         audioToSpeak = "远离",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u93_s6_p1_q3_pc1_opt2", "Menjauhi / jauh dari", "", R.drawable.art_tour_travel, true),
             PictureOption("u93_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u93_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u93_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u93_s6_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u93_s6_p1_q3_pc1_opt2", "Menjauhi / jauh dari", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab93Stage6Part2Exercises = listOf(
         correctAnswer = "Tidak praktis / merepotkan",
         audioToSpeak = "不便",
         pictureOptions = listOf(
+            PictureOption("u93_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u93_s6_p2_opt1_1", "Tidak praktis / merepotkan", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u93_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u93_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u93_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab93Stage6Part2Exercises = listOf(
         correctAnswer = "Menjauhi / jauh dari",
         audioToSpeak = "远离",
         pictureOptions = listOf(
+            PictureOption("u93_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u93_s6_p2_opt2_1", "Menjauhi / jauh dari", "", R.drawable.art_tour_travel, true),
-            PictureOption("u93_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u93_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u93_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u93_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab93Stage6Part2Exercises = listOf(
         correctAnswer = "Dokter / tabib",
         audioToSpeak = "大夫",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u93_s6_p2_q3_pc1_opt2", "Dokter / tabib", "", R.drawable.art_person_dokter, true),
             PictureOption("u93_s6_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u93_s6_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u93_s6_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u93_s6_p2_q3_pc1_opt2", "Dokter / tabib", "", R.drawable.art_person_dokter, true),
+            PictureOption("u93_s6_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

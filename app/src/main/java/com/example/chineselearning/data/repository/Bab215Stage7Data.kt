@@ -17,10 +17,10 @@ val bab215Stage7Part1Exercises = listOf(
         correctAnswer = "menikahi (memperistri)",
         audioToSpeak = "娶",
         pictureOptions = listOf(
-            PictureOption("u215_s7_p1_opt1_1", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true),
-            PictureOption("u215_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u215_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u215_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u215_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u215_s7_p1_opt1_1", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab215Stage7Part1Exercises = listOf(
         correctAnswer = "senapan / pistol",
         audioToSpeak = "枪",
         pictureOptions = listOf(
-            PictureOption("u215_s7_p1_opt2_1", "senapan / pistol", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u215_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u215_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u215_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u215_s7_p1_opt2_1", "senapan / pistol", "", R.drawable.art_eval_trophy, true),
             PictureOption("u215_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -150,10 +150,10 @@ val bab215Stage7Part2Exercises = listOf(
         correctAnswer = "senapan / pistol",
         audioToSpeak = "枪",
         pictureOptions = listOf(
-            PictureOption("u215_s7_p2_opt1_1", "senapan / pistol", "", R.drawable.art_etq_gift, true),
             PictureOption("u215_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u215_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u215_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u215_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u215_s7_p2_opt1_1", "senapan / pistol", "", R.drawable.art_etq_gift, true)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab215Stage7Part2Exercises = listOf(
         audioToSpeak = "娶",
         pictureOptions = listOf(
             PictureOption("u215_s7_p2_q2_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u215_s7_p2_q2_pc1_opt4", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true),
             PictureOption("u215_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u215_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u215_s7_p2_q2_pc1_opt4", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true)
+            PictureOption("u215_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

@@ -17,9 +17,9 @@ val bab178Stage5Part1Exercises = listOf(
         correctAnswer = "peristiwa, kejadian",
         audioToSpeak = "事件",
         pictureOptions = listOf(
+            PictureOption("u178_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u178_s5_p1_opt1_1", "peristiwa, kejadian", "", R.drawable.art_cal_today, true),
             PictureOption("u178_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u178_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u178_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -36,8 +36,8 @@ val bab178Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u178_s5_p1_opt2_1", "judul, topik, soal", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u178_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u178_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u178_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u178_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u178_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab178Stage5Part1Exercises = listOf(
         correctAnswer = "menasihati, membujuk",
         audioToSpeak = "劝",
         pictureOptions = listOf(
+            PictureOption("u178_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u178_s5_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u178_s5_p1_q3_pc1_opt2", "menasihati, membujuk", "", R.drawable.art_food_rice, true),
             PictureOption("u178_s5_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u178_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u178_s5_p1_q3_pc1_opt2", "menasihati, membujuk", "", R.drawable.art_food_rice, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab178Stage5Part2Exercises = listOf(
         correctAnswer = "judul, topik, soal",
         audioToSpeak = "题目",
         pictureOptions = listOf(
-            PictureOption("u178_s5_p2_opt1_1", "judul, topik, soal", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u178_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u178_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u178_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u178_s5_p2_opt1_1", "judul, topik, soal", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u178_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u178_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab178Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u178_s5_p2_opt2_1", "menasihati, membujuk", "", R.drawable.art_food_rice, true),
             PictureOption("u178_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u178_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u178_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u178_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u178_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab178Stage5Part2Exercises = listOf(
         correctAnswer = "peristiwa, kejadian",
         audioToSpeak = "事件",
         pictureOptions = listOf(
-            PictureOption("u178_s5_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u178_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u178_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u178_s5_p2_q3_pc1_opt4", "peristiwa, kejadian", "", R.drawable.art_cal_today, true)
+            PictureOption("u178_s5_p2_q3_pc1_opt4", "peristiwa, kejadian", "", R.drawable.art_cal_today, true),
+            PictureOption("u178_s5_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

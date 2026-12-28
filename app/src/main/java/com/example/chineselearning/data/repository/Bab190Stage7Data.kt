@@ -17,10 +17,10 @@ val bab190Stage7Part1Exercises = listOf(
         correctAnswer = "faks / faksimile",
         audioToSpeak = "传真",
         pictureOptions = listOf(
-            PictureOption("u190_s7_p1_opt1_1", "faks / faksimile", "", R.drawable.art_digi_internet, true),
             PictureOption("u190_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u190_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u190_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u190_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u190_s7_p1_opt1_1", "faks / faksimile", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab190Stage7Part1Exercises = listOf(
         audioToSpeak = "栏",
         pictureOptions = listOf(
             PictureOption("u190_s7_p1_opt2_1", "kolom / pagar pembatas", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u190_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u190_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u190_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u190_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u190_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -152,8 +152,8 @@ val bab190Stage7Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u190_s7_p2_opt1_1", "kolom / pagar pembatas", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u190_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u190_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u190_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u190_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u190_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab190Stage7Part2Exercises = listOf(
         correctAnswer = "faks / faksimile",
         audioToSpeak = "传真",
         pictureOptions = listOf(
-            PictureOption("u190_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u190_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u190_s7_p2_q2_pc1_opt2", "faks / faksimile", "", R.drawable.art_digi_internet, true),
             PictureOption("u190_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u190_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u190_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

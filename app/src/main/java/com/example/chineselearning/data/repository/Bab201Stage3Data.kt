@@ -17,10 +17,10 @@ val bab201Stage3Part1Exercises = listOf(
         correctAnswer = "saling membantu",
         audioToSpeak = "互助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p1_opt1_1", "saling membantu", "", R.drawable.art_two_friends, true),
             PictureOption("u201_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u201_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u201_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u201_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u201_s3_p1_opt1_1", "saling membantu", "", R.drawable.art_two_friends, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab201Stage3Part1Exercises = listOf(
         correctAnswer = "menolong / menyelamatkan",
         audioToSpeak = "救助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p1_opt2_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true),
-            PictureOption("u201_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u201_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u201_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u201_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u201_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u201_s3_p1_opt2_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab201Stage3Part1Exercises = listOf(
         correctAnswer = "pertolongan pertama (P3K)",
         audioToSpeak = "急救",
         pictureOptions = listOf(
+            PictureOption("u201_s3_p1_q3_pc1_opt4", "pertolongan pertama (P3K)", "", R.drawable.art_person_dokter, true),
             PictureOption("u201_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u201_s3_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u201_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u201_s3_p1_q3_pc1_opt4", "pertolongan pertama (P3K)", "", R.drawable.art_person_dokter, true)
+            PictureOption("u201_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab201Stage3Part2Exercises = listOf(
         correctAnswer = "menolong / menyelamatkan",
         audioToSpeak = "救助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p2_opt1_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true),
             PictureOption("u201_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u201_s3_p2_opt1_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true),
             PictureOption("u201_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u201_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -184,9 +184,9 @@ val bab201Stage3Part2Exercises = listOf(
         correctAnswer = "pertolongan pertama (P3K)",
         audioToSpeak = "急救",
         pictureOptions = listOf(
+            PictureOption("u201_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u201_s3_p2_opt2_1", "pertolongan pertama (P3K)", "", R.drawable.art_person_dokter, true),
             PictureOption("u201_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u201_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u201_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -203,8 +203,8 @@ val bab201Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u201_s3_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u201_s3_p2_q3_pc1_opt2", "saling membantu", "", R.drawable.art_two_friends, true),
-            PictureOption("u201_s3_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u201_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u201_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u201_s3_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

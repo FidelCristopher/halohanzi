@@ -17,10 +17,10 @@ val bab102Stage6Part1Exercises = listOf(
         correctAnswer = "Angka / beberapa",
         audioToSpeak = "数",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p1_opt1_1", "Angka / beberapa", "", R.drawable.art_digi_internet, true),
-            PictureOption("u102_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u102_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u102_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u102_s6_p1_opt1_1", "Angka / beberapa", "", R.drawable.art_digi_internet, true),
+            PictureOption("u102_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u102_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab102Stage6Part1Exercises = listOf(
         correctAnswer = "Menghitung / terhitung",
         audioToSpeak = "算",
         pictureOptions = listOf(
+            PictureOption("u102_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u102_s6_p1_opt2_1", "Menghitung / terhitung", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u102_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u102_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u102_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u102_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab102Stage6Part1Exercises = listOf(
         correctAnswer = "Kira-kira / membuat janji",
         audioToSpeak = "约",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u102_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u102_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u102_s6_p1_q3_pc1_opt4", "Kira-kira / membuat janji", "", R.drawable.art_gram_compare_scale, true)
+            PictureOption("u102_s6_p1_q3_pc1_opt4", "Kira-kira / membuat janji", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u102_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u102_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab102Stage6Part2Exercises = listOf(
         correctAnswer = "Menghitung / terhitung",
         audioToSpeak = "算",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p2_opt1_1", "Menghitung / terhitung", "", R.drawable.art_etq_gift, true),
             PictureOption("u102_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u102_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u102_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u102_s6_p2_opt1_1", "Menghitung / terhitung", "", R.drawable.art_etq_gift, true),
+            PictureOption("u102_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u102_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab102Stage6Part2Exercises = listOf(
         correctAnswer = "Kira-kira / membuat janji",
         audioToSpeak = "约",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p2_opt2_1", "Kira-kira / membuat janji", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u102_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u102_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u102_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u102_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u102_s6_p2_opt2_1", "Kira-kira / membuat janji", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u102_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab102Stage6Part2Exercises = listOf(
         correctAnswer = "Angka / beberapa",
         audioToSpeak = "数",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p2_q3_pc1_opt1", "Angka / beberapa", "", R.drawable.art_digi_internet, true),
-            PictureOption("u102_s6_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u102_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u102_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u102_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u102_s6_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u102_s6_p2_q3_pc1_opt1", "Angka / beberapa", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

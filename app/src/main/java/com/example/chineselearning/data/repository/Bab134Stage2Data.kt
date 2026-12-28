@@ -17,10 +17,10 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "orang dewasa",
         audioToSpeak = "成人",
         pictureOptions = listOf(
+            PictureOption("u134_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u134_s2_p1_opt1_1", "orang dewasa", "", R.drawable.art_eval_trophy, true),
             PictureOption("u134_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u134_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u134_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u134_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "anggota",
         audioToSpeak = "成员",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u134_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u134_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u134_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u134_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u134_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "usia, umur",
         audioToSpeak = "年纪",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u134_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u134_s2_p1_q3_pc1_opt3", "usia, umur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u134_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u134_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u134_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
@@ -168,9 +168,9 @@ val bab134Stage2Part2Exercises = listOf(
         audioToSpeak = "成员",
         pictureOptions = listOf(
             PictureOption("u134_s2_p2_opt1_1", "anggota", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u134_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u134_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u134_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u134_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab134Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u134_s2_p2_opt2_1", "usia, umur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u134_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u134_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u134_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u134_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u134_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab134Stage2Part2Exercises = listOf(
         correctAnswer = "orang dewasa",
         audioToSpeak = "成人",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u134_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u134_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u134_s2_p2_q3_pc1_opt3", "orang dewasa", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u134_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u134_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

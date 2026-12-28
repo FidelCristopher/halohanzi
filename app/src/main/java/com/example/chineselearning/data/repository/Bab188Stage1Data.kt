@@ -17,9 +17,9 @@ val bab188Stage1Part1Exercises = listOf(
         correctAnswer = "khawatir / cemas",
         audioToSpeak = "担忧",
         pictureOptions = listOf(
+            PictureOption("u188_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u188_s1_p1_opt1_1", "khawatir / cemas", "", R.drawable.art_emotion_worry, true),
             PictureOption("u188_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u188_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u188_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab188Stage1Part1Exercises = listOf(
         correctAnswer = "gelisah / cemas berat",
         audioToSpeak = "焦虑",
         pictureOptions = listOf(
+            PictureOption("u188_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u188_s1_p1_opt2_1", "gelisah / cemas berat", "", R.drawable.art_emotion_worry, true),
             PictureOption("u188_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u188_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u188_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab188Stage1Part1Exercises = listOf(
         correctAnswer = "pusing memikirkan / resah",
         audioToSpeak = "发愁",
         pictureOptions = listOf(
-            PictureOption("u188_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u188_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u188_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u188_s1_p1_q3_pc1_opt4", "pusing memikirkan / resah", "", R.drawable.art_emotion_worry, true)
+            PictureOption("u188_s1_p1_q3_pc1_opt4", "pusing memikirkan / resah", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u188_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u188_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab188Stage1Part2Exercises = listOf(
         correctAnswer = "gelisah / cemas berat",
         audioToSpeak = "焦虑",
         pictureOptions = listOf(
-            PictureOption("u188_s1_p2_opt1_1", "gelisah / cemas berat", "", R.drawable.art_emotion_worry, true),
             PictureOption("u188_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u188_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u188_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u188_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u188_s1_p2_opt1_1", "gelisah / cemas berat", "", R.drawable.art_emotion_worry, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab188Stage1Part2Exercises = listOf(
         correctAnswer = "pusing memikirkan / resah",
         audioToSpeak = "发愁",
         pictureOptions = listOf(
-            PictureOption("u188_s1_p2_opt2_1", "pusing memikirkan / resah", "", R.drawable.art_emotion_worry, true),
-            PictureOption("u188_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u188_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u188_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u188_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u188_s1_p2_opt2_1", "pusing memikirkan / resah", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u188_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab188Stage1Part2Exercises = listOf(
         correctAnswer = "khawatir / cemas",
         audioToSpeak = "担忧",
         pictureOptions = listOf(
+            PictureOption("u188_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u188_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u188_s1_p2_q3_pc1_opt2", "khawatir / cemas", "", R.drawable.art_emotion_worry, true),
-            PictureOption("u188_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u188_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),

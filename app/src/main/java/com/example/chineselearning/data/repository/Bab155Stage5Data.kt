@@ -18,8 +18,8 @@ val bab155Stage5Part1Exercises = listOf(
         audioToSpeak = "自身",
         pictureOptions = listOf(
             PictureOption("u155_s5_p1_opt1_1", "Diri sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u155_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u155_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u155_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u155_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab155Stage5Part1Exercises = listOf(
         audioToSpeak = "反映",
         pictureOptions = listOf(
             PictureOption("u155_s5_p1_opt2_1", "Mencerminkan / melaporkan", "", R.drawable.art_food_noodles, true),
+            PictureOption("u155_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u155_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u155_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u155_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u155_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab155Stage5Part1Exercises = listOf(
         audioToSpeak = "握",
         pictureOptions = listOf(
             PictureOption("u155_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u155_s5_p1_q3_pc1_opt2", "Menggenggam / memegang", "", R.drawable.art_tour_passport, true),
+            PictureOption("u155_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u155_s5_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u155_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u155_s5_p1_q3_pc1_opt2", "Menggenggam / memegang", "", R.drawable.art_tour_passport, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab155Stage5Part2Exercises = listOf(
         correctAnswer = "Mencerminkan / melaporkan",
         audioToSpeak = "反映",
         pictureOptions = listOf(
-            PictureOption("u155_s5_p2_opt1_1", "Mencerminkan / melaporkan", "", R.drawable.art_food_noodles, true),
-            PictureOption("u155_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u155_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u155_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u155_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u155_s5_p2_opt1_1", "Mencerminkan / melaporkan", "", R.drawable.art_food_noodles, true),
+            PictureOption("u155_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab155Stage5Part2Exercises = listOf(
         correctAnswer = "Menggenggam / memegang",
         audioToSpeak = "握",
         pictureOptions = listOf(
-            PictureOption("u155_s5_p2_opt2_1", "Menggenggam / memegang", "", R.drawable.art_tour_passport, true),
+            PictureOption("u155_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u155_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u155_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u155_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u155_s5_p2_opt2_1", "Menggenggam / memegang", "", R.drawable.art_tour_passport, true),
+            PictureOption("u155_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab155Stage5Part2Exercises = listOf(
         correctAnswer = "Diri sendiri",
         audioToSpeak = "自身",
         pictureOptions = listOf(
-            PictureOption("u155_s5_p2_q3_pc1_opt1", "Diri sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u155_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u155_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u155_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u155_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u155_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u155_s5_p2_q3_pc1_opt1", "Diri sendiri", "", R.drawable.art_person_single, true)
         )
     ),
     Exercise(

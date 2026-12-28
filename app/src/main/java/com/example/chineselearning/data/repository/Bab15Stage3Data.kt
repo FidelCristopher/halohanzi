@@ -19,10 +19,10 @@ val bab15Stage3Part1Exercises = listOf(
         correctAnswer = "silakan / tolong",
         audioToSpeak = "请",
         pictureOptions = listOf(
-            PictureOption("u15_s3_p1_p1_1", "silakan / tolong", "", R.drawable.art_rel_care, true),
-            PictureOption("u15_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u15_s3_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u15_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u15_s3_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u15_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u15_s3_p1_p1_1", "silakan / tolong", "", R.drawable.art_rel_care, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab15Stage3Part1Exercises = listOf(
         correctAnswer = "permisi tanya",
         audioToSpeak = "请问",
         pictureOptions = listOf(
-            PictureOption("u15_s3_p1_p2_1", "permisi tanya", "", R.drawable.art_etq_bow, true),
             PictureOption("u15_s3_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u15_s3_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u15_s3_p1_p2_4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u15_s3_p1_p2_1", "permisi tanya", "", R.drawable.art_etq_bow, true),
+            PictureOption("u15_s3_p1_p2_4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s3_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab15Stage3Part1Exercises = listOf(
         audioToSpeak = "电话",
         pictureOptions = listOf(
             PictureOption("u15_s3_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u15_s3_p1_q3_pc1_opt4", "telepon", "", R.drawable.art_digi_internet, true),
             PictureOption("u15_s3_p1_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u15_s3_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u15_s3_p1_q3_pc1_opt4", "telepon", "", R.drawable.art_digi_internet, true)
+            PictureOption("u15_s3_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -68,8 +68,8 @@ val bab15Stage3Part1Exercises = listOf(
         audioToSpeak = "手机",
         pictureOptions = listOf(
             PictureOption("u15_s3_p1_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u15_s3_p1_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u15_s3_p1_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s3_p1_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u15_s3_p1_q3_pc2_opt4", "ponsel / HP", "", R.drawable.art_digi_internet, true)
         )
     ),
@@ -189,8 +189,8 @@ val bab15Stage3Part2Exercises = listOf(
         correctAnswer = "silakan / tolong",
         audioToSpeak = "请",
         pictureOptions = listOf(
-            PictureOption("u15_s3_p2_p1_1", "silakan / tolong", "", R.drawable.art_rel_care, true),
             PictureOption("u15_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u15_s3_p2_p1_1", "silakan / tolong", "", R.drawable.art_rel_care, true),
             PictureOption("u15_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u15_s3_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
@@ -205,9 +205,9 @@ val bab15Stage3Part2Exercises = listOf(
         correctAnswer = "permisi tanya",
         audioToSpeak = "请问",
         pictureOptions = listOf(
-            PictureOption("u15_s3_p2_p2_1", "permisi tanya", "", R.drawable.art_etq_bow, true),
-            PictureOption("u15_s3_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u15_s3_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u15_s3_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u15_s3_p2_p2_1", "permisi tanya", "", R.drawable.art_etq_bow, true),
             PictureOption("u15_s3_p2_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
@@ -222,9 +222,9 @@ val bab15Stage3Part2Exercises = listOf(
         audioToSpeak = "电话",
         pictureOptions = listOf(
             PictureOption("u15_s3_p2_q3_pc1_opt1", "telepon", "", R.drawable.art_digi_internet, true),
-            PictureOption("u15_s3_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u15_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u15_s3_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u15_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u15_s3_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab15Stage3Part2Exercises = listOf(
         correctAnswer = "ponsel / HP",
         audioToSpeak = "手机",
         pictureOptions = listOf(
-            PictureOption("u15_s3_p2_q3_pc2_opt1", "ponsel / HP", "", R.drawable.art_digi_internet, true),
-            PictureOption("u15_s3_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u15_s3_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u15_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u15_s3_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u15_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u15_s3_p2_q3_pc2_opt1", "ponsel / HP", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

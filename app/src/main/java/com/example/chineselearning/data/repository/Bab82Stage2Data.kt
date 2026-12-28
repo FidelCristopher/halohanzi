@@ -17,10 +17,10 @@ val bab82Stage2Part1Exercises = listOf(
         correctAnswer = "Lalu lintas",
         audioToSpeak = "交通",
         pictureOptions = listOf(
-            PictureOption("u82_s2_p1_opt1_1", "Lalu lintas", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u82_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u82_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u82_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u82_s2_p1_opt1_1", "Lalu lintas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u82_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u82_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab82Stage2Part1Exercises = listOf(
         correctAnswer = "Jalan kota",
         audioToSpeak = "街道",
         pictureOptions = listOf(
-            PictureOption("u82_s2_p1_opt2_1", "Jalan kota", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u82_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u82_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u82_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u82_s2_p1_opt2_1", "Jalan kota", "", R.drawable.art_trans_train_station, true),
             PictureOption("u82_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab82Stage2Part1Exercises = listOf(
         correctAnswer = "Macet lalu lintas",
         audioToSpeak = "堵车",
         pictureOptions = listOf(
+            PictureOption("u82_s2_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u82_s2_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u82_s2_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u82_s2_p1_q3_pc1_opt3", "Macet lalu lintas", "", R.drawable.art_trans_car, true),
-            PictureOption("u82_s2_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u82_s2_p1_q3_pc1_opt3", "Macet lalu lintas", "", R.drawable.art_trans_car, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab82Stage2Part2Exercises = listOf(
         correctAnswer = "Jalan kota",
         audioToSpeak = "街道",
         pictureOptions = listOf(
-            PictureOption("u82_s2_p2_opt1_1", "Jalan kota", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u82_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u82_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u82_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u82_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u82_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u82_s2_p2_opt1_1", "Jalan kota", "", R.drawable.art_trans_train_station, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab82Stage2Part2Exercises = listOf(
         correctAnswer = "Lalu lintas",
         audioToSpeak = "交通",
         pictureOptions = listOf(
-            PictureOption("u82_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u82_s2_p2_q3_pc1_opt2", "Lalu lintas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u82_s2_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u82_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u82_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),

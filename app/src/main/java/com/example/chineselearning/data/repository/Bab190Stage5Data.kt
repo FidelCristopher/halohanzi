@@ -17,10 +17,10 @@ val bab190Stage5Part1Exercises = listOf(
         correctAnswer = "tidak diragukan lagi",
         audioToSpeak = "无疑",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p1_opt1_1", "tidak diragukan lagi", "", R.drawable.art_log_question, true),
-            PictureOption("u190_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u190_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u190_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u190_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u190_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u190_s5_p1_opt1_1", "tidak diragukan lagi", "", R.drawable.art_log_question, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab190Stage5Part1Exercises = listOf(
         correctAnswer = "sama sekali tidak ada",
         audioToSpeak = "毫无",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p1_opt2_1", "sama sekali tidak ada", "", R.drawable.art_edu_notebook, true),
             PictureOption("u190_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u190_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u190_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u190_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u190_s5_p1_opt2_1", "sama sekali tidak ada", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u190_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab190Stage5Part1Exercises = listOf(
         correctAnswer = "tidak masalah / masa bodoh",
         audioToSpeak = "无所谓",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u190_s5_p1_q3_pc1_opt2", "tidak masalah / masa bodoh", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u190_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u190_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u190_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u190_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u190_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab190Stage5Part2Exercises = listOf(
         correctAnswer = "sama sekali tidak ada",
         audioToSpeak = "毫无",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p2_opt1_1", "sama sekali tidak ada", "", R.drawable.art_edu_school, true),
             PictureOption("u190_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u190_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u190_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u190_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u190_s5_p2_opt1_1", "sama sekali tidak ada", "", R.drawable.art_edu_school, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab190Stage5Part2Exercises = listOf(
         correctAnswer = "tidak masalah / masa bodoh",
         audioToSpeak = "无所谓",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p2_opt2_1", "tidak masalah / masa bodoh", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u190_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u190_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u190_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u190_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u190_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u190_s5_p2_opt2_1", "tidak masalah / masa bodoh", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab190Stage5Part2Exercises = listOf(
         correctAnswer = "tidak diragukan lagi",
         audioToSpeak = "无疑",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u190_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u190_s5_p2_q3_pc1_opt2", "tidak diragukan lagi", "", R.drawable.art_log_question, true),
             PictureOption("u190_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u190_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u190_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

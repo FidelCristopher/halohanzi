@@ -34,10 +34,10 @@ val bab113Stage3Part1Exercises = listOf(
         correctAnswer = "Mematuhi",
         audioToSpeak = "遵守",
         pictureOptions = listOf(
-            PictureOption("u113_s3_p1_opt2_1", "Mematuhi", "", R.drawable.art_cal_today, true),
-            PictureOption("u113_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u113_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u113_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u113_s3_p1_opt2_1", "Mematuhi", "", R.drawable.art_cal_today, true),
+            PictureOption("u113_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u113_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab113Stage3Part2Exercises = listOf(
         correctAnswer = "Mematuhi",
         audioToSpeak = "遵守",
         pictureOptions = listOf(
-            PictureOption("u113_s3_p2_opt1_1", "Mematuhi", "", R.drawable.art_calendar_clock, true),
             PictureOption("u113_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u113_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u113_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u113_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u113_s3_p2_opt1_1", "Mematuhi", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -169,8 +169,8 @@ val bab113Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u113_s3_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u113_s3_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u113_s3_p2_q2_pc1_opt3", "Satu sama lain", "", R.drawable.art_digi_internet, true),
-            PictureOption("u113_s3_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u113_s3_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u113_s3_p2_q2_pc1_opt3", "Satu sama lain", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab165Stage2Part1Exercises = listOf(
         correctAnswer = "Memikul / menanggung",
         audioToSpeak = "承担",
         pictureOptions = listOf(
-            PictureOption("u165_s2_p1_opt1_1", "Memikul / menanggung", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u165_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u165_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u165_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u165_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u165_s2_p1_opt1_1", "Memikul / menanggung", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab165Stage2Part1Exercises = listOf(
         correctAnswer = "Beban / menanggung",
         audioToSpeak = "负担",
         pictureOptions = listOf(
-            PictureOption("u165_s2_p1_opt2_1", "Beban / menanggung", "", R.drawable.art_emotion_worry, true),
             PictureOption("u165_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u165_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u165_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u165_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u165_s2_p1_opt2_1", "Beban / menanggung", "", R.drawable.art_emotion_worry, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab165Stage2Part1Exercises = listOf(
         audioToSpeak = "义务",
         pictureOptions = listOf(
             PictureOption("u165_s2_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u165_s2_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u165_s2_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u165_s2_p1_q3_pc1_opt4", "Kewajiban / sukarela", "", R.drawable.art_rel_care, true)
+            PictureOption("u165_s2_p1_q3_pc1_opt4", "Kewajiban / sukarela", "", R.drawable.art_rel_care, true),
+            PictureOption("u165_s2_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab165Stage2Part2Exercises = listOf(
         correctAnswer = "Beban / menanggung",
         audioToSpeak = "负担",
         pictureOptions = listOf(
-            PictureOption("u165_s2_p2_opt1_1", "Beban / menanggung", "", R.drawable.art_emotion_worry, true),
-            PictureOption("u165_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u165_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u165_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u165_s2_p2_opt1_1", "Beban / menanggung", "", R.drawable.art_emotion_worry, true),
             PictureOption("u165_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab165Stage2Part2Exercises = listOf(
         correctAnswer = "Kewajiban / sukarela",
         audioToSpeak = "义务",
         pictureOptions = listOf(
+            PictureOption("u165_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u165_s2_p2_opt2_1", "Kewajiban / sukarela", "", R.drawable.art_rel_care, true),
-            PictureOption("u165_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u165_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u165_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u165_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab165Stage2Part2Exercises = listOf(
         correctAnswer = "Memikul / menanggung",
         audioToSpeak = "承担",
         pictureOptions = listOf(
-            PictureOption("u165_s2_p2_q3_pc1_opt1", "Memikul / menanggung", "", R.drawable.art_eval_trophy, true),
             PictureOption("u165_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u165_s2_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u165_s2_p2_q3_pc1_opt1", "Memikul / menanggung", "", R.drawable.art_eval_trophy, true),
             PictureOption("u165_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),

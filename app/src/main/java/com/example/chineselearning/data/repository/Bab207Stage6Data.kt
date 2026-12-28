@@ -17,10 +17,10 @@ val bab207Stage6Part1Exercises = listOf(
         correctAnswer = "gas (zat)",
         audioToSpeak = "气体",
         pictureOptions = listOf(
-            PictureOption("u207_s6_p1_opt1_1", "gas (zat)", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u207_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u207_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u207_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u207_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u207_s6_p1_opt1_1", "gas (zat)", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u207_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab207Stage6Part1Exercises = listOf(
         correctAnswer = "volume / isi ruang",
         audioToSpeak = "体积",
         pictureOptions = listOf(
-            PictureOption("u207_s6_p1_opt2_1", "volume / isi ruang", "", R.drawable.art_body_height, true),
-            PictureOption("u207_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u207_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u207_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u207_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u207_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u207_s6_p1_opt2_1", "volume / isi ruang", "", R.drawable.art_body_height, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab207Stage6Part1Exercises = listOf(
         correctAnswer = "sangat kecil / mikro",
         audioToSpeak = "微小",
         pictureOptions = listOf(
+            PictureOption("u207_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u207_s6_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u207_s6_p1_q3_pc1_opt2", "sangat kecil / mikro", "", R.drawable.art_food_noodles, true),
-            PictureOption("u207_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u207_s6_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab207Stage6Part2Exercises = listOf(
         correctAnswer = "volume / isi ruang",
         audioToSpeak = "体积",
         pictureOptions = listOf(
-            PictureOption("u207_s6_p2_opt1_1", "volume / isi ruang", "", R.drawable.art_body_height, true),
-            PictureOption("u207_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u207_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u207_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u207_s6_p2_opt1_1", "volume / isi ruang", "", R.drawable.art_body_height, true),
+            PictureOption("u207_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u207_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab207Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u207_s6_p2_opt2_1", "sangat kecil / mikro", "", R.drawable.art_food_noodles, true),
             PictureOption("u207_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u207_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u207_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u207_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u207_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab207Stage6Part2Exercises = listOf(
         correctAnswer = "gas (zat)",
         audioToSpeak = "气体",
         pictureOptions = listOf(
-            PictureOption("u207_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u207_s6_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u207_s6_p2_q3_pc1_opt3", "gas (zat)", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u207_s6_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u207_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u207_s6_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),

@@ -17,10 +17,10 @@ val bab81Stage1Part1Exercises = listOf(
         correctAnswer = "Memesan",
         audioToSpeak = "订",
         pictureOptions = listOf(
-            PictureOption("u81_s1_p1_opt1_1", "Memesan", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u81_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u81_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u81_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u81_s1_p1_opt1_1", "Memesan", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u81_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u81_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab81Stage1Part1Exercises = listOf(
         correctAnswer = "Visa",
         audioToSpeak = "签证",
         pictureOptions = listOf(
-            PictureOption("u81_s1_p1_opt2_1", "Visa", "", R.drawable.art_tour_passport, true),
             PictureOption("u81_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u81_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u81_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u81_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u81_s1_p1_opt2_1", "Visa", "", R.drawable.art_tour_passport, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab81Stage1Part1Exercises = listOf(
         correctAnswer = "Turun harga / diskon",
         audioToSpeak = "降价",
         pictureOptions = listOf(
-            PictureOption("u81_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u81_s1_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u81_s1_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u81_s1_p1_q3_pc1_opt4", "Turun harga / diskon", "", R.drawable.art_yuan_currency, true)
+            PictureOption("u81_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u81_s1_p1_q3_pc1_opt4", "Turun harga / diskon", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u81_s1_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab81Stage1Part2Exercises = listOf(
         correctAnswer = "Visa",
         audioToSpeak = "签证",
         pictureOptions = listOf(
+            PictureOption("u81_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u81_s1_p2_opt1_1", "Visa", "", R.drawable.art_tour_passport, true),
-            PictureOption("u81_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u81_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u81_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u81_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab81Stage1Part2Exercises = listOf(
         correctAnswer = "Memesan",
         audioToSpeak = "订",
         pictureOptions = listOf(
-            PictureOption("u81_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u81_s1_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u81_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u81_s1_p2_q3_pc1_opt3", "Memesan", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u81_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u81_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u81_s1_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

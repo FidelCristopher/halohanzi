@@ -203,6 +203,48 @@ class CurriculumContractRegressionTest {
     }
 
     @Test
+    fun pictureChoiceCorrectOptionDistributionIsBalanced() {
+        val units = LearningRepository.units
+        val posCounts = IntArray(4)
+        var totalFourOption = 0
+        val badCorrectCount = mutableListOf<String>()
+
+        units.forEach { unit ->
+            unit.lessons.forEach { lesson ->
+                val allExercises = (lesson.exercises + lesson.exercisesPart1 + lesson.exercisesPart2 + lesson.exercisesPart3)
+                    .distinctBy { it.id }
+                allExercises.filter { it.type == ExerciseType.PICTURE_CHOICE }.forEach { ex ->
+                    val correctIndices = ex.pictureOptions.mapIndexedNotNull { idx, opt ->
+                        if (opt.isCorrect) idx else null
+                    }
+                    if (correctIndices.size != 1) {
+                        badCorrectCount.add("${unit.id}/${lesson.id}/${ex.id}: correctCount=${correctIndices.size}")
+                    } else if (ex.pictureOptions.size == 4) {
+                        totalFourOption++
+                        posCounts[correctIndices.first()]++
+                    }
+                }
+            }
+        }
+
+        assertTrue(
+            "Expected > 5000 4-option PICTURE_CHOICE exercises, got $totalFourOption",
+            totalFourOption > 5000
+        )
+        assertTrue(
+            "Found ${badCorrectCount.size} PICTURE_CHOICE exercises without exactly 1 correct option: ${badCorrectCount.take(10)}",
+            badCorrectCount.isEmpty()
+        )
+        for (idx in 0..3) {
+            val ratio = posCounts[idx].toDouble() / totalFourOption.toDouble()
+            assertTrue(
+                "PICTURE_CHOICE correct index $idx ratio=${"%.3f".format(ratio)} (${posCounts[idx]}/$totalFourOption) out of balanced range [0.20, 0.30]",
+                ratio in 0.20..0.30
+            )
+        }
+    }
+
+    @Test
     fun buildChapterReviewLessonWorksForAllUnits() {
         val units = LearningRepository.units
         units.forEach { unit ->

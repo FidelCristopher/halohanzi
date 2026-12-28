@@ -17,10 +17,10 @@ val bab162Stage2Part1Exercises = listOf(
         correctAnswer = "Menandatangani",
         audioToSpeak = "签",
         pictureOptions = listOf(
-            PictureOption("u162_s2_p1_opt1_1", "Menandatangani", "", R.drawable.art_digi_internet, true),
-            PictureOption("u162_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u162_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u162_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u162_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u162_s2_p1_opt1_1", "Menandatangani", "", R.drawable.art_digi_internet, true),
+            PictureOption("u162_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab162Stage2Part1Exercises = listOf(
         correctAnswer = "Meneken kontrak",
         audioToSpeak = "签订",
         pictureOptions = listOf(
-            PictureOption("u162_s2_p1_opt2_1", "Meneken kontrak", "", R.drawable.art_rel_couple, true),
             PictureOption("u162_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u162_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u162_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u162_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u162_s2_p1_opt2_1", "Meneken kontrak", "", R.drawable.art_rel_couple, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab162Stage2Part1Exercises = listOf(
         audioToSpeak = "签字",
         pictureOptions = listOf(
             PictureOption("u162_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u162_s2_p1_q3_pc1_opt4", "Membubuhkan tanda tangan", "", R.drawable.art_fam_home, true),
             PictureOption("u162_s2_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u162_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u162_s2_p1_q3_pc1_opt4", "Membubuhkan tanda tangan", "", R.drawable.art_fam_home, true)
+            PictureOption("u162_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab162Stage2Part2Exercises = listOf(
         audioToSpeak = "签订",
         pictureOptions = listOf(
             PictureOption("u162_s2_p2_opt1_1", "Meneken kontrak", "", R.drawable.art_med_healthy, true),
-            PictureOption("u162_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u162_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u162_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u162_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u162_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab162Stage2Part2Exercises = listOf(
         correctAnswer = "Membubuhkan tanda tangan",
         audioToSpeak = "签字",
         pictureOptions = listOf(
-            PictureOption("u162_s2_p2_opt2_1", "Membubuhkan tanda tangan", "", R.drawable.art_fam_home, true),
             PictureOption("u162_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u162_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u162_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u162_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u162_s2_p2_opt2_1", "Membubuhkan tanda tangan", "", R.drawable.art_fam_home, true),
+            PictureOption("u162_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab162Stage2Part2Exercises = listOf(
         correctAnswer = "Menandatangani",
         audioToSpeak = "签",
         pictureOptions = listOf(
+            PictureOption("u162_s2_p2_q3_pc1_opt4", "Menandatangani", "", R.drawable.art_digi_internet, true),
             PictureOption("u162_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u162_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u162_s2_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u162_s2_p2_q3_pc1_opt4", "Menandatangani", "", R.drawable.art_digi_internet, true)
+            PictureOption("u162_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

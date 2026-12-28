@@ -18,8 +18,8 @@ val bab96Stage2Part1Exercises = listOf(
         audioToSpeak = "禁止",
         pictureOptions = listOf(
             PictureOption("u96_s2_p1_opt1_1", "Melarang", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u96_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u96_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u96_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u96_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab96Stage2Part1Exercises = listOf(
         correctAnswer = "Mengizinkan",
         audioToSpeak = "允许",
         pictureOptions = listOf(
-            PictureOption("u96_s2_p1_opt2_1", "Mengizinkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u96_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u96_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u96_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u96_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u96_s2_p1_opt2_1", "Mengizinkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u96_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab96Stage2Part1Exercises = listOf(
         correctAnswer = "Polisi lalu lintas",
         audioToSpeak = "交警",
         pictureOptions = listOf(
-            PictureOption("u96_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u96_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u96_s2_p1_q3_pc1_opt4", "Polisi lalu lintas", "", R.drawable.art_mod_wrong, true),
             PictureOption("u96_s2_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u96_s2_p1_q3_pc1_opt4", "Polisi lalu lintas", "", R.drawable.art_mod_wrong, true)
+            PictureOption("u96_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab96Stage2Part2Exercises = listOf(
         correctAnswer = "Mengizinkan",
         audioToSpeak = "允许",
         pictureOptions = listOf(
-            PictureOption("u96_s2_p2_opt1_1", "Mengizinkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u96_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u96_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u96_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u96_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u96_s2_p2_opt1_1", "Mengizinkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u96_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab96Stage2Part2Exercises = listOf(
         correctAnswer = "Polisi lalu lintas",
         audioToSpeak = "交警",
         pictureOptions = listOf(
-            PictureOption("u96_s2_p2_opt2_1", "Polisi lalu lintas", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u96_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u96_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u96_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u96_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u96_s2_p2_opt2_1", "Polisi lalu lintas", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u96_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab96Stage2Part2Exercises = listOf(
         correctAnswer = "Melarang",
         audioToSpeak = "禁止",
         pictureOptions = listOf(
+            PictureOption("u96_s2_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u96_s2_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u96_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u96_s2_p2_q3_pc1_opt3", "Melarang", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u96_s2_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u96_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

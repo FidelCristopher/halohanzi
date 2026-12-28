@@ -17,10 +17,10 @@ val bab208Stage2Part1Exercises = listOf(
         correctAnswer = "menular / menularkan",
         audioToSpeak = "传染",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p1_opt1_1", "menular / menularkan", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u208_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u208_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u208_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u208_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u208_s2_p1_opt1_1", "menular / menularkan", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab208Stage2Part1Exercises = listOf(
         audioToSpeak = "传染病",
         pictureOptions = listOf(
             PictureOption("u208_s2_p1_opt2_1", "penyakit menular", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u208_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u208_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u208_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u208_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab208Stage2Part1Exercises = listOf(
         correctAnswer = "gejala penyakit",
         audioToSpeak = "症状",
         pictureOptions = listOf(
+            PictureOption("u208_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u208_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u208_s2_p1_q3_pc1_opt2", "gejala penyakit", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u208_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab208Stage2Part2Exercises = listOf(
         correctAnswer = "penyakit menular",
         audioToSpeak = "传染病",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p2_opt1_1", "penyakit menular", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u208_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u208_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u208_s2_p2_opt1_1", "penyakit menular", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab208Stage2Part2Exercises = listOf(
         correctAnswer = "gejala penyakit",
         audioToSpeak = "症状",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p2_opt2_1", "gejala penyakit", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u208_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u208_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u208_s2_p2_opt2_1", "gejala penyakit", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab208Stage2Part2Exercises = listOf(
         correctAnswer = "menular / menularkan",
         audioToSpeak = "传染",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p2_q3_pc1_opt1", "menular / menularkan", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u208_s2_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u208_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u208_s2_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u208_s2_p2_q3_pc1_opt1", "menular / menularkan", "", R.drawable.art_med_headache, true)
         )
     ),
     Exercise(

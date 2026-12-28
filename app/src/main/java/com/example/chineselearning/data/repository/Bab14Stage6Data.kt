@@ -19,10 +19,10 @@ val bab14Stage6Part1Exercises = listOf(
         correctAnswer = "bioskop",
         audioToSpeak = "电影院",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p1_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
             PictureOption("u14_s6_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u14_s6_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u14_s6_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u14_s6_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u14_s6_p1_p1_1", "bioskop", "", R.drawable.art_digi_camera, true)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab14Stage6Part1Exercises = listOf(
         audioToSpeak = "好看",
         pictureOptions = listOf(
             PictureOption("u14_s6_p1_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u14_s6_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u14_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u14_s6_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u14_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab14Stage6Part1Exercises = listOf(
         correctAnswer = "suka",
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p1_q3_pc1_opt1", "suka", "", R.drawable.art_emotion_like, true),
-            PictureOption("u14_s6_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u14_s6_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u14_s6_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u14_s6_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u14_s6_p1_q3_pc1_opt1", "suka", "", R.drawable.art_emotion_like, true),
+            PictureOption("u14_s6_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab14Stage6Part1Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u14_s6_p1_q3_pc2_opt2", "cinta / gemar", "", R.drawable.art_emotion_like, true),
-            PictureOption("u14_s6_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u14_s6_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u14_s6_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u14_s6_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u14_s6_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -190,8 +190,8 @@ val bab14Stage6Part2Exercises = listOf(
         audioToSpeak = "电影院",
         pictureOptions = listOf(
             PictureOption("u14_s6_p2_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s6_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u14_s6_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u14_s6_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u14_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab14Stage6Part2Exercises = listOf(
         correctAnswer = "bagus / menarik (dilihat)",
         audioToSpeak = "好看",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p2_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u14_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u14_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u14_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u14_s6_p2_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u14_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab14Stage6Part2Exercises = listOf(
         correctAnswer = "suka",
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u14_s6_p2_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u14_s6_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u14_s6_p2_q3_pc1_opt4", "suka", "", R.drawable.art_emotion_like, true)
+            PictureOption("u14_s6_p2_q3_pc1_opt4", "suka", "", R.drawable.art_emotion_like, true),
+            PictureOption("u14_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u14_s6_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -237,8 +237,8 @@ val bab14Stage6Part2Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u14_s6_p2_q3_pc2_opt2", "cinta / gemar", "", R.drawable.art_emotion_like, true),
+            PictureOption("u14_s6_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u14_s6_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u14_s6_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
         )

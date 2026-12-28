@@ -17,8 +17,8 @@ val bab114Stage8Part1Exercises = listOf(
         correctAnswer = "Buah pir",
         audioToSpeak = "梨",
         pictureOptions = listOf(
-            PictureOption("u114_s8_p1_opt1_1", "Buah pir", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u114_s8_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u114_s8_p1_opt1_1", "Buah pir", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u114_s8_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u114_s8_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
@@ -34,10 +34,10 @@ val bab114Stage8Part1Exercises = listOf(
         correctAnswer = "Menempelkan",
         audioToSpeak = "贴",
         pictureOptions = listOf(
-            PictureOption("u114_s8_p1_opt2_1", "Menempelkan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u114_s8_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u114_s8_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u114_s8_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u114_s8_p1_opt2_1", "Menempelkan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u114_s8_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u114_s8_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab114Stage8Part2Exercises = listOf(
         audioToSpeak = "贴",
         pictureOptions = listOf(
             PictureOption("u114_s8_p2_opt1_1", "Menempelkan", "", R.drawable.art_digi_camera, true),
-            PictureOption("u114_s8_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u114_s8_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u114_s8_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u114_s8_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u114_s8_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab114Stage8Part2Exercises = listOf(
         correctAnswer = "Buah pir",
         audioToSpeak = "梨",
         pictureOptions = listOf(
-            PictureOption("u114_s8_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u114_s8_p2_q2_pc1_opt2", "Buah pir", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u114_s8_p2_q2_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u114_s8_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u114_s8_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u114_s8_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u114_s8_p2_q2_pc1_opt2", "Buah pir", "", R.drawable.art_expr_oh_my, true)
         )
     ),
     Exercise(

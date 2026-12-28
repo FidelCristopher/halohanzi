@@ -17,10 +17,10 @@ val bab71Stage5Part1Exercises = listOf(
         correctAnswer = "Uang receh / kembalian",
         audioToSpeak = "零钱",
         pictureOptions = listOf(
+            PictureOption("u71_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u71_s5_p1_opt1_1", "Uang receh / kembalian", "", R.drawable.art_yuan_currency, true),
             PictureOption("u71_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u71_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u71_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u71_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab71Stage5Part1Exercises = listOf(
         correctAnswer = "Barang / komoditas",
         audioToSpeak = "货",
         pictureOptions = listOf(
-            PictureOption("u71_s5_p1_opt2_1", "Barang / komoditas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u71_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u71_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u71_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u71_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u71_s5_p1_opt2_1", "Barang / komoditas", "", R.drawable.art_cloth_bag, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab71Stage5Part1Exercises = listOf(
         audioToSpeak = "快递",
         pictureOptions = listOf(
             PictureOption("u71_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u71_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u71_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u71_s5_p1_q3_pc1_opt3", "Pengiriman ekspres", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u71_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u71_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab71Stage5Part2Exercises = listOf(
         correctAnswer = "Pengiriman ekspres",
         audioToSpeak = "快递",
         pictureOptions = listOf(
-            PictureOption("u71_s5_p2_opt2_1", "Pengiriman ekspres", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u71_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u71_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u71_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u71_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u71_s5_p2_opt2_1", "Pengiriman ekspres", "", R.drawable.art_gram_speedometer, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab71Stage5Part2Exercises = listOf(
         correctAnswer = "Uang receh / kembalian",
         audioToSpeak = "零钱",
         pictureOptions = listOf(
-            PictureOption("u71_s5_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u71_s5_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u71_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u71_s5_p2_q3_pc1_opt3", "Uang receh / kembalian", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u71_s5_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u71_s5_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

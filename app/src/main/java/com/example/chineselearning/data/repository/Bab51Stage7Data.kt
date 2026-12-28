@@ -19,10 +19,10 @@ val bab51Stage7Part1Exercises = listOf(
         correctAnswer = "sangat banyak",
         audioToSpeak = "好多",
         pictureOptions = listOf(
-            PictureOption("u51_s7_p1_p1_1", "sangat banyak", "", R.drawable.art_eval_check_correct, true),
-            PictureOption("u51_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u51_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u51_s7_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u51_s7_p1_p1_1", "sangat banyak", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u51_s7_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u51_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab51Stage7Part1Exercises = listOf(
         correctAnswer = "selain / di luar",
         audioToSpeak = "以外",
         pictureOptions = listOf(
-            PictureOption("u51_s7_p1_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true),
-            PictureOption("u51_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u51_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u51_s7_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u51_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u51_s7_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u51_s7_p1_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab51Stage7Part1Exercises = listOf(
         audioToSpeak = "开心",
         pictureOptions = listOf(
             PictureOption("u51_s7_p1_q3_pc1_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u51_s7_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u51_s7_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u51_s7_p1_q3_pc1_opt4", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true)
+            PictureOption("u51_s7_p1_q3_pc1_opt4", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u51_s7_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab51Stage7Part1Exercises = listOf(
         correctAnswer = "sedih / duka",
         audioToSpeak = "难过",
         pictureOptions = listOf(
-            PictureOption("u51_s7_p1_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u51_s7_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u51_s7_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u51_s7_p1_q3_pc2_opt3", "sedih / duka", "", R.drawable.art_expr_sigh, true),
-            PictureOption("u51_s7_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u51_s7_p1_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u51_s7_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab51Stage7Part2Exercises = listOf(
         correctAnswer = "sangat banyak",
         audioToSpeak = "好多",
         pictureOptions = listOf(
-            PictureOption("u51_s7_p2_p1_1", "sangat banyak", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u51_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u51_s7_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u51_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u51_s7_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u51_s7_p2_p1_1", "sangat banyak", "", R.drawable.art_eval_check_correct, true)
         )
     ),
     Exercise(
@@ -206,8 +206,8 @@ val bab51Stage7Part2Exercises = listOf(
         audioToSpeak = "以外",
         pictureOptions = listOf(
             PictureOption("u51_s7_p2_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true),
-            PictureOption("u51_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u51_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u51_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u51_s7_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -223,8 +223,8 @@ val bab51Stage7Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u51_s7_p2_q3_pc1_opt1", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u51_s7_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u51_s7_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u51_s7_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u51_s7_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u51_s7_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab51Stage7Part2Exercises = listOf(
         audioToSpeak = "难过",
         pictureOptions = listOf(
             PictureOption("u51_s7_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u51_s7_p2_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u51_s7_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u51_s7_p2_q3_pc2_opt3", "sedih / duka", "", R.drawable.art_expr_sigh, true),
-            PictureOption("u51_s7_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u51_s7_p2_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

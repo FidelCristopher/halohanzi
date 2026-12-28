@@ -17,10 +17,10 @@ val bab63Stage4Part1Exercises = listOf(
         correctAnswer = "Sastrawan / penulis",
         audioToSpeak = "作家",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p1_opt1_1", "Sastrawan / penulis", "", R.drawable.art_edu_author, true),
-            PictureOption("u63_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u63_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u63_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u63_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u63_s4_p1_opt1_1", "Sastrawan / penulis", "", R.drawable.art_edu_author, true),
+            PictureOption("u63_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab63Stage4Part1Exercises = listOf(
         correctAnswer = "Pengarang / penulis",
         audioToSpeak = "作者",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p1_opt2_1", "Pengarang / penulis", "", R.drawable.art_edu_author, true),
-            PictureOption("u63_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u63_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u63_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u63_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u63_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u63_s4_p1_opt2_1", "Pengarang / penulis", "", R.drawable.art_edu_author, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab63Stage4Part1Exercises = listOf(
         correctAnswer = "Pelaku / orang yang",
         audioToSpeak = "者",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u63_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u63_s4_p1_q3_pc1_opt3", "Pelaku / orang yang", "", R.drawable.art_etq_gift, true),
-            PictureOption("u63_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u63_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u63_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u63_s4_p1_q3_pc1_opt3", "Pelaku / orang yang", "", R.drawable.art_etq_gift, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab63Stage4Part2Exercises = listOf(
         correctAnswer = "Pengarang / penulis",
         audioToSpeak = "作者",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p2_opt1_1", "Pengarang / penulis", "", R.drawable.art_edu_author, true),
-            PictureOption("u63_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u63_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u63_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u63_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u63_s4_p2_opt1_1", "Pengarang / penulis", "", R.drawable.art_edu_author, true),
+            PictureOption("u63_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab63Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u63_s4_p2_opt2_1", "Pelaku / orang yang", "", R.drawable.art_etq_gift, true),
             PictureOption("u63_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u63_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u63_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u63_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u63_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab63Stage4Part2Exercises = listOf(
         correctAnswer = "Sastrawan / penulis",
         audioToSpeak = "作家",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u63_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u63_s4_p2_q3_pc1_opt4", "Sastrawan / penulis", "", R.drawable.art_edu_author, true),
             PictureOption("u63_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u63_s4_p2_q3_pc1_opt4", "Sastrawan / penulis", "", R.drawable.art_edu_author, true)
+            PictureOption("u63_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u63_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

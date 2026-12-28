@@ -17,9 +17,9 @@ val bab57Stage7Part1Exercises = listOf(
         correctAnswer = "Mengetuk",
         audioToSpeak = "敲",
         pictureOptions = listOf(
-            PictureOption("u57_s7_p1_opt1_1", "Mengetuk", "", R.drawable.art_fam_home, true),
             PictureOption("u57_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u57_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u57_s7_p1_opt1_1", "Mengetuk", "", R.drawable.art_fam_home, true),
             PictureOption("u57_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -36,8 +36,8 @@ val bab57Stage7Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u57_s7_p1_opt2_1", "Melempar / membuang", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u57_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u57_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u57_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u57_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u57_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab57Stage7Part2Exercises = listOf(
         correctAnswer = "Melempar / membuang",
         audioToSpeak = "扔",
         pictureOptions = listOf(
-            PictureOption("u57_s7_p2_opt1_1", "Melempar / membuang", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u57_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u57_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u57_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u57_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u57_s7_p2_opt1_1", "Melempar / membuang", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u57_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab57Stage7Part2Exercises = listOf(
         correctAnswer = "Mengetuk",
         audioToSpeak = "敲",
         pictureOptions = listOf(
-            PictureOption("u57_s7_p2_q2_pc1_opt1", "Mengetuk", "", R.drawable.art_fam_home, true),
-            PictureOption("u57_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u57_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u57_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u57_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u57_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u57_s7_p2_q2_pc1_opt1", "Mengetuk", "", R.drawable.art_fam_home, true)
         )
     ),
     Exercise(

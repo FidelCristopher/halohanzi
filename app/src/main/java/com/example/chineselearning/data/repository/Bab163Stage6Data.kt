@@ -17,10 +17,10 @@ val bab163Stage6Part1Exercises = listOf(
         correctAnswer = "Memilih",
         audioToSpeak = "挑",
         pictureOptions = listOf(
-            PictureOption("u163_s6_p1_opt1_1", "Memilih", "", R.drawable.art_food_noodles, true),
+            PictureOption("u163_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u163_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u163_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u163_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u163_s6_p1_opt1_1", "Memilih", "", R.drawable.art_food_noodles, true)
         )
     ),
 
@@ -168,8 +168,8 @@ val bab163Stage6Part2Exercises = listOf(
         audioToSpeak = "随手",
         pictureOptions = listOf(
             PictureOption("u163_s6_p2_opt1_1", "Sambil lalu / langsung", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u163_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u163_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u163_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u163_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -186,8 +186,8 @@ val bab163Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u163_s6_p2_opt2_1", "Hadir di tempat", "", R.drawable.art_sport_soccer, true),
             PictureOption("u163_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u163_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u163_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u163_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u163_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab163Stage6Part2Exercises = listOf(
         audioToSpeak = "挑",
         pictureOptions = listOf(
             PictureOption("u163_s6_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u163_s6_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u163_s6_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u163_s6_p2_q3_pc1_opt4", "Memilih", "", R.drawable.art_food_noodles, true)
+            PictureOption("u163_s6_p2_q3_pc1_opt4", "Memilih", "", R.drawable.art_food_noodles, true),
+            PictureOption("u163_s6_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

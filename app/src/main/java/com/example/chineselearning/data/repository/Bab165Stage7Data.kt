@@ -17,10 +17,10 @@ val bab165Stage7Part1Exercises = listOf(
         correctAnswer = "Menganggap sebagai",
         audioToSpeak = "当",
         pictureOptions = listOf(
-            PictureOption("u165_s7_p1_opt1_1", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
-            PictureOption("u165_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u165_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u165_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u165_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u165_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u165_s7_p1_opt1_1", "Menganggap sebagai", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab165Stage7Part2Exercises = listOf(
         correctAnswer = "Memperlakukan sebagai",
         audioToSpeak = "当成",
         pictureOptions = listOf(
-            PictureOption("u165_s7_p2_opt1_1", "Memperlakukan sebagai", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u165_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u165_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u165_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u165_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u165_s7_p2_opt1_1", "Memperlakukan sebagai", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab165Stage7Part2Exercises = listOf(
         correctAnswer = "Menganggap sebagai",
         audioToSpeak = "当",
         pictureOptions = listOf(
+            PictureOption("u165_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u165_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u165_s7_p2_q2_pc1_opt2", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
             PictureOption("u165_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u165_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u165_s7_p2_q2_pc1_opt2", "Menganggap sebagai", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

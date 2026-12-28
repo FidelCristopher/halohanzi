@@ -19,9 +19,9 @@ val bab44Stage3Part1Exercises = listOf(
         correctAnswer = "jiao (satuan uang formal)",
         audioToSpeak = "角",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p1_p1_1", "jiao (satuan uang formal)", "", R.drawable.art_law_court, true),
             PictureOption("u44_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u44_s3_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u44_s3_p1_p1_1", "jiao (satuan uang formal)", "", R.drawable.art_law_court, true),
             PictureOption("u44_s3_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
@@ -36,9 +36,9 @@ val bab44Stage3Part1Exercises = listOf(
         audioToSpeak = "毛",
         pictureOptions = listOf(
             PictureOption("u44_s3_p1_p2_1", "mao (satuan uang lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u44_s3_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u44_s3_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u44_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u44_s3_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -51,9 +51,9 @@ val bab44Stage3Part1Exercises = listOf(
         correctAnswer = "bank",
         audioToSpeak = "银行",
         pictureOptions = listOf(
+            PictureOption("u44_s3_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u44_s3_p1_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u44_s3_p1_q3_pc1_opt2", "bank", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u44_s3_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u44_s3_p1_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab44Stage3Part2Exercises = listOf(
         correctAnswer = "mao (satuan uang lisan)",
         audioToSpeak = "毛",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p2_p1_1", "mao (satuan uang lisan)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u44_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u44_s3_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u44_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u44_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u44_s3_p2_p1_1", "mao (satuan uang lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab44Stage3Part2Exercises = listOf(
         correctAnswer = "macam / jenis",
         audioToSpeak = "种",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p2_p2_1", "macam / jenis", "", R.drawable.art_nature_flower, true),
-            PictureOption("u44_s3_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u44_s3_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u44_s3_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u44_s3_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u44_s3_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u44_s3_p2_p2_1", "macam / jenis", "", R.drawable.art_nature_flower, true)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab44Stage3Part2Exercises = listOf(
         correctAnswer = "bank",
         audioToSpeak = "银行",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p2_q3_pc1_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u44_s3_p2_q3_pc1_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u44_s3_p2_q3_pc1_opt3", "bank", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s3_p2_q3_pc1_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u44_s3_p2_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -237,9 +237,9 @@ val bab44Stage3Part2Exercises = listOf(
         correctAnswer = "kartu bank / debit",
         audioToSpeak = "银行卡",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u44_s3_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u44_s3_p2_q3_pc2_opt3", "kartu bank / debit", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s3_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u44_s3_p2_q3_pc2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),

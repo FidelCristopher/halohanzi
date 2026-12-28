@@ -17,10 +17,10 @@ val bab198Stage5Part1Exercises = listOf(
         correctAnswer = "ketinggian di atas permukaa.",
         audioToSpeak = "海拔",
         pictureOptions = listOf(
-            PictureOption("u198_s5_p1_opt1_1", "ketinggian di atas permukaa.", "", R.drawable.art_pos_up, true),
-            PictureOption("u198_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u198_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u198_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u198_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u198_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u198_s5_p1_opt1_1", "ketinggian di atas permukaa.", "", R.drawable.art_pos_up, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab198Stage5Part1Exercises = listOf(
         correctAnswer = "permukaan laut",
         audioToSpeak = "海面",
         pictureOptions = listOf(
-            PictureOption("u198_s5_p1_opt2_1", "permukaan laut", "", R.drawable.art_nature_flower, true),
             PictureOption("u198_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u198_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u198_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u198_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u198_s5_p1_opt2_1", "permukaan laut", "", R.drawable.art_nature_flower, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab198Stage5Part1Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山顶",
         pictureOptions = listOf(
+            PictureOption("u198_s5_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u198_s5_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u198_s5_p1_q3_pc1_opt2", "puncak gunung", "", R.drawable.art_nature_flower, true),
-            PictureOption("u198_s5_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_food_tea, false),
-            PictureOption("u198_s5_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u198_s5_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab198Stage5Part2Exercises = listOf(
         correctAnswer = "permukaan laut",
         audioToSpeak = "海面",
         pictureOptions = listOf(
-            PictureOption("u198_s5_p2_opt1_1", "permukaan laut", "", R.drawable.art_nature_flower, true),
-            PictureOption("u198_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u198_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u198_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u198_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u198_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u198_s5_p2_opt1_1", "permukaan laut", "", R.drawable.art_nature_flower, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab198Stage5Part2Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山顶",
         pictureOptions = listOf(
+            PictureOption("u198_s5_p2_opt2_4", "bunga", "", R.drawable.art_food_tea, false),
             PictureOption("u198_s5_p2_opt2_1", "puncak gunung", "", R.drawable.art_nature_flower, true),
-            PictureOption("u198_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u198_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u198_s5_p2_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
+            PictureOption("u198_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab198Stage5Part2Exercises = listOf(
         audioToSpeak = "海拔",
         pictureOptions = listOf(
             PictureOption("u198_s5_p2_q3_pc1_opt1", "ketinggian di atas permukaa.", "", R.drawable.art_pos_up, true),
-            PictureOption("u198_s5_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u198_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u198_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u198_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u198_s5_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab204Stage4Part1Exercises = listOf(
         correctAnswer = "ritme / irama",
         audioToSpeak = "节奏",
         pictureOptions = listOf(
-            PictureOption("u204_s4_p1_opt1_1", "ritme / irama", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u204_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u204_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u204_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u204_s4_p1_opt1_1", "ritme / irama", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u204_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab204Stage4Part1Exercises = listOf(
         audioToSpeak = "情节",
         pictureOptions = listOf(
             PictureOption("u204_s4_p1_opt2_1", "alur cerita / plot", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u204_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u204_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u204_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u204_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u204_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab204Stage4Part1Exercises = listOf(
         correctAnswer = "suku kata",
         audioToSpeak = "音节",
         pictureOptions = listOf(
+            PictureOption("u204_s4_p1_q3_pc1_opt3", "suku kata", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u204_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u204_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u204_s4_p1_q3_pc1_opt3", "suku kata", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u204_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -168,8 +168,8 @@ val bab204Stage4Part2Exercises = listOf(
         audioToSpeak = "情节",
         pictureOptions = listOf(
             PictureOption("u204_s4_p2_opt1_1", "alur cerita / plot", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u204_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u204_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u204_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u204_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab204Stage4Part2Exercises = listOf(
         correctAnswer = "suku kata",
         audioToSpeak = "音节",
         pictureOptions = listOf(
-            PictureOption("u204_s4_p2_opt2_1", "suku kata", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u204_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u204_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u204_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u204_s4_p2_opt2_1", "suku kata", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab204Stage4Part2Exercises = listOf(
         correctAnswer = "ritme / irama",
         audioToSpeak = "节奏",
         pictureOptions = listOf(
-            PictureOption("u204_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u204_s4_p2_q3_pc1_opt2", "ritme / irama", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u204_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u204_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u204_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u204_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u204_s4_p2_q3_pc1_opt2", "ritme / irama", "", R.drawable.art_digi_music_sing, true)
         )
     ),
     Exercise(

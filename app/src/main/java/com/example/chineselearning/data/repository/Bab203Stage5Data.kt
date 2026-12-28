@@ -17,9 +17,9 @@ val bab203Stage5Part1Exercises = listOf(
         correctAnswer = "selalu / sejak dulu",
         audioToSpeak = "一向",
         pictureOptions = listOf(
+            PictureOption("u203_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u203_s5_p1_opt1_1", "selalu / sejak dulu", "", R.drawable.art_gram_future, true),
             PictureOption("u203_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u203_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u203_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab203Stage5Part1Exercises = listOf(
         correctAnswer = "agar / supaya",
         audioToSpeak = "以便",
         pictureOptions = listOf(
-            PictureOption("u203_s5_p1_opt2_1", "agar / supaya", "", R.drawable.art_gram_future, true),
-            PictureOption("u203_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u203_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u203_s5_p1_opt2_1", "agar / supaya", "", R.drawable.art_gram_future, true),
             PictureOption("u203_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab203Stage5Part1Exercises = listOf(
         audioToSpeak = "患者",
         pictureOptions = listOf(
             PictureOption("u203_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u203_s5_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u203_s5_p1_q3_pc1_opt2", "pasien / penderita", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u203_s5_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u203_s5_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u203_s5_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab203Stage5Part2Exercises = listOf(
         audioToSpeak = "以便",
         pictureOptions = listOf(
             PictureOption("u203_s5_p2_opt1_1", "agar / supaya", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u203_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u203_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u203_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u203_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u203_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab203Stage5Part2Exercises = listOf(
         audioToSpeak = "患者",
         pictureOptions = listOf(
             PictureOption("u203_s5_p2_opt2_1", "pasien / penderita", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u203_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u203_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u203_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u203_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab203Stage5Part2Exercises = listOf(
         correctAnswer = "selalu / sejak dulu",
         audioToSpeak = "一向",
         pictureOptions = listOf(
-            PictureOption("u203_s5_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u203_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u203_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u203_s5_p2_q3_pc1_opt4", "selalu / sejak dulu", "", R.drawable.art_gram_future, true)
+            PictureOption("u203_s5_p2_q3_pc1_opt4", "selalu / sejak dulu", "", R.drawable.art_gram_future, true),
+            PictureOption("u203_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u203_s5_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

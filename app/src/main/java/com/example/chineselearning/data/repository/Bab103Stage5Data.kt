@@ -17,10 +17,10 @@ val bab103Stage5Part1Exercises = listOf(
         correctAnswer = "Meskipun / sekalipun",
         audioToSpeak = "即使",
         pictureOptions = listOf(
-            PictureOption("u103_s5_p1_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
-            PictureOption("u103_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u103_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u103_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u103_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u103_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u103_s5_p1_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab103Stage5Part1Exercises = listOf(
         correctAnswer = "Meskipun / jangan ragu",
         audioToSpeak = "尽管",
         pictureOptions = listOf(
-            PictureOption("u103_s5_p1_opt2_1", "Meskipun / jangan ragu", "", R.drawable.art_weather_snow, true),
-            PictureOption("u103_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u103_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u103_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u103_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u103_s5_p1_opt2_1", "Meskipun / jangan ragu", "", R.drawable.art_weather_snow, true),
+            PictureOption("u103_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab103Stage5Part1Exercises = listOf(
         correctAnswer = "Sedangkan / namun",
         audioToSpeak = "而",
         pictureOptions = listOf(
-            PictureOption("u103_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u103_s5_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u103_s5_p1_q3_pc1_opt4", "Sedangkan / namun", "", R.drawable.art_etq_bow, true),
             PictureOption("u103_s5_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u103_s5_p1_q3_pc1_opt4", "Sedangkan / namun", "", R.drawable.art_etq_bow, true)
+            PictureOption("u103_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u103_s5_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab103Stage5Part2Exercises = listOf(
         correctAnswer = "Meskipun / jangan ragu",
         audioToSpeak = "尽管",
         pictureOptions = listOf(
-            PictureOption("u103_s5_p2_opt1_1", "Meskipun / jangan ragu", "", R.drawable.art_weather_snow, true),
             PictureOption("u103_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u103_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u103_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u103_s5_p2_opt1_1", "Meskipun / jangan ragu", "", R.drawable.art_weather_snow, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab103Stage5Part2Exercises = listOf(
         correctAnswer = "Sedangkan / namun",
         audioToSpeak = "而",
         pictureOptions = listOf(
-            PictureOption("u103_s5_p2_opt2_1", "Sedangkan / namun", "", R.drawable.art_etq_bow, true),
-            PictureOption("u103_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u103_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u103_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u103_s5_p2_opt2_1", "Sedangkan / namun", "", R.drawable.art_etq_bow, true),
             PictureOption("u103_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -202,8 +202,8 @@ val bab103Stage5Part2Exercises = listOf(
         audioToSpeak = "即使",
         pictureOptions = listOf(
             PictureOption("u103_s5_p2_q3_pc1_opt1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
-            PictureOption("u103_s5_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u103_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u103_s5_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u103_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),

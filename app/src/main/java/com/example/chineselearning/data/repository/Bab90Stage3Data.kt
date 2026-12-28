@@ -17,10 +17,10 @@ val bab90Stage3Part1Exercises = listOf(
         correctAnswer = "Cantik / indah",
         audioToSpeak = "美",
         pictureOptions = listOf(
-            PictureOption("u90_s3_p1_opt1_1", "Cantik / indah", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u90_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u90_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u90_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u90_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u90_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u90_s3_p1_opt1_1", "Cantik / indah", "", R.drawable.art_hobby_painting, true)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab90Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u90_s3_p1_opt2_1", "Cantik / jelita", "", R.drawable.art_hobby_painting, true),
             PictureOption("u90_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u90_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u90_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u90_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u90_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab90Stage3Part1Exercises = listOf(
         correctAnswer = "Indah / luar biasa",
         audioToSpeak = "美好",
         pictureOptions = listOf(
-            PictureOption("u90_s3_p1_q3_pc1_opt1", "Indah / luar biasa", "", R.drawable.art_hobby_painting, true),
             PictureOption("u90_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u90_s3_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u90_s3_p1_q3_pc1_opt1", "Indah / luar biasa", "", R.drawable.art_hobby_painting, true),
             PictureOption("u90_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab90Stage3Part2Exercises = listOf(
         correctAnswer = "Cantik / jelita",
         audioToSpeak = "美丽",
         pictureOptions = listOf(
-            PictureOption("u90_s3_p2_opt1_1", "Cantik / jelita", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u90_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u90_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u90_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u90_s3_p2_opt1_1", "Cantik / jelita", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u90_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u90_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab90Stage3Part2Exercises = listOf(
         correctAnswer = "Indah / luar biasa",
         audioToSpeak = "美好",
         pictureOptions = listOf(
+            PictureOption("u90_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u90_s3_p2_opt2_1", "Indah / luar biasa", "", R.drawable.art_hobby_painting, true),
             PictureOption("u90_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u90_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u90_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u90_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab90Stage3Part2Exercises = listOf(
         correctAnswer = "Cantik / indah",
         audioToSpeak = "美",
         pictureOptions = listOf(
+            PictureOption("u90_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u90_s3_p2_q3_pc1_opt1", "Cantik / indah", "", R.drawable.art_hobby_painting, true),
             PictureOption("u90_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u90_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u90_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),

@@ -17,9 +17,9 @@ val bab92Stage6Part1Exercises = listOf(
         correctAnswer = "Semula / sebenarnya",
         audioToSpeak = "本来",
         pictureOptions = listOf(
-            PictureOption("u92_s6_p1_opt1_1", "Semula / sebenarnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u92_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u92_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u92_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u92_s6_p1_opt1_1", "Semula / sebenarnya", "", R.drawable.art_pos_front, true),
             PictureOption("u92_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab92Stage6Part1Exercises = listOf(
         correctAnswer = "Ternyata / semula",
         audioToSpeak = "原来",
         pictureOptions = listOf(
+            PictureOption("u92_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u92_s6_p1_opt2_1", "Ternyata / semula", "", R.drawable.art_pos_front, true),
-            PictureOption("u92_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u92_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u92_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u92_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab92Stage6Part2Exercises = listOf(
         correctAnswer = "Ternyata / semula",
         audioToSpeak = "原来",
         pictureOptions = listOf(
-            PictureOption("u92_s6_p2_opt1_1", "Ternyata / semula", "", R.drawable.art_pos_front, true),
-            PictureOption("u92_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u92_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u92_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u92_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u92_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u92_s6_p2_opt1_1", "Ternyata / semula", "", R.drawable.art_pos_front, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab92Stage6Part2Exercises = listOf(
         correctAnswer = "Semula / sebenarnya",
         audioToSpeak = "本来",
         pictureOptions = listOf(
+            PictureOption("u92_s6_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u92_s6_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u92_s6_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u92_s6_p2_q2_pc1_opt3", "Semula / sebenarnya", "", R.drawable.art_pos_front, true),
-            PictureOption("u92_s6_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u92_s6_p2_q2_pc1_opt3", "Semula / sebenarnya", "", R.drawable.art_pos_front, true)
         )
     ),
     Exercise(

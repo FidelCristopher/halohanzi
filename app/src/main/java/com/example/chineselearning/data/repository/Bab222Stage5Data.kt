@@ -18,9 +18,9 @@ val bab222Stage5Part1Exercises = listOf(
         audioToSpeak = "采购",
         pictureOptions = listOf(
             PictureOption("u222_s5_p1_opt1_1", "pengadaan / belanja borongan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u222_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u222_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u222_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u222_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u222_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab222Stage5Part1Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "采纳",
         pictureOptions = listOf(
-            PictureOption("u222_s5_p1_opt2_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u222_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u222_s5_p1_opt2_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u222_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u222_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -51,10 +51,10 @@ val bab222Stage5Part1Exercises = listOf(
         correctAnswer = "tabungan / menabung",
         audioToSpeak = "储蓄",
         pictureOptions = listOf(
-            PictureOption("u222_s5_p1_q3_pc1_opt1", "tabungan / menabung", "", R.drawable.art_yuan_currency, true),
             PictureOption("u222_s5_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u222_s5_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u222_s5_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u222_s5_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u222_s5_p1_q3_pc1_opt1", "tabungan / menabung", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u222_s5_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab222Stage5Part2Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "采纳",
         pictureOptions = listOf(
-            PictureOption("u222_s5_p2_opt1_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u222_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u222_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u222_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u222_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u222_s5_p2_opt1_1", "menerima", "", R.drawable.art_etq_gift, true)
         )
     ),
 
@@ -186,8 +186,8 @@ val bab222Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u222_s5_p2_opt2_1", "tabungan / menabung", "", R.drawable.art_yuan_currency, true),
             PictureOption("u222_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u222_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u222_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u222_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u222_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab222Stage5Part2Exercises = listOf(
         audioToSpeak = "采购",
         pictureOptions = listOf(
             PictureOption("u222_s5_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u222_s5_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u222_s5_p2_q3_pc1_opt3", "pengadaan / belanja borongan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u222_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u222_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u222_s5_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

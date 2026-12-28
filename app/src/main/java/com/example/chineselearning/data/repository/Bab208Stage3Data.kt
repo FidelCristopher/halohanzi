@@ -19,8 +19,8 @@ val bab208Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u208_s3_p1_opt1_1", "meradang", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u208_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u208_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u208_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u208_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab208Stage3Part1Exercises = listOf(
         correctAnswer = "peradangan",
         audioToSpeak = "炎症",
         pictureOptions = listOf(
-            PictureOption("u208_s3_p1_opt2_1", "peradangan", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u208_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u208_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u208_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u208_s3_p1_opt2_1", "peradangan", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab208Stage3Part1Exercises = listOf(
         correctAnswer = "pneumonia / radang paru-paru",
         audioToSpeak = "肺炎",
         pictureOptions = listOf(
-            PictureOption("u208_s3_p1_q3_pc1_opt1", "pneumonia / radang paru-paru", "", R.drawable.art_med_headache, true),
-            PictureOption("u208_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u208_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u208_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u208_s3_p1_q3_pc1_opt1", "pneumonia / radang paru-paru", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab208Stage3Part2Exercises = listOf(
         correctAnswer = "pneumonia / radang paru-paru",
         audioToSpeak = "肺炎",
         pictureOptions = listOf(
-            PictureOption("u208_s3_p2_opt2_1", "pneumonia / radang paru-paru", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u208_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u208_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u208_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u208_s3_p2_opt2_1", "pneumonia / radang paru-paru", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab208Stage3Part2Exercises = listOf(
         audioToSpeak = "发炎",
         pictureOptions = listOf(
             PictureOption("u208_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u208_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u208_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u208_s3_p2_q3_pc1_opt4", "meradang", "", R.drawable.art_med_headache, true)
+            PictureOption("u208_s3_p2_q3_pc1_opt4", "meradang", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

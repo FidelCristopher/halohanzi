@@ -17,9 +17,9 @@ val bab186Stage4Part1Exercises = listOf(
         correctAnswer = "lembut / penyayang",
         audioToSpeak = "温柔",
         pictureOptions = listOf(
-            PictureOption("u186_s4_p1_opt1_1", "lembut / penyayang", "", R.drawable.art_rel_couple, true),
             PictureOption("u186_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u186_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u186_s4_p1_opt1_1", "lembut / penyayang", "", R.drawable.art_rel_couple, true),
             PictureOption("u186_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab186Stage4Part1Exercises = listOf(
         correctAnswer = "merasa iba / sayang sekali",
         audioToSpeak = "心疼",
         pictureOptions = listOf(
+            PictureOption("u186_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u186_s4_p1_opt2_1", "merasa iba / sayang sekali", "", R.drawable.art_rel_care, true),
             PictureOption("u186_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u186_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u186_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u186_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab186Stage4Part1Exercises = listOf(
         correctAnswer = "menopang / bertahan",
         audioToSpeak = "支撑",
         pictureOptions = listOf(
-            PictureOption("u186_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u186_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u186_s4_p1_q3_pc1_opt4", "menopang / bertahan", "", R.drawable.art_rel_care, true),
             PictureOption("u186_s4_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u186_s4_p1_q3_pc1_opt4", "menopang / bertahan", "", R.drawable.art_rel_care, true)
+            PictureOption("u186_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u186_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -168,8 +168,8 @@ val bab186Stage4Part2Exercises = listOf(
         audioToSpeak = "心疼",
         pictureOptions = listOf(
             PictureOption("u186_s4_p2_opt1_1", "merasa iba / sayang sekali", "", R.drawable.art_rel_care, true),
-            PictureOption("u186_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u186_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u186_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u186_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab186Stage4Part2Exercises = listOf(
         correctAnswer = "menopang / bertahan",
         audioToSpeak = "支撑",
         pictureOptions = listOf(
-            PictureOption("u186_s4_p2_opt2_1", "menopang / bertahan", "", R.drawable.art_rel_care, true),
             PictureOption("u186_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u186_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u186_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u186_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u186_s4_p2_opt2_1", "menopang / bertahan", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab186Stage4Part2Exercises = listOf(
         audioToSpeak = "温柔",
         pictureOptions = listOf(
             PictureOption("u186_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u186_s4_p2_q3_pc1_opt2", "lembut / penyayang", "", R.drawable.art_rel_couple, true),
+            PictureOption("u186_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u186_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u186_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u186_s4_p2_q3_pc1_opt2", "lembut / penyayang", "", R.drawable.art_rel_couple, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab108Stage5Part1Exercises = listOf(
         correctAnswer = "Harapan / impian",
         audioToSpeak = "愿望",
         pictureOptions = listOf(
-            PictureOption("u108_s5_p1_opt1_1", "Harapan / impian", "", R.drawable.art_gram_future, true),
             PictureOption("u108_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u108_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u108_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u108_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u108_s5_p1_opt1_1", "Harapan / impian", "", R.drawable.art_gram_future, true)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab108Stage5Part1Exercises = listOf(
         correctAnswer = "Menjenguk / mengunjungi",
         audioToSpeak = "看望",
         pictureOptions = listOf(
-            PictureOption("u108_s5_p1_opt2_1", "Menjenguk / mengunjungi", "", R.drawable.art_gram_future, true),
             PictureOption("u108_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u108_s5_p1_opt2_1", "Menjenguk / mengunjungi", "", R.drawable.art_gram_future, true),
             PictureOption("u108_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u108_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -150,9 +150,9 @@ val bab108Stage5Part2Exercises = listOf(
         correctAnswer = "Menjenguk / mengunjungi",
         audioToSpeak = "看望",
         pictureOptions = listOf(
+            PictureOption("u108_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u108_s5_p2_opt1_1", "Menjenguk / mengunjungi", "", R.drawable.art_gram_future, true),
             PictureOption("u108_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u108_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u108_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab108Stage5Part2Exercises = listOf(
         correctAnswer = "Harapan / impian",
         audioToSpeak = "愿望",
         pictureOptions = listOf(
-            PictureOption("u108_s5_p2_q2_pc1_opt1", "Harapan / impian", "", R.drawable.art_gram_future, true),
+            PictureOption("u108_s5_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s5_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u108_s5_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u108_s5_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u108_s5_p2_q2_pc1_opt1", "Harapan / impian", "", R.drawable.art_gram_future, true)
         )
     ),
     Exercise(

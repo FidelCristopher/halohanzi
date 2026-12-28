@@ -17,10 +17,10 @@ val bab206Stage4Part1Exercises = listOf(
         correctAnswer = "sakelar / tombol on-off",
         audioToSpeak = "开关",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p1_opt1_1", "sakelar / tombol on-off", "", R.drawable.art_fam_room, true),
             PictureOption("u206_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u206_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u206_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u206_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u206_s4_p1_opt1_1", "sakelar / tombol on-off", "", R.drawable.art_fam_room, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab206Stage4Part1Exercises = listOf(
         correctAnswer = "pemanas air (water heater)",
         audioToSpeak = "热水器",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p1_opt2_1", "pemanas air (water heater)", "", R.drawable.art_food_water, true),
-            PictureOption("u206_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u206_s4_p1_opt2_3", "air", "", R.drawable.art_food_cake, false),
-            PictureOption("u206_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u206_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u206_s4_p1_opt2_1", "pemanas air (water heater)", "", R.drawable.art_food_water, true),
+            PictureOption("u206_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab206Stage4Part1Exercises = listOf(
         correctAnswer = "porselen / keramik",
         audioToSpeak = "瓷器",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p1_q3_pc1_opt1", "porselen / keramik", "", R.drawable.art_food_cup, true),
+            PictureOption("u206_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u206_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u206_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u206_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u206_s4_p1_q3_pc1_opt1", "porselen / keramik", "", R.drawable.art_food_cup, true),
+            PictureOption("u206_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab206Stage4Part2Exercises = listOf(
         correctAnswer = "pemanas air (water heater)",
         audioToSpeak = "热水器",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p2_opt1_1", "pemanas air (water heater)", "", R.drawable.art_food_water, true),
             PictureOption("u206_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u206_s4_p2_opt1_1", "pemanas air (water heater)", "", R.drawable.art_food_water, true),
             PictureOption("u206_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u206_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -184,10 +184,10 @@ val bab206Stage4Part2Exercises = listOf(
         correctAnswer = "porselen / keramik",
         audioToSpeak = "瓷器",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p2_opt2_1", "porselen / keramik", "", R.drawable.art_food_cup, true),
             PictureOption("u206_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u206_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u206_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u206_s4_p2_opt2_1", "porselen / keramik", "", R.drawable.art_food_cup, true),
+            PictureOption("u206_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u206_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab206Stage4Part2Exercises = listOf(
         correctAnswer = "sakelar / tombol on-off",
         audioToSpeak = "开关",
         pictureOptions = listOf(
-            PictureOption("u206_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u206_s4_p2_q3_pc1_opt2", "sakelar / tombol on-off", "", R.drawable.art_fam_room, true),
+            PictureOption("u206_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u206_s4_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u206_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u206_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u206_s4_p2_q3_pc1_opt2", "sakelar / tombol on-off", "", R.drawable.art_fam_room, true)
         )
     ),
     Exercise(

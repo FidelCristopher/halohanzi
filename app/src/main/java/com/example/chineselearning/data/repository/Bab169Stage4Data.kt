@@ -17,10 +17,10 @@ val bab169Stage4Part1Exercises = listOf(
         correctAnswer = "Mengoreksi / membetulkan",
         audioToSpeak = "改正",
         pictureOptions = listOf(
-            PictureOption("u169_s4_p1_opt1_1", "Mengoreksi / membetulkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u169_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u169_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u169_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u169_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u169_s4_p1_opt1_1", "Mengoreksi / membetulkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u169_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab169Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u169_s4_p1_opt2_1", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u169_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u169_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u169_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u169_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u169_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab169Stage4Part2Exercises = listOf(
         audioToSpeak = "修改",
         pictureOptions = listOf(
             PictureOption("u169_s4_p2_opt1_1", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u169_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u169_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u169_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u169_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u169_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -167,8 +167,8 @@ val bab169Stage4Part2Exercises = listOf(
         correctAnswer = "Mengoreksi / membetulkan",
         audioToSpeak = "改正",
         pictureOptions = listOf(
-            PictureOption("u169_s4_p2_q2_pc1_opt1", "Mengoreksi / membetulkan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u169_s4_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u169_s4_p2_q2_pc1_opt1", "Mengoreksi / membetulkan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u169_s4_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u169_s4_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )

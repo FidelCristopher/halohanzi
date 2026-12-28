@@ -17,10 +17,10 @@ val bab124Stage6Part1Exercises = listOf(
         correctAnswer = "Mendalam",
         audioToSpeak = "深刻",
         pictureOptions = listOf(
-            PictureOption("u124_s6_p1_opt1_1", "Mendalam", "", R.drawable.art_time_clock, true),
-            PictureOption("u124_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u124_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u124_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u124_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u124_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u124_s6_p1_opt1_1", "Mendalam", "", R.drawable.art_time_clock, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab124Stage6Part1Exercises = listOf(
         audioToSpeak = "浅",
         pictureOptions = listOf(
             PictureOption("u124_s6_p1_opt2_1", "Dangkal / tipis", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u124_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u124_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u124_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u124_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u124_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab124Stage6Part1Exercises = listOf(
         correctAnswer = "Detail / rincian",
         audioToSpeak = "细节",
         pictureOptions = listOf(
+            PictureOption("u124_s6_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s6_p1_q3_pc1_opt1", "Detail / rincian", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u124_s6_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u124_s6_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u124_s6_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u124_s6_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab124Stage6Part2Exercises = listOf(
         correctAnswer = "Dangkal / tipis",
         audioToSpeak = "浅",
         pictureOptions = listOf(
+            PictureOption("u124_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u124_s6_p2_opt1_1", "Dangkal / tipis", "", R.drawable.art_cal_today, true),
             PictureOption("u124_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u124_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u124_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u124_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab124Stage6Part2Exercises = listOf(
         correctAnswer = "Detail / rincian",
         audioToSpeak = "细节",
         pictureOptions = listOf(
-            PictureOption("u124_s6_p2_opt2_1", "Detail / rincian", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u124_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u124_s6_p2_opt2_1", "Detail / rincian", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u124_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -202,8 +202,8 @@ val bab124Stage6Part2Exercises = listOf(
         audioToSpeak = "深刻",
         pictureOptions = listOf(
             PictureOption("u124_s6_p2_q3_pc1_opt1", "Mendalam", "", R.drawable.art_time_clock, true),
-            PictureOption("u124_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u124_s6_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u124_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u124_s6_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),

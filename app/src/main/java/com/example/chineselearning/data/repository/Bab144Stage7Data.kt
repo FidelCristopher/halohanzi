@@ -18,8 +18,8 @@ val bab144Stage7Part1Exercises = listOf(
         audioToSpeak = "本地",
         pictureOptions = listOf(
             PictureOption("u144_s7_p1_opt1_1", "lokal, daerah sendiri", "", R.drawable.art_tour_travel, true),
-            PictureOption("u144_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u144_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u144_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u144_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,9 +34,9 @@ val bab144Stage7Part1Exercises = listOf(
         correctAnswer = "setempat, daerah tersebut",
         audioToSpeak = "当地",
         pictureOptions = listOf(
+            PictureOption("u144_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u144_s7_p1_opt2_1", "setempat, daerah tersebut", "", R.drawable.art_tour_travel, true),
             PictureOption("u144_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u144_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u144_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -150,10 +150,10 @@ val bab144Stage7Part2Exercises = listOf(
         correctAnswer = "setempat, daerah tersebut",
         audioToSpeak = "当地",
         pictureOptions = listOf(
-            PictureOption("u144_s7_p2_opt1_1", "setempat, daerah tersebut", "", R.drawable.art_tour_travel, true),
-            PictureOption("u144_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u144_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u144_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u144_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u144_s7_p2_opt1_1", "setempat, daerah tersebut", "", R.drawable.art_tour_travel, true),
+            PictureOption("u144_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab144Stage7Part2Exercises = listOf(
         correctAnswer = "lokal, daerah sendiri",
         audioToSpeak = "本地",
         pictureOptions = listOf(
+            PictureOption("u144_s7_p2_q2_pc1_opt4", "lokal, daerah sendiri", "", R.drawable.art_tour_travel, true),
             PictureOption("u144_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u144_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u144_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u144_s7_p2_q2_pc1_opt4", "lokal, daerah sendiri", "", R.drawable.art_tour_travel, true)
+            PictureOption("u144_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

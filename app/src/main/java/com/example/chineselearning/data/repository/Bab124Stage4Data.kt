@@ -17,10 +17,10 @@ val bab124Stage4Part1Exercises = listOf(
         correctAnswer = "Tahun itu / masa lalu",
         audioToSpeak = "当年",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_opt1_1", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u124_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u124_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u124_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u124_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u124_s4_p1_opt1_1", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab124Stage4Part1Exercises = listOf(
         correctAnswer = "Saat ini / sekarang",
         audioToSpeak = "如今",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_opt2_1", "Saat ini / sekarang", "", R.drawable.art_edu_study, true),
+            PictureOption("u124_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u124_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u124_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u124_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u124_s4_p1_opt2_1", "Saat ini / sekarang", "", R.drawable.art_edu_study, true),
+            PictureOption("u124_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab124Stage4Part1Exercises = listOf(
         correctAnswer = "Momen / selalu",
         audioToSpeak = "时刻",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u124_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u124_s4_p1_q3_pc1_opt3", "Momen / selalu", "", R.drawable.art_time_clock, true),
-            PictureOption("u124_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u124_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u124_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u124_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab124Stage4Part2Exercises = listOf(
         correctAnswer = "Saat ini / sekarang",
         audioToSpeak = "如今",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p2_opt1_1", "Saat ini / sekarang", "", R.drawable.art_edu_classroom, true),
             PictureOption("u124_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u124_s4_p2_opt1_1", "Saat ini / sekarang", "", R.drawable.art_edu_classroom, true),
             PictureOption("u124_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u124_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -184,10 +184,10 @@ val bab124Stage4Part2Exercises = listOf(
         correctAnswer = "Momen / selalu",
         audioToSpeak = "时刻",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p2_opt2_1", "Momen / selalu", "", R.drawable.art_time_clock, true),
-            PictureOption("u124_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u124_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u124_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u124_s4_p2_opt2_1", "Momen / selalu", "", R.drawable.art_time_clock, true),
+            PictureOption("u124_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u124_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab124Stage4Part2Exercises = listOf(
         audioToSpeak = "当年",
         pictureOptions = listOf(
             PictureOption("u124_s4_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u124_s4_p2_q3_pc1_opt2", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u124_s4_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u124_s4_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u124_s4_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u124_s4_p2_q3_pc1_opt2", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true)
         )
     ),
     Exercise(

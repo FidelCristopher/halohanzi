@@ -17,8 +17,8 @@ val bab121Stage6Part1Exercises = listOf(
         correctAnswer = "Mandiri",
         audioToSpeak = "独立",
         pictureOptions = listOf(
-            PictureOption("u121_s6_p1_opt1_1", "Mandiri", "", R.drawable.art_person_single, true),
             PictureOption("u121_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u121_s6_p1_opt1_1", "Mandiri", "", R.drawable.art_person_single, true),
             PictureOption("u121_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u121_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -36,8 +36,8 @@ val bab121Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u121_s6_p1_opt2_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u121_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u121_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u121_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u121_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u121_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -150,9 +150,9 @@ val bab121Stage6Part2Exercises = listOf(
         correctAnswer = "Hebat / luar biasa",
         audioToSpeak = "了不起",
         pictureOptions = listOf(
-            PictureOption("u121_s6_p2_opt1_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u121_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u121_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u121_s6_p2_opt1_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u121_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab121Stage6Part2Exercises = listOf(
         correctAnswer = "Mandiri",
         audioToSpeak = "独立",
         pictureOptions = listOf(
+            PictureOption("u121_s6_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u121_s6_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u121_s6_p2_q2_pc1_opt2", "Mandiri", "", R.drawable.art_person_single, true),
-            PictureOption("u121_s6_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u121_s6_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u121_s6_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

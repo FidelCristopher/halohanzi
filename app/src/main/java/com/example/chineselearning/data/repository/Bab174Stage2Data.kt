@@ -17,9 +17,9 @@ val bab174Stage2Part1Exercises = listOf(
         correctAnswer = "Tradisi / tradisional",
         audioToSpeak = "传统",
         pictureOptions = listOf(
+            PictureOption("u174_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u174_s2_p1_opt1_1", "Tradisi / tradisional", "", R.drawable.art_hobby_painting, true),
             PictureOption("u174_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u174_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u174_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab174Stage2Part1Exercises = listOf(
         correctAnswer = "Adat istiadat",
         audioToSpeak = "风俗",
         pictureOptions = listOf(
-            PictureOption("u174_s2_p1_opt2_1", "Adat istiadat", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u174_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u174_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u174_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u174_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u174_s2_p1_opt2_1", "Adat istiadat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u174_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab174Stage2Part1Exercises = listOf(
         correctAnswer = "Legenda / konon",
         audioToSpeak = "传说",
         pictureOptions = listOf(
-            PictureOption("u174_s2_p1_q3_pc1_opt1", "Legenda / konon", "", R.drawable.art_body_mouth, true),
             PictureOption("u174_s2_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u174_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u174_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u174_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u174_s2_p1_q3_pc1_opt1", "Legenda / konon", "", R.drawable.art_body_mouth, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab174Stage2Part2Exercises = listOf(
         correctAnswer = "Adat istiadat",
         audioToSpeak = "风俗",
         pictureOptions = listOf(
-            PictureOption("u174_s2_p2_opt1_1", "Adat istiadat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u174_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u174_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u174_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u174_s2_p2_opt1_1", "Adat istiadat", "", R.drawable.art_hobby_painting, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab174Stage2Part2Exercises = listOf(
         correctAnswer = "Tradisi / tradisional",
         audioToSpeak = "传统",
         pictureOptions = listOf(
-            PictureOption("u174_s2_p2_q3_pc1_opt1", "Tradisi / tradisional", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u174_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u174_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u174_s2_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u174_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u174_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u174_s2_p2_q3_pc1_opt1", "Tradisi / tradisional", "", R.drawable.art_hobby_painting, true)
         )
     ),
     Exercise(

@@ -19,10 +19,10 @@ val bab50Stage6Part1Exercises = listOf(
         correctAnswer = "baru saja",
         audioToSpeak = "刚",
         pictureOptions = listOf(
-            PictureOption("u50_s6_p1_p1_1", "baru saja", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u50_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u50_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u50_s6_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u50_s6_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u50_s6_p1_p1_1", "baru saja", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u50_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -36,8 +36,8 @@ val bab50Stage6Part1Exercises = listOf(
         audioToSpeak = "刚刚",
         pictureOptions = listOf(
             PictureOption("u50_s6_p1_p2_1", "baru saja", "", R.drawable.art_edu_study, true),
-            PictureOption("u50_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u50_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u50_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u50_s6_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
@@ -51,9 +51,9 @@ val bab50Stage6Part1Exercises = listOf(
         correctAnswer = "dahulu / sebelum",
         audioToSpeak = "以前",
         pictureOptions = listOf(
-            PictureOption("u50_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u50_s6_p1_q3_pc1_opt2", "dahulu / sebelum", "", R.drawable.art_pos_front, true),
             PictureOption("u50_s6_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u50_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u50_s6_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -67,10 +67,10 @@ val bab50Stage6Part1Exercises = listOf(
         correctAnswer = "setelah / kelak",
         audioToSpeak = "以后",
         pictureOptions = listOf(
-            PictureOption("u50_s6_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u50_s6_p1_q3_pc2_opt4", "setelah / kelak", "", R.drawable.art_pos_back, true),
             PictureOption("u50_s6_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u50_s6_p1_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u50_s6_p1_q3_pc2_opt4", "setelah / kelak", "", R.drawable.art_pos_back, true)
+            PictureOption("u50_s6_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u50_s6_p1_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab50Stage6Part2Exercises = listOf(
         correctAnswer = "baru saja",
         audioToSpeak = "刚刚",
         pictureOptions = listOf(
-            PictureOption("u50_s6_p2_p1_1", "baru saja", "", R.drawable.art_tour_travel, true),
             PictureOption("u50_s6_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u50_s6_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u50_s6_p2_p1_1", "baru saja", "", R.drawable.art_tour_travel, true),
             PictureOption("u50_s6_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
@@ -206,9 +206,9 @@ val bab50Stage6Part2Exercises = listOf(
         audioToSpeak = "马上",
         pictureOptions = listOf(
             PictureOption("u50_s6_p2_p2_1", "segera / sebentar lagi", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u50_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u50_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u50_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u50_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u50_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab50Stage6Part2Exercises = listOf(
         correctAnswer = "dahulu / sebelum",
         audioToSpeak = "以前",
         pictureOptions = listOf(
+            PictureOption("u50_s6_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u50_s6_p2_q3_pc1_opt1", "dahulu / sebelum", "", R.drawable.art_pos_front, true),
             PictureOption("u50_s6_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u50_s6_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u50_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab50Stage6Part2Exercises = listOf(
         correctAnswer = "setelah / kelak",
         audioToSpeak = "以后",
         pictureOptions = listOf(
-            PictureOption("u50_s6_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u50_s6_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u50_s6_p2_q3_pc2_opt3", "setelah / kelak", "", R.drawable.art_pos_back, true),
-            PictureOption("u50_s6_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u50_s6_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u50_s6_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u50_s6_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(

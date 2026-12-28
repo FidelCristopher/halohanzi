@@ -19,9 +19,9 @@ val bab260Stage1Part1Exercises = listOf(
         correctAnswer = "peradaban / beradab",
         audioToSpeak = "文明",
         pictureOptions = listOf(
-            PictureOption("u260_s1_p1_p1_1", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u260_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u260_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u260_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u260_s1_p1_p1_1", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
             PictureOption("u260_s1_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab260Stage1Part1Exercises = listOf(
         correctAnswer = "benda cagar budaya / artefak",
         audioToSpeak = "文物",
         pictureOptions = listOf(
-            PictureOption("u260_s1_p1_p2_1", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
             PictureOption("u260_s1_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u260_s1_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u260_s1_p1_p2_1", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
             PictureOption("u260_s1_p1_p2_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab260Stage1Part1Exercises = listOf(
         correctAnswer = "situs bersejarah",
         audioToSpeak = "古迹",
         pictureOptions = listOf(
+            PictureOption("u260_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u260_s1_p1_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u260_s1_p1_q3_pc1_opt2", "situs bersejarah", "", R.drawable.art_digi_internet, true),
-            PictureOption("u260_s1_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u260_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u260_s1_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab260Stage1Part1Exercises = listOf(
         correctAnswer = "dinasti",
         audioToSpeak = "朝代",
         pictureOptions = listOf(
+            PictureOption("u260_s1_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u260_s1_p1_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u260_s1_p1_q3_pc2_opt2", "dinasti", "", R.drawable.art_pos_front, true),
-            PictureOption("u260_s1_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u260_s1_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u260_s1_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab260Stage1Part2Exercises = listOf(
         correctAnswer = "benda cagar budaya / artefak",
         audioToSpeak = "文物",
         pictureOptions = listOf(
-            PictureOption("u260_s1_p2_p1_1", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u260_s1_p2_p1_4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u260_s1_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u260_s1_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u260_s1_p2_p1_4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u260_s1_p2_p1_1", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab260Stage1Part2Exercises = listOf(
         correctAnswer = "situs bersejarah",
         audioToSpeak = "古迹",
         pictureOptions = listOf(
-            PictureOption("u260_s1_p2_p2_1", "situs bersejarah", "", R.drawable.art_digi_internet, true),
             PictureOption("u260_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u260_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u260_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u260_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u260_s1_p2_p2_1", "situs bersejarah", "", R.drawable.art_digi_internet, true),
+            PictureOption("u260_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab260Stage1Part2Exercises = listOf(
         correctAnswer = "peradaban / beradab",
         audioToSpeak = "文明",
         pictureOptions = listOf(
+            PictureOption("u260_s1_p2_q3_pc1_opt3", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
             PictureOption("u260_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u260_s1_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u260_s1_p2_q3_pc1_opt3", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
             PictureOption("u260_s1_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab260Stage1Part2Exercises = listOf(
         correctAnswer = "dinasti",
         audioToSpeak = "朝代",
         pictureOptions = listOf(
-            PictureOption("u260_s1_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u260_s1_p2_q3_pc2_opt2", "dinasti", "", R.drawable.art_pos_front, true),
+            PictureOption("u260_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u260_s1_p2_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u260_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u260_s1_p2_q3_pc2_opt2", "dinasti", "", R.drawable.art_pos_front, true),
+            PictureOption("u260_s1_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

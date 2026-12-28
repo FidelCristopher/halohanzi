@@ -17,10 +17,10 @@ val bab59Stage4Part1Exercises = listOf(
         correctAnswer = "Sabar",
         audioToSpeak = "耐心",
         pictureOptions = listOf(
-            PictureOption("u59_s4_p1_opt1_1", "Sabar", "", R.drawable.art_med_healthy, true),
             PictureOption("u59_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u59_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u59_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u59_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u59_s4_p1_opt1_1", "Sabar", "", R.drawable.art_med_healthy, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab59Stage4Part1Exercises = listOf(
         correctAnswer = "Teliti / cermat",
         audioToSpeak = "细心",
         pictureOptions = listOf(
-            PictureOption("u59_s4_p1_opt2_1", "Teliti / cermat", "", R.drawable.art_med_healthy, true),
-            PictureOption("u59_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u59_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u59_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u59_s4_p1_opt2_1", "Teliti / cermat", "", R.drawable.art_med_healthy, true),
             PictureOption("u59_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab59Stage4Part1Exercises = listOf(
         audioToSpeak = "仔细",
         pictureOptions = listOf(
             PictureOption("u59_s4_p1_q3_pc1_opt1", "Saksama / teliti", "", R.drawable.art_cal_today, true),
+            PictureOption("u59_s4_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u59_s4_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u59_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u59_s4_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u59_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,8 +167,8 @@ val bab59Stage4Part2Exercises = listOf(
         correctAnswer = "Teliti / cermat",
         audioToSpeak = "细心",
         pictureOptions = listOf(
-            PictureOption("u59_s4_p2_opt1_1", "Teliti / cermat", "", R.drawable.art_med_healthy, true),
             PictureOption("u59_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u59_s4_p2_opt1_1", "Teliti / cermat", "", R.drawable.art_med_healthy, true),
             PictureOption("u59_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u59_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -184,10 +184,10 @@ val bab59Stage4Part2Exercises = listOf(
         correctAnswer = "Saksama / teliti",
         audioToSpeak = "仔细",
         pictureOptions = listOf(
-            PictureOption("u59_s4_p2_opt2_1", "Saksama / teliti", "", R.drawable.art_cal_today, true),
             PictureOption("u59_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u59_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u59_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u59_s4_p2_opt2_1", "Saksama / teliti", "", R.drawable.art_cal_today, true),
+            PictureOption("u59_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u59_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab59Stage4Part2Exercises = listOf(
         correctAnswer = "Sabar",
         audioToSpeak = "耐心",
         pictureOptions = listOf(
-            PictureOption("u59_s4_p2_q3_pc1_opt1", "Sabar", "", R.drawable.art_med_healthy, true),
             PictureOption("u59_s4_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u59_s4_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u59_s4_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u59_s4_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u59_s4_p2_q3_pc1_opt1", "Sabar", "", R.drawable.art_med_healthy, true)
         )
     ),
     Exercise(

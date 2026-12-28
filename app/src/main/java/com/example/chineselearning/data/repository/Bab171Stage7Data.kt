@@ -18,9 +18,9 @@ val bab171Stage7Part1Exercises = listOf(
         audioToSpeak = "据说",
         pictureOptions = listOf(
             PictureOption("u171_s7_p1_opt1_1", "Kabarnya / konon", "", R.drawable.art_body_mouth, true),
-            PictureOption("u171_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u171_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u171_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u171_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u171_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab171Stage7Part1Exercises = listOf(
         correctAnswer = "Perlahan-lahan / berangsur",
         audioToSpeak = "渐渐",
         pictureOptions = listOf(
-            PictureOption("u171_s7_p1_opt2_1", "Perlahan-lahan / berangsur", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u171_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u171_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u171_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u171_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u171_s7_p1_opt2_1", "Perlahan-lahan / berangsur", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u171_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab171Stage7Part1Exercises = listOf(
         audioToSpeak = "疯狂",
         pictureOptions = listOf(
             PictureOption("u171_s7_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u171_s7_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u171_s7_p1_q3_pc1_opt2", "Gila / heboh", "", R.drawable.art_expr_hey_oh, true),
-            PictureOption("u171_s7_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u171_s7_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u171_s7_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab171Stage7Part2Exercises = listOf(
         correctAnswer = "Perlahan-lahan / berangsur",
         audioToSpeak = "渐渐",
         pictureOptions = listOf(
-            PictureOption("u171_s7_p2_opt1_1", "Perlahan-lahan / berangsur", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u171_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u171_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u171_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u171_s7_p2_opt1_1", "Perlahan-lahan / berangsur", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u171_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u171_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab171Stage7Part2Exercises = listOf(
         correctAnswer = "Gila / heboh",
         audioToSpeak = "疯狂",
         pictureOptions = listOf(
+            PictureOption("u171_s7_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u171_s7_p2_opt2_1", "Gila / heboh", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u171_s7_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u171_s7_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u171_s7_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab171Stage7Part2Exercises = listOf(
         correctAnswer = "Kabarnya / konon",
         audioToSpeak = "据说",
         pictureOptions = listOf(
-            PictureOption("u171_s7_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u171_s7_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u171_s7_p2_q3_pc1_opt3", "Kabarnya / konon", "", R.drawable.art_body_mouth, true),
-            PictureOption("u171_s7_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u171_s7_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u171_s7_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u171_s7_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

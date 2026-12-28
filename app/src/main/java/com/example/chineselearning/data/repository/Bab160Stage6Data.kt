@@ -17,10 +17,10 @@ val bab160Stage6Part1Exercises = listOf(
         correctAnswer = "Mengimpor / impor",
         audioToSpeak = "进口",
         pictureOptions = listOf(
+            PictureOption("u160_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u160_s6_p1_opt1_1", "Mengimpor / impor", "", R.drawable.art_body_mouth, true),
-            PictureOption("u160_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u160_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u160_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u160_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab160Stage6Part1Exercises = listOf(
         correctAnswer = "Mendatangkan",
         audioToSpeak = "引进",
         pictureOptions = listOf(
-            PictureOption("u160_s6_p1_opt2_1", "Mendatangkan", "", R.drawable.art_pos_in, true),
             PictureOption("u160_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u160_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u160_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u160_s6_p1_opt2_1", "Mendatangkan", "", R.drawable.art_pos_in, true),
+            PictureOption("u160_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u160_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab160Stage6Part1Exercises = listOf(
         correctAnswer = "Maju ke depan",
         audioToSpeak = "前进",
         pictureOptions = listOf(
-            PictureOption("u160_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u160_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u160_s6_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u160_s6_p1_q3_pc1_opt4", "Maju ke depan", "", R.drawable.art_pos_front, true)
+            PictureOption("u160_s6_p1_q3_pc1_opt4", "Maju ke depan", "", R.drawable.art_pos_front, true),
+            PictureOption("u160_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u160_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -184,9 +184,9 @@ val bab160Stage6Part2Exercises = listOf(
         correctAnswer = "Maju ke depan",
         audioToSpeak = "前进",
         pictureOptions = listOf(
-            PictureOption("u160_s6_p2_opt2_1", "Maju ke depan", "", R.drawable.art_pos_front, true),
             PictureOption("u160_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u160_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u160_s6_p2_opt2_1", "Maju ke depan", "", R.drawable.art_pos_front, true),
             PictureOption("u160_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab160Stage6Part2Exercises = listOf(
         correctAnswer = "Mengimpor / impor",
         audioToSpeak = "进口",
         pictureOptions = listOf(
-            PictureOption("u160_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u160_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u160_s6_p2_q3_pc1_opt3", "Mengimpor / impor", "", R.drawable.art_body_mouth, true),
-            PictureOption("u160_s6_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u160_s6_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u160_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u160_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

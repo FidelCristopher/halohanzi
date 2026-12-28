@@ -17,10 +17,10 @@ val bab111Stage1Part1Exercises = listOf(
         correctAnswer = "Jatuh cinta / pacaran",
         audioToSpeak = "恋爱",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p1_opt1_1", "Jatuh cinta / pacaran", "", R.drawable.art_rel_couple, true),
-            PictureOption("u111_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u111_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u111_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u111_s1_p1_opt1_1", "Jatuh cinta / pacaran", "", R.drawable.art_rel_couple, true),
+            PictureOption("u111_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u111_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab111Stage1Part1Exercises = listOf(
         correctAnswer = "Patah hati / putus cinta",
         audioToSpeak = "失恋",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p1_opt2_1", "Patah hati / putus cinta", "", R.drawable.art_rel_couple, true),
             PictureOption("u111_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u111_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u111_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u111_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u111_s1_p1_opt2_1", "Patah hati / putus cinta", "", R.drawable.art_rel_couple, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab111Stage1Part1Exercises = listOf(
         correctAnswer = "Mencintai mendalam",
         audioToSpeak = "热爱",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p1_q3_pc1_opt1", "Mencintai mendalam", "", R.drawable.art_rel_couple, true),
-            PictureOption("u111_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u111_s1_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u111_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u111_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u111_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u111_s1_p1_q3_pc1_opt1", "Mencintai mendalam", "", R.drawable.art_rel_couple, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab111Stage1Part2Exercises = listOf(
         correctAnswer = "Patah hati / putus cinta",
         audioToSpeak = "失恋",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p2_opt1_1", "Patah hati / putus cinta", "", R.drawable.art_rel_couple, true),
-            PictureOption("u111_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u111_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u111_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u111_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u111_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u111_s1_p2_opt1_1", "Patah hati / putus cinta", "", R.drawable.art_rel_couple, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab111Stage1Part2Exercises = listOf(
         correctAnswer = "Mencintai mendalam",
         audioToSpeak = "热爱",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p2_opt2_1", "Mencintai mendalam", "", R.drawable.art_rel_couple, true),
             PictureOption("u111_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u111_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u111_s1_p2_opt2_1", "Mencintai mendalam", "", R.drawable.art_rel_couple, true),
             PictureOption("u111_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab111Stage1Part2Exercises = listOf(
         correctAnswer = "Jatuh cinta / pacaran",
         audioToSpeak = "恋爱",
         pictureOptions = listOf(
+            PictureOption("u111_s1_p2_q3_pc1_opt4", "Jatuh cinta / pacaran", "", R.drawable.art_rel_couple, true),
             PictureOption("u111_s1_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u111_s1_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u111_s1_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u111_s1_p2_q3_pc1_opt4", "Jatuh cinta / pacaran", "", R.drawable.art_rel_couple, true)
+            PictureOption("u111_s1_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

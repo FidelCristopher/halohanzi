@@ -17,10 +17,10 @@ val bab142Stage7Part1Exercises = listOf(
         correctAnswer = "ragu-ragu",
         audioToSpeak = "犹豫",
         pictureOptions = listOf(
+            PictureOption("u142_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u142_s7_p1_opt1_1", "ragu-ragu", "", R.drawable.art_log_question, true),
             PictureOption("u142_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u142_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u142_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u142_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab142Stage7Part1Exercises = listOf(
         correctAnswer = "menabrak, terbentur",
         audioToSpeak = "撞",
         pictureOptions = listOf(
-            PictureOption("u142_s7_p1_opt2_1", "menabrak, terbentur", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u142_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u142_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u142_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u142_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u142_s7_p1_opt2_1", "menabrak, terbentur", "", R.drawable.art_digi_music_sing, true)
         )
     ),
 
@@ -150,8 +150,8 @@ val bab142Stage7Part2Exercises = listOf(
         correctAnswer = "menabrak, terbentur",
         audioToSpeak = "撞",
         pictureOptions = listOf(
-            PictureOption("u142_s7_p2_opt1_1", "menabrak, terbentur", "", R.drawable.art_etq_bow, true),
             PictureOption("u142_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u142_s7_p2_opt1_1", "menabrak, terbentur", "", R.drawable.art_etq_bow, true),
             PictureOption("u142_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u142_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
@@ -167,10 +167,10 @@ val bab142Stage7Part2Exercises = listOf(
         correctAnswer = "ragu-ragu",
         audioToSpeak = "犹豫",
         pictureOptions = listOf(
-            PictureOption("u142_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u142_s7_p2_q2_pc1_opt2", "ragu-ragu", "", R.drawable.art_log_question, true),
             PictureOption("u142_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u142_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u142_s7_p2_q2_pc1_opt2", "ragu-ragu", "", R.drawable.art_log_question, true),
+            PictureOption("u142_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u142_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab205Stage2Part1Exercises = listOf(
         correctAnswer = "mengapresiasi / memuji",
         audioToSpeak = "赞赏",
         pictureOptions = listOf(
+            PictureOption("u205_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u205_s2_p1_opt1_1", "mengapresiasi / memuji", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u205_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u205_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u205_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab205Stage2Part1Exercises = listOf(
         audioToSpeak = "赞同",
         pictureOptions = listOf(
             PictureOption("u205_s2_p1_opt2_1", "menyetujui / sependapat", "", R.drawable.art_pos_right, true),
-            PictureOption("u205_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u205_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u205_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u205_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u205_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab205Stage2Part1Exercises = listOf(
         audioToSpeak = "期望",
         pictureOptions = listOf(
             PictureOption("u205_s2_p1_q3_pc1_opt1", "harapan / ekspektasi", "", R.drawable.art_gram_future, true),
-            PictureOption("u205_s2_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u205_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u205_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u205_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u205_s2_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab205Stage2Part2Exercises = listOf(
         correctAnswer = "menyetujui / sependapat",
         audioToSpeak = "赞同",
         pictureOptions = listOf(
-            PictureOption("u205_s2_p2_opt1_1", "menyetujui / sependapat", "", R.drawable.art_pos_right, true),
             PictureOption("u205_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u205_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u205_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u205_s2_p2_opt1_1", "menyetujui / sependapat", "", R.drawable.art_pos_right, true),
+            PictureOption("u205_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u205_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab205Stage2Part2Exercises = listOf(
         audioToSpeak = "期望",
         pictureOptions = listOf(
             PictureOption("u205_s2_p2_opt2_1", "harapan / ekspektasi", "", R.drawable.art_gram_future, true),
+            PictureOption("u205_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u205_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u205_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u205_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u205_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab205Stage2Part2Exercises = listOf(
         correctAnswer = "mengapresiasi / memuji",
         audioToSpeak = "赞赏",
         pictureOptions = listOf(
-            PictureOption("u205_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u205_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s2_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u205_s2_p2_q3_pc1_opt3", "mengapresiasi / memuji", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u205_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u205_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u205_s2_p2_q3_pc1_opt3", "mengapresiasi / memuji", "", R.drawable.art_eval_trophy, true)
         )
     ),
     Exercise(

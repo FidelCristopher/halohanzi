@@ -17,10 +17,10 @@ val bab200Stage2Part1Exercises = listOf(
         correctAnswer = "masa kini / kontemporer",
         audioToSpeak = "当代",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p1_opt1_1", "masa kini / kontemporer", "", R.drawable.art_edu_school, true),
-            PictureOption("u200_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u200_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u200_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u200_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u200_s2_p1_opt1_1", "masa kini / kontemporer", "", R.drawable.art_edu_school, true),
+            PictureOption("u200_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab200Stage2Part1Exercises = listOf(
         correctAnswer = "yang masih ada saat ini",
         audioToSpeak = "现存",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u200_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u200_s2_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u200_s2_p1_q3_pc1_opt4", "yang masih ada saat ini", "", R.drawable.art_digi_internet, true)
+            PictureOption("u200_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u200_s2_p1_q3_pc1_opt4", "yang masih ada saat ini", "", R.drawable.art_digi_internet, true),
+            PictureOption("u200_s2_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab200Stage2Part2Exercises = listOf(
         correctAnswer = "ketinggalan zaman / usang",
         audioToSpeak = "过时",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p2_opt1_1", "ketinggalan zaman / usang", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u200_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u200_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u200_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u200_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u200_s2_p2_opt1_1", "ketinggalan zaman / usang", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab200Stage2Part2Exercises = listOf(
         correctAnswer = "yang masih ada saat ini",
         audioToSpeak = "现存",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p2_opt2_1", "yang masih ada saat ini", "", R.drawable.art_digi_internet, true),
-            PictureOption("u200_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u200_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u200_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u200_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u200_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u200_s2_p2_opt2_1", "yang masih ada saat ini", "", R.drawable.art_digi_internet, true)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab200Stage2Part2Exercises = listOf(
         correctAnswer = "masa kini / kontemporer",
         audioToSpeak = "当代",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u200_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u200_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u200_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u200_s2_p2_q3_pc1_opt4", "masa kini / kontemporer", "", R.drawable.art_edu_school, true)
         )

@@ -17,10 +17,10 @@ val bab126Stage3Part1Exercises = listOf(
         correctAnswer = "gigi",
         audioToSpeak = "牙齿",
         pictureOptions = listOf(
-            PictureOption("u126_s3_p1_opt1_1", "gigi", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u126_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u126_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u126_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u126_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u126_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u126_s3_p1_opt1_1", "gigi", "", R.drawable.art_edu_classroom, true)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab126Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u126_s3_p1_opt2_1", "jari tangan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u126_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u126_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u126_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u126_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u126_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab126Stage3Part1Exercises = listOf(
         correctAnswer = "menundukkan kepala",
         audioToSpeak = "低头",
         pictureOptions = listOf(
-            PictureOption("u126_s3_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u126_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u126_s3_p1_q3_pc1_opt3", "menundukkan kepala", "", R.drawable.art_pos_down, true),
-            PictureOption("u126_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u126_s3_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u126_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u126_s3_p1_q3_pc1_opt3", "menundukkan kepala", "", R.drawable.art_pos_down, true)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab126Stage3Part2Exercises = listOf(
         correctAnswer = "jari tangan",
         audioToSpeak = "手指",
         pictureOptions = listOf(
-            PictureOption("u126_s3_p2_opt1_1", "jari tangan", "", R.drawable.art_digi_internet, true),
-            PictureOption("u126_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u126_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u126_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u126_s3_p2_opt1_1", "jari tangan", "", R.drawable.art_digi_internet, true),
             PictureOption("u126_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -185,9 +185,9 @@ val bab126Stage3Part2Exercises = listOf(
         audioToSpeak = "低头",
         pictureOptions = listOf(
             PictureOption("u126_s3_p2_opt2_1", "menundukkan kepala", "", R.drawable.art_pos_down, true),
-            PictureOption("u126_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u126_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u126_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u126_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u126_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab126Stage3Part2Exercises = listOf(
         correctAnswer = "gigi",
         audioToSpeak = "牙齿",
         pictureOptions = listOf(
-            PictureOption("u126_s3_p2_q3_pc1_opt1", "gigi", "", R.drawable.art_edu_classroom, true),
             PictureOption("u126_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u126_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u126_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u126_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u126_s3_p2_q3_pc1_opt1", "gigi", "", R.drawable.art_edu_classroom, true)
         )
     ),
     Exercise(

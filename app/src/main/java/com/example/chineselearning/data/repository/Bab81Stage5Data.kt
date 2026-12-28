@@ -18,9 +18,9 @@ val bab81Stage5Part1Exercises = listOf(
         audioToSpeak = "推迟",
         pictureOptions = listOf(
             PictureOption("u81_s5_p1_opt1_1", "Menunda", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u81_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u81_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u81_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u81_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u81_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab81Stage5Part1Exercises = listOf(
         correctAnswer = "Tepat waktu / segera",
         audioToSpeak = "及时",
         pictureOptions = listOf(
+            PictureOption("u81_s5_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u81_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u81_s5_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u81_s5_p1_q3_pc1_opt3", "Tepat waktu / segera", "", R.drawable.art_time_clock, true),
-            PictureOption("u81_s5_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u81_s5_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab81Stage5Part2Exercises = listOf(
         correctAnswer = "Membatalkan",
         audioToSpeak = "取消",
         pictureOptions = listOf(
+            PictureOption("u81_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u81_s5_p2_opt1_1", "Membatalkan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u81_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u81_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u81_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u81_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab81Stage5Part2Exercises = listOf(
         correctAnswer = "Tepat waktu / segera",
         audioToSpeak = "及时",
         pictureOptions = listOf(
-            PictureOption("u81_s5_p2_opt2_1", "Tepat waktu / segera", "", R.drawable.art_time_clock, true),
-            PictureOption("u81_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u81_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u81_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u81_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u81_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u81_s5_p2_opt2_1", "Tepat waktu / segera", "", R.drawable.art_time_clock, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab81Stage5Part2Exercises = listOf(
         audioToSpeak = "推迟",
         pictureOptions = listOf(
             PictureOption("u81_s5_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u81_s5_p2_q3_pc1_opt2", "Menunda", "", R.drawable.art_calendar_clock, true),
             PictureOption("u81_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u81_s5_p2_q3_pc1_opt2", "Menunda", "", R.drawable.art_calendar_clock, true),
             PictureOption("u81_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),

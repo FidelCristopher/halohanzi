@@ -17,10 +17,10 @@ val bab149Stage5Part1Exercises = listOf(
         correctAnswer = "Tersebar / distribusi",
         audioToSpeak = "分布",
         pictureOptions = listOf(
-            PictureOption("u149_s5_p1_opt1_1", "Tersebar / distribusi", "", R.drawable.art_time_clock, true),
-            PictureOption("u149_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u149_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u149_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u149_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u149_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u149_s5_p1_opt1_1", "Tersebar / distribusi", "", R.drawable.art_time_clock, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab149Stage5Part1Exercises = listOf(
         correctAnswer = "Memisahkan / terpisah",
         audioToSpeak = "分离",
         pictureOptions = listOf(
+            PictureOption("u149_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u149_s5_p1_opt2_1", "Memisahkan / terpisah", "", R.drawable.art_time_clock, true),
-            PictureOption("u149_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u149_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u149_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u149_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab149Stage5Part1Exercises = listOf(
         audioToSpeak = "原",
         pictureOptions = listOf(
             PictureOption("u149_s5_p1_q3_pc1_opt1", "Asli / semula", "", R.drawable.art_pos_front, true),
-            PictureOption("u149_s5_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u149_s5_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u149_s5_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u149_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
@@ -168,8 +168,8 @@ val bab149Stage5Part2Exercises = listOf(
         audioToSpeak = "分离",
         pictureOptions = listOf(
             PictureOption("u149_s5_p2_opt1_1", "Memisahkan / terpisah", "", R.drawable.art_time_clock, true),
-            PictureOption("u149_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u149_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u149_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u149_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab149Stage5Part2Exercises = listOf(
         correctAnswer = "Asli / semula",
         audioToSpeak = "原",
         pictureOptions = listOf(
-            PictureOption("u149_s5_p2_opt2_1", "Asli / semula", "", R.drawable.art_pos_front, true),
+            PictureOption("u149_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u149_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u149_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u149_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u149_s5_p2_opt2_1", "Asli / semula", "", R.drawable.art_pos_front, true),
+            PictureOption("u149_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab149Stage5Part2Exercises = listOf(
         correctAnswer = "Tersebar / distribusi",
         audioToSpeak = "分布",
         pictureOptions = listOf(
-            PictureOption("u149_s5_p2_q3_pc1_opt1", "Tersebar / distribusi", "", R.drawable.art_time_clock, true),
             PictureOption("u149_s5_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u149_s5_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u149_s5_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u149_s5_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u149_s5_p2_q3_pc1_opt1", "Tersebar / distribusi", "", R.drawable.art_time_clock, true)
         )
     ),
     Exercise(

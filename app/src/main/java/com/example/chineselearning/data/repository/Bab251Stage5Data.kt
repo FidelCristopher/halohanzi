@@ -20,9 +20,9 @@ val bab251Stage5Part1Exercises = listOf(
         audioToSpeak = "典型",
         pictureOptions = listOf(
             PictureOption("u251_s5_p1_p1_1", "khas / tipikal", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u251_s5_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u251_s5_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u251_s5_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u251_s5_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u251_s5_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u251_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u251_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u251_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u251_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "demokrasi",
         audioToSpeak = "民主",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p1_q3_pc2_opt1", "demokrasi", "", R.drawable.art_law_court, true),
-            PictureOption("u251_s5_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u251_s5_p1_q3_pc2_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u251_s5_p1_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u251_s5_p1_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u251_s5_p1_q3_pc2_opt1", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s5_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u251_s5_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u251_s5_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u251_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u251_s5_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u251_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "warga negara",
         audioToSpeak = "公民",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u251_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u251_s5_p2_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u251_s5_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u251_s5_p2_q3_pc1_opt4", "warga negara", "", R.drawable.art_rel_neighbor, true)
         )
     ),
@@ -237,10 +237,10 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "demokrasi",
         audioToSpeak = "民主",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p2_q3_pc2_opt1", "demokrasi", "", R.drawable.art_law_court, true),
-            PictureOption("u251_s5_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u251_s5_p2_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u251_s5_p2_q3_pc2_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u251_s5_p2_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u251_s5_p2_q3_pc2_opt1", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s5_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

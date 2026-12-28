@@ -34,10 +34,10 @@ val bab217Stage6Part1Exercises = listOf(
         correctAnswer = "catur Tiongkok (Xiangqi)",
         audioToSpeak = "象棋",
         pictureOptions = listOf(
-            PictureOption("u217_s6_p1_opt2_1", "catur Tiongkok (Xiangqi)", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u217_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u217_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u217_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u217_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u217_s6_p1_opt2_1", "catur Tiongkok (Xiangqi)", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u217_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab217Stage6Part1Exercises = listOf(
         audioToSpeak = "姑姑",
         pictureOptions = listOf(
             PictureOption("u217_s6_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u217_s6_p1_q3_pc1_opt4", "bibi (saudari ayah)", "", R.drawable.art_rel_aunt, true),
             PictureOption("u217_s6_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u217_s6_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u217_s6_p1_q3_pc1_opt4", "bibi (saudari ayah)", "", R.drawable.art_rel_aunt, true)
+            PictureOption("u217_s6_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab217Stage6Part2Exercises = listOf(
         correctAnswer = "catur Tiongkok (Xiangqi)",
         audioToSpeak = "象棋",
         pictureOptions = listOf(
-            PictureOption("u217_s6_p2_opt1_1", "catur Tiongkok (Xiangqi)", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u217_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u217_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u217_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u217_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u217_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u217_s6_p2_opt1_1", "catur Tiongkok (Xiangqi)", "", R.drawable.art_gram_speedometer, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab217Stage6Part2Exercises = listOf(
         correctAnswer = "bibi (saudari ayah)",
         audioToSpeak = "姑姑",
         pictureOptions = listOf(
-            PictureOption("u217_s6_p2_opt2_1", "bibi (saudari ayah)", "", R.drawable.art_rel_aunt, true),
-            PictureOption("u217_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u217_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u217_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u217_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u217_s6_p2_opt2_1", "bibi (saudari ayah)", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u217_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab217Stage6Part2Exercises = listOf(
         audioToSpeak = "电饭锅",
         pictureOptions = listOf(
             PictureOption("u217_s6_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u217_s6_p2_q3_pc1_opt2", "penanak nasi listrik (rice.", "", R.drawable.art_food_rice, true),
             PictureOption("u217_s6_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u217_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u217_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u217_s6_p2_q3_pc1_opt2", "penanak nasi listrik (rice.", "", R.drawable.art_food_rice, true)
         )
     ),
     Exercise(

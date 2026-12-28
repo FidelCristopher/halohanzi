@@ -17,10 +17,10 @@ val bab70Stage4Part1Exercises = listOf(
         correctAnswer = "Koki / juru masak",
         audioToSpeak = "厨师",
         pictureOptions = listOf(
-            PictureOption("u70_s4_p1_opt1_1", "Koki / juru masak", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u70_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u70_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u70_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u70_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u70_s4_p1_opt1_1", "Koki / juru masak", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u70_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab70Stage4Part1Exercises = listOf(
         correctAnswer = "Pekerja / buruh",
         audioToSpeak = "工人",
         pictureOptions = listOf(
+            PictureOption("u70_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u70_s4_p1_opt2_1", "Pekerja / buruh", "", R.drawable.art_work_office, true),
             PictureOption("u70_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u70_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u70_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u70_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab70Stage4Part1Exercises = listOf(
         correctAnswer = "Kantin / ruang makan",
         audioToSpeak = "食堂",
         pictureOptions = listOf(
-            PictureOption("u70_s4_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u70_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u70_s4_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u70_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u70_s4_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u70_s4_p1_q3_pc1_opt4", "Kantin / ruang makan", "", R.drawable.art_action_eat, true)
         )
     ),
@@ -167,9 +167,9 @@ val bab70Stage4Part2Exercises = listOf(
         correctAnswer = "Pekerja / buruh",
         audioToSpeak = "工人",
         pictureOptions = listOf(
-            PictureOption("u70_s4_p2_opt1_1", "Pekerja / buruh", "", R.drawable.art_work_office, true),
-            PictureOption("u70_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u70_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u70_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u70_s4_p2_opt1_1", "Pekerja / buruh", "", R.drawable.art_work_office, true),
             PictureOption("u70_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab70Stage4Part2Exercises = listOf(
         correctAnswer = "Kantin / ruang makan",
         audioToSpeak = "食堂",
         pictureOptions = listOf(
+            PictureOption("u70_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u70_s4_p2_opt2_1", "Kantin / ruang makan", "", R.drawable.art_action_eat, true),
             PictureOption("u70_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u70_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u70_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u70_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab70Stage4Part2Exercises = listOf(
         correctAnswer = "Koki / juru masak",
         audioToSpeak = "厨师",
         pictureOptions = listOf(
-            PictureOption("u70_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u70_s4_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u70_s4_p2_q3_pc1_opt3", "Koki / juru masak", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u70_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u70_s4_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u70_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u70_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

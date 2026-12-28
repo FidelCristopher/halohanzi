@@ -18,9 +18,9 @@ val bab160Stage4Part1Exercises = listOf(
         audioToSpeak = "品牌",
         pictureOptions = listOf(
             PictureOption("u160_s4_p1_opt1_1", "Merek", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u160_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u160_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u160_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u160_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u160_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -36,8 +36,8 @@ val bab160Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u160_s4_p1_opt2_1", "Merek terkenal", "", R.drawable.art_eval_trophy, true),
             PictureOption("u160_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u160_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u160_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u160_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u160_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab160Stage4Part1Exercises = listOf(
         audioToSpeak = "电商",
         pictureOptions = listOf(
             PictureOption("u160_s4_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u160_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u160_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u160_s4_p1_q3_pc1_opt3", "E-dagang / niaga daring", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u160_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u160_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab160Stage4Part2Exercises = listOf(
         correctAnswer = "Merek terkenal",
         audioToSpeak = "名牌",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p2_opt1_1", "Merek terkenal", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u160_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u160_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u160_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u160_s4_p2_opt1_1", "Merek terkenal", "", R.drawable.art_eval_trophy, true),
             PictureOption("u160_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -184,9 +184,9 @@ val bab160Stage4Part2Exercises = listOf(
         correctAnswer = "E-dagang / niaga daring",
         audioToSpeak = "电商",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p2_opt2_1", "E-dagang / niaga daring", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u160_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u160_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u160_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u160_s4_p2_opt2_1", "E-dagang / niaga daring", "", R.drawable.art_weather_sunny, true),
             PictureOption("u160_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab160Stage4Part2Exercises = listOf(
         correctAnswer = "Merek",
         audioToSpeak = "品牌",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u160_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u160_s4_p2_q3_pc1_opt3", "Merek", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u160_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u160_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u160_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u160_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

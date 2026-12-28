@@ -18,9 +18,9 @@ val bab161Stage2Part1Exercises = listOf(
         audioToSpeak = "资金",
         pictureOptions = listOf(
             PictureOption("u161_s2_p1_opt1_1", "Dana / modal", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u161_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u161_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u161_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u161_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u161_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab161Stage2Part1Exercises = listOf(
         correctAnswer = "Berinvestasi / mencurahkan",
         audioToSpeak = "投入",
         pictureOptions = listOf(
-            PictureOption("u161_s2_p1_opt2_1", "Berinvestasi / mencurahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u161_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u161_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u161_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u161_s2_p1_opt2_1", "Berinvestasi / mencurahkan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u161_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u161_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab161Stage2Part1Exercises = listOf(
         audioToSpeak = "投",
         pictureOptions = listOf(
             PictureOption("u161_s2_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u161_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u161_s2_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u161_s2_p1_q3_pc1_opt3", "Melempar / menyetor", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u161_s2_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u161_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(
@@ -184,10 +184,10 @@ val bab161Stage2Part2Exercises = listOf(
         correctAnswer = "Melempar / menyetor",
         audioToSpeak = "投",
         pictureOptions = listOf(
-            PictureOption("u161_s2_p2_opt2_1", "Melempar / menyetor", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u161_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u161_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u161_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u161_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u161_s2_p2_opt2_1", "Melempar / menyetor", "", R.drawable.art_edu_pen_pencil, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab161Stage2Part2Exercises = listOf(
         correctAnswer = "Dana / modal",
         audioToSpeak = "资金",
         pictureOptions = listOf(
-            PictureOption("u161_s2_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u161_s2_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u161_s2_p2_q3_pc1_opt3", "Dana / modal", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u161_s2_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u161_s2_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u161_s2_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u161_s2_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

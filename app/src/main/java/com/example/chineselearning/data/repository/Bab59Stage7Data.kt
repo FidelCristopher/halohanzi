@@ -17,10 +17,10 @@ val bab59Stage7Part1Exercises = listOf(
         correctAnswer = "Sifat / kualitas (-itas)",
         audioToSpeak = "性",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p1_opt1_1", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u59_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u59_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u59_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u59_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u59_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u59_s7_p1_opt1_1", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab59Stage7Part1Exercises = listOf(
         correctAnswer = "Akan segera",
         audioToSpeak = "将要",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p1_opt2_1", "Akan segera", "", R.drawable.art_gram_future, true),
             PictureOption("u59_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u59_s7_p1_opt2_1", "Akan segera", "", R.drawable.art_gram_future, true),
             PictureOption("u59_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u59_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -150,10 +150,10 @@ val bab59Stage7Part2Exercises = listOf(
         correctAnswer = "Akan segera",
         audioToSpeak = "将要",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p2_opt1_1", "Akan segera", "", R.drawable.art_gram_future, true),
-            PictureOption("u59_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u59_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u59_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u59_s7_p2_opt1_1", "Akan segera", "", R.drawable.art_gram_future, true),
+            PictureOption("u59_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u59_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab59Stage7Part2Exercises = listOf(
         correctAnswer = "Sifat / kualitas (-itas)",
         audioToSpeak = "性",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u59_s7_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u59_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u59_s7_p2_q2_pc1_opt4", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true)
+            PictureOption("u59_s7_p2_q2_pc1_opt4", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u59_s7_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

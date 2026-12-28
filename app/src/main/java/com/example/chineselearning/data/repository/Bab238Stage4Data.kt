@@ -19,10 +19,10 @@ val bab238Stage4Part1Exercises = listOf(
         correctAnswer = "reksa dana / dana",
         audioToSpeak = "基金",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p1_p1_1", "reksa dana / dana", "", R.drawable.art_tour_travel, true),
-            PictureOption("u238_s4_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u238_s4_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u238_s4_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u238_s4_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u238_s4_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u238_s4_p1_p1_1", "reksa dana / dana", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab238Stage4Part1Exercises = listOf(
         audioToSpeak = "上市",
         pictureOptions = listOf(
             PictureOption("u238_s4_p1_p2_1", "melantai di bursa / rilis", "", R.drawable.art_city_plaza, true),
-            PictureOption("u238_s4_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u238_s4_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u238_s4_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u238_s4_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u238_s4_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab238Stage4Part1Exercises = listOf(
         correctAnswer = "keuangan / finansial",
         audioToSpeak = "金融",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u238_s4_p1_q3_pc1_opt2", "keuangan / finansial", "", R.drawable.art_yuan_currency, true),
             PictureOption("u238_s4_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u238_s4_p1_q3_pc1_opt4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u238_s4_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u238_s4_p1_q3_pc1_opt4", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u238_s4_p1_q3_pc1_opt2", "keuangan / finansial", "", R.drawable.art_yuan_currency, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab238Stage4Part1Exercises = listOf(
         correctAnswer = "harta / properti",
         audioToSpeak = "财产",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p1_q3_pc2_opt1", "harta / properti", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s4_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u238_s4_p1_q3_pc2_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u238_s4_p1_q3_pc2_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u238_s4_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u238_s4_p1_q3_pc2_opt1", "harta / properti", "", R.drawable.art_yuan_currency, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab238Stage4Part2Exercises = listOf(
         correctAnswer = "melantai di bursa / rilis",
         audioToSpeak = "上市",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p2_p1_1", "melantai di bursa / rilis", "", R.drawable.art_city_plaza, true),
             PictureOption("u238_s4_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u238_s4_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u238_s4_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u238_s4_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u238_s4_p2_p1_1", "melantai di bursa / rilis", "", R.drawable.art_city_plaza, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab238Stage4Part2Exercises = listOf(
         correctAnswer = "aset",
         audioToSpeak = "资产",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p2_p2_1", "aset", "", R.drawable.art_work_clipboard, true),
             PictureOption("u238_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u238_s4_p2_p2_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u238_s4_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u238_s4_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u238_s4_p2_p2_1", "aset", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab238Stage4Part2Exercises = listOf(
         correctAnswer = "keuangan / finansial",
         audioToSpeak = "金融",
         pictureOptions = listOf(
-            PictureOption("u238_s4_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u238_s4_p2_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u238_s4_p2_q3_pc1_opt3", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u238_s4_p2_q3_pc1_opt4", "keuangan / finansial", "", R.drawable.art_yuan_currency, true)
+            PictureOption("u238_s4_p2_q3_pc1_opt4", "keuangan / finansial", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s4_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u238_s4_p2_q3_pc1_opt3", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab238Stage4Part2Exercises = listOf(
         audioToSpeak = "财产",
         pictureOptions = listOf(
             PictureOption("u238_s4_p2_q3_pc2_opt1", "harta / properti", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s4_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u238_s4_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u238_s4_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u238_s4_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u238_s4_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(

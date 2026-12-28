@@ -17,10 +17,10 @@ val bab217Stage7Part1Exercises = listOf(
         correctAnswer = "mencuri / diam-diam",
         audioToSpeak = "偷",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p1_opt1_1", "mencuri / diam-diam", "", R.drawable.art_mod_wrong, true),
             PictureOption("u217_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u217_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u217_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u217_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u217_s7_p1_opt1_1", "mencuri / diam-diam", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab217Stage7Part1Exercises = listOf(
         correctAnswer = "membunuh",
         audioToSpeak = "杀",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p1_opt2_1", "membunuh", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u217_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u217_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u217_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u217_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u217_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u217_s7_p1_opt2_1", "membunuh", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab217Stage7Part2Exercises = listOf(
         correctAnswer = "mencuri / diam-diam",
         audioToSpeak = "偷",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u217_s7_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u217_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u217_s7_p2_q2_pc1_opt3", "mencuri / diam-diam", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u217_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u217_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

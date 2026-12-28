@@ -17,10 +17,10 @@ val bab78Stage1Part1Exercises = listOf(
         correctAnswer = "Siaran radio",
         audioToSpeak = "广播",
         pictureOptions = listOf(
-            PictureOption("u78_s1_p1_opt1_1", "Siaran radio", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u78_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u78_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u78_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u78_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u78_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u78_s1_p1_opt1_1", "Siaran radio", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab78Stage1Part1Exercises = listOf(
         correctAnswer = "Menyiarkan / memutar",
         audioToSpeak = "播放",
         pictureOptions = listOf(
-            PictureOption("u78_s1_p1_opt2_1", "Menyiarkan / memutar", "", R.drawable.art_digi_camera, true),
-            PictureOption("u78_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u78_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u78_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u78_s1_p1_opt2_1", "Menyiarkan / memutar", "", R.drawable.art_digi_camera, true),
             PictureOption("u78_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab78Stage1Part1Exercises = listOf(
         correctAnswer = "Pendengar",
         audioToSpeak = "听众",
         pictureOptions = listOf(
-            PictureOption("u78_s1_p1_q3_pc1_opt1", "Pendengar", "", R.drawable.art_body_ear, true),
-            PictureOption("u78_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u78_s1_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u78_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u78_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u78_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u78_s1_p1_q3_pc1_opt1", "Pendengar", "", R.drawable.art_body_ear, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab78Stage1Part2Exercises = listOf(
         correctAnswer = "Menyiarkan / memutar",
         audioToSpeak = "播放",
         pictureOptions = listOf(
-            PictureOption("u78_s1_p2_opt1_1", "Menyiarkan / memutar", "", R.drawable.art_digi_camera, true),
-            PictureOption("u78_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u78_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u78_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u78_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u78_s1_p2_opt1_1", "Menyiarkan / memutar", "", R.drawable.art_digi_camera, true),
+            PictureOption("u78_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab78Stage1Part2Exercises = listOf(
         correctAnswer = "Pendengar",
         audioToSpeak = "听众",
         pictureOptions = listOf(
+            PictureOption("u78_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u78_s1_p2_opt2_1", "Pendengar", "", R.drawable.art_body_ear, true),
-            PictureOption("u78_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u78_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u78_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u78_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab78Stage1Part2Exercises = listOf(
         correctAnswer = "Siaran radio",
         audioToSpeak = "广播",
         pictureOptions = listOf(
-            PictureOption("u78_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u78_s1_p2_q3_pc1_opt2", "Siaran radio", "", R.drawable.art_eval_trophy, true),
             PictureOption("u78_s1_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u78_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u78_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u78_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u78_s1_p2_q3_pc1_opt2", "Siaran radio", "", R.drawable.art_eval_trophy, true)
         )
     ),
     Exercise(

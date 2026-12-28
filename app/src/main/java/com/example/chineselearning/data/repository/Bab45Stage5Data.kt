@@ -19,9 +19,9 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "terjadi / berlangsung",
         audioToSpeak = "发生",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true),
-            PictureOption("u45_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u45_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u45_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true),
             PictureOption("u45_s5_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab45Stage5Part1Exercises = listOf(
         audioToSpeak = "病人",
         pictureOptions = listOf(
             PictureOption("u45_s5_p1_q3_pc1_opt1", "pasien / orang sakit", "", R.drawable.art_person_single, true),
+            PictureOption("u45_s5_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u45_s5_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u45_s5_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u45_s5_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u45_s5_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "rawat inap",
         audioToSpeak = "住院",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p1_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u45_s5_p1_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u45_s5_p1_q3_pc2_opt3", "rawat inap", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u45_s5_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u45_s5_p1_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u45_s5_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u45_s5_p1_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "khawatir / cemas",
         audioToSpeak = "担心",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u45_s5_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u45_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u45_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u45_s5_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_emotion_worry, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "pasien / orang sakit",
         audioToSpeak = "病人",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u45_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u45_s5_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u45_s5_p2_q3_pc1_opt3", "pasien / orang sakit", "", R.drawable.art_person_single, true),
-            PictureOption("u45_s5_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u45_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u45_s5_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "rawat inap",
         audioToSpeak = "住院",
         pictureOptions = listOf(
+            PictureOption("u45_s5_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u45_s5_p2_q3_pc2_opt1", "rawat inap", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u45_s5_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u45_s5_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u45_s5_p2_q3_pc2_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),

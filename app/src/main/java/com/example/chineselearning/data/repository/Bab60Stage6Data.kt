@@ -17,10 +17,10 @@ val bab60Stage6Part1Exercises = listOf(
         correctAnswer = "Menyetujui / berjanji",
         audioToSpeak = "答应",
         pictureOptions = listOf(
-            PictureOption("u60_s6_p1_opt1_1", "Menyetujui / berjanji", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u60_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u60_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u60_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u60_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u60_s6_p1_opt1_1", "Menyetujui / berjanji", "", R.drawable.art_edu_exam_test, true)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab60Stage6Part1Exercises = listOf(
         correctAnswer = "Memuji",
         audioToSpeak = "表扬",
         pictureOptions = listOf(
+            PictureOption("u60_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u60_s6_p1_opt2_1", "Memuji", "", R.drawable.art_time_clock, true),
             PictureOption("u60_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u60_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u60_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -53,8 +53,8 @@ val bab60Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u60_s6_p1_q3_pc1_opt1", "Mengkritik", "", R.drawable.art_etq_bow, true),
             PictureOption("u60_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u60_s6_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u60_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u60_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u60_s6_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab60Stage6Part2Exercises = listOf(
         correctAnswer = "Memuji",
         audioToSpeak = "表扬",
         pictureOptions = listOf(
+            PictureOption("u60_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u60_s6_p2_opt1_1", "Memuji", "", R.drawable.art_time_clock, true),
             PictureOption("u60_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u60_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u60_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab60Stage6Part2Exercises = listOf(
         correctAnswer = "Mengkritik",
         audioToSpeak = "批评",
         pictureOptions = listOf(
-            PictureOption("u60_s6_p2_opt2_1", "Mengkritik", "", R.drawable.art_etq_bow, true),
-            PictureOption("u60_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u60_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u60_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u60_s6_p2_opt2_1", "Mengkritik", "", R.drawable.art_etq_bow, true),
+            PictureOption("u60_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u60_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab60Stage6Part2Exercises = listOf(
         correctAnswer = "Menyetujui / berjanji",
         audioToSpeak = "答应",
         pictureOptions = listOf(
-            PictureOption("u60_s6_p2_q3_pc1_opt1", "Menyetujui / berjanji", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u60_s6_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u60_s6_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u60_s6_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u60_s6_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u60_s6_p2_q3_pc1_opt1", "Menyetujui / berjanji", "", R.drawable.art_edu_exam_test, true)
         )
     ),
     Exercise(

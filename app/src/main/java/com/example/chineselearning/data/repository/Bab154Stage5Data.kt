@@ -17,10 +17,10 @@ val bab154Stage5Part1Exercises = listOf(
         correctAnswer = "Sertifikat",
         audioToSpeak = "证书",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt1_1", "Sertifikat", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u154_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u154_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u154_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u154_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u154_s5_p1_opt1_1", "Sertifikat", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u154_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab154Stage5Part1Exercises = listOf(
         correctAnswer = "Merujuk / referensi",
         audioToSpeak = "参考",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt2_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u154_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u154_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u154_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u154_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u154_s5_p1_opt2_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab154Stage5Part1Exercises = listOf(
         audioToSpeak = "等于",
         pictureOptions = listOf(
             PictureOption("u154_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u154_s5_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u154_s5_p1_q3_pc1_opt3", "Sama dengan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u154_s5_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u154_s5_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab154Stage5Part2Exercises = listOf(
         correctAnswer = "Merujuk / referensi",
         audioToSpeak = "参考",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p2_opt1_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u154_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u154_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u154_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u154_s5_p2_opt1_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u154_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab154Stage5Part2Exercises = listOf(
         audioToSpeak = "等于",
         pictureOptions = listOf(
             PictureOption("u154_s5_p2_opt2_1", "Sama dengan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u154_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u154_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u154_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u154_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab154Stage5Part2Exercises = listOf(
         correctAnswer = "Sertifikat",
         audioToSpeak = "证书",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u154_s5_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u154_s5_p2_q3_pc1_opt3", "Sertifikat", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u154_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u154_s5_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u154_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u154_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

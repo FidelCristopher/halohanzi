@@ -19,10 +19,10 @@ val bab7Stage4Part1Exercises = listOf(
         correctAnswer = "memasak",
         audioToSpeak = "做饭",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p1_p1_1", "memasak", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u7_s4_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u7_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u7_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u7_s4_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u7_s4_p1_p1_1", "memasak", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u7_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab7Stage4Part1Exercises = listOf(
         correctAnswer = "bakpao",
         audioToSpeak = "包子",
         pictureOptions = listOf(
+            PictureOption("u7_s4_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u7_s4_p1_p2_1", "bakpao", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u7_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u7_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u7_s4_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u7_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab7Stage4Part1Exercises = listOf(
         correctAnswer = "makan",
         audioToSpeak = "吃",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u7_s4_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u7_s4_p1_q3_pc1_opt4", "makan", "", R.drawable.art_action_eat, true),
             PictureOption("u7_s4_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u7_s4_p1_q3_pc1_opt4", "makan", "", R.drawable.art_action_eat, true)
+            PictureOption("u7_s4_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u7_s4_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab7Stage4Part1Exercises = listOf(
         correctAnswer = "minum",
         audioToSpeak = "喝",
         pictureOptions = listOf(
+            PictureOption("u7_s4_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u7_s4_p1_q3_pc2_opt1", "minum", "", R.drawable.art_action_drink, true),
             PictureOption("u7_s4_p1_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u7_s4_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u7_s4_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
@@ -189,10 +189,10 @@ val bab7Stage4Part2Exercises = listOf(
         correctAnswer = "bakpao",
         audioToSpeak = "包子",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p2_p1_1", "bakpao", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u7_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u7_s4_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u7_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u7_s4_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u7_s4_p2_p1_1", "bakpao", "", R.drawable.art_food_chinese_cuisine, true)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab7Stage4Part2Exercises = listOf(
         correctAnswer = "pangsit / jiaozi",
         audioToSpeak = "饺子",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p2_p2_1", "pangsit / jiaozi", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u7_s4_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u7_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u7_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u7_s4_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u7_s4_p2_p2_1", "pangsit / jiaozi", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u7_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab7Stage4Part2Exercises = listOf(
         correctAnswer = "makan",
         audioToSpeak = "吃",
         pictureOptions = listOf(
+            PictureOption("u7_s4_p2_q3_pc1_opt3", "makan", "", R.drawable.art_action_eat, true),
             PictureOption("u7_s4_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u7_s4_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u7_s4_p2_q3_pc1_opt3", "makan", "", R.drawable.art_action_eat, true),
             PictureOption("u7_s4_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab7Stage4Part2Exercises = listOf(
         correctAnswer = "minum",
         audioToSpeak = "喝",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p2_q3_pc2_opt1", "minum", "", R.drawable.art_action_drink, true),
-            PictureOption("u7_s4_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u7_s4_p2_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u7_s4_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u7_s4_p2_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+            PictureOption("u7_s4_p2_q3_pc2_opt1", "minum", "", R.drawable.art_action_drink, true),
+            PictureOption("u7_s4_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

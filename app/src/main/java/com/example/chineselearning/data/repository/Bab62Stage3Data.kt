@@ -18,9 +18,9 @@ val bab62Stage3Part1Exercises = listOf(
         audioToSpeak = "试题",
         pictureOptions = listOf(
             PictureOption("u62_s3_p1_opt1_1", "Soal ujian", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u62_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u62_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u62_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u62_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u62_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab62Stage3Part1Exercises = listOf(
         correctAnswer = "Nilai / skor",
         audioToSpeak = "分数",
         pictureOptions = listOf(
-            PictureOption("u62_s3_p1_opt2_1", "Nilai / skor", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u62_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u62_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u62_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u62_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u62_s3_p1_opt2_1", "Nilai / skor", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u62_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab62Stage3Part1Exercises = listOf(
         correctAnswer = "Lulus / melalui",
         audioToSpeak = "通过",
         pictureOptions = listOf(
-            PictureOption("u62_s3_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u62_s3_p1_q3_pc1_opt4", "Lulus / melalui", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u62_s3_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u62_s3_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u62_s3_p1_q3_pc1_opt4", "Lulus / melalui", "", R.drawable.art_edu_book_chinese, true)
+            PictureOption("u62_s3_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab62Stage3Part2Exercises = listOf(
         correctAnswer = "Nilai / skor",
         audioToSpeak = "分数",
         pictureOptions = listOf(
-            PictureOption("u62_s3_p2_opt1_1", "Nilai / skor", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u62_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u62_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u62_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u62_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u62_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u62_s3_p2_opt1_1", "Nilai / skor", "", R.drawable.art_edu_exam_test, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab62Stage3Part2Exercises = listOf(
         correctAnswer = "Lulus / melalui",
         audioToSpeak = "通过",
         pictureOptions = listOf(
+            PictureOption("u62_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u62_s3_p2_opt2_1", "Lulus / melalui", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u62_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u62_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u62_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab62Stage3Part2Exercises = listOf(
         correctAnswer = "Soal ujian",
         audioToSpeak = "试题",
         pictureOptions = listOf(
-            PictureOption("u62_s3_p2_q3_pc1_opt1", "Soal ujian", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u62_s3_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u62_s3_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u62_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u62_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u62_s3_p2_q3_pc1_opt1", "Soal ujian", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u62_s3_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

@@ -18,9 +18,9 @@ val bab112Stage7Part1Exercises = listOf(
         audioToSpeak = "私人",
         pictureOptions = listOf(
             PictureOption("u112_s7_p1_opt1_1", "Pribadi / privat", "", R.drawable.art_rel_care, true),
-            PictureOption("u112_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u112_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u112_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u112_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u112_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab112Stage7Part1Exercises = listOf(
         correctAnswer = "Penyair",
         audioToSpeak = "诗人",
         pictureOptions = listOf(
-            PictureOption("u112_s7_p1_opt2_1", "Penyair", "", R.drawable.art_weather_rain, true),
-            PictureOption("u112_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u112_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u112_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u112_s7_p1_opt2_1", "Penyair", "", R.drawable.art_weather_rain, true),
+            PictureOption("u112_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u112_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab112Stage7Part2Exercises = listOf(
         audioToSpeak = "诗人",
         pictureOptions = listOf(
             PictureOption("u112_s7_p2_opt1_1", "Penyair", "", R.drawable.art_weather_rain, true),
-            PictureOption("u112_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u112_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u112_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u112_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u112_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -167,9 +167,9 @@ val bab112Stage7Part2Exercises = listOf(
         correctAnswer = "Pribadi / privat",
         audioToSpeak = "私人",
         pictureOptions = listOf(
-            PictureOption("u112_s7_p2_q2_pc1_opt1", "Pribadi / privat", "", R.drawable.art_rel_care, true),
-            PictureOption("u112_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u112_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u112_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u112_s7_p2_q2_pc1_opt1", "Pribadi / privat", "", R.drawable.art_rel_care, true),
             PictureOption("u112_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),

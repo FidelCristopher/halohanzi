@@ -19,10 +19,10 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "这儿",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_gram_pointer_near, true),
+            PictureOption("u9_s5_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u9_s5_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u9_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u9_s5_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_gram_pointer_near, true),
+            PictureOption("u9_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab9Stage5Part1Exercises = listOf(
         audioToSpeak = "这里",
         pictureOptions = listOf(
             PictureOption("u9_s5_p1_p2_1", "di sini", "", R.drawable.art_gram_pointer_near, true),
-            PictureOption("u9_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u9_s5_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u9_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u9_s5_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u9_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -51,8 +51,8 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "atas",
         audioToSpeak = "上",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u9_s5_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u9_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u9_s5_p1_q3_pc1_opt3", "atas", "", R.drawable.art_pos_up, true),
             PictureOption("u9_s5_p1_q3_pc1_opt4", "salju", "", R.drawable.art_weather_snow, false)
         )
@@ -67,10 +67,10 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "bawah",
         audioToSpeak = "下",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p1_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u9_s5_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u9_s5_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u9_s5_p1_q3_pc2_opt3", "bawah", "", R.drawable.art_pos_down, true),
-            PictureOption("u9_s5_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u9_s5_p1_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u9_s5_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab9Stage5Part2Exercises = listOf(
         audioToSpeak = "这儿",
         pictureOptions = listOf(
             PictureOption("u9_s5_p2_p1_1", "di sini (lisan)", "", R.drawable.art_gram_pointer_near, true),
+            PictureOption("u9_s5_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u9_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u9_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u9_s5_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u9_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di sini",
         audioToSpeak = "这里",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u9_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u9_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u9_s5_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "atas",
         audioToSpeak = "上",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p2_q3_pc1_opt1", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u9_s5_p2_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u9_s5_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u9_s5_p2_q3_pc1_opt4", "atas", "", R.drawable.art_pos_up, true)
+            PictureOption("u9_s5_p2_q3_pc1_opt4", "atas", "", R.drawable.art_pos_up, true),
+            PictureOption("u9_s5_p2_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u9_s5_p2_q3_pc1_opt1", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "bawah",
         audioToSpeak = "下",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u9_s5_p2_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u9_s5_p2_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u9_s5_p2_q3_pc2_opt4", "bawah", "", R.drawable.art_pos_down, true)
+            PictureOption("u9_s5_p2_q3_pc2_opt4", "bawah", "", R.drawable.art_pos_down, true),
+            PictureOption("u9_s5_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u9_s5_p2_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(

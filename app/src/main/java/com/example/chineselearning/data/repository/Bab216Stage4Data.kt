@@ -34,10 +34,10 @@ val bab216Stage4Part1Exercises = listOf(
         correctAnswer = "bentuk / wujud",
         audioToSpeak = "形态",
         pictureOptions = listOf(
-            PictureOption("u216_s4_p1_opt2_1", "bentuk / wujud", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u216_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u216_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u216_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u216_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u216_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u216_s4_p1_opt2_1", "bentuk / wujud", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab216Stage4Part1Exercises = listOf(
         correctAnswer = "aura / pembawaan elegan",
         audioToSpeak = "气质",
         pictureOptions = listOf(
-            PictureOption("u216_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u216_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u216_s4_p1_q3_pc1_opt2", "aura / pembawaan elegan", "", R.drawable.art_weather_sunny, true),
             PictureOption("u216_s4_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u216_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u216_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab216Stage4Part2Exercises = listOf(
         correctAnswer = "bentuk / wujud",
         audioToSpeak = "形态",
         pictureOptions = listOf(
-            PictureOption("u216_s4_p2_opt1_1", "bentuk / wujud", "", R.drawable.art_rel_couple, true),
-            PictureOption("u216_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u216_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u216_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u216_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u216_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u216_s4_p2_opt1_1", "bentuk / wujud", "", R.drawable.art_rel_couple, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab216Stage4Part2Exercises = listOf(
         correctAnswer = "fosil",
         audioToSpeak = "化石",
         pictureOptions = listOf(
-            PictureOption("u216_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u216_s4_p2_q3_pc1_opt4", "fosil", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u216_s4_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u216_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u216_s4_p2_q3_pc1_opt4", "fosil", "", R.drawable.art_cal_week_cycle, true)
+            PictureOption("u216_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u216_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

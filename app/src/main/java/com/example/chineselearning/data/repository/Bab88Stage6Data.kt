@@ -17,8 +17,8 @@ val bab88Stage6Part1Exercises = listOf(
         correctAnswer = "Asin",
         audioToSpeak = "咸",
         pictureOptions = listOf(
-            PictureOption("u88_s6_p1_opt1_1", "Asin", "", R.drawable.art_log_question, true),
             PictureOption("u88_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u88_s6_p1_opt1_1", "Asin", "", R.drawable.art_log_question, true),
             PictureOption("u88_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u88_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -34,8 +34,8 @@ val bab88Stage6Part1Exercises = listOf(
         correctAnswer = "Segar / gurih",
         audioToSpeak = "鲜",
         pictureOptions = listOf(
-            PictureOption("u88_s6_p1_opt2_1", "Segar / gurih", "", R.drawable.art_cal_today, true),
             PictureOption("u88_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u88_s6_p1_opt2_1", "Segar / gurih", "", R.drawable.art_cal_today, true),
             PictureOption("u88_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u88_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -51,9 +51,9 @@ val bab88Stage6Part1Exercises = listOf(
         correctAnswer = "Garam",
         audioToSpeak = "盐",
         pictureOptions = listOf(
-            PictureOption("u88_s6_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u88_s6_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u88_s6_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u88_s6_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u88_s6_p1_q3_pc1_opt4", "Garam", "", R.drawable.art_rel_care, true)
         )
     ),
@@ -167,10 +167,10 @@ val bab88Stage6Part2Exercises = listOf(
         correctAnswer = "Segar / gurih",
         audioToSpeak = "鲜",
         pictureOptions = listOf(
-            PictureOption("u88_s6_p2_opt1_1", "Segar / gurih", "", R.drawable.art_calendar_clock, true),
             PictureOption("u88_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u88_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u88_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u88_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u88_s6_p2_opt1_1", "Segar / gurih", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab88Stage6Part2Exercises = listOf(
         audioToSpeak = "盐",
         pictureOptions = listOf(
             PictureOption("u88_s6_p2_opt2_1", "Garam", "", R.drawable.art_rel_care, true),
+            PictureOption("u88_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u88_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u88_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u88_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u88_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab88Stage6Part2Exercises = listOf(
         correctAnswer = "Asin",
         audioToSpeak = "咸",
         pictureOptions = listOf(
-            PictureOption("u88_s6_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u88_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u88_s6_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u88_s6_p2_q3_pc1_opt4", "Asin", "", R.drawable.art_log_question, true)
+            PictureOption("u88_s6_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u88_s6_p2_q3_pc1_opt4", "Asin", "", R.drawable.art_log_question, true),
+            PictureOption("u88_s6_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

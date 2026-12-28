@@ -17,10 +17,10 @@ val bab211Stage7Part1Exercises = listOf(
         correctAnswer = "prajurit / tentara",
         audioToSpeak = "兵",
         pictureOptions = listOf(
-            PictureOption("u211_s7_p1_opt1_1", "prajurit / tentara", "", R.drawable.art_person_single, true),
+            PictureOption("u211_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u211_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u211_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u211_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u211_s7_p1_opt1_1", "prajurit / tentara", "", R.drawable.art_person_single, true),
+            PictureOption("u211_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab211Stage7Part1Exercises = listOf(
         correctAnswer = "menghambur / menerjang",
         audioToSpeak = "扑",
         pictureOptions = listOf(
-            PictureOption("u211_s7_p1_opt2_1", "menghambur / menerjang", "", R.drawable.art_hobby_painting, true),
             PictureOption("u211_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u211_s7_p1_opt2_1", "menghambur / menerjang", "", R.drawable.art_hobby_painting, true),
             PictureOption("u211_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u211_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -150,10 +150,10 @@ val bab211Stage7Part2Exercises = listOf(
         correctAnswer = "menghambur / menerjang",
         audioToSpeak = "扑",
         pictureOptions = listOf(
-            PictureOption("u211_s7_p2_opt1_1", "menghambur / menerjang", "", R.drawable.art_cal_today, true),
-            PictureOption("u211_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u211_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u211_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u211_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u211_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u211_s7_p2_opt1_1", "menghambur / menerjang", "", R.drawable.art_cal_today, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab211Stage7Part2Exercises = listOf(
         correctAnswer = "prajurit / tentara",
         audioToSpeak = "兵",
         pictureOptions = listOf(
+            PictureOption("u211_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u211_s7_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u211_s7_p2_q2_pc1_opt2", "prajurit / tentara", "", R.drawable.art_person_single, true),
             PictureOption("u211_s7_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u211_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u211_s7_p2_q2_pc1_opt2", "prajurit / tentara", "", R.drawable.art_person_single, true)
         )
     ),
     Exercise(

@@ -19,9 +19,9 @@ val bab273Stage5Part1Exercises = listOf(
         correctAnswer = "sapaan / memanggil",
         audioToSpeak = "称呼",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p1_p1_1", "sapaan / memanggil", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u273_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u273_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u273_s5_p1_p1_1", "sapaan / memanggil", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u273_s5_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab273Stage5Part1Exercises = listOf(
         correctAnswer = "penampilan / rupa",
         audioToSpeak = "模样",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p1_p2_1", "penampilan / rupa", "", R.drawable.art_body_face, true),
+            PictureOption("u273_s5_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u273_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u273_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u273_s5_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u273_s5_p1_p2_1", "penampilan / rupa", "", R.drawable.art_body_face, true)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab273Stage5Part1Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u273_s5_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s5_p1_q3_pc1_opt3", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
-            PictureOption("u273_s5_p1_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u273_s5_p1_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s5_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u273_s5_p1_q3_pc1_opt3", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab273Stage5Part1Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u273_s5_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u273_s5_p1_q3_pc2_opt3", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u273_s5_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u273_s5_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s5_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s5_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab273Stage5Part2Exercises = listOf(
         correctAnswer = "awal bulan (tgl 1-10)",
         audioToSpeak = "上旬",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p2_p2_1", "awal bulan (tgl 1-10)", "", R.drawable.art_sun_morning, true),
+            PictureOption("u273_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u273_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u273_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u273_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u273_s5_p2_p2_1", "awal bulan (tgl 1-10)", "", R.drawable.art_sun_morning, true)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab273Stage5Part2Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u273_s5_p2_q3_pc1_opt2", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
-            PictureOption("u273_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s5_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u273_s5_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u273_s5_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s5_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab273Stage5Part2Exercises = listOf(
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "一帆风顺",
         pictureOptions = listOf(
-            PictureOption("u273_s5_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u273_s5_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s5_p2_q3_pc2_opt4", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u273_s5_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u273_s5_p2_q3_pc2_opt4", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true)
+            PictureOption("u273_s5_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s5_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab86Stage4Part1Exercises = listOf(
         correctAnswer = "Terluka / cedera",
         audioToSpeak = "受伤",
         pictureOptions = listOf(
+            PictureOption("u86_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u86_s4_p1_opt1_1", "Terluka / cedera", "", R.drawable.art_med_headache, true),
             PictureOption("u86_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u86_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u86_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u86_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab86Stage4Part1Exercises = listOf(
         correctAnswer = "Darah",
         audioToSpeak = "血",
         pictureOptions = listOf(
+            PictureOption("u86_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u86_s4_p1_opt2_1", "Darah", "", R.drawable.art_med_healthy, true),
             PictureOption("u86_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u86_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u86_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -52,8 +52,8 @@ val bab86Stage4Part1Exercises = listOf(
         audioToSpeak = "痛",
         pictureOptions = listOf(
             PictureOption("u86_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u86_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u86_s4_p1_q3_pc1_opt3", "Sakit / perih", "", R.drawable.art_med_headache, true),
+            PictureOption("u86_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u86_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab86Stage4Part2Exercises = listOf(
         correctAnswer = "Darah",
         audioToSpeak = "血",
         pictureOptions = listOf(
-            PictureOption("u86_s4_p2_opt1_1", "Darah", "", R.drawable.art_med_healthy, true),
-            PictureOption("u86_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u86_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u86_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u86_s4_p2_opt1_1", "Darah", "", R.drawable.art_med_healthy, true),
+            PictureOption("u86_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u86_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab86Stage4Part2Exercises = listOf(
         correctAnswer = "Terluka / cedera",
         audioToSpeak = "受伤",
         pictureOptions = listOf(
-            PictureOption("u86_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u86_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u86_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u86_s4_p2_q3_pc1_opt4", "Terluka / cedera", "", R.drawable.art_med_headache, true)
+            PictureOption("u86_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u86_s4_p2_q3_pc1_opt4", "Terluka / cedera", "", R.drawable.art_med_headache, true),
+            PictureOption("u86_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

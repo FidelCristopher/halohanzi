@@ -17,9 +17,9 @@ val bab147Stage6Part1Exercises = listOf(
         correctAnswer = "Tiba / mencapai",
         audioToSpeak = "到达",
         pictureOptions = listOf(
-            PictureOption("u147_s6_p1_opt1_1", "Tiba / mencapai", "", R.drawable.art_rel_care, true),
             PictureOption("u147_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u147_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u147_s6_p1_opt1_1", "Tiba / mencapai", "", R.drawable.art_rel_care, true),
             PictureOption("u147_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab147Stage6Part1Exercises = listOf(
         correctAnswer = "Jatuh tempo / kedaluwarsa",
         audioToSpeak = "到期",
         pictureOptions = listOf(
-            PictureOption("u147_s6_p1_opt2_1", "Jatuh tempo / kedaluwarsa", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u147_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u147_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u147_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u147_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u147_s6_p1_opt2_1", "Jatuh tempo / kedaluwarsa", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u147_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab147Stage6Part1Exercises = listOf(
         correctAnswer = "Tidak masalah",
         audioToSpeak = "不要紧",
         pictureOptions = listOf(
+            PictureOption("u147_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u147_s6_p1_q3_pc1_opt1", "Tidak masalah", "", R.drawable.art_mod_wrong, true),
             PictureOption("u147_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u147_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u147_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -169,8 +169,8 @@ val bab147Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u147_s6_p2_opt1_1", "Jatuh tempo / kedaluwarsa", "", R.drawable.art_calendar_clock, true),
             PictureOption("u147_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u147_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u147_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u147_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u147_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab147Stage6Part2Exercises = listOf(
         correctAnswer = "Tidak masalah",
         audioToSpeak = "不要紧",
         pictureOptions = listOf(
-            PictureOption("u147_s6_p2_opt2_1", "Tidak masalah", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u147_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u147_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u147_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u147_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u147_s6_p2_opt2_1", "Tidak masalah", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab147Stage6Part2Exercises = listOf(
         correctAnswer = "Tiba / mencapai",
         audioToSpeak = "到达",
         pictureOptions = listOf(
-            PictureOption("u147_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u147_s6_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u147_s6_p2_q3_pc1_opt3", "Tiba / mencapai", "", R.drawable.art_rel_care, true),
+            PictureOption("u147_s6_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u147_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u147_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),

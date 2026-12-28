@@ -20,8 +20,8 @@ val bab40Stage6Part1Exercises = listOf(
         audioToSpeak = "复习",
         pictureOptions = listOf(
             PictureOption("u40_s6_p1_p1_1", "mengulang pelajaran", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u40_s6_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u40_s6_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u40_s6_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u40_s6_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab40Stage6Part1Exercises = listOf(
         correctAnswer = "soal sulit",
         audioToSpeak = "难题",
         pictureOptions = listOf(
-            PictureOption("u40_s6_p1_p2_1", "soal sulit", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u40_s6_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u40_s6_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u40_s6_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u40_s6_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u40_s6_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u40_s6_p1_p2_1", "soal sulit", "", R.drawable.art_mod_wrong, true)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab40Stage6Part1Exercises = listOf(
         correctAnswer = "rombongan belajar / kelas",
         audioToSpeak = "班级",
         pictureOptions = listOf(
-            PictureOption("u40_s6_p1_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u40_s6_p1_q3_pc1_opt2", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u40_s6_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u40_s6_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u40_s6_p1_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u40_s6_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u40_s6_p1_q3_pc1_opt2", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab40Stage6Part1Exercises = listOf(
         correctAnswer = "tingkat kelas",
         audioToSpeak = "年级",
         pictureOptions = listOf(
-            PictureOption("u40_s6_p1_q3_pc2_opt1", "tingkat kelas", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u40_s6_p1_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u40_s6_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u40_s6_p1_q3_pc2_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u40_s6_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u40_s6_p1_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u40_s6_p1_q3_pc2_opt1", "tingkat kelas", "", R.drawable.art_edu_classroom, true)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "soal sulit",
         audioToSpeak = "难题",
         pictureOptions = listOf(
-            PictureOption("u40_s6_p2_p1_1", "soal sulit", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u40_s6_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u40_s6_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u40_s6_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u40_s6_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u40_s6_p2_p1_1", "soal sulit", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u40_s6_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "matematika",
         audioToSpeak = "数学",
         pictureOptions = listOf(
+            PictureOption("u40_s6_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_num_digits, true),
-            PictureOption("u40_s6_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u40_s6_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u40_s6_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u40_s6_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "rombongan belajar / kelas",
         audioToSpeak = "班级",
         pictureOptions = listOf(
+            PictureOption("u40_s6_p2_q3_pc1_opt4", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u40_s6_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u40_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u40_s6_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u40_s6_p2_q3_pc1_opt4", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true)
+            PictureOption("u40_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab40Stage6Part2Exercises = listOf(
         audioToSpeak = "年级",
         pictureOptions = listOf(
             PictureOption("u40_s6_p2_q3_pc2_opt1", "tingkat kelas", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u40_s6_p2_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u40_s6_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u40_s6_p2_q3_pc2_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u40_s6_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u40_s6_p2_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(

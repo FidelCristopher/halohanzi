@@ -51,10 +51,10 @@ val bab171Stage6Part1Exercises = listOf(
         correctAnswer = "Lembut / empuk",
         audioToSpeak = "软",
         pictureOptions = listOf(
-            PictureOption("u171_s6_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u171_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u171_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u171_s6_p1_q3_pc1_opt4", "Lembut / empuk", "", R.drawable.art_rel_couple, true)
+            PictureOption("u171_s6_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u171_s6_p1_q3_pc1_opt4", "Lembut / empuk", "", R.drawable.art_rel_couple, true),
+            PictureOption("u171_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab171Stage6Part2Exercises = listOf(
         correctAnswer = "Amplop",
         audioToSpeak = "信封",
         pictureOptions = listOf(
-            PictureOption("u171_s6_p2_opt1_1", "Amplop", "", R.drawable.art_rel_care, true),
             PictureOption("u171_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u171_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u171_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u171_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u171_s6_p2_opt1_1", "Amplop", "", R.drawable.art_rel_care, true)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab171Stage6Part2Exercises = listOf(
         audioToSpeak = "软",
         pictureOptions = listOf(
             PictureOption("u171_s6_p2_opt2_1", "Lembut / empuk", "", R.drawable.art_rel_couple, true),
-            PictureOption("u171_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u171_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u171_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u171_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u171_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 

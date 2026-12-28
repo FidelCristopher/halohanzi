@@ -19,10 +19,10 @@ val bab257Stage7Part1Exercises = listOf(
         correctAnswer = "kuning",
         audioToSpeak = "黄",
         pictureOptions = listOf(
-            PictureOption("u257_s7_p1_p1_1", "kuning", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u257_s7_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u257_s7_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u257_s7_p1_p1_4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u257_s7_p1_p1_1", "kuning", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u257_s7_p1_p1_4", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u257_s7_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab257Stage7Part1Exercises = listOf(
         audioToSpeak = "针",
         pictureOptions = listOf(
             PictureOption("u257_s7_p1_p2_1", "jarum / suntikan", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u257_s7_p1_p2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u257_s7_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u257_s7_p1_p2_3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u257_s7_p1_p2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u257_s7_p1_p2_3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -53,8 +53,8 @@ val bab257Stage7Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u257_s7_p1_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u257_s7_p1_q3_pc1_opt2", "puisi klasik", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u257_s7_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u257_s7_p1_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u257_s7_p1_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u257_s7_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab257Stage7Part1Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
-            PictureOption("u257_s7_p1_q3_pc2_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u257_s7_p1_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u257_s7_p1_q3_pc2_opt3", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u257_s7_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u257_s7_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u257_s7_p1_q3_pc2_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab257Stage7Part2Exercises = listOf(
         correctAnswer = "kuning",
         audioToSpeak = "黄",
         pictureOptions = listOf(
+            PictureOption("u257_s7_p2_p1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u257_s7_p2_p1_1", "kuning", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u257_s7_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u257_s7_p2_p1_3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u257_s7_p2_p1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u257_s7_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab257Stage7Part2Exercises = listOf(
         correctAnswer = "jarum / suntikan",
         audioToSpeak = "针",
         pictureOptions = listOf(
+            PictureOption("u257_s7_p2_p2_3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u257_s7_p2_p2_1", "jarum / suntikan", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u257_s7_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u257_s7_p2_p2_3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u257_s7_p2_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
@@ -237,10 +237,10 @@ val bab257Stage7Part2Exercises = listOf(
         correctAnswer = "puisi / sajak",
         audioToSpeak = "诗歌",
         pictureOptions = listOf(
-            PictureOption("u257_s7_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u257_s7_p2_q3_pc2_opt4", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u257_s7_p2_q3_pc2_opt2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u257_s7_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u257_s7_p2_q3_pc2_opt4", "puisi / sajak", "", R.drawable.art_edu_book_chinese, true)
+            PictureOption("u257_s7_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(

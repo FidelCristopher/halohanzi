@@ -17,9 +17,9 @@ val bab156Stage7Part1Exercises = listOf(
         correctAnswer = "Seperti / jika",
         audioToSpeak = "如",
         pictureOptions = listOf(
-            PictureOption("u156_s7_p1_opt1_1", "Seperti / jika", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u156_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u156_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u156_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u156_s7_p1_opt1_1", "Seperti / jika", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u156_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,10 +34,10 @@ val bab156Stage7Part1Exercises = listOf(
         correctAnswer = "Mendayung",
         audioToSpeak = "划",
         pictureOptions = listOf(
-            PictureOption("u156_s7_p1_opt2_1", "Mendayung", "", R.drawable.art_edu_notebook, true),
             PictureOption("u156_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u156_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u156_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u156_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u156_s7_p1_opt2_1", "Mendayung", "", R.drawable.art_edu_notebook, true)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab156Stage7Part2Exercises = listOf(
         audioToSpeak = "划",
         pictureOptions = listOf(
             PictureOption("u156_s7_p2_opt1_1", "Mendayung", "", R.drawable.art_edu_school, true),
+            PictureOption("u156_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u156_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u156_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u156_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u156_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab156Stage7Part2Exercises = listOf(
         correctAnswer = "Seperti / jika",
         audioToSpeak = "如",
         pictureOptions = listOf(
-            PictureOption("u156_s7_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u156_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u156_s7_p2_q2_pc1_opt3", "Seperti / jika", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u156_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u156_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u156_s7_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u156_s7_p2_q2_pc1_opt3", "Seperti / jika", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(

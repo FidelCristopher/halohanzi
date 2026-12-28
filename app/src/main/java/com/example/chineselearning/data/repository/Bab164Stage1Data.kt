@@ -17,10 +17,10 @@ val bab164Stage1Part1Exercises = listOf(
         correctAnswer = "Proyek / program",
         audioToSpeak = "项目",
         pictureOptions = listOf(
+            PictureOption("u164_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u164_s1_p1_opt1_1", "Proyek / program", "", R.drawable.art_fam_home, true),
             PictureOption("u164_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u164_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u164_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u164_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab164Stage1Part1Exercises = listOf(
         correctAnswer = "Proyek / teknik",
         audioToSpeak = "工程",
         pictureOptions = listOf(
+            PictureOption("u164_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u164_s1_p1_opt2_1", "Proyek / teknik", "", R.drawable.art_calendar_clock, true),
             PictureOption("u164_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u164_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u164_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u164_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab164Stage1Part1Exercises = listOf(
         correctAnswer = "Mendirikan",
         audioToSpeak = "成立",
         pictureOptions = listOf(
-            PictureOption("u164_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u164_s1_p1_q3_pc1_opt2", "Mendirikan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u164_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u164_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u164_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u164_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u164_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab164Stage1Part2Exercises = listOf(
         correctAnswer = "Proyek / teknik",
         audioToSpeak = "工程",
         pictureOptions = listOf(
-            PictureOption("u164_s1_p2_opt1_1", "Proyek / teknik", "", R.drawable.art_calendar_clock, true),
             PictureOption("u164_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u164_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u164_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u164_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u164_s1_p2_opt1_1", "Proyek / teknik", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab164Stage1Part2Exercises = listOf(
         correctAnswer = "Mendirikan",
         audioToSpeak = "成立",
         pictureOptions = listOf(
-            PictureOption("u164_s1_p2_opt2_1", "Mendirikan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u164_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u164_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u164_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u164_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u164_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u164_s1_p2_opt2_1", "Mendirikan", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab164Stage1Part2Exercises = listOf(
         audioToSpeak = "项目",
         pictureOptions = listOf(
             PictureOption("u164_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u164_s1_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u164_s1_p2_q3_pc1_opt3", "Proyek / program", "", R.drawable.art_fam_home, true),
+            PictureOption("u164_s1_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u164_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),

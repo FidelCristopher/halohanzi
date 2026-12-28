@@ -18,9 +18,9 @@ val bab203Stage2Part1Exercises = listOf(
         audioToSpeak = "公安",
         pictureOptions = listOf(
             PictureOption("u203_s2_p1_opt1_1", "keamanan publik / kepolisian", "", R.drawable.art_rel_care, true),
+            PictureOption("u203_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u203_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u203_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u203_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u203_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab203Stage2Part1Exercises = listOf(
         correctAnswer = "memperingatkan / peringatan",
         audioToSpeak = "警告",
         pictureOptions = listOf(
-            PictureOption("u203_s2_p1_opt2_1", "memperingatkan / peringatan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u203_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u203_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u203_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u203_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u203_s2_p1_opt2_1", "memperingatkan / peringatan", "", R.drawable.art_mod_wrong, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab203Stage2Part1Exercises = listOf(
         correctAnswer = "mencegah dan mengatasi",
         audioToSpeak = "防治",
         pictureOptions = listOf(
-            PictureOption("u203_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u203_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u203_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s2_p1_q3_pc1_opt3", "mencegah dan mengatasi", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u203_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u203_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab203Stage2Part2Exercises = listOf(
         correctAnswer = "memperingatkan / peringatan",
         audioToSpeak = "警告",
         pictureOptions = listOf(
-            PictureOption("u203_s2_p2_opt1_1", "memperingatkan / peringatan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u203_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u203_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u203_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u203_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u203_s2_p2_opt1_1", "memperingatkan / peringatan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u203_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab203Stage2Part2Exercises = listOf(
         correctAnswer = "mencegah dan mengatasi",
         audioToSpeak = "防治",
         pictureOptions = listOf(
-            PictureOption("u203_s2_p2_opt2_1", "mencegah dan mengatasi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u203_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u203_s2_p2_opt2_1", "mencegah dan mengatasi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u203_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u203_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
@@ -201,10 +201,10 @@ val bab203Stage2Part2Exercises = listOf(
         correctAnswer = "keamanan publik / kepolisian",
         audioToSpeak = "公安",
         pictureOptions = listOf(
+            PictureOption("u203_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u203_s2_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
             PictureOption("u203_s2_p2_q3_pc1_opt2", "keamanan publik / kepolisian", "", R.drawable.art_rel_care, true),
-            PictureOption("u203_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u203_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u203_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab127Stage3Part1Exercises = listOf(
         correctAnswer = "meraih, menangkap",
         audioToSpeak = "抓",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p1_opt1_1", "meraih, menangkap", "", R.drawable.art_eval_trophy, true),
             PictureOption("u127_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u127_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u127_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u127_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u127_s3_p1_opt1_1", "meraih, menangkap", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab127Stage3Part1Exercises = listOf(
         correctAnswer = "menarik keluar; merokok",
         audioToSpeak = "抽",
         pictureOptions = listOf(
+            PictureOption("u127_s3_p1_q3_pc1_opt4", "menarik keluar; merokok", "", R.drawable.art_pos_out, true),
             PictureOption("u127_s3_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u127_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u127_s3_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u127_s3_p1_q3_pc1_opt4", "menarik keluar; merokok", "", R.drawable.art_pos_out, true)
+            PictureOption("u127_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab127Stage3Part2Exercises = listOf(
         correctAnswer = "merebut",
         audioToSpeak = "抢",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p2_opt1_1", "merebut", "", R.drawable.art_etq_gift, true),
-            PictureOption("u127_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u127_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u127_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u127_s3_p2_opt1_1", "merebut", "", R.drawable.art_etq_gift, true),
             PictureOption("u127_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab127Stage3Part2Exercises = listOf(
         correctAnswer = "menarik keluar; merokok",
         audioToSpeak = "抽",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p2_opt2_1", "menarik keluar; merokok", "", R.drawable.art_pos_out, true),
-            PictureOption("u127_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u127_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u127_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u127_s3_p2_opt2_1", "menarik keluar; merokok", "", R.drawable.art_pos_out, true),
+            PictureOption("u127_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u127_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab127Stage3Part2Exercises = listOf(
         correctAnswer = "meraih, menangkap",
         audioToSpeak = "抓",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u127_s3_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u127_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u127_s3_p2_q3_pc1_opt3", "meraih, menangkap", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u127_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u127_s3_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u127_s3_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

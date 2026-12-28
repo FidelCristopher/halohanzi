@@ -18,9 +18,9 @@ val bab220Stage5Part1Exercises = listOf(
         audioToSpeak = "空地",
         pictureOptions = listOf(
             PictureOption("u220_s5_p1_opt1_1", "tanah kosong / lahan lapang", "", R.drawable.art_nature_flower, true),
+            PictureOption("u220_s5_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false),
             PictureOption("u220_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u220_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u220_s5_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false)
+            PictureOption("u220_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab220Stage5Part1Exercises = listOf(
         correctAnswer = "waktu luang / senggang",
         audioToSpeak = "空闲",
         pictureOptions = listOf(
-            PictureOption("u220_s5_p1_opt2_1", "waktu luang / senggang", "", R.drawable.art_time_clock, true),
             PictureOption("u220_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u220_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u220_s5_p1_opt2_1", "waktu luang / senggang", "", R.drawable.art_time_clock, true),
             PictureOption("u220_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab220Stage5Part1Exercises = listOf(
         audioToSpeak = "当天",
         pictureOptions = listOf(
             PictureOption("u220_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u220_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u220_s5_p1_q3_pc1_opt4", "pada hari itu juga", "", R.drawable.art_cal_today, true),
             PictureOption("u220_s5_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u220_s5_p1_q3_pc1_opt4", "pada hari itu juga", "", R.drawable.art_cal_today, true)
+            PictureOption("u220_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab220Stage5Part2Exercises = listOf(
         correctAnswer = "waktu luang / senggang",
         audioToSpeak = "空闲",
         pictureOptions = listOf(
-            PictureOption("u220_s5_p2_opt1_1", "waktu luang / senggang", "", R.drawable.art_time_clock, true),
             PictureOption("u220_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u220_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u220_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u220_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u220_s5_p2_opt1_1", "waktu luang / senggang", "", R.drawable.art_time_clock, true),
+            PictureOption("u220_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -184,8 +184,8 @@ val bab220Stage5Part2Exercises = listOf(
         correctAnswer = "pada hari itu juga",
         audioToSpeak = "当天",
         pictureOptions = listOf(
-            PictureOption("u220_s5_p2_opt2_1", "pada hari itu juga", "", R.drawable.art_cal_today, true),
             PictureOption("u220_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u220_s5_p2_opt2_1", "pada hari itu juga", "", R.drawable.art_cal_today, true),
             PictureOption("u220_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u220_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -203,8 +203,8 @@ val bab220Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u220_s5_p2_q3_pc1_opt1", "tanah kosong / lahan lapang", "", R.drawable.art_nature_flower, true),
             PictureOption("u220_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_food_tea, false),
-            PictureOption("u220_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u220_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u220_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u220_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

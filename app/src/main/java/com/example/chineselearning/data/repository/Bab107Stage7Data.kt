@@ -18,9 +18,9 @@ val bab107Stage7Part1Exercises = listOf(
         audioToSpeak = "插",
         pictureOptions = listOf(
             PictureOption("u107_s7_p1_opt1_1", "Menyelipkan / mencolokkan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u107_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u107_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u107_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u107_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u107_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -35,8 +35,8 @@ val bab107Stage7Part1Exercises = listOf(
         audioToSpeak = "登录",
         pictureOptions = listOf(
             PictureOption("u107_s7_p1_opt2_1", "Masuk akun / login", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u107_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u107_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u107_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u107_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -150,10 +150,10 @@ val bab107Stage7Part2Exercises = listOf(
         correctAnswer = "Masuk akun / login",
         audioToSpeak = "登录",
         pictureOptions = listOf(
-            PictureOption("u107_s7_p2_opt1_1", "Masuk akun / login", "", R.drawable.art_edu_notebook, true),
             PictureOption("u107_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u107_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u107_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u107_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u107_s7_p2_opt1_1", "Masuk akun / login", "", R.drawable.art_edu_notebook, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab107Stage7Part2Exercises = listOf(
         correctAnswer = "Menyelipkan / mencolokkan",
         audioToSpeak = "插",
         pictureOptions = listOf(
-            PictureOption("u107_s7_p2_q2_pc1_opt1", "Menyelipkan / mencolokkan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u107_s7_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u107_s7_p2_q2_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u107_s7_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u107_s7_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u107_s7_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u107_s7_p2_q2_pc1_opt1", "Menyelipkan / mencolokkan", "", R.drawable.art_gram_speedometer, true)
         )
     ),
     Exercise(

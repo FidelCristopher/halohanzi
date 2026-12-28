@@ -17,10 +17,10 @@ val bab219Stage2Part1Exercises = listOf(
         correctAnswer = "tersingkir / tereliminasi",
         audioToSpeak = "淘汰",
         pictureOptions = listOf(
-            PictureOption("u219_s2_p1_opt1_1", "tersingkir / tereliminasi", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u219_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u219_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u219_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u219_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u219_s2_p1_opt1_1", "tersingkir / tereliminasi", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u219_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab219Stage2Part1Exercises = listOf(
         correctAnswer = "elastis / fleksibel",
         audioToSpeak = "弹性",
         pictureOptions = listOf(
-            PictureOption("u219_s2_p1_opt2_1", "elastis / fleksibel", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u219_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u219_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u219_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u219_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u219_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u219_s2_p1_opt2_1", "elastis / fleksibel", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab219Stage2Part1Exercises = listOf(
         audioToSpeak = "动态",
         pictureOptions = listOf(
             PictureOption("u219_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u219_s2_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u219_s2_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u219_s2_p1_q3_pc1_opt4", "dinamis", "", R.drawable.art_nature_bird, true)
+            PictureOption("u219_s2_p1_q3_pc1_opt4", "dinamis", "", R.drawable.art_nature_bird, true),
+            PictureOption("u219_s2_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab219Stage2Part2Exercises = listOf(
         correctAnswer = "elastis / fleksibel",
         audioToSpeak = "弹性",
         pictureOptions = listOf(
-            PictureOption("u219_s2_p2_opt1_1", "elastis / fleksibel", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u219_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u219_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u219_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u219_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u219_s2_p2_opt1_1", "elastis / fleksibel", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab219Stage2Part2Exercises = listOf(
         correctAnswer = "dinamis",
         audioToSpeak = "动态",
         pictureOptions = listOf(
-            PictureOption("u219_s2_p2_opt2_1", "dinamis", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u219_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u219_s2_p2_opt2_1", "dinamis", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -202,9 +202,9 @@ val bab219Stage2Part2Exercises = listOf(
         audioToSpeak = "淘汰",
         pictureOptions = listOf(
             PictureOption("u219_s2_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u219_s2_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u219_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u219_s2_p2_q3_pc1_opt3", "tersingkir / tereliminasi", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u219_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u219_s2_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

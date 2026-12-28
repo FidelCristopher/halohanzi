@@ -17,10 +17,10 @@ val bab131Stage5Part1Exercises = listOf(
         correctAnswer = "ketat, kencang",
         audioToSpeak = "紧",
         pictureOptions = listOf(
-            PictureOption("u131_s5_p1_opt1_1", "ketat, kencang", "", R.drawable.art_social_party, true),
             PictureOption("u131_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u131_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u131_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u131_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u131_s5_p1_opt1_1", "ketat, kencang", "", R.drawable.art_social_party, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab131Stage5Part1Exercises = listOf(
         correctAnswer = "mendesak, darurat",
         audioToSpeak = "紧急",
         pictureOptions = listOf(
+            PictureOption("u131_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u131_s5_p1_opt2_1", "mendesak, darurat", "", R.drawable.art_weather_snow, true),
             PictureOption("u131_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u131_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u131_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u131_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab131Stage5Part1Exercises = listOf(
         correctAnswer = "erat, rapat",
         audioToSpeak = "紧密",
         pictureOptions = listOf(
-            PictureOption("u131_s5_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u131_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u131_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u131_s5_p1_q3_pc1_opt3", "erat, rapat", "", R.drawable.art_social_discussion, true),
-            PictureOption("u131_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+            PictureOption("u131_s5_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u131_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab131Stage5Part2Exercises = listOf(
         correctAnswer = "mendesak, darurat",
         audioToSpeak = "紧急",
         pictureOptions = listOf(
-            PictureOption("u131_s5_p2_opt1_1", "mendesak, darurat", "", R.drawable.art_weather_snow, true),
             PictureOption("u131_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u131_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u131_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u131_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u131_s5_p2_opt1_1", "mendesak, darurat", "", R.drawable.art_weather_snow, true),
+            PictureOption("u131_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab131Stage5Part2Exercises = listOf(
         correctAnswer = "erat, rapat",
         audioToSpeak = "紧密",
         pictureOptions = listOf(
+            PictureOption("u131_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u131_s5_p2_opt2_1", "erat, rapat", "", R.drawable.art_social_discussion, true),
-            PictureOption("u131_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u131_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u131_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u131_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab131Stage5Part2Exercises = listOf(
         correctAnswer = "ketat, kencang",
         audioToSpeak = "紧",
         pictureOptions = listOf(
-            PictureOption("u131_s5_p2_q3_pc1_opt1", "ketat, kencang", "", R.drawable.art_social_party, true),
-            PictureOption("u131_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u131_s5_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u131_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u131_s5_p2_q3_pc1_opt1", "ketat, kencang", "", R.drawable.art_social_party, true),
             PictureOption("u131_s5_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),

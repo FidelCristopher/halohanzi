@@ -17,10 +17,10 @@ val bab126Stage1Part1Exercises = listOf(
         correctAnswer = "tubuh manusia",
         audioToSpeak = "人体",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p1_opt1_1", "tubuh manusia", "", R.drawable.art_med_healthy, true),
-            PictureOption("u126_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u126_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u126_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u126_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u126_s1_p1_opt1_1", "tubuh manusia", "", R.drawable.art_med_healthy, true),
+            PictureOption("u126_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab126Stage1Part1Exercises = listOf(
         audioToSpeak = "大脑",
         pictureOptions = listOf(
             PictureOption("u126_s1_p1_opt2_1", "otak", "", R.drawable.art_edu_study, true),
-            PictureOption("u126_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u126_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u126_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u126_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u126_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab126Stage1Part1Exercises = listOf(
         correctAnswer = "otot",
         audioToSpeak = "肌肉",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u126_s1_p1_q3_pc1_opt2", "otot", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u126_s1_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u126_s1_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u126_s1_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u126_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab126Stage1Part2Exercises = listOf(
         correctAnswer = "otak",
         audioToSpeak = "大脑",
         pictureOptions = listOf(
+            PictureOption("u126_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u126_s1_p2_opt1_1", "otak", "", R.drawable.art_edu_study, true),
-            PictureOption("u126_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u126_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u126_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u126_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab126Stage1Part2Exercises = listOf(
         correctAnswer = "otot",
         audioToSpeak = "肌肉",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p2_opt2_1", "otot", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u126_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u126_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u126_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u126_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u126_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u126_s1_p2_opt2_1", "otot", "", R.drawable.art_calendar_clock, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab126Stage1Part2Exercises = listOf(
         correctAnswer = "tubuh manusia",
         audioToSpeak = "人体",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u126_s1_p2_q3_pc1_opt2", "tubuh manusia", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s1_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u126_s1_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u126_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u126_s1_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u126_s1_p2_q3_pc1_opt2", "tubuh manusia", "", R.drawable.art_med_healthy, true)
         )
     ),
     Exercise(

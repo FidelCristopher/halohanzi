@@ -17,10 +17,10 @@ val bab116Stage7Part1Exercises = listOf(
         correctAnswer = "Kantor pos",
         audioToSpeak = "邮局",
         pictureOptions = listOf(
-            PictureOption("u116_s7_p1_opt1_1", "Kantor pos", "", R.drawable.art_work_office, true),
             PictureOption("u116_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u116_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u116_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u116_s7_p1_opt1_1", "Kantor pos", "", R.drawable.art_work_office, true),
+            PictureOption("u116_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u116_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab116Stage7Part1Exercises = listOf(
         audioToSpeak = "在内",
         pictureOptions = listOf(
             PictureOption("u116_s7_p1_opt2_1", "Termasuk / di dalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u116_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u116_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u116_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u116_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u116_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab116Stage7Part2Exercises = listOf(
         correctAnswer = "Termasuk / di dalam",
         audioToSpeak = "在内",
         pictureOptions = listOf(
-            PictureOption("u116_s7_p2_opt1_1", "Termasuk / di dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u116_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u116_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u116_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u116_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u116_s7_p2_opt1_1", "Termasuk / di dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u116_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab116Stage7Part2Exercises = listOf(
         correctAnswer = "Kantor pos",
         audioToSpeak = "邮局",
         pictureOptions = listOf(
-            PictureOption("u116_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u116_s7_p2_q2_pc1_opt2", "Kantor pos", "", R.drawable.art_work_office, true),
             PictureOption("u116_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u116_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u116_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u116_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

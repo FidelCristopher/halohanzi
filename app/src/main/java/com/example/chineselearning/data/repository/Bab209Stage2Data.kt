@@ -17,10 +17,10 @@ val bab209Stage2Part1Exercises = listOf(
         correctAnswer = "lengan",
         audioToSpeak = "手臂",
         pictureOptions = listOf(
-            PictureOption("u209_s2_p1_opt1_1", "lengan", "", R.drawable.art_rel_couple, true),
             PictureOption("u209_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u209_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u209_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u209_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u209_s2_p1_opt1_1", "lengan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u209_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab209Stage2Part1Exercises = listOf(
         correctAnswer = "kepala",
         audioToSpeak = "脑袋",
         pictureOptions = listOf(
+            PictureOption("u209_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u209_s2_p1_opt2_1", "kepala", "", R.drawable.art_edu_study, true),
             PictureOption("u209_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u209_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u209_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab209Stage2Part1Exercises = listOf(
         audioToSpeak = "手法",
         pictureOptions = listOf(
             PictureOption("u209_s2_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u209_s2_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u209_s2_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u209_s2_p1_q3_pc1_opt3", "teknik / gaya penyajian", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u209_s2_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u209_s2_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab209Stage2Part2Exercises = listOf(
         audioToSpeak = "脑袋",
         pictureOptions = listOf(
             PictureOption("u209_s2_p2_opt1_1", "kepala", "", R.drawable.art_edu_study, true),
+            PictureOption("u209_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u209_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u209_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u209_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u209_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab209Stage2Part2Exercises = listOf(
         correctAnswer = "lengan",
         audioToSpeak = "手臂",
         pictureOptions = listOf(
-            PictureOption("u209_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u209_s2_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u209_s2_p2_q3_pc1_opt2", "lengan", "", R.drawable.art_rel_couple, true),
-            PictureOption("u209_s2_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u209_s2_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u209_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u209_s2_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

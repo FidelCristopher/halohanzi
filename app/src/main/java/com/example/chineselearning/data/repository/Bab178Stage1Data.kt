@@ -17,10 +17,10 @@ val bab178Stage1Part1Exercises = listOf(
         correctAnswer = "menyebabkan, mengakibatkan",
         audioToSpeak = "导致",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p1_opt1_1", "menyebabkan, mengakibatkan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u178_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u178_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u178_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u178_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u178_s1_p1_opt1_1", "menyebabkan, mengakibatkan", "", R.drawable.art_edu_classroom, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab178Stage1Part1Exercises = listOf(
         correctAnswer = "membuat, menyebabkan",
         audioToSpeak = "使得",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p1_opt2_1", "membuat, menyebabkan", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u178_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u178_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u178_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u178_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u178_s1_p1_opt2_1", "membuat, menyebabkan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u178_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab178Stage1Part1Exercises = listOf(
         correctAnswer = "konsekuensi, akibat",
         audioToSpeak = "后果",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u178_s1_p1_q3_pc1_opt2", "konsekuensi, akibat", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u178_s1_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u178_s1_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u178_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u178_s1_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u178_s1_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab178Stage1Part2Exercises = listOf(
         correctAnswer = "membuat, menyebabkan",
         audioToSpeak = "使得",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p2_opt1_1", "membuat, menyebabkan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u178_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u178_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u178_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u178_s1_p2_opt1_1", "membuat, menyebabkan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u178_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u178_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab178Stage1Part2Exercises = listOf(
         correctAnswer = "konsekuensi, akibat",
         audioToSpeak = "后果",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p2_opt2_1", "konsekuensi, akibat", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u178_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u178_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u178_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u178_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u178_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u178_s1_p2_opt2_1", "konsekuensi, akibat", "", R.drawable.art_eval_trophy, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab178Stage1Part2Exercises = listOf(
         correctAnswer = "menyebabkan, mengakibatkan",
         audioToSpeak = "导致",
         pictureOptions = listOf(
-            PictureOption("u178_s1_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u178_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u178_s1_p2_q3_pc1_opt3", "menyebabkan, mengakibatkan", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u178_s1_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u178_s1_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u178_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u178_s1_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

@@ -19,10 +19,10 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-            PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u17_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u17_s7_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
+            PictureOption("u17_s7_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u17_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
-            PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_person_single, true),
             PictureOption("u17_s7_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u17_s7_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u17_s7_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u17_s7_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_person_single, true)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "kakek",
         audioToSpeak = "爷爷",
         pictureOptions = listOf(
+            PictureOption("u17_s7_p1_q3_pc1_opt4", "kakek", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u17_s7_p1_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u17_s7_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u17_s7_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u17_s7_p1_q3_pc1_opt4", "kakek", "", R.drawable.art_fam_grandfather, true)
+            PictureOption("u17_s7_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -69,8 +69,8 @@ val bab17Stage7Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s7_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u17_s7_p1_q3_pc2_opt2", "nenek", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u17_s7_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u17_s7_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u17_s7_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u17_s7_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-            PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
             PictureOption("u17_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u17_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
             PictureOption("u17_s7_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
@@ -205,10 +205,10 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
+            PictureOption("u17_s7_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u17_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u17_s7_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u17_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "kakek",
         audioToSpeak = "爷爷",
         pictureOptions = listOf(
-            PictureOption("u17_s7_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u17_s7_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u17_s7_p2_q3_pc1_opt3", "kakek", "", R.drawable.art_fam_grandfather, true),
-            PictureOption("u17_s7_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u17_s7_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u17_s7_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u17_s7_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "nenek",
         audioToSpeak = "奶奶",
         pictureOptions = listOf(
-            PictureOption("u17_s7_p2_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u17_s7_p2_q3_pc2_opt2", "nenek", "", R.drawable.art_fam_grandmother, true),
             PictureOption("u17_s7_p2_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u17_s7_p2_q3_pc2_opt2", "nenek", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u17_s7_p2_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u17_s7_p2_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),

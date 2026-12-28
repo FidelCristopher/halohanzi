@@ -17,10 +17,10 @@ val bab159Stage5Part1Exercises = listOf(
         correctAnswer = "Sistem / aturan",
         audioToSpeak = "制度",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p1_opt1_1", "Sistem / aturan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u159_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u159_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u159_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u159_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u159_s5_p1_opt1_1", "Sistem / aturan", "", R.drawable.art_work_clipboard, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab159Stage5Part1Exercises = listOf(
         correctAnswer = "Merumuskan / menyusun",
         audioToSpeak = "制订",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p1_opt2_1", "Merumuskan / menyusun", "", R.drawable.art_edu_author, true),
+            PictureOption("u159_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u159_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u159_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u159_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u159_s5_p1_opt2_1", "Merumuskan / menyusun", "", R.drawable.art_edu_author, true),
+            PictureOption("u159_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab159Stage5Part1Exercises = listOf(
         correctAnswer = "Mengendalikan / kontrol",
         audioToSpeak = "控制",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u159_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u159_s5_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u159_s5_p1_q3_pc1_opt4", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true)
+            PictureOption("u159_s5_p1_q3_pc1_opt4", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true),
+            PictureOption("u159_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u159_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab159Stage5Part2Exercises = listOf(
         correctAnswer = "Merumuskan / menyusun",
         audioToSpeak = "制订",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p2_opt1_1", "Merumuskan / menyusun", "", R.drawable.art_edu_author, true),
             PictureOption("u159_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u159_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u159_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u159_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u159_s5_p2_opt1_1", "Merumuskan / menyusun", "", R.drawable.art_edu_author, true)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab159Stage5Part2Exercises = listOf(
         correctAnswer = "Mengendalikan / kontrol",
         audioToSpeak = "控制",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p2_opt2_1", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true),
-            PictureOption("u159_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u159_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u159_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u159_s5_p2_opt2_1", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true),
             PictureOption("u159_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab159Stage5Part2Exercises = listOf(
         correctAnswer = "Sistem / aturan",
         audioToSpeak = "制度",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u159_s5_p2_q3_pc1_opt2", "Sistem / aturan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u159_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u159_s5_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u159_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u159_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u159_s5_p2_q3_pc1_opt2", "Sistem / aturan", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(

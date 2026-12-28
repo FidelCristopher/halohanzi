@@ -17,10 +17,10 @@ val bab180Stage6Part1Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk b.",
         audioToSpeak = "朵",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
-            PictureOption("u180_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u180_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u180_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u180_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u180_s6_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
+            PictureOption("u180_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,9 +34,9 @@ val bab180Stage6Part1Exercises = listOf(
         correctAnswer = "rak",
         audioToSpeak = "架",
         pictureOptions = listOf(
+            PictureOption("u180_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u180_s6_p1_opt2_1", "rak", "", R.drawable.art_eval_trophy, true),
             PictureOption("u180_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u180_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u180_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab180Stage6Part1Exercises = listOf(
         correctAnswer = "baris, deret; bidang usaha",
         audioToSpeak = "行",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u180_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u180_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u180_s6_p1_q3_pc1_opt4", "baris, deret; bidang usaha", "", R.drawable.art_trans_go, true)
+            PictureOption("u180_s6_p1_q3_pc1_opt4", "baris, deret; bidang usaha", "", R.drawable.art_trans_go, true),
+            PictureOption("u180_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u180_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab180Stage6Part2Exercises = listOf(
         correctAnswer = "rak",
         audioToSpeak = "架",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p2_opt1_1", "rak", "", R.drawable.art_etq_gift, true),
             PictureOption("u180_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u180_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u180_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u180_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u180_s6_p2_opt1_1", "rak", "", R.drawable.art_etq_gift, true)
         )
     ),
 
@@ -185,8 +185,8 @@ val bab180Stage6Part2Exercises = listOf(
         audioToSpeak = "行",
         pictureOptions = listOf(
             PictureOption("u180_s6_p2_opt2_1", "baris, deret; bidang usaha", "", R.drawable.art_trans_go, true),
-            PictureOption("u180_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u180_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u180_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u180_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab180Stage6Part2Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk b.",
         audioToSpeak = "朵",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u180_s6_p2_q3_pc1_opt2", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
-            PictureOption("u180_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u180_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u180_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u180_s6_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u180_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

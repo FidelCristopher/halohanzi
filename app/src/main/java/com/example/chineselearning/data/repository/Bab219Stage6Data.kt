@@ -18,9 +18,9 @@ val bab219Stage6Part1Exercises = listOf(
         audioToSpeak = "招生",
         pictureOptions = listOf(
             PictureOption("u219_s6_p1_opt1_1", "penerimaan siswa", "", R.drawable.art_edu_school, true),
+            PictureOption("u219_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u219_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u219_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u219_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u219_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab219Stage6Part1Exercises = listOf(
         audioToSpeak = "套餐",
         pictureOptions = listOf(
             PictureOption("u219_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u219_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u219_s6_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u219_s6_p1_q3_pc1_opt4", "paket menu / paket layanan", "", R.drawable.art_food_restaurant, true)
+            PictureOption("u219_s6_p1_q3_pc1_opt4", "paket menu / paket layanan", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u219_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab219Stage6Part2Exercises = listOf(
         correctAnswer = "les / bimbingan belajar",
         audioToSpeak = "补习",
         pictureOptions = listOf(
+            PictureOption("u219_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u219_s6_p2_opt1_1", "les / bimbingan belajar", "", R.drawable.art_edu_classroom, true),
             PictureOption("u219_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u219_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u219_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u219_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab219Stage6Part2Exercises = listOf(
         audioToSpeak = "套餐",
         pictureOptions = listOf(
             PictureOption("u219_s6_p2_opt2_1", "paket menu / paket layanan", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u219_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u219_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u219_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u219_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u219_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab219Stage6Part2Exercises = listOf(
         correctAnswer = "penerimaan siswa",
         audioToSpeak = "招生",
         pictureOptions = listOf(
-            PictureOption("u219_s6_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u219_s6_p2_q3_pc1_opt2", "penerimaan siswa", "", R.drawable.art_edu_school, true),
             PictureOption("u219_s6_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u219_s6_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u219_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),

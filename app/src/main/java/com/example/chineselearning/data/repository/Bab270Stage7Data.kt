@@ -19,10 +19,10 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "sudut / pojok",
         audioToSpeak = "角落",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p1_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true),
             PictureOption("u270_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u270_s7_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u270_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u270_s7_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u270_s7_p1_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "menua / penuaan",
         audioToSpeak = "衰老",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p1_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u270_s7_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u270_s7_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u270_s7_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u270_s7_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u270_s7_p1_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true)
         )
     ),
     Exercise(
@@ -51,9 +51,9 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p1_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u270_s7_p1_q3_pc1_opt2", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u270_s7_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u270_s7_p1_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u270_s7_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
@@ -67,10 +67,10 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u270_s7_p1_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u270_s7_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u270_s7_p1_q3_pc2_opt4", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
+            PictureOption("u270_s7_p1_q3_pc2_opt4", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
+            PictureOption("u270_s7_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u270_s7_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(
@@ -189,8 +189,8 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "sudut / pojok",
         audioToSpeak = "角落",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p2_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true),
             PictureOption("u270_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u270_s7_p2_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true),
             PictureOption("u270_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u270_s7_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
@@ -205,9 +205,9 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "menua / penuaan",
         audioToSpeak = "衰老",
         pictureOptions = listOf(
+            PictureOption("u270_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u270_s7_p2_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u270_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u270_s7_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u270_s7_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u270_s7_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s7_p2_q3_pc1_opt4", "mengoptimalkan", "", R.drawable.art_work_clipboard, true)
+            PictureOption("u270_s7_p2_q3_pc1_opt4", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u270_s7_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u270_s7_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
     Exercise(
@@ -237,8 +237,8 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s7_p2_q3_pc2_opt1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
             PictureOption("u270_s7_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u270_s7_p2_q3_pc2_opt1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
             PictureOption("u270_s7_p2_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u270_s7_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )

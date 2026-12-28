@@ -18,9 +18,9 @@ val bab88Stage7Part1Exercises = listOf(
         audioToSpeak = "油",
         pictureOptions = listOf(
             PictureOption("u88_s7_p1_opt1_1", "Minyak", "", R.drawable.art_food_noodles, true),
-            PictureOption("u88_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u88_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u88_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u88_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u88_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -151,9 +151,9 @@ val bab88Stage7Part2Exercises = listOf(
         audioToSpeak = "满",
         pictureOptions = listOf(
             PictureOption("u88_s7_p2_opt1_1", "Penuh / terisi", "", R.drawable.art_pos_in, true),
-            PictureOption("u88_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u88_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false),
             PictureOption("u88_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u88_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u88_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab88Stage7Part2Exercises = listOf(
         correctAnswer = "Minyak",
         audioToSpeak = "油",
         pictureOptions = listOf(
-            PictureOption("u88_s7_p2_q2_pc1_opt1", "Minyak", "", R.drawable.art_food_noodles, true),
             PictureOption("u88_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u88_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u88_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u88_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u88_s7_p2_q2_pc1_opt1", "Minyak", "", R.drawable.art_food_noodles, true)
         )
     ),
     Exercise(

@@ -17,10 +17,10 @@ val bab88Stage5Part1Exercises = listOf(
         correctAnswer = "Pedas",
         audioToSpeak = "辣",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p1_opt1_1", "Pedas", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u88_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u88_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u88_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u88_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u88_s5_p1_opt1_1", "Pedas", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u88_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab88Stage5Part1Exercises = listOf(
         correctAnswer = "Asam",
         audioToSpeak = "酸",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p1_opt2_1", "Asam", "", R.drawable.art_etq_bow, true),
-            PictureOption("u88_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u88_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u88_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u88_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u88_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u88_s5_p1_opt2_1", "Asam", "", R.drawable.art_etq_bow, true)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab88Stage5Part1Exercises = listOf(
         correctAnswer = "Pahit",
         audioToSpeak = "苦",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u88_s5_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u88_s5_p1_q3_pc1_opt3", "Pahit", "", R.drawable.art_expr_oh_my, true),
-            PictureOption("u88_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u88_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u88_s5_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u88_s5_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab88Stage5Part2Exercises = listOf(
         correctAnswer = "Asam",
         audioToSpeak = "酸",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p2_opt1_1", "Asam", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u88_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u88_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u88_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u88_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u88_s5_p2_opt1_1", "Asam", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u88_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 
@@ -184,9 +184,9 @@ val bab88Stage5Part2Exercises = listOf(
         correctAnswer = "Pahit",
         audioToSpeak = "苦",
         pictureOptions = listOf(
+            PictureOption("u88_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u88_s5_p2_opt2_1", "Pahit", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u88_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u88_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u88_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -201,9 +201,9 @@ val bab88Stage5Part2Exercises = listOf(
         correctAnswer = "Pedas",
         audioToSpeak = "辣",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u88_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u88_s5_p2_q3_pc1_opt3", "Pedas", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u88_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u88_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u88_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),

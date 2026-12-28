@@ -17,10 +17,10 @@ val bab92Stage5Part1Exercises = listOf(
         correctAnswer = "Kelompok kecil / tim",
         audioToSpeak = "小组",
         pictureOptions = listOf(
+            PictureOption("u92_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u92_s5_p1_opt1_1", "Kelompok kecil / tim", "", R.drawable.art_sport_soccer, true),
             PictureOption("u92_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u92_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u92_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u92_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab92Stage5Part1Exercises = listOf(
         correctAnswer = "Kewarganegaraan",
         audioToSpeak = "国籍",
         pictureOptions = listOf(
-            PictureOption("u92_s5_p1_opt2_1", "Kewarganegaraan", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u92_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u92_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u92_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u92_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u92_s5_p1_opt2_1", "Kewarganegaraan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u92_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab92Stage5Part2Exercises = listOf(
         correctAnswer = "Kewarganegaraan",
         audioToSpeak = "国籍",
         pictureOptions = listOf(
+            PictureOption("u92_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u92_s5_p2_opt1_1", "Kewarganegaraan", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u92_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u92_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u92_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u92_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab92Stage5Part2Exercises = listOf(
         correctAnswer = "Kelompok kecil / tim",
         audioToSpeak = "小组",
         pictureOptions = listOf(
-            PictureOption("u92_s5_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u92_s5_p2_q2_pc1_opt2", "Kelompok kecil / tim", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u92_s5_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false),
             PictureOption("u92_s5_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u92_s5_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u92_s5_p2_q2_pc1_opt2", "Kelompok kecil / tim", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u92_s5_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

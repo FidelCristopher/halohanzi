@@ -34,10 +34,10 @@ val bab220Stage2Part1Exercises = listOf(
         correctAnswer = "pipa / saluran",
         audioToSpeak = "管道",
         pictureOptions = listOf(
-            PictureOption("u220_s2_p1_opt2_1", "pipa / saluran", "", R.drawable.art_trans_train_station, true),
             PictureOption("u220_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u220_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u220_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u220_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u220_s2_p1_opt2_1", "pipa / saluran", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u220_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -52,9 +52,9 @@ val bab220Stage2Part1Exercises = listOf(
         audioToSpeak = "人行道",
         pictureOptions = listOf(
             PictureOption("u220_s2_p1_q3_pc1_opt1", "trotoar / jalur pejalan kaki", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u220_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u220_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u220_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u220_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u220_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -167,9 +167,9 @@ val bab220Stage2Part2Exercises = listOf(
         correctAnswer = "pipa / saluran",
         audioToSpeak = "管道",
         pictureOptions = listOf(
-            PictureOption("u220_s2_p2_opt1_1", "pipa / saluran", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u220_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u220_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u220_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u220_s2_p2_opt1_1", "pipa / saluran", "", R.drawable.art_trans_train_station, true),
             PictureOption("u220_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab220Stage2Part2Exercises = listOf(
         correctAnswer = "trotoar / jalur pejalan kaki",
         audioToSpeak = "人行道",
         pictureOptions = listOf(
-            PictureOption("u220_s2_p2_opt2_1", "trotoar / jalur pejalan kaki", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u220_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u220_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u220_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u220_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u220_s2_p2_opt2_1", "trotoar / jalur pejalan kaki", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u220_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -202,9 +202,9 @@ val bab220Stage2Part2Exercises = listOf(
         audioToSpeak = "轨道",
         pictureOptions = listOf(
             PictureOption("u220_s2_p2_q3_pc1_opt1", "orbit / rel kereta", "", R.drawable.art_space_rocket, true),
+            PictureOption("u220_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u220_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u220_s2_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u220_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u220_s2_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

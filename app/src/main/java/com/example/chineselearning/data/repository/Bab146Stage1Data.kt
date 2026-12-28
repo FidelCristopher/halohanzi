@@ -17,10 +17,10 @@ val bab146Stage1Part1Exercises = listOf(
         correctAnswer = "Jurusan / departemen",
         audioToSpeak = "系",
         pictureOptions = listOf(
-            PictureOption("u146_s1_p1_opt1_1", "Jurusan / departemen", "", R.drawable.art_edu_school, true),
+            PictureOption("u146_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u146_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u146_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u146_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u146_s1_p1_opt1_1", "Jurusan / departemen", "", R.drawable.art_edu_school, true)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab146Stage1Part1Exercises = listOf(
         correctAnswer = "Kredit akademik (SKS)",
         audioToSpeak = "学分",
         pictureOptions = listOf(
-            PictureOption("u146_s1_p1_opt2_1", "Kredit akademik (SKS)", "", R.drawable.art_time_clock, true),
             PictureOption("u146_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u146_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u146_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u146_s1_p1_opt2_1", "Kredit akademik (SKS)", "", R.drawable.art_time_clock, true),
+            PictureOption("u146_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u146_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab146Stage1Part1Exercises = listOf(
         correctAnswer = "Tahun akademik",
         audioToSpeak = "学年",
         pictureOptions = listOf(
+            PictureOption("u146_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u146_s1_p1_q3_pc1_opt1", "Tahun akademik", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u146_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u146_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u146_s1_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -168,8 +168,8 @@ val bab146Stage1Part2Exercises = listOf(
         audioToSpeak = "学分",
         pictureOptions = listOf(
             PictureOption("u146_s1_p2_opt1_1", "Kredit akademik (SKS)", "", R.drawable.art_time_clock, true),
-            PictureOption("u146_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u146_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u146_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u146_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -185,8 +185,8 @@ val bab146Stage1Part2Exercises = listOf(
         audioToSpeak = "学年",
         pictureOptions = listOf(
             PictureOption("u146_s1_p2_opt2_1", "Tahun akademik", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u146_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u146_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u146_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u146_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -201,10 +201,10 @@ val bab146Stage1Part2Exercises = listOf(
         correctAnswer = "Jurusan / departemen",
         audioToSpeak = "系",
         pictureOptions = listOf(
-            PictureOption("u146_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u146_s1_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u146_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u146_s1_p2_q3_pc1_opt4", "Jurusan / departemen", "", R.drawable.art_edu_school, true)
+            PictureOption("u146_s1_p2_q3_pc1_opt4", "Jurusan / departemen", "", R.drawable.art_edu_school, true),
+            PictureOption("u146_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u146_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

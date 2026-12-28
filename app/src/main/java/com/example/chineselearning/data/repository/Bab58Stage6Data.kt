@@ -34,10 +34,10 @@ val bab58Stage6Part1Exercises = listOf(
         correctAnswer = "Risau / khawatir",
         audioToSpeak = "烦恼",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p1_opt2_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true),
             PictureOption("u58_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u58_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u58_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u58_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u58_s6_p1_opt2_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true)
         )
     ),
 
@@ -51,9 +51,9 @@ val bab58Stage6Part1Exercises = listOf(
         correctAnswer = "Menyesal",
         audioToSpeak = "后悔",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u58_s6_p1_q3_pc1_opt2", "Menyesal", "", R.drawable.art_weather_snow, true),
             PictureOption("u58_s6_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u58_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u58_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
@@ -167,10 +167,10 @@ val bab58Stage6Part2Exercises = listOf(
         correctAnswer = "Risau / khawatir",
         audioToSpeak = "烦恼",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p2_opt1_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true),
-            PictureOption("u58_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u58_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u58_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u58_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u58_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u58_s6_p2_opt1_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab58Stage6Part2Exercises = listOf(
         correctAnswer = "Menyesal",
         audioToSpeak = "后悔",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p2_opt2_1", "Menyesal", "", R.drawable.art_weather_snow, true),
             PictureOption("u58_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u58_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u58_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u58_s6_p2_opt2_1", "Menyesal", "", R.drawable.art_weather_snow, true),
+            PictureOption("u58_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u58_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab58Stage6Part2Exercises = listOf(
         correctAnswer = "Kesal / jengkel",
         audioToSpeak = "烦",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u58_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u58_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u58_s6_p2_q3_pc1_opt3", "Kesal / jengkel", "", R.drawable.art_weather_snow, true),
-            PictureOption("u58_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u58_s6_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

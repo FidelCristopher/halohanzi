@@ -17,10 +17,10 @@ val bab80Stage4Part1Exercises = listOf(
         correctAnswer = "Udara / atmosfer",
         audioToSpeak = "空气",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p1_opt1_1", "Udara / atmosfer", "", R.drawable.art_weather_sunny, true),
             PictureOption("u80_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u80_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u80_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u80_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u80_s4_p1_opt1_1", "Udara / atmosfer", "", R.drawable.art_weather_sunny, true)
         )
     ),
 
@@ -34,8 +34,8 @@ val bab80Stage4Part1Exercises = listOf(
         correctAnswer = "Udara / gas / marah",
         audioToSpeak = "气",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p1_opt2_1", "Udara / gas / marah", "", R.drawable.art_weather_sunny, true),
             PictureOption("u80_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u80_s4_p1_opt2_1", "Udara / gas / marah", "", R.drawable.art_weather_sunny, true),
             PictureOption("u80_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u80_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -51,10 +51,10 @@ val bab80Stage4Part1Exercises = listOf(
         correctAnswer = "Polusi / mencemari",
         audioToSpeak = "污染",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p1_q3_pc1_opt1", "Polusi / mencemari", "", R.drawable.art_body_hair, true),
-            PictureOption("u80_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u80_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u80_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u80_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u80_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u80_s4_p1_q3_pc1_opt1", "Polusi / mencemari", "", R.drawable.art_body_hair, true)
         )
     ),
     Exercise(
@@ -168,9 +168,9 @@ val bab80Stage4Part2Exercises = listOf(
         audioToSpeak = "气",
         pictureOptions = listOf(
             PictureOption("u80_s4_p2_opt1_1", "Udara / gas / marah", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u80_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u80_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u80_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u80_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u80_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab80Stage4Part2Exercises = listOf(
         correctAnswer = "Polusi / mencemari",
         audioToSpeak = "污染",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p2_opt2_1", "Polusi / mencemari", "", R.drawable.art_body_hair, true),
-            PictureOption("u80_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u80_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u80_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u80_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s4_p2_opt2_1", "Polusi / mencemari", "", R.drawable.art_body_hair, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab80Stage4Part2Exercises = listOf(
         correctAnswer = "Udara / atmosfer",
         audioToSpeak = "空气",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u80_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u80_s4_p2_q3_pc1_opt3", "Udara / atmosfer", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u80_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u80_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u80_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

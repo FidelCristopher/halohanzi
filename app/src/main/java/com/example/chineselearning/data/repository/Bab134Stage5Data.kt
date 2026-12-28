@@ -17,9 +17,9 @@ val bab134Stage5Part1Exercises = listOf(
         correctAnswer = "nyawa, hidup, takdir",
         audioToSpeak = "命",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p1_opt1_1", "nyawa, hidup, takdir", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u134_s5_p1_opt1_1", "nyawa, hidup, takdir", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -34,8 +34,8 @@ val bab134Stage5Part1Exercises = listOf(
         correctAnswer = "takdir, nasib",
         audioToSpeak = "命运",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p1_opt2_1", "takdir, nasib", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u134_s5_p1_opt2_1", "takdir, nasib", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u134_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
@@ -51,10 +51,10 @@ val bab134Stage5Part1Exercises = listOf(
         correctAnswer = "rakyat biasa",
         audioToSpeak = "老百姓",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u134_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u134_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u134_s5_p1_q3_pc1_opt3", "rakyat biasa", "", R.drawable.art_fam_grandfather, true),
-            PictureOption("u134_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u134_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u134_s5_p1_q3_pc1_opt3", "rakyat biasa", "", R.drawable.art_fam_grandfather, true)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab134Stage5Part2Exercises = listOf(
         correctAnswer = "takdir, nasib",
         audioToSpeak = "命运",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p2_opt1_1", "takdir, nasib", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u134_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u134_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u134_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u134_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u134_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u134_s5_p2_opt1_1", "takdir, nasib", "", R.drawable.art_work_clipboard, true)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab134Stage5Part2Exercises = listOf(
         correctAnswer = "rakyat biasa",
         audioToSpeak = "老百姓",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p2_opt2_1", "rakyat biasa", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u134_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u134_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u134_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u134_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u134_s5_p2_opt2_1", "rakyat biasa", "", R.drawable.art_fam_grandfather, true),
+            PictureOption("u134_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab134Stage5Part2Exercises = listOf(
         correctAnswer = "nyawa, hidup, takdir",
         audioToSpeak = "命",
         pictureOptions = listOf(
-            PictureOption("u134_s5_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u134_s5_p2_q3_pc1_opt2", "nyawa, hidup, takdir", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u134_s5_p2_q3_pc1_opt2", "nyawa, hidup, takdir", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u134_s5_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),

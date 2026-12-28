@@ -17,9 +17,9 @@ val bab210Stage2Part1Exercises = listOf(
         correctAnswer = "mensterilkan / disinfeksi",
         audioToSpeak = "消毒",
         pictureOptions = listOf(
-            PictureOption("u210_s2_p1_opt1_1", "mensterilkan / disinfeksi", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u210_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u210_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u210_s2_p1_opt1_1", "mensterilkan / disinfeksi", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u210_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab210Stage2Part1Exercises = listOf(
         audioToSpeak = "毒",
         pictureOptions = listOf(
             PictureOption("u210_s2_p1_opt2_1", "racun / beracun", "", R.drawable.art_med_headache, true),
-            PictureOption("u210_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u210_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u210_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u210_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u210_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -51,10 +51,10 @@ val bab210Stage2Part1Exercises = listOf(
         correctAnswer = "jatuh sakit / kambuh",
         audioToSpeak = "发病",
         pictureOptions = listOf(
-            PictureOption("u210_s2_p1_q3_pc1_opt1", "jatuh sakit / kambuh", "", R.drawable.art_med_headache, true),
-            PictureOption("u210_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u210_s2_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u210_s2_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u210_s2_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u210_s2_p1_q3_pc1_opt1", "jatuh sakit / kambuh", "", R.drawable.art_med_headache, true),
+            PictureOption("u210_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -167,10 +167,10 @@ val bab210Stage2Part2Exercises = listOf(
         correctAnswer = "racun / beracun",
         audioToSpeak = "毒",
         pictureOptions = listOf(
-            PictureOption("u210_s2_p2_opt1_1", "racun / beracun", "", R.drawable.art_med_headache, true),
             PictureOption("u210_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u210_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u210_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u210_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u210_s2_p2_opt1_1", "racun / beracun", "", R.drawable.art_med_headache, true),
+            PictureOption("u210_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -184,10 +184,10 @@ val bab210Stage2Part2Exercises = listOf(
         correctAnswer = "jatuh sakit / kambuh",
         audioToSpeak = "发病",
         pictureOptions = listOf(
-            PictureOption("u210_s2_p2_opt2_1", "jatuh sakit / kambuh", "", R.drawable.art_med_headache, true),
-            PictureOption("u210_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u210_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u210_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u210_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u210_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u210_s2_p2_opt2_1", "jatuh sakit / kambuh", "", R.drawable.art_med_headache, true)
         )
     ),
 
@@ -202,8 +202,8 @@ val bab210Stage2Part2Exercises = listOf(
         audioToSpeak = "消毒",
         pictureOptions = listOf(
             PictureOption("u210_s2_p2_q3_pc1_opt1", "mensterilkan / disinfeksi", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u210_s2_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u210_s2_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u210_s2_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u210_s2_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),

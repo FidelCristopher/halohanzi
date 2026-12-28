@@ -17,9 +17,9 @@ val bab109Stage3Part1Exercises = listOf(
         correctAnswer = "Rendah hati",
         audioToSpeak = "虚心",
         pictureOptions = listOf(
+            PictureOption("u109_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u109_s3_p1_opt1_1", "Rendah hati", "", R.drawable.art_med_healthy, true),
             PictureOption("u109_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u109_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u109_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -36,8 +36,8 @@ val bab109Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u109_s3_p1_opt2_1", "Hati-hati / bijaksana", "", R.drawable.art_med_healthy, true),
             PictureOption("u109_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u109_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u109_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u109_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u109_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab109Stage3Part2Exercises = listOf(
         correctAnswer = "Hati-hati / bijaksana",
         audioToSpeak = "谨慎",
         pictureOptions = listOf(
-            PictureOption("u109_s3_p2_opt1_1", "Hati-hati / bijaksana", "", R.drawable.art_med_healthy, true),
             PictureOption("u109_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u109_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u109_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u109_s3_p2_opt1_1", "Hati-hati / bijaksana", "", R.drawable.art_med_healthy, true),
+            PictureOption("u109_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u109_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab109Stage3Part2Exercises = listOf(
         correctAnswer = "Rendah hati",
         audioToSpeak = "虚心",
         pictureOptions = listOf(
-            PictureOption("u109_s3_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u109_s3_p2_q2_pc1_opt2", "Rendah hati", "", R.drawable.art_med_healthy, true),
+            PictureOption("u109_s3_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u109_s3_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u109_s3_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u109_s3_p2_q2_pc1_opt2", "Rendah hati", "", R.drawable.art_med_healthy, true),
+            PictureOption("u109_s3_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

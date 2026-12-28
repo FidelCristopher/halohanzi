@@ -17,9 +17,9 @@ val bab128Stage5Part1Exercises = listOf(
         correctAnswer = "hambar, ringan",
         audioToSpeak = "淡",
         pictureOptions = listOf(
-            PictureOption("u128_s5_p1_opt1_1", "hambar, ringan", "", R.drawable.art_action_eat, true),
-            PictureOption("u128_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u128_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u128_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u128_s5_p1_opt1_1", "hambar, ringan", "", R.drawable.art_action_eat, true),
             PictureOption("u128_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -35,9 +35,9 @@ val bab128Stage5Part1Exercises = listOf(
         audioToSpeak = "适当",
         pictureOptions = listOf(
             PictureOption("u128_s5_p1_opt2_1", "pantas, secukupnya", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u128_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u128_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u128_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u128_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u128_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab128Stage5Part1Exercises = listOf(
         audioToSpeak = "燃烧",
         pictureOptions = listOf(
             PictureOption("u128_s5_p1_q3_pc1_opt1", "membakar, menyala", "", R.drawable.art_weather_hot, true),
-            PictureOption("u128_s5_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u128_s5_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u128_s5_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u128_s5_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
@@ -167,9 +167,9 @@ val bab128Stage5Part2Exercises = listOf(
         correctAnswer = "pantas, secukupnya",
         audioToSpeak = "适当",
         pictureOptions = listOf(
-            PictureOption("u128_s5_p2_opt1_1", "pantas, secukupnya", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u128_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u128_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u128_s5_p2_opt1_1", "pantas, secukupnya", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u128_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab128Stage5Part2Exercises = listOf(
         correctAnswer = "membakar, menyala",
         audioToSpeak = "燃烧",
         pictureOptions = listOf(
-            PictureOption("u128_s5_p2_opt2_1", "membakar, menyala", "", R.drawable.art_weather_hot, true),
-            PictureOption("u128_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u128_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u128_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u128_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u128_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u128_s5_p2_opt2_1", "membakar, menyala", "", R.drawable.art_weather_hot, true)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab128Stage5Part2Exercises = listOf(
         correctAnswer = "hambar, ringan",
         audioToSpeak = "淡",
         pictureOptions = listOf(
-            PictureOption("u128_s5_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u128_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u128_s5_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u128_s5_p2_q3_pc1_opt4", "hambar, ringan", "", R.drawable.art_action_eat, true)
+            PictureOption("u128_s5_p2_q3_pc1_opt4", "hambar, ringan", "", R.drawable.art_action_eat, true),
+            PictureOption("u128_s5_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u128_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

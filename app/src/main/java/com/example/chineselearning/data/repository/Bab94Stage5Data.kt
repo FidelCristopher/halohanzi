@@ -19,8 +19,8 @@ val bab94Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u94_s5_p1_opt1_1", "Tanah", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u94_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u94_s5_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false)
+            PictureOption("u94_s5_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false),
+            PictureOption("u94_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab94Stage5Part1Exercises = listOf(
         correctAnswer = "Kering",
         audioToSpeak = "干",
         pictureOptions = listOf(
-            PictureOption("u94_s5_p1_opt2_1", "Kering", "", R.drawable.art_weather_hot, true),
-            PictureOption("u94_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u94_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u94_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u94_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u94_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u94_s5_p1_opt2_1", "Kering", "", R.drawable.art_weather_hot, true)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab94Stage5Part1Exercises = listOf(
         audioToSpeak = "空",
         pictureOptions = listOf(
             PictureOption("u94_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u94_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u94_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u94_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u94_s5_p1_q3_pc1_opt4", "Kosong / langit", "", R.drawable.art_time_clock, true)
         )
     ),
@@ -167,10 +167,10 @@ val bab94Stage5Part2Exercises = listOf(
         correctAnswer = "Kering",
         audioToSpeak = "干",
         pictureOptions = listOf(
-            PictureOption("u94_s5_p2_opt1_1", "Kering", "", R.drawable.art_weather_hot, true),
-            PictureOption("u94_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u94_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u94_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u94_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u94_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u94_s5_p2_opt1_1", "Kering", "", R.drawable.art_weather_hot, true)
         )
     ),
 
@@ -185,9 +185,9 @@ val bab94Stage5Part2Exercises = listOf(
         audioToSpeak = "空",
         pictureOptions = listOf(
             PictureOption("u94_s5_p2_opt2_1", "Kosong / langit", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u94_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u94_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u94_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u94_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u94_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
 
@@ -201,8 +201,8 @@ val bab94Stage5Part2Exercises = listOf(
         correctAnswer = "Tanah",
         audioToSpeak = "土",
         pictureOptions = listOf(
-            PictureOption("u94_s5_p2_q3_pc1_opt1", "Tanah", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_food_tea, false),
+            PictureOption("u94_s5_p2_q3_pc1_opt1", "Tanah", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s5_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u94_s5_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )

@@ -17,9 +17,9 @@ val bab85Stage5Part1Exercises = listOf(
         correctAnswer = "Pedesaan",
         audioToSpeak = "农村",
         pictureOptions = listOf(
-            PictureOption("u85_s5_p1_opt1_1", "Pedesaan", "", R.drawable.art_fam_home, true),
-            PictureOption("u85_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u85_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u85_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u85_s5_p1_opt1_1", "Pedesaan", "", R.drawable.art_fam_home, true),
             PictureOption("u85_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
@@ -35,8 +35,8 @@ val bab85Stage5Part1Exercises = listOf(
         audioToSpeak = "图",
         pictureOptions = listOf(
             PictureOption("u85_s5_p1_opt2_1", "Peta / gambar", "", R.drawable.art_digi_camera, true),
-            PictureOption("u85_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u85_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u85_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u85_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -150,10 +150,10 @@ val bab85Stage5Part2Exercises = listOf(
         correctAnswer = "Peta / gambar",
         audioToSpeak = "图",
         pictureOptions = listOf(
-            PictureOption("u85_s5_p2_opt1_1", "Peta / gambar", "", R.drawable.art_digi_camera, true),
-            PictureOption("u85_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u85_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u85_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u85_s5_p2_opt1_1", "Peta / gambar", "", R.drawable.art_digi_camera, true),
+            PictureOption("u85_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u85_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab85Stage5Part2Exercises = listOf(
         correctAnswer = "Pedesaan",
         audioToSpeak = "农村",
         pictureOptions = listOf(
+            PictureOption("u85_s5_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u85_s5_p2_q2_pc1_opt1", "Pedesaan", "", R.drawable.art_fam_home, true),
             PictureOption("u85_s5_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u85_s5_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u85_s5_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u85_s5_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

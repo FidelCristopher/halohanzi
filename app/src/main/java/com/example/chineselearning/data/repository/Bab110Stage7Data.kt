@@ -17,10 +17,10 @@ val bab110Stage7Part1Exercises = listOf(
         correctAnswer = "Kebetulan / pas sekali",
         audioToSpeak = "刚好",
         pictureOptions = listOf(
-            PictureOption("u110_s7_p1_opt1_1", "Kebetulan / pas sekali", "", R.drawable.art_edu_classroom, true),
             PictureOption("u110_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u110_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u110_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u110_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u110_s7_p1_opt1_1", "Kebetulan / pas sekali", "", R.drawable.art_edu_classroom, true)
         )
     ),
 
@@ -35,9 +35,9 @@ val bab110Stage7Part1Exercises = listOf(
         audioToSpeak = "尽快",
         pictureOptions = listOf(
             PictureOption("u110_s7_p1_opt2_1", "Secepat mungkin", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u110_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u110_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u110_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u110_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u110_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab110Stage7Part2Exercises = listOf(
         correctAnswer = "Secepat mungkin",
         audioToSpeak = "尽快",
         pictureOptions = listOf(
-            PictureOption("u110_s7_p2_opt1_1", "Secepat mungkin", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u110_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u110_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u110_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u110_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u110_s7_p2_opt1_1", "Secepat mungkin", "", R.drawable.art_gram_speedometer, true)
         )
     ),
 
@@ -167,10 +167,10 @@ val bab110Stage7Part2Exercises = listOf(
         correctAnswer = "Kebetulan / pas sekali",
         audioToSpeak = "刚好",
         pictureOptions = listOf(
-            PictureOption("u110_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u110_s7_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u110_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u110_s7_p2_q2_pc1_opt4", "Kebetulan / pas sekali", "", R.drawable.art_edu_classroom, true)
+            PictureOption("u110_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u110_s7_p2_q2_pc1_opt4", "Kebetulan / pas sekali", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u110_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

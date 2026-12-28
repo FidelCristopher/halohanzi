@@ -18,9 +18,9 @@ val bab103Stage3Part1Exercises = listOf(
         audioToSpeak = "并且",
         pictureOptions = listOf(
             PictureOption("u103_s3_p1_opt1_1", "Dan juga / serta", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u103_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u103_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u103_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u103_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u103_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab103Stage3Part1Exercises = listOf(
         correctAnswer = "Selain itu",
         audioToSpeak = "此外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p1_opt2_1", "Selain itu", "", R.drawable.art_pos_out, true),
             PictureOption("u103_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u103_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u103_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u103_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u103_s3_p1_opt2_1", "Selain itu", "", R.drawable.art_pos_out, true)
         )
     ),
 
@@ -167,9 +167,9 @@ val bab103Stage3Part2Exercises = listOf(
         correctAnswer = "Selain itu",
         audioToSpeak = "此外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p2_opt1_1", "Selain itu", "", R.drawable.art_pos_out, true),
-            PictureOption("u103_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u103_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u103_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u103_s3_p2_opt1_1", "Selain itu", "", R.drawable.art_pos_out, true),
             PictureOption("u103_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -184,10 +184,10 @@ val bab103Stage3Part2Exercises = listOf(
         correctAnswer = "Selain itu / yang lain",
         audioToSpeak = "另外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p2_opt2_1", "Selain itu / yang lain", "", R.drawable.art_pos_out, true),
-            PictureOption("u103_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u103_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u103_s3_p2_opt2_1", "Selain itu / yang lain", "", R.drawable.art_pos_out, true),
+            PictureOption("u103_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u103_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -201,10 +201,10 @@ val bab103Stage3Part2Exercises = listOf(
         correctAnswer = "Dan juga / serta",
         audioToSpeak = "并且",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p2_q3_pc1_opt1", "Dan juga / serta", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u103_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u103_s3_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u103_s3_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u103_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u103_s3_p2_q3_pc1_opt1", "Dan juga / serta", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u103_s3_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

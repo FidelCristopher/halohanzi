@@ -17,8 +17,8 @@ val bab228Stage4Part1Exercises = listOf(
         correctAnswer = "kendaraan bermotor",
         audioToSpeak = "机动车",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p1_opt1_1", "kendaraan bermotor", "", R.drawable.art_trans_car, true),
             PictureOption("u228_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u228_s4_p1_opt1_1", "kendaraan bermotor", "", R.drawable.art_trans_car, true),
             PictureOption("u228_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u228_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -34,10 +34,10 @@ val bab228Stage4Part1Exercises = listOf(
         correctAnswer = "memasukkan bagasi",
         audioToSpeak = "托运",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p1_opt2_1", "memasukkan bagasi", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u228_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u228_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u228_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u228_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u228_s4_p1_opt2_1", "memasukkan bagasi", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u228_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
@@ -52,8 +52,8 @@ val bab228Stage4Part1Exercises = listOf(
         audioToSpeak = "坚硬",
         pictureOptions = listOf(
             PictureOption("u228_s4_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u228_s4_p1_q3_pc1_opt2", "keras / padat kuat", "", R.drawable.art_sport_fitness, true),
             PictureOption("u228_s4_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u228_s4_p1_q3_pc1_opt2", "keras / padat kuat", "", R.drawable.art_sport_fitness, true),
             PictureOption("u228_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
@@ -167,9 +167,9 @@ val bab228Stage4Part2Exercises = listOf(
         correctAnswer = "memasukkan bagasi",
         audioToSpeak = "托运",
         pictureOptions = listOf(
+            PictureOption("u228_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u228_s4_p2_opt1_1", "memasukkan bagasi", "", R.drawable.art_cloth_bag, true),
             PictureOption("u228_s4_p2_opt1_2", "tas", "", R.drawable.art_food_cake, false),
-            PictureOption("u228_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u228_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
@@ -186,8 +186,8 @@ val bab228Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u228_s4_p2_opt2_1", "keras / padat kuat", "", R.drawable.art_sport_fitness, true),
             PictureOption("u228_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u228_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u228_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u228_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u228_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
 
@@ -201,9 +201,9 @@ val bab228Stage4Part2Exercises = listOf(
         correctAnswer = "kendaraan bermotor",
         audioToSpeak = "机动车",
         pictureOptions = listOf(
+            PictureOption("u228_s4_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u228_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u228_s4_p2_q3_pc1_opt2", "kendaraan bermotor", "", R.drawable.art_trans_car, true),
-            PictureOption("u228_s4_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u228_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),

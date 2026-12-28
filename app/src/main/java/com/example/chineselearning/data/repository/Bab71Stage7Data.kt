@@ -17,10 +17,10 @@ val bab71Stage7Part1Exercises = listOf(
         correctAnswer = "Cepat-cepat / segera",
         audioToSpeak = "赶快",
         pictureOptions = listOf(
-            PictureOption("u71_s7_p1_opt1_1", "Cepat-cepat / segera", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u71_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u71_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u71_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u71_s7_p1_opt1_1", "Cepat-cepat / segera", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u71_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u71_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
 
@@ -34,10 +34,10 @@ val bab71Stage7Part1Exercises = listOf(
         correctAnswer = "Mementingkan / menghargai",
         audioToSpeak = "重视",
         pictureOptions = listOf(
-            PictureOption("u71_s7_p1_opt2_1", "Mementingkan / menghargai", "", R.drawable.art_body_height, true),
             PictureOption("u71_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u71_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u71_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u71_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u71_s7_p1_opt2_1", "Mementingkan / menghargai", "", R.drawable.art_body_height, true)
         )
     ),
 
@@ -150,10 +150,10 @@ val bab71Stage7Part2Exercises = listOf(
         correctAnswer = "Mementingkan / menghargai",
         audioToSpeak = "重视",
         pictureOptions = listOf(
-            PictureOption("u71_s7_p2_opt1_1", "Mementingkan / menghargai", "", R.drawable.art_body_height, true),
             PictureOption("u71_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u71_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u71_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u71_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u71_s7_p2_opt1_1", "Mementingkan / menghargai", "", R.drawable.art_body_height, true)
         )
     ),
 
@@ -168,9 +168,9 @@ val bab71Stage7Part2Exercises = listOf(
         audioToSpeak = "赶快",
         pictureOptions = listOf(
             PictureOption("u71_s7_p2_q2_pc1_opt1", "Cepat-cepat / segera", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u71_s7_p2_q2_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
             PictureOption("u71_s7_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u71_s7_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u71_s7_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u71_s7_p2_q2_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
