@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 32 - Stage 4: Kaki, Tungkai & Ukuran
+ * Kosakata: 脚 (jiǎo), 腿 (tuǐ), 大小 (dàxiǎo)
+ */
 
 val bab32Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (声音 -> suara / bunyi)
     Exercise(
         id = "u32_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "声音",
-        targetPinyin = "shēngyīn",
-        targetTranslation = "suara / bunyi",
-        correctAnswer = "suara / bunyi",
-        audioToSpeak = "声音",
+        targetHanzi = "脚",
+        targetPinyin = "jiǎo",
+        targetTranslation = "telapak kaki",
+        correctAnswer = "telapak kaki",
+        audioToSpeak = "脚",
         pictureOptions = listOf(
-            PictureOption("u32_s4_p1_opt1", "suara / bunyi", "", R.drawable.art_child_girl, true),
-            PictureOption("u32_s4_p1_opt2", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u32_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u32_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u32_s4_p1_p1_1", "telapak kaki", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u32_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dari luar terdengar suara nyanyian merdu.)
     Exercise(
         id = "u32_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dari luar terdengar suara nyanyian yang sangat merdu.",
-        targetHanzi = "外面 传来 了 非常 好听 的 唱歌 声音 。",
-        targetPinyin = "Wàimiàn chuánlái le fēicháng hǎotīng de chànggē shēngyīn .",
-        wordChips = listOf("外面:wàimiàn", "传来:chuánlái", "了:le", "非常:fēicháng", "好听:hǎotīng", "的:de", "唱歌:chànggē", "声音:shēngyīn", "。:.", "难听:nántīng"),
-        correctAnswer = "外面,传来,了,非常,好听,的,唱歌,声音,。",
-        audioToSpeak = "外面传来了非常好听的唱歌声音。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "腿",
+        targetPinyin = "tuǐ",
+        targetTranslation = "kaki / tungkai",
+        correctAnswer = "kaki / tungkai",
+        audioToSpeak = "腿",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p1_p2_1", "kaki / tungkai", "", R.drawable.art_edu_study, true),
+            PictureOption("u32_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Suara & Bunyi)
     Exercise(
         id = "u32_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u32_s4_p1_m1", "声音", "shēngyīn", "suara / bunyi"),
-            MatchPairItem("u32_s4_p1_m2", "声", "shēng", "suara / nada"),
-            MatchPairItem("u32_s4_p1_m3", "大声", "dàshēng", "suara keras"),
-            MatchPairItem("u32_s4_p1_m4", "好听", "hǎotīng", "merdu didengar")
+            MatchPairItem("u32_s4_p1_q3_1", "脚", "jiǎo", "telapak kaki"),
+            MatchPairItem("u32_s4_p1_q3_2", "腿", "tuǐ", "kaki / tungkai"),
+            MatchPairItem("u32_s4_p1_q3_3", "矮", "ǎi", "pendek (tinggi)"),
+            MatchPairItem("u32_s4_p1_q3_4", "胖", "pàng", "gemuk")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (suara -> shēngyīn)
     Exercise(
         id = "u32_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "suara / bunyi",
-        sentenceWithBlank = "声音 (________)",
-        targetHanzi = "声音",
-        targetPinyin = "shēngyīn",
-        correctAnswer = "shengyin",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "y", "i", "a", "o", "u", "b", "d"),
-        audioToSpeak = "声音"
+        targetTranslation = "telapak kaki",
+        sentenceWithBlank = "脚 (________)",
+        targetHanzi = "脚",
+        targetPinyin = "jiǎo",
+        correctAnswer = "jiao",
+        keyboardKeys = listOf("j", "i", "a", "o", "e", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "脚"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u32_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Guru dengan suara keras mengingatkan agar menjaga keselamatan.",
-        targetHanzi = "老师 大 声 提醒 大家 要 注意 安全 。",
-        targetPinyin = "Lǎoshī dà shēng tíxǐng dàjiā yào zhùyì ānquán .",
-        wordChips = listOf("老师:lǎoshī", "大:dà", "声:shēng", "提醒:tíxǐng", "大家:dàjiā", "要:yào", "注意:zhùyì", "安全:ānquán", "。:."),
-        correctAnswer = "老师,大,声,提醒,大家,要,注意,安全,。",
-        illustrationRes = 0,
-        audioToSpeak = "老师大声提醒大家要注意安全。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kaki / tungkai",
+        sentenceWithBlank = "腿 (________)",
+        targetHanzi = "腿",
+        targetPinyin = "tuǐ",
+        correctAnswer = "tui",
+        keyboardKeys = listOf("t", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "腿"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u32_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 说话 的 声音 很 小 ， 我 没 听 清 。",
-        targetPinyin = "Tā shuōhuà de shēngyīn hěn xiǎo , wǒ méi tīng qīng .",
-        targetTranslation = "Suara bicaranya sangat kecil, saya tidak mendengar dengan jelas.",
-        correctAnswer = "Tā shuōhuà de shēngyīn hěn xiǎo , wǒ méi tīng qīng .\n他 说话 的 声音 很 小 ， 我 没 听 清 。",
+        targetHanzi = "走 累 了 歇歇 脚",
+        targetPinyin = "Zǒu lèi le xiēxie jiǎo",
+        targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
         options = listOf(
-            "Tā shuōhuà de shēngyīn hěn xiǎo , wǒ méi tīng qīng .\n他 说话 的 声音 很 小 ， 我 没 听 清 。",
-            "Tā shuōhuà de shēngyīn hěn dà , wǒ tīng de dǒng .\n他 说话 的 声音 很 大 ， 我 听 得 懂 。",
-            "Tā chànggē de shēngyīn hěn měi , wǒ hěn xǐhuan tīng .\n他 唱歌 的 声音 很 美 ， 我 很 喜欢 听 。"
+            "Capek berjalan, istirahatkan kaki sebentar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他说话的声音很小，我没听清。"
+        correctAnswer = "Capek berjalan, istirahatkan kaki sebentar.",
+        audioToSpeak = "走累了歇歇脚。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (声 -> suara / nada)
     Exercise(
         id = "u32_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "声",
-        targetPinyin = "shēng",
-        targetTranslation = "suara / nada",
-        correctAnswer = "suara / nada",
-        audioToSpeak = "声",
-        pictureOptions = listOf(
-            PictureOption("u32_s4_p1_opt7_1", "suara / nada", "", R.drawable.art_person_guru, true),
-            PictureOption("u32_s4_p1_opt7_2", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u32_s4_p1_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u32_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 双 鞋 大小 合适",
+        targetPinyin = "Zhè shuāng xié dàxiǎo héshì",
+        targetTranslation = "Sepatu ini ukurannya pas.",
+        options = listOf(
+            "Sepatu ini ukurannya pas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sepatu ini ukurannya pas.",
+        audioToSpeak = "这双鞋大小合适。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (suara/nada -> shēng)
     Exercise(
         id = "u32_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "suara / nada",
-        sentenceWithBlank = "声 (________)",
-        targetHanzi = "声",
-        targetPinyin = "shēng",
-        correctAnswer = "sheng",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "a", "i", "o", "u", "b", "d", "j"),
-        audioToSpeak = "声"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "走 累 了 歇歇 脚",
+        targetPinyin = "Zǒu lèi le xiēxie jiǎo",
+        targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
+        sentenceWithBlank = "Capek berjalan, istirahatkan kaki sebentar. (arti 脚 = ________)",
+        options = listOf("telapak kaki", "pendek (tinggi)", "gemuk", "kurus"),
+        correctAnswer = "telapak kaki",
+        audioToSpeak = "走累了歇歇脚。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tolong berbicara dengan suara lebih keras sedikit.)
     Exercise(
         id = "u32_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong bicaramu bersuara lebih keras sedikit.",
-        targetHanzi = "请 你 说话 的 声 大 一点儿 。",
-        targetPinyin = "Qǐng nǐ shuōhuà de shēng dà yìdiǎnr .",
-        wordChips = listOf("请:qǐng", "你:nǐ", "说话:shuōhuà", "的:de", "声:shēng", "大:dà", "一点儿:yìdiǎnr", "。:.", "小:xiǎo"),
-        correctAnswer = "请,你,说话,的,声,大,一点儿,。",
-        audioToSpeak = "请你说话的声大一点儿。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
+        targetHanzi = "走 累 了 歇歇 脚",
+        targetPinyin = "Zǒu lèi le xiēxie jiǎo",
+        wordChips = listOf("走:Zǒu", "累:lèi", "了:le", "歇歇:xiēxie", "脚:jiǎo"),
+        correctAnswer = "走,累,了,歇歇,脚",
+        illustrationRes = 0,
+        audioToSpeak = "走累了歇歇脚。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Suara & Nada)
     Exercise(
-        id = "u32_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u32_s4_p1_m10_1", "声音", "shēngyīn", "suara / bunyi"),
-            MatchPairItem("u32_s4_p1_m10_2", "声", "shēng", "suara / nada"),
-            MatchPairItem("u32_s4_p1_m10_3", "提醒", "tíxǐng", "mengingatkan"),
-            MatchPairItem("u32_s4_p1_m10_4", "清楚", "qīngchu", "jelas")
-        )
+        id = "u32_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sepatu ini ukurannya pas.",
+        targetHanzi = "这 双 鞋 大小 合适",
+        targetPinyin = "Zhè shuāng xié dàxiǎo héshì",
+        wordChips = listOf("这:Zhè", "双:shuāng", "鞋:xié", "大小:dàxiǎo", "合适:héshì"),
+        correctAnswer = "这,双,鞋,大小,合适",
+        audioToSpeak = "这双鞋大小合适。"
     )
 )
 
 val bab32Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (难看 -> jelek dipandang)
     Exercise(
         id = "u32_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "难看",
-        targetPinyin = "nánkàn",
-        targetTranslation = "jelek dipandang",
-        correctAnswer = "jelek dipandang",
-        audioToSpeak = "难看",
+        targetHanzi = "腿",
+        targetPinyin = "tuǐ",
+        targetTranslation = "kaki / tungkai",
+        correctAnswer = "kaki / tungkai",
+        audioToSpeak = "腿",
         pictureOptions = listOf(
-            PictureOption("u32_s4_p2_opt1", "jelek dipandang", "", R.drawable.art_child_boy, true),
-            PictureOption("u32_s4_p2_opt2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u32_s4_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u32_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u32_s4_p2_p1_1", "kaki / tungkai", "", R.drawable.art_tour_travel, true),
+            PictureOption("u32_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Warna baju ini tampak jelek sekali.)
     Exercise(
         id = "u32_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Paduan warna pakaian ini tampak sangat jelek.",
-        targetHanzi = "这 件 衣服 的 颜色 搭配 得 很 难看 。",
-        targetPinyin = "Zhè jiàn yīfu de yánsè dāpèi de hěn nánkàn .",
-        wordChips = listOf("这:zhè", "件:jiàn", "衣服:yīfu", "的:de", "颜色:yánsè", "搭配:dāpèi", "得:de", "很:hěn", "难看:nánkàn", "。:.", "好看:hǎokàn"),
-        correctAnswer = "这,件,衣服,的,颜色,搭配,得,很,难看,。",
-        audioToSpeak = "这件衣服的颜色搭配得很难看。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大小",
+        targetPinyin = "dàxiǎo",
+        targetTranslation = "ukuran",
+        correctAnswer = "ukuran",
+        audioToSpeak = "大小",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p2_p2_1", "ukuran", "", R.drawable.art_two_friends, true),
+            PictureOption("u32_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u32_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u32_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jelek & Sumbang)
     Exercise(
         id = "u32_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u32_s4_p2_m1", "难看", "nánkàn", "jelek dipandang"),
-            MatchPairItem("u32_s4_p2_m2", "难听", "nántīng", "sumbang didengar"),
-            MatchPairItem("u32_s4_p2_m3", "衣服", "yīfu", "pakaian"),
-            MatchPairItem("u32_s4_p2_m4", "噪音", "zàoyīn", "kebisingan")
+            MatchPairItem("u32_s4_p2_q3_1", "腿", "tuǐ", "kaki / tungkai"),
+            MatchPairItem("u32_s4_p2_q3_2", "大小", "dàxiǎo", "ukuran"),
+            MatchPairItem("u32_s4_p2_q3_3", "矮", "ǎi", "pendek (tinggi)"),
+            MatchPairItem("u32_s4_p2_q3_4", "胖", "pàng", "gemuk")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jelek dipandang -> nánkàn)
     Exercise(
         id = "u32_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jelek dipandang",
-        sentenceWithBlank = "难看 (________)",
-        targetHanzi = "难看",
-        targetPinyin = "nánkàn",
-        correctAnswer = "nankan",
-        keyboardKeys = listOf("n", "a", "k", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "难看"
+        targetTranslation = "kaki / tungkai",
+        sentenceWithBlank = "腿 (________)",
+        targetHanzi = "腿",
+        targetPinyin = "tuǐ",
+        correctAnswer = "tui",
+        keyboardKeys = listOf("t", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "腿"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u32_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bunyi yang dikeluarkan mesin sungguh tidak enak didengar.",
-        targetHanzi = "机器 发出 的 声音 声音 真 难听 。",
-        targetPinyin = "Jīqì fāchū de shēngyīn shēngyīn zhēn nántīng .",
-        wordChips = listOf("机器:jīqì", "发出:fāchū", "的:de", "声音:shēngyīn", "声音:shēngyīn", "真:zhēn", "难听:nántīng", "。:.", "好听:hǎotīng"),
-        correctAnswer = "机器,发出,的,声音,声音,真,难听,。",
-        illustrationRes = 0,
-        audioToSpeak = "机器发出的声音声音真难听。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ukuran",
+        sentenceWithBlank = "大小 (________)",
+        targetHanzi = "大小",
+        targetPinyin = "dàxiǎo",
+        correctAnswer = "daxiao",
+        keyboardKeys = listOf("d", "a", "x", "i", "o", "e", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "大小"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u32_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 写 的 汉字 不 难看 ， 很 整齐 。",
-        targetPinyin = "Tā xiě de Hànzì bù nánkàn , hěn zhěngqí .",
-        targetTranslation = "Karakter Hanzi tulisannya tidak jelek, sangat rapi.",
-        correctAnswer = "Tā xiě de Hànzì bù nánkàn , hěn zhěngqí .\n他 写 的 汉字 不 难看 ， 很 整齐 。",
+        targetHanzi = "跑完 步做做 拉伸 腿就 不会 酸痛了",
+        targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
+        targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
         options = listOf(
-            "Tā xiě de Hànzì bù nánkàn , hěn zhěngqí .\n他 写 的 汉字 不 难看 ， 很 整齐 。",
-            "Tā huà de huàr bù nánkàn , hěn piàoliang .\n他 画 的 画儿 不 难看 ， 很 漂亮 。",
-            "Tā zuò de càiyáo bù nánchī , hěn měiwèi .\n他 做 的 菜肴 不 难吃 ， 很 美味 。"
+            "Selesai lari lakukan peregangan agar kaki tidak pegal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他写的汉字不难看，很整齐。"
+        correctAnswer = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
+        audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (难听 -> sumbang didengar)
     Exercise(
         id = "u32_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "难听",
-        targetPinyin = "nántīng",
-        targetTranslation = "sumbang didengar",
-        correctAnswer = "sumbang didengar",
-        audioToSpeak = "难听",
-        pictureOptions = listOf(
-            PictureOption("u32_s4_p2_opt7_1", "sumbang didengar", "", R.drawable.art_child_boy, true),
-            PictureOption("u32_s4_p2_opt7_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u32_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u32_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "买衣服 时要 先看 清楚 尺码和 大小",
+        targetPinyin = "Mǎiyīfu shíyào xiānkàn qīngchu chǐmǎhé dàxiǎo",
+        targetTranslation = "Saat membeli baju periksa dulu ukuran dan sizenya dengan teliti.",
+        options = listOf(
+            "Saat membeli baju periksa dulu ukuran dan sizenya dengan teliti.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat membeli baju periksa dulu ukuran dan sizenya dengan teliti.",
+        audioToSpeak = "买衣服时要先看清楚尺码和大小。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sumbang didengar -> nántīng)
     Exercise(
         id = "u32_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sumbang didengar",
-        sentenceWithBlank = "难听 (________)",
-        targetHanzi = "难听",
-        targetPinyin = "nántīng",
-        correctAnswer = "nanting",
-        keyboardKeys = listOf("n", "a", "t", "i", "g", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "难听"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "跑完 步做做 拉伸 腿就 不会 酸痛了",
+        targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
+        targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
+        sentenceWithBlank = "Selesai lari lakukan peregangan agar kaki tidak pegal. (arti 腿 = ________)",
+        options = listOf("kaki", "pendek (tinggi)", "gemuk", "kurus"),
+        correctAnswer = "kaki",
+        audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia bernyanyi agak sumbang tetapi percaya diri.)
     Exercise(
         id = "u32_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia bernyanyi agak sumbang, tetapi dia sangat percaya diri.",
-        targetHanzi = "他 唱歌 有点儿 难听 ， 但是 他 很 自信 。",
-        targetPinyin = "Tā chànggē yǒudiǎnr nántīng , dànshì tā hěn zìxìn .",
-        wordChips = listOf("他:tā", "唱歌:chànggē", "有点儿:yǒudiǎnr", "难听:nántīng", "，:,", "但是:dànshì", "他:tā", "很:hěn", "自信:zìxìn", "。:."),
-        correctAnswer = "他,唱歌,有点儿,难听,，,但是,他,很,自信,。",
-        audioToSpeak = "他唱歌有点儿难听，但是他很自信。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
+        targetHanzi = "跑完 步做做 拉伸 腿就 不会 酸痛了",
+        targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
+        wordChips = listOf("跑完:Pǎowán", "步做做:bùzuòzuò", "拉伸:lāshēn", "腿就:tuǐjiù", "不会:búhuì", "酸痛了:suāntòngle"),
+        correctAnswer = "跑完,步做做,拉伸,腿就,不会,酸痛了",
+        illustrationRes = 0,
+        audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jelek & Sumbang)
     Exercise(
-        id = "u32_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u32_s4_p2_m10_1", "难看", "nánkàn", "jelek dipandang"),
-            MatchPairItem("u32_s4_p2_m10_2", "难听", "nántīng", "sumbang didengar"),
-            MatchPairItem("u32_s4_p2_m10_3", "汉字", "Hànzì", "karakter Hanzi"),
-            MatchPairItem("u32_s4_p2_m10_4", "整齐", "zhěngqí", "rapi teratur")
-        )
+        id = "u32_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat membeli baju periksa dulu ukuran dan sizenya dengan teliti.",
+        targetHanzi = "买衣服 时要 先看 清楚 尺码和 大小",
+        targetPinyin = "Mǎiyīfu shíyào xiānkàn qīngchu chǐmǎhé dàxiǎo",
+        wordChips = listOf("买衣服:Mǎiyīfu", "时要:shíyào", "先看:xiānkàn", "清楚:qīngchu", "尺码和:chǐmǎhé", "大小:dàxiǎo"),
+        correctAnswer = "买衣服,时要,先看,清楚,尺码和,大小",
+        audioToSpeak = "买衣服时要先看清楚尺码和大小。"
     )
 )

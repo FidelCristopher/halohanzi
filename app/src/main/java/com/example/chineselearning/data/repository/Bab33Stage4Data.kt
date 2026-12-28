@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 33 - Stage 4: Sepasang, Menyikat & Menukar
+ * Kosakata: 双 (shuāng), 刷 (shuā), 换 (huàn)
+ */
 
 val bab33Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (雨衣 -> jas hujan)
     Exercise(
         id = "u33_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "雨衣",
-        targetPinyin = "yǔyī",
-        targetTranslation = "jas hujan",
-        correctAnswer = "jas hujan",
-        audioToSpeak = "雨衣",
+        targetHanzi = "双",
+        targetPinyin = "shuāng",
+        targetTranslation = "pasang (sepatu/kaus kaki)",
+        correctAnswer = "pasang (sepatu/kaus kaki)",
+        audioToSpeak = "双",
         pictureOptions = listOf(
-            PictureOption("u33_s4_p1_opt1", "jas hujan", "", R.drawable.art_cloth_umbrella, true),
-            PictureOption("u33_s4_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u33_s4_p1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u33_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u33_s4_p1_p1_1", "pasang (sepatu/kaus kaki)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u33_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Hujan lebat bersepeda harus pakai jas hujan.)
     Exercise(
         id = "u33_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di luar hujan lebat, bersepeda harus memakai jas hujan.",
-        targetHanzi = "外面 下 大雨 ， 骑车 必须 穿 雨衣 。",
-        targetPinyin = "Wàimiàn xià dàyǔ , qíchē bìxū chuān yǔyī .",
-        wordChips = listOf("外面:wàimiàn", "下:xià", "大雨:dàyǔ", "，:,", "骑车:qíchē", "必须:bìxū", "穿:chuān", "雨衣:yǔyī", "。:."),
-        correctAnswer = "外面,下,大雨,，,骑车,必须,穿,雨衣,。",
-        audioToSpeak = "外面下大雨，骑车必须穿雨衣。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刷",
+        targetPinyin = "shuā",
+        targetTranslation = "menyikat / menggesek kartu",
+        correctAnswer = "menyikat / menggesek kartu",
+        audioToSpeak = "刷",
+        pictureOptions = listOf(
+            PictureOption("u33_s4_p1_p2_1", "menyikat / menggesek kartu", "", R.drawable.art_two_friends, true),
+            PictureOption("u33_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jas Hujan & Payung)
     Exercise(
         id = "u33_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u33_s4_p1_m1", "雨衣", "yǔyī", "jas hujan"),
-            MatchPairItem("u33_s4_p1_m2", "伞", "sǎn", "payung"),
-            MatchPairItem("u33_s4_p1_m3", "下大雨", "xià dàyǔ", "hujan lebat"),
-            MatchPairItem("u33_s4_p1_m4", "必须", "bìxū", "harus / wajib")
+            MatchPairItem("u33_s4_p1_q3_1", "双", "shuāng", "pasang (sepatu/kaus kaki)"),
+            MatchPairItem("u33_s4_p1_q3_2", "刷", "shuā", "menyikat / menggesek kartu"),
+            MatchPairItem("u33_s4_p1_q3_3", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s4_p1_q3_4", "大衣", "dàyī", "mantel panjang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jas hujan -> yǔyī)
     Exercise(
         id = "u33_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jas hujan",
-        sentenceWithBlank = "雨衣 (________)",
-        targetHanzi = "雨衣",
-        targetPinyin = "yǔyī",
-        correctAnswer = "yuyi",
-        keyboardKeys = listOf("y", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "雨衣"
+        targetTranslation = "pasang (sepatu/kaus kaki)",
+        sentenceWithBlank = "双 (________)",
+        targetHanzi = "双",
+        targetPinyin = "shuāng",
+        correctAnswer = "shuang",
+        keyboardKeys = listOf("s", "h", "u", "a", "n", "g", "e", "i", "o", "b", "d", "j"),
+        audioToSpeak = "双"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u33_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Langit mendung, keluar rumah ingat bawa payung.",
-        targetHanzi = "天 阴 了 ， 出门 记得 带 一 把 伞 。",
-        targetPinyin = "Tiān yīn le , chūmén jìde dài yì bǎ sǎn .",
-        wordChips = listOf("天:tiān", "阴:yīn", "了:le", "，:,", "出门:chūmén", "记得:jìde", "带:dài", "一:yì", "把:bǎ", "伞:sǎn", "。:."),
-        correctAnswer = "天,阴,了,，,出门,记得,带,一,把,伞,。",
-        illustrationRes = 0,
-        audioToSpeak = "天阴了，出门记得带一把伞。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyikat / menggesek kartu",
+        sentenceWithBlank = "刷 (________)",
+        targetHanzi = "刷",
+        targetPinyin = "shuā",
+        correctAnswer = "shua",
+        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "刷"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u33_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 把 雨伞 放 在 了 门 旁边 。",
-        targetPinyin = "Wǒ bǎ yǔsǎn fàng zài le mén pángbiān .",
-        targetTranslation = "Saya menaruh payung di sebelah pintu.",
-        correctAnswer = "Wǒ bǎ yǔsǎn fàng zài le mén pángbiān .\n我 把 雨伞 放 在 了 门 旁边 。",
+        targetHanzi = "我 买了 一 双 新鞋",
+        targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        targetTranslation = "Saya membeli sepasang sepatu baru.",
         options = listOf(
-            "Wǒ bǎ yǔsǎn fàng zài le mén pángbiān .\n我 把 雨伞 放 在 了 门 旁边 。",
-            "Wǒ bǎ yǔyī fàng zài le chē lǐmiàn .\n我 把 雨衣 放 在 了 车 里面 。",
-            "Tā bǎ shūbāo fàng zài le zhuō pángbiān .\n他 把 书包 放 在 了 桌 旁边 。"
+            "Saya membeli sepasang sepatu baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我把雨伞放在了门旁边。"
+        correctAnswer = "Saya membeli sepasang sepatu baru.",
+        audioToSpeak = "我买了一双新鞋。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (伞 -> payung)
     Exercise(
         id = "u33_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "伞",
-        targetPinyin = "sǎn",
-        targetTranslation = "payung",
-        correctAnswer = "payung",
-        audioToSpeak = "伞",
-        pictureOptions = listOf(
-            PictureOption("u33_s4_p1_opt7_1", "payung", "", R.drawable.art_cloth_umbrella, true),
-            PictureOption("u33_s4_p1_opt7_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u33_s4_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u33_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请帮 我 换 个 大号",
+        targetPinyin = "Qǐngbāng wǒ huàn gè dàhào",
+        targetTranslation = "Tolong tukarkan saya dengan ukuran lebih besar.",
+        options = listOf(
+            "Tolong tukarkan saya dengan ukuran lebih besar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong tukarkan saya dengan ukuran lebih besar.",
+        audioToSpeak = "请帮我换个大号。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (payung -> sǎn)
     Exercise(
         id = "u33_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "payung",
-        sentenceWithBlank = "伞 (________)",
-        targetHanzi = "伞",
-        targetPinyin = "sǎn",
-        correctAnswer = "san",
-        keyboardKeys = listOf("s", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "伞"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 买了 一 双 新鞋",
+        targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        targetTranslation = "Saya membeli sepasang sepatu baru.",
+        sentenceWithBlank = "Saya membeli sepasang sepatu baru. (arti 双 = ________)",
+        options = listOf("pasang (sepatu", "kemeja", "mantel panjang", "baju atasan"),
+        correctAnswer = "pasang (sepatu",
+        audioToSpeak = "我买了一双新鞋。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Jas hujan anak itu berwarna kuning terang.)
     Exercise(
         id = "u33_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Jas hujan anak itu berwarna kuning terang.",
-        targetHanzi = "那个 小孩 的 雨衣 是 明 黄色 的 。",
-        targetPinyin = "Nàge xiǎohái de yǔyī shì míng huángsè de .",
-        wordChips = listOf("那个:nàge", "小孩:xiǎohái", "的:de", "雨衣:yǔyī", "是:shì", "明:míng", "黄色:huángsè", "的:de", "。:."),
-        correctAnswer = "那个,小孩,的,雨衣,是,明,黄色,的,。",
-        audioToSpeak = "那个小孩的雨衣是明黄色的。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya membeli sepasang sepatu baru.",
+        targetHanzi = "我 买了 一 双 新鞋",
+        targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        wordChips = listOf("我:Wǒ", "买了:mǎile", "一:yì", "双:shuāng", "新鞋:xīnxié"),
+        correctAnswer = "我,买了,一,双,新鞋",
+        illustrationRes = 0,
+        audioToSpeak = "我买了一双新鞋。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jas Hujan & Payung)
     Exercise(
-        id = "u33_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u33_s4_p1_m10_1", "雨衣", "yǔyī", "jas hujan"),
-            MatchPairItem("u33_s4_p1_m10_2", "伞", "sǎn", "payung"),
-            MatchPairItem("u33_s4_p1_m10_3", "记得", "jìde", "ingat"),
-            MatchPairItem("u33_s4_p1_m10_4", "旁边", "pángbiān", "sebelah / samping")
-        )
+        id = "u33_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong tukarkan saya dengan ukuran lebih besar.",
+        targetHanzi = "请帮 我 换 个 大号",
+        targetPinyin = "Qǐngbāng wǒ huàn gè dàhào",
+        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "换:huàn", "个:gè", "大号:dàhào"),
+        correctAnswer = "请帮,我,换,个,大号",
+        audioToSpeak = "请帮我换个大号。"
     )
 )
 
 val bab33Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (黄色 -> warna kuning)
     Exercise(
         id = "u33_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "黄色",
-        targetPinyin = "huángsè",
-        targetTranslation = "warna kuning",
-        correctAnswer = "warna kuning",
-        audioToSpeak = "黄色",
+        targetHanzi = "刷",
+        targetPinyin = "shuā",
+        targetTranslation = "menyikat / menggesek kartu",
+        correctAnswer = "menyikat / menggesek kartu",
+        audioToSpeak = "刷",
         pictureOptions = listOf(
-            PictureOption("u33_s4_p2_opt1", "warna kuning", "", R.drawable.ic_color_green, true),
-            PictureOption("u33_s4_p2_opt2", "merah", "", R.drawable.ic_color_red, false),
-            PictureOption("u33_s4_p2_opt3", "putih", "", R.drawable.ic_color_white, false),
-            PictureOption("u33_s4_p2_opt4", "hitam", "", R.drawable.ic_color_black, false)
+            PictureOption("u33_s4_p2_p1_1", "menyikat / menggesek kartu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u33_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Musim gugur daun di pohon berubah jadi kuning.)
     Exercise(
         id = "u33_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Daun di pohon saat musim gugur berubah menjadi warna kuning.",
-        targetHanzi = "秋天 树上 的 叶子 都 变 成 了 黄色 。",
-        targetPinyin = "Qiūtiān shùshang de yèzi dōu biàn chéng le huángsè .",
-        wordChips = listOf("秋天:qiūtiān", "树上:shùshang", "的:de", "叶子:yèzi", "都:dōu", "变:biàn", "成:chéng", "了:le", "黄色:huángsè", "。:."),
-        correctAnswer = "秋天,树上,的,叶子,都,变,成,了,黄色,。",
-        audioToSpeak = "秋天树上的叶子都变成了黄色。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "换",
+        targetPinyin = "huàn",
+        targetTranslation = "mengganti / menukar",
+        correctAnswer = "mengganti / menukar",
+        audioToSpeak = "换",
+        pictureOptions = listOf(
+            PictureOption("u33_s4_p2_p2_1", "mengganti / menukar", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u33_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kuning & Biru)
     Exercise(
         id = "u33_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u33_s4_p2_m1", "黄色", "huángsè", "warna kuning"),
-            MatchPairItem("u33_s4_p2_m2", "蓝", "lán", "warna biru"),
-            MatchPairItem("u33_s4_p2_m3", "秋天", "qiūtiān", "musim gugur"),
-            MatchPairItem("u33_s4_p2_m4", "晴天", "qíngtiān", "hari cerah")
+            MatchPairItem("u33_s4_p2_q3_1", "刷", "shuā", "menyikat / menggesek kartu"),
+            MatchPairItem("u33_s4_p2_q3_2", "换", "huàn", "mengganti / menukar"),
+            MatchPairItem("u33_s4_p2_q3_3", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s4_p2_q3_4", "大衣", "dàyī", "mantel panjang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kuning -> huángsè)
     Exercise(
         id = "u33_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "warna kuning",
-        sentenceWithBlank = "黄色 (________)",
-        targetHanzi = "黄色",
-        targetPinyin = "huángsè",
-        correctAnswer = "huangse",
-        keyboardKeys = listOf("h", "u", "a", "n", "g", "s", "e", "i", "o", "b", "d", "j"),
-        audioToSpeak = "黄色"
+        targetTranslation = "menyikat / menggesek kartu",
+        sentenceWithBlank = "刷 (________)",
+        targetHanzi = "刷",
+        targetPinyin = "shuā",
+        correctAnswer = "shua",
+        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "刷"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u33_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Langit hari cerah tampak sangat biru.",
-        targetHanzi = "晴天 的 天空 显得 格外 的 蓝 。",
-        targetPinyin = "Qíngtiān de tiānkōng xiǎnde géwài de lán .",
-        wordChips = listOf("晴天:qíngtiān", "的:de", "天空:tiānkōng", "显得:xiǎnde", "格外:géwài", "的:de", "蓝:lán", "。:."),
-        correctAnswer = "晴天,的,天空,显得,格外,的,蓝,。",
-        illustrationRes = 0,
-        audioToSpeak = "晴天的天空显得格外湛蓝。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengganti / menukar",
+        sentenceWithBlank = "换 (________)",
+        targetHanzi = "换",
+        targetPinyin = "huàn",
+        correctAnswer = "huan",
+        keyboardKeys = listOf("h", "u", "a", "n", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "换"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u33_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "她 穿 着 一 条 蓝 裙子 。",
-        targetPinyin = "Tā chuān zhe yì tiáo lán qúnzi .",
-        targetTranslation = "Dia memakai sebuah rok biru.",
-        correctAnswer = "Tā chuān zhe yì tiáo lán qúnzi .\n她 穿 着 一 条 蓝 裙子 。",
+        targetHanzi = "坐地铁 可以 直接刷 手机进站 非常 方便",
+        targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
+        targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
         options = listOf(
-            "Tā chuān zhe yì tiáo lán qúnzi .\n她 穿 着 一 条 蓝 裙子 。",
-            "Tā chuān zhe yí jiàn hóng shàngyī .\n他 穿 着 一 件 红 上衣 。",
-            "Wǒ dài zhe yì dǐng bái màozi .\n我 戴 着 一 顶 白 帽子 。"
+            "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "她穿着一条蓝裙子。"
+        correctAnswer = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
+        audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (蓝 -> warna biru)
     Exercise(
         id = "u33_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "蓝",
-        targetPinyin = "lán",
-        targetTranslation = "warna biru",
-        correctAnswer = "warna biru",
-        audioToSpeak = "蓝",
-        pictureOptions = listOf(
-            PictureOption("u33_s4_p2_opt7_1", "warna biru", "", R.drawable.ic_color_white, true),
-            PictureOption("u33_s4_p2_opt7_2", "merah", "", R.drawable.ic_color_red, false),
-            PictureOption("u33_s4_p2_opt7_3", "hijau", "", R.drawable.ic_color_green, false),
-            PictureOption("u33_s4_p2_opt7_4", "hitam", "", R.drawable.ic_color_black, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "淋了雨 回家 赶紧 换一 身干 衣服",
+        targetPinyin = "Línleyǔ huíjiā gǎnjǐn huànyì shēngān yīfu",
+        targetTranslation = "Setelah kehujanan pulang ke rumah cepat ganti baju kering.",
+        options = listOf(
+            "Setelah kehujanan pulang ke rumah cepat ganti baju kering.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah kehujanan pulang ke rumah cepat ganti baju kering.",
+        audioToSpeak = "淋了雨回家赶紧换一身干衣服。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (biru -> lán)
     Exercise(
         id = "u33_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "warna biru",
-        sentenceWithBlank = "蓝 (________)",
-        targetHanzi = "蓝",
-        targetPinyin = "lán",
-        correctAnswer = "lan",
-        keyboardKeys = listOf("l", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "蓝"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "坐地铁 可以 直接刷 手机进站 非常 方便",
+        targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
+        targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
+        sentenceWithBlank = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis. (arti 刷 = ________)",
+        options = listOf("menyikat", "kemeja", "mantel panjang", "baju atasan"),
+        correctAnswer = "menyikat",
+        audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mobil biru itu milik paman saya.)
     Exercise(
         id = "u33_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mobil biru itu adalah milik paman saya.",
-        targetHanzi = "那 辆 蓝 汽车 是 我 叔叔 的 。",
-        targetPinyin = "Nà liàng lán qìchē shì wǒ shūshu de .",
-        wordChips = listOf("那:nà", "辆:liàng", "蓝:lán", "汽车:qìchē", "是:shì", "我:wǒ", "叔叔:shūshu", "的:de", "。:."),
-        correctAnswer = "那,辆,蓝,汽车,是,我,叔叔,的,。",
-        audioToSpeak = "那辆蓝汽车是我叔叔的。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
+        targetHanzi = "坐地铁 可以 直接刷 手机进站 非常 方便",
+        targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
+        wordChips = listOf("坐地铁:Zuòdìtiě", "可以:kěyǐ", "直接刷:zhíjiēshuā", "手机进站:shǒujījìnzhàn", "非常:fēicháng", "方便:fāngbiàn"),
+        correctAnswer = "坐地铁,可以,直接刷,手机进站,非常,方便",
+        illustrationRes = 0,
+        audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kuning & Biru)
     Exercise(
-        id = "u33_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u33_s4_p2_m10_1", "黄色", "huángsè", "warna kuning"),
-            MatchPairItem("u33_s4_p2_m10_2", "蓝", "lán", "warna biru"),
-            MatchPairItem("u33_s4_p2_m3", "天空", "tiānkōng", "langit"),
-            MatchPairItem("u33_s4_p2_m4", "汽车", "qìchē", "mobil")
-        )
+        id = "u33_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah kehujanan pulang ke rumah cepat ganti baju kering.",
+        targetHanzi = "淋了雨 回家 赶紧 换一 身干 衣服",
+        targetPinyin = "Línleyǔ huíjiā gǎnjǐn huànyì shēngān yīfu",
+        wordChips = listOf("淋了雨:Línleyǔ", "回家:huíjiā", "赶紧:gǎnjǐn", "换一:huànyì", "身干:shēngān", "衣服:yīfu"),
+        correctAnswer = "淋了雨,回家,赶紧,换一,身干,衣服",
+        audioToSpeak = "淋了雨回家赶紧换一身干衣服。"
     )
 )

@@ -1,63 +1,213 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 50 - Stage 3: Tahun Baru, Akhir Pekan & Seperempat Jam
+ * Kosakata: 新年 (xīnnián), 周末 (zhōumò), 刻 (kè)
+ */
 
 val bab50Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (刻 -> seperempat jam)
     Exercise(
         id = "u50_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "刻",
-        targetPinyin = "kè",
-        targetTranslation = "seperempat jam",
-        correctAnswer = "seperempat jam",
-        audioToSpeak = "刻",
+        targetHanzi = "新年",
+        targetPinyin = "xīnnián",
+        targetTranslation = "tahun baru",
+        correctAnswer = "tahun baru",
+        audioToSpeak = "新年",
         pictureOptions = listOf(
-            PictureOption("u50_s3_p1_opt1", "seperempat jam", "", R.drawable.ic_clock_half, true),
-            PictureOption("u50_s3_p1_opt2", "kalender", "", R.drawable.ic_cal_date, false),
-            PictureOption("u50_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u50_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u50_s3_p1_p1_1", "tahun baru", "", R.drawable.art_cal_today, true),
+            PictureOption("u50_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Waktu sekarang jam tujuh lewat seperempat.)
     Exercise(
         id = "u50_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Waktu sekarang adalah jam tujuh lewat seperempat.",
-        targetHanzi = "现在 的 时间 是 七 点 一 刻 。",
-        targetPinyin = "Xiànzài de shíjiān shì qī diǎn yí kè .",
-        wordChips = listOf("现在:Xiànzài", "的:de", "时间:shíjiān", "是:shì", "七:qī", "点:diǎn", "一:yí", "刻:kè", "。:."),
-        correctAnswer = "现在,的,时间,是,七,点,一,刻,。",
-        audioToSpeak = "现在腕表上的准确时间是清晨七点一刻整。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周末",
+        targetPinyin = "zhōumò",
+        targetTranslation = "akhir pekan",
+        correctAnswer = "akhir pekan",
+        audioToSpeak = "周末",
+        pictureOptions = listOf(
+            PictureOption("u50_s3_p1_p2_1", "akhir pekan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u50_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kuartal Jam & Setengah Hari)
     Exercise(
         id = "u50_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u50_s3_p1_m1", "刻", "kè", "seperempat jam (15 mnt)"),
-            MatchPairItem("u50_s3_p1_m2", "半天", "bàntiān", "lama sekali"),
-            MatchPairItem("u50_s3_p1_m3", "车站", "chēzhàn", "stasiun"),
-            MatchPairItem("u50_s3_p1_m4", "等待", "děngdài", "menunggu")
+            MatchPairItem("u50_s3_p1_q3_1", "新年", "xīnnián", "tahun baru"),
+            MatchPairItem("u50_s3_p1_q3_2", "周末", "zhōumò", "akhir pekan"),
+            MatchPairItem("u50_s3_p1_q3_3", "以前", "yǐqián", "dahulu / sebelum"),
+            MatchPairItem("u50_s3_p1_q3_4", "以后", "yǐhòu", "setelah / kelak")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (seperempat jam -> kè)
     Exercise(
         id = "u50_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "seperempat jam",
+        targetTranslation = "tahun baru",
+        sentenceWithBlank = "新年 (________)",
+        targetHanzi = "新年",
+        targetPinyin = "xīnnián",
+        correctAnswer = "xinnian",
+        keyboardKeys = listOf("x", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "新年"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "akhir pekan",
+        sentenceWithBlank = "周末 (________)",
+        targetHanzi = "周末",
+        targetPinyin = "zhōumò",
+        correctAnswer = "zhoumo",
+        keyboardKeys = listOf("z", "h", "o", "u", "m", "a", "e", "i", "b", "d", "g", "j"),
+        audioToSpeak = "周末"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "祝 你 新年 快乐 万事如意",
+        targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        options = listOf(
+            "Selamat Tahun Baru, semoga segala urusan lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        audioToSpeak = "祝你新年快乐万事如意。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "现在 已经 八点 一刻 了",
+        targetPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
+        targetTranslation = "Sekarang sudah pukul delapan lewat seperempat.",
+        options = listOf(
+            "Sekarang sudah pukul delapan lewat seperempat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sekarang sudah pukul delapan lewat seperempat.",
+        audioToSpeak = "现在已经八点一刻了。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "祝 你 新年 快乐 万事如意",
+        targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        sentenceWithBlank = "Selamat Tahun Baru, semoga segala urusan lancar. (arti 新年 = ________)",
+        options = listOf("tahun baru", "dahulu", "setelah", "kemudian"),
+        correctAnswer = "tahun baru",
+        audioToSpeak = "祝你新年快乐万事如意。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        targetHanzi = "祝 你 新年 快乐 万事如意",
+        targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        wordChips = listOf("祝:Zhù", "你:nǐ", "新年:xīnnián", "快乐:kuàilè", "万事如意:wànshìrúyì"),
+        correctAnswer = "祝,你,新年,快乐,万事如意",
+        illustrationRes = 0,
+        audioToSpeak = "祝你新年快乐万事如意。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sekarang sudah pukul delapan lewat seperempat.",
+        targetHanzi = "现在 已经 八点 一刻 了",
+        targetPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
+        wordChips = listOf("现在:Xiànzài", "已经:yǐjīng", "八点:bādiǎn", "一刻:yíkè", "了:le"),
+        correctAnswer = "现在,已经,八点,一刻,了",
+        audioToSpeak = "现在已经八点一刻了。"
+    )
+)
+
+val bab50Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u50_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周末",
+        targetPinyin = "zhōumò",
+        targetTranslation = "akhir pekan",
+        correctAnswer = "akhir pekan",
+        audioToSpeak = "周末",
+        pictureOptions = listOf(
+            PictureOption("u50_s3_p2_p1_1", "akhir pekan", "", R.drawable.art_edu_study, true),
+            PictureOption("u50_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刻",
+        targetPinyin = "kè",
+        targetTranslation = "seperempat jam (15 menit)",
+        correctAnswer = "seperempat jam (15 menit)",
+        audioToSpeak = "刻",
+        pictureOptions = listOf(
+            PictureOption("u50_s3_p2_p2_1", "seperempat jam (15 menit)", "", R.drawable.art_time_clock, true),
+            PictureOption("u50_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u50_s3_p2_q3_1", "周末", "zhōumò", "akhir pekan"),
+            MatchPairItem("u50_s3_p2_q3_2", "刻", "kè", "seperempat jam (15 menit)"),
+            MatchPairItem("u50_s3_p2_q3_3", "以前", "yǐqián", "dahulu / sebelum"),
+            MatchPairItem("u50_s3_p2_q3_4", "以后", "yǐhòu", "setelah / kelak")
+        )
+    ),
+    Exercise(
+        id = "u50_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "akhir pekan",
+        sentenceWithBlank = "周末 (________)",
+        targetHanzi = "周末",
+        targetPinyin = "zhōumò",
+        correctAnswer = "zhoumo",
+        keyboardKeys = listOf("z", "h", "o", "u", "m", "a", "e", "i", "b", "d", "g", "j"),
+        audioToSpeak = "周末"
+    ),
+    Exercise(
+        id = "u50_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "seperempat jam (15 menit)",
         sentenceWithBlank = "刻 (________)",
         targetHanzi = "刻",
         targetPinyin = "kè",
@@ -65,245 +215,71 @@ val bab50Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("k", "e", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "刻"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u50_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia di stasiun cemas menunggu setengah hari lamanya.",
-        targetHanzi = "他 在 车站 焦急 等 了 大半天 。",
-        targetPinyin = "Tā zài chēzhàn jiāojí děng le dàbàntiān .",
-        wordChips = listOf("他:Tā", "在:zài", "车站:chēzhàn", "焦急:jiāojí", "等:děng", "了:le", "大半天:dàbàntiān", "。:."),
-        correctAnswer = "他,在,车站,焦急,等,了,大半天,。",
-        illustrationRes = 0,
-        audioToSpeak = "他在火车站出口处焦急地苦苦等了大半天，车才终于进站。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u50_s3_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "会议 将 在 九 点 一 刻 准时 开始 。",
-        targetPinyin = "Huìyì jiāng zài jiǔ diǎn yí kè zhǔnshí kāishǐ .",
-        targetTranslation = "Rapat akan tepat waktu dimulai jam 9 lewat 15.",
-        correctAnswer = "Huìyì jiāng zài jiǔ diǎn yí kè zhǔnshí kāishǐ .\n会议 将 在 九 点 一 刻 准时 开始 。",
-        options = listOf(
-            "Huìyì jiāng zài jiǔ diǎn yí kè zhǔnshí kāishǐ .\n会议 将 在 九 点 一 刻 准时 开始 。",
-            "Lièchē jiāng zài bā diǎn sān kè zhǔndiǎn jìnzhàn .\n列车 将 在 八 点 三 刻 准点 进站 。",
-            "Bǐsài jiāng zài shí diǎn yí kè zhèngshì kāisài .\n比赛 将 在 十 点 一 刻 正式 开赛 。"
-        ),
-        audioToSpeak = "会议将在九点一刻准时开始。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (半天 -> setengah hari / lama)
-    Exercise(
-        id = "u50_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "半天",
-        targetPinyin = "bàntiān",
-        targetTranslation = "setengah hari",
-        correctAnswer = "setengah hari",
-        audioToSpeak = "半天",
-        pictureOptions = listOf(
-            PictureOption("u50_s3_p1_opt7_1", "setengah hari", "", R.drawable.ic_story_timer, true),
-            PictureOption("u50_s3_p1_opt7_2", "kalender", "", R.drawable.art_cal_today, false),
-            PictureOption("u50_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u50_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (setengah hari -> bàntiān)
-    Exercise(
-        id = "u50_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "setengah hari / lama sekali",
-        sentenceWithBlank = "半天 (________)",
-        targetHanzi = "半天",
-        targetPinyin = "bàntiān",
-        correctAnswer = "bantian",
-        keyboardKeys = listOf("b", "a", "n", "t", "i", "e", "o", "u", "d", "g", "h", "j"),
-        audioToSpeak = "半天"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Saya cari berkas ini setengah hari baru ketemu.)
-    Exercise(
-        id = "u50_s3_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya mencari materi berkas ini lama sekali setengah hari.",
-        targetHanzi = "我 找 这 本 资料 找 了 半天 。",
-        targetPinyin = "Wǒ zhǎo zhè běn zīliào zhǎo le bàntiān .",
-        wordChips = listOf("我:Wǒ", "找:zhǎo", "这:zhè", "本:běn", "资料:zīliào", "找:zhǎo", "了:le", "半天:bàntiān", "。:."),
-        correctAnswer = "我,找,这,本,资料,找,了,半天,。",
-        audioToSpeak = "我找这本资料找了半天。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kuartal & Durasi)
-    Exercise(
-        id = "u50_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u50_s3_p1_m10_1", "刻", "kè", "seperempat jam"),
-            MatchPairItem("u50_s3_p1_m10_2", "半天", "bàntiān", "lama sekali"),
-            MatchPairItem("u50_s3_p1_m3", "准时", "zhǔnshí", "tepat waktu"),
-            MatchPairItem("u50_s3_p1_m4", "资料", "zīliào", "data materi")
-        )
-    )
-)
-
-val bab50Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (前天 -> kemarin lusa)
-    Exercise(
-        id = "u50_s3_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "前天",
-        targetPinyin = "qiántiān",
-        targetTranslation = "kemarin lusa",
-        correctAnswer = "kemarin lusa",
-        audioToSpeak = "前天",
-        pictureOptions = listOf(
-            PictureOption("u50_s3_p2_opt1", "kemarin lusa", "", R.drawable.ic_cal_yesterday, true),
-            PictureOption("u50_s3_p2_opt2", "hari ini", "", R.drawable.art_cal_today, false),
-            PictureOption("u50_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u50_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Kemarin lusa saya beli kamus ini di toko.)
-    Exercise(
-        id = "u50_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kemarin lusa saya membeli kamus ini di toko buku.",
-        targetHanzi = "前天 我 在 书店 买 了 这 本 词典 。",
-        targetPinyin = "Qiántiān wǒ zài shūdiàn mǎi le zhè běn cídiǎn .",
-        wordChips = listOf("前天:Qiántiān", "我:wǒ", "在:zài", "书店:shūdiàn", "买:mǎi", "了:le", "这:zhè", "本:běn", "词典:cídiǎn", "。:."),
-        correctAnswer = "前天,我,在,书店,买,了,这,本,词典,。",
-        audioToSpeak = "前天上午我在市中心新华书店买到了这本精装典籍。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kemarin Lusa & Dua Tahun Lalu)
-    Exercise(
-        id = "u50_s3_p2_m3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u50_s3_p2_m1", "前天", "qiántiān", "kemarin lusa"),
-            MatchPairItem("u50_s3_p2_m2", "前年", "qiánnián", "dua tahun lalu"),
-            MatchPairItem("u50_s3_p2_m3_1", "泰山", "tàishān", "gunung Taishan"),
-            MatchPairItem("u50_s3_p2_m4", "词典", "cídiǎn", "kamus bahasa")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (kemarin lusa -> qiántiān)
-    Exercise(
-        id = "u50_s3_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kemarin lusa",
-        sentenceWithBlank = "前天 (________)",
-        targetHanzi = "前天",
-        targetPinyin = "qiántiān",
-        correctAnswer = "qiantian",
-        keyboardKeys = listOf("q", "i", "a", "n", "t", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "前天"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u50_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dua tahun lalu musim gugur kami sekelas naik gunung.",
-        targetHanzi = "前年 秋天 我们 全体 同学 去 登山 。",
-        targetPinyin = "Qiánnián qiūtiān wǒmen quántǐ tóngxué qù dēngshān .",
-        wordChips = listOf("前年:Qiánnián", "秋天:qiūtiān", "我们:wǒmen", "全体:quántǐ", "同学:tóngxué", "去:qù", "登山:dēngshān", "。:."),
-        correctAnswer = "前年,秋天,我们,全体,同学,去,登山,。",
-        illustrationRes = 0,
-        audioToSpeak = "前年秋天我们全班师生共同前往泰山开展地质研学。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u50_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 封 重要 信件 前天 已经 寄出 了 。",
-        targetPinyin = "Zhè fēng zhòngyào xìnjiàn qiántiān yǐjīng jìchū le .",
-        targetTranslation = "Surat penting ini kemarin lusa sudah terkirim.",
-        correctAnswer = "Zhè fēng zhòngyào xìnjiàn qiántiān yǐjīng jìchū le .\n这 封 重要 信件 前天 已经 寄出 了 。",
+        targetHanzi = "每逢新年 前夕 家家户户 都会认真 打扫卫生贴 春联",
+        targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
+        targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
         options = listOf(
-            "Zhè fēng zhòngyào xìnjiàn qiántiān yǐjīng jìchū le .\n这 封 重要 信件 前天 已经 寄出 了 。",
-            "Nà fèn hézuò xiéyì zuótiān yǐjīng qiānshǔ le .\n那 份 合作 协议 昨天 已经 签署 了 。",
-            "Nà pī yánfā chéngguǒ jīnrì yǐjīng jiēxiǎo le .\n那 批 研发 成果 今日 已经 揭晓 了 。"
+            "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这封重要信件前天已经寄出了。"
+        correctAnswer = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
+        audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (前年 -> dua tahun lalu)
     Exercise(
         id = "u50_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "前年",
-        targetPinyin = "qiánnián",
-        targetTranslation = "dua tahun lalu",
-        correctAnswer = "dua tahun lalu",
-        audioToSpeak = "前年",
-        pictureOptions = listOf(
-            PictureOption("u50_s3_p2_opt7_1", "dua tahun lalu", "", R.drawable.ic_cal_year, true),
-            PictureOption("u50_s3_p2_opt7_2", "jam", "", R.drawable.art_calendar_clock, false),
-            PictureOption("u50_s3_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u50_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末我 通常睡到 自然醒然后约 朋友去 公园吃 早午餐",
+        targetPinyin = "Zhōumòwǒ tōngchángshuìdào zìránxǐngránhòuyuē péngyouqù gōngyuánchī zǎowǔcān",
+        targetTranslation = "Akhir pekan saya biasanya bangun santai lalu janjian brunch dengan teman di taman.",
+        options = listOf(
+            "Akhir pekan saya biasanya bangun santai lalu janjian brunch dengan teman di taman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan saya biasanya bangun santai lalu janjian brunch dengan teman di taman.",
+        audioToSpeak = "周末我通常睡到自然醒然后约朋友去公园吃早午餐。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (dua tahun lalu -> qiánnián)
     Exercise(
         id = "u50_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dua tahun lalu",
-        sentenceWithBlank = "前年 (________)",
-        targetHanzi = "前年",
-        targetPinyin = "qiánnián",
-        correctAnswer = "qiannian",
-        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "前年"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每逢新年 前夕 家家户户 都会认真 打扫卫生贴 春联",
+        targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
+        targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
+        sentenceWithBlank = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi. (arti 周末 = ________)",
+        options = listOf("akhir pekan", "dahulu", "setelah", "kemudian"),
+        correctAnswer = "akhir pekan",
+        audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dua tahun lalu dia mulai belajar lukisan Tiongkok.)
     Exercise(
         id = "u50_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dua tahun lalu dia mulai belajar lukisan tradisional Tiongkok.",
-        targetHanzi = "前年 他 开始 学习 中国 传统 国画 。",
-        targetPinyin = "Qiánnián tā kāishǐ xuéxí Zhōngguó chuántǒng guóhuà .",
-        wordChips = listOf("前年:Qiánnián", "他:tā", "开始:kāishǐ", "学习:xuéxí", "中国:Zhōngguó", "传统:chuántǒng", "国画:guóhuà", "。:."),
-        correctAnswer = "前年,他,开始,学习,中国,传统,国画,。",
-        audioToSpeak = "前年他开始学习中国传统国画。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
+        targetHanzi = "每逢新年 前夕 家家户户 都会认真 打扫卫生贴 春联",
+        targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
+        wordChips = listOf("每逢新年:Měiféngxīnnián", "前夕:qiánxī", "家家户户:jiājiāhùhù", "都会认真:dōuhuìrènzhēn", "打扫卫生贴:dǎsǎowèishēngtiē", "春联:chūnlián"),
+        correctAnswer = "每逢新年,前夕,家家户户,都会认真,打扫卫生贴,春联",
+        illustrationRes = 0,
+        audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Urutan Kemarin & Tahun Lalu)
     Exercise(
-        id = "u50_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u50_s3_p2_m10_1", "前天", "qiántiān", "kemarin lusa"),
-            MatchPairItem("u50_s3_p2_m10_2", "前年", "qiánnián", "dua tahun lalu"),
-            MatchPairItem("u50_s3_p2_m3", "信件", "xìnjiàn", "surat pos"),
-            MatchPairItem("u50_s3_p2_m4", "国画", "guóhuà", "lukisan tradisi")
-        )
+        id = "u50_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan saya biasanya bangun santai lalu janjian brunch dengan teman di taman.",
+        targetHanzi = "周末我 通常睡到 自然醒然后约 朋友去 公园吃 早午餐",
+        targetPinyin = "Zhōumòwǒ tōngchángshuìdào zìránxǐngránhòuyuē péngyouqù gōngyuánchī zǎowǔcān",
+        wordChips = listOf("周末我:Zhōumòwǒ", "通常睡到:tōngchángshuìdào", "自然醒然后约:zìránxǐngránhòuyuē", "朋友去:péngyouqù", "公园吃:gōngyuánchī", "早午餐:zǎowǔcān"),
+        correctAnswer = "周末我,通常睡到,自然醒然后约,朋友去,公园吃,早午餐",
+        audioToSpeak = "周末我通常睡到自然醒然后约朋友去公园吃早午餐。"
     )
 )

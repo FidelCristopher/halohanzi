@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 36 - Stage 4: Lokasi, Taman & Kebun Bunga
+ * Kosakata: 地点 (dìdiǎn), 园 (yuán), 花园 (huāyuán)
+ */
 
 val bab36Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (公园 -> taman kota)
     Exercise(
         id = "u36_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "公园",
-        targetPinyin = "gōngyuán",
-        targetTranslation = "taman kota",
-        correctAnswer = "taman kota",
-        audioToSpeak = "公园",
+        targetHanzi = "地点",
+        targetPinyin = "dìdiǎn",
+        targetTranslation = "lokasi / titik tempat",
+        correctAnswer = "lokasi / titik tempat",
+        audioToSpeak = "地点",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p1_opt1", "taman kota", "", R.drawable.art_nature_flower, true),
-            PictureOption("u36_s4_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u36_s4_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u36_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
+            PictureOption("u36_s4_p1_p1_1", "lokasi / titik tempat", "", R.drawable.art_two_friends, true),
+            PictureOption("u36_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Orang tua bawa anak ke taman.)
     Exercise(
         id = "u36_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Akhir pekan orang tua membawa anak ke taman bermain.",
-        targetHanzi = "周末 父母 带 孩子 去 公园 玩耍 。",
-        targetPinyin = "Zhōumò fùmǔ dài háizi qù gōngyuán wánshuǎ .",
-        wordChips = listOf("周末:zhōumò", "父母:fùmǔ", "带:dài", "孩子:háizi", "去:qù", "公园:gōngyuán", "玩耍:wánshuǎ", "。:."),
-        correctAnswer = "周末,父母,带,孩子,去,公园,玩耍,。",
-        audioToSpeak = "周末有很多父母带着孩子在公园里玩耍。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "园",
+        targetPinyin = "yuán",
+        targetTranslation = "taman / kebun",
+        correctAnswer = "taman / kebun",
+        audioToSpeak = "园",
+        pictureOptions = listOf(
+            PictureOption("u36_s4_p1_p2_1", "taman / kebun", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u36_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Taman & Rumput)
     Exercise(
         id = "u36_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u36_s4_p1_m1", "公园", "gōngyuán", "taman kota"),
-            MatchPairItem("u36_s4_p1_m2", "草", "cǎo", "rumput"),
-            MatchPairItem("u36_s4_p1_m3", "绿色", "lǜsè", "warna hijau"),
-            MatchPairItem("u36_s4_p1_m4", "玩耍", "wánshuǎ", "bermain")
+            MatchPairItem("u36_s4_p1_q3_1", "地点", "dìdiǎn", "lokasi / titik tempat"),
+            MatchPairItem("u36_s4_p1_q3_2", "园", "yuán", "taman / kebun"),
+            MatchPairItem("u36_s4_p1_q3_3", "附近", "fùjìn", "di sekitar / dekat"),
+            MatchPairItem("u36_s4_p1_q3_4", "小区", "xiǎoqū", "kompleks perumahan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (taman -> gōngyuán)
     Exercise(
         id = "u36_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "taman kota",
-        sentenceWithBlank = "公园 (________)",
-        targetHanzi = "公园",
-        targetPinyin = "gōngyuán",
-        correctAnswer = "gongyuan",
-        keyboardKeys = listOf("g", "o", "n", "y", "u", "a", "e", "i", "b", "d", "h", "j"),
-        audioToSpeak = "公园"
+        targetTranslation = "lokasi / titik tempat",
+        sentenceWithBlank = "地点 (________)",
+        targetHanzi = "地点",
+        targetPinyin = "dìdiǎn",
+        correctAnswer = "didian",
+        keyboardKeys = listOf("d", "i", "a", "n", "e", "o", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "地点"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u36_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Musim semi tiba, rumput hijau tumbuh keluar.",
-        targetHanzi = "春天 刚刚 到了 ， 绿 草 长 出来 了 。",
-        targetPinyin = "Chūntiān gānggāng dàole , lǜ cǎo zhǎng chūlái le .",
-        wordChips = listOf("春天:chūntiān", "刚刚:gānggāng", "到了:dàole", "，:,", "绿:lǜ", "草:cǎo", "长:zhǎng", "出来:chūlái", "了:le", "。:."),
-        correctAnswer = "春天,刚刚,到了,，,绿,草,长,出来,了,。",
-        illustrationRes = 0,
-        audioToSpeak = "春天刚刚到来，嫩绿的细草钻出了地面。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "taman / kebun",
+        sentenceWithBlank = "园 (________)",
+        targetHanzi = "园",
+        targetPinyin = "yuán",
+        correctAnswer = "yuan",
+        keyboardKeys = listOf("y", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "园"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u36_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我家 附近 的 公园 又 大 又 美 。",
-        targetPinyin = "Wǒjiā fùjìn de gōngyuán yòu dà yòu měi .",
-        targetTranslation = "Taman di dekat rumah kami luas dan indah.",
-        correctAnswer = "Wǒjiā fùjìn de gōngyuán yòu dà yòu měi .\n我家 附近 的 公园 又 大 又 美 。",
+        targetHanzi = "集合 地点 在 校门口",
+        targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
         options = listOf(
-            "Wǒjiā fùjìn de gōngyuán yòu dà yòu měi .\n我家 附近 的 公园 又 大 又 美 。",
-            "Xuéxiào pángbiān de huāyuán yòu lǜ yòu jìng .\n学校 旁边 的 花园 又 绿 又 净 。",
-            "Xiǎoqū lǐmiàn de cǎopíng yòu ruǎn yòu mì .\n小区 里面 的 草坪 又 软 又 密 。"
+            "Titik kumpul ada di depan gerbang sekolah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我家附近的花园公园又大又美。"
+        correctAnswer = "Titik kumpul ada di depan gerbang sekolah.",
+        audioToSpeak = "集合地点在校门口。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (草 -> rumput)
     Exercise(
         id = "u36_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "草",
-        targetPinyin = "cǎo",
-        targetTranslation = "rumput",
-        correctAnswer = "rumput",
-        audioToSpeak = "草",
-        pictureOptions = listOf(
-            PictureOption("u36_s4_p1_opt7_1", "rumput", "", R.drawable.art_nature_flower, true),
-            PictureOption("u36_s4_p1_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u36_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u36_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小区 中心 有 个 花园",
+        targetPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
+        targetTranslation = "Di tengah kompleks ada sebuah taman bunga.",
+        options = listOf(
+            "Di tengah kompleks ada sebuah taman bunga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di tengah kompleks ada sebuah taman bunga.",
+        audioToSpeak = "小区中心有个花园。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (rumput -> cǎo)
     Exercise(
         id = "u36_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "rumput",
-        sentenceWithBlank = "草 (________)",
-        targetHanzi = "草",
-        targetPinyin = "cǎo",
-        correctAnswer = "cao",
-        keyboardKeys = listOf("c", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "草"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "集合 地点 在 校门口",
+        targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
+        sentenceWithBlank = "Titik kumpul ada di depan gerbang sekolah. (arti 地点 = ________)",
+        options = listOf("lokasi", "di sekitar", "kompleks perumahan", "tangga"),
+        correctAnswer = "lokasi",
+        audioToSpeak = "集合地点在校门口。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Jangan menginjak rumput kecil tepi jalan.)
     Exercise(
         id = "u36_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong jangan menginjak rumput kecil di pinggir jalan.",
-        targetHanzi = "请 大家 不要 踩 踏 路边 的 小 草 。",
-        targetPinyin = "Qǐng dàjiā búyào cǎi tà lùbiān de xiǎo cǎo .",
-        wordChips = listOf("请:qǐng", "大家:dàjiā", "不要:búyào", "踩:cǎi", "踏:tà", "路边:lùbiān", "的:de", "小:xiǎo", "草:cǎo", "。:."),
-        correctAnswer = "请,大家,不要,踩,踏,路边,的,小,草,。",
-        audioToSpeak = "请大家不要踩踏路边的小草。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
+        targetHanzi = "集合 地点 在 校门口",
+        targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        wordChips = listOf("集合:Jíhé", "地点:dìdiǎn", "在:zài", "校门口:xiàoménkǒu"),
+        correctAnswer = "集合,地点,在,校门口",
+        illustrationRes = 0,
+        audioToSpeak = "集合地点在校门口。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Taman & Rumput)
     Exercise(
-        id = "u36_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u36_s4_p1_m10_1", "公园", "gōngyuán", "taman umum"),
-            MatchPairItem("u36_s4_p1_m10_2", "草", "cǎo", "rumput"),
-            MatchPairItem("u36_s4_p1_m3", "长出来", "zhǎng chūlái", "tumbuh keluar"),
-            MatchPairItem("u36_s4_p1_m4", "路边", "lùbiān", "pinggir jalan")
-        )
+        id = "u36_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di tengah kompleks ada sebuah taman bunga.",
+        targetHanzi = "小区 中心 有 个 花园",
+        targetPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
+        wordChips = listOf("小区:Xiǎoqū", "中心:zhōngxīn", "有:yǒu", "个:gè", "花园:huāyuán"),
+        correctAnswer = "小区,中心,有,个,花园",
+        audioToSpeak = "小区中心有个花园。"
     )
 )
 
 val bab36Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (草地 -> padang rumput)
     Exercise(
         id = "u36_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "草地",
-        targetPinyin = "cǎodì",
-        targetTranslation = "padang rumput",
-        correctAnswer = "padang rumput",
-        audioToSpeak = "草地",
+        targetHanzi = "园",
+        targetPinyin = "yuán",
+        targetTranslation = "taman / kebun",
+        correctAnswer = "taman / kebun",
+        audioToSpeak = "园",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p2_opt1", "padang rumput", "", R.drawable.art_nature_flower, true),
-            PictureOption("u36_s4_p2_opt2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u36_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u36_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
+            PictureOption("u36_s4_p2_p1_1", "taman / kebun", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u36_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Anak-anak berlari di padang rumput.)
     Exercise(
         id = "u36_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Anak-anak berlari gembira di atas padang rumput.",
-        targetHanzi = "孩子 们 在 草地 上 快乐 奔跑 。",
-        targetPinyin = "Háizi men zài cǎodì shang kuàilè bēnpǎo .",
-        wordChips = listOf("孩子:háizi", "们:men", "在:zài", "草地:cǎodì", "上:shang", "快乐:kuàilè", "奔跑:bēnpǎo", "。:."),
-        correctAnswer = "孩子,们,在,草地,上,快乐,奔跑,。",
-        audioToSpeak = "孩子们在开阔平坦的草地上欢快地奔跑。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "花园",
+        targetPinyin = "huāyuán",
+        targetTranslation = "taman bunga",
+        correctAnswer = "taman bunga",
+        audioToSpeak = "花园",
+        pictureOptions = listOf(
+            PictureOption("u36_s4_p2_p2_1", "taman bunga", "", R.drawable.art_edu_study, true),
+            PictureOption("u36_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Padang Rumput & Pohon)
     Exercise(
         id = "u36_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u36_s4_p2_m1", "草地", "cǎodì", "padang rumput"),
-            MatchPairItem("u36_s4_p2_m2", "树", "shù", "pohon"),
-            MatchPairItem("u36_s4_p2_m3", "高大", "gāodà", "tinggi besar"),
-            MatchPairItem("u36_s4_p2_m4", "奔跑", "bēnpǎo", "berlari kencang")
+            MatchPairItem("u36_s4_p2_q3_1", "园", "yuán", "taman / kebun"),
+            MatchPairItem("u36_s4_p2_q3_2", "花园", "huāyuán", "taman bunga"),
+            MatchPairItem("u36_s4_p2_q3_3", "附近", "fùjìn", "di sekitar / dekat"),
+            MatchPairItem("u36_s4_p2_q3_4", "小区", "xiǎoqū", "kompleks perumahan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (padang rumput -> cǎodì)
     Exercise(
         id = "u36_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "padang rumput",
-        sentenceWithBlank = "草地 (________)",
-        targetHanzi = "草地",
-        targetPinyin = "cǎodì",
-        correctAnswer = "caodi",
-        keyboardKeys = listOf("c", "a", "o", "d", "i", "e", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "草地"
+        targetTranslation = "taman / kebun",
+        sentenceWithBlank = "园 (________)",
+        targetHanzi = "园",
+        targetPinyin = "yuán",
+        correctAnswer = "yuan",
+        keyboardKeys = listOf("y", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "园"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u36_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kedua sisi jalan ditanami pohon yang tinggi besar.",
-        targetHanzi = "马路 两边 种 满 了 高大 的 树 。",
-        targetPinyin = "Mǎlù liǎngbiān zhòng mǎn le gāodà de shù .",
-        wordChips = listOf("马路:mǎlù", "两边:liǎngbiān", "种:zhòng", "满:mǎn", "了:le", "高大:gāodà", "的:de", "树:shù", "。:."),
-        correctAnswer = "马路,两边,种,满,了,高大,的,树,。",
-        illustrationRes = 0,
-        audioToSpeak = "马路两旁种满了高大葱绿的树木。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "taman bunga",
+        sentenceWithBlank = "花园 (________)",
+        targetHanzi = "花园",
+        targetPinyin = "huāyuán",
+        correctAnswer = "huayuan",
+        keyboardKeys = listOf("h", "u", "a", "y", "n", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "花园"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u36_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "小 鸟 在 绿 树 上 欢快 唱歌 。",
-        targetPinyin = "Xiǎo niǎo zài lǜ shù shang huānkuài chànggē .",
-        targetTranslation = "Burung berkicau gembira di atas pohon hijau.",
-        correctAnswer = "Xiǎo niǎo zài lǜ shù shang huānkuài chànggē .\n小 鸟 在 绿 树 上 欢快 唱歌 。",
+        targetHanzi = "明天 活动的 时间和 地点已经 发在 群里了",
+        targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
+        targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
         options = listOf(
-            "Xiǎo niǎo zài lǜ shù shang huānkuài chànggē .\n小 鸟 在 绿 树 上 欢快 唱歌 。",
-            "Sōng shǔ zài dà shù jiān zìyóu tiàoyuè .\n松 鼠 在 大 树 间 自由 跳跃 。",
-            "Hóu zi zài shù zhī tóu huānkuài wánnào .\n猴 子 在 树 枝 头 欢快 玩闹 。"
+            "Waktu dan lokasi acara besok sudah dikirim di grup.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "小鸟在绿树上欢快唱歌。"
+        correctAnswer = "Waktu dan lokasi acara besok sudah dikirim di grup.",
+        audioToSpeak = "明天活动的时间和地点已经发在群里了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (树 -> pohon)
     Exercise(
         id = "u36_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "树",
-        targetPinyin = "shù",
-        targetTranslation = "pohon",
-        correctAnswer = "pohon",
-        audioToSpeak = "树",
-        pictureOptions = listOf(
-            PictureOption("u36_s4_p2_opt7_1", "pohon", "", R.drawable.art_nature_flower, true),
-            PictureOption("u36_s4_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u36_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u36_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春天到了 植物 园和 花园里 百花 盛开",
+        targetPinyin = "Chūntiāndàole zhíwù yuánhé huāyuánlǐ bǎihuā shèngkāi",
+        targetTranslation = "Musim semi tiba, di kebun raya dan taman bunga bermekaran indah.",
+        options = listOf(
+            "Musim semi tiba, di kebun raya dan taman bunga bermekaran indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim semi tiba, di kebun raya dan taman bunga bermekaran indah.",
+        audioToSpeak = "春天到了植物园和花园里百花盛开。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pohon -> shù)
     Exercise(
         id = "u36_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pohon",
-        sentenceWithBlank = "树 (________)",
-        targetHanzi = "树",
-        targetPinyin = "shù",
-        correctAnswer = "shu",
-        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
-        audioToSpeak = "树"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "明天 活动的 时间和 地点已经 发在 群里了",
+        targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
+        targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
+        sentenceWithBlank = "Waktu dan lokasi acara besok sudah dikirim di grup. (arti 园 = ________)",
+        options = listOf("taman", "di sekitar", "kompleks perumahan", "tangga"),
+        correctAnswer = "taman",
+        audioToSpeak = "明天活动的时间和地点已经发在群里了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Musim panas duduk di bawah pohon sejuk.)
     Exercise(
         id = "u36_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Musim panas duduk di bawah pohon besar sangat sejuk.",
-        targetHanzi = "夏天 坐 在 大 树 下 很 凉快 。",
-        targetPinyin = "Xiàtiān zuò zài dà shù xià hěn liángkuai .",
-        wordChips = listOf("夏天:xiàtiān", "坐:zuò", "在:zài", "大:dà", "树:shù", "下:xià", "很:hěn", "凉快:liángkuai", "。:."),
-        correctAnswer = "夏天,坐,在,大,树,下,很,凉快,。",
-        audioToSpeak = "夏天坐在大树下很凉快。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
+        targetHanzi = "明天 活动的 时间和 地点已经 发在 群里了",
+        targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
+        wordChips = listOf("明天:Míngtiān", "活动的:huódòngde", "时间和:shíjiānhé", "地点已经:dìdiǎnyǐjīng", "发在:fāzài", "群里了:qúnlǐle"),
+        correctAnswer = "明天,活动的,时间和,地点已经,发在,群里了",
+        illustrationRes = 0,
+        audioToSpeak = "明天活动的时间和地点已经发在群里了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Padang Rumput & Pohon)
     Exercise(
-        id = "u36_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u36_s4_p2_m10_1", "草地", "cǎodì", "padang rumput"),
-            MatchPairItem("u36_s4_p2_m10_2", "树", "shù", "pohon"),
-            MatchPairItem("u36_s4_p2_m3", "凉快", "liángkuai", "sejuk / adem"),
-            MatchPairItem("u36_s4_p2_m4", "马路", "mǎlù", "jalan raya")
-        )
+        id = "u36_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim semi tiba, di kebun raya dan taman bunga bermekaran indah.",
+        targetHanzi = "春天到了 植物 园和 花园里 百花 盛开",
+        targetPinyin = "Chūntiāndàole zhíwù yuánhé huāyuánlǐ bǎihuā shèngkāi",
+        wordChips = listOf("春天到了:Chūntiāndàole", "植物:zhíwù", "园和:yuánhé", "花园里:huāyuánlǐ", "百花:bǎihuā", "盛开:shèngkāi"),
+        correctAnswer = "春天到了,植物,园和,花园里,百花,盛开",
+        audioToSpeak = "春天到了植物园和花园里百花盛开。"
     )
 )

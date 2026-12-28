@@ -1,10 +1,12 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 55 - Stage 1: Utama, Umumnya & Lurus Terus/Selalu
+ * Kosakata: 主要 (zhǔyào), 一般 (yìbān), 一直 (yìzhí)
+ */
 
 val bab55Stage1Part1Exercises = listOf(
     Exercise(
@@ -13,47 +15,49 @@ val bab55Stage1Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "主要",
         targetPinyin = "zhǔyào",
-        targetTranslation = "utama pokok",
-        correctAnswer = "utama pokok",
+        targetTranslation = "utama / pokok",
+        correctAnswer = "utama / pokok",
         audioToSpeak = "主要",
         pictureOptions = listOf(
-            PictureOption("u55_s1_p1_opt1_1", "utama pokok", "", R.drawable.art_gram_podium, true),
-            PictureOption("u55_s1_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u55_s1_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u55_s1_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u55_s1_p1_p1_1", "utama / pokok", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u55_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
     Exercise(
         id = "u55_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Artikel ini terutama membahas nilai karier generasi muda.",
-        targetHanzi = "这篇 文章 主要 探讨 了 青年 职业 价值观 。",
-        targetPinyin = "Zhèpiān wénzhāng zhǔyào tàntǎo le qīngnián zhíyè jiàzhíguān .",
-        wordChips = listOf("这篇:Zhèpiān", "文章:wénzhāng", "主要:zhǔyào", "探讨:tàntǎo", "了:le", "青年:qīngnián", "职业:zhíyè", "价值观:jiàzhíguān", "。:."),
-        correctAnswer = "这篇,文章,主要,探讨,了,青年,职业,价值观,。",
-        audioToSpeak = "这篇文章主要深入探讨了当代青年如何树立正确的职业价值观。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一般",
+        targetPinyin = "yìbān",
+        targetTranslation = "umumnya / biasanya",
+        correctAnswer = "umumnya / biasanya",
+        audioToSpeak = "一般",
+        pictureOptions = listOf(
+            PictureOption("u55_s1_p1_p2_1", "umumnya / biasanya", "", R.drawable.art_edu_study, true),
+            PictureOption("u55_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
     Exercise(
         id = "u55_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u55_s1_p1_m3_1", "主要", "zhǔyào", "utama / pokok"),
-            MatchPairItem("u55_s1_p1_m3_2", "一般", "yìbān", "umumnya / biasanya"),
-            MatchPairItem("u55_s1_p1_m3_3", "文章", "wénzhāng", "artikel / tulisan"),
-            MatchPairItem("u55_s1_p1_m3_4", "准时", "zhǔnshí", "tepat waktu")
+            MatchPairItem("u55_s1_p1_q3_1", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s1_p1_q3_2", "一般", "yìbān", "umumnya / biasanya"),
+            MatchPairItem("u55_s1_p1_q3_3", "一直", "yìzhí", "terus-menerus / selalu"),
+            MatchPairItem("u55_s1_p1_q3_4", "一边", "yìbiān", "sambil")
         )
     ),
-
     Exercise(
         id = "u55_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "utama / pokok terpenting",
+        targetTranslation = "utama / pokok",
         sentenceWithBlank = "主要 (________)",
         targetHanzi = "主要",
         targetPinyin = "zhǔyào",
@@ -61,58 +65,11 @@ val bab55Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("z", "h", "u", "y", "a", "o", "e", "i", "b", "d", "g", "j"),
         audioToSpeak = "主要"
     ),
-
     Exercise(
         id = "u55_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekolah kami biasanya mengadakan upacara bendera pukul tujuh tiga puluh pagi.",
-        targetHanzi = "我们 学校 一般 在 早上 七点半 举行 升旗 仪式 。",
-        targetPinyin = "Wǒmen xuéxiào yìbān zài zǎoshang qīdiǎnbàn jǔxíng shēngqí yíshì .",
-        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "一般:yìbān", "在:zài", "早上:zǎoshang", "七点半:qīdiǎnbàn", "举行:jǔxíng", "升旗:shēngqí", "仪式:yíshì", "。:."),
-        correctAnswer = "我们,学校,一般,在,早上,七点半,举行,升旗,仪式,。",
-        illustrationRes = 0,
-        audioToSpeak = "我们学校平时一般在早晨七点半准时举行庄严肃穆的升国旗仪式。"
-    ),
-
-    Exercise(
-        id = "u55_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "一般 情况 下 ， 我 上班 前 看 早间 新闻 。",
-        targetPinyin = "Yìbān qíngkuàng xià , wǒ shàngbān qián kàn zǎojiān xīnwén .",
-        targetTranslation = "Pada umumnya, saya membaca berita pagi sebelum berangkat kerja.",
-        correctAnswer = "Yìbān qíngkuàng xià , wǒ shàngbān qián kàn zǎojiān xīnwén .\n一般 情况 下 ， 我 上班 前 看 早间 新闻 。",
-        options = listOf(
-            "Yìbān qíngkuàng xià , wǒ shàngbān qián kàn zǎojiān xīnwén .\n一般 情况 下 ， 我 上班 前 看 早间 新闻 。",
-            "Zhōumò jiàqī lǐ , tā xǐhuan qù jiāowài páshān pāizhào .\n周末 假期 里 ， 他 喜欢 去 郊外 爬山 拍照 。",
-            "Qùnián xiàtiān shí , wǒmen quánjiā chéng fēijī qù lǚxíng .\n去年 夏天 时 ， 我们 全家 乘 飞机 去 旅行 。"
-        ),
-        audioToSpeak = "一般情况下，我上班前看早间新闻。"
-    ),
-
-    Exercise(
-        id = "u55_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "一般",
-        targetPinyin = "yìbān",
-        targetTranslation = "biasanya",
-        correctAnswer = "biasanya",
-        audioToSpeak = "一般",
-        pictureOptions = listOf(
-            PictureOption("u55_s1_p1_opt7_1", "biasanya", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u55_s1_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
-            PictureOption("u55_s1_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u55_s1_p1_opt7_4", "salju", "", R.drawable.art_weather_snow, false)
-        )
-    ),
-
-    Exercise(
-        id = "u55_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "umum / biasanya / rata-rata",
+        targetTranslation = "umumnya / biasanya",
         sentenceWithBlank = "一般 (________)",
         targetHanzi = "一般",
         targetPinyin = "yìbān",
@@ -120,30 +77,72 @@ val bab55Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "i", "b", "a", "n", "e", "o", "u", "d", "g", "h", "j"),
         audioToSpeak = "一般"
     ),
-
+    Exercise(
+        id = "u55_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 一般 早上 七点 起床",
+        targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
+        options = listOf(
+            "Saya biasanya bangun pukul tujuh pagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya biasanya bangun pukul tujuh pagi.",
+        audioToSpeak = "我一般早上七点起床。"
+    ),
+    Exercise(
+        id = "u55_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "谢谢你 一直 以来 的 支持",
+        targetPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
+        targetTranslation = "Terima kasih atas dukunganmu selama ini.",
+        options = listOf(
+            "Terima kasih atas dukunganmu selama ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Terima kasih atas dukunganmu selama ini.",
+        audioToSpeak = "谢谢你一直以来的支持。"
+    ),
+    Exercise(
+        id = "u55_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 一般 早上 七点 起床",
+        targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
+        sentenceWithBlank = "Saya biasanya bangun pukul tujuh pagi. (arti 主要 = ________)",
+        options = listOf("utama", "umumnya", "terus-menerus", "sambil"),
+        correctAnswer = "utama",
+        audioToSpeak = "我一般早上七点起床。"
+    ),
     Exercise(
         id = "u55_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tujuan utama rapat hari ini adalah merencanakan kegiatan semester baru.",
-        targetHanzi = "今天 会议 的 主要 目的 是 讨论 新 计划 。",
-        targetPinyin = "Jīntiān huìyì de zhǔyào mùdì shì tǎolùn xīn jìhuà .",
-        wordChips = listOf("今天:Jīntiān", "会议:huìyì", "的:de", "主要:zhǔyào", "目的:mùdì", "是:shì", "讨论:tǎolùn", "新:xīn", "计划:jìhuà", "。:."),
-        correctAnswer = "今天,会议,的,主要,目的,是,讨论,新,计划,。",
-        audioToSpeak = "今天会议的主要目的是讨论新计划。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
+        targetHanzi = "我 一般 早上 七点 起床",
+        targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        wordChips = listOf("我:Wǒ", "一般:yìbān", "早上:zǎoshang", "七点:qīdiǎn", "起床:qǐchuáng"),
+        correctAnswer = "我,一般,早上,七点,起床",
+        illustrationRes = 0,
+        audioToSpeak = "我一般早上七点起床。"
     ),
-
     Exercise(
         id = "u55_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u55_s1_p1_m10_1", "主要", "zhǔyào", "pokok utama"),
-            MatchPairItem("u55_s1_p1_m10_2", "一般", "yìbān", "pada umumnya"),
-            MatchPairItem("u55_s1_p1_m10_3", "目的", "mùdì", "tujuan"),
-            MatchPairItem("u55_s1_p1_m10_4", "计划", "jìhuà", "rencana")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Terima kasih atas dukunganmu selama ini.",
+        targetHanzi = "谢谢你 一直 以来 的 支持",
+        targetPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
+        wordChips = listOf("谢谢你:Xièxienǐ", "一直:yìzhí", "以来:yǐlái", "的:de", "支持:zhīchí"),
+        correctAnswer = "谢谢你,一直,以来,的,支持",
+        audioToSpeak = "谢谢你一直以来的支持。"
     )
 )
 
@@ -152,49 +151,63 @@ val bab55Stage1Part2Exercises = listOf(
         id = "u55_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "一直",
-        targetPinyin = "yìzhí",
-        targetTranslation = "lurus terus",
-        correctAnswer = "lurus terus",
-        audioToSpeak = "一直",
+        targetHanzi = "一般",
+        targetPinyin = "yìbān",
+        targetTranslation = "umumnya / biasanya",
+        correctAnswer = "umumnya / biasanya",
+        audioToSpeak = "一般",
         pictureOptions = listOf(
-            PictureOption("u55_s1_p2_opt1_1", "lurus terus", "", R.drawable.ic_dir_go_there, true),
-            PictureOption("u55_s1_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u55_s1_p2_opt1_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u55_s1_p2_opt1_4", "dingin", "", R.drawable.art_weather_cold, false)
+            PictureOption("u55_s1_p2_p1_1", "umumnya / biasanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u55_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
     Exercise(
         id = "u55_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dari gerbang sekolah jalan terus ke depan adalah gedung laboratorium.",
-        targetHanzi = "从 校门口 一直 往前 走 ， 就是 实验楼 。",
-        targetPinyin = "Cóng xiàoménkǒu yìzhí wǎngqián zǒu , jiùshì shíyànlóu .",
-        wordChips = listOf("从:Cóng", "校门口:xiàoménkǒu", "一直:yìzhí", "往前:wǎngqián", "走:zǒu", "，:,", "就是:jiùshì", "实验楼:shíyànlóu", "。:."),
-        correctAnswer = "从,校门口,一直,往前,走,，,就是,实验楼,。",
-        audioToSpeak = "从校门口出来顺着林荫道一直往前走，就是现代化的科技实验楼。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一直",
+        targetPinyin = "yìzhí",
+        targetTranslation = "terus-menerus / selalu",
+        correctAnswer = "terus-menerus / selalu",
+        audioToSpeak = "一直",
+        pictureOptions = listOf(
+            PictureOption("u55_s1_p2_p2_1", "terus-menerus / selalu", "", R.drawable.art_two_friends, true),
+            PictureOption("u55_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
     Exercise(
         id = "u55_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u55_s1_p2_m3_1", "一直", "yìzhí", "lurus terus / selalu"),
-            MatchPairItem("u55_s1_p2_m3_2", "一边", "yìbiān", "sambil (serentak)"),
-            MatchPairItem("u55_s1_p2_m3_3", "品茶", "pǐnchá", "menikmati teh"),
-            MatchPairItem("u55_s1_p2_m3_4", "广播", "guǎngbō", "siaran radio")
+            MatchPairItem("u55_s1_p2_q3_1", "一般", "yìbān", "umumnya / biasanya"),
+            MatchPairItem("u55_s1_p2_q3_2", "一直", "yìzhí", "terus-menerus / selalu"),
+            MatchPairItem("u55_s1_p2_q3_3", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s1_p2_q3_4", "一边", "yìbiān", "sambil")
         )
     ),
-
     Exercise(
         id = "u55_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "lurus terus / tanpa jeda",
+        targetTranslation = "umumnya / biasanya",
+        sentenceWithBlank = "一般 (________)",
+        targetHanzi = "一般",
+        targetPinyin = "yìbān",
+        correctAnswer = "yiban",
+        keyboardKeys = listOf("y", "i", "b", "a", "n", "e", "o", "u", "d", "g", "h", "j"),
+        audioToSpeak = "一般"
+    ),
+    Exercise(
+        id = "u55_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terus-menerus / selalu",
         sentenceWithBlank = "一直 (________)",
         targetHanzi = "一直",
         targetPinyin = "yìzhí",
@@ -202,88 +215,71 @@ val bab55Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("y", "i", "z", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
         audioToSpeak = "一直"
     ),
-
-    Exercise(
-        id = "u55_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kakek suka santai sambil minum teh, sambil mendengarkan siaran berita.",
-        targetHanzi = "爷爷 喜欢 一边 喝茶 ， 一边 听 广播 新闻 。",
-        targetPinyin = "Yéye xǐhuan yìbiān hēchá , yìbiān tīng guǎngbō xīnwén .",
-        wordChips = listOf("爷爷:Yéye", "喜欢:xǐhuan", "一边:yìbiān", "喝茶:hēchá", "，:,", "一边:yìbiān", "听:tīng", "广播:guǎngbō", "新闻:xīnwén", "。:."),
-        correctAnswer = "爷爷,喜欢,一边,喝茶,，,一边,听,广播,新闻,。",
-        illustrationRes = 0,
-        audioToSpeak = "爷爷喜欢悠闲地一边在庭院里品茶，一边专心致志地收听广播新闻。"
-    ),
-
     Exercise(
         id = "u55_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他们 一边 在 公园 散步 ， 一边 亲切 聊天 。",
-        targetPinyin = "Tāmen yìbiān zài gōngyuán sànbù , yìbiān qīnqiè liáotiān .",
-        targetTranslation = "Mereka sambil berjalan kaki di taman, sambil mengobrol akrab.",
-        correctAnswer = "Tāmen yìbiān zài gōngyuán sànbù , yìbiān qīnqiè liáotiān .\n他们 一边 在 公园 散步 ， 一边 亲切 聊天 。",
+        targetHanzi = "这次会议 主要讨论 下半年的 产品 研发与 推广计划",
+        targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
+        targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
         options = listOf(
-            "Tāmen yìbiān zài gōngyuán sànbù , yìbiān qīnqiè liáotiān .\n他们 一边 在 公园 散步 ， 一边 亲切 聊天 。",
-            "Wǒmen zuótiān qù bówùguǎn cānguān le lìshǐ zhǎnlǎn .\n我们 昨天 去 博物馆 参观 了 历史 展览 。",
-            "Tā míngtiān zhǔnbèi chéng gāotiě qiánwǎng Shànghǎi chūchāi .\n她 明天 准备 乘 高铁 前往 上海 出差 。"
+            "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他们一边在公园散步，一边亲切聊天。"
+        correctAnswer = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
+        audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"
     ),
-
     Exercise(
         id = "u55_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "一边",
-        targetPinyin = "yìbiān",
-        targetTranslation = "sambil",
-        correctAnswer = "sambil",
-        audioToSpeak = "一边",
-        pictureOptions = listOf(
-            PictureOption("u55_s1_p2_opt7_1", "sambil", "", R.drawable.ic_action_in_progress, true),
-            PictureOption("u55_s1_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u55_s1_p2_opt7_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u55_s1_p2_opt7_4", "nenek", "", R.drawable.art_fam_grandmother, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "虽然搬到了 不同城市但 我们一直 保持着 密切的 联系",
+        targetPinyin = "Suīránbāndàole bùtóngchéngshìdàn wǒmenyìzhí bǎochízhe mìqiède liánxì",
+        targetTranslation = "Meskipun pindah ke kota berbeda, kami selalu menjaga komunikasi yang erat.",
+        options = listOf(
+            "Meskipun pindah ke kota berbeda, kami selalu menjaga komunikasi yang erat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meskipun pindah ke kota berbeda, kami selalu menjaga komunikasi yang erat.",
+        audioToSpeak = "虽然搬到了不同城市但我们一直保持着密切的联系。"
     ),
-
     Exercise(
         id = "u55_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sambil (dua aksi serentak)",
-        sentenceWithBlank = "一边 (________)",
-        targetHanzi = "一边",
-        targetPinyin = "yìbiān",
-        correctAnswer = "yibian",
-        keyboardKeys = listOf("y", "i", "b", "a", "n", "e", "o", "u", "d", "g", "h", "j"),
-        audioToSpeak = "一边"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这次会议 主要讨论 下半年的 产品 研发与 推广计划",
+        targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
+        targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
+        sentenceWithBlank = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan. (arti 一般 = ________)",
+        options = listOf("umumnya", "utama", "terus-menerus", "sambil"),
+        correctAnswer = "umumnya",
+        audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"
     ),
-
     Exercise(
         id = "u55_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sejak tahun lalu dia terus gigih belajar bahasa Mandarin setiap hari.",
-        targetHanzi = "从 去年 开始 ， 他 一直 坚持 学 汉语 。",
-        targetPinyin = "Cóng qùnián kāishǐ , tā yìzhí jiānchí xué Hànyǔ .",
-        wordChips = listOf("从:Cóng", "去年:qùnián", "开始:kāishǐ", "，:,", "他:tā", "一直:yìzhí", "坚持:jiānchí", "学:xué", "汉语:Hànyǔ", "。:."),
-        correctAnswer = "从,去年,开始,，,他,一直,坚持,学,汉语,。",
-        audioToSpeak = "从去年开始，他一直坚持学汉语。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
+        targetHanzi = "这次会议 主要讨论 下半年的 产品 研发与 推广计划",
+        targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
+        wordChips = listOf("这次会议:Zhècìhuìyì", "主要讨论:zhǔyàotǎolùn", "下半年的:xiàbànniánde", "产品:chǎnpǐn", "研发与:yánfāyǔ", "推广计划:tuīguǎngjìhuà"),
+        correctAnswer = "这次会议,主要讨论,下半年的,产品,研发与,推广计划",
+        illustrationRes = 0,
+        audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"
     ),
-
     Exercise(
         id = "u55_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u55_s1_p2_m10_1", "主要", "zhǔyào", "utama pokok"),
-            MatchPairItem("u55_s1_p2_m10_2", "一般", "yìbān", "biasanya"),
-            MatchPairItem("u55_s1_p2_m10_3", "一直", "yìzhí", "terus-menerus"),
-            MatchPairItem("u55_s1_p2_m10_4", "一边", "yìbiān", "sambil")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meskipun pindah ke kota berbeda, kami selalu menjaga komunikasi yang erat.",
+        targetHanzi = "虽然搬到了 不同城市但 我们一直 保持着 密切的 联系",
+        targetPinyin = "Suīránbāndàole bùtóngchéngshìdàn wǒmenyìzhí bǎochízhe mìqiède liánxì",
+        wordChips = listOf("虽然搬到了:Suīránbāndàole", "不同城市但:bùtóngchéngshìdàn", "我们一直:wǒmenyìzhí", "保持着:bǎochízhe", "密切的:mìqiède", "联系:liánxì"),
+        correctAnswer = "虽然搬到了,不同城市但,我们一直,保持着,密切的,联系",
+        audioToSpeak = "虽然搬到了不同城市但我们一直保持着密切的联系。"
     )
 )

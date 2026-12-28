@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 48 - Stage 5: Peta, Di Mana-mana & Akhiran Benda
+ * Kosakata: 地图 (dìtú), 到处 (dàochù), 子 (zi)
+ */
 
 val bab48Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (面前 -> di hadapan)
     Exercise(
         id = "u48_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "面前",
-        targetPinyin = "miànqián",
-        targetTranslation = "di hadapan",
-        correctAnswer = "di hadapan",
-        audioToSpeak = "面前",
+        targetHanzi = "地图",
+        targetPinyin = "dìtú",
+        targetTranslation = "peta",
+        correctAnswer = "peta",
+        audioToSpeak = "地图",
         pictureOptions = listOf(
-            PictureOption("u48_s5_p1_opt1", "di hadapan", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u48_s5_p1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u48_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u48_s5_p1_p1_1", "peta", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u48_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di depan alam semesta kita patut rendah hati.)
     Exercise(
         id = "u48_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di hadapan alam semesta kita seharusnya bersikap rendah hati.",
-        targetHanzi = "在 大自然 面前 我们 应当 保持 谦逊 。",
-        targetPinyin = "Zài dàzìrán miànqián wǒmen yīngdāng bǎochí qiānxùn .",
-        wordChips = listOf("在:Zài", "大自然:dàzìrán", "面前:miànqián", "我们:wǒmen", "应当:yīngdāng", "保持:bǎochí", "谦逊:qiānxùn", "。:."),
-        correctAnswer = "在,大自然,面前,我们,应当,保持,谦逊,。",
-        audioToSpeak = "在崇高的大自然面前，人类应当始终心存敬畏与谦逊。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "到处",
+        targetPinyin = "dàochù",
+        targetTranslation = "di mana-mana",
+        correctAnswer = "di mana-mana",
+        audioToSpeak = "到处",
+        pictureOptions = listOf(
+            PictureOption("u48_s5_p1_p2_1", "di mana-mana", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u48_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Di Hadapan & Berasal Dari)
     Exercise(
         id = "u48_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u48_s5_p1_m1", "面前", "miànqián", "di hadapan / depan"),
-            MatchPairItem("u48_s5_p1_m2", "来自", "láizì", "berasal dari"),
-            MatchPairItem("u48_s5_p1_m3", "自然", "zìrán", "alam semesta"),
-            MatchPairItem("u48_s5_p1_m4", "志愿", "zhìyuàn", "sukarelawan")
+            MatchPairItem("u48_s5_p1_q3_1", "地图", "dìtú", "peta"),
+            MatchPairItem("u48_s5_p1_q3_2", "到处", "dàochù", "di mana-mana"),
+            MatchPairItem("u48_s5_p1_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s5_p1_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (di hadapan -> miànqián)
     Exercise(
         id = "u48_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "di hadapan / depan mata",
-        sentenceWithBlank = "面前 (________)",
-        targetHanzi = "面前",
-        targetPinyin = "miànqián",
-        correctAnswer = "mianqian",
-        keyboardKeys = listOf("m", "i", "a", "n", "q", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "面前"
+        targetTranslation = "peta",
+        sentenceWithBlank = "地图 (________)",
+        targetHanzi = "地图",
+        targetPinyin = "dìtú",
+        correctAnswer = "ditu",
+        keyboardKeys = listOf("d", "i", "t", "u", "a", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "地图"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u48_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Relawan pelindung satwa berasal dari aneka negara.",
-        targetHanzi = "保护 动物 志愿者 来自 各 个 国家 。",
-        targetPinyin = "Bǎohù dòngwù zhìyuànzhě láizì gè gè guójiā .",
-        wordChips = listOf("保护:Bǎohù", "动物:dòngwù", "志愿者:zhìyuànzhě", "来自:láizì", "各:gè", "个:gè", "国家:guójiā", "。:."),
-        correctAnswer = "保护,动物,志愿者,来自,各,个,国家,。",
-        illustrationRes = 0,
-        audioToSpeak = "这批热情的国际志愿者来自世界十多个不同的国家。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di mana-mana",
+        sentenceWithBlank = "到处 (________)",
+        targetHanzi = "到处",
+        targetPinyin = "dàochù",
+        correctAnswer = "daochu",
+        keyboardKeys = listOf("d", "a", "o", "c", "h", "u", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "到处"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u48_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那只 小 猫 乖巧 地 坐在 我 面前 。",
-        targetPinyin = "Nàzhī xiǎo māo guāiqiǎo de zuòzài wǒ miànqián .",
-        targetTranslation = "Anak kucing penurut duduk manis di depan saya.",
-        correctAnswer = "Nàzhī xiǎo māo guāiqiǎo de zuòzài wǒ miànqián .\n那只 小 猫 乖巧 地 坐在 我 面前 。",
+        targetHanzi = "出发 前先 看看 景区 地图",
+        targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
         options = listOf(
-            "Nàzhī xiǎo māo guāiqiǎo de zuòzài wǒ miànqián .\n那只 小 猫 乖巧 地 坐在 我 面前 。",
-            "Zhèpǐ jùn mǎ wēiwǔ de zhànlì dí zhènqián .\n这匹 骏 马 威武 地 站立 敌 阵前 。",
-            "Nàzhī bái hè yōuyǎ de luòzài xī liúbiān .\n那只 白 鹤 优雅 地 落在 溪 流边 。"
+            "Sebelum berangkat lihat dulu peta kawasan wisata.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "那只小猫乖巧地坐在我面前。"
+        correctAnswer = "Sebelum berangkat lihat dulu peta kawasan wisata.",
+        audioToSpeak = "出发前先看看景区地图。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (来自 -> berasal dari)
     Exercise(
         id = "u48_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "来自",
-        targetPinyin = "láizì",
-        targetTranslation = "berasal dari",
-        correctAnswer = "berasal dari",
-        audioToSpeak = "来自",
-        pictureOptions = listOf(
-            PictureOption("u48_s5_p1_opt7_1", "berasal dari", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u48_s5_p1_opt7_2", "kucing", "", R.drawable.ic_pet_cat, false),
-            PictureOption("u48_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u48_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春天 公园里 到处 都是 花",
+        targetPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
+        targetTranslation = "Musim semi di mana-mana di taman penuh bunga.",
+        options = listOf(
+            "Musim semi di mana-mana di taman penuh bunga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim semi di mana-mana di taman penuh bunga.",
+        audioToSpeak = "春天公园里到处都是花。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berasal dari -> láizì)
     Exercise(
         id = "u48_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berasal dari",
-        sentenceWithBlank = "来自 (________)",
-        targetHanzi = "来自",
-        targetPinyin = "láizì",
-        correctAnswer = "laizi",
-        keyboardKeys = listOf("l", "a", "i", "z", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "来自"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出发 前先 看看 景区 地图",
+        targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
+        sentenceWithBlank = "Sebelum berangkat lihat dulu peta kawasan wisata. (arti 地图 = ________)",
+        options = listOf("peta", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "peta",
+        audioToSpeak = "出发前先看看景区地图。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tanaman langka ini berasal dari hutan tropis selatan.)
     Exercise(
         id = "u48_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Jenis tanaman langka ini berasal dari hutan hujan selatan.",
-        targetHanzi = "这 种 稀有 植物 来自 南方 雨林 。",
-        targetPinyin = "Zhè zhǒng xīyǒu zhíwù láizì nánfāng yǔlín .",
-        wordChips = listOf("这:Zhè", "种:zhǒng", "稀有:xīyǒu", "植物:zhíwù", "来自:láizì", "南方:nánfāng", "雨林:yǔlín", "。:."),
-        correctAnswer = "这,种,稀有,植物,来自,南方,雨林,。",
-        audioToSpeak = "这种稀有植物来自南方雨林。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
+        targetHanzi = "出发 前先 看看 景区 地图",
+        targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        wordChips = listOf("出发:Chūfā", "前先:qiánxiān", "看看:kànkan", "景区:jǐngqū", "地图:dìtú"),
+        correctAnswer = "出发,前先,看看,景区,地图",
+        illustrationRes = 0,
+        audioToSpeak = "出发前先看看景区地图。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Hadapan & Sumber Asal)
     Exercise(
-        id = "u48_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s5_p1_m10_1", "面前", "miànqián", "di hadapan"),
-            MatchPairItem("u48_s5_p1_m10_2", "来自", "láizì", "berasal dari"),
-            MatchPairItem("u48_s5_p1_m3", "植物", "zhíwù", "tumbuhan flora"),
-            MatchPairItem("u48_s5_p1_m4", "雨林", "yǔlín", "hutan hujan")
-        )
+        id = "u48_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim semi di mana-mana di taman penuh bunga.",
+        targetHanzi = "春天 公园里 到处 都是 花",
+        targetPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
+        wordChips = listOf("春天:Chūntiān", "公园里:gōngyuánlǐ", "到处:dàochù", "都是:dōushì", "花:huā"),
+        correctAnswer = "春天,公园里,到处,都是,花",
+        audioToSpeak = "春天公园里到处都是花。"
     )
 )
 
 val bab48Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (常用 -> lazim digunakan)
     Exercise(
         id = "u48_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "常用",
-        targetPinyin = "chángyòng",
-        targetTranslation = "lazim",
-        correctAnswer = "lazim",
-        audioToSpeak = "常用",
+        targetHanzi = "到处",
+        targetPinyin = "dàochù",
+        targetTranslation = "di mana-mana",
+        correctAnswer = "di mana-mana",
+        audioToSpeak = "到处",
         pictureOptions = listOf(
-            PictureOption("u48_s5_p2_opt1", "lazim", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u48_s2_p2_opt2", "matahari", "", R.drawable.art_sun_morning, false),
-            PictureOption("u48_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u48_s5_p2_p1_1", "di mana-mana", "", R.drawable.art_edu_study, true),
+            PictureOption("u48_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Menguasai kosakata umum membantu komunikasi.)
     Exercise(
         id = "u48_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Menguasai kosakata umum lazim membantu komunikasi sehari-hari.",
-        targetHanzi = "掌握 常用 词汇 有助 于 日常 交流 。",
-        targetPinyin = "Zhǎngwò chángyòng cíhuì yǒuzhù yú rìcháng jiāoliú .",
-        wordChips = listOf("掌握:Zhǎngwò", "常用:chángyòng", "词汇:cíhuì", "有助:yǒuzhù", "于:yú", "日常:rìcháng", "交流:jiāoliú", "。:."),
-        correctAnswer = "掌握,常用,词汇,有助,于,日常,交流,。",
-        audioToSpeak = "掌握这五百个核心常用汉字能够满足基本生活阅读交流。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "子",
+        targetPinyin = "zi",
+        targetTranslation = "akhiran benda",
+        correctAnswer = "akhiran benda",
+        audioToSpeak = "子",
+        pictureOptions = listOf(
+            PictureOption("u48_s5_p2_p2_1", "akhiran benda", "", R.drawable.art_tour_travel, true),
+            PictureOption("u48_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Lazim & Kurang Dari)
     Exercise(
-        id = "u48_s5_p2_m3",
+        id = "u48_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u48_s5_p2_m1", "常用", "chángyòng", "lazim digunakan"),
-            MatchPairItem("u48_s5_p2_m2", "以下", "yǐxià", "di bawah batasan"),
-            MatchPairItem("u48_s5_p2_m3_1", "词汇", "cíhuì", "kosakata bahasa"),
-            MatchPairItem("u48_s5_p2_m4", "免费", "miǎnfèi", "bebas biaya")
+            MatchPairItem("u48_s5_p2_q3_1", "到处", "dàochù", "di mana-mana"),
+            MatchPairItem("u48_s5_p2_q3_2", "子", "zi", "akhiran benda"),
+            MatchPairItem("u48_s5_p2_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s5_p2_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (lazim digunakan -> chángyòng)
     Exercise(
         id = "u48_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "lazim digunakan",
-        sentenceWithBlank = "常用 (________)",
-        targetHanzi = "常用",
-        targetPinyin = "chángyòng",
-        correctAnswer = "changyong",
-        keyboardKeys = listOf("c", "h", "a", "n", "g", "y", "o", "e", "i", "u", "b", "d"),
-        audioToSpeak = "常用"
+        targetTranslation = "di mana-mana",
+        sentenceWithBlank = "到处 (________)",
+        targetHanzi = "到处",
+        targetPinyin = "dàochù",
+        correctAnswer = "daochu",
+        keyboardKeys = listOf("d", "a", "o", "c", "h", "u", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "到处"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u48_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Anak di bawah satu meter gratis masuk kebun binatang.",
-        targetHanzi = "一 米 以下 的 儿童 可以 免费 入园 。",
-        targetPinyin = "Yì mǐ yǐxià de értóng kěyǐ miǎnfèi rùyuán .",
-        wordChips = listOf("一:Yì", "米:mǐ", "以下:yǐxià", "的:de", "儿童:értóng", "可以:kěyǐ", "免费:miǎnfèi", "入园:rùyuán", "。:."),
-        correctAnswer = "一,米,以下,的,儿童,可以,免费,入园,。",
-        illustrationRes = 0,
-        audioToSpeak = "身高一米二以下的小朋友在家长陪同下可免费入园。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "akhiran benda",
+        sentenceWithBlank = "子 (________)",
+        targetHanzi = "子",
+        targetPinyin = "zi",
+        correctAnswer = "zi",
+        keyboardKeys = listOf("z", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "子"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u48_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "山区 的 夜间 气温 降 到 十 度 以下 。",
-        targetPinyin = "Shānqū de yèjiān qìwēn jiàng dào shí dù yǐxià .",
-        targetTranslation = "Suhu malam di pegunungan turun ke bawah sepuluh derajat.",
-        correctAnswer = "Shānqū de yèjiān qìwēn jiàng dào shí dù yǐxià .\n山区 的 夜间 气温 降 到 十 度 以下 。",
+        targetHanzi = "出门徒步 旅行时 手机里 提前下载 离线地图 非常实用",
+        targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
+        targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
         options = listOf(
-            "Shānqū de yèjiān qìwēn jiàng dào shí dù yǐxià .\n山区 的 夜间 气温 降 到 十 度 以下 。",
-            "Línqū de wǔhòu shīdù shēng dào bǎi fēn zhījiǔshí .\n林区 的 午后 湿度 升 到 百 分 之九十 。",
-            "Hǎimiàn de fúxiǎo fēngsù dá dào bā jí zhīduō .\n海面 的 拂晓 风速 达 到 八 级 之多 。"
+            "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "山区的夜间气温降到十度以下。"
+        correctAnswer = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
+        audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (以下 -> batas bawah / kurang dari)
     Exercise(
         id = "u48_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "以下",
-        targetPinyin = "yǐxià",
-        targetTranslation = "kurang dari",
-        correctAnswer = "kurang dari",
-        audioToSpeak = "以下",
-        pictureOptions = listOf(
-            PictureOption("u48_s5_p2_opt7_1", "kurang dari", "", R.drawable.art_body_height, true),
-            PictureOption("u48_s5_p2_opt7_2", "panda", "", R.drawable.img_shifu_kungfu_panda, false),
-            PictureOption("u48_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u48_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天的 树林里到处 落满了 五颜六色 的树叶 和松果子",
+        targetPinyin = "Qiūtiānde shùlínlǐdàochù luòmǎnle wǔyánliùsè deshùyè hésōngguǒzi",
+        targetTranslation = "Di hutan musim gugur di mana-mana berguguran daun warna-warni dan buah pinus.",
+        options = listOf(
+            "Di hutan musim gugur di mana-mana berguguran daun warna-warni dan buah pinus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di hutan musim gugur di mana-mana berguguran daun warna-warni dan buah pinus.",
+        audioToSpeak = "秋天的树林里到处落满了五颜六色的树叶和松果子。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kurang dari -> yǐxià)
     Exercise(
         id = "u48_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "di bawah batas / kurang dari",
-        sentenceWithBlank = "以下 (________)",
-        targetHanzi = "以下",
-        targetPinyin = "yǐxià",
-        correctAnswer = "yixia",
-        keyboardKeys = listOf("y", "i", "x", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "以下"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出门徒步 旅行时 手机里 提前下载 离线地图 非常实用",
+        targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
+        targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
+        sentenceWithBlank = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal. (arti 到处 = ________)",
+        options = listOf("di mana-mana", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "di mana-mana",
+        audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Buku ini mencatat lima ratus hanzi lazim dipakai.)
     Exercise(
         id = "u48_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku ini merangkum lima ratus huruf Hanzi yang umum dipakai.",
-        targetHanzi = "这 本 书 收录 常用 汉字 五百 个 。",
-        targetPinyin = "Zhè běn shū shōulù chángyòng hànzì wǔbǎi gè .",
-        wordChips = listOf("这:Zhè", "本:běn", "书:shū", "收录:shōulù", "常用:chángyòng", "汉字:hànzì", "五百:wǔbǎi", "个:gè", "。:."),
-        correctAnswer = "这,本,书,收录,常用,汉字,五百,个,。",
-        audioToSpeak = "这本书收录常用汉字五百个。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
+        targetHanzi = "出门徒步 旅行时 手机里 提前下载 离线地图 非常实用",
+        targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
+        wordChips = listOf("出门徒步:Chūméntúbù", "旅行时:lǚxíngshí", "手机里:shǒujīlǐ", "提前下载:tíqiánxiàzài", "离线地图:líxiàndìtú", "非常实用:fēichángshíyòng"),
+        correctAnswer = "出门徒步,旅行时,手机里,提前下载,离线地图,非常实用",
+        illustrationRes = 0,
+        audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Fauna Flora Bab 48)
     Exercise(
-        id = "u48_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s5_p2_m10_1", "动物", "dòngwù", "satwa hewan"),
-            MatchPairItem("u48_s5_p2_m10_2", "大熊猫", "dàxióngmāo", "panda raksasa"),
-            MatchPairItem("u48_s5_p2_m3", "常用", "chángyòng", "lazim dipakai"),
-            MatchPairItem("u48_s5_p2_m4", "以下", "yǐxià", "di bawah batas")
-        )
+        id = "u48_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di hutan musim gugur di mana-mana berguguran daun warna-warni dan buah pinus.",
+        targetHanzi = "秋天的 树林里到处 落满了 五颜六色 的树叶 和松果子",
+        targetPinyin = "Qiūtiānde shùlínlǐdàochù luòmǎnle wǔyánliùsè deshùyè hésōngguǒzi",
+        wordChips = listOf("秋天的:Qiūtiānde", "树林里到处:shùlínlǐdàochù", "落满了:luòmǎnle", "五颜六色:wǔyánliùsè", "的树叶:deshùyè", "和松果子:hésōngguǒzi"),
+        correctAnswer = "秋天的,树林里到处,落满了,五颜六色,的树叶,和松果子",
+        audioToSpeak = "秋天的树林里到处落满了五颜六色的树叶和松果子。"
     )
 )

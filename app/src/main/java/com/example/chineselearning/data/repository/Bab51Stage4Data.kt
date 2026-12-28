@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 51 - Stage 4: Percaya, Aneh & Berpendapat
+ * Kosakata: 相信 (xiāngxìn), 奇怪 (qíguài), 认为 (rènwéi)
+ */
 
 val bab51Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (认得 -> mengenali rupa)
     Exercise(
         id = "u51_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "认得",
-        targetPinyin = "rènde",
-        targetTranslation = "mengenali",
-        correctAnswer = "mengenali",
-        audioToSpeak = "认得",
+        targetHanzi = "相信",
+        targetPinyin = "xiāngxìn",
+        targetTranslation = "percaya / meyakini",
+        correctAnswer = "percaya / meyakini",
+        audioToSpeak = "相信",
         pictureOptions = listOf(
-            PictureOption("u51_s4_p1_opt1", "mengenali", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u51_s4_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
-            PictureOption("u51_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u51_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u51_s4_p1_p1_1", "percaya / meyakini", "", R.drawable.art_two_friends, true),
+            PictureOption("u51_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Terpisah bertahun-tahun saya masih kenal dia.)
     Exercise(
         id = "u51_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Terpisah bertahun-tahun, saya masih langsung mengenali dia.",
-        targetHanzi = "分别 多 年 ， 我 还 一眼 认得 他 。",
-        targetPinyin = "Fēnbié duō nián , wǒ hái yìyǎn rènde tā .",
-        wordChips = listOf("分别:Fēnbié", "多:duō", "年:nián", "，:,", "我:wǒ", "还:hái", "一眼:yìyǎn", "认得:rènde", "他:tā", "。:."),
-        correctAnswer = "分别,多,年,，,我,还,一眼,认得,他,。",
-        audioToSpeak = "虽然分别了二十年，我还是一眼就认得当年的同桌好友。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "奇怪",
+        targetPinyin = "qíguài",
+        targetTranslation = "aneh / janggal",
+        correctAnswer = "aneh / janggal",
+        audioToSpeak = "奇怪",
+        pictureOptions = listOf(
+            PictureOption("u51_s4_p1_p2_1", "aneh / janggal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u51_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Mengenali & Mengingat)
     Exercise(
         id = "u51_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u51_s4_p1_m1", "认得", "rènde", "mengenali rupa"),
-            MatchPairItem("u51_s4_p1_m2", "记", "jì", "mengingat / mencatat"),
-            MatchPairItem("u51_s4_p1_m3", "语法", "yǔfǎ", "tata bahasa"),
-            MatchPairItem("u51_s4_p1_m4", "教导", "jiàodǎo", "nasihat bimbingan")
+            MatchPairItem("u51_s4_p1_q3_1", "相信", "xiāngxìn", "percaya / meyakini"),
+            MatchPairItem("u51_s4_p1_q3_2", "奇怪", "qíguài", "aneh / janggal"),
+            MatchPairItem("u51_s4_p1_q3_3", "开心", "kāixīn", "gembira / bahagia"),
+            MatchPairItem("u51_s4_p1_q3_4", "难过", "nánguò", "sedih / duka")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mengenali -> rènde)
     Exercise(
         id = "u51_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengenali",
-        sentenceWithBlank = "认得 (________)",
-        targetHanzi = "认得",
-        targetPinyin = "rènde",
-        correctAnswer = "rende",
-        keyboardKeys = listOf("r", "e", "n", "d", "a", "i", "o", "u", "b", "g", "h", "j"),
-        audioToSpeak = "认得"
+        targetTranslation = "percaya / meyakini",
+        sentenceWithBlank = "相信 (________)",
+        targetHanzi = "相信",
+        targetPinyin = "xiāngxìn",
+        correctAnswer = "xiangxin",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "相信"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u51_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Guru berpesan pada semua agar ingat rumus tata bahasa.",
-        targetHanzi = "老师 叮嘱 大家 牢牢 记 住 语法 。",
-        targetPinyin = "Lǎoshī dīngzhǔ dàjiā láoláo jì zhù yǔfǎ .",
-        wordChips = listOf("老师:Lǎoshī", "叮嘱:dīngzhǔ", "大家:dàjiā", "牢牢:láoláo", "记:jì", "住:zhù", "语法:yǔfǎ", "。:."),
-        correctAnswer = "老师,叮嘱,大家,牢牢,记,住,语法,。",
-        illustrationRes = 0,
-        audioToSpeak = "老师提醒大家要把这几个核心的语法点牢牢记在脑海中。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "aneh / janggal",
+        sentenceWithBlank = "奇怪 (________)",
+        targetHanzi = "奇怪",
+        targetPinyin = "qíguài",
+        correctAnswer = "qiguai",
+        keyboardKeys = listOf("q", "i", "g", "u", "a", "e", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "奇怪"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u51_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 还 认得 石碑 上 的 古代 文字 吗 ？",
-        targetPinyin = "Nǐ hái rènde shíbēi shang de gǔdài wénzì ma ?",
-        targetTranslation = "Apakah kamu masih kenal aksara kuno di batu nisan?",
-        correctAnswer = "Nǐ hái rènde shíbēi shang de gǔdài wénzì ma ?\n你 还 认得 石碑 上 的 古代 文字 吗 ？",
+        targetHanzi = "我相信 你 一定 能 成功",
+        targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
         options = listOf(
-            "Nǐ hái rènde shíbēi shang de gǔdài wénzì ma ?\n你 还 认得 石碑 上 的 古代 文字 吗 ？",
-            "Tā hái biànqīng diǎnjí lǐ de fánfù zhuànkè me ?\n他 还 辨清 典籍 里 的 繁复 篆刻 么 ？",
-            "Shuí hái shíji juànzōng zhōng de móhu yìnzhāng ne ?\n谁 还 识记 卷宗 中 的 模糊 印章 呢 ？"
+            "Saya percaya kamu pasti bisa berhasil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你还认得石碑上的古代文字吗？"
+        correctAnswer = "Saya percaya kamu pasti bisa berhasil.",
+        audioToSpeak = "我相信你一定能成功。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (记 -> mengingat / mencatat)
     Exercise(
         id = "u51_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "记",
-        targetPinyin = "jì",
-        targetTranslation = "mencatat",
-        correctAnswer = "mencatat",
-        audioToSpeak = "记",
-        pictureOptions = listOf(
-            PictureOption("u51_s4_p1_opt7_1", "mencatat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u51_s4_p1_opt7_2", "kalender", "", R.drawable.ic_cal_date, false),
-            PictureOption("u51_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u51_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "真奇怪 钥匙 怎么 不见 了",
+        targetPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
+        targetTranslation = "Sungguh aneh, kenapa kuncinya hilang?",
+        options = listOf(
+            "Sungguh aneh, kenapa kuncinya hilang?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sungguh aneh, kenapa kuncinya hilang?",
+        audioToSpeak = "真奇怪钥匙怎么不见了。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (mengingat -> jì)
     Exercise(
         id = "u51_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengingat / mencatat",
-        sentenceWithBlank = "记 (________)",
-        targetHanzi = "记",
-        targetPinyin = "jì",
-        correctAnswer = "ji",
-        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
-        audioToSpeak = "记"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我相信 你 一定 能 成功",
+        targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
+        sentenceWithBlank = "Saya percaya kamu pasti bisa berhasil. (arti 相信 = ________)",
+        options = listOf("percaya", "gembira", "sedih", "marah"),
+        correctAnswer = "percaya",
+        audioToSpeak = "我相信你一定能成功。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya akan ingat baik nasihat orang tua.)
     Exercise(
         id = "u51_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya akan mencamkan dengan sungguh nasihat orang tua.",
-        targetHanzi = "我会 用心 记 下 父母 的 珍贵 教导 。",
-        targetPinyin = "Wǒhuì yòngxīn jì xià fùmǔ de zhēnguì jiàodǎo .",
-        wordChips = listOf("我会:Wǒhuì", "用心:yòngxīn", "记:jì", "下:xià", "父母:fùmǔ", "的:de", "珍贵:zhēnguì", "教导:jiàodǎo", "。:."),
-        correctAnswer = "我会,用心,记,下,父母,的,珍贵,教导,。",
-        audioToSpeak = "我会用心记下父母的珍贵教导。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
+        targetHanzi = "我相信 你 一定 能 成功",
+        targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        wordChips = listOf("我相信:Wǒxiāngxìn", "你:nǐ", "一定:yídìng", "能:néng", "成功:chénggōng"),
+        correctAnswer = "我相信,你,一定,能,成功",
+        illustrationRes = 0,
+        audioToSpeak = "我相信你一定能成功。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Mengenali & Mengingat)
     Exercise(
-        id = "u51_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u51_s4_p1_m10_1", "认得", "rènde", "mengenali"),
-            MatchPairItem("u51_s4_p1_m10_2", "记", "jì", "mengingat"),
-            MatchPairItem("u51_s4_p1_m3", "文字", "wénzì", "aksara"),
-            MatchPairItem("u51_s4_p1_m4", "父母", "fùmǔ", "orang tua")
-        )
+        id = "u51_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sungguh aneh, kenapa kuncinya hilang?",
+        targetHanzi = "真奇怪 钥匙 怎么 不见 了",
+        targetPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
+        wordChips = listOf("真奇怪:Zhēnqíguài", "钥匙:yàoshi", "怎么:zěnme", "不见:bújiàn", "了:le"),
+        correctAnswer = "真奇怪,钥匙,怎么,不见,了",
+        audioToSpeak = "真奇怪钥匙怎么不见了。"
     )
 )
 
 val bab51Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (突然 -> tiba-tiba mendadak)
     Exercise(
         id = "u51_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "突然",
-        targetPinyin = "tūrán",
-        targetTranslation = "tiba-tiba",
-        correctAnswer = "tiba-tiba",
-        audioToSpeak = "突然",
+        targetHanzi = "奇怪",
+        targetPinyin = "qíguài",
+        targetTranslation = "aneh / janggal",
+        correctAnswer = "aneh / janggal",
+        audioToSpeak = "奇怪",
         pictureOptions = listOf(
-            PictureOption("u51_s4_p2_opt1", "tiba-tiba", "", R.drawable.ic_weather_overcast_cloud, true),
-            PictureOption("u51_s4_p2_opt2", "matahari", "", R.drawable.art_sun_morning, false),
-            PictureOption("u51_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u51_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u51_s4_p2_p1_1", "aneh / janggal", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u51_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Sebelum pergi jangan sampai lupa bawa kunci.)
     Exercise(
         id = "u51_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum bepergian keluar, jangan lupa membawa kunci.",
-        targetHanzi = "出门 之前 ， 千万 别 忘记 带 钥匙 。",
-        targetPinyin = "Chūmén zhīqián , qiānwàn bié wàngjì dài yàoshi .",
-        wordChips = listOf("出门:Chūmén", "之前:zhīqián", "，:,", "千万:qiānwàn", "别:bié", "忘记:wàngjì", "带:dài", "钥匙:yàoshi", "。:."),
-        correctAnswer = "出门,之前,，,千万,别,忘记,带,钥匙,。",
-        audioToSpeak = "出门前千叮咛万嘱咐，千万别把随身钥匙和钱包忘记了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认为",
+        targetPinyin = "rènwéi",
+        targetTranslation = "berpendapat",
+        correctAnswer = "berpendapat",
+        audioToSpeak = "认为",
+        pictureOptions = listOf(
+            PictureOption("u51_s4_p2_p2_1", "berpendapat", "", R.drawable.art_edu_study, true),
+            PictureOption("u51_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Lupa & Tiba-tiba)
     Exercise(
-        id = "u51_s4_p2_m3",
+        id = "u51_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u51_s4_p2_m1", "忘记", "wàngjì", "lupa / melupakan"),
-            MatchPairItem("u51_s4_p2_m2", "突然", "tūrán", "tiba-tiba / mendadak"),
-            MatchPairItem("u51_s4_p2_m3_1", "钥匙", "yàoshi", "kunci"),
-            MatchPairItem("u51_s4_p2_m4", "大雨", "dàyǔ", "hujan lebat")
+            MatchPairItem("u51_s4_p2_q3_1", "奇怪", "qíguài", "aneh / janggal"),
+            MatchPairItem("u51_s4_p2_q3_2", "认为", "rènwéi", "berpendapat"),
+            MatchPairItem("u51_s4_p2_q3_3", "开心", "kāixīn", "gembira / bahagia"),
+            MatchPairItem("u51_s4_p2_q3_4", "难过", "nánguò", "sedih / duka")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (lupa -> wàngjì)
     Exercise(
         id = "u51_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "lupa / melupakan",
-        sentenceWithBlank = "忘记 (________)",
-        targetHanzi = "忘记",
-        targetPinyin = "wàngjì",
-        correctAnswer = "wangji",
-        keyboardKeys = listOf("w", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "忘记"
+        targetTranslation = "aneh / janggal",
+        sentenceWithBlank = "奇怪 (________)",
+        targetHanzi = "奇怪",
+        targetPinyin = "qíguài",
+        correctAnswer = "qiguai",
+        keyboardKeys = listOf("q", "i", "g", "u", "a", "e", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "奇怪"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u51_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Langit cerah tiba-tiba turun hujan lebat deras.",
-        targetHanzi = "晴朗 天空 突然 下 起 倾盆 大雨 。",
-        targetPinyin = "Qínglǎng tiānkōng tūrán xià qǐ qīngpén dàyǔ .",
-        wordChips = listOf("晴朗:Qínglǎng", "天空:tiānkōng", "突然:tūrán", "下:xià", "起:qǐ", "倾盆:qīngpén", "大雨:dàyǔ", "。:."),
-        correctAnswer = "晴朗,天空,突然,下,起,倾盆,大雨,。",
-        illustrationRes = 0,
-        audioToSpeak = "晴朗的天空中突然乌云密布，毫无预兆地下起了倾盆大雨。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berpendapat",
+        sentenceWithBlank = "认为 (________)",
+        targetHanzi = "认为",
+        targetPinyin = "rènwéi",
+        correctAnswer = "renwei",
+        keyboardKeys = listOf("r", "e", "n", "w", "i", "a", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "认为"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u51_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "永远 不要 忘记 那些 帮助 过 你 的 人 。",
-        targetPinyin = "Yǒngyuǎn búyào wàngjì nàxiē bāngzhù guò nǐ de rén .",
-        targetTranslation = "Jangan pernah lupa orang yang membantumu.",
-        correctAnswer = "Yǒngyuǎn búyào wàngjì nàxiē bāngzhù guò nǐ de rén .\n永远 不要 忘记 那些 帮助 过 你 的 人 。",
+        targetHanzi = "我认为 每天坚持 阅读半 小时是最 值得的 自我投资",
+        targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
+        targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
         options = listOf(
-            "Yǒngyuǎn búyào wàngjì nàxiē bāngzhù guò nǐ de rén .\n永远 不要 忘记 那些 帮助 过 你 的 人 。",
-            "Píngshēng qièmò yíwàng nàxiē tíxié guò ěr de shī .\n平生 切莫 遗忘 那些 提携 过 尔 的 师 。",
-            "Cǐshēng juéwù wànghuái nàxiē guānzhào guò nóng de péng .\n此生 决勿 忘怀 那些 关照 过 侬 的 朋 。"
+            "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "永远不要忘记那些帮助过你的人。"
+        correctAnswer = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
+        audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (忘记 -> lupa melupakan)
     Exercise(
         id = "u51_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "忘记",
-        targetPinyin = "wàngjì",
-        targetTranslation = "lupa",
-        correctAnswer = "lupa",
-        audioToSpeak = "忘记",
-        pictureOptions = listOf(
-            PictureOption("u51_s4_p2_opt7_1", "lupa", "", R.drawable.art_body_face, true),
-            PictureOption("u51_s4_p2_opt7_2", "jam", "", R.drawable.art_calendar_clock, false),
-            PictureOption("u51_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u51_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "彼此信任 互相相信是 维系良好 合作 关系的 重要基础",
+        targetPinyin = "Bǐcǐxìnrèn hùxiāngxiāngxìnshì wéixìliánghǎo hézuò guānxide zhòngyàojīchǔ",
+        targetTranslation = "Saling percaya adalah fondasi penting menjaga hubungan kerja sama yang baik.",
+        options = listOf(
+            "Saling percaya adalah fondasi penting menjaga hubungan kerja sama yang baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saling percaya adalah fondasi penting menjaga hubungan kerja sama yang baik.",
+        audioToSpeak = "彼此信任互相相信是维系良好合作关系的重要基础。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tiba-tiba -> tūrán)
     Exercise(
         id = "u51_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tiba-tiba / mendadak",
-        sentenceWithBlank = "突然 (________)",
-        targetHanzi = "突然",
-        targetPinyin = "tūrán",
-        correctAnswer = "turan",
-        keyboardKeys = listOf("t", "u", "r", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
-        audioToSpeak = "突然"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我认为 每天坚持 阅读半 小时是最 值得的 自我投资",
+        targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
+        targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
+        sentenceWithBlank = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik. (arti 奇怪 = ________)",
+        options = listOf("aneh", "gembira", "sedih", "marah"),
+        correctAnswer = "aneh",
+        audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Lampu padam mendadak kamar jadi gelap.)
     Exercise(
         id = "u51_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lampu di kamar mendadak padam dan berubah gelap.",
-        targetHanzi = "屋里 的 电灯 突然 熄灭 变 黑 了 。",
-        targetPinyin = "Wūli de diàndēng tūrán xīmiè biàn hēi le .",
-        wordChips = listOf("屋里:Wūli", "的:de", "电灯:diàndēng", "突然:tūrán", "熄灭:xīmiè", "变:biàn", "黑:hēi", "了:le", "。:."),
-        correctAnswer = "屋里,的,电灯,突然,熄灭,变,黑,了,。",
-        audioToSpeak = "屋里的电灯突然熄灭变黑了。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
+        targetHanzi = "我认为 每天坚持 阅读半 小时是最 值得的 自我投资",
+        targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
+        wordChips = listOf("我认为:Wǒrènwéi", "每天坚持:měitiānjiānchí", "阅读半:yuèdúbàn", "小时是最:xiǎoshíshìzuì", "值得的:zhídede", "自我投资:zìwǒtóuzī"),
+        correctAnswer = "我认为,每天坚持,阅读半,小时是最,值得的,自我投资",
+        illustrationRes = 0,
+        audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Lupa & Tiba-tiba)
     Exercise(
-        id = "u51_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u51_s4_p2_m10_1", "忘记", "wàngjì", "melupakan"),
-            MatchPairItem("u51_s4_p2_m10_2", "突然", "tūrán", "mendadak"),
-            MatchPairItem("u51_s4_p2_m3", "倾盆", "qīngpén", "sangat lebat"),
-            MatchPairItem("u51_s4_p2_m4", "电灯", "diàndēng", "lampu listrik")
-        )
+        id = "u51_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saling percaya adalah fondasi penting menjaga hubungan kerja sama yang baik.",
+        targetHanzi = "彼此信任 互相相信是 维系良好 合作 关系的 重要基础",
+        targetPinyin = "Bǐcǐxìnrèn hùxiāngxiāngxìnshì wéixìliánghǎo hézuò guānxide zhòngyàojīchǔ",
+        wordChips = listOf("彼此信任:Bǐcǐxìnrèn", "互相相信是:hùxiāngxiāngxìnshì", "维系良好:wéixìliánghǎo", "合作:hézuò", "关系的:guānxide", "重要基础:zhòngyàojīchǔ"),
+        correctAnswer = "彼此信任,互相相信是,维系良好,合作,关系的,重要基础",
+        audioToSpeak = "彼此信任互相相信是维系良好合作关系的重要基础。"
     )
 )

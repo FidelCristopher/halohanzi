@@ -1,149 +1,148 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 55 - Stage 4: Hari Biasa, Sering Kali & Sering
+ * Kosakata: 平时 (píngshí), 常常 (chángcháng), 常 (cháng)
+ */
 
 val bab55Stage4Part1Exercises = listOf(
     Exercise(
         id = "u55_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "才",
-        targetPinyin = "cái",
-        targetTranslation = "barulah",
-        correctAnswer = "barulah",
-        audioToSpeak = "才",
+        targetHanzi = "平时",
+        targetPinyin = "píngshí",
+        targetTranslation = "hari-hari biasa",
+        correctAnswer = "hari-hari biasa",
+        audioToSpeak = "平时",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p1_opt1_1", "barulah", "", R.drawable.ic_story_timer, true),
-            PictureOption("u55_s4_p1_opt1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u55_s4_p1_opt1_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u55_s4_p1_opt1_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u55_s4_p1_p1_1", "hari-hari biasa", "", R.drawable.art_cal_today, true),
+            PictureOption("u55_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
     Exercise(
         id = "u55_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setelah tiga bulan berlatih tekun, kemampuan berbicara Mandarinnya baru melesat.",
-        targetHanzi = "经过 三个月 刻苦 训练 ， 他的 口语 才 有 飞跃 。",
-        targetPinyin = "Jīngguò sāngèyuè kèkǔ xùnliàn , tāde kǒuyǔ cái yǒu fēiyuè .",
-        wordChips = listOf("经过:Jīngguò", "三个月:sāngèyuè", "刻苦:kèkǔ", "训练:xùnliàn", "，:,", "他的:tāde", "口语:kǒuyǔ", "才:cái", "有:yǒu", "飞跃:fēiyuè", "。:."),
-        correctAnswer = "经过,三个月,刻苦,训练,，,他的,口语,才,有,飞跃,。",
-        audioToSpeak = "经过连续三个月的刻苦攻关训练，他的汉语口语水平才有了质的飞跃。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常常",
+        targetPinyin = "chángcháng",
+        targetTranslation = "sering kali",
+        correctAnswer = "sering kali",
+        audioToSpeak = "常常",
+        pictureOptions = listOf(
+            PictureOption("u55_s4_p1_p2_1", "sering kali", "", R.drawable.art_tour_travel, true),
+            PictureOption("u55_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
     Exercise(
         id = "u55_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u55_s4_p1_m3_1", "才", "cái", "baru saja / barulah"),
-            MatchPairItem("u55_s4_p1_m3_2", "又", "yòu", "lagi (pengulangan)"),
-            MatchPairItem("u55_s4_p1_m3_3", "桃树", "táoshù", "pohon persik"),
-            MatchPairItem("u55_s4_p1_m3_4", "绽放", "zhànfàng", "mekar bermekaran")
+            MatchPairItem("u55_s4_p1_q3_1", "平时", "píngshí", "hari-hari biasa"),
+            MatchPairItem("u55_s4_p1_q3_2", "常常", "chángcháng", "sering kali"),
+            MatchPairItem("u55_s4_p1_q3_3", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s4_p1_q3_4", "一般", "yìbān", "umumnya / biasanya")
         )
     ),
-
     Exercise(
         id = "u55_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "baru saja / barulah terlaksana",
-        sentenceWithBlank = "才 (________)",
-        targetHanzi = "才",
-        targetPinyin = "cái",
-        correctAnswer = "cai",
-        keyboardKeys = listOf("c", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "才"
+        targetTranslation = "hari-hari biasa",
+        sentenceWithBlank = "平时 (________)",
+        targetHanzi = "平时",
+        targetPinyin = "píngshí",
+        correctAnswer = "pingshi",
+        keyboardKeys = listOf("p", "i", "n", "g", "s", "h", "a", "e", "o", "u", "b", "d"),
+        audioToSpeak = "平时"
     ),
-
     Exercise(
         id = "u55_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Hujan musim semi turun, pohon persik tua di halaman mekar berbunga lagi.",
-        targetHanzi = "春雨 过后 ， 院子 里 的 老 桃树 又 开花 了 。",
-        targetPinyin = "Chūnyǔ guòhòu , yuànzi lǐ de lǎo táoshù yòu kāihuā le .",
-        wordChips = listOf("春雨:Chūnyǔ", "过后:guòhòu", "，:,", "院子:yuànzi", "里:lǐ", "的:de", "老:lǎo", "桃树:táoshù", "又:yòu", "开花:kāihuā", "了:le", "。:."),
-        correctAnswer = "春雨,过后,，,院子,里,的,老,桃树,又,开花,了,。",
-        illustrationRes = 0,
-        audioToSpeak = "春雨悄然润物，庭院里的那株百年老桃树上又绽放出朵朵娇艳的花骨朵。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sering kali",
+        sentenceWithBlank = "常常 (________)",
+        targetHanzi = "常常",
+        targetPinyin = "chángcháng",
+        correctAnswer = "changchang",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "常常"
     ),
-
     Exercise(
         id = "u55_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "今天 天气 又 放晴 了 ， 非常 适合 郊游 。",
-        targetPinyin = "Jīntiān tiānqì yòu fàngqíng le , fēicháng shìhé jiāoyóu .",
-        targetTranslation = "Cuaca hari ini kembali cerah lagi, sangat cocok untuk bertamasya.",
-        correctAnswer = "Jīntiān tiānqì yòu fàngqíng le , fēicháng shìhé jiāoyóu .\n今天 天气 又 放晴 了 ， 非常 适合 郊游 。",
+        targetHanzi = "平时我 喜欢 自己 做 晚饭",
+        targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
         options = listOf(
-            "Jīntiān tiānqì yòu fàngqíng le , fēicháng shìhé jiāoyóu .\n今天 天气 又 放晴 了 ， 非常 适合 郊游 。",
-            "Zuótiān xiàwǔ wǒmen cānguān le xiàndài kējì zhǎnguǎn .\n昨天 下午 我们 参观 了 现代 科技 展馆 。",
-            "Míngtiān shàngwǔ quántǐ lǎoshī jiāng zhàokāi jiàoxué yántǎohuì .\n明天 上午 全体 老师 将 召开 教学 研讨会 。"
+            "Hari-hari biasa saya suka memasak makan malam sendiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "今天天气又放晴了，非常适合郊游。"
+        correctAnswer = "Hari-hari biasa saya suka memasak makan malam sendiri.",
+        audioToSpeak = "平时我喜欢自己做晚饭。"
     ),
-
     Exercise(
         id = "u55_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "又",
-        targetPinyin = "yòu",
-        targetTranslation = "lagi",
-        correctAnswer = "lagi",
-        audioToSpeak = "又",
-        pictureOptions = listOf(
-            PictureOption("u55_s4_p1_opt7_1", "lagi", "", R.drawable.art_nature_flower, true),
-            PictureOption("u55_s4_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u55_s4_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u55_s4_p1_opt7_4", "kantor", "", R.drawable.art_work_office, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末我 常常 去 图书馆 看书",
+        targetPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+        options = listOf(
+            "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+        audioToSpeak = "周末我常常去图书馆看书。"
     ),
-
     Exercise(
         id = "u55_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "lagi (pengulangan peristiwa)",
-        sentenceWithBlank = "又 (________)",
-        targetHanzi = "又",
-        targetPinyin = "yòu",
-        correctAnswer = "you",
-        keyboardKeys = listOf("y", "o", "u", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "又"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "平时我 喜欢 自己 做 晚饭",
+        targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
+        sentenceWithBlank = "Hari-hari biasa saya suka memasak makan malam sendiri. (arti 平时 = ________)",
+        options = listOf("hari-hari biasa", "utama", "umumnya", "terus-menerus"),
+        correctAnswer = "hari-hari biasa",
+        audioToSpeak = "平时我喜欢自己做晚饭。"
     ),
-
     Exercise(
         id = "u55_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia baru menyelesaikan tugas akhir larut malam tadi.",
-        targetHanzi = "他 昨晚 很晚 才 完成 全部 作业 。",
-        targetPinyin = "Tā zuówǎn hěnwǎn cái wánchéng quánbù zuòyè .",
-        wordChips = listOf("他:Tā", "昨晚:zuówǎn", "很晚:hěnwǎn", "才:cái", "完成:wánchéng", "全部:quánbù", "作业:zuòyè", "。:."),
-        correctAnswer = "他,昨晚,很晚,才,完成,全部,作业,。",
-        audioToSpeak = "他昨晚很晚才完成全部作业。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
+        targetHanzi = "平时我 喜欢 自己 做 晚饭",
+        targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        wordChips = listOf("平时我:Píngshíwǒ", "喜欢:xǐhuan", "自己:zìjǐ", "做:zuò", "晚饭:wǎnfàn"),
+        correctAnswer = "平时我,喜欢,自己,做,晚饭",
+        illustrationRes = 0,
+        audioToSpeak = "平时我喜欢自己做晚饭。"
     ),
-
     Exercise(
         id = "u55_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u55_s4_p1_m10_1", "才", "cái", "barulah"),
-            MatchPairItem("u55_s4_p1_m10_2", "又", "yòu", "kembali lagi"),
-            MatchPairItem("u55_s4_p1_m10_3", "口语", "kǒuyǔ", "bahasa lisan"),
-            MatchPairItem("u55_s4_p1_m10_4", "训练", "xùnliàn", "pelatihan")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+        targetHanzi = "周末我 常常 去 图书馆 看书",
+        targetPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
+        wordChips = listOf("周末我:Zhōumòwǒ", "常常:chángcháng", "去:qù", "图书馆:túshūguǎn", "看书:kànshū"),
+        correctAnswer = "周末我,常常,去,图书馆,看书",
+        audioToSpeak = "周末我常常去图书馆看书。"
     )
 )
 
@@ -152,138 +151,135 @@ val bab55Stage4Part2Exercises = listOf(
         id = "u55_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "先",
-        targetPinyin = "xiān",
-        targetTranslation = "terlebih dahulu",
-        correctAnswer = "terlebih dahulu",
-        audioToSpeak = "先",
+        targetHanzi = "常常",
+        targetPinyin = "chángcháng",
+        targetTranslation = "sering kali",
+        correctAnswer = "sering kali",
+        audioToSpeak = "常常",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_opt1_1", "terlebih dahulu", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u55_s4_p2_opt1_2", "wajah", "", R.drawable.art_body_face, false),
-            PictureOption("u55_s4_p2_opt1_3", "hujan", "", R.drawable.ic_weather_raining, false),
-            PictureOption("u55_s4_p2_opt1_4", "pasangan", "", R.drawable.art_rel_couple, false)
+            PictureOption("u55_s4_p2_p1_1", "sering kali", "", R.drawable.art_two_friends, true),
+            PictureOption("u55_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
     Exercise(
         id = "u55_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saat mengerjakan soal menyimak, sebaiknya baca kata kunci terlebih dahulu.",
-        targetHanzi = "做 听力 题 时 ， 最好 先 浏览 关键词 。",
-        targetPinyin = "Zuò tīnglì tí shí , zuìhǎo xiān liúlǎn guānjiàncí .",
-        wordChips = listOf("做:Zuò", "听力:tīnglì", "题:tí", "时:shí", "，:,", "最好:zuìhǎo", "先:xiān", "浏览:liúlǎn", "关键词:guānjiàncí", "。:."),
-        correctAnswer = "做,听力,题,时,，,最好,先,浏览,关键词,。",
-        audioToSpeak = "做听力测试题时，最好先快速浏览一遍题干中的核心关键词。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常",
+        targetPinyin = "cháng",
+        targetTranslation = "sering / lazim",
+        correctAnswer = "sering / lazim",
+        audioToSpeak = "常",
+        pictureOptions = listOf(
+            PictureOption("u55_s4_p2_p2_1", "sering / lazim", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u55_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
     Exercise(
         id = "u55_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u55_s4_p2_m3_1", "先", "xiān", "terlebih dahulu"),
-            MatchPairItem("u55_s4_p2_m3_2", "留学", "liúxué", "studi luar negeri"),
-            MatchPairItem("u55_s4_p2_m3_3", "奖学金", "jiǎngxuéjīn", "beasiswa"),
-            MatchPairItem("u55_s4_p2_m3_4", "名校", "míngxiào", "kampus ternama")
+            MatchPairItem("u55_s4_p2_q3_1", "常常", "chángcháng", "sering kali"),
+            MatchPairItem("u55_s4_p2_q3_2", "常", "cháng", "sering / lazim"),
+            MatchPairItem("u55_s4_p2_q3_3", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s4_p2_q3_4", "一般", "yìbān", "umumnya / biasanya")
         )
     ),
-
     Exercise(
         id = "u55_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "terlebih dahulu / mula-mula",
-        sentenceWithBlank = "先 (________)",
-        targetHanzi = "先",
-        targetPinyin = "xiān",
-        correctAnswer = "xian",
-        keyboardKeys = listOf("x", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "先"
+        targetTranslation = "sering kali",
+        sentenceWithBlank = "常常 (________)",
+        targetHanzi = "常常",
+        targetPinyin = "chángcháng",
+        correctAnswer = "changchang",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "常常"
     ),
-
     Exercise(
         id = "u55_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia meraih beasiswa penuh dan berangkat studi ke universitas ternama Tiongkok.",
-        targetHanzi = "他 获得 奖学金 ， 如愿 前往 中国 名校 留学 。",
-        targetPinyin = "Tā huòdé jiǎngxuéjīn , rúyuàn qiánwǎng Zhōngguó míngxiào liúxué .",
-        wordChips = listOf("他:Tā", "获得:huòdé", "奖学金:jiǎngxuéjīn", "，:,", "如愿:rúyuàn", "前往:qiánwǎng", "中国:Zhōngguó", "名校:míngxiào", "留学:liúxué", "。:."),
-        correctAnswer = "他,获得,奖学金,，,如愿,前往,中国,名校,留学,。",
-        illustrationRes = 0,
-        audioToSpeak = "他凭借过硬的学业成绩获得了全额奖学金，如愿前往中国名校留学。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sering / lazim",
+        sentenceWithBlank = "常 (________)",
+        targetHanzi = "常",
+        targetPinyin = "cháng",
+        correctAnswer = "chang",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "常"
     ),
-
     Exercise(
         id = "u55_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "留学 经历 开阔 了 他的 国际 视野 。",
-        targetPinyin = "Liúxué jīnglì kāikuò le tāde guójì shìyě .",
-        targetTranslation = "Pengalaman belajar di luar negeri memperluas wawasan internasionalnya.",
-        correctAnswer = "Liúxué jīnglì kāikuò le tāde guójì shìyě .\n留学 经历 开阔 了 他的 国际 视野 。",
+        targetHanzi = "平时多 积累日常 表达真正 与人交流 时就会 自然流利",
+        targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
+        targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
         options = listOf(
-            "Liúxué jīnglì kāikuò le tāde guójì shìyě .\n留学 经历 开阔 了 他的 国际 视野 。",
-            "Xuéxiào shítáng jīntiān zhǔnbèi le fēngshèng wǔcān .\n学校 食堂 今天 准备 了 丰盛 午餐 。",
-            "Dìdi xǐhuan zài zhōumò qí zìxíngchē yóuwán .\n弟弟 喜欢 在 周末 骑 自行车 游玩 。"
+            "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "留学经历开阔了他的国际视野。"
+        correctAnswer = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
+        audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"
     ),
-
     Exercise(
         id = "u55_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "留学",
-        targetPinyin = "liúxué",
-        targetTranslation = "studi luar negeri",
-        correctAnswer = "studi luar negeri",
-        audioToSpeak = "留学",
-        pictureOptions = listOf(
-            PictureOption("u55_s4_p2_opt7_1", "studi luar negeri", "", R.drawable.art_tour_passport, true),
-            PictureOption("u55_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
-            PictureOption("u55_s4_p2_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u55_s4_p2_opt7_4", "dingin", "", R.drawable.art_weather_cold, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他们两家 住得很近 节假日 常聚在 一起做 美食",
+        targetPinyin = "Tāmenliǎngjiā zhùdehěnjìn jiéjiàrì chángjùzài yìqǐzuò měishí",
+        targetTranslation = "Kedua keluarga itu tinggal berdekatan, saat hari libur sering berkumpul memasak bersama.",
+        options = listOf(
+            "Kedua keluarga itu tinggal berdekatan, saat hari libur sering berkumpul memasak bersama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kedua keluarga itu tinggal berdekatan, saat hari libur sering berkumpul memasak bersama.",
+        audioToSpeak = "他们两家住得很近节假日常聚在一起做美食。"
     ),
-
     Exercise(
         id = "u55_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "belajar di luar negeri",
-        sentenceWithBlank = "留学 (________)",
-        targetHanzi = "留学",
-        targetPinyin = "liúxué",
-        correctAnswer = "liuxue",
-        keyboardKeys = listOf("l", "i", "u", "x", "e", "a", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "留学"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "平时多 积累日常 表达真正 与人交流 时就会 自然流利",
+        targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
+        targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
+        sentenceWithBlank = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar. (arti 常常 = ________)",
+        options = listOf("sering kali", "utama", "umumnya", "terus-menerus"),
+        correctAnswer = "sering kali",
+        audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"
     ),
-
     Exercise(
         id = "u55_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mari kita selesaikan tugas utama dulu, kemudian membantu teman lain.",
-        targetHanzi = "我们 先 完成 主要 任务 ， 然后 帮助 别人 。",
-        targetPinyin = "Wǒmen xiān wánchéng zhǔyào rènwu , ránhòu bāngzhù biérén .",
-        wordChips = listOf("我们:Wǒmen", "先:xiān", "完成:wánchéng", "主要:zhǔyào", "任务:rènwu", "，:,", "然后:ránhòu", "帮助:bāngzhù", "别人:biérén", "。:."),
-        correctAnswer = "我们,先,完成,主要,任务,，,然后,帮助,别人,。",
-        audioToSpeak = "我们先完成主要任务，然后帮助别人。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
+        targetHanzi = "平时多 积累日常 表达真正 与人交流 时就会 自然流利",
+        targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
+        wordChips = listOf("平时多:Píngshíduō", "积累日常:jīlěirìcháng", "表达真正:biǎodázhēnzhèng", "与人交流:yǔrénjiāoliú", "时就会:shíjiùhuì", "自然流利:zìránliúlì"),
+        correctAnswer = "平时多,积累日常,表达真正,与人交流,时就会,自然流利",
+        illustrationRes = 0,
+        audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"
     ),
-
     Exercise(
         id = "u55_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u55_s4_p2_m10_1", "才", "cái", "barulah"),
-            MatchPairItem("u55_s4_p2_m10_2", "又", "yòu", "lagi"),
-            MatchPairItem("u55_s4_p2_m10_3", "先", "xiān", "lebih dulu"),
-            MatchPairItem("u55_s4_p2_m10_4", "留学", "liúxué", "studi luar negeri")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kedua keluarga itu tinggal berdekatan, saat hari libur sering berkumpul memasak bersama.",
+        targetHanzi = "他们两家 住得很近 节假日 常聚在 一起做 美食",
+        targetPinyin = "Tāmenliǎngjiā zhùdehěnjìn jiéjiàrì chángjùzài yìqǐzuò měishí",
+        wordChips = listOf("他们两家:Tāmenliǎngjiā", "住得很近:zhùdehěnjìn", "节假日:jiéjiàrì", "常聚在:chángjùzài", "一起做:yìqǐzuò", "美食:měishí"),
+        correctAnswer = "他们两家,住得很近,节假日,常聚在,一起做,美食",
+        audioToSpeak = "他们两家住得很近节假日常聚在一起做美食。"
     )
 )

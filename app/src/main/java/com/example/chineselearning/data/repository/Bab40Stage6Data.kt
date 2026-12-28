@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 40 - Stage 6: Mengulang Pelajaran, Soal Sulit & Matematika
+ * Kosakata: 复习 (fùxí), 难题 (nántí), 数学 (shùxué)
+ */
+
+val bab40Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u40_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "复习",
+        targetPinyin = "fùxí",
+        targetTranslation = "mengulang pelajaran",
+        correctAnswer = "mengulang pelajaran",
+        audioToSpeak = "复习",
+        pictureOptions = listOf(
+            PictureOption("u40_s6_p1_p1_1", "mengulang pelajaran", "", R.drawable.art_person_guru, true),
+            PictureOption("u40_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "难题",
+        targetPinyin = "nántí",
+        targetTranslation = "soal sulit",
+        correctAnswer = "soal sulit",
+        audioToSpeak = "难题",
+        pictureOptions = listOf(
+            PictureOption("u40_s6_p1_p2_1", "soal sulit", "", R.drawable.art_edu_study, true),
+            PictureOption("u40_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u40_s6_p1_q3_1", "复习", "fùxí", "mengulang pelajaran"),
+            MatchPairItem("u40_s6_p1_q3_2", "难题", "nántí", "soal sulit"),
+            MatchPairItem("u40_s6_p1_q3_3", "班级", "bānjí", "rombongan belajar / kelas"),
+            MatchPairItem("u40_s6_p1_q3_4", "年级", "niánjí", "tingkat kelas")
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengulang pelajaran",
+        sentenceWithBlank = "复习 (________)",
+        targetHanzi = "复习",
+        targetPinyin = "fùxí",
+        correctAnswer = "fuxi",
+        keyboardKeys = listOf("f", "u", "x", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "复习"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "soal sulit",
+        sentenceWithBlank = "难题 (________)",
+        targetHanzi = "难题",
+        targetPinyin = "nántí",
+        correctAnswer = "nanti",
+        keyboardKeys = listOf("n", "a", "t", "i", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "难题"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "考前 要 认真 复习",
+        targetPinyin = "Kǎoqián yào rènzhēn fùxí",
+        targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
+        options = listOf(
+            "Sebelum ujian harus tekun mengulang pelajaran.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum ujian harus tekun mengulang pelajaran.",
+        audioToSpeak = "考前要认真复习。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 特别 擅长 学 数学",
+        targetPinyin = "Tā tèbié shàncháng xué shùxué",
+        targetTranslation = "Ia sangat mahir belajar matematika.",
+        options = listOf(
+            "Ia sangat mahir belajar matematika.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ia sangat mahir belajar matematika.",
+        audioToSpeak = "他特别擅长学数学。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "考前 要 认真 复习",
+        targetPinyin = "Kǎoqián yào rènzhēn fùxí",
+        targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
+        sentenceWithBlank = "Sebelum ujian harus tekun mengulang pelajaran. (arti 复习 = ________)",
+        options = listOf("mengulang pelajaran", "rombongan belajar", "tingkat kelas", "SMP"),
+        correctAnswer = "mengulang pelajaran",
+        audioToSpeak = "考前要认真复习。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
+        targetHanzi = "考前 要 认真 复习",
+        targetPinyin = "Kǎoqián yào rènzhēn fùxí",
+        wordChips = listOf("考前:Kǎoqián", "要:yào", "认真:rènzhēn", "复习:fùxí"),
+        correctAnswer = "考前,要,认真,复习",
+        illustrationRes = 0,
+        audioToSpeak = "考前要认真复习。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ia sangat mahir belajar matematika.",
+        targetHanzi = "他 特别 擅长 学 数学",
+        targetPinyin = "Tā tèbié shàncháng xué shùxué",
+        wordChips = listOf("他:Tā", "特别:tèbié", "擅长:shàncháng", "学:xué", "数学:shùxué"),
+        correctAnswer = "他,特别,擅长,学,数学",
+        audioToSpeak = "他特别擅长学数学。"
+    )
+)
+
+val bab40Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u40_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "难题",
+        targetPinyin = "nántí",
+        targetTranslation = "soal sulit",
+        correctAnswer = "soal sulit",
+        audioToSpeak = "难题",
+        pictureOptions = listOf(
+            PictureOption("u40_s6_p2_p1_1", "soal sulit", "", R.drawable.art_tour_travel, true),
+            PictureOption("u40_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "数学",
+        targetPinyin = "shùxué",
+        targetTranslation = "matematika",
+        correctAnswer = "matematika",
+        audioToSpeak = "数学",
+        pictureOptions = listOf(
+            PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_two_friends, true),
+            PictureOption("u40_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u40_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u40_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u40_s6_p2_q3_1", "难题", "nántí", "soal sulit"),
+            MatchPairItem("u40_s6_p2_q3_2", "数学", "shùxué", "matematika"),
+            MatchPairItem("u40_s6_p2_q3_3", "班级", "bānjí", "rombongan belajar / kelas"),
+            MatchPairItem("u40_s6_p2_q3_4", "年级", "niánjí", "tingkat kelas")
+        )
+    ),
+    Exercise(
+        id = "u40_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "soal sulit",
+        sentenceWithBlank = "难题 (________)",
+        targetHanzi = "难题",
+        targetPinyin = "nántí",
+        correctAnswer = "nanti",
+        keyboardKeys = listOf("n", "a", "t", "i", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "难题"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "matematika",
+        sentenceWithBlank = "数学 (________)",
+        targetHanzi = "数学",
+        targetPinyin = "shùxué",
+        correctAnswer = "shuxue",
+        keyboardKeys = listOf("s", "h", "u", "x", "e", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "数学"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "遇到数学 难题别 急着放弃 多和同学 讨论 一下",
+        targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
+        targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
+        options = listOf(
+            "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
+        audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每天睡前花 十分钟 复习当天 学过的 生词效果 很好",
+        targetPinyin = "Měitiānshuìqiánhuā shífēnzhōng fùxídāngtiān xuéguòde shēngcíxiàoguǒ hěnhǎo",
+        targetTranslation = "Setiap malam sebelum tidur luangkan sepuluh menit mengulang kosakata baru.",
+        options = listOf(
+            "Setiap malam sebelum tidur luangkan sepuluh menit mengulang kosakata baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap malam sebelum tidur luangkan sepuluh menit mengulang kosakata baru.",
+        audioToSpeak = "每天睡前花十分钟复习当天学过的生词效果很好。"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "遇到数学 难题别 急着放弃 多和同学 讨论 一下",
+        targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
+        targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
+        sentenceWithBlank = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman. (arti 难题 = ________)",
+        options = listOf("soal sulit", "rombongan belajar", "tingkat kelas", "SMP"),
+        correctAnswer = "soal sulit",
+        audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
+        targetHanzi = "遇到数学 难题别 急着放弃 多和同学 讨论 一下",
+        targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
+        wordChips = listOf("遇到数学:Yùdàoshùxué", "难题别:nántíbié", "急着放弃:jízhefàngqì", "多和同学:duōhétóngxué", "讨论:tǎolùn", "一下:yíxià"),
+        correctAnswer = "遇到数学,难题别,急着放弃,多和同学,讨论,一下",
+        illustrationRes = 0,
+        audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"
+    ),
+    Exercise(
+        id = "u40_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap malam sebelum tidur luangkan sepuluh menit mengulang kosakata baru.",
+        targetHanzi = "每天睡前花 十分钟 复习当天 学过的 生词效果 很好",
+        targetPinyin = "Měitiānshuìqiánhuā shífēnzhōng fùxídāngtiān xuéguòde shēngcíxiàoguǒ hěnhǎo",
+        wordChips = listOf("每天睡前花:Měitiānshuìqiánhuā", "十分钟:shífēnzhōng", "复习当天:fùxídāngtiān", "学过的:xuéguòde", "生词效果:shēngcíxiàoguǒ", "很好:hěnhǎo"),
+        correctAnswer = "每天睡前花,十分钟,复习当天,学过的,生词效果,很好",
+        audioToSpeak = "每天睡前花十分钟复习当天学过的生词效果很好。"
+    )
+)

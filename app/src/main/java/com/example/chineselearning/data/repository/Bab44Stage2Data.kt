@@ -1,60 +1,72 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 44 - Stage 2: Kartu, Jin & Kilogram
+ * Kosakata: 卡 (kǎ), 斤 (jīn), 公斤 (gōngjīn)
+ */
 
 val bab44Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (斤 -> jin / 500g)
     Exercise(
         id = "u44_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "斤",
-        targetPinyin = "jīn",
-        targetTranslation = "jin (500g)",
-        correctAnswer = "jin (500g)",
-        audioToSpeak = "斤",
+        targetHanzi = "卡",
+        targetPinyin = "kǎ",
+        targetTranslation = "kartu",
+        correctAnswer = "kartu",
+        audioToSpeak = "卡",
         pictureOptions = listOf(
-            PictureOption("u44_s2_p1_opt1", "jin (500g)", "", R.drawable.ic_price_tag, true),
-            PictureOption("u44_s2_p1_opt2", "supermarket", "", R.drawable.ic_shop_supermarket, false),
-            PictureOption("u44_s2_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u44_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u44_s2_p1_p1_1", "kartu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tomat segar lima yuan satu jin.)
     Exercise(
         id = "u44_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tomat segar harganya lima yuan satu jin.",
-        targetHanzi = "新鲜 西红柿 五 块 钱 一 斤 。",
-        targetPinyin = "Xīnxiān xīhóngshì wǔ kuài qián yì jīn .",
-        wordChips = listOf("新鲜:Xīnxiān", "西红柿:xīhóngshì", "五:wǔ", "块:kuài", "钱:qián", "一:yì", "斤:jīn", "。:."),
-        correctAnswer = "新鲜,西红柿,五,块,钱,一,斤,。",
-        audioToSpeak = "新鲜西红柿五块钱一斤。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "斤",
+        targetPinyin = "jīn",
+        targetTranslation = "jin (500 gram)",
+        correctAnswer = "jin (500 gram)",
+        audioToSpeak = "斤",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p1_p2_1", "jin (500 gram)", "", R.drawable.art_edu_study, true),
+            PictureOption("u44_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jin & Kilogram)
     Exercise(
         id = "u44_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u44_s2_p1_m1", "斤", "jīn", "jin (setengah kilo)"),
-            MatchPairItem("u44_s2_p1_m2", "公斤", "gōngjīn", "kilogram (kg)"),
-            MatchPairItem("u44_s2_p1_m3", "西红柿", "xīhóngshì", "tomat"),
-            MatchPairItem("u44_s2_p1_m4", "水果", "shuǐguǒ", "buah-buahan")
+            MatchPairItem("u44_s2_p1_q3_1", "卡", "kǎ", "kartu"),
+            MatchPairItem("u44_s2_p1_q3_2", "斤", "jīn", "jin (500 gram)"),
+            MatchPairItem("u44_s2_p1_q3_3", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s2_p1_q3_4", "银行卡", "yínhángkǎ", "kartu bank / debit")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jin -> jīn)
     Exercise(
         id = "u44_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kartu",
+        sentenceWithBlank = "卡 (________)",
+        targetHanzi = "卡",
+        targetPinyin = "kǎ",
+        correctAnswer = "ka",
+        keyboardKeys = listOf("k", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "卡"
+    ),
+    Exercise(
+        id = "u44_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "jin (500 gram)",
@@ -65,62 +77,137 @@ val bab44Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
         audioToSpeak = "斤"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u44_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekotak buah ini beratnya sekitar lima kilogram.",
-        targetHanzi = "这 箱 水果 大约 有 五 公斤 。",
-        targetPinyin = "Zhè xiāng shuǐguǒ dàyuē yǒu wǔ gōngjīn .",
-        wordChips = listOf("这:zhè", "箱:xiāng", "水果:shuǐguǒ", "大约:dàyuē", "有:yǒu", "五:wǔ", "公斤:gōngjīn", "。:."),
-        correctAnswer = "这,箱,水果,大约,有,五,公斤,。",
-        illustrationRes = 0,
-        audioToSpeak = "这箱进口水果的毛重大约有五公斤左右。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u44_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 帮 我 称 三 斤 苹果 。",
-        targetPinyin = "Qǐng bāng wǒ chēng sān jīn píngguǒ .",
-        targetTranslation = "Tolong timbang tiga jin buah apel ini.",
-        correctAnswer = "Qǐng bāng wǒ chēng sān jīn píngguǒ .\n请 帮 我 称 三 斤 苹果 。",
+        targetHanzi = "进地铁 站要 刷 交通 卡",
+        targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
         options = listOf(
-            "Qǐng bāng wǒ chēng sān jīn píngguǒ .\n请 帮 我 称 三 斤 苹果 。",
-            "Qǐng bāng wǒ tiāo liǎng jīn xiāngjiāo .\n请 帮 我 挑 两 斤 香蕉 。",
-            "Qǐng bāng wǒ chēng sì jīn pútáo .\n请 帮 我 称 四 斤 葡萄 。"
+            "Masuk stasiun MRT harus tempel kartu transportasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请帮我称三斤苹果。"
+        correctAnswer = "Masuk stasiun MRT harus tempel kartu transportasi.",
+        audioToSpeak = "进地铁站要刷交通卡。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (公斤 -> kilogram)
     Exercise(
         id = "u44_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老板 来两 斤 新鲜 苹果",
+        targetPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
+        targetTranslation = "Pak, beli dua jin apel segar ya.",
+        options = listOf(
+            "Pak, beli dua jin apel segar ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pak, beli dua jin apel segar ya.",
+        audioToSpeak = "老板来两斤新鲜苹果。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "进地铁 站要 刷 交通 卡",
+        targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
+        sentenceWithBlank = "Masuk stasiun MRT harus tempel kartu transportasi. (arti 卡 = ________)",
+        options = listOf("kartu", "bank", "kartu bank", "kartu kredit"),
+        correctAnswer = "kartu",
+        audioToSpeak = "进地铁站要刷交通卡。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
+        targetHanzi = "进地铁 站要 刷 交通 卡",
+        targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        wordChips = listOf("进地铁:Jìndìtiě", "站要:zhànyào", "刷:shuā", "交通:jiāotōng", "卡:kǎ"),
+        correctAnswer = "进地铁,站要,刷,交通,卡",
+        illustrationRes = 0,
+        audioToSpeak = "进地铁站要刷交通卡。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pak, beli dua jin apel segar ya.",
+        targetHanzi = "老板 来两 斤 新鲜 苹果",
+        targetPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
+        wordChips = listOf("老板:Lǎobǎn", "来两:láiliǎng", "斤:jīn", "新鲜:xīnxiān", "苹果:píngguǒ"),
+        correctAnswer = "老板,来两,斤,新鲜,苹果",
+        audioToSpeak = "老板来两斤新鲜苹果。"
+    )
+)
+
+val bab44Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u44_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "斤",
+        targetPinyin = "jīn",
+        targetTranslation = "jin (500 gram)",
+        correctAnswer = "jin (500 gram)",
+        audioToSpeak = "斤",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p2_p1_1", "jin (500 gram)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u44_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "公斤",
         targetPinyin = "gōngjīn",
-        targetTranslation = "kilogram",
-        correctAnswer = "kilogram",
+        targetTranslation = "kilogram (kg)",
+        correctAnswer = "kilogram (kg)",
         audioToSpeak = "公斤",
         pictureOptions = listOf(
-            PictureOption("u44_s2_p1_opt7_1", "kilogram", "", R.drawable.ic_price_tag, true),
-            PictureOption("u44_s2_p1_opt7_2", "apel", "", R.drawable.ic_food_apple, false),
-            PictureOption("u44_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u44_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u44_s2_p2_p2_1", "kilogram (kg)", "", R.drawable.art_two_friends, true),
+            PictureOption("u44_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kilogram -> gōngjīn)
     Exercise(
-        id = "u44_s2_p1_q8",
+        id = "u44_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u44_s2_p2_q3_1", "斤", "jīn", "jin (500 gram)"),
+            MatchPairItem("u44_s2_p2_q3_2", "公斤", "gōngjīn", "kilogram (kg)"),
+            MatchPairItem("u44_s2_p2_q3_3", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s2_p2_q3_4", "银行卡", "yínhángkǎ", "kartu bank / debit")
+        )
+    ),
+    Exercise(
+        id = "u44_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kilogram",
+        targetTranslation = "jin (500 gram)",
+        sentenceWithBlank = "斤 (________)",
+        targetHanzi = "斤",
+        targetPinyin = "jīn",
+        correctAnswer = "jin",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "斤"
+    ),
+    Exercise(
+        id = "u44_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kilogram (kg)",
         sentenceWithBlank = "公斤 (________)",
         targetHanzi = "公斤",
         targetPinyin = "gōngjīn",
@@ -128,182 +215,71 @@ val bab44Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("g", "o", "n", "j", "i", "a", "e", "u", "b", "d", "h", "l"),
         audioToSpeak = "公斤"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Satu kilogram persis sama dengan dua jin.)
-    Exercise(
-        id = "u44_s2_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Satu kilogram tepat sama dengan berat dua jin.",
-        targetHanzi = "一 公斤 正好 等于 两 斤 重 。",
-        targetPinyin = "Yì gōngjīn zhènghǎo děngyú liǎng jīn zhòng .",
-        wordChips = listOf("一:Yì", "公斤:gōngjīn", "正好:zhènghǎo", "等于:děngyú", "两:liǎng", "斤:jīn", "重:zhòng", "。:."),
-        correctAnswer = "一,公斤,正好,等于,两,斤,重,。",
-        audioToSpeak = "一公斤正好等于两斤重。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jin & Kilogram)
-    Exercise(
-        id = "u44_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u44_s2_p1_m10_1", "斤", "jīn", "jin"),
-            MatchPairItem("u44_s2_p1_m10_2", "公斤", "gōngjīn", "kilogram"),
-            MatchPairItem("u44_s2_p1_m3", "苹果", "píngguǒ", "apel"),
-            MatchPairItem("u44_s2_p1_m4", "大约", "dàyuē", "kira-kira")
-        )
-    )
-)
-
-val bab44Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (角 -> jiao)
-    Exercise(
-        id = "u44_s2_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "角",
-        targetPinyin = "jiǎo",
-        targetTranslation = "jiao (uang)",
-        correctAnswer = "jiao (uang)",
-        audioToSpeak = "角",
-        pictureOptions = listOf(
-            PictureOption("u44_s2_p2_opt1", "jiao (uang)", "", R.drawable.ic_two_yuan, true),
-            PictureOption("u44_s2_p2_opt2", "dompet", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u44_s2_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u44_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Pensil ini harganya satu yuan lima jiao.)
-    Exercise(
-        id = "u44_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pensil ini dijual satu yuan lima jiao.",
-        targetHanzi = "这 支 铅笔 卖 一 块 五 角 。",
-        targetPinyin = "Zhè zhī qiānbǐ mài yí kuài wǔ jiǎo .",
-        wordChips = listOf("这:zhè", "支:zhī", "铅笔:qiānbǐ", "卖:mài", "一:yí", "块:kuài", "五:wǔ", "角:jiǎo", "。:."),
-        correctAnswer = "这,支,铅笔,卖,一,块,五,角,。",
-        audioToSpeak = "这支铅笔的价格是一块五角钱。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jiao & Mao)
-    Exercise(
-        id = "u44_s2_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u44_s2_p2_m1", "角", "jiǎo", "jiao (formal)"),
-            MatchPairItem("u44_s2_p2_m2", "毛", "máo", "mao (lisan)"),
-            MatchPairItem("u44_s2_p2_m3", "铅笔", "qiānbǐ", "pensil"),
-            MatchPairItem("u44_s2_p2_m4", "零钱", "língqián", "uang receh")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (jiao -> jiǎo)
-    Exercise(
-        id = "u44_s2_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jiao",
-        sentenceWithBlank = "角 (________)",
-        targetHanzi = "角",
-        targetPinyin = "jiǎo",
-        correctAnswer = "jiao",
-        keyboardKeys = listOf("j", "i", "a", "o", "e", "u", "b", "d", "g", "h", "l", "m"),
-        audioToSpeak = "角"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u44_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di pasar lima mao uang pun bisa dikembalikan.",
-        targetHanzi = "菜市场 里 五 毛 钱 能 找零 。",
-        targetPinyin = "Càishìchǎng lǐ wǔ máo qián néng zhǎolíng .",
-        wordChips = listOf("菜市场:Càishìchǎng", "里:lǐ", "五:wǔ", "毛:máo", "钱:qián", "能:néng", "找零:zhǎolíng", "。:."),
-        correctAnswer = "菜市场,里,五,毛,钱,能,找零,。",
-        illustrationRes = 0,
-        audioToSpeak = "在农贸市场买菜，五毛钱也可以找零。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u44_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这个 本子 三 块 八 毛 钱 。",
-        targetPinyin = "Zhège běnzi sān kuài bā máo qián .",
-        targetTranslation = "Buku catatan ini tiga yuan delapan mao.",
-        correctAnswer = "Zhège běnzi sān kuài bā máo qián .\n这个 本子 三 块 八 毛 钱 。",
+        targetHanzi = "一公斤 正好等于 两斤 买菜时 换算很 容易",
+        targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
+        targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
         options = listOf(
-            "Zhège běnzi sān kuài bā máo qián .\n这个 本子 三 块 八 毛 钱 。",
-            "Zhèzhī gāngbǐ liù kuài jiǔ máo qián .\n这支 钢笔 六 块 九 毛 钱 。",
-            "Zhèpíng yǐnliào sì kuài liǎng máo qián .\n这瓶 饮料 四 块 两 毛 钱 。"
+            "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这个本子三块八毛钱。"
+        correctAnswer = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
+        audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (毛 -> mao uang)
     Exercise(
         id = "u44_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "毛",
-        targetPinyin = "máo",
-        targetTranslation = "mao (uang)",
-        correctAnswer = "mao (uang)",
-        audioToSpeak = "毛",
-        pictureOptions = listOf(
-            PictureOption("u44_s2_p2_opt7_1", "mao (uang)", "", R.drawable.ic_two_yuan, true),
-            PictureOption("u44_s2_p2_opt7_2", "dompet", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u44_s2_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u44_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "办理超市 会员卡 结账时 可以积分 换小 礼品",
+        targetPinyin = "Bànlǐchāoshì huìyuánkǎ jiézhàngshí kěyǐjīfēn huànxiǎo lǐpǐn",
+        targetTranslation = "Membuat kartu anggota supermarket bisa kumpulkan poin tukar hadiah kecil.",
+        options = listOf(
+            "Membuat kartu anggota supermarket bisa kumpulkan poin tukar hadiah kecil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Membuat kartu anggota supermarket bisa kumpulkan poin tukar hadiah kecil.",
+        audioToSpeak = "办理超市会员卡结账时可以积分换小礼品。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (mao -> máo)
     Exercise(
         id = "u44_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mao (satuan uang)",
-        sentenceWithBlank = "毛 (________)",
-        targetHanzi = "毛",
-        targetPinyin = "máo",
-        correctAnswer = "mao",
-        keyboardKeys = listOf("m", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "毛"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "一公斤 正好等于 两斤 买菜时 换算很 容易",
+        targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
+        targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
+        sentenceWithBlank = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur. (arti 斤 = ________)",
+        options = listOf("jin (500 gram)", "bank", "kartu bank", "kartu kredit"),
+        correctAnswer = "jin (500 gram)",
+        audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Satu jiao dalam lisan disebut satu mao.)
     Exercise(
         id = "u44_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Satu jiao di ragam lisan disebut satu mao.",
-        targetHanzi = "一 角 钱 口语 里 叫 一 毛 。",
-        targetPinyin = "Yì jiǎo qián kǒuyǔ lǐ jiào yì máo .",
-        wordChips = listOf("一:Yì", "角:jiǎo", "钱:qián", "口语:kǒuyǔ", "里:lǐ", "叫:jiào", "一:yì", "毛:máo", "。:."),
-        correctAnswer = "一,角,钱,口语,里,叫,一,毛,。",
-        audioToSpeak = "一角钱口语里叫一毛。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
+        targetHanzi = "一公斤 正好等于 两斤 买菜时 换算很 容易",
+        targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
+        wordChips = listOf("一公斤:Yìgōngjīn", "正好等于:zhènghǎoděngyú", "两斤:liǎngjīn", "买菜时:mǎicàishí", "换算很:huànsuànhěn", "容易:róngyì"),
+        correctAnswer = "一公斤,正好等于,两斤,买菜时,换算很,容易",
+        illustrationRes = 0,
+        audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jiao & Mao)
     Exercise(
-        id = "u44_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u44_s2_p2_m10_1", "角", "jiǎo", "jiao"),
-            MatchPairItem("u44_s2_p2_m10_2", "毛", "máo", "mao"),
-            MatchPairItem("u44_s2_p2_m3", "找零", "zhǎolíng", "kembalian"),
-            MatchPairItem("u44_s2_p2_m4", "本子", "běnzi", "buku catatan")
-        )
+        id = "u44_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Membuat kartu anggota supermarket bisa kumpulkan poin tukar hadiah kecil.",
+        targetHanzi = "办理超市 会员卡 结账时 可以积分 换小 礼品",
+        targetPinyin = "Bànlǐchāoshì huìyuánkǎ jiézhàngshí kěyǐjīfēn huànxiǎo lǐpǐn",
+        wordChips = listOf("办理超市:Bànlǐchāoshì", "会员卡:huìyuánkǎ", "结账时:jiézhàngshí", "可以积分:kěyǐjīfēn", "换小:huànxiǎo", "礼品:lǐpǐn"),
+        correctAnswer = "办理超市,会员卡,结账时,可以积分,换小,礼品",
+        audioToSpeak = "办理超市会员卡结账时可以积分换小礼品。"
     )
 )

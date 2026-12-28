@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 55 - Stage 6: Studi Luar Negeri, Mahasiswa Asing & Tidak Lama
+ * Kosakata: 留学 (liúxué), 留学生 (liúxuéshēng), 不久 (bùjiǔ)
+ */
+
+val bab55Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u55_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "留学",
+        targetPinyin = "liúxué",
+        targetTranslation = "studi luar negeri",
+        correctAnswer = "studi luar negeri",
+        audioToSpeak = "留学",
+        pictureOptions = listOf(
+            PictureOption("u55_s6_p1_p1_1", "studi luar negeri", "", R.drawable.art_pos_out, true),
+            PictureOption("u55_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "留学生",
+        targetPinyin = "liúxuéshēng",
+        targetTranslation = "mahasiswa asing",
+        correctAnswer = "mahasiswa asing",
+        audioToSpeak = "留学生",
+        pictureOptions = listOf(
+            PictureOption("u55_s6_p1_p2_1", "mahasiswa asing", "", R.drawable.art_edu_school, true),
+            PictureOption("u55_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u55_s6_p1_q3_1", "留学", "liúxué", "studi luar negeri"),
+            MatchPairItem("u55_s6_p1_q3_2", "留学生", "liúxuéshēng", "mahasiswa asing"),
+            MatchPairItem("u55_s6_p1_q3_3", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s6_p1_q3_4", "一般", "yìbān", "umumnya / biasanya")
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "studi luar negeri",
+        sentenceWithBlank = "留学 (________)",
+        targetHanzi = "留学",
+        targetPinyin = "liúxué",
+        correctAnswer = "liuxue",
+        keyboardKeys = listOf("l", "i", "u", "x", "e", "a", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "留学"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mahasiswa asing",
+        sentenceWithBlank = "留学生 (________)",
+        targetHanzi = "留学生",
+        targetPinyin = "liúxuéshēng",
+        correctAnswer = "liuxuesheng",
+        keyboardKeys = listOf("l", "i", "u", "x", "e", "s", "h", "n", "g", "a", "o", "b"),
+        audioToSpeak = "留学生"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "哥哥 明年 去 上海 留学",
+        targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        targetTranslation = "Kakak tahun depan studi ke Shanghai.",
+        options = listOf(
+            "Kakak tahun depan studi ke Shanghai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kakak tahun depan studi ke Shanghai.",
+        audioToSpeak = "哥哥明年去上海留学。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 书店是 不久 前新 开的",
+        targetPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
+        targetTranslation = "Toko buku ini baru saja buka belum lama ini.",
+        options = listOf(
+            "Toko buku ini baru saja buka belum lama ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Toko buku ini baru saja buka belum lama ini.",
+        audioToSpeak = "这家书店是不久前新开的。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "哥哥 明年 去 上海 留学",
+        targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        targetTranslation = "Kakak tahun depan studi ke Shanghai.",
+        sentenceWithBlank = "Kakak tahun depan studi ke Shanghai. (arti 留学 = ________)",
+        options = listOf("studi luar negeri", "utama", "umumnya", "terus-menerus"),
+        correctAnswer = "studi luar negeri",
+        audioToSpeak = "哥哥明年去上海留学。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakak tahun depan studi ke Shanghai.",
+        targetHanzi = "哥哥 明年 去 上海 留学",
+        targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        wordChips = listOf("哥哥:Gēge", "明年:míngnián", "去:qù", "上海:Shànghǎi", "留学:liúxué"),
+        correctAnswer = "哥哥,明年,去,上海,留学",
+        illustrationRes = 0,
+        audioToSpeak = "哥哥明年去上海留学。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Toko buku ini baru saja buka belum lama ini.",
+        targetHanzi = "这家 书店是 不久 前新 开的",
+        targetPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
+        wordChips = listOf("这家:Zhèjiā", "书店是:shūdiànshì", "不久:bùjiǔ", "前新:qiánxīn", "开的:kāide"),
+        correctAnswer = "这家,书店是,不久,前新,开的",
+        audioToSpeak = "这家书店是不久前新开的。"
+    )
+)
+
+val bab55Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u55_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "留学生",
+        targetPinyin = "liúxuéshēng",
+        targetTranslation = "mahasiswa asing",
+        correctAnswer = "mahasiswa asing",
+        audioToSpeak = "留学生",
+        pictureOptions = listOf(
+            PictureOption("u55_s6_p2_p1_1", "mahasiswa asing", "", R.drawable.art_edu_school, true),
+            PictureOption("u55_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不久",
+        targetPinyin = "bùjiǔ",
+        targetTranslation = "tidak lama kemudian",
+        correctAnswer = "tidak lama kemudian",
+        audioToSpeak = "不久",
+        pictureOptions = listOf(
+            PictureOption("u55_s6_p2_p2_1", "tidak lama kemudian", "", R.drawable.art_two_friends, true),
+            PictureOption("u55_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u55_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u55_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u55_s6_p2_q3_1", "留学生", "liúxuéshēng", "mahasiswa asing"),
+            MatchPairItem("u55_s6_p2_q3_2", "不久", "bùjiǔ", "tidak lama kemudian"),
+            MatchPairItem("u55_s6_p2_q3_3", "主要", "zhǔyào", "utama / pokok"),
+            MatchPairItem("u55_s6_p2_q3_4", "一般", "yìbān", "umumnya / biasanya")
+        )
+    ),
+    Exercise(
+        id = "u55_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mahasiswa asing",
+        sentenceWithBlank = "留学生 (________)",
+        targetHanzi = "留学生",
+        targetPinyin = "liúxuéshēng",
+        correctAnswer = "liuxuesheng",
+        keyboardKeys = listOf("l", "i", "u", "x", "e", "s", "h", "n", "g", "a", "o", "b"),
+        audioToSpeak = "留学生"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak lama kemudian",
+        sentenceWithBlank = "不久 (________)",
+        targetHanzi = "不久",
+        targetPinyin = "bùjiǔ",
+        correctAnswer = "bujiu",
+        keyboardKeys = listOf("b", "u", "j", "i", "a", "e", "o", "d", "g", "h", "l", "m"),
+        audioToSpeak = "不久"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大学校园里 来自世界各地 的留学生 们经常 一起交流 文化",
+        targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
+        targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
+        options = listOf(
+            "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
+        audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出国留学 不久他就 交到了 许多热情 友善的 当地朋友",
+        targetPinyin = "Chūguóliúxué bùjiǔtājiù jiāodàole xǔduōrèqíng yǒushànde dāngdìpéngyou",
+        targetTranslation = "Tidak lama setelah studi di luar negeri ia langsung mendapat banyak teman lokal yang ramah.",
+        options = listOf(
+            "Tidak lama setelah studi di luar negeri ia langsung mendapat banyak teman lokal yang ramah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tidak lama setelah studi di luar negeri ia langsung mendapat banyak teman lokal yang ramah.",
+        audioToSpeak = "出国留学不久他就交到了许多热情友善的当地朋友。"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大学校园里 来自世界各地 的留学生 们经常 一起交流 文化",
+        targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
+        targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
+        sentenceWithBlank = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama. (arti 留学生 = ________)",
+        options = listOf("mahasiswa asing", "utama", "umumnya", "terus-menerus"),
+        correctAnswer = "mahasiswa asing",
+        audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
+        targetHanzi = "大学校园里 来自世界各地 的留学生 们经常 一起交流 文化",
+        targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
+        wordChips = listOf("大学校园里:Dàxuéxiàoyuánlǐ", "来自世界各地:láizìshìjiègèdì", "的留学生:deliúxuéshēng", "们经常:menjīngcháng", "一起交流:yìqǐjiāoliú", "文化:wénhuà"),
+        correctAnswer = "大学校园里,来自世界各地,的留学生,们经常,一起交流,文化",
+        illustrationRes = 0,
+        audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"
+    ),
+    Exercise(
+        id = "u55_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tidak lama setelah studi di luar negeri ia langsung mendapat banyak teman lokal yang ramah.",
+        targetHanzi = "出国留学 不久他就 交到了 许多热情 友善的 当地朋友",
+        targetPinyin = "Chūguóliúxué bùjiǔtājiù jiāodàole xǔduōrèqíng yǒushànde dāngdìpéngyou",
+        wordChips = listOf("出国留学:Chūguóliúxué", "不久他就:bùjiǔtājiù", "交到了:jiāodàole", "许多热情:xǔduōrèqíng", "友善的:yǒushànde", "当地朋友:dāngdìpéngyou"),
+        correctAnswer = "出国留学,不久他就,交到了,许多热情,友善的,当地朋友",
+        audioToSpeak = "出国留学不久他就交到了许多热情友善的当地朋友。"
+    )
+)

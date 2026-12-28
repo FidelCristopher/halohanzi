@@ -1,63 +1,213 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 48 - Stage 3: Matahari, Bulan & Gunung
+ * Kosakata: 太阳 (tàiyáng), 月亮 (yuèliang), 山 (shān)
+ */
 
 val bab48Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (山 -> gunung / bukit)
     Exercise(
         id = "u48_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "山",
-        targetPinyin = "shān",
-        targetTranslation = "gunung",
-        correctAnswer = "gunung",
-        audioToSpeak = "山",
+        targetHanzi = "太阳",
+        targetPinyin = "tàiyáng",
+        targetTranslation = "matahari",
+        correctAnswer = "matahari",
+        audioToSpeak = "太阳",
         pictureOptions = listOf(
-            PictureOption("u48_s3_p1_opt1", "gunung", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u48_s3_p1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u48_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u48_s3_p1_p1_1", "matahari", "", R.drawable.art_cal_today, true),
+            PictureOption("u48_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Gunung tinggi di kejauhan tampak megah.)
     Exercise(
         id = "u48_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Gunung tinggi di kejauhan tampak amat megah mengagumkan.",
-        targetHanzi = "远方 的 高 山 显得 格外 壮观 。",
-        targetPinyin = "Yuǎnfāng de gāo shān xiǎnde géwài zhuàngguān .",
-        wordChips = listOf("远方:Yuǎnfāng", "的:de", "高:gāo", "山:shān", "显得:xiǎnde", "格外:géwài", "壮观:zhuàngguān", "。:."),
-        correctAnswer = "远方,的,高,山,显得,格外,壮观,。",
-        audioToSpeak = "远处的群山在晚霞的映衬下显得格外巍峨雄壮。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "月亮",
+        targetPinyin = "yuèliang",
+        targetTranslation = "bulan",
+        correctAnswer = "bulan",
+        audioToSpeak = "月亮",
+        pictureOptions = listOf(
+            PictureOption("u48_s3_p1_p2_1", "bulan", "", R.drawable.art_cal_today, true),
+            PictureOption("u48_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Gunung & Sungai)
     Exercise(
         id = "u48_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u48_s3_p1_m1", "山", "shān", "gunung / bukit"),
-            MatchPairItem("u48_s3_p1_m2", "河", "hé", "sungai / kali"),
-            MatchPairItem("u48_s3_p1_m3", "清澈", "qīngchè", "jernih bening"),
-            MatchPairItem("u48_s3_p1_m4", "壮观", "zhuàngguān", "megah memesona")
+            MatchPairItem("u48_s3_p1_q3_1", "太阳", "tàiyáng", "matahari"),
+            MatchPairItem("u48_s3_p1_q3_2", "月亮", "yuèliang", "bulan"),
+            MatchPairItem("u48_s3_p1_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s3_p1_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (gunung -> shān)
     Exercise(
         id = "u48_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "gunung",
+        targetTranslation = "matahari",
+        sentenceWithBlank = "太阳 (________)",
+        targetHanzi = "太阳",
+        targetPinyin = "tàiyáng",
+        correctAnswer = "taiyang",
+        keyboardKeys = listOf("t", "a", "i", "y", "n", "g", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "太阳"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bulan",
+        sentenceWithBlank = "月亮 (________)",
+        targetHanzi = "月亮",
+        targetPinyin = "yuèliang",
+        correctAnswer = "yueliang",
+        keyboardKeys = listOf("y", "u", "e", "l", "i", "a", "n", "g", "o", "b", "d", "h"),
+        audioToSpeak = "月亮"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今晚 的 月亮 又圆 又亮",
+        targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        targetTranslation = "Bulan malam ini bulat dan sangat terang.",
+        options = listOf(
+            "Bulan malam ini bulat dan sangat terang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bulan malam ini bulat dan sangat terang.",
+        audioToSpeak = "今晚的月亮又圆又亮。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早起 去山 顶 看 日出",
+        targetPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
+        targetTranslation = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+        options = listOf(
+            "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+        audioToSpeak = "早起去山顶看日出。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今晚 的 月亮 又圆 又亮",
+        targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        targetTranslation = "Bulan malam ini bulat dan sangat terang.",
+        sentenceWithBlank = "Bulan malam ini bulat dan sangat terang. (arti 太阳 = ________)",
+        options = listOf("matahari", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "matahari",
+        audioToSpeak = "今晚的月亮又圆又亮。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bulan malam ini bulat dan sangat terang.",
+        targetHanzi = "今晚 的 月亮 又圆 又亮",
+        targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        wordChips = listOf("今晚:Jīnwǎn", "的:de", "月亮:yuèliang", "又圆:yòuyuán", "又亮:yòuliàng"),
+        correctAnswer = "今晚,的,月亮,又圆,又亮",
+        illustrationRes = 0,
+        audioToSpeak = "今晚的月亮又圆又亮。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+        targetHanzi = "早起 去山 顶 看 日出",
+        targetPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
+        wordChips = listOf("早起:Zǎoqǐ", "去山:qùshān", "顶:dǐng", "看:kàn", "日出:rìchū"),
+        correctAnswer = "早起,去山,顶,看,日出",
+        audioToSpeak = "早起去山顶看日出。"
+    )
+)
+
+val bab48Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u48_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "月亮",
+        targetPinyin = "yuèliang",
+        targetTranslation = "bulan",
+        correctAnswer = "bulan",
+        audioToSpeak = "月亮",
+        pictureOptions = listOf(
+            PictureOption("u48_s3_p2_p1_1", "bulan", "", R.drawable.art_cal_today, true),
+            PictureOption("u48_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "山",
+        targetPinyin = "shān",
+        targetTranslation = "gunung / bukit",
+        correctAnswer = "gunung / bukit",
+        audioToSpeak = "山",
+        pictureOptions = listOf(
+            PictureOption("u48_s3_p2_p2_1", "gunung / bukit", "", R.drawable.art_two_friends, true),
+            PictureOption("u48_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u48_s3_p2_q3_1", "月亮", "yuèliang", "bulan"),
+            MatchPairItem("u48_s3_p2_q3_2", "山", "shān", "gunung / bukit"),
+            MatchPairItem("u48_s3_p2_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s3_p2_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
+        )
+    ),
+    Exercise(
+        id = "u48_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bulan",
+        sentenceWithBlank = "月亮 (________)",
+        targetHanzi = "月亮",
+        targetPinyin = "yuèliang",
+        correctAnswer = "yueliang",
+        keyboardKeys = listOf("y", "u", "e", "l", "i", "a", "n", "g", "o", "b", "d", "h"),
+        audioToSpeak = "月亮"
+    ),
+    Exercise(
+        id = "u48_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gunung / bukit",
         sentenceWithBlank = "山 (________)",
         targetHanzi = "山",
         targetPinyin = "shān",
@@ -65,245 +215,71 @@ val bab48Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("s", "h", "a", "n", "e", "i", "o", "u", "b", "d", "g", "j"),
         audioToSpeak = "山"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u48_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sebuah sungai kecil mengalir di kaki bukit gunung.",
-        targetHanzi = "一条 小 河 从 山 脚下 流过 。",
-        targetPinyin = "Yìtiáo xiǎo hé cóng shān jiǎoxià liúguò .",
-        wordChips = listOf("一条:Yìtiáo", "小:xiǎo", "河:hé", "从:cóng", "山:shān", "脚下:jiǎoxià", "流过:liúguò", "。:."),
-        correctAnswer = "一条,小,河,从,山,脚下,流过,。",
-        illustrationRes = 0,
-        audioToSpeak = "一条清澈见底的小河蜿蜒从群山峡谷间穿流而过。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u48_s3_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这条 河水 非常 清澈 ， 味道 清凉 。",
-        targetPinyin = "Zhètiáo héshuǐ fēicháng qīngchè , wèidào qīngliáng .",
-        targetTranslation = "Air sungai ini amat jernih dan berasa sejuk.",
-        correctAnswer = "Zhètiáo héshuǐ fēicháng qīngchè , wèidào qīngliáng .\n这条 河水 非常 清澈 ， 味道 清凉 。",
-        options = listOf(
-            "Zhètiáo héshuǐ fēicháng qīngchè , wèidào qīngliáng .\n这条 河水 非常 清澈 ， 味道 清凉 。",
-            "Nàpiàn húpō shífēn níngjìng , dàoyǐng xiùměi .\n那片 湖泊 十分 宁静 ， 倒影 秀美 。",
-            "Nàtiáo xiǎoxī jíqí gāntián , shuǐcǎo fēngmào .\n那条 小溪 极其 甘甜 ， 水草 丰茂 。"
-        ),
-        audioToSpeak = "这条河水非常清澈，味道清凉。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (河 -> sungai / kali)
-    Exercise(
-        id = "u48_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "河",
-        targetPinyin = "hé",
-        targetTranslation = "sungai",
-        correctAnswer = "sungai",
-        audioToSpeak = "河",
-        pictureOptions = listOf(
-            PictureOption("u48_s3_p1_opt7_1", "sungai", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u48_s3_p1_opt7_2", "matahari", "", R.drawable.art_sun_morning, false),
-            PictureOption("u48_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u48_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (sungai -> hé)
-    Exercise(
-        id = "u48_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sungai",
-        sentenceWithBlank = "河 (________)",
-        targetHanzi = "河",
-        targetPinyin = "hé",
-        correctAnswer = "he",
-        keyboardKeys = listOf("h", "e", "a", "i", "o", "u", "b", "d", "g", "j", "l", "m"),
-        audioToSpeak = "河"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Semua orang suka mendaki gunung dan dekati sungai.)
-    Exercise(
-        id = "u48_s3_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semua orang suka naik gunung dan menikmati sungai.",
-        targetHanzi = "大家 喜欢 爬 山 和 亲近 河流 。",
-        targetPinyin = "Dàjiā xǐhuan pá shān hé qīnjìn héliú .",
-        wordChips = listOf("大家:Dàjiā", "喜欢:xǐhuan", "爬:pá", "山:shān", "和:hé", "亲近:qīnjìn", "河流:héliú", "。:."),
-        correctAnswer = "大家,喜欢,爬,山,和,亲近,河流,。",
-        audioToSpeak = "大家喜欢爬山和亲近河流。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Gunung & Sungai)
-    Exercise(
-        id = "u48_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s3_p1_m10_1", "山", "shān", "gunung"),
-            MatchPairItem("u48_s3_p1_m10_2", "河", "hé", "sungai"),
-            MatchPairItem("u48_s3_p1_m3", "河流", "héliú", "aliran sungai"),
-            MatchPairItem("u48_s3_p1_m4", "脚下", "jiǎoxià", "kaki bukit")
-        )
-    )
-)
-
-val bab48Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (海 -> laut / samudra)
-    Exercise(
-        id = "u48_s3_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "海",
-        targetPinyin = "hǎi",
-        targetTranslation = "laut",
-        correctAnswer = "laut",
-        audioToSpeak = "海",
-        pictureOptions = listOf(
-            PictureOption("u48_s3_p2_opt1", "laut", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u48_s3_p2_opt2", "bulan", "", R.drawable.ic_moon_night, false),
-            PictureOption("u48_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Berdiri di pantai memandang samudra biru.)
-    Exercise(
-        id = "u48_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berdiri di tepi pantai memandang luasnya lautan biru.",
-        targetHanzi = "站 在 海边 远望 蔚蓝 的 大海 。",
-        targetPinyin = "Zhàn zài hǎibiān yuǎnwàng wèilán de dàhǎi .",
-        wordChips = listOf("站:Zhàn", "在:zài", "海边:hǎibiān", "远望:yuǎnwàng", "蔚蓝:wèilán", "的:de", "大海:dàhǎi", "。:."),
-        correctAnswer = "站,在,海边,远望,蔚蓝,的,大海,。",
-        audioToSpeak = "站在高高的海边悬崖上，眼前是一望无际的蔚蓝大海。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Lautan & Daratan Bumi)
-    Exercise(
-        id = "u48_s3_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s3_p2_m1", "海", "hǎi", "laut / samudra"),
-            MatchPairItem("u48_s3_p2_m2", "地", "dì", "tanah daratan bumi"),
-            MatchPairItem("u48_s3_p2_m3", "蔚蓝", "wèilán", "biru membentang"),
-            MatchPairItem("u48_s3_p2_m4", "肥沃", "féiwò", "subur makmur")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (laut -> hǎi)
-    Exercise(
-        id = "u48_s3_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "laut",
-        sentenceWithBlank = "海 (________)",
-        targetHanzi = "海",
-        targetPinyin = "hǎi",
-        correctAnswer = "hai",
-        keyboardKeys = listOf("h", "a", "i", "e", "o", "u", "b", "d", "g", "j", "l", "m"),
-        audioToSpeak = "海"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u48_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di atas tanah subur ombak gandum bergelombang.",
-        targetHanzi = "肥沃 的 黑 土地 上 麦浪 翻滚 。",
-        targetPinyin = "Féiwò de hēi tǔdì shang màilàng fāngǔn .",
-        wordChips = listOf("肥沃:Féiwò", "的:de", "黑:hēi", "土地:tǔdì", "上:shang", "麦浪:màilàng", "翻滚:fāngǔn", "。:."),
-        correctAnswer = "肥沃,的,黑,土地,上,麦浪,翻滚,。",
-        illustrationRes = 0,
-        audioToSpeak = "肥沃广袤的黑土地上丰收着沉甸甸的小麦和玉米。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u48_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "海浪 轻轻 拍打 着 金色 的 沙滩 。",
-        targetPinyin = "Hǎilàng qīngqīng pāidǎ zhe jīnsè de shātān .",
-        targetTranslation = "Ombak laut pelan memukul pantai keemasan.",
-        correctAnswer = "Hǎilàng qīngqīng pāidǎ zhe jīnsè de shātān .\n海浪 轻轻 拍打 着 金色 的 沙滩 。",
+        targetHanzi = "雨过天晴 太阳出来了 远处 的青山 显得格外 清晰",
+        targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
+        targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
         options = listOf(
-            "Hǎilàng qīngqīng pāidǎ zhe jīnsè de shātān .\n海浪 轻轻 拍打 着 金色 的 沙滩 。",
-            "Wēifēng wēiwēi chuīfú zhe nènlǜ de shùshāo .\n微风 微微 吹拂 着 嫩绿 的 树梢 。",
-            "Xìyǔ huǎnhuǎn zīrùn zhe gānzào de nítǔ .\n细雨 缓缓 滋润 着 干燥 的 泥土 。"
+            "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "海浪轻轻拍打着金色的沙滩。"
+        correctAnswer = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
+        audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (地 -> tanah daratan)
     Exercise(
         id = "u48_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "地",
-        targetPinyin = "dì",
-        targetTranslation = "tanah",
-        correctAnswer = "tanah",
-        audioToSpeak = "地",
-        pictureOptions = listOf(
-            PictureOption("u48_s3_p2_opt7_1", "tanah", "", R.drawable.art_fam_home, true),
-            PictureOption("u48_s3_p2_opt7_2", "matahari", "", R.drawable.art_sun_morning, false),
-            PictureOption("u48_s3_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u48_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中秋节 晚上全家 人坐在院子 里边吃 月饼边赏 月亮",
+        targetPinyin = "Zhōngqiūjié wǎnshangquánjiā rénzuòzàiyuànzi lǐbiānchī yuèbǐngbiānshǎng yuèliang",
+        targetTranslation = "Malam Festival Pertengahan Musim Gugur sekeluarga makan kue bulan sambil memandang bulan.",
+        options = listOf(
+            "Malam Festival Pertengahan Musim Gugur sekeluarga makan kue bulan sambil memandang bulan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Malam Festival Pertengahan Musim Gugur sekeluarga makan kue bulan sambil memandang bulan.",
+        audioToSpeak = "中秋节晚上全家人坐在院子里边吃月饼边赏月亮。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tanah -> dì)
     Exercise(
         id = "u48_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tanah / daratan bumi",
-        sentenceWithBlank = "地 (________)",
-        targetHanzi = "地",
-        targetPinyin = "dì",
-        correctAnswer = "di",
-        keyboardKeys = listOf("d", "i", "a", "e", "o", "u", "b", "g", "h", "j", "l", "m"),
-        audioToSpeak = "地"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "雨过天晴 太阳出来了 远处 的青山 显得格外 清晰",
+        targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
+        targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
+        sentenceWithBlank = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas. (arti 月亮 = ________)",
+        options = listOf("bulan", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "bulan",
+        audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Hamparan bumi merawat kehidupan yang kaya.)
     Exercise(
         id = "u48_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Bumi ini menumbuhkan kehidupan yang sangat kaya.",
-        targetHanzi = "这 片 土地 孕育 着 丰富 生命 。",
-        targetPinyin = "Zhè piàn tǔdì yùnyù zhe fēngfù shēngmìng .",
-        wordChips = listOf("这:Zhè", "片:piàn", "土地:tǔdì", "孕育:yùnyù", "着:zhe", "丰富:fēngfù", "生命:shēngmìng", "。:."),
-        correctAnswer = "这,片,土地,孕育,着,丰富,生命,。",
-        audioToSpeak = "这片土地孕育着丰富生命。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
+        targetHanzi = "雨过天晴 太阳出来了 远处 的青山 显得格外 清晰",
+        targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
+        wordChips = listOf("雨过天晴:Yǔguòtiānqíng", "太阳出来了:tàiyángchūláile", "远处:yuǎnchù", "的青山:deqīngshān", "显得格外:xiǎndegéwài", "清晰:qīngxī"),
+        correctAnswer = "雨过天晴,太阳出来了,远处,的青山,显得格外,清晰",
+        illustrationRes = 0,
+        audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Laut & Daratan)
     Exercise(
-        id = "u48_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s3_p2_m10_1", "海", "hǎi", "laut"),
-            MatchPairItem("u48_s3_p2_m10_2", "地", "dì", "tanah daratan"),
-            MatchPairItem("u48_s3_p2_m3", "沙滩", "shātān", "pantai pasir"),
-            MatchPairItem("u48_s3_p2_m4", "土地", "tǔdì", "tanah bumi")
-        )
+        id = "u48_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Malam Festival Pertengahan Musim Gugur sekeluarga makan kue bulan sambil memandang bulan.",
+        targetHanzi = "中秋节 晚上全家 人坐在院子 里边吃 月饼边赏 月亮",
+        targetPinyin = "Zhōngqiūjié wǎnshangquánjiā rénzuòzàiyuànzi lǐbiānchī yuèbǐngbiānshǎng yuèliang",
+        wordChips = listOf("中秋节:Zhōngqiūjié", "晚上全家:wǎnshangquánjiā", "人坐在院子:rénzuòzàiyuànzi", "里边吃:lǐbiānchī", "月饼边赏:yuèbǐngbiānshǎng", "月亮:yuèliang"),
+        correctAnswer = "中秋节,晚上全家,人坐在院子,里边吃,月饼边赏,月亮",
+        audioToSpeak = "中秋节晚上全家人坐在院子里边吃月饼边赏月亮。"
     )
 )

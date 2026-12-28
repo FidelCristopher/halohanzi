@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 37 - Stage 5: Tengah, Di Tengah & Kota
+ * Kosakata: 中 (zhōng), 中间 (zhōngjiān), 城市 (chéngshì)
+ */
 
 val bab37Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (街 -> jalan raya kota)
     Exercise(
         id = "u37_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "街",
-        targetPinyin = "jiē",
-        targetTranslation = "jalan kota",
-        correctAnswer = "jalan kota",
-        audioToSpeak = "街",
+        targetHanzi = "中",
+        targetPinyin = "zhōng",
+        targetTranslation = "tengah / dalam",
+        correctAnswer = "tengah / dalam",
+        audioToSpeak = "中",
         pictureOptions = listOf(
-            PictureOption("u37_s5_p1_opt1", "jalan kota", "", R.drawable.art_work_office, true),
-            PictureOption("u37_s5_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u37_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u37_s5_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
+            PictureOption("u37_s5_p1_p1_1", "tengah / dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u37_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di jalan komersial ada kedai jajanan.)
     Exercise(
         id = "u37_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di jalan komersial ada banyak kedai jajanan tradisional.",
-        targetHanzi = "商业 街 上 开 满 了 传统 小吃 店 。",
-        targetPinyin = "Shāngyè jiē shang kāi mǎn le chuántǒng xiǎochī diàn .",
-        wordChips = listOf("商业:shāngyè", "街:jiē", "上:shang", "开:kāi", "满:mǎn", "了:le", "传统:chuántǒng", "小吃:xiǎochī", "店:diàn", "。:."),
-        correctAnswer = "商业,街,上,开,满,了,传统,小吃,店,。",
-        audioToSpeak = "这条古老的商业街上开满了特色传统小吃店。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中间",
+        targetPinyin = "zhōngjiān",
+        targetTranslation = "di tengah",
+        correctAnswer = "di tengah",
+        audioToSpeak = "中间",
+        pictureOptions = listOf(
+            PictureOption("u37_s5_p1_p2_1", "di tengah", "", R.drawable.art_two_friends, true),
+            PictureOption("u37_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jalan Kota & Jalan Raya)
     Exercise(
         id = "u37_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u37_s5_p1_m1", "街", "jiē", "jalan kota"),
-            MatchPairItem("u37_s5_p1_m2", "马路", "mǎlù", "jalan raya besar"),
-            MatchPairItem("u37_s5_p1_m3", "斑马线", "bānmǎxiàn", "zebra cross"),
-            MatchPairItem("u37_s5_p1_m4", "热闹", "rènao", "ramai meriah")
+            MatchPairItem("u37_s5_p1_q3_1", "中", "zhōng", "tengah / dalam"),
+            MatchPairItem("u37_s5_p1_q3_2", "中间", "zhōngjiān", "di tengah"),
+            MatchPairItem("u37_s5_p1_q3_3", "东", "dōng", "timur"),
+            MatchPairItem("u37_s5_p1_q3_4", "东方", "dōngfāng", "arah timur")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jalan kota -> jiē)
     Exercise(
         id = "u37_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jalan kota",
-        sentenceWithBlank = "街 (________)",
-        targetHanzi = "街",
-        targetPinyin = "jiē",
-        correctAnswer = "jie",
-        keyboardKeys = listOf("j", "i", "e", "a", "o", "u", "b", "d", "g", "h", "l", "m"),
-        audioToSpeak = "街"
+        targetTranslation = "tengah / dalam",
+        sentenceWithBlank = "中 (________)",
+        targetHanzi = "中",
+        targetPinyin = "zhōng",
+        correctAnswer = "zhong",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "a", "e", "i", "u", "b", "d", "j"),
+        audioToSpeak = "中"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u37_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Murid menyeberang jalan harus lewat zebra cross.",
-        targetHanzi = "学生 过 马路 一定 要 走 斑马线 。",
-        targetPinyin = "Xuésheng guò mǎlù yídìng yào zǒu bānmǎxiàn .",
-        wordChips = listOf("学生:xuésheng", "过:guò", "马路:mǎlù", "一定:yídìng", "要:yào", "走:zǒu", "斑马线:bānmǎxiàn", "。:."),
-        correctAnswer = "学生,过,马路,一定,要,走,斑马线,。",
-        illustrationRes = 0,
-        audioToSpeak = "小学生过马路时一定要走人行横道线。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di tengah",
+        sentenceWithBlank = "中间 (________)",
+        targetHanzi = "中间",
+        targetPinyin = "zhōngjiān",
+        correctAnswer = "zhongjian",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "j", "i", "a", "e", "u", "b", "d"),
+        audioToSpeak = "中间"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u37_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "学校 门前 的 街道 非常 热闹 。",
-        targetPinyin = "Xuéxiào ménqián de jiēdào fēicháng rènao .",
-        targetTranslation = "Jalan di depan sekolah sangat ramai meriah.",
-        correctAnswer = "Xuéxiào ménqián de jiēdào fēicháng rènao .\n学校 门前 的 街道 非常 热闹 。",
+        targetHanzi = "桌子 中间 放着 花瓶",
+        targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        targetTranslation = "Di tengah meja diletakkan vas bunga.",
         options = listOf(
-            "Xuéxiào ménqián de jiēdào fēicháng rènao .\n学校 门前 的 街道 非常 热闹 。",
-            "Yīyuàn ménqián de jiēdào fēicháng ānjìng .\n医院 门前 的 街道 非常 安静 。",
-            "Chēzhàn ménqián de jiēdào fēicháng kuānkuò .\n车站 门前 的 街道 非常 宽阔 。"
+            "Di tengah meja diletakkan vas bunga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "学校门前的街道非常热闹。"
+        correctAnswer = "Di tengah meja diletakkan vas bunga.",
+        audioToSpeak = "桌子中间放着花瓶。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (马路 -> jalan raya)
     Exercise(
         id = "u37_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "马路",
-        targetPinyin = "mǎlù",
-        targetTranslation = "jalan raya",
-        correctAnswer = "jalan raya",
-        audioToSpeak = "马路",
-        pictureOptions = listOf(
-            PictureOption("u37_s5_p1_opt7_1", "jalan raya", "", R.drawable.art_work_office, true),
-            PictureOption("u37_s5_p1_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u37_s5_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u37_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座 城市 很 现代",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndài",
+        targetTranslation = "Kota ini sangat modern.",
+        options = listOf(
+            "Kota ini sangat modern.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota ini sangat modern.",
+        audioToSpeak = "这座城市很现代。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (jalan raya -> mǎlù)
     Exercise(
         id = "u37_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jalan raya",
-        sentenceWithBlank = "马路 (________)",
-        targetHanzi = "马路",
-        targetPinyin = "mǎlù",
-        correctAnswer = "malu",
-        keyboardKeys = listOf("m", "a", "l", "u", "e", "i", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "马路"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "桌子 中间 放着 花瓶",
+        targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        targetTranslation = "Di tengah meja diletakkan vas bunga.",
+        sentenceWithBlank = "Di tengah meja diletakkan vas bunga. (arti 中 = ________)",
+        options = listOf("tengah", "timur", "arah timur", "barat"),
+        correctAnswer = "tengah",
+        audioToSpeak = "桌子中间放着花瓶。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mobil di jalan raya berjalan sangat tertib.)
     Exercise(
         id = "u37_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mobil di jalan raya melaju sangat tertib.",
-        targetHanzi = "马路 上 的 汽车 跑 得 很 有序 。",
-        targetPinyin = "Mǎlù shang de qìchē pǎo de hěn yǒuxù .",
-        wordChips = listOf("马路:mǎlù", "上:shang", "的:de", "汽车:qìchē", "跑:pǎo", "得:de", "很:hěn", "有序:yǒuxù", "。:."),
-        correctAnswer = "马路,上,的,汽车,跑,得,很,有序,。",
-        audioToSpeak = "马路上的汽车跑得很有序。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di tengah meja diletakkan vas bunga.",
+        targetHanzi = "桌子 中间 放着 花瓶",
+        targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        wordChips = listOf("桌子:Zhuōzi", "中间:zhōngjiān", "放着:fàngzhe", "花瓶:huāpíng"),
+        correctAnswer = "桌子,中间,放着,花瓶",
+        illustrationRes = 0,
+        audioToSpeak = "桌子中间放着花瓶。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jalan Kota & Jalan Raya)
     Exercise(
-        id = "u37_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u37_s5_p1_m10_1", "街", "jiē", "jalan kota"),
-            MatchPairItem("u37_s5_p1_m10_2", "马路", "mǎlù", "jalan raya"),
-            MatchPairItem("u37_s5_p1_m3", "汽车", "qìchē", "mobil"),
-            MatchPairItem("u37_s5_p1_m4", "小吃", "xiǎochī", "jajanan")
-        )
+        id = "u37_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kota ini sangat modern.",
+        targetHanzi = "这座 城市 很 现代",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndài",
+        wordChips = listOf("这座:Zhèzuò", "城市:chéngshì", "很:hěn", "现代:xiàndài"),
+        correctAnswer = "这座,城市,很,现代",
+        audioToSpeak = "这座城市很现代。"
     )
 )
 
 val bab37Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (路口 -> persimpangan jalan)
     Exercise(
         id = "u37_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "路口",
-        targetPinyin = "lùkǒu",
-        targetTranslation = "persimpangan jalan",
-        correctAnswer = "persimpangan jalan",
-        audioToSpeak = "路口",
+        targetHanzi = "中间",
+        targetPinyin = "zhōngjiān",
+        targetTranslation = "di tengah",
+        correctAnswer = "di tengah",
+        audioToSpeak = "中间",
         pictureOptions = listOf(
-            PictureOption("u37_s5_p2_opt1", "persimpangan jalan", "", R.drawable.ic_pos_arrive, true),
-            PictureOption("u37_s2_p2_opt2", "gedung", "", R.drawable.art_work_office, false),
-            PictureOption("u37_s5_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u37_s5_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u37_s5_p2_p1_1", "di tengah", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u37_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Mobil rusak, supir menepikan di tepi jalan.)
     Exercise(
         id = "u37_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mobil rusak, pengemudi memarkir mobil di tepi jalan.",
-        targetHanzi = "车 坏 了 ， 司机 把 车 停 在 路边 。",
-        targetPinyin = "Chē huài le , sījī bǎ chē tíng zài lùbiān .",
-        wordChips = listOf("车:chē", "坏:huài", "了:le", "，:,", "司机:sījī", "把:bǎ", "车:chē", "停:tíng", "在:zài", "路边:lùbiān", "。:."),
-        correctAnswer = "车,坏,了,，,司机,把,车,停,在,路边,。",
-        audioToSpeak = "车坏了，司机先把汽车平稳停在路边。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "城市",
+        targetPinyin = "chéngshì",
+        targetTranslation = "kota",
+        correctAnswer = "kota",
+        audioToSpeak = "城市",
+        pictureOptions = listOf(
+            PictureOption("u37_s5_p2_p2_1", "kota", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u37_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Tepi Jalan & Persimpangan)
     Exercise(
         id = "u37_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u37_s5_p2_m1", "路边", "lùbiān", "pinggir / tepi jalan"),
-            MatchPairItem("u37_s5_p2_m2", "路口", "lùkǒu", "persimpangan jalan"),
-            MatchPairItem("u37_s5_p2_m3", "司机", "sījī", "supir / pengemudi"),
-            MatchPairItem("u37_s5_p2_m4", "右转", "yòuzhuǎn", "belok kanan")
+            MatchPairItem("u37_s5_p2_q3_1", "中间", "zhōngjiān", "di tengah"),
+            MatchPairItem("u37_s5_p2_q3_2", "城市", "chéngshì", "kota"),
+            MatchPairItem("u37_s5_p2_q3_3", "东", "dōng", "timur"),
+            MatchPairItem("u37_s5_p2_q3_4", "东方", "dōngfāng", "arah timur")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tepi jalan -> lùbiān)
     Exercise(
         id = "u37_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pinggir / tepi jalan",
-        sentenceWithBlank = "路边 (________)",
-        targetHanzi = "路边",
-        targetPinyin = "lùbiān",
-        correctAnswer = "lubian",
-        keyboardKeys = listOf("l", "u", "b", "i", "a", "n", "e", "o", "d", "g", "h", "j"),
-        audioToSpeak = "路边"
+        targetTranslation = "di tengah",
+        sentenceWithBlank = "中间 (________)",
+        targetHanzi = "中间",
+        targetPinyin = "zhōngjiān",
+        correctAnswer = "zhongjian",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "j", "i", "a", "e", "u", "b", "d"),
+        audioToSpeak = "中间"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u37_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di persimpangan depan belok kanan bisa sampai.",
-        targetHanzi = "在 前面 十字 路口 向 右 转 就 能 到 。",
-        targetPinyin = "Zài qiánmiàn shízì lùkǒu xiàng yòu zhuǎn jiù néng dào .",
-        wordChips = listOf("在:zài", "前面:qiánmiàn", "十字:shízì", "路口:lùkǒu", "向:xiàng", "右:yòu", "转:zhuǎn", "就:jiù", "能:néng", "到:dào", "。:."),
-        correctAnswer = "在,前面,十字,路口,向,右,转,就,能,到,。",
-        illustrationRes = 0,
-        audioToSpeak = "在前面的十字路口向右转就能看到医院。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kota",
+        sentenceWithBlank = "城市 (________)",
+        targetHanzi = "城市",
+        targetPinyin = "chéngshì",
+        correctAnswer = "chengshi",
+        keyboardKeys = listOf("c", "h", "e", "n", "g", "s", "i", "a", "o", "u", "b", "d"),
+        audioToSpeak = "城市"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u37_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "在 红绿灯 路口 必须 遵守 规则 。",
-        targetPinyin = "Zài hónglǜdēng lùkǒu bìxū zūnshǒu guīzé .",
-        targetTranslation = "Di persimpangan lampu lalu lintas harus taat aturan.",
-        correctAnswer = "Zài hónglǜdēng lùkǒu bìxū zūnshǒu guīzé .\n在 红绿灯 路口 必须 遵守 规则 。",
+        targetHanzi = "请站在 队伍中间 方便 大家 一起拍 合照",
+        targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
+        targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
         options = listOf(
-            "Zài hónglǜdēng lùkǒu bìxū zūnshǒu guīzé .\n在 红绿灯 路口 必须 遵守 规则 。",
-            "Zài rénxínghéngdào xiànshang bìxū zhùyì ānquán .\n在 人行横道 线上 必须 注意 安全 。",
-            "Zài gōnggòngqìchē zhàntái bìxū páiduì shàngchē .\n在 公共汽车 站台 必须 排队 上车 。"
+            "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "在红绿灯路口必须遵守规则。"
+        correctAnswer = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
+        audioToSpeak = "请站在队伍中间方便大家一起拍合照。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (路边 -> pinggir jalan)
     Exercise(
         id = "u37_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "路边",
-        targetPinyin = "lùbiān",
-        targetTranslation = "pinggir jalan",
-        correctAnswer = "pinggir jalan",
-        audioToSpeak = "路边",
-        pictureOptions = listOf(
-            PictureOption("u37_s5_p2_opt7_1", "pinggir jalan", "", R.drawable.art_fam_home, true),
-            PictureOption("u37_s5_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u37_s5_p2_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u37_s5_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座海滨 城市交通 便利 环境也 非常 干净",
+        targetPinyin = "Zhèzuòhǎibīn chéngshìjiāotōng biànlì huánjìngyě fēicháng gānjìng",
+        targetTranslation = "Kota pesisir ini transportasinya praktis dan lingkungannya sangat bersih.",
+        options = listOf(
+            "Kota pesisir ini transportasinya praktis dan lingkungannya sangat bersih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota pesisir ini transportasinya praktis dan lingkungannya sangat bersih.",
+        audioToSpeak = "这座海滨城市交通便利环境也非常干净。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (persimpangan -> lùkǒu)
     Exercise(
         id = "u37_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "persimpangan jalan",
-        sentenceWithBlank = "路口 (________)",
-        targetHanzi = "路口",
-        targetPinyin = "lùkǒu",
-        correctAnswer = "lukou",
-        keyboardKeys = listOf("l", "u", "k", "o", "a", "e", "i", "b", "d", "g", "h", "j"),
-        audioToSpeak = "路口"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请站在 队伍中间 方便 大家 一起拍 合照",
+        targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
+        targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
+        sentenceWithBlank = "Silakan berdiri di tengah barisan agar mudah berfoto bersama. (arti 中间 = ________)",
+        options = listOf("di tengah", "timur", "arah timur", "barat"),
+        correctAnswer = "di tengah",
+        audioToSpeak = "请站在队伍中间方便大家一起拍合照。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di tepi jalan ditanami pohon hijau.)
     Exercise(
         id = "u37_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di pinggir jalan ditanami pohon-pohon yang hijau.",
-        targetHanzi = "马路 边 上 种 满 了 绿 树 。",
-        targetPinyin = "Mǎlù biān shang zhòng mǎn le lǜ shù .",
-        wordChips = listOf("马路:mǎlù", "边:biān", "上:shang", "种:zhòng", "满:mǎn", "了:le", "绿:lǜ", "树:shù", "。:."),
-        correctAnswer = "马路,边,上,种,满,了,绿,树,。",
-        audioToSpeak = "马路边上种满了绿树。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
+        targetHanzi = "请站在 队伍中间 方便 大家 一起拍 合照",
+        targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
+        wordChips = listOf("请站在:Qǐngzhànzài", "队伍中间:duìwuzhōngjiān", "方便:fāngbiàn", "大家:dàjiā", "一起拍:yìqǐpāi", "合照:hézhào"),
+        correctAnswer = "请站在,队伍中间,方便,大家,一起拍,合照",
+        illustrationRes = 0,
+        audioToSpeak = "请站在队伍中间方便大家一起拍合照。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Wilayah & Arah Bab 37)
     Exercise(
-        id = "u37_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u37_s5_p2_m10_1", "东方", "dōngfāng", "timur"),
-            MatchPairItem("u37_s5_p2_m10_2", "南方", "nánfāng", "selatan"),
-            MatchPairItem("u37_s5_p2_m3", "城市", "chéngshì", "kota"),
-            MatchPairItem("u37_s5_p2_m4", "路口", "lùkǒu", "persimpangan jalan")
-        )
+        id = "u37_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kota pesisir ini transportasinya praktis dan lingkungannya sangat bersih.",
+        targetHanzi = "这座海滨 城市交通 便利 环境也 非常 干净",
+        targetPinyin = "Zhèzuòhǎibīn chéngshìjiāotōng biànlì huánjìngyě fēicháng gānjìng",
+        wordChips = listOf("这座海滨:Zhèzuòhǎibīn", "城市交通:chéngshìjiāotōng", "便利:biànlì", "环境也:huánjìngyě", "非常:fēicháng", "干净:gānjìng"),
+        correctAnswer = "这座海滨,城市交通,便利,环境也,非常,干净",
+        audioToSpeak = "这座海滨城市交通便利环境也非常干净。"
     )
 )

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 43 - Stage 6: Memperhatikan, Tentang & Berkaitan
+ * Kosakata: 关注 (guānzhù), 关于 (guānyú), 有关 (yǒuguān)
+ */
+
+val bab43Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u43_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关注",
+        targetPinyin = "guānzhù",
+        targetTranslation = "menaruh perhatian / follow",
+        correctAnswer = "menaruh perhatian / follow",
+        audioToSpeak = "关注",
+        pictureOptions = listOf(
+            PictureOption("u43_s6_p1_p1_1", "menaruh perhatian / follow", "", R.drawable.art_edu_study, true),
+            PictureOption("u43_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关于",
+        targetPinyin = "guānyú",
+        targetTranslation = "tentang / mengenai",
+        correctAnswer = "tentang / mengenai",
+        audioToSpeak = "关于",
+        pictureOptions = listOf(
+            PictureOption("u43_s6_p1_p2_1", "tentang / mengenai", "", R.drawable.art_tour_travel, true),
+            PictureOption("u43_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u43_s6_p1_q3_1", "关注", "guānzhù", "menaruh perhatian / follow"),
+            MatchPairItem("u43_s6_p1_q3_2", "关于", "guānyú", "tentang / mengenai"),
+            MatchPairItem("u43_s6_p1_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s6_p1_q3_4", "电子书", "diànzǐshū", "buku elektronik")
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menaruh perhatian / follow",
+        sentenceWithBlank = "关注 (________)",
+        targetHanzi = "关注",
+        targetPinyin = "guānzhù",
+        correctAnswer = "guanzhu",
+        keyboardKeys = listOf("g", "u", "a", "n", "z", "h", "e", "i", "o", "b", "d", "j"),
+        audioToSpeak = "关注"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tentang / mengenai",
+        sentenceWithBlank = "关于 (________)",
+        targetHanzi = "关于",
+        targetPinyin = "guānyú",
+        correctAnswer = "guanyu",
+        keyboardKeys = listOf("g", "u", "a", "n", "y", "e", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关于"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家 很 关注 环保 问题",
+        targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
+        options = listOf(
+            "Semua orang sangat memperhatikan isu lingkungan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua orang sangat memperhatikan isu lingkungan.",
+        audioToSpeak = "大家很关注环保问题。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本 书是 关于 历史 的",
+        targetPinyin = "Zhèběn shūshì guānyú lìshǐ de",
+        targetTranslation = "Buku ini adalah tentang sejarah.",
+        options = listOf(
+            "Buku ini adalah tentang sejarah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Buku ini adalah tentang sejarah.",
+        audioToSpeak = "这本书是关于历史的。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大家 很 关注 环保 问题",
+        targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
+        sentenceWithBlank = "Semua orang sangat memperhatikan isu lingkungan. (arti 关注 = ________)",
+        options = listOf("menaruh perhatian", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "menaruh perhatian",
+        audioToSpeak = "大家很关注环保问题。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
+        targetHanzi = "大家 很 关注 环保 问题",
+        targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        wordChips = listOf("大家:Dàjiā", "很:hěn", "关注:guānzhù", "环保:huánbǎo", "问题:wèntí"),
+        correctAnswer = "大家,很,关注,环保,问题",
+        illustrationRes = 0,
+        audioToSpeak = "大家很关注环保问题。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Buku ini adalah tentang sejarah.",
+        targetHanzi = "这本 书是 关于 历史 的",
+        targetPinyin = "Zhèběn shūshì guānyú lìshǐ de",
+        wordChips = listOf("这本:Zhèběn", "书是:shūshì", "关于:guānyú", "历史:lìshǐ", "的:de"),
+        correctAnswer = "这本,书是,关于,历史,的",
+        audioToSpeak = "这本书是关于历史的。"
+    )
+)
+
+val bab43Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u43_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关于",
+        targetPinyin = "guānyú",
+        targetTranslation = "tentang / mengenai",
+        correctAnswer = "tentang / mengenai",
+        audioToSpeak = "关于",
+        pictureOptions = listOf(
+            PictureOption("u43_s6_p2_p1_1", "tentang / mengenai", "", R.drawable.art_two_friends, true),
+            PictureOption("u43_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有关",
+        targetPinyin = "yǒuguān",
+        targetTranslation = "berkaitan / relevan",
+        correctAnswer = "berkaitan / relevan",
+        audioToSpeak = "有关",
+        pictureOptions = listOf(
+            PictureOption("u43_s6_p2_p2_1", "berkaitan / relevan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u43_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u43_s6_p2_q3_1", "关于", "guānyú", "tentang / mengenai"),
+            MatchPairItem("u43_s6_p2_q3_2", "有关", "yǒuguān", "berkaitan / relevan"),
+            MatchPairItem("u43_s6_p2_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s6_p2_q3_4", "电子书", "diànzǐshū", "buku elektronik")
+        )
+    ),
+    Exercise(
+        id = "u43_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tentang / mengenai",
+        sentenceWithBlank = "关于 (________)",
+        targetHanzi = "关于",
+        targetPinyin = "guānyú",
+        correctAnswer = "guanyu",
+        keyboardKeys = listOf("g", "u", "a", "n", "y", "e", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "关于"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berkaitan / relevan",
+        sentenceWithBlank = "有关 (________)",
+        targetHanzi = "有关",
+        targetPinyin = "yǒuguān",
+        correctAnswer = "youguan",
+        keyboardKeys = listOf("y", "o", "u", "g", "a", "n", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "有关"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "关于明早的 行程 安排请 关注 群里的 最新通知",
+        targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
+        targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
+        options = listOf(
+            "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
+        audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这篇报道 详细介绍 了与 人工智能 有关的 最新进展",
+        targetPinyin = "Zhèpiānbàodào xiángxìjièshào leyǔ réngōngzhìnéng yǒuguānde zuìxīnjìnzhǎn",
+        targetTranslation = "Laporan ini mengulas rinci perkembangan terbaru yang berkaitan dengan AI.",
+        options = listOf(
+            "Laporan ini mengulas rinci perkembangan terbaru yang berkaitan dengan AI.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Laporan ini mengulas rinci perkembangan terbaru yang berkaitan dengan AI.",
+        audioToSpeak = "这篇报道详细介绍了与人工智能有关的最新进展。"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "关于明早的 行程 安排请 关注 群里的 最新通知",
+        targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
+        targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
+        sentenceWithBlank = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup. (arti 关于 = ________)",
+        options = listOf("tentang", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "tentang",
+        audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
+        targetHanzi = "关于明早的 行程 安排请 关注 群里的 最新通知",
+        targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
+        wordChips = listOf("关于明早的:Guānyúmíngzǎode", "行程:xíngchéng", "安排请:ānpáiqǐng", "关注:guānzhù", "群里的:qúnlǐde", "最新通知:zuìxīntōngzhī"),
+        correctAnswer = "关于明早的,行程,安排请,关注,群里的,最新通知",
+        illustrationRes = 0,
+        audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"
+    ),
+    Exercise(
+        id = "u43_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Laporan ini mengulas rinci perkembangan terbaru yang berkaitan dengan AI.",
+        targetHanzi = "这篇报道 详细介绍 了与 人工智能 有关的 最新进展",
+        targetPinyin = "Zhèpiānbàodào xiángxìjièshào leyǔ réngōngzhìnéng yǒuguānde zuìxīnjìnzhǎn",
+        wordChips = listOf("这篇报道:Zhèpiānbàodào", "详细介绍:xiángxìjièshào", "了与:leyǔ", "人工智能:réngōngzhìnéng", "有关的:yǒuguānde", "最新进展:zuìxīnjìnzhǎn"),
+        correctAnswer = "这篇报道,详细介绍,了与,人工智能,有关的,最新进展",
+        audioToSpeak = "这篇报道详细介绍了与人工智能有关的最新进展。"
+    )
+)

@@ -1,15 +1,170 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 42 - Stage 3: Bisa/Akan, Setuju & Memutuskan
+ * Kosakata: 会 (huì), 同意 (tóngyì), 决定 (juédìng)
+ */
 
 val bab42Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (决定 -> memutuskan)
     Exercise(
         id = "u42_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "会",
+        targetPinyin = "huì",
+        targetTranslation = "bisa / akan",
+        correctAnswer = "bisa / akan",
+        audioToSpeak = "会",
+        pictureOptions = listOf(
+            PictureOption("u42_s3_p1_p1_1", "bisa / akan", "", R.drawable.art_two_friends, true),
+            PictureOption("u42_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同意",
+        targetPinyin = "tóngyì",
+        targetTranslation = "setuju",
+        correctAnswer = "setuju",
+        audioToSpeak = "同意",
+        pictureOptions = listOf(
+            PictureOption("u42_s3_p1_p2_1", "setuju", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u42_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u42_s3_p1_q3_1", "会", "huì", "bisa / akan"),
+            MatchPairItem("u42_s3_p1_q3_2", "同意", "tóngyì", "setuju"),
+            MatchPairItem("u42_s3_p1_q3_3", "办公室", "bàngōngshì", "ruang kantor"),
+            MatchPairItem("u42_s3_p1_q3_4", "同事", "tóngshì", "rekan kerja")
+        )
+    ),
+    Exercise(
+        id = "u42_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bisa / akan",
+        sentenceWithBlank = "会 (________)",
+        targetHanzi = "会",
+        targetPinyin = "huì",
+        correctAnswer = "hui",
+        keyboardKeys = listOf("h", "u", "i", "a", "e", "o", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "会"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "setuju",
+        sentenceWithBlank = "同意 (________)",
+        targetHanzi = "同意",
+        targetPinyin = "tóngyì",
+        correctAnswer = "tongyi",
+        keyboardKeys = listOf("t", "o", "n", "g", "y", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "同意"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家 都 同意 这个 方案",
+        targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        targetTranslation = "Semua orang setuju dengan rencana ini.",
+        options = listOf(
+            "Semua orang setuju dengan rencana ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua orang setuju dengan rencana ini.",
+        audioToSpeak = "大家都同意这个方案。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 决定 接受 这份 工作",
+        targetPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
+        targetTranslation = "Saya memutuskan menerima pekerjaan ini.",
+        options = listOf(
+            "Saya memutuskan menerima pekerjaan ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya memutuskan menerima pekerjaan ini.",
+        audioToSpeak = "我决定接受这份工作。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大家 都 同意 这个 方案",
+        targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        targetTranslation = "Semua orang setuju dengan rencana ini.",
+        sentenceWithBlank = "Semua orang setuju dengan rencana ini. (arti 会 = ________)",
+        options = listOf("bisa", "ruang kantor", "rekan kerja", "manajer"),
+        correctAnswer = "bisa",
+        audioToSpeak = "大家都同意这个方案。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semua orang setuju dengan rencana ini.",
+        targetHanzi = "大家 都 同意 这个 方案",
+        targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        wordChips = listOf("大家:Dàjiā", "都:dōu", "同意:tóngyì", "这个:zhègè", "方案:fāngàn"),
+        correctAnswer = "大家,都,同意,这个,方案",
+        illustrationRes = 0,
+        audioToSpeak = "大家都同意这个方案。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya memutuskan menerima pekerjaan ini.",
+        targetHanzi = "我 决定 接受 这份 工作",
+        targetPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
+        wordChips = listOf("我:Wǒ", "决定:juédìng", "接受:jiēshòu", "这份:zhèfèn", "工作:gōngzuò"),
+        correctAnswer = "我,决定,接受,这份,工作",
+        audioToSpeak = "我决定接受这份工作。"
+    )
+)
+
+val bab42Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u42_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同意",
+        targetPinyin = "tóngyì",
+        targetTranslation = "setuju",
+        correctAnswer = "setuju",
+        audioToSpeak = "同意",
+        pictureOptions = listOf(
+            PictureOption("u42_s3_p2_p1_1", "setuju", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u42_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "决定",
@@ -18,43 +173,38 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "memutuskan",
         audioToSpeak = "决定",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p1_opt1", "memutuskan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u42_s3_p1_opt2", "pimpinan", "", R.drawable.art_work_gentleman, false),
-            PictureOption("u42_s3_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u42_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u42_s3_p2_p2_1", "memutuskan", "", R.drawable.art_edu_study, true),
+            PictureOption("u42_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Perusahaan memutuskan menerima sarannya.)
     Exercise(
-        id = "u42_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Perusahaan memutuskan menerima sarannya.",
-        targetHanzi = "公司 最终 决定 采纳 他 的 建议 。",
-        targetPinyin = "Gōngsī zuìzhōng juédìng cǎinà tā de jiànyì .",
-        wordChips = listOf("公司:gōngsī", "最终:zuìzhōng", "决定:juédìng", "采纳:cǎinà", "他:tā", "的:de", "建议:jiànyì", "。:."),
-        correctAnswer = "公司,最终,决定,采纳,他,的,建议,。",
-        audioToSpeak = "经过慎重考虑，公司最终决定采纳他的建议。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Memutuskan & Menyelesaikan)
-    Exercise(
-        id = "u42_s3_p1_q3",
+        id = "u42_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u42_s3_p1_m1", "决定", "juédìng", "memutuskan"),
-            MatchPairItem("u42_s3_p1_m2", "完成", "wánchéng", "menyelesaikan"),
-            MatchPairItem("u42_s3_p1_m3", "任务", "rènwu", "tugas dinas"),
-            MatchPairItem("u42_s3_p1_m4", "提前", "tíqián", "lebih awal")
+            MatchPairItem("u42_s3_p2_q3_1", "同意", "tóngyì", "setuju"),
+            MatchPairItem("u42_s3_p2_q3_2", "决定", "juédìng", "memutuskan"),
+            MatchPairItem("u42_s3_p2_q3_3", "办公室", "bàngōngshì", "ruang kantor"),
+            MatchPairItem("u42_s3_p2_q3_4", "同事", "tóngshì", "rekan kerja")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memutuskan -> juédìng)
     Exercise(
-        id = "u42_s3_p1_q4",
+        id = "u42_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "setuju",
+        sentenceWithBlank = "同意 (________)",
+        targetHanzi = "同意",
+        targetPinyin = "tóngyì",
+        correctAnswer = "tongyi",
+        keyboardKeys = listOf("t", "o", "n", "g", "y", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "同意"
+    ),
+    Exercise(
+        id = "u42_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "memutuskan",
@@ -65,245 +215,71 @@ val bab42Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("j", "u", "e", "d", "i", "n", "g", "a", "o", "b", "h", "l"),
         audioToSpeak = "决定"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u42_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tim menyelesaikan tugas ini lebih awal.",
-        targetHanzi = "团队 提前 完成 了 这 项 任务 。",
-        targetPinyin = "Tuánduì tíqián wánchéng le zhè xiàng rènwu .",
-        wordChips = listOf("团队:tuánduì", "提前:tíqián", "完成:wánchéng", "了:le", "这:zhè", "项:xiàng", "任务:rènwu", "。:."),
-        correctAnswer = "团队,提前,完成,了,这,项,任务,。",
-        illustrationRes = 0,
-        audioToSpeak = "项目团队提前两天高质量完成了这项重要任务。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u42_s3_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 决定 从 今天 开始 学习 汉语 。",
-        targetPinyin = "Wǒ juédìng cóng jīntiān kāishǐ xuéxí Hànyǔ .",
-        targetTranslation = "Saya memutuskan mulai hari ini belajar bahasa Mandarin.",
-        correctAnswer = "Wǒ juédìng cóng jīntiān kāishǐ xuéxí Hànyǔ .\n我 决定 从 今天 开始 学习 汉语 。",
-        options = listOf(
-            "Wǒ juédìng cóng jīntiān kāishǐ xuéxí Hànyǔ .\n我 决定 从 今天 开始 学习 汉语 。",
-            "Tā juédìng cóng míngtiān kāishǐ duànliàn shēntǐ .\n他 决定 从 明天 开始 锻炼 身体 。",
-            "Dàjiā juédìng cóng xiàzhōu kāishǐ zhěnglǐ dàng'àn .\n大家 决定 从 下周 开始 整理 档案 。"
-        ),
-        audioToSpeak = "我决定从今天开始学习汉语。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (完成 -> menyelesaikan)
-    Exercise(
-        id = "u42_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "完成",
-        targetPinyin = "wánchéng",
-        targetTranslation = "menyelesaikan",
-        correctAnswer = "menyelesaikan",
-        audioToSpeak = "完成",
-        pictureOptions = listOf(
-            PictureOption("u42_s3_p1_opt7_1", "menyelesaikan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u42_s3_p1_opt7_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u42_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u42_s3_p1_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (menyelesaikan -> wánchéng)
-    Exercise(
-        id = "u42_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menyelesaikan",
-        sentenceWithBlank = "完成 (________)",
-        targetHanzi = "完成",
-        targetPinyin = "wánchéng",
-        correctAnswer = "wancheng",
-        keyboardKeys = listOf("w", "a", "n", "c", "h", "e", "g", "i", "o", "u", "b", "d"),
-        audioToSpeak = "完成"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Dia tepat waktu menyelesaikan pekerjaan hari ini.)
-    Exercise(
-        id = "u42_s3_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia menyelesaikan pekerjaan departemen hari ini tepat waktu.",
-        targetHanzi = "他 按时 完成 了 今天的 部门 工作 。",
-        targetPinyin = "Tā ànshí wánchéng le jīntiānde bùmén gōngzuò .",
-        wordChips = listOf("他:tā", "按时:ànshí", "完成:wánchéng", "了:le", "今天的:jīntiānde", "部门:bùmén", "工作:gōngzuò", "。:."),
-        correctAnswer = "他,按时,完成,了,今天的,部门,工作,。",
-        audioToSpeak = "他按时完成了今天的部门工作。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Putus & Selesai)
-    Exercise(
-        id = "u42_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u42_s3_p1_m10_1", "决定", "juédìng", "keputusan"),
-            MatchPairItem("u42_s3_p1_m10_2", "完成", "wánchéng", "menyelesaikan"),
-            MatchPairItem("u42_s3_p1_m3", "按时", "ànshí", "tepat waktu"),
-            MatchPairItem("u42_s3_p1_m4", "团队", "tuánduì", "tim kerja")
-        )
-    )
-)
-
-val bab42Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (努力 -> berusaha keras)
-    Exercise(
-        id = "u42_s3_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "努力",
-        targetPinyin = "nǔlì",
-        targetTranslation = "berusaha keras",
-        correctAnswer = "berusaha keras",
-        audioToSpeak = "努力",
-        pictureOptions = listOf(
-            PictureOption("u42_s3_p2_opt1", "berusaha keras", "", R.drawable.ic_work_busy, true),
-            PictureOption("u42_s3_p2_opt2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u42_s3_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u42_s3_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Pekerjaan ini syarat bahasanya tinggi.)
-    Exercise(
-        id = "u42_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pekerjaan ini menuntut kemampuan bahasa yang tinggi.",
-        targetHanzi = "这 份 工作 对 语言 有 高 要求 。",
-        targetPinyin = "Zhè fèn gōngzuò duì yǔyán yǒu gāo yāoqiú .",
-        wordChips = listOf("这:zhè", "份:fèn", "工作:gōngzuò", "对:duì", "语言:yǔyán", "有:yǒu", "高:gāo", "要求:yāoqiú", "。:."),
-        correctAnswer = "这,份,工作,对,语言,有,高,要求,。",
-        audioToSpeak = "这份工作对应聘者的英语交流能力有很高要求。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Syarat & Berusaha)
-    Exercise(
-        id = "u42_s3_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u42_s3_p2_m1", "要求", "yāoqiú", "syarat / tuntutan"),
-            MatchPairItem("u42_s3_p2_m2", "努力", "nǔlì", "berusaha keras"),
-            MatchPairItem("u42_s3_p2_m3", "岗位", "gǎngwèi", "posisi kerja"),
-            MatchPairItem("u42_s3_p2_m4", "奋斗", "fèndòu", "berjuang")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (syarat -> yāoqiú)
-    Exercise(
-        id = "u42_s3_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "syarat / tuntutan",
-        sentenceWithBlank = "要求 (________)",
-        targetHanzi = "要求",
-        targetPinyin = "yāoqiú",
-        correctAnswer = "yaoqiu",
-        keyboardKeys = listOf("y", "a", "o", "q", "i", "u", "e", "b", "d", "g", "h", "j"),
-        audioToSpeak = "要求"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u42_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kaum muda harus berusaha keras di posisinya.",
-        targetHanzi = "年轻 人 应该 在 岗位 努力 工作 。",
-        targetPinyin = "Niánqīng rén yīnggāi zài gǎngwèi nǔlì gōngzuò .",
-        wordChips = listOf("年轻:niánqīng", "人:rén", "应该:yīnggāi", "在:zài", "岗位:gǎngwèi", "努力:nǔlì", "工作:gōngzuò", "。:."),
-        correctAnswer = "年轻,人,应该,在,岗位,努力,工作,。",
-        illustrationRes = 0,
-        audioToSpeak = "年轻人应该立足本职岗位，努力奋斗拼搏。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u42_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "老师 要求 同学 们 按时 到 教室 。",
-        targetPinyin = "Lǎoshī yāoqiú tóngxué men ànshí dào jiàoshì .",
-        targetTranslation = "Guru menuntut agar semua murid datang tepat waktu ke kelas.",
-        correctAnswer = "Lǎoshī yāoqiú tóngxué men ànshí dào jiàoshì .\n老师 要求 同学 们 按时 到 教室 。",
+        targetHanzi = "经过认真 讨论团队 最终决定 下周 启动新 项目",
+        targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
+        targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
         options = listOf(
-            "Lǎoshī yāoqiú tóngxué men ànshí dào jiàoshì .\n老师 要求 同学 们 按时 到 教室 。",
-            "Lǐngdǎo yāoqiú yuángōng men ànshí dào huìyìshì .\n领导 要求 员工 们 按时 到 会议室 。",
-            "Jiàoliàn yāoqiú duìyuán men zhǔnshí dào tǐyùguǎn .\n教练 要求 队员 们 准时 到 体育馆 。"
+            "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "老师要求同学们按时到教室。"
+        correctAnswer = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
+        audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (要求 -> syarat / tuntutan)
     Exercise(
         id = "u42_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "要求",
-        targetPinyin = "yāoqiú",
-        targetTranslation = "syarat",
-        correctAnswer = "syarat",
-        audioToSpeak = "要求",
-        pictureOptions = listOf(
-            PictureOption("u42_s3_p2_opt7_1", "syarat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u42_s3_p2_opt7_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u42_s3_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u42_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "相信只要 齐心协力 我们 一定会 圆满实现 目标",
+        targetPinyin = "Xiāngxìnzhǐyào qíxīnxiélì wǒmen yídìnghuì yuánmǎnshíxiàn mùbiāo",
+        targetTranslation = "Percayalah asalkan kompak bekerja sama kita pasti akan mencapai target.",
+        options = listOf(
+            "Percayalah asalkan kompak bekerja sama kita pasti akan mencapai target.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Percayalah asalkan kompak bekerja sama kita pasti akan mencapai target.",
+        audioToSpeak = "相信只要齐心协力我们一定会圆满实现目标。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berusaha keras -> nǔlì)
     Exercise(
         id = "u42_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berusaha keras",
-        sentenceWithBlank = "努力 (________)",
-        targetHanzi = "努力",
-        targetPinyin = "nǔlì",
-        correctAnswer = "nuli",
-        keyboardKeys = listOf("n", "u", "l", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "努力"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "经过认真 讨论团队 最终决定 下周 启动新 项目",
+        targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
+        targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
+        sentenceWithBlank = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan. (arti 同意 = ________)",
+        options = listOf("setuju", "ruang kantor", "rekan kerja", "manajer"),
+        correctAnswer = "setuju",
+        audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Asalkan kita berusaha impian bisa terwujud.)
     Exercise(
         id = "u42_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Asalkan kita berusaha, cita-cita bisa terwujud.",
-        targetHanzi = "只要 我们 努力 ， 梦想 就能 实现 。",
-        targetPinyin = "Zhǐyào wǒmen nǔlì , mèngxiǎng jiùnéng shíxiàn .",
-        wordChips = listOf("只要:zhǐyào", "我们:wǒmen", "努力:nǔlì", "，:,", "梦想:mèngxiǎng", "就能:jiùnéng", "实现:shíxiàn", "。:."),
-        correctAnswer = "只要,我们,努力,，,梦想,就能,实现,。",
-        audioToSpeak = "只要我们努力，梦想就能实现。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
+        targetHanzi = "经过认真 讨论团队 最终决定 下周 启动新 项目",
+        targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
+        wordChips = listOf("经过认真:Jīngguòrènzhēn", "讨论团队:tǎolùntuánduì", "最终决定:zuìzhōngjuédìng", "下周:xiàzhōu", "启动新:qǐdòngxīn", "项目:xiàngmù"),
+        correctAnswer = "经过认真,讨论团队,最终决定,下周,启动新,项目",
+        illustrationRes = 0,
+        audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Syarat & Usaha)
     Exercise(
-        id = "u42_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u42_s3_p2_m10_1", "要求", "yāoqiú", "persyaratan"),
-            MatchPairItem("u42_s3_p2_m10_2", "努力", "nǔlì", "rajin berusaha"),
-            MatchPairItem("u42_s3_p2_m3", "梦想", "mèngxiǎng", "cita-cita"),
-            MatchPairItem("u42_s3_p2_m4", "实现", "shíxiàn", "terwujud")
-        )
+        id = "u42_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Percayalah asalkan kompak bekerja sama kita pasti akan mencapai target.",
+        targetHanzi = "相信只要 齐心协力 我们 一定会 圆满实现 目标",
+        targetPinyin = "Xiāngxìnzhǐyào qíxīnxiélì wǒmen yídìnghuì yuánmǎnshíxiàn mùbiāo",
+        wordChips = listOf("相信只要:Xiāngxìnzhǐyào", "齐心协力:qíxīnxiélì", "我们:wǒmen", "一定会:yídìnghuì", "圆满实现:yuánmǎnshíxiàn", "目标:mùbiāo"),
+        correctAnswer = "相信只要,齐心协力,我们,一定会,圆满实现,目标",
+        audioToSpeak = "相信只要齐心协力我们一定会圆满实现目标。"
     )
 )

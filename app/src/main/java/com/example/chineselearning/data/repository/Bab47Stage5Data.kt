@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 47 - Stage 5: Sesi/Pelajaran, Tokoh Ternama & Lembar
+ * Kosakata: 节 (jié), 名人 (míngrén), 张 (zhāng)
+ */
 
 val bab47Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (认真 -> tekun sungguh-sungguh)
     Exercise(
         id = "u47_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "认真",
-        targetPinyin = "rènzhēn",
-        targetTranslation = "tekun",
-        correctAnswer = "tekun",
-        audioToSpeak = "认真",
+        targetHanzi = "节",
+        targetPinyin = "jié",
+        targetTranslation = "jam pelajaran / sesi",
+        correctAnswer = "jam pelajaran / sesi",
+        audioToSpeak = "节",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_opt1", "tekun", "", R.drawable.art_edu_study, true),
-            PictureOption("u47_s5_p1_opt2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u47_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u47_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u47_s5_p1_p1_1", "jam pelajaran / sesi", "", R.drawable.art_person_guru, true),
+            PictureOption("u47_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia menyikapi tiap latihan dengan sungguh-sungguh.)
     Exercise(
         id = "u47_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia tekun bersungguh-sungguh dalam setiap latihan seni.",
-        targetHanzi = "他 认真 对待 每 一 次 艺术 练习 。",
-        targetPinyin = "Tā rènzhēn duìdài měi yí cì yìshù liànxí .",
-        wordChips = listOf("他:Tā", "认真:rènzhēn", "对待:duìdài", "每:měi", "一:yí", "次:cì", "艺术:yìshù", "练习:liànxí", "。:."),
-        correctAnswer = "他,认真,对待,每,一,次,艺术,练习,。",
-        audioToSpeak = "对待艺术创作必须保持一丝不苟、精益求精的认真态度。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "名人",
+        targetPinyin = "míngrén",
+        targetTranslation = "tokoh ternama",
+        correctAnswer = "tokoh ternama",
+        audioToSpeak = "名人",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p1_p2_1", "tokoh ternama", "", R.drawable.art_shop_mall, true),
+            PictureOption("u47_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Tekun & Ramah Hangat)
     Exercise(
         id = "u47_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u47_s5_p1_m1", "认真", "rènzhēn", "sungguh-sungguh"),
-            MatchPairItem("u47_s5_p1_m2", "热情", "rèqíng", "ramah hangat"),
-            MatchPairItem("u47_s5_p1_m3", "对待", "duìdài", "memperlakukan"),
-            MatchPairItem("u47_s5_p1_m4", "招待", "zhāodài", "menyambut tamu")
+            MatchPairItem("u47_s5_p1_q3_1", "节", "jié", "jam pelajaran / sesi"),
+            MatchPairItem("u47_s5_p1_q3_2", "名人", "míngrén", "tokoh ternama"),
+            MatchPairItem("u47_s5_p1_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s5_p1_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tekun -> rènzhēn)
     Exercise(
         id = "u47_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sungguh-sungguh / tekun",
-        sentenceWithBlank = "认真 (________)",
-        targetHanzi = "认真",
-        targetPinyin = "rènzhēn",
-        correctAnswer = "renzhen",
-        keyboardKeys = listOf("r", "e", "n", "z", "h", "a", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "认真"
+        targetTranslation = "jam pelajaran / sesi",
+        sentenceWithBlank = "节 (________)",
+        targetHanzi = "节",
+        targetPinyin = "jié",
+        correctAnswer = "jie",
+        keyboardKeys = listOf("j", "i", "e", "a", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "节"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u47_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tuan rumah ramah hangat menyambut setiap tamu berkunjung.",
-        targetHanzi = "主人 热情 招待 每 位 到访 客人 。",
-        targetPinyin = "Zhǔrén rèqíng zhāodài měi wèi dàofǎng kèrén .",
-        wordChips = listOf("主人:Zhǔrén", "热情:rèqíng", "招待:zhāodài", "每:měi", "位:wèi", "到访:dàofǎng", "客人:kèrén", "。:."),
-        correctAnswer = "主人,热情,招待,每,位,到访,客人,。",
-        illustrationRes = 0,
-        audioToSpeak = "剧场工作人员以饱满的热情微笑着接待每一位观众。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tokoh ternama",
+        sentenceWithBlank = "名人 (________)",
+        targetHanzi = "名人",
+        targetPinyin = "míngrén",
+        correctAnswer = "mingren",
+        keyboardKeys = listOf("m", "i", "n", "g", "r", "e", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "名人"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u47_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 认真 学习 的 态度 值得 学习 。",
-        targetPinyin = "Tā rènzhēn xuéxí de tàidu zhíde xuéxí .",
-        targetTranslation = "Sikap belajarnya yang sungguh-sungguh patut dicontoh.",
-        correctAnswer = "Tā rènzhēn xuéxí de tàidu zhíde xuéxí .\n他 认真 学习 的 态度 值得 学习 。",
+        targetHanzi = "下午 还有 两节 音乐 课",
+        targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
         options = listOf(
-            "Tā rènzhēn xuéxí de tàidu zhíde xuéxí .\n他 认真 学习 的 态度 值得 学习 。",
-            "Tā kèkǔ zuānyán de jīngshén zhíde zànyáng .\n她 刻苦 钻研 的 精神 值得 赞扬 。",
-            "Tuánduì tuánjié xiézuò de zuòfēng zhíde fāyáng .\n团队 团结 协作 的 作风 值得 发扬 。"
+            "Sore hari masih ada dua sesi pelajaran musik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他认真学习的态度值得学习。"
+        correctAnswer = "Sore hari masih ada dua sesi pelajaran musik.",
+        audioToSpeak = "下午还有两节音乐课。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (热情 -> ramah hangat)
     Exercise(
         id = "u47_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "热情",
-        targetPinyin = "rèqíng",
-        targetTranslation = "ramah hangat",
-        correctAnswer = "ramah hangat",
-        audioToSpeak = "热情",
-        pictureOptions = listOf(
-            PictureOption("u47_s5_p1_opt7_1", "ramah hangat", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u47_s5_p1_opt7_2", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u47_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u47_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我买 了两 张 音乐会 门票",
+        targetPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
+        targetTranslation = "Saya membeli dua lembar tiket konser musik.",
+        options = listOf(
+            "Saya membeli dua lembar tiket konser musik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya membeli dua lembar tiket konser musik.",
+        audioToSpeak = "我买了两张音乐会门票。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (ramah hangat -> rèqíng)
     Exercise(
         id = "u47_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "ramah / bersemangat",
-        sentenceWithBlank = "热情 (________)",
-        targetHanzi = "热情",
-        targetPinyin = "rèqíng",
-        correctAnswer = "reqing",
-        keyboardKeys = listOf("r", "e", "q", "i", "n", "g", "a", "o", "u", "b", "d", "h"),
-        audioToSpeak = "热情"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下午 还有 两节 音乐 课",
+        targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
+        sentenceWithBlank = "Sore hari masih ada dua sesi pelajaran musik. (arti 节 = ________)",
+        options = listOf("jam pelajaran", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "jam pelajaran",
+        audioToSpeak = "下午还有两节音乐课。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Petugas ramah memandu penonton duduk.)
     Exercise(
         id = "u47_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Petugas dengan ramah mengarahkan penonton ke tempat duduk.",
-        targetHanzi = "工作人员 热情 引导 观众 入座 就座 。",
-        targetPinyin = "Gōngzuòrényuán rèqíng yǐndǎo guānzhòng rùzuò jiùzuò .",
-        wordChips = listOf("工作人员:Gōngzuòrényuán", "热情:rèqíng", "引导:yǐndǎo", "观众:guānzhòng", "入座:rùzuò", "就座:jiùzuò", "。:."),
-        correctAnswer = "工作人员,热情,引导,观众,入座,就座,。",
-        audioToSpeak = "工作人员热情引导观众入座就座。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
+        targetHanzi = "下午 还有 两节 音乐 课",
+        targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        wordChips = listOf("下午:Xiàwǔ", "还有:háiyǒu", "两节:liǎngjié", "音乐:yīnyuè", "课:kè"),
+        correctAnswer = "下午,还有,两节,音乐,课",
+        illustrationRes = 0,
+        audioToSpeak = "下午还有两节音乐课。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Tekun & Ramah)
     Exercise(
-        id = "u47_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u47_s5_p1_m10_1", "认真", "rènzhēn", "tekun cermat"),
-            MatchPairItem("u47_s5_p1_m10_2", "热情", "rèqíng", "ramah hangat"),
-            MatchPairItem("u47_s5_p1_m3", "态度", "tàidu", "sikap pendirian"),
-            MatchPairItem("u47_s5_p1_m4", "引导", "yǐndǎo", "memandu arah")
-        )
+        id = "u47_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya membeli dua lembar tiket konser musik.",
+        targetHanzi = "我买 了两 张 音乐会 门票",
+        targetPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
+        wordChips = listOf("我买:Wǒmǎi", "了两:leliǎng", "张:zhāng", "音乐会:yīnyuèhuì", "门票:ménpiào"),
+        correctAnswer = "我买,了两,张,音乐会,门票",
+        audioToSpeak = "我买了两张音乐会门票。"
     )
 )
 
 val bab47Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (好久 -> sudah sekian lama)
     Exercise(
         id = "u47_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "好久",
-        targetPinyin = "hǎojiǔ",
-        targetTranslation = "sudah lama",
-        correctAnswer = "sudah lama",
-        audioToSpeak = "好久",
+        targetHanzi = "名人",
+        targetPinyin = "míngrén",
+        targetTranslation = "tokoh ternama",
+        correctAnswer = "tokoh ternama",
+        audioToSpeak = "名人",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_opt1", "sudah lama", "", R.drawable.art_rel_couple, true),
-            PictureOption("u47_s5_p2_opt2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u47_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u47_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u47_s5_p2_p1_1", "tokoh ternama", "", R.drawable.art_shop_mall, true),
+            PictureOption("u47_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Sudah sekian lama tidak menonton pentas.)
     Exercise(
         id = "u47_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kami sudah lama tidak bersama menonton pertunjukan seni.",
-        targetHanzi = "我们 已经 好久 没有 一起 看 演出 。",
-        targetPinyin = "Wǒmen yǐjīng hǎojiǔ méiyǒu yìqǐ kàn yǎnchū .",
-        wordChips = listOf("我们:Wǒmen", "已经:yǐjīng", "好久:hǎojiǔ", "没有:méiyǒu", "一起:yìqǐ", "看:kàn", "演出:yǎnchū", "。:."),
-        correctAnswer = "我们,已经,好久,没有,一起,看,演出,。",
-        audioToSpeak = "大学毕业告别之后，我们大家已经好久没有欢聚重逢了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "张",
+        targetPinyin = "zhāng",
+        targetTranslation = "lembar / keping",
+        correctAnswer = "lembar / keping",
+        audioToSpeak = "张",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p2_p2_1", "lembar / keping", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u47_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sudah Lama & Lumrah Dijumpai)
     Exercise(
-        id = "u47_s5_p2_m3",
+        id = "u47_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u47_s5_p2_m1", "好久", "hǎojiǔ", "sudah sekian lama"),
-            MatchPairItem("u47_s5_p2_m2", "常见", "chángjiàn", "sering dijumpai"),
-            MatchPairItem("u47_s5_p2_m3_1", "演出", "yǎnchū", "pertunjukan seni"),
-            MatchPairItem("u47_s5_p2_m4", "装饰", "zhuāngshì", "hiasan dekorasi")
+            MatchPairItem("u47_s5_p2_q3_1", "名人", "míngrén", "tokoh ternama"),
+            MatchPairItem("u47_s5_p2_q3_2", "张", "zhāng", "lembar / keping"),
+            MatchPairItem("u47_s5_p2_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s5_p2_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sudah lama -> hǎojiǔ)
     Exercise(
         id = "u47_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sudah lama",
-        sentenceWithBlank = "好久 (________)",
-        targetHanzi = "好久",
-        targetPinyin = "hǎojiǔ",
-        correctAnswer = "haojiu",
-        keyboardKeys = listOf("h", "a", "o", "j", "i", "u", "e", "b", "d", "g", "l", "m"),
-        audioToSpeak = "好久"
+        targetTranslation = "tokoh ternama",
+        sentenceWithBlank = "名人 (________)",
+        targetHanzi = "名人",
+        targetPinyin = "míngrén",
+        correctAnswer = "mingren",
+        keyboardKeys = listOf("m", "i", "n", "g", "r", "e", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "名人"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u47_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Guntingan kertas merah hiasan lumrah tradisi.",
-        targetHanzi = "红 窗花 是 常见 的 传统 装饰 。",
-        targetPinyin = "Hóng chuānghuā shì chángjiàn de chuántǒng zhuāngshì .",
-        wordChips = listOf("红:Hóng", "窗花:chuānghuā", "是:shì", "常见:chángjiàn", "的:de", "传统:chuántǒng", "装饰:zhuāngshì", "。:."),
-        correctAnswer = "红,窗花,是,常见,的,传统,装饰,。",
-        illustrationRes = 0,
-        audioToSpeak = "这种富有民间特色的剪纸窗花是北方农家常见的装饰。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lembar / keping",
+        sentenceWithBlank = "张 (________)",
+        targetHanzi = "张",
+        targetPinyin = "zhāng",
+        correctAnswer = "zhang",
+        keyboardKeys = listOf("z", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "张"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u47_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "老 朋友 ， 好久 不见 ， 你 好 吗 ？",
-        targetPinyin = "Lǎo péngyou , hǎojiǔ bújiàn , nǐ hǎo ma ?",
-        targetTranslation = "Kawan lama, lama tak jumpa, apa kabarmu?",
-        correctAnswer = "Lǎo péngyou , hǎojiǔ bújiàn , nǐ hǎo ma ?\n老 朋友 ， 好久 不见 ， 你 好 吗 ？",
+        targetHanzi = "读一读历史 名人的 传记 总能给 我们带来 不少启发",
+        targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
+        targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
         options = listOf(
-            "Lǎo péngyou , hǎojiǔ bújiàn , nǐ hǎo ma ?\n老 朋友 ， 好久 不见 ， 你 好 吗 ？",
-            "Lǎo tóngxué , jìnlái kěhǎo , yíqiè shùn ma ?\n老 同学 ， 近来 可好 ， 一切 顺 吗 ？",
-            "Lǎo línjū , jìnkuàng rúhé , shēnxīn jiàn ma ?\n老 邻居 ， 近况 如何 ， 身心 健 吗 ？"
+            "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "老朋友，好久不见，你好吗？"
+        correctAnswer = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
+        audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (常见 -> sering dijumpai / lumrah)
     Exercise(
         id = "u47_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "常见",
-        targetPinyin = "chángjiàn",
-        targetTranslation = "sering dijumpai",
-        correctAnswer = "sering dijumpai",
-        audioToSpeak = "常见",
-        pictureOptions = listOf(
-            PictureOption("u47_s5_p2_opt7_1", "sering dijumpai", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u47_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
-            PictureOption("u47_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u47_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天这节 美术课上 大家每人 画了一张 校园 风景画",
+        targetPinyin = "Jīntiānzhèjié měishùkèshàng dàjiāměirén huàleyìzhāng xiàoyuán fēngjǐnghuà",
+        targetTranslation = "Di sesi pelajaran seni hari ini semua melukis selembar pemandangan sekolah.",
+        options = listOf(
+            "Di sesi pelajaran seni hari ini semua melukis selembar pemandangan sekolah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di sesi pelajaran seni hari ini semua melukis selembar pemandangan sekolah.",
+        audioToSpeak = "今天这节美术课上大家每人画了一张校园风景画。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sering dijumpai -> chángjiàn)
     Exercise(
         id = "u47_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sering dijumpai / lumrah",
-        sentenceWithBlank = "常见 (________)",
-        targetHanzi = "常见",
-        targetPinyin = "chángjiàn",
-        correctAnswer = "changjian",
-        keyboardKeys = listOf("c", "h", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d"),
-        audioToSpeak = "常见"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "读一读历史 名人的 传记 总能给 我们带来 不少启发",
+        targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
+        targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
+        sentenceWithBlank = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi. (arti 名人 = ________)",
+        options = listOf("tokoh ternama", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "tokoh ternama",
+        audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Lagu rakyat ini karya yang lumrah didengar di utara.)
     Exercise(
         id = "u47_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lagu rakyat ini adalah tembang lumrah di wilayah utara.",
-        targetHanzi = "这 支 民歌 是 北方 常见 曲目 。",
-        targetPinyin = "Zhè zhī míngē shì běifāng chángjiàn qǔmù .",
-        wordChips = listOf("这:Zhè", "支:zhī", "民歌:míngē", "是:shì", "北方:běifāng", "常见:chángjiàn", "曲目:qǔmù", "。:."),
-        correctAnswer = "这,支,民歌,是,北方,常见,曲目,。",
-        audioToSpeak = "这支民歌是北方常见曲目。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
+        targetHanzi = "读一读历史 名人的 传记 总能给 我们带来 不少启发",
+        targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
+        wordChips = listOf("读一读历史:Dúyìdúlìshǐ", "名人的:míngrénde", "传记:zhuànjì", "总能给:zǒngnénggěi", "我们带来:wǒmendàilái", "不少启发:bùshǎoqǐfā"),
+        correctAnswer = "读一读历史,名人的,传记,总能给,我们带来,不少启发",
+        illustrationRes = 0,
+        audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Seni & Budaya Bab 47)
     Exercise(
-        id = "u47_s5_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u47_s5_p2_m10_1", "音乐", "yīnyuè", "seni musik"),
-            MatchPairItem("u47_s5_p2_m10_2", "画家", "huàjiā", "pelukis seni"),
-            MatchPairItem("u47_s5_p2_m3", "好久", "hǎojiǔ", "sudah lama"),
-            MatchPairItem("u47_s5_p2_m4", "常见", "chángjiàn", "sering dijumpai")
-        )
+        id = "u47_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di sesi pelajaran seni hari ini semua melukis selembar pemandangan sekolah.",
+        targetHanzi = "今天这节 美术课上 大家每人 画了一张 校园 风景画",
+        targetPinyin = "Jīntiānzhèjié měishùkèshàng dàjiāměirén huàleyìzhāng xiàoyuán fēngjǐnghuà",
+        wordChips = listOf("今天这节:Jīntiānzhèjié", "美术课上:měishùkèshàng", "大家每人:dàjiāměirén", "画了一张:huàleyìzhāng", "校园:xiàoyuán", "风景画:fēngjǐnghuà"),
+        correctAnswer = "今天这节,美术课上,大家每人,画了一张,校园,风景画",
+        audioToSpeak = "今天这节美术课上大家每人画了一张校园风景画。"
     )
 )
