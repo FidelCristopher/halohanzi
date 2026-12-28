@@ -212,7 +212,7 @@ private fun ImmersionCatalogView(
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .shadow(elevation = 6.dp, shape = RoundedCornerShape(24.dp), spotColor = ForestDeep.copy(alpha = 0.25f))
+                    .shadow(elevation = 6.dp, shape = RoundedCornerShape(24.dp), spotColor = OceanDeepNav.copy(alpha = 0.25f))
                     .clip(RoundedCornerShape(24.dp))
                     .background(ForestRim)
             ) {
@@ -223,7 +223,7 @@ private fun ImmersionCatalogView(
                         .clip(RoundedCornerShape(24.dp))
                         .background(
                             Brush.horizontalGradient(
-                                colors = listOf(ForestBanner, ForestRich)
+                                colors = listOf(Color(0xFF0A3854), OceanDeepNav, OceanAccent)
                             )
                         )
                         .padding(horizontal = 20.dp, vertical = 18.dp)
@@ -341,7 +341,7 @@ private fun ImmersionCatalogView(
                 hskFilters.forEach { level ->
                     val isSelected = selectedHskFilter == level
                     val bgColor by animateColorAsState(
-                        targetValue = if (isSelected) ForestBanner else BotanicalSurface,
+                        targetValue = if (isSelected) OceanDeepNav else BotanicalSurface,
                         label = "imersiFilterBg"
                     )
                     val textColor by animateColorAsState(
@@ -353,7 +353,7 @@ private fun ImmersionCatalogView(
                         color = bgColor,
                         border = BorderStroke(
                             width = 1.dp,
-                            color = if (isSelected) ForestBanner else BotanicalBorder
+                            color = if (isSelected) OceanDeepNav else OceanNavBorder
                         ),
                         shadowElevation = if (isSelected) 3.dp else 1.dp,
                         modifier = Modifier.bouncyClick(onClick = { onFilterChange(level) })
@@ -394,7 +394,7 @@ private fun ImmersionScenarioCard(
         color = BotanicalSurface,
         border = BorderStroke(
             width = if (isCompleted) 1.5.dp else 1.dp,
-            color = if (isCompleted) LeafSoftBorder else BotanicalBorder
+            color = if (isCompleted) LeafSoftBorder else OceanNavBorder
         ),
         shadowElevation = 3.dp,
         modifier = Modifier
@@ -410,8 +410,8 @@ private fun ImmersionScenarioCard(
             // 2D Cartoon Illustration Thumbnail
             Surface(
                 shape = RoundedCornerShape(16.dp),
-                color = LeafSoftBg.copy(alpha = 0.65f),
-                border = BorderStroke(1.dp, BotanicalBorder),
+                color = OceanSoftBg.copy(alpha = 0.65f),
+                border = BorderStroke(1.dp, OceanNavBorder),
                 modifier = Modifier.size(76.dp)
             ) {
                 Image(
@@ -440,7 +440,7 @@ private fun ImmersionScenarioCard(
                             fontFamily = NunitoFontFamily,
                             fontSize = 11.sp,
                             fontWeight = FontWeight.ExtraBold,
-                            color = ForestBanner,
+                            color = OceanDeepNav,
                             modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
                         )
                     }
@@ -517,12 +517,12 @@ private fun ImmersionScenarioCard(
                         fontFamily = NunitoFontFamily,
                         fontSize = 11.5.sp,
                         fontWeight = FontWeight.Bold,
-                        color = ForestRich
+                        color = OceanDeepNav
                     )
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowForward,
                         contentDescription = "Mulai Dialog",
-                        tint = LeafGreen,
+                        tint = OceanAccent,
                         modifier = Modifier.size(18.dp)
                     )
                 }
@@ -600,12 +600,12 @@ private fun ImmersionRoleplayDetailView(
                         modifier = Modifier
                             .size(38.dp)
                             .clip(CircleShape)
-                            .background(LeafSoftBg)
+                            .background(OceanSoftBg)
                     ) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                             contentDescription = "Kembali",
-                            tint = ForestBanner,
+                            tint = OceanDeepNav,
                             modifier = Modifier.size(20.dp)
                         )
                     }
@@ -661,14 +661,14 @@ private fun ImmersionRoleplayDetailView(
                             .weight(1f)
                             .height(7.dp)
                             .clip(RoundedCornerShape(999.dp))
-                            .background(LeafSoftBg)
+                            .background(OceanSoftBg)
                     ) {
                         Box(
                             modifier = Modifier
                                 .fillMaxWidth(turnProgress.coerceIn(0f, 1f))
                                 .fillMaxHeight()
                                 .clip(RoundedCornerShape(999.dp))
-                                .background(LeafGreen)
+                                .background(OceanAccent)
                         )
                     }
                     Text(
@@ -676,7 +676,7 @@ private fun ImmersionRoleplayDetailView(
                         fontFamily = NunitoFontFamily,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.ExtraBold,
-                        color = ForestBanner
+                        color = OceanDeepNav
                     )
                 }
             }
@@ -739,7 +739,7 @@ private fun ImmersionRoleplayDetailView(
                 color = BotanicalSurface,
                 shadowElevation = 10.dp,
                 shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp),
-                border = BorderStroke(1.dp, BotanicalBorder),
+                border = BorderStroke(1.dp, OceanNavBorder),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Column(
@@ -753,7 +753,7 @@ private fun ImmersionRoleplayDetailView(
                         fontFamily = NunitoFontFamily,
                         fontSize = 13.sp,
                         fontWeight = FontWeight.ExtraBold,
-                        color = ForestBanner
+                        color = OceanDeepNav
                     )
 
                     currentTurn.choices.forEach { choice ->
@@ -1084,7 +1084,7 @@ private fun ScenarioCompletionCard(
                 fontFamily = NunitoFontFamily,
                 fontSize = 19.sp,
                 fontWeight = FontWeight.ExtraBold,
-                color = ForestBanner
+                color = OceanDeepNav
             )
 
             Spacer(modifier = Modifier.height(4.dp))
@@ -1127,7 +1127,7 @@ private fun ScenarioCompletionCard(
                         text = "Ulangi",
                         fontFamily = NunitoFontFamily,
                         fontWeight = FontWeight.Bold,
-                        color = ForestBanner
+                        color = OceanDeepNav
                     )
                 }
 

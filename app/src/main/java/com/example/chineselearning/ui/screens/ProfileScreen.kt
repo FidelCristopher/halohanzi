@@ -347,7 +347,7 @@ fun ProfileScreen() {
                             fontFamily = NunitoFontFamily,
                             fontSize = 24.sp,
                             fontWeight = FontWeight.ExtraBold,
-                            color = ForestDeep
+                            color = OceanDeepNav
                         )
                         Text(
                             text = "Pantau progres & preferensi belajar Mandarinmu",
@@ -359,7 +359,7 @@ fun ProfileScreen() {
                     Surface(
                         shape = RoundedCornerShape(14.dp),
                         color = BotanicalSurface,
-                        border = BorderStroke(1.dp, BotanicalBorder),
+                        border = BorderStroke(1.dp, OceanNavBorder),
                         shadowElevation = 1.dp,
                         modifier = Modifier.bouncyClick { showEditProfileDialog = true }
                     ) {
@@ -371,7 +371,7 @@ fun ProfileScreen() {
                             Icon(
                                 imageVector = Icons.Rounded.Edit,
                                 contentDescription = "Ubah Profil",
-                                tint = ForestBanner,
+                                tint = OceanDeepNav,
                                 modifier = Modifier.size(16.dp)
                             )
                             Text(
@@ -379,7 +379,7 @@ fun ProfileScreen() {
                                 fontFamily = NunitoFontFamily,
                                 fontSize = 13.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = ForestBanner
+                                color = OceanDeepNav
                             )
                         }
                     }
@@ -442,13 +442,13 @@ fun ProfileScreen() {
                             HskProgressRow(info = info)
                         }
 
-                        HorizontalDivider(color = BotanicalBorder, thickness = 1.dp)
+                        HorizontalDivider(color = OceanNavBorder, thickness = 1.dp)
 
                         // Target HSK 5 - 6 Upcoming Banner
                         Surface(
                             shape = RoundedCornerShape(14.dp),
                             color = LightSlate,
-                            border = BorderStroke(1.dp, BotanicalBorder)
+                            border = BorderStroke(1.dp, OceanNavBorder)
                         ) {
                             Row(
                                 modifier = Modifier
@@ -472,7 +472,7 @@ fun ProfileScreen() {
                                         Icon(
                                             imageVector = Icons.Rounded.RocketLaunch,
                                             contentDescription = null,
-                                            tint = ForestBanner,
+                                            tint = OceanDeepNav,
                                             modifier = Modifier.size(18.dp)
                                         )
                                     }
@@ -502,7 +502,7 @@ fun ProfileScreen() {
                                         fontFamily = NunitoFontFamily,
                                         fontSize = 11.sp,
                                         fontWeight = FontWeight.Bold,
-                                        color = ForestBanner,
+                                        color = OceanDeepNav,
                                         modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                                     )
                                 }
@@ -557,10 +557,10 @@ fun ProfileScreen() {
                                     val isSelected = dailyGoalMinutes == minutes
                                     Surface(
                                         shape = RoundedCornerShape(14.dp),
-                                        color = if (isSelected) ForestBanner else LightSlate,
+                                        color = if (isSelected) OceanDeepNav else LightSlate,
                                         border = BorderStroke(
                                             width = if (isSelected) 1.5.dp else 1.dp,
-                                            color = if (isSelected) ForestDeep else BotanicalBorder
+                                            color = if (isSelected) Color(0xFF0A3854) else OceanNavBorder
                                         ),
                                         modifier = Modifier
                                             .weight(1f)
@@ -586,7 +586,7 @@ fun ProfileScreen() {
                             }
                         }
 
-                        HorizontalDivider(color = BotanicalBorder, thickness = 1.dp)
+                        HorizontalDivider(color = OceanNavBorder, thickness = 1.dp)
 
                         // Preference Toggles
                         ProfilePreferenceToggleRow(
@@ -694,7 +694,7 @@ private fun ProfileHeaderCard(
                 .fillMaxWidth()
                 .background(
                     Brush.linearGradient(
-                        colors = listOf(ForestDeep, ForestBanner, ForestRich)
+                        colors = listOf(Color(0xFF0A3854), OceanDeepNav, OceanAccent)
                     )
                 )
                 .padding(18.dp)
@@ -805,7 +805,7 @@ private fun ProfileStatCard(
     Surface(
         shape = RoundedCornerShape(18.dp),
         color = BotanicalSurface,
-        border = BorderStroke(1.dp, BotanicalBorder),
+        border = BorderStroke(1.dp, OceanNavBorder),
         shadowElevation = 2.dp,
         modifier = modifier
     ) {
@@ -860,7 +860,7 @@ private fun ProfileSectionCard(
     Surface(
         shape = RoundedCornerShape(22.dp),
         color = BotanicalSurface,
-        border = BorderStroke(1.dp, BotanicalBorder),
+        border = BorderStroke(1.dp, OceanNavBorder),
         shadowElevation = 2.dp,
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -884,7 +884,7 @@ private fun ProfileSectionCard(
                     Icon(
                         imageVector = icon,
                         contentDescription = null,
-                        tint = ForestBanner,
+                        tint = OceanDeepNav,
                         modifier = Modifier.size(20.dp)
                     )
                 }
@@ -1016,7 +1016,7 @@ private fun ProfilePreferenceToggleRow(
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
-                    tint = ForestBanner,
+                    tint = OceanDeepNav,
                     modifier = Modifier.size(19.dp)
                 )
             }
@@ -1169,7 +1169,7 @@ private fun EditProfileDialog(
                 fontFamily = NunitoFontFamily,
                 fontSize = 19.sp,
                 fontWeight = FontWeight.ExtraBold,
-                color = ForestDeep
+                color = OceanDeepNav
             )
         },
         text = {
