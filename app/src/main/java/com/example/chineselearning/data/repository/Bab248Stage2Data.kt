@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 248 - Stage 2: Pejabat, Pemerintahan & PBB
+ * Kosakata: 官 (guān), 官员 (guānyuán), 联合国 (Liánhéguó)
+ */
+
+val bab248Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u248_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "官",
+        targetPinyin = "guān",
+        targetTranslation = "pejabat",
+        correctAnswer = "pejabat",
+        audioToSpeak = "官",
+        pictureOptions = listOf(
+            PictureOption("u248_s2_p1_p1_1", "pejabat", "", R.drawable.art_two_friends, true),
+            PictureOption("u248_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "官员",
+        targetPinyin = "guānyuán",
+        targetTranslation = "pejabat pemerintah",
+        correctAnswer = "pejabat pemerintah",
+        audioToSpeak = "官员",
+        pictureOptions = listOf(
+            PictureOption("u248_s2_p1_p2_1", "pejabat pemerintah", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u248_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u248_s2_p1_q3_1", "官", "guān", "pejabat"),
+            MatchPairItem("u248_s2_p1_q3_2", "官员", "guānyuán", "pejabat pemerintah"),
+            MatchPairItem("u248_s2_p1_q3_3", "政策", "zhèngcè", "kebijakan"),
+            MatchPairItem("u248_s2_p1_q3_4", "官方", "guānfāng", "resmi (pemerintah/lembaga)")
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pejabat",
+        sentenceWithBlank = "官 (________)",
+        targetHanzi = "官",
+        targetPinyin = "guān",
+        correctAnswer = "guan",
+        keyboardKeys = listOf("g", "u", "a", "n", "e", "i", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "官"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pejabat pemerintah",
+        sentenceWithBlank = "官员 (________)",
+        targetHanzi = "官员",
+        targetPinyin = "guānyuán",
+        correctAnswer = "guanyuan",
+        keyboardKeys = listOf("g", "u", "a", "n", "y", "e", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "官员"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "各地 官员 来到 这里 交流 城市 建设 经验",
+        targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        options = listOf(
+            "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        audioToSpeak = "各地官员来到这里交流城市建设经验。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "联合国 总部 位于 美国 纽约市",
+        targetPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
+        targetTranslation = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+        options = listOf(
+            "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+        audioToSpeak = "联合国总部位于美国纽约市。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "各地 官员 来到 这里 交流 城市 建设 经验",
+        targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        sentenceWithBlank = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota. (arti 官 = ________)",
+        options = listOf("pejabat", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        correctAnswer = "pejabat",
+        audioToSpeak = "各地官员来到这里交流城市建设经验。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        targetHanzi = "各地 官员 来到 这里 交流 城市 建设 经验",
+        targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        wordChips = listOf("各地:Gèdì", "官员:guānyuán", "来到:láidào", "这里:zhèlǐ", "交流:jiāoliú", "城市:chéngshì", "建设:jiànshè", "经验:jīngyàn"),
+        correctAnswer = "各地,官员,来到,这里,交流,城市,建设,经验",
+        illustrationRes = 0,
+        audioToSpeak = "各地官员来到这里交流城市建设经验。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+        targetHanzi = "联合国 总部 位于 美国 纽约市",
+        targetPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
+        wordChips = listOf("联合国:Liánhéguó", "总部:zǒngbù", "位于:wèiyú", "美国:Měiguó", "纽约市:Niǔyuēshì"),
+        correctAnswer = "联合国,总部,位于,美国,纽约市",
+        audioToSpeak = "联合国总部位于美国纽约市。"
+    )
+)
+
+val bab248Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u248_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "官员",
+        targetPinyin = "guānyuán",
+        targetTranslation = "pejabat pemerintah",
+        correctAnswer = "pejabat pemerintah",
+        audioToSpeak = "官员",
+        pictureOptions = listOf(
+            PictureOption("u248_s2_p2_p1_1", "pejabat pemerintah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u248_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "联合国",
+        targetPinyin = "Liánhéguó",
+        targetTranslation = "Perserikatan Bangsa-Bangsa",
+        correctAnswer = "Perserikatan Bangsa-Bangsa",
+        audioToSpeak = "联合国",
+        pictureOptions = listOf(
+            PictureOption("u248_s2_p2_p2_1", "Perserikatan Bangsa-Bangsa", "", R.drawable.art_edu_study, true),
+            PictureOption("u248_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u248_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u248_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u248_s2_p2_q3_1", "官员", "guānyuán", "pejabat pemerintah"),
+            MatchPairItem("u248_s2_p2_q3_2", "联合国", "Liánhéguó", "Perserikatan Bangsa-Bangsa"),
+            MatchPairItem("u248_s2_p2_q3_3", "政策", "zhèngcè", "kebijakan"),
+            MatchPairItem("u248_s2_p2_q3_4", "官方", "guānfāng", "resmi (pemerintah/lembaga)")
+        )
+    ),
+    Exercise(
+        id = "u248_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pejabat pemerintah",
+        sentenceWithBlank = "官员 (________)",
+        targetHanzi = "官员",
+        targetPinyin = "guānyuán",
+        correctAnswer = "guanyuan",
+        keyboardKeys = listOf("g", "u", "a", "n", "y", "e", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "官员"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Perserikatan Bangsa-Bangsa",
+        sentenceWithBlank = "联合国 (________)",
+        targetHanzi = "联合国",
+        targetPinyin = "Liánhéguó",
+        correctAnswer = "lianheguo",
+        keyboardKeys = listOf("l", "i", "a", "n", "h", "e", "g", "u", "o", "b", "d", "j"),
+        audioToSpeak = "联合国"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他担任 了这次 公益 活动 的 形象 推广 官",
+        targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
+        targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
+        options = listOf(
+            "Dia menjabat sebagai duta promosi acara sosial kali ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
+        audioToSpeak = "他担任了这次公益活动的形象推广官。"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中文 是 联合国 的 六种 官方 语言 之一",
+        targetPinyin = "Zhōngwén shì Liánhéguó de liùzhǒng guānfāng yǔyán zhīyī",
+        targetTranslation = "Bahasa Mandarin adalah salah satu dari enam bahasa resmi PBB.",
+        options = listOf(
+            "Bahasa Mandarin adalah salah satu dari enam bahasa resmi PBB.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bahasa Mandarin adalah salah satu dari enam bahasa resmi PBB.",
+        audioToSpeak = "中文是联合国的六种官方语言之一。"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他担任 了这次 公益 活动 的 形象 推广 官",
+        targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
+        targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
+        sentenceWithBlank = "Dia menjabat sebagai duta promosi acara sosial kali ini. (arti 官员 = ________)",
+        options = listOf("pejabat pemerintah", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        correctAnswer = "pejabat pemerintah",
+        audioToSpeak = "他担任了这次公益活动的形象推广官。"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
+        targetHanzi = "他担任 了这次 公益 活动 的 形象 推广 官",
+        targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
+        wordChips = listOf("他担任:Tādānrèn", "了这次:lezhècì", "公益:gōngyì", "活动:huódòng", "的:de", "形象:xíngxiàng", "推广:tuīguǎng", "官:guān"),
+        correctAnswer = "他担任,了这次,公益,活动,的,形象,推广,官",
+        illustrationRes = 0,
+        audioToSpeak = "他担任了这次公益活动的形象推广官。"
+    ),
+    Exercise(
+        id = "u248_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bahasa Mandarin adalah salah satu dari enam bahasa resmi PBB.",
+        targetHanzi = "中文 是 联合国 的 六种 官方 语言 之一",
+        targetPinyin = "Zhōngwén shì Liánhéguó de liùzhǒng guānfāng yǔyán zhīyī",
+        wordChips = listOf("中文:Zhōngwén", "是:shì", "联合国:Liánhéguó", "的:de", "六种:liùzhǒng", "官方:guānfāng", "语言:yǔyán", "之一:zhīyī"),
+        correctAnswer = "中文,是,联合国,的,六种,官方,语言,之一",
+        audioToSpeak = "中文是联合国的六种官方语言之一。"
+    )
+)

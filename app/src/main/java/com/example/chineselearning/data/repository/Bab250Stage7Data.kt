@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 250 - Stage 7: Luas Membentang & Senjata
+ * Kosakata: 广阔 (guǎngkuò), 武器 (wǔqì)
+ */
+
+val bab250Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u250_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "广阔",
+        targetPinyin = "guǎngkuò",
+        targetTranslation = "luas membentang",
+        correctAnswer = "luas membentang",
+        audioToSpeak = "广阔",
+        pictureOptions = listOf(
+            PictureOption("u250_s7_p1_p1_1", "luas membentang", "", R.drawable.art_tour_travel, true),
+            PictureOption("u250_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "武器",
+        targetPinyin = "wǔqì",
+        targetTranslation = "senjata",
+        correctAnswer = "senjata",
+        audioToSpeak = "武器",
+        pictureOptions = listOf(
+            PictureOption("u250_s7_p1_p2_1", "senjata", "", R.drawable.art_two_friends, true),
+            PictureOption("u250_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u250_s7_p1_q3_1", "广阔", "guǎngkuò", "luas membentang"),
+            MatchPairItem("u250_s7_p1_q3_2", "武器", "wǔqì", "senjata"),
+            MatchPairItem("u250_s7_p1_q3_3", "和平", "hépíng", "perdamaian"),
+            MatchPairItem("u250_s7_p1_q3_4", "和谐", "héxié", "harmonis")
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luas membentang",
+        sentenceWithBlank = "广阔 (________)",
+        targetHanzi = "广阔",
+        targetPinyin = "guǎngkuò",
+        correctAnswer = "guangkuo",
+        keyboardKeys = listOf("g", "u", "a", "n", "k", "o", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "广阔"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "senjata",
+        sentenceWithBlank = "武器 (________)",
+        targetHanzi = "武器",
+        targetPinyin = "wǔqì",
+        correctAnswer = "wuqi",
+        keyboardKeys = listOf("w", "u", "q", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "武器"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "站在 山顶 放眼 望去 眼前 是 广阔的 草原",
+        targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        options = listOf(
+            "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "知识 是 我们 改变 命运 最 有力的 武器",
+        targetPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
+        targetTranslation = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+        options = listOf(
+            "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+        audioToSpeak = "知识是我们改变命运最有力的武器。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "站在 山顶 放眼 望去 眼前 是 广阔的 草原",
+        targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        sentenceWithBlank = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas. (arti 广阔 = ________)",
+        options = listOf("luas membentang", "perdamaian", "harmonis", "lembut"),
+        correctAnswer = "luas membentang",
+        audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        targetHanzi = "站在 山顶 放眼 望去 眼前 是 广阔的 草原",
+        targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        wordChips = listOf("站在:Zhànzài", "山顶:shāndǐng", "放眼:fàngyǎn", "望去:wàngqù", "眼前:yǎnqián", "是:shì", "广阔的:guǎngkuòde", "草原:cǎoyuán"),
+        correctAnswer = "站在,山顶,放眼,望去,眼前,是,广阔的,草原",
+        illustrationRes = 0,
+        audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+        targetHanzi = "知识 是 我们 改变 命运 最 有力的 武器",
+        targetPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
+        wordChips = listOf("知识:Zhīshi", "是:shì", "我们:wǒmen", "改变:gǎibiàn", "命运:mìngyùn", "最:zuì", "有力的:yǒulìde", "武器:wǔqì"),
+        correctAnswer = "知识,是,我们,改变,命运,最,有力的,武器",
+        audioToSpeak = "知识是我们改变命运最有力的武器。"
+    )
+)
+
+val bab250Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u250_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "广阔",
+        targetPinyin = "guǎngkuò",
+        targetTranslation = "luas membentang",
+        correctAnswer = "luas membentang",
+        audioToSpeak = "广阔",
+        pictureOptions = listOf(
+            PictureOption("u250_s7_p2_p1_1", "luas membentang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u250_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "武器",
+        targetPinyin = "wǔqì",
+        targetTranslation = "senjata",
+        correctAnswer = "senjata",
+        audioToSpeak = "武器",
+        pictureOptions = listOf(
+            PictureOption("u250_s7_p2_p2_1", "senjata", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u250_s7_p2_q3_1", "广阔", "guǎngkuò", "luas membentang"),
+            MatchPairItem("u250_s7_p2_q3_2", "武器", "wǔqì", "senjata"),
+            MatchPairItem("u250_s7_p2_q3_3", "和平", "hépíng", "perdamaian"),
+            MatchPairItem("u250_s7_p2_q3_4", "和谐", "héxié", "harmonis")
+        )
+    ),
+    Exercise(
+        id = "u250_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luas membentang",
+        sentenceWithBlank = "广阔 (________)",
+        targetHanzi = "广阔",
+        targetPinyin = "guǎngkuò",
+        correctAnswer = "guangkuo",
+        keyboardKeys = listOf("g", "u", "a", "n", "k", "o", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "广阔"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "senjata",
+        sentenceWithBlank = "武器 (________)",
+        targetHanzi = "武器",
+        targetPinyin = "wǔqì",
+        correctAnswer = "wuqi",
+        keyboardKeys = listOf("w", "u", "q", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "武器"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "人工智能 领域 拥有 非常 广阔 的 发展 空间",
+        targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
+        targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
+        options = listOf(
+            "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
+        audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "博物馆 里 展出 了 许多 古代 青铜 武器",
+        targetPinyin = "Bówùguǎn lǐ zhǎnchū le xǔduō gǔdài qīngtóng wǔqì",
+        targetTranslation = "Di museum dipamerkan banyak senjata perunggu zaman kuno.",
+        options = listOf(
+            "Di museum dipamerkan banyak senjata perunggu zaman kuno.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di museum dipamerkan banyak senjata perunggu zaman kuno.",
+        audioToSpeak = "博物馆里展出了许多古代青铜武器。"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "人工智能 领域 拥有 非常 广阔 的 发展 空间",
+        targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
+        targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
+        sentenceWithBlank = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas. (arti 广阔 = ________)",
+        options = listOf("luas membentang", "perdamaian", "harmonis", "lembut"),
+        correctAnswer = "luas membentang",
+        audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
+        targetHanzi = "人工智能 领域 拥有 非常 广阔 的 发展 空间",
+        targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
+        wordChips = listOf("人工智能:Réngōngzhìnéng", "领域:lǐngyù", "拥有:yōngyǒu", "非常:fēicháng", "广阔:guǎngkuò", "的:de", "发展:fāzhǎn", "空间:kōngjiān"),
+        correctAnswer = "人工智能,领域,拥有,非常,广阔,的,发展,空间",
+        illustrationRes = 0,
+        audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"
+    ),
+    Exercise(
+        id = "u250_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di museum dipamerkan banyak senjata perunggu zaman kuno.",
+        targetHanzi = "博物馆 里 展出 了 许多 古代 青铜 武器",
+        targetPinyin = "Bówùguǎn lǐ zhǎnchū le xǔduō gǔdài qīngtóng wǔqì",
+        wordChips = listOf("博物馆:Bówùguǎn", "里:lǐ", "展出:zhǎnchū", "了:le", "许多:xǔduō", "古代:gǔdài", "青铜:qīngtóng", "武器:wǔqì"),
+        correctAnswer = "博物馆,里,展出,了,许多,古代,青铜,武器",
+        audioToSpeak = "博物馆里展出了许多古代青铜武器。"
+    )
+)

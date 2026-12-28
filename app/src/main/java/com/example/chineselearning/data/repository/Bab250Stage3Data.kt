@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 250 - Stage 3: Pahlawan, Juara Dua & Sederhana
+ * Kosakata: 英雄 (yīngxióng), 亚军 (yàjūn), 平凡 (píngfán)
+ */
+
+val bab250Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u250_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "英雄",
+        targetPinyin = "yīngxióng",
+        targetTranslation = "pahlawan",
+        correctAnswer = "pahlawan",
+        audioToSpeak = "英雄",
+        pictureOptions = listOf(
+            PictureOption("u250_s3_p1_p1_1", "pahlawan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u250_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亚军",
+        targetPinyin = "yàjūn",
+        targetTranslation = "juara kedua / runner-up",
+        correctAnswer = "juara kedua / runner-up",
+        audioToSpeak = "亚军",
+        pictureOptions = listOf(
+            PictureOption("u250_s3_p1_p2_1", "juara kedua / runner-up", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u250_s3_p1_q3_1", "英雄", "yīngxióng", "pahlawan"),
+            MatchPairItem("u250_s3_p1_q3_2", "亚军", "yàjūn", "juara kedua / runner-up"),
+            MatchPairItem("u250_s3_p1_q3_3", "和平", "hépíng", "perdamaian"),
+            MatchPairItem("u250_s3_p1_q3_4", "和谐", "héxié", "harmonis")
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pahlawan",
+        sentenceWithBlank = "英雄 (________)",
+        targetHanzi = "英雄",
+        targetPinyin = "yīngxióng",
+        correctAnswer = "yingxiong",
+        keyboardKeys = listOf("y", "i", "n", "g", "x", "o", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "英雄"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "juara kedua / runner-up",
+        sentenceWithBlank = "亚军 (________)",
+        targetHanzi = "亚军",
+        targetPinyin = "yàjūn",
+        correctAnswer = "yajun",
+        keyboardKeys = listOf("y", "a", "j", "u", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "亚军"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "在 危急 时刻 挺身而出 的 消防员 是 英雄",
+        targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        options = listOf(
+            "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 班 篮球队 在 校赛 中 获得了 亚军",
+        targetPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
+        targetTranslation = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+        options = listOf(
+            "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+        audioToSpeak = "我们班篮球队在校赛中获得了亚军。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "在 危急 时刻 挺身而出 的 消防员 是 英雄",
+        targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        sentenceWithBlank = "Petugas pemadam yang maju di saat genting adalah pahlawan. (arti 英雄 = ________)",
+        options = listOf("pahlawan", "perdamaian", "harmonis", "lembut"),
+        correctAnswer = "pahlawan",
+        audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        targetHanzi = "在 危急 时刻 挺身而出 的 消防员 是 英雄",
+        targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        wordChips = listOf("在:Zài", "危急:wēijí", "时刻:shíkè", "挺身而出:tǐngshēn'érchū", "的:de", "消防员:xiāofángyuán", "是:shì", "英雄:yīngxióng"),
+        correctAnswer = "在,危急,时刻,挺身而出,的,消防员,是,英雄",
+        illustrationRes = 0,
+        audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+        targetHanzi = "我们 班 篮球队 在 校赛 中 获得了 亚军",
+        targetPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
+        wordChips = listOf("我们:Wǒmen", "班:bān", "篮球队:lánqiúduì", "在:zài", "校赛:xiàosài", "中:zhōng", "获得了:huòdéle", "亚军:yàjūn"),
+        correctAnswer = "我们,班,篮球队,在,校赛,中,获得了,亚军",
+        audioToSpeak = "我们班篮球队在校赛中获得了亚军。"
+    )
+)
+
+val bab250Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u250_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亚军",
+        targetPinyin = "yàjūn",
+        targetTranslation = "juara kedua / runner-up",
+        correctAnswer = "juara kedua / runner-up",
+        audioToSpeak = "亚军",
+        pictureOptions = listOf(
+            PictureOption("u250_s3_p2_p1_1", "juara kedua / runner-up", "", R.drawable.art_edu_study, true),
+            PictureOption("u250_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "平凡",
+        targetPinyin = "píngfán",
+        targetTranslation = "biasa / sederhana",
+        correctAnswer = "biasa / sederhana",
+        audioToSpeak = "平凡",
+        pictureOptions = listOf(
+            PictureOption("u250_s3_p2_p2_1", "biasa / sederhana", "", R.drawable.art_tour_travel, true),
+            PictureOption("u250_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u250_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u250_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u250_s3_p2_q3_1", "亚军", "yàjūn", "juara kedua / runner-up"),
+            MatchPairItem("u250_s3_p2_q3_2", "平凡", "píngfán", "biasa / sederhana"),
+            MatchPairItem("u250_s3_p2_q3_3", "和平", "hépíng", "perdamaian"),
+            MatchPairItem("u250_s3_p2_q3_4", "和谐", "héxié", "harmonis")
+        )
+    ),
+    Exercise(
+        id = "u250_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "juara kedua / runner-up",
+        sentenceWithBlank = "亚军 (________)",
+        targetHanzi = "亚军",
+        targetPinyin = "yàjūn",
+        correctAnswer = "yajun",
+        keyboardKeys = listOf("y", "a", "j", "u", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "亚军"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "biasa / sederhana",
+        sentenceWithBlank = "平凡 (________)",
+        targetHanzi = "平凡",
+        targetPinyin = "píngfán",
+        correctAnswer = "pingfan",
+        keyboardKeys = listOf("p", "i", "n", "g", "f", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "平凡"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "许多 平凡 的 岗位 也 在 默默 奉献",
+        targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
+        targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
+        options = listOf(
+            "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
+        audioToSpeak = "许多平凡的岗位也在默默奉献。"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "虽然只 拿到 亚军 但 大家 已经 拼尽 全力",
+        targetPinyin = "Suīránzhǐ nádào yàjūn dàn dàjiā yǐjīng pīnjìn quánlì",
+        targetTranslation = "Meski hanya meraih juara dua, semua sudah berjuang sekuat tenaga.",
+        options = listOf(
+            "Meski hanya meraih juara dua, semua sudah berjuang sekuat tenaga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meski hanya meraih juara dua, semua sudah berjuang sekuat tenaga.",
+        audioToSpeak = "虽然只拿到亚军但大家已经拼尽全力。"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "许多 平凡 的 岗位 也 在 默默 奉献",
+        targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
+        targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
+        sentenceWithBlank = "Banyak pekerjaan sederhana juga berkontribusi dalam diam. (arti 亚军 = ________)",
+        options = listOf("juara kedua", "perdamaian", "harmonis", "lembut"),
+        correctAnswer = "juara kedua",
+        audioToSpeak = "许多平凡的岗位也在默默奉献。"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
+        targetHanzi = "许多 平凡 的 岗位 也 在 默默 奉献",
+        targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
+        wordChips = listOf("许多:Xǔduō", "平凡:píngfán", "的:de", "岗位:gǎngwèi", "也:yě", "在:zài", "默默:mòmò", "奉献:fèngxiàn"),
+        correctAnswer = "许多,平凡,的,岗位,也,在,默默,奉献",
+        illustrationRes = 0,
+        audioToSpeak = "许多平凡的岗位也在默默奉献。"
+    ),
+    Exercise(
+        id = "u250_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meski hanya meraih juara dua, semua sudah berjuang sekuat tenaga.",
+        targetHanzi = "虽然只 拿到 亚军 但 大家 已经 拼尽 全力",
+        targetPinyin = "Suīránzhǐ nádào yàjūn dàn dàjiā yǐjīng pīnjìn quánlì",
+        wordChips = listOf("虽然只:Suīránzhǐ", "拿到:nádào", "亚军:yàjūn", "但:dàn", "大家:dàjiā", "已经:yǐjīng", "拼尽:pīnjìn", "全力:quánlì"),
+        correctAnswer = "虽然只,拿到,亚军,但,大家,已经,拼尽,全力",
+        audioToSpeak = "虽然只拿到亚军但大家已经拼尽全力。"
+    )
+)

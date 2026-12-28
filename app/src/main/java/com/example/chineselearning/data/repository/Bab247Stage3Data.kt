@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 247 - Stage 3: Meluruskan, Pengaduan & Keputusan
+ * Kosakata: 纠正 (jiūzhèng), 投诉 (tóusù), 决策 (juécè)
+ */
+
+val bab247Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u247_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "纠正",
+        targetPinyin = "jiūzhèng",
+        targetTranslation = "memperbaiki / meluruskan",
+        correctAnswer = "memperbaiki / meluruskan",
+        audioToSpeak = "纠正",
+        pictureOptions = listOf(
+            PictureOption("u247_s3_p1_p1_1", "memperbaiki / meluruskan", "", R.drawable.art_two_friends, true),
+            PictureOption("u247_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u247_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u247_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "投诉",
+        targetPinyin = "tóusù",
+        targetTranslation = "mengajukan keluhan",
+        correctAnswer = "mengajukan keluhan",
+        audioToSpeak = "投诉",
+        pictureOptions = listOf(
+            PictureOption("u247_s3_p1_p2_1", "mengajukan keluhan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u247_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u247_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u247_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u247_s3_p1_q3_1", "纠正", "jiūzhèng", "memperbaiki / meluruskan"),
+            MatchPairItem("u247_s3_p1_q3_2", "投诉", "tóusù", "mengajukan keluhan"),
+            MatchPairItem("u247_s3_p1_q3_3", "案例", "ànlì", "kasus / studi kasus"),
+            MatchPairItem("u247_s3_p1_q3_4", "档案", "dàng'àn", "arsip / berkas")
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memperbaiki / meluruskan",
+        sentenceWithBlank = "纠正 (________)",
+        targetHanzi = "纠正",
+        targetPinyin = "jiūzhèng",
+        correctAnswer = "jiuzheng",
+        keyboardKeys = listOf("j", "i", "u", "z", "h", "e", "n", "g", "a", "o", "b", "d"),
+        audioToSpeak = "纠正"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengajukan keluhan",
+        sentenceWithBlank = "投诉 (________)",
+        targetHanzi = "投诉",
+        targetPinyin = "tóusù",
+        correctAnswer = "tousu",
+        keyboardKeys = listOf("t", "o", "u", "s", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "投诉"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老师 耐心地 帮 我 纠正 了 发音 错误",
+        targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        options = listOf(
+            "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        audioToSpeak = "老师耐心地帮我纠正了发音错误。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "如果 服务 不好 顾客 可以 拨打 电话 投诉",
+        targetPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
+        targetTranslation = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+        options = listOf(
+            "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+        audioToSpeak = "如果服务不好顾客可以拨打电话投诉。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "老师 耐心地 帮 我 纠正 了 发音 错误",
+        targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        sentenceWithBlank = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan. (arti 纠正 = ________)",
+        options = listOf("memperbaiki", "kasus", "arsip", "mengecek"),
+        correctAnswer = "memperbaiki",
+        audioToSpeak = "老师耐心地帮我纠正了发音错误。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        targetHanzi = "老师 耐心地 帮 我 纠正 了 发音 错误",
+        targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        wordChips = listOf("老师:Lǎoshī", "耐心地:nàixīnde", "帮:bāng", "我:wǒ", "纠正:jiūzhèng", "了:le", "发音:fāyīn", "错误:cuòwù"),
+        correctAnswer = "老师,耐心地,帮,我,纠正,了,发音,错误",
+        illustrationRes = 0,
+        audioToSpeak = "老师耐心地帮我纠正了发音错误。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+        targetHanzi = "如果 服务 不好 顾客 可以 拨打 电话 投诉",
+        targetPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
+        wordChips = listOf("如果:Rúguǒ", "服务:fúwù", "不好:bùhǎo", "顾客:gùkè", "可以:kěyǐ", "拨打:bōdǎ", "电话:diànhuà", "投诉:tóusù"),
+        correctAnswer = "如果,服务,不好,顾客,可以,拨打,电话,投诉",
+        audioToSpeak = "如果服务不好顾客可以拨打电话投诉。"
+    )
+)
+
+val bab247Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u247_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "投诉",
+        targetPinyin = "tóusù",
+        targetTranslation = "mengajukan keluhan",
+        correctAnswer = "mengajukan keluhan",
+        audioToSpeak = "投诉",
+        pictureOptions = listOf(
+            PictureOption("u247_s3_p2_p1_1", "mengajukan keluhan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u247_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u247_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u247_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "决策",
+        targetPinyin = "juécè",
+        targetTranslation = "pengambilan keputusan",
+        correctAnswer = "pengambilan keputusan",
+        audioToSpeak = "决策",
+        pictureOptions = listOf(
+            PictureOption("u247_s3_p2_p2_1", "pengambilan keputusan", "", R.drawable.art_edu_study, true),
+            PictureOption("u247_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u247_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u247_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u247_s3_p2_q3_1", "投诉", "tóusù", "mengajukan keluhan"),
+            MatchPairItem("u247_s3_p2_q3_2", "决策", "juécè", "pengambilan keputusan"),
+            MatchPairItem("u247_s3_p2_q3_3", "案例", "ànlì", "kasus / studi kasus"),
+            MatchPairItem("u247_s3_p2_q3_4", "档案", "dàng'àn", "arsip / berkas")
+        )
+    ),
+    Exercise(
+        id = "u247_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengajukan keluhan",
+        sentenceWithBlank = "投诉 (________)",
+        targetHanzi = "投诉",
+        targetPinyin = "tóusù",
+        correctAnswer = "tousu",
+        keyboardKeys = listOf("t", "o", "u", "s", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "投诉"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pengambilan keputusan",
+        sentenceWithBlank = "决策 (________)",
+        targetHanzi = "决策",
+        targetPinyin = "juécè",
+        correctAnswer = "juece",
+        keyboardKeys = listOf("j", "u", "e", "c", "a", "i", "o", "b", "d", "g", "h", "l"),
+        audioToSpeak = "决策"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "领导 听取 大家 建议 后 做出 正确 决策",
+        targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
+        targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
+        options = listOf(
+            "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
+        audioToSpeak = "领导听取大家建议后做出正确决策。"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "发现 坐姿 不对 要 及时 纠正",
+        targetPinyin = "Fāxiàn zuòzī búduì yào jíshí jiūzhèng",
+        targetTranslation = "Jika menyadari posisi duduk salah, segera perbaiki.",
+        options = listOf(
+            "Jika menyadari posisi duduk salah, segera perbaiki.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika menyadari posisi duduk salah, segera perbaiki.",
+        audioToSpeak = "发现坐姿不对要及时纠正。"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "领导 听取 大家 建议 后 做出 正确 决策",
+        targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
+        targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
+        sentenceWithBlank = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat. (arti 投诉 = ________)",
+        options = listOf("mengajukan keluhan", "kasus", "arsip", "mengecek"),
+        correctAnswer = "mengajukan keluhan",
+        audioToSpeak = "领导听取大家建议后做出正确决策。"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
+        targetHanzi = "领导 听取 大家 建议 后 做出 正确 决策",
+        targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
+        wordChips = listOf("领导:Lǐngdǎo", "听取:tīngqǔ", "大家:dàjiā", "建议:jiànyì", "后:hòu", "做出:zuòchū", "正确:zhèngquè", "决策:juécè"),
+        correctAnswer = "领导,听取,大家,建议,后,做出,正确,决策",
+        illustrationRes = 0,
+        audioToSpeak = "领导听取大家建议后做出正确决策。"
+    ),
+    Exercise(
+        id = "u247_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jika menyadari posisi duduk salah, segera perbaiki.",
+        targetHanzi = "发现 坐姿 不对 要 及时 纠正",
+        targetPinyin = "Fāxiàn zuòzī búduì yào jíshí jiūzhèng",
+        wordChips = listOf("发现:Fāxiàn", "坐姿:zuòzī", "不对:búduì", "要:yào", "及时:jíshí", "纠正:jiūzhèng"),
+        correctAnswer = "发现,坐姿,不对,要,及时,纠正",
+        audioToSpeak = "发现坐姿不对要及时纠正。"
+    )
+)

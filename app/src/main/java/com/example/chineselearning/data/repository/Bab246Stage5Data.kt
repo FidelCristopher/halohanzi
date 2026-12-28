@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 246 - Stage 5: Tak Kuasa, Dingin Ekstrem & Kejahatan
+ * Kosakata: 不禁 (bùjīn), 严寒 (yánhán), 罪 (zuì)
+ */
+
+val bab246Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u246_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不禁",
+        targetPinyin = "bùjīn",
+        targetTranslation = "tak kuasa menahan",
+        correctAnswer = "tak kuasa menahan",
+        audioToSpeak = "不禁",
+        pictureOptions = listOf(
+            PictureOption("u246_s5_p1_p1_1", "tak kuasa menahan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "严寒",
+        targetPinyin = "yánhán",
+        targetTranslation = "dingin menusuk",
+        correctAnswer = "dingin menusuk",
+        audioToSpeak = "严寒",
+        pictureOptions = listOf(
+            PictureOption("u246_s5_p1_p2_1", "dingin menusuk", "", R.drawable.art_weather_cold, true),
+            PictureOption("u246_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s5_p1_q3_1", "不禁", "bùjīn", "tak kuasa menahan"),
+            MatchPairItem("u246_s5_p1_q3_2", "严寒", "yánhán", "dingin menusuk"),
+            MatchPairItem("u246_s5_p1_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s5_p1_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tak kuasa menahan",
+        sentenceWithBlank = "不禁 (________)",
+        targetHanzi = "不禁",
+        targetPinyin = "bùjīn",
+        correctAnswer = "bujin",
+        keyboardKeys = listOf("b", "u", "j", "i", "n", "a", "e", "o", "d", "g", "h", "l"),
+        audioToSpeak = "不禁"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dingin menusuk",
+        sentenceWithBlank = "严寒 (________)",
+        targetHanzi = "严寒",
+        targetPinyin = "yánhán",
+        correctAnswer = "yanhan",
+        keyboardKeys = listOf("y", "a", "n", "h", "e", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "严寒"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看到 感人的 电影 结局 她 不禁 流下 眼泪",
+        targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        options = listOf(
+            "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "北方 冬天 严寒 出门 要 穿 厚 羽绒服",
+        targetPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
+        targetTranslation = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+        options = listOf(
+            "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+        audioToSpeak = "北方冬天严寒出门要穿厚羽绒服。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "看到 感人的 电影 结局 她 不禁 流下 眼泪",
+        targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        sentenceWithBlank = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata. (arti 不禁 = ________)",
+        options = listOf("tak kuasa menahan", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "tak kuasa menahan",
+        audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        targetHanzi = "看到 感人的 电影 结局 她 不禁 流下 眼泪",
+        targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        wordChips = listOf("看到:Kàndào", "感人的:gǎnrénde", "电影:diànyǐng", "结局:jiéjú", "她:tā", "不禁:bùjīn", "流下:liúxià", "眼泪:yǎnlèi"),
+        correctAnswer = "看到,感人的,电影,结局,她,不禁,流下,眼泪",
+        illustrationRes = 0,
+        audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+        targetHanzi = "北方 冬天 严寒 出门 要 穿 厚 羽绒服",
+        targetPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
+        wordChips = listOf("北方:Běifāng", "冬天:dōngtiān", "严寒:yánhán", "出门:chūmén", "要:yào", "穿:chuān", "厚:hòu", "羽绒服:yǔróngfú"),
+        correctAnswer = "北方,冬天,严寒,出门,要,穿,厚,羽绒服",
+        audioToSpeak = "北方冬天严寒出门要穿厚羽绒服。"
+    )
+)
+
+val bab246Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u246_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "严寒",
+        targetPinyin = "yánhán",
+        targetTranslation = "dingin menusuk",
+        correctAnswer = "dingin menusuk",
+        audioToSpeak = "严寒",
+        pictureOptions = listOf(
+            PictureOption("u246_s5_p2_p1_1", "dingin menusuk", "", R.drawable.art_weather_cold, true),
+            PictureOption("u246_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "罪",
+        targetPinyin = "zuì",
+        targetTranslation = "kejahatan / dosa",
+        correctAnswer = "kejahatan / dosa",
+        audioToSpeak = "罪",
+        pictureOptions = listOf(
+            PictureOption("u246_s5_p2_p2_1", "kejahatan / dosa", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s5_p2_q3_1", "严寒", "yánhán", "dingin menusuk"),
+            MatchPairItem("u246_s5_p2_q3_2", "罪", "zuì", "kejahatan / dosa"),
+            MatchPairItem("u246_s5_p2_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s5_p2_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dingin menusuk",
+        sentenceWithBlank = "严寒 (________)",
+        targetHanzi = "严寒",
+        targetPinyin = "yánhán",
+        correctAnswer = "yanhan",
+        keyboardKeys = listOf("y", "a", "n", "h", "e", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "严寒"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kejahatan / dosa",
+        sentenceWithBlank = "罪 (________)",
+        targetHanzi = "罪",
+        targetPinyin = "zuì",
+        correctAnswer = "zui",
+        keyboardKeys = listOf("z", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "罪"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "听完 这个 笑话 大家 不禁 哈哈 大笑",
+        targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
+        targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
+        options = listOf(
+            "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
+        audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "法律 面前 人人 平等 违法 必 究 罪",
+        targetPinyin = "Fǎlǜ miànqián rénrén píngděng wéifǎ bì jiū zuì",
+        targetTranslation = "Di hadapan hukum semua setara, pelanggaran pasti ditindak.",
+        options = listOf(
+            "Di hadapan hukum semua setara, pelanggaran pasti ditindak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di hadapan hukum semua setara, pelanggaran pasti ditindak.",
+        audioToSpeak = "法律面前人人平等违法必究罪。"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "听完 这个 笑话 大家 不禁 哈哈 大笑",
+        targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
+        targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
+        sentenceWithBlank = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak. (arti 严寒 = ________)",
+        options = listOf("dingin menusuk", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "dingin menusuk",
+        audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
+        targetHanzi = "听完 这个 笑话 大家 不禁 哈哈 大笑",
+        targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
+        wordChips = listOf("听完:Tīngwán", "这个:zhège", "笑话:xiàohua", "大家:dàjiā", "不禁:bùjīn", "哈哈:hāhā", "大笑:dàxiào"),
+        correctAnswer = "听完,这个,笑话,大家,不禁,哈哈,大笑",
+        illustrationRes = 0,
+        audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"
+    ),
+    Exercise(
+        id = "u246_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di hadapan hukum semua setara, pelanggaran pasti ditindak.",
+        targetHanzi = "法律 面前 人人 平等 违法 必 究 罪",
+        targetPinyin = "Fǎlǜ miànqián rénrén píngděng wéifǎ bì jiū zuì",
+        wordChips = listOf("法律:Fǎlǜ", "面前:miànqián", "人人:rénrén", "平等:píngděng", "违法:wéifǎ", "必:bì", "究:jiū", "罪:zuì"),
+        correctAnswer = "法律,面前,人人,平等,违法,必,究,罪",
+        audioToSpeak = "法律面前人人平等违法必究罪。"
+    )
+)
