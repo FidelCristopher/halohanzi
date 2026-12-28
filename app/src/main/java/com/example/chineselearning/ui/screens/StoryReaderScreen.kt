@@ -225,7 +225,7 @@ fun StoryReaderScreen(
                             Icon(
                                 imageVector = Icons.Default.Repeat,
                                 contentDescription = "Loop",
-                                tint = if (isLooping) HanziGreen else SlateGray
+                                tint = if (isLooping) OceanAccent else SlateGray
                             )
                         }
 
@@ -336,7 +336,7 @@ fun StoryReaderScreen(
                             ) {
                                 Text(
                                     text = story.level,
-                                    color = HanziGreenDark,
+                                    color = OceanDeepNav,
                                     fontSize = 11.sp,
                                     fontWeight = FontWeight.Bold,
                                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
@@ -547,7 +547,7 @@ fun StoryReaderScreen(
                                     },
                                     modifier = Modifier.fillMaxWidth(),
                                     shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.buttonColors(containerColor = HanziGreen)
+                                    colors = ButtonDefaults.buttonColors(containerColor = OceanDeepNav)
                                 ) {
                                     Text(
                                         text = if (currentQuestionIdx < story.questions.lastIndex) "Next Question →" else "Complete (Score: $quizScore/${story.questions.size})"
