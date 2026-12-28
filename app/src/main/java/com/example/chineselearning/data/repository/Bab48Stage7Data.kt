@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 48 - Stage 7: Lazim Digunakan & Di Bawah
+ * Kosakata: 常用 (chángyòng), 以下 (yǐxià)
+ */
+
+val bab48Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u48_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常用",
+        targetPinyin = "chángyòng",
+        targetTranslation = "lazim digunakan",
+        correctAnswer = "lazim digunakan",
+        audioToSpeak = "常用",
+        pictureOptions = listOf(
+            PictureOption("u48_s7_p1_p1_1", "lazim digunakan", "", R.drawable.art_two_friends, true),
+            PictureOption("u48_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以下",
+        targetPinyin = "yǐxià",
+        targetTranslation = "di bawah / kurang dari",
+        correctAnswer = "di bawah / kurang dari",
+        audioToSpeak = "以下",
+        pictureOptions = listOf(
+            PictureOption("u48_s7_p1_p2_1", "di bawah / kurang dari", "", R.drawable.art_pos_down, true),
+            PictureOption("u48_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u48_s7_p1_q3_1", "常用", "chángyòng", "lazim digunakan"),
+            MatchPairItem("u48_s7_p1_q3_2", "以下", "yǐxià", "di bawah / kurang dari"),
+            MatchPairItem("u48_s7_p1_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s7_p1_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lazim digunakan",
+        sentenceWithBlank = "常用 (________)",
+        targetHanzi = "常用",
+        targetPinyin = "chángyòng",
+        correctAnswer = "changyong",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "y", "o", "e", "i", "u", "b", "d"),
+        audioToSpeak = "常用"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di bawah / kurang dari",
+        sentenceWithBlank = "以下 (________)",
+        targetHanzi = "以下",
+        targetPinyin = "yǐxià",
+        correctAnswer = "yixia",
+        keyboardKeys = listOf("y", "i", "x", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "以下"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这些 都是 日常 常用 词",
+        targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        options = listOf(
+            "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        audioToSpeak = "这些都是日常常用词。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "六岁 以下 儿童 免票 入园",
+        targetPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
+        targetTranslation = "Anak di bawah enam tahun gratis tiket masuk taman.",
+        options = listOf(
+            "Anak di bawah enam tahun gratis tiket masuk taman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak di bawah enam tahun gratis tiket masuk taman.",
+        audioToSpeak = "六岁以下儿童免票入园。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这些 都是 日常 常用 词",
+        targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        sentenceWithBlank = "Semua ini adalah kosakata yang lazim digunakan sehari-hari. (arti 常用 = ________)",
+        options = listOf("lazim digunakan", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "lazim digunakan",
+        audioToSpeak = "这些都是日常常用词。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        targetHanzi = "这些 都是 日常 常用 词",
+        targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        wordChips = listOf("这些:Zhèxiē", "都是:dōushì", "日常:rìcháng", "常用:chángyòng", "词:cí"),
+        correctAnswer = "这些,都是,日常,常用,词",
+        illustrationRes = 0,
+        audioToSpeak = "这些都是日常常用词。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anak di bawah enam tahun gratis tiket masuk taman.",
+        targetHanzi = "六岁 以下 儿童 免票 入园",
+        targetPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
+        wordChips = listOf("六岁:Liùsuì", "以下:yǐxià", "儿童:értóng", "免票:miǎnpiào", "入园:rùyuán"),
+        correctAnswer = "六岁,以下,儿童,免票,入园",
+        audioToSpeak = "六岁以下儿童免票入园。"
+    )
+)
+
+val bab48Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u48_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常用",
+        targetPinyin = "chángyòng",
+        targetTranslation = "lazim digunakan",
+        correctAnswer = "lazim digunakan",
+        audioToSpeak = "常用",
+        pictureOptions = listOf(
+            PictureOption("u48_s7_p2_p1_1", "lazim digunakan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u48_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以下",
+        targetPinyin = "yǐxià",
+        targetTranslation = "di bawah / kurang dari",
+        correctAnswer = "di bawah / kurang dari",
+        audioToSpeak = "以下",
+        pictureOptions = listOf(
+            PictureOption("u48_s7_p2_p2_1", "di bawah / kurang dari", "", R.drawable.art_pos_down, true),
+            PictureOption("u48_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u48_s7_p2_q3_1", "常用", "chángyòng", "lazim digunakan"),
+            MatchPairItem("u48_s7_p2_q3_2", "以下", "yǐxià", "di bawah / kurang dari"),
+            MatchPairItem("u48_s7_p2_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s7_p2_q3_4", "动物园", "dòngwùyuán", "kebun binatang")
+        )
+    ),
+    Exercise(
+        id = "u48_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lazim digunakan",
+        sentenceWithBlank = "常用 (________)",
+        targetHanzi = "常用",
+        targetPinyin = "chángyòng",
+        correctAnswer = "changyong",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "y", "o", "e", "i", "u", "b", "d"),
+        audioToSpeak = "常用"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di bawah / kurang dari",
+        sentenceWithBlank = "以下 (________)",
+        targetHanzi = "以下",
+        targetPinyin = "yǐxià",
+        correctAnswer = "yixia",
+        keyboardKeys = listOf("y", "i", "x", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "以下"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "野外露营 时请务必 随身携带 常用急救 药品和 手电筒",
+        targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
+        targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
+        options = listOf(
+            "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
+        audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天夜间 山区气温将 降至零度 以下请 注意防寒 保暖",
+        targetPinyin = "Jīntiānyèjiān shānqūqìwēnjiāng jiàngzhìlíngdù yǐxiàqǐng zhùyìfánghán bǎonuǎn",
+        targetTranslation = "Malam ini suhu pegunungan turun di bawah nol derajat, harap jaga kehangatan.",
+        options = listOf(
+            "Malam ini suhu pegunungan turun di bawah nol derajat, harap jaga kehangatan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Malam ini suhu pegunungan turun di bawah nol derajat, harap jaga kehangatan.",
+        audioToSpeak = "今天夜间山区气温将降至零度以下请注意防寒保暖。"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "野外露营 时请务必 随身携带 常用急救 药品和 手电筒",
+        targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
+        targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
+        sentenceWithBlank = "Saat berkemah di alam wajib membawa obat P3K umum dan senter. (arti 常用 = ________)",
+        options = listOf("lazim digunakan", "hewan", "kebun binatang", "panda raksasa"),
+        correctAnswer = "lazim digunakan",
+        audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
+        targetHanzi = "野外露营 时请务必 随身携带 常用急救 药品和 手电筒",
+        targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
+        wordChips = listOf("野外露营:Yěwàilùyíng", "时请务必:shíqǐngwùbì", "随身携带:suíshēnxiédài", "常用急救:chángyòngjíjiù", "药品和:yàopǐnhé", "手电筒:shǒudiàntǒng"),
+        correctAnswer = "野外露营,时请务必,随身携带,常用急救,药品和,手电筒",
+        illustrationRes = 0,
+        audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"
+    ),
+    Exercise(
+        id = "u48_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Malam ini suhu pegunungan turun di bawah nol derajat, harap jaga kehangatan.",
+        targetHanzi = "今天夜间 山区气温将 降至零度 以下请 注意防寒 保暖",
+        targetPinyin = "Jīntiānyèjiān shānqūqìwēnjiāng jiàngzhìlíngdù yǐxiàqǐng zhùyìfánghán bǎonuǎn",
+        wordChips = listOf("今天夜间:Jīntiānyèjiān", "山区气温将:shānqūqìwēnjiāng", "降至零度:jiàngzhìlíngdù", "以下请:yǐxiàqǐng", "注意防寒:zhùyìfánghán", "保暖:bǎonuǎn"),
+        correctAnswer = "今天夜间,山区气温将,降至零度,以下请,注意防寒,保暖",
+        audioToSpeak = "今天夜间山区气温将降至零度以下请注意防寒保暖。"
+    )
+)

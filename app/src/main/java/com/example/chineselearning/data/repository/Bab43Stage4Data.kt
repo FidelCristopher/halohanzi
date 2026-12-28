@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 43 - Stage 4: Menyalakan, Mematikan & Nomor
+ * Kosakata: 开机 (kāijī), 关机 (guānjī), 号码 (hàomǎ)
+ */
 
 val bab43Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (收到 -> menerima surat / paket)
     Exercise(
         id = "u43_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "收到",
-        targetPinyin = "shōudào",
-        targetTranslation = "menerima",
-        correctAnswer = "menerima",
-        audioToSpeak = "收到",
+        targetHanzi = "开机",
+        targetPinyin = "kāijī",
+        targetTranslation = "menyalakan gawai",
+        correctAnswer = "menyalakan gawai",
+        audioToSpeak = "开机",
         pictureOptions = listOf(
-            PictureOption("u43_s4_p1_opt1", "menerima", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u43_s4_p1_opt2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s4_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
-            PictureOption("u43_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u43_s4_p1_p1_1", "menyalakan gawai", "", R.drawable.art_tour_travel, true),
+            PictureOption("u43_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya sudah menerima dokumen yang kamu kirim.)
     Exercise(
         id = "u43_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya dengan lancar menerima dokumen yang kamu kirim.",
-        targetHanzi = "我 顺利 收到 了 你 发 的 文件 。",
-        targetPinyin = "Wǒ shùnlì shōudào le nǐ fā de wénjiàn .",
-        wordChips = listOf("我:wǒ", "顺利:shùnlì", "收到:shōudào", "了:le", "你:nǐ", "发:fā", "的:de", "文件:wénjiàn", "。:."),
-        correctAnswer = "我,顺利,收到,了,你,发,的,文件,。",
-        audioToSpeak = "我已经顺利收到了你发过来的合同确认函。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "关机",
+        targetPinyin = "guānjī",
+        targetTranslation = "mematikan gawai",
+        correctAnswer = "mematikan gawai",
+        audioToSpeak = "关机",
+        pictureOptions = listOf(
+            PictureOption("u43_s4_p1_p2_1", "mematikan gawai", "", R.drawable.art_two_friends, true),
+            PictureOption("u43_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menerima & Mendapat Perlakuan)
     Exercise(
         id = "u43_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u43_s4_p1_m1", "收到", "shōudào", "menerima paket"),
-            MatchPairItem("u43_s4_p1_m2", "受到", "shòudào", "memperoleh sambutan"),
-            MatchPairItem("u43_s4_p1_m3", "热烈", "rèliè", "hangat meriah"),
-            MatchPairItem("u43_s4_p1_m4", "欢迎", "huānyíng", "sambutan")
+            MatchPairItem("u43_s4_p1_q3_1", "开机", "kāijī", "menyalakan gawai"),
+            MatchPairItem("u43_s4_p1_q3_2", "关机", "guānjī", "mematikan gawai"),
+            MatchPairItem("u43_s4_p1_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s4_p1_q3_4", "电子书", "diànzǐshū", "buku elektronik")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (menerima -> shōudào)
     Exercise(
         id = "u43_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menerima",
-        sentenceWithBlank = "收到 (________)",
-        targetHanzi = "收到",
-        targetPinyin = "shōudào",
-        correctAnswer = "shoudao",
-        keyboardKeys = listOf("s", "h", "o", "u", "d", "a", "e", "i", "b", "g", "j", "l"),
-        audioToSpeak = "收到"
+        targetTranslation = "menyalakan gawai",
+        sentenceWithBlank = "开机 (________)",
+        targetHanzi = "开机",
+        targetPinyin = "kāijī",
+        correctAnswer = "kaiji",
+        keyboardKeys = listOf("k", "a", "i", "j", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "开机"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u43_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Guru muda mendapatkan sambutan hangat dari semua murid.",
-        targetHanzi = "年轻 教师 受到 全体 同学 的 欢迎 。",
-        targetPinyin = "Niánqīng jiàoshī shòudào quántǐ tóngxué de huānyíng .",
-        wordChips = listOf("年轻:niánqīng", "教师:jiàoshī", "受到:shòudào", "全体:quántǐ", "同学:tóngxué", "的:de", "欢迎:huānyíng", "。:."),
-        correctAnswer = "年轻,教师,受到,全体,同学,的,欢迎,。",
-        illustrationRes = 0,
-        audioToSpeak = "年轻教师受到了全体学生的热烈欢迎。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mematikan gawai",
+        sentenceWithBlank = "关机 (________)",
+        targetHanzi = "关机",
+        targetPinyin = "guānjī",
+        correctAnswer = "guanji",
+        keyboardKeys = listOf("g", "u", "a", "n", "j", "i", "e", "o", "b", "d", "h", "l"),
+        audioToSpeak = "关机"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u43_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这个 想法 受到 了 领导 的 支持 。",
-        targetPinyin = "Zhège xiǎngfǎ shòudào le lǐngdǎo de zhīchí .",
-        targetTranslation = "Gagasan ini mendapatkan dukungan dari pimpinan.",
-        correctAnswer = "Zhège xiǎngfǎ shòudào le lǐngdǎo de zhīchí .\n这个 想法 受到 了 领导 的 支持 。",
+        targetHanzi = "飞机 起飞 前 请 关机",
+        targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
         options = listOf(
-            "Zhège xiǎngfǎ shòudào le lǐngdǎo de zhīchí .\n这个 想法 受到 了 领导 的 支持 。",
-            "Zhèxiàng jiànyì dédào le tóngshì de zànshǎng .\n这项 建议 得到 了 同事 的 赞赏 。",
-            "Nàge chéngguǒ yíngdé le hángyè de rènkě .\n那个 成果 赢得 了 行业 的 认可 。"
+            "Sebelum pesawat lepas landas harap matikan ponsel.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这个想法受到了领导的支持。"
+        correctAnswer = "Sebelum pesawat lepas landas harap matikan ponsel.",
+        audioToSpeak = "飞机起飞前请关机。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (受到 -> memperoleh sambutan)
     Exercise(
         id = "u43_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "受到",
-        targetPinyin = "shòudào",
-        targetTranslation = "memperoleh sambutan",
-        correctAnswer = "memperoleh sambutan",
-        audioToSpeak = "受到",
-        pictureOptions = listOf(
-            PictureOption("u43_s4_p1_opt7_1", "memperoleh sambutan", "", R.drawable.ic_etq_welcome, true),
-            PictureOption("u43_s4_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u43_s4_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请留 一下 你的 手机 号码",
+        targetPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
+        targetTranslation = "Tolong tinggalkan nomor ponsel kamu ya.",
+        options = listOf(
+            "Tolong tinggalkan nomor ponsel kamu ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong tinggalkan nomor ponsel kamu ya.",
+        audioToSpeak = "请留一下你的手机号码。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (memperoleh perlakuan -> shòudào)
     Exercise(
         id = "u43_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memperoleh perlakuan",
-        sentenceWithBlank = "受到 (________)",
-        targetHanzi = "受到",
-        targetPinyin = "shòudào",
-        correctAnswer = "shoudao",
-        keyboardKeys = listOf("s", "h", "o", "u", "d", "a", "e", "i", "b", "g", "j", "l"),
-        audioToSpeak = "受到"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "飞机 起飞 前 请 关机",
+        targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
+        sentenceWithBlank = "Sebelum pesawat lepas landas harap matikan ponsel. (arti 开机 = ________)",
+        options = listOf("menyalakan gawai", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "menyalakan gawai",
+        audioToSpeak = "飞机起飞前请关机。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Apakah kamu sudah menerima paket dari ibu?)
     Exercise(
         id = "u43_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Apakah kamu sudah menerima paket yang dikirim ibu?",
-        targetHanzi = "你 收到 妈妈 寄来 的 包裹 了 吗 ？",
-        targetPinyin = "Nǐ shōudào māma jìlái de bāoguǒ le ma ?",
-        wordChips = listOf("你:nǐ", "收到:shōudào", "妈妈:māma", "寄来:jìlái", "的:de", "包裹:bāoguǒ", "了:le", "吗:ma", "？:?"),
-        correctAnswer = "你,收到,妈妈,寄来,的,包裹,了,吗,？",
-        audioToSpeak = "你收到妈妈寄来的包裹了吗？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
+        targetHanzi = "飞机 起飞 前 请 关机",
+        targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        wordChips = listOf("飞机:Fēijī", "起飞:qǐfēi", "前:qián", "请:qǐng", "关机:guānjī"),
+        correctAnswer = "飞机,起飞,前,请,关机",
+        illustrationRes = 0,
+        audioToSpeak = "飞机起飞前请关机。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Menerima)
     Exercise(
-        id = "u43_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s4_p1_m10_1", "收到", "shōudào", "menerima surat"),
-            MatchPairItem("u43_s4_p1_m10_2", "受到", "shòudào", "memperoleh"),
-            MatchPairItem("u43_s4_p1_m3", "支持", "zhīchí", "dukungan"),
-            MatchPairItem("u43_s4_p1_m4", "包裹", "bāoguǒ", "paket")
-        )
+        id = "u43_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong tinggalkan nomor ponsel kamu ya.",
+        targetHanzi = "请留 一下 你的 手机 号码",
+        targetPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
+        wordChips = listOf("请留:Qǐngliú", "一下:yíxià", "你的:nǐde", "手机:shǒujī", "号码:hàomǎ"),
+        correctAnswer = "请留,一下,你的,手机,号码",
+        audioToSpeak = "请留一下你的手机号码。"
     )
 )
 
 val bab43Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (关注 -> menaruh perhatian)
     Exercise(
         id = "u43_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "关注",
-        targetPinyin = "guānzhù",
-        targetTranslation = "memperhatikan",
-        correctAnswer = "memperhatikan",
-        audioToSpeak = "关注",
+        targetHanzi = "关机",
+        targetPinyin = "guānjī",
+        targetTranslation = "mematikan gawai",
+        correctAnswer = "mematikan gawai",
+        audioToSpeak = "关机",
         pictureOptions = listOf(
-            PictureOption("u43_s4_p2_opt1", "memperhatikan", "", R.drawable.ic_comm_understand, true),
-            PictureOption("u43_s4_p2_opt2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u43_s4_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u43_s4_p2_p1_1", "mematikan gawai", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u43_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia dalam kerja tidak takut menanggung lelah.)
     Exercise(
         id = "u43_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia dalam pekerjaan tidak takut menanggung lelah.",
-        targetHanzi = "他 在 工作 中 不 怕 受累 。",
-        targetPinyin = "Tā zài gōngzuò zhōng bù pà shòulèi .",
-        wordChips = listOf("他:tā", "在:zài", "工作:gōngzuò", "中:zhōng", "不:bù", "怕:pà", "受累:shòulèi", "。:."),
-        correctAnswer = "他,在,工作,中,不,怕,受累,。",
-        audioToSpeak = "他在工作中不怕吃苦受累。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "号码",
+        targetPinyin = "hàomǎ",
+        targetTranslation = "nomor telepon",
+        correctAnswer = "nomor telepon",
+        audioToSpeak = "号码",
+        pictureOptions = listOf(
+            PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Menanggung & Menaruh Perhatian)
     Exercise(
         id = "u43_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u43_s4_p2_m1", "受", "shòu", "menderita / tahan"),
-            MatchPairItem("u43_s4_p2_m2", "关注", "guānzhù", "memperhatikan"),
-            MatchPairItem("u43_s4_p2_m3", "社会", "shèhuì", "masyarakat"),
-            MatchPairItem("u43_s4_p2_m4", "发展", "fāzhǎn", "perkembangan")
+            MatchPairItem("u43_s4_p2_q3_1", "关机", "guānjī", "mematikan gawai"),
+            MatchPairItem("u43_s4_p2_q3_2", "号码", "hàomǎ", "nomor telepon"),
+            MatchPairItem("u43_s4_p2_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s4_p2_q3_4", "电子书", "diànzǐshū", "buku elektronik")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (menanggung -> shòu)
     Exercise(
         id = "u43_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menderita / menanggung",
-        sentenceWithBlank = "受 (________)",
-        targetHanzi = "受",
-        targetPinyin = "shòu",
-        correctAnswer = "shou",
-        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
-        audioToSpeak = "受"
+        targetTranslation = "mematikan gawai",
+        sentenceWithBlank = "关机 (________)",
+        targetHanzi = "关机",
+        targetPinyin = "guānjī",
+        correctAnswer = "guanji",
+        keyboardKeys = listOf("g", "u", "a", "n", "j", "i", "e", "o", "b", "d", "h", "l"),
+        audioToSpeak = "关机"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u43_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Semua orang menaruh perhatian pada perkembangan peristiwa ini.",
-        targetHanzi = "大家 密切 关注 这 起 事件 的 发展 。",
-        targetPinyin = "Dàjiā mìqiè guānzhù zhè qǐ shìjiàn de fāzhǎn .",
-        wordChips = listOf("大家:dàjiā", "密切:mìqiè", "关注:guānzhù", "这:zhè", "起:qǐ", "事件:shìjiàn", "的:de", "发展:fāzhǎn", "。:."),
-        correctAnswer = "大家,密切,关注,这,起,事件,的,发展,。",
-        illustrationRes = 0,
-        audioToSpeak = "社会各界都在密切关注着这起事件的发展。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nomor telepon",
+        sentenceWithBlank = "号码 (________)",
+        targetHanzi = "号码",
+        targetPinyin = "hàomǎ",
+        correctAnswer = "haoma",
+        keyboardKeys = listOf("h", "a", "o", "m", "e", "i", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "号码"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u43_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这项 新 技术 受到 广泛 的 关注 。",
-        targetPinyin = "Zhèxiàng xīn jìshù shòudào guǎngfàn de guānzhù .",
-        targetTranslation = "Teknologi baru ini mendapatkan perhatian yang luas.",
-        correctAnswer = "Zhèxiàng xīn jìshù shòudào guǎngfàn de guānzhù .\n这项 新 技术 受到 广泛 的 关注 。",
+        targetHanzi = "电脑 开机后 稍微等 一会儿 等系统 加载完成",
+        targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
+        targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
         options = listOf(
-            "Zhèxiàng xīn jìshù shòudào guǎngfàn de guānzhù .\n这项 新 技术 受到 广泛 的 关注 。",
-            "Nàxiàng xīn fāng'àn yǐnqǐ guǎngfàn de tàntǎo .\n那项 新 方案 引起 广泛 的 探讨 。",
-            "Zhège xīn huàtí xīyǐn guǎngfàn de yìlùn .\n这个 新 话题 吸引 广泛 的 议论 。"
+            "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这项新技术受到广泛的关注。"
+        correctAnswer = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
+        audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (受 -> menanggung beban)
     Exercise(
         id = "u43_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "受",
-        targetPinyin = "shòu",
-        targetTranslation = "menanggung beban",
-        correctAnswer = "menanggung beban",
-        audioToSpeak = "受",
-        pictureOptions = listOf(
-            PictureOption("u43_s4_p2_opt7_1", "menanggung beban", "", R.drawable.ic_work_busy, true),
-            PictureOption("u43_s4_p2_opt7_2", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u43_s4_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看电影 时请把 手机调成 静音或者 直接 关机",
+        targetPinyin = "Kàndiànyǐng shíqǐngbǎ shǒujītiáochéng jìngyīnhuòzhě zhíjiē guānjī",
+        targetTranslation = "Saat menonton film harap ubah ponsel ke mode senyap atau matikan langsung.",
+        options = listOf(
+            "Saat menonton film harap ubah ponsel ke mode senyap atau matikan langsung.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menonton film harap ubah ponsel ke mode senyap atau matikan langsung.",
+        audioToSpeak = "看电影时请把手机调成静音或者直接关机。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (memperhatikan -> guānzhù)
     Exercise(
         id = "u43_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memperhatikan",
-        sentenceWithBlank = "关注 (________)",
-        targetHanzi = "关注",
-        targetPinyin = "guānzhù",
-        correctAnswer = "guanzhu",
-        keyboardKeys = listOf("g", "u", "a", "n", "z", "h", "e", "i", "o", "b", "d", "j"),
-        audioToSpeak = "关注"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "电脑 开机后 稍微等 一会儿 等系统 加载完成",
+        targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
+        targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
+        sentenceWithBlank = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat. (arti 关机 = ________)",
+        options = listOf("mematikan gawai", "situs web", "buku elektronik", "headphone"),
+        correctAnswer = "mematikan gawai",
+        audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Silakan ikuti akun resmi sekolah kami.)
     Exercise(
         id = "u43_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong semua orang mengikuti akun resmi sekolah kami.",
-        targetHanzi = "请 大家 关注 我们 学校 的 官方 账号 。",
-        targetPinyin = "Qǐng dàjiā guānzhù wǒmen xuéxiào de guānfāng zhànghào .",
-        wordChips = listOf("请:qǐng", "大家:dàjiā", "关注:guānzhù", "我们:wǒmen", "学校:xuéxiào", "的:de", "官方:guānfāng", "账号:zhànghào", "。:."),
-        correctAnswer = "请,大家,关注,我们,学校,的,官方,账号,。",
-        audioToSpeak = "请大家关注我们学校的官方账号。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
+        targetHanzi = "电脑 开机后 稍微等 一会儿 等系统 加载完成",
+        targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
+        wordChips = listOf("电脑:Diànnǎo", "开机后:kāijīhòu", "稍微等:shāowēiděng", "一会儿:yíhuìr", "等系统:děngxìtǒng", "加载完成:jiāzàiwánchéng"),
+        correctAnswer = "电脑,开机后,稍微等,一会儿,等系统,加载完成",
+        illustrationRes = 0,
+        audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Menanggung & Perhatian)
     Exercise(
-        id = "u43_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s4_p2_m10_1", "受", "shòu", "menanggung"),
-            MatchPairItem("u43_s4_p2_m10_2", "关注", "guānzhù", "memperhatikan"),
-            MatchPairItem("u43_s4_p2_m3", "事件", "shìjiàn", "peristiwa"),
-            MatchPairItem("u43_s4_p2_m4", "技术", "jìshù", "teknologi")
-        )
+        id = "u43_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat menonton film harap ubah ponsel ke mode senyap atau matikan langsung.",
+        targetHanzi = "看电影 时请把 手机调成 静音或者 直接 关机",
+        targetPinyin = "Kàndiànyǐng shíqǐngbǎ shǒujītiáochéng jìngyīnhuòzhě zhíjiē guānjī",
+        wordChips = listOf("看电影:Kàndiànyǐng", "时请把:shíqǐngbǎ", "手机调成:shǒujītiáochéng", "静音或者:jìngyīnhuòzhě", "直接:zhíjiē", "关机:guānjī"),
+        correctAnswer = "看电影,时请把,手机调成,静音或者,直接,关机",
+        audioToSpeak = "看电影时请把手机调成静音或者直接关机。"
     )
 )

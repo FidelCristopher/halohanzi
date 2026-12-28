@@ -1,105 +1,32 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 48 - Stage 1: Hewan, Kebun Binatang & Panda Raksasa
+ * Kosakata: 动物 (dòngwù), 动物园 (dòngwùyuán), 大熊猫 (dàxióngmāo)
+ */
 
 val bab48Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (动物 -> satwa / hewan)
     Exercise(
         id = "u48_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "动物",
         targetPinyin = "dòngwù",
-        targetTranslation = "satwa",
-        correctAnswer = "satwa",
+        targetTranslation = "hewan / satwa",
+        correctAnswer = "hewan / satwa",
         audioToSpeak = "动物",
         pictureOptions = listOf(
-            PictureOption("u48_s1_p1_opt1", "satwa", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s1_p1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u48_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u48_s1_p1_p1_1", "hewan / satwa", "", R.drawable.art_edu_study, true),
+            PictureOption("u48_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Melindungi satwa liar adalah tanggung jawab bersama.)
     Exercise(
         id = "u48_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Melindungi satwa liar adalah tanggung jawab kita semua.",
-        targetHanzi = "保护 野生 动物 是 大家 的 责任 。",
-        targetPinyin = "Bǎohù yěshēng dòngwù shì dàjiā de zérèn .",
-        wordChips = listOf("保护:Bǎohù", "野生:yěshēng", "动物:dòngwù", "是:shì", "大家:dàjiā", "的:de", "责任:zérèn", "。:."),
-        correctAnswer = "保护,野生,动物,是,大家,的,责任,。",
-        audioToSpeak = "保护野生动物及其栖息环境是全人类共同的重大责任。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Satwa & Kebun Binatang)
-    Exercise(
-        id = "u48_s1_p1_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s1_p1_m1", "动物", "dòngwù", "satwa / hewan"),
-            MatchPairItem("u48_s1_p1_m2", "动物园", "dòngwùyuán", "kebun binatang"),
-            MatchPairItem("u48_s1_p1_m3", "保护", "bǎohù", "melindungi"),
-            MatchPairItem("u48_s1_p1_m4", "野生", "yěshēng", "satwa liar")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (satwa -> dòngwù)
-    Exercise(
-        id = "u48_s1_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "satwa / hewan",
-        sentenceWithBlank = "动物 (________)",
-        targetHanzi = "动物",
-        targetPinyin = "dòngwù",
-        correctAnswer = "dongwu",
-        keyboardKeys = listOf("d", "o", "n", "g", "w", "u", "a", "e", "i", "b", "h", "j"),
-        audioToSpeak = "动物"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u48_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Akhir pekan ayah mengajak saya ke kebun binatang.",
-        targetHanzi = "周末 爸爸 带 我 去 动物园 玩耍 。",
-        targetPinyin = "Zhōumò bàba dài wǒ qù dòngwùyuán wánshuǎ .",
-        wordChips = listOf("周末:Zhōumò", "爸爸:bàba", "带:dài", "我:wǒ", "去:qù", "动物园:dòngwùyuán", "玩耍:wánshuǎ", "。:."),
-        correctAnswer = "周末,爸爸,带,我,去,动物园,玩耍,。",
-        illustrationRes = 0,
-        audioToSpeak = "周末爸爸带小明去北京动物园看孔雀和长颈鹿。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u48_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "动物园 里 有 许多 珍稀 的 动物 。",
-        targetPinyin = "Dòngwùyuán lǐ yǒu xǔduō zhēnxī de dòngwù .",
-        targetTranslation = "Di dalam kebun binatang ada banyak satwa langka.",
-        correctAnswer = "Dòngwùyuán lǐ yǒu xǔduō zhēnxī de dòngwù .\n动物园 里 有 许多 珍稀 的 动物 。",
-        options = listOf(
-            "Dòngwùyuán lǐ yǒu xǔduō zhēnxī de dòngwù .\n动物园 里 有 许多 珍稀 的 动物 。",
-            "Sēnlín lǐ yǒu gèzhǒng huópo de niǎolèi .\n森林 里 有 各种 活泼 的 鸟类 。",
-            "Hǎiyáng zhōng yǒu fēngfù qímiào de shēngwù .\n海洋 中 有 丰富 奇妙 的 生物 。"
-        ),
-        audioToSpeak = "动物园里有许多珍稀的动物。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (动物园 -> kebun binatang)
-    Exercise(
-        id = "u48_s1_p1_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "动物园",
@@ -108,16 +35,38 @@ val bab48Stage1Part1Exercises = listOf(
         correctAnswer = "kebun binatang",
         audioToSpeak = "动物园",
         pictureOptions = listOf(
-            PictureOption("u48_s1_p1_opt7_1", "kebun binatang", "", R.drawable.img_shifu_kungfu_panda, true),
-            PictureOption("u48_s1_p1_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u48_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u48_s1_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
+            PictureOption("u48_s1_p1_p2_1", "kebun binatang", "", R.drawable.art_tour_travel, true),
+            PictureOption("u48_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kebun binatang -> dòngwùyuán)
     Exercise(
-        id = "u48_s1_p1_q8",
+        id = "u48_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u48_s1_p1_q3_1", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s1_p1_q3_2", "动物园", "dòngwùyuán", "kebun binatang"),
+            MatchPairItem("u48_s1_p1_q3_3", "大熊猫", "dàxióngmāo", "panda raksasa"),
+            MatchPairItem("u48_s1_p1_q3_4", "养", "yǎng", "memelihara")
+        )
+    ),
+    Exercise(
+        id = "u48_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hewan / satwa",
+        sentenceWithBlank = "动物 (________)",
+        targetHanzi = "动物",
+        targetPinyin = "dòngwù",
+        correctAnswer = "dongwu",
+        keyboardKeys = listOf("d", "o", "n", "g", "w", "u", "a", "e", "i", "b", "h", "j"),
+        audioToSpeak = "动物"
+    ),
+    Exercise(
+        id = "u48_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kebun binatang",
@@ -128,39 +77,94 @@ val bab48Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("d", "o", "n", "g", "w", "u", "y", "a", "e", "i", "b", "h"),
         audioToSpeak = "动物园"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Anak-anak suka mengamati perilaku satwa.)
+    Exercise(
+        id = "u48_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 带 孩子 去 动物园",
+        targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        options = listOf(
+            "Akhir pekan ajak anak pergi ke kebun binatang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        audioToSpeak = "周末带孩子去动物园。"
+    ),
+    Exercise(
+        id = "u48_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大熊猫 爱 吃 新鲜 竹子",
+        targetPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
+        targetTranslation = "Panda raksasa suka makan bambu segar.",
+        options = listOf(
+            "Panda raksasa suka makan bambu segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Panda raksasa suka makan bambu segar.",
+        audioToSpeak = "大熊猫爱吃新鲜竹子。"
+    ),
+    Exercise(
+        id = "u48_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "周末 带 孩子 去 动物园",
+        targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        sentenceWithBlank = "Akhir pekan ajak anak pergi ke kebun binatang. (arti 动物 = ________)",
+        options = listOf("hewan", "kebun binatang", "panda raksasa", "memelihara"),
+        correctAnswer = "hewan",
+        audioToSpeak = "周末带孩子去动物园。"
+    ),
     Exercise(
         id = "u48_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Anak-anak suka mengamati aneka kebiasaan hidup satwa.",
-        targetHanzi = "孩子们 喜欢 观察 各种 动物 生活 习性 。",
-        targetPinyin = "Háizimen xǐhuan guānchá gèzhǒng dòngwù shēnghuó xíxìng .",
-        wordChips = listOf("孩子们:Háizimen", "喜欢:xǐhuan", "观察:guānchá", "各种:gèzhǒng", "动物:dòngwù", "生活:shēnghuó", "习性:xíxìng", "。:."),
-        correctAnswer = "孩子们,喜欢,观察,各种,动物,生活,习性,。",
-        audioToSpeak = "孩子们喜欢观察各种动物生活习性。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        targetHanzi = "周末 带 孩子 去 动物园",
+        targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        wordChips = listOf("周末:Zhōumò", "带:dài", "孩子:háizi", "去:qù", "动物园:dòngwùyuán"),
+        correctAnswer = "周末,带,孩子,去,动物园",
+        illustrationRes = 0,
+        audioToSpeak = "周末带孩子去动物园。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Satwa & Kebun Binatang)
     Exercise(
-        id = "u48_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s1_p1_m10_1", "动物", "dòngwù", "satwa"),
-            MatchPairItem("u48_s1_p1_m10_2", "动物园", "dòngwùyuán", "kebun binatang"),
-            MatchPairItem("u48_s1_p1_m3", "观察", "guānchá", "mengamati"),
-            MatchPairItem("u48_s1_p1_m4", "珍稀", "zhēnxī", "langka berharga")
-        )
+        id = "u48_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Panda raksasa suka makan bambu segar.",
+        targetHanzi = "大熊猫 爱 吃 新鲜 竹子",
+        targetPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
+        wordChips = listOf("大熊猫:Dàxióngmāo", "爱:ài", "吃:chī", "新鲜:xīnxiān", "竹子:zhúzi"),
+        correctAnswer = "大熊猫,爱,吃,新鲜,竹子",
+        audioToSpeak = "大熊猫爱吃新鲜竹子。"
     )
 )
 
 val bab48Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (大熊猫 -> panda raksasa)
     Exercise(
         id = "u48_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物园",
+        targetPinyin = "dòngwùyuán",
+        targetTranslation = "kebun binatang",
+        correctAnswer = "kebun binatang",
+        audioToSpeak = "动物园",
+        pictureOptions = listOf(
+            PictureOption("u48_s1_p2_p1_1", "kebun binatang", "", R.drawable.art_two_friends, true),
+            PictureOption("u48_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "大熊猫",
@@ -169,43 +173,38 @@ val bab48Stage1Part2Exercises = listOf(
         correctAnswer = "panda raksasa",
         audioToSpeak = "大熊猫",
         pictureOptions = listOf(
-            PictureOption("u48_s1_p2_opt1", "panda raksasa", "", R.drawable.img_shifu_kungfu_panda, true),
-            PictureOption("u48_s1_p2_opt2", "kucing", "", R.drawable.ic_pet_cat, false),
-            PictureOption("u48_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u48_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u48_s1_p2_p2_1", "panda raksasa", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u48_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u48_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u48_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Panda raksasa adalah harta berharga dunia.)
-    Exercise(
-        id = "u48_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Panda raksasa adalah harta berharga yang disukai dunia.",
-        targetHanzi = "大熊猫 是 世界 喜爱 的 珍贵 国宝 。",
-        targetPinyin = "Dàxióngmāo shì shìjiè xǐ’ài de zhēnguì guóbǎo .",
-        wordChips = listOf("大熊猫:Dàxióngmāo", "是:shì", "世界:shìjiè", "喜爱:xǐ’ài", "的:de", "珍贵:zhēnguì", "国宝:guóbǎo", "。:."),
-        correctAnswer = "大熊猫,是,世界,喜爱,的,珍贵,国宝,。",
-        audioToSpeak = "憨态可掬的大熊猫是深受全世界人民喜爱的中国国宝。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Panda & Memelihara)
     Exercise(
         id = "u48_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u48_s1_p2_m1", "大熊猫", "dàxióngmāo", "panda raksasa"),
-            MatchPairItem("u48_s1_p2_m2", "养", "yǎng", "memelihara"),
-            MatchPairItem("u48_s1_p2_m3", "竹子", "zhúzi", "pohon bambu"),
-            MatchPairItem("u48_s1_p2_m4", "宠物", "chǒngwù", "hewan peliharaan")
+            MatchPairItem("u48_s1_p2_q3_1", "动物园", "dòngwùyuán", "kebun binatang"),
+            MatchPairItem("u48_s1_p2_q3_2", "大熊猫", "dàxióngmāo", "panda raksasa"),
+            MatchPairItem("u48_s1_p2_q3_3", "动物", "dòngwù", "hewan / satwa"),
+            MatchPairItem("u48_s1_p2_q3_4", "养", "yǎng", "memelihara")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (panda raksasa -> dàxióngmāo)
     Exercise(
         id = "u48_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kebun binatang",
+        sentenceWithBlank = "动物园 (________)",
+        targetHanzi = "动物园",
+        targetPinyin = "dòngwùyuán",
+        correctAnswer = "dongwuyuan",
+        keyboardKeys = listOf("d", "o", "n", "g", "w", "u", "y", "a", "e", "i", "b", "h"),
+        audioToSpeak = "动物园"
+    ),
+    Exercise(
+        id = "u48_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "panda raksasa",
@@ -216,94 +215,71 @@ val bab48Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("d", "a", "x", "i", "o", "n", "g", "m", "e", "u", "b", "h"),
         audioToSpeak = "大熊猫"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u48_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Nenek di pekarangan memelihara seekor anak anjing.",
-        targetHanzi = "奶奶 在 院子 里 养 了 小狗 。",
-        targetPinyin = "Nǎinai zài yuànzi lǐ yǎng le xiǎogǒu .",
-        wordChips = listOf("奶奶:Nǎinai", "在:zài", "院子:yuànzi", "里:lǐ", "养:yǎng", "了:le", "小狗:xiǎogǒu", "。:."),
-        correctAnswer = "奶奶,在,院子,里,养,了,小狗,。",
-        illustrationRes = 0,
-        audioToSpeak = "奶奶在农家小院里养了几只温顺可爱的小动物。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u48_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "大熊猫 喜欢 坐着 吃 新鲜 的 竹子 。",
-        targetPinyin = "Dàxióngmāo xǐhuan zuòzhe chī xīnxiān de zhúzi .",
-        targetTranslation = "Panda suka duduk makan bambu segar.",
-        correctAnswer = "Dàxióngmāo xǐhuan zuòzhe chī xīnxiān de zhúzi .\n大熊猫 喜欢 坐着 吃 新鲜 的 竹子 。",
+        targetHanzi = "我们应该 爱护野生 动物共同 保护地球 生态 平衡",
+        targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
+        targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
         options = listOf(
-            "Dàxióngmāo xǐhuan zuòzhe chī xīnxiān de zhúzi .\n大熊猫 喜欢 坐着 吃 新鲜 的 竹子 。",
-            "Xiǎosōngshǔ xǐhuan mǐnjié cǎizhāi tiánměi de guǒshí .\n小松鼠 喜欢 敏捷 采摘 甜美 的 果实 。",
-            "Dàbái'é xǐhuan yōuxián yóuyì qīngchè de húshuǐ .\n大白鹅 喜欢 悠闲 游弋 清澈 的 湖水 。"
+            "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "大熊猫喜欢坐着吃新鲜的竹子。"
+        correctAnswer = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
+        audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (养 -> memelihara)
     Exercise(
         id = "u48_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "养",
-        targetPinyin = "yǎng",
-        targetTranslation = "memelihara",
-        correctAnswer = "memelihara",
-        audioToSpeak = "养",
-        pictureOptions = listOf(
-            PictureOption("u48_s1_p2_opt7_1", "memelihara", "", R.drawable.ic_pet_dog, true),
-            PictureOption("u48_s1_p2_opt7_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u48_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u48_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "在成都 动物园看到 憨态可掬 的大熊猫 游客们都 纷纷拍照",
+        targetPinyin = "ZàiChéngdū dòngwùyuánkàndào hāntàikějū dedàxióngmāo yóukèmendōu fēnfēnpāizhào",
+        targetTranslation = "Di kebun binatang Chengdu melihat panda raksasa yang menggemaskan semua wisatawan berfoto.",
+        options = listOf(
+            "Di kebun binatang Chengdu melihat panda raksasa yang menggemaskan semua wisatawan berfoto.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di kebun binatang Chengdu melihat panda raksasa yang menggemaskan semua wisatawan berfoto.",
+        audioToSpeak = "在成都动物园看到憨态可掬的大熊猫游客们都纷纷拍照。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (memelihara -> yǎng)
     Exercise(
         id = "u48_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memelihara / rawat",
-        sentenceWithBlank = "养 (________)",
-        targetHanzi = "养",
-        targetPinyin = "yǎng",
-        correctAnswer = "yang",
-        keyboardKeys = listOf("y", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "养"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们应该 爱护野生 动物共同 保护地球 生态 平衡",
+        targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
+        targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
+        sentenceWithBlank = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam. (arti 动物园 = ________)",
+        options = listOf("kebun binatang", "hewan", "panda raksasa", "memelihara"),
+        correctAnswer = "kebun binatang",
+        audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Memelihara hewan butuh kasih sayang dan kesabaran.)
     Exercise(
         id = "u48_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Memelihara satwa peliharaan perlu kasih sayang dan sabar.",
-        targetHanzi = "养 宠物 需要 足够 的 爱心 与 耐心 。",
-        targetPinyin = "Yǎng chǒngwù xūyào zúgòu de àixīn yǔ nàixīn .",
-        wordChips = listOf("养:Yǎng", "宠物:chǒngwù", "需要:xūyào", "足够:zúgòu", "的:de", "爱心:àixīn", "与:yǔ", "耐心:nàixīn", "。:."),
-        correctAnswer = "养,宠物,需要,足够,的,爱心,与,耐心,。",
-        audioToSpeak = "养宠物需要足够的爱心与耐心。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
+        targetHanzi = "我们应该 爱护野生 动物共同 保护地球 生态 平衡",
+        targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
+        wordChips = listOf("我们应该:Wǒmenyīnggāi", "爱护野生:àihùyěshēng", "动物共同:dòngwùgòngtóng", "保护地球:bǎohùdìqiú", "生态:shēngtài", "平衡:pínghéng"),
+        correctAnswer = "我们应该,爱护野生,动物共同,保护地球,生态,平衡",
+        illustrationRes = 0,
+        audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Panda & Pelihara)
     Exercise(
-        id = "u48_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u48_s1_p2_m10_1", "大熊猫", "dàxióngmāo", "panda raksasa"),
-            MatchPairItem("u48_s1_p2_m10_2", "养", "yǎng", "memelihara"),
-            MatchPairItem("u48_s1_p2_m3", "新鲜", "xīnxiān", "segar bugar"),
-            MatchPairItem("u48_s1_p2_m4", "耐心", "nàixīn", "kesabaran")
-        )
+        id = "u48_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di kebun binatang Chengdu melihat panda raksasa yang menggemaskan semua wisatawan berfoto.",
+        targetHanzi = "在成都 动物园看到 憨态可掬 的大熊猫 游客们都 纷纷拍照",
+        targetPinyin = "ZàiChéngdū dòngwùyuánkàndào hāntàikějū dedàxióngmāo yóukèmendōu fēnfēnpāizhào",
+        wordChips = listOf("在成都:ZàiChéngdū", "动物园看到:dòngwùyuánkàndào", "憨态可掬:hāntàikějū", "的大熊猫:dedàxióngmāo", "游客们都:yóukèmendōu", "纷纷拍照:fēnfēnpāizhào"),
+        correctAnswer = "在成都,动物园看到,憨态可掬,的大熊猫,游客们都,纷纷拍照",
+        audioToSpeak = "在成都动物园看到憨态可掬的大熊猫游客们都纷纷拍照。"
     )
 )

@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 44 - Stage 1: Bank, Kartu Bank & Kartu Kredit
+ * Kosakata: 银行 (yínháng), 银行卡 (yínhángkǎ), 信用卡 (xìnyòngkǎ)
+ */
 
 val bab44Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (银行 -> bank)
     Exercise(
         id = "u44_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,41 +19,40 @@ val bab44Stage1Part1Exercises = listOf(
         correctAnswer = "bank",
         audioToSpeak = "银行",
         pictureOptions = listOf(
-            PictureOption("u44_s1_p1_opt1", "bank", "", R.drawable.art_shop_mall, true),
-            PictureOption("u44_s1_p1_opt2", "dompet", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u44_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u44_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u44_s1_p1_p1_1", "bank", "", R.drawable.art_two_friends, true),
+            PictureOption("u44_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya ingin pergi ke bank tukar receh.)
     Exercise(
         id = "u44_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya ingin pergi ke bank menukar uang receh.",
-        targetHanzi = "我 想 去 银行 换 零钱 。",
-        targetPinyin = "Wǒ xiǎng qù yínháng huàn língqián .",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "去:qù", "银行:yínháng", "换:huàn", "零钱:língqián", "。:."),
-        correctAnswer = "我,想,去,银行,换,零钱,。",
-        audioToSpeak = "我想去街角那家银行换一些零钱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行卡",
+        targetPinyin = "yínhángkǎ",
+        targetTranslation = "kartu bank / debit",
+        correctAnswer = "kartu bank / debit",
+        audioToSpeak = "银行卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p1_p2_1", "kartu bank / debit", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u44_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Bank & Kartu Bank)
     Exercise(
         id = "u44_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u44_s1_p1_m1", "银行", "yínháng", "bank"),
-            MatchPairItem("u44_s1_p1_m2", "银行卡", "yínhángkǎ", "kartu bank / debit"),
-            MatchPairItem("u44_s1_p1_m3", "零钱", "língqián", "uang receh"),
-            MatchPairItem("u44_s1_p1_m4", "现金", "xiànjīn", "uang tunai")
+            MatchPairItem("u44_s1_p1_q3_1", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s1_p1_q3_2", "银行卡", "yínhángkǎ", "kartu bank / debit"),
+            MatchPairItem("u44_s1_p1_q3_3", "信用卡", "xìnyòngkǎ", "kartu kredit"),
+            MatchPairItem("u44_s1_p1_q3_4", "卡", "kǎ", "kartu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (bank -> yínháng)
     Exercise(
         id = "u44_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,59 +65,8 @@ val bab44Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "i", "n", "h", "a", "g", "e", "o", "u", "b", "d", "j"),
         audioToSpeak = "银行"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u44_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Belanja dengan kartu bank sangat praktis dan cepat.",
-        targetHanzi = "出门 刷 银行卡 购物 非常 快捷 。",
-        targetPinyin = "Chūmén shuā yínhángkǎ gòuwù fēicháng kuàijié .",
-        wordChips = listOf("出门:chūmén", "刷:shuā", "银行卡:yínhángkǎ", "购物:gòuwù", "非常:fēicháng", "快捷:kuàijié", "。:."),
-        correctAnswer = "出门,刷,银行卡,购物,非常,快捷,。",
-        illustrationRes = 0,
-        audioToSpeak = "出门刷银行卡购物非常快捷。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u44_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "马路 对面 有 一 家 银行 。",
-        targetPinyin = "Mǎlù duìmiàn yǒu yì jiā yínháng .",
-        targetTranslation = "Di seberang jalan ada sebuah bank.",
-        correctAnswer = "Mǎlù duìmiàn yǒu yì jiā yínháng .\n马路 对面 有 一 家 银行 。",
-        options = listOf(
-            "Mǎlù duìmiàn yǒu yì jiā yínháng .\n马路 对面 有 一 家 银行 。",
-            "Yīyuàn pángbiān yǒu yì jiā yàodiàn .\n医院 旁边 有 一 家 药店 。",
-            "Chēzhàn fùjìn yǒu yì jiā bīnguǎn .\n车站 附近 有 一 家 宾馆 。"
-        ),
-        audioToSpeak = "马路对面有一家银行。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (银行卡 -> kartu debit / bank)
-    Exercise(
-        id = "u44_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "银行卡",
-        targetPinyin = "yínhángkǎ",
-        targetTranslation = "kartu bank",
-        correctAnswer = "kartu bank",
-        audioToSpeak = "银行卡",
-        pictureOptions = listOf(
-            PictureOption("u44_s1_p1_opt7_1", "kartu bank", "", R.drawable.ic_money_pouch, true),
-            PictureOption("u44_s1_p1_opt7_2", "supermarket", "", R.drawable.ic_shop_supermarket, false),
-            PictureOption("u44_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u44_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (kartu bank -> yínhángkǎ)
-    Exercise(
-        id = "u44_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kartu bank / debit",
@@ -128,39 +77,94 @@ val bab44Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("y", "i", "n", "h", "a", "g", "k", "e", "o", "u", "b", "d"),
         audioToSpeak = "银行卡"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya lupa kata sandi kartu bank.)
+    Exercise(
+        id = "u44_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "前面 路口 有 家 银行",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        targetTranslation = "Di persimpangan depan ada sebuah bank.",
+        options = listOf(
+            "Di persimpangan depan ada sebuah bank.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di persimpangan depan ada sebuah bank.",
+        audioToSpeak = "前面路口有家银行。"
+    ),
+    Exercise(
+        id = "u44_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这里 可以 刷 信用卡 吗",
+        targetPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
+        targetTranslation = "Apakah di sini bisa gesek kartu kredit?",
+        options = listOf(
+            "Apakah di sini bisa gesek kartu kredit?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apakah di sini bisa gesek kartu kredit?",
+        audioToSpeak = "这里可以刷信用卡吗。"
+    ),
+    Exercise(
+        id = "u44_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "前面 路口 有 家 银行",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        targetTranslation = "Di persimpangan depan ada sebuah bank.",
+        sentenceWithBlank = "Di persimpangan depan ada sebuah bank. (arti 银行 = ________)",
+        options = listOf("bank", "kartu bank", "kartu kredit", "kartu"),
+        correctAnswer = "bank",
+        audioToSpeak = "前面路口有家银行。"
+    ),
     Exercise(
         id = "u44_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya lupa kata sandi kartu bank saya.",
-        targetHanzi = "我 忘 了 银行卡 的 密码 。",
-        targetPinyin = "Wǒ wàng le yínhángkǎ de mìmǎ .",
-        wordChips = listOf("我:wǒ", "忘:wàng", "了:le", "银行卡:yínhángkǎ", "的:de", "密码:mìmǎ", "。:."),
-        correctAnswer = "我,忘,了,银行卡,的,密码,。",
-        audioToSpeak = "我忘了银行卡的密码。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di persimpangan depan ada sebuah bank.",
+        targetHanzi = "前面 路口 有 家 银行",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "有:yǒu", "家:jiā", "银行:yínháng"),
+        correctAnswer = "前面,路口,有,家,银行",
+        illustrationRes = 0,
+        audioToSpeak = "前面路口有家银行。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Bank & Kartu)
     Exercise(
-        id = "u44_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u44_s1_p1_m10_1", "银行", "yínháng", "bank"),
-            MatchPairItem("u44_s1_p1_m10_2", "银行卡", "yínhángkǎ", "kartu bank"),
-            MatchPairItem("u44_s1_p1_m3", "密码", "mìmǎ", "kata sandi"),
-            MatchPairItem("u44_s1_p1_m4", "快捷", "kuàijié", "cepat tanggap")
-        )
+        id = "u44_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Apakah di sini bisa gesek kartu kredit?",
+        targetHanzi = "这里 可以 刷 信用卡 吗",
+        targetPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
+        wordChips = listOf("这里:Zhèlǐ", "可以:kěyǐ", "刷:shuā", "信用卡:xìnyòngkǎ", "吗:ma"),
+        correctAnswer = "这里,可以,刷,信用卡,吗",
+        audioToSpeak = "这里可以刷信用卡吗。"
     )
 )
 
 val bab44Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (信用卡 -> kartu kredit)
     Exercise(
         id = "u44_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行卡",
+        targetPinyin = "yínhángkǎ",
+        targetTranslation = "kartu bank / debit",
+        correctAnswer = "kartu bank / debit",
+        audioToSpeak = "银行卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p2_p1_1", "kartu bank / debit", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "信用卡",
@@ -169,43 +173,38 @@ val bab44Stage1Part2Exercises = listOf(
         correctAnswer = "kartu kredit",
         audioToSpeak = "信用卡",
         pictureOptions = listOf(
-            PictureOption("u44_s1_p2_opt1", "kartu kredit", "", R.drawable.ic_money_pouch, true),
-            PictureOption("u44_s1_p2_opt2", "belanja", "", R.drawable.ic_shop_buy, false),
-            PictureOption("u44_s1_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u44_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u44_s1_p2_p2_1", "kartu kredit", "", R.drawable.art_edu_study, true),
+            PictureOption("u44_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Mall mendukung bayar pakai kartu kredit.)
-    Exercise(
-        id = "u44_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mall besar mendukung penggunaan kartu kredit untuk bayar.",
-        targetHanzi = "大 商场 支持 使用 信用卡 结账 。",
-        targetPinyin = "Dà shāngchǎng zhīchí shǐyòng xìnyòngkǎ jiézhàng .",
-        wordChips = listOf("大:Dà", "商场:shāngchǎng", "支持:zhīchí", "使用:shǐyòng", "信用卡:xìnyòngkǎ", "结账:jiézhàng", "。:."),
-        correctAnswer = "大,商场,支持,使用,信用卡,结账,。",
-        audioToSpeak = "很多大型商场都支持使用信用卡结账。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kartu Kredit & Kartu Akses)
     Exercise(
         id = "u44_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u44_s1_p2_m1", "信用卡", "xìnyòngkǎ", "kartu kredit"),
-            MatchPairItem("u44_s1_p2_m2", "卡", "kǎ", "kartu"),
-            MatchPairItem("u44_s1_p2_m3", "结账", "jiézhàng", "bayar tagihan"),
-            MatchPairItem("u44_s1_p2_m4", "门禁", "ménjìn", "akses pintu")
+            MatchPairItem("u44_s1_p2_q3_1", "银行卡", "yínhángkǎ", "kartu bank / debit"),
+            MatchPairItem("u44_s1_p2_q3_2", "信用卡", "xìnyòngkǎ", "kartu kredit"),
+            MatchPairItem("u44_s1_p2_q3_3", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s1_p2_q3_4", "卡", "kǎ", "kartu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kartu kredit -> xìnyòngkǎ)
     Exercise(
         id = "u44_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kartu bank / debit",
+        sentenceWithBlank = "银行卡 (________)",
+        targetHanzi = "银行卡",
+        targetPinyin = "yínhángkǎ",
+        correctAnswer = "yinhangka",
+        keyboardKeys = listOf("y", "i", "n", "h", "a", "g", "k", "e", "o", "u", "b", "d"),
+        audioToSpeak = "银行卡"
+    ),
+    Exercise(
+        id = "u44_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kartu kredit",
@@ -216,94 +215,71 @@ val bab44Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("x", "i", "n", "y", "o", "g", "k", "a", "e", "u", "b", "d"),
         audioToSpeak = "信用卡"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u44_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Keluar masuk pintu gerbang tolong tap kartu akses.",
-        targetHanzi = "进出 大门 请 刷 门禁 卡 。",
-        targetPinyin = "Jìnchū dàmén qǐng shuā ménjìn kǎ .",
-        wordChips = listOf("进出:Jìnchū", "大门:dàmén", "请:qǐng", "刷:shuā", "门禁:ménjìn", "卡:kǎ", "。:."),
-        correctAnswer = "进出,大门,请,刷,门禁,卡,。",
-        illustrationRes = 0,
-        audioToSpeak = "进出大门请刷门禁卡确认身份。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u44_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请问 我 能 刷 信用卡 吗 ？",
-        targetPinyin = "Qǐngwèn wǒ néng shuā xìnyòngkǎ ma ?",
-        targetTranslation = "Bolehkah saya menggesek kartu kredit?",
-        correctAnswer = "Qǐngwèn wǒ néng shuā xìnyòngkǎ ma ?\n请问 我 能 刷 信用卡 吗 ？",
+        targetHanzi = "请妥善 保管好 银行卡 和密码 不要随便 告诉别人",
+        targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
+        targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
         options = listOf(
-            "Qǐngwèn wǒ néng shuā xìnyòngkǎ ma ?\n请问 我 能 刷 信用卡 吗 ？",
-            "Qǐngwèn wǒ néng fù zhǐ chāopiào ma ?\n请问 我 能 付 纸 钞票 吗 ？",
-            "Qǐngwèn wǒ néng sǎo shǒujī mǎ ma ?\n请问 我 能 扫 手机 码 吗 ？"
+            "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请问我能刷信用卡吗？"
+        correctAnswer = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
+        audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (卡 -> kartu)
     Exercise(
         id = "u44_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "卡",
-        targetPinyin = "kǎ",
-        targetTranslation = "kartu",
-        correctAnswer = "kartu",
-        audioToSpeak = "卡",
-        pictureOptions = listOf(
-            PictureOption("u44_s1_p2_opt7_1", "kartu", "", R.drawable.ic_money_pouch, true),
-            PictureOption("u44_s1_p2_opt7_2", "toko", "", R.drawable.ic_shop_store, false),
-            PictureOption("u44_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u44_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "使用信用卡 消费后 记得每月 按时还款 保持良好 信用",
+        targetPinyin = "Shǐyòngxìnyòngkǎ xiāofèihòu jìdeměiyuè ànshíhuánkuǎn bǎochíliánghǎo xìnyòng",
+        targetTranslation = "Setelah belanja memakai kartu kredit ingat bayar tepat waktu tiap bulan.",
+        options = listOf(
+            "Setelah belanja memakai kartu kredit ingat bayar tepat waktu tiap bulan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah belanja memakai kartu kredit ingat bayar tepat waktu tiap bulan.",
+        audioToSpeak = "使用信用卡消费后记得每月按时还款保持良好信用。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kartu -> kǎ)
     Exercise(
         id = "u44_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kartu",
-        sentenceWithBlank = "卡 (________)",
-        targetHanzi = "卡",
-        targetPinyin = "kǎ",
-        correctAnswer = "ka",
-        keyboardKeys = listOf("k", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "卡"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请妥善 保管好 银行卡 和密码 不要随便 告诉别人",
+        targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
+        targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
+        sentenceWithBlank = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang. (arti 银行卡 = ________)",
+        options = listOf("kartu bank", "bank", "kartu kredit", "kartu"),
+        correctAnswer = "kartu bank",
+        audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kartu pelajar saya ketinggalan di kelas.)
     Exercise(
         id = "u44_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kartu pelajar saya tertinggal di dalam kelas.",
-        targetHanzi = "我 的 学生 卡 忘在 教室 了 。",
-        targetPinyin = "Wǒ de xuésheng kǎ wàngzài jiàoshì le .",
-        wordChips = listOf("我:wǒ", "的:de", "学生:xuésheng", "卡:kǎ", "忘在:wàngzài", "教室:jiàoshì", "了:le", "。:."),
-        correctAnswer = "我,的,学生,卡,忘在,教室,了,。",
-        audioToSpeak = "我的学生卡忘在教室了。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
+        targetHanzi = "请妥善 保管好 银行卡 和密码 不要随便 告诉别人",
+        targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
+        wordChips = listOf("请妥善:Qǐngtuǒshàn", "保管好:bǎoguǎnhǎo", "银行卡:yínhángkǎ", "和密码:hémìmǎ", "不要随便:búyàosuíbiàn", "告诉别人:gàosubiérén"),
+        correctAnswer = "请妥善,保管好,银行卡,和密码,不要随便,告诉别人",
+        illustrationRes = 0,
+        audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kredit & Kartu)
     Exercise(
-        id = "u44_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u44_s1_p2_m10_1", "信用卡", "xìnyòngkǎ", "kartu kredit"),
-            MatchPairItem("u44_s1_p2_m10_2", "卡", "kǎ", "kartu"),
-            MatchPairItem("u44_s1_p2_m3", "学生卡", "xuéshengkǎ", "kartu pelajar"),
-            MatchPairItem("u44_s1_p2_m4", "商场", "shāngchǎng", "mall / plaza")
-        )
+        id = "u44_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah belanja memakai kartu kredit ingat bayar tepat waktu tiap bulan.",
+        targetHanzi = "使用信用卡 消费后 记得每月 按时还款 保持良好 信用",
+        targetPinyin = "Shǐyòngxìnyòngkǎ xiāofèihòu jìdeměiyuè ànshíhuánkuǎn bǎochíliánghǎo xìnyòng",
+        wordChips = listOf("使用信用卡:Shǐyòngxìnyòngkǎ", "消费后:xiāofèihòu", "记得每月:jìdeměiyuè", "按时还款:ànshíhuánkuǎn", "保持良好:bǎochíliánghǎo", "信用:xìnyòng"),
+        correctAnswer = "使用信用卡,消费后,记得每月,按时还款,保持良好,信用",
+        audioToSpeak = "使用信用卡消费后记得每月按时还款保持良好信用。"
     )
 )

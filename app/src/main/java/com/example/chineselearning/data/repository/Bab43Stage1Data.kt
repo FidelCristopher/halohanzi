@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 43 - Stage 1: Situs Web, E-Book & Earphone
+ * Kosakata: 网站 (wǎngzhàn), 电子书 (diànzǐshū), 耳机 (ěrjī)
+ */
 
 val bab43Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (网站 -> situs web)
     Exercise(
         id = "u43_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,41 +19,40 @@ val bab43Stage1Part1Exercises = listOf(
         correctAnswer = "situs web",
         audioToSpeak = "网站",
         pictureOptions = listOf(
-            PictureOption("u43_s1_p1_opt1", "situs web", "", R.drawable.ic_work_computer, true),
-            PictureOption("u43_s1_p1_opt2", "buku", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u43_s1_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u43_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u43_s1_p1_p1_1", "situs web", "", R.drawable.art_edu_study, true),
+            PictureOption("u43_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kamu bisa login ke website resmi sekolah.)
     Exercise(
         id = "u43_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu bisa masuk ke website resmi sekolah kami.",
-        targetHanzi = "你 能 登录 我们 学校 的 官方 网站 。",
-        targetPinyin = "Nǐ néng dēnglù wǒmen xuéxiào de guānfāng wǎngzhàn .",
-        wordChips = listOf("你:nǐ", "能:néng", "登录:dēnglù", "我们:wǒmen", "学校:xuéxiào", "的:de", "官方:guānfāng", "网站:wǎngzhàn", "。:."),
-        correctAnswer = "你,能,登录,我们,学校,的,官方,网站,。",
-        audioToSpeak = "你可以登录我们学校的官方网站查询招生简章。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电子书",
+        targetPinyin = "diànzǐshū",
+        targetTranslation = "buku elektronik",
+        correctAnswer = "buku elektronik",
+        audioToSpeak = "电子书",
+        pictureOptions = listOf(
+            PictureOption("u43_s1_p1_p2_1", "buku elektronik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u43_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Website & E-Book)
     Exercise(
         id = "u43_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u43_s1_p1_m1", "网站", "wǎngzhàn", "situs web / website"),
-            MatchPairItem("u43_s1_p1_m2", "电子书", "diànzǐshū", "buku elektronik / e-book"),
-            MatchPairItem("u43_s1_p1_m3", "官方", "guānfāng", "resmi"),
-            MatchPairItem("u43_s1_p1_m4", "轻便", "qīngbiàn", "ringan praktis")
+            MatchPairItem("u43_s1_p1_q3_1", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s1_p1_q3_2", "电子书", "diànzǐshū", "buku elektronik"),
+            MatchPairItem("u43_s1_p1_q3_3", "耳机", "ěrjī", "headphone / earphone"),
+            MatchPairItem("u43_s1_p1_q3_4", "报纸", "bàozhǐ", "koran cetak")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (situs web -> wǎngzhàn)
     Exercise(
         id = "u43_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
@@ -65,62 +65,11 @@ val bab43Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("w", "a", "n", "g", "z", "h", "e", "i", "o", "u", "b", "d"),
         audioToSpeak = "网站"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u43_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Membaca e-book di tablet sangat ringan dan praktis.",
-        targetHanzi = "看 电子书 随身 携带 起来 非常 轻便 。",
-        targetPinyin = "Kàn diànzǐshū suíshēn xiédài qǐlái fēicháng qīngbiàn .",
-        wordChips = listOf("看:kàn", "电子书:diànzǐshū", "随身:suíshēn", "携带:xiédài", "起来:qǐlái", "非常:fēicháng", "轻便:qīngbiàn", "。:."),
-        correctAnswer = "看,电子书,随身,携带,起来,非常,轻便,。",
-        illustrationRes = 0,
-        audioToSpeak = "在平板电脑上看电子书携带起来非常轻便。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u43_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这个 网站 有 很多 汉语 学习 资料 。",
-        targetPinyin = "Zhège wǎngzhàn yǒu hěnduō Hànyǔ xuéxí zīliào .",
-        targetTranslation = "Website ini memiliki banyak materi belajar bahasa Mandarin.",
-        correctAnswer = "Zhège wǎngzhàn yǒu hěnduō Hànyǔ xuéxí zīliào .\n这个 网站 有 很多 汉语 学习 资料 。",
-        options = listOf(
-            "Zhège wǎngzhàn yǒu hěnduō Hànyǔ xuéxí zīliào .\n这个 网站 有 很多 汉语 学习 资料 。",
-            "Nàge píngtái yǒu hěnduō Yīngyǔ shìtīng zīyuán .\n那个 平台 有 很多 英语 视听 资源 。",
-            "Zhèjiā lùntán yǒu hěnduō kēxué tǎolùn tiēwén .\n这家 论坛 有 很多 科学 讨论 贴文 。"
-        ),
-        audioToSpeak = "这个网站有很多汉语学习资料。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (电子书 -> buku elektronik)
-    Exercise(
-        id = "u43_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "电子书",
-        targetPinyin = "diànzǐshū",
-        targetTranslation = "e-book",
-        correctAnswer = "e-book",
-        audioToSpeak = "电子书",
-        pictureOptions = listOf(
-            PictureOption("u43_s1_p1_opt7_1", "e-book", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s1_p1_opt7_2", "komputer", "", R.drawable.ic_work_computer, false),
-            PictureOption("u43_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u43_s1_p1_opt7_4", "guru", "", R.drawable.art_person_guru, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (buku elektronik -> diànzǐshū)
-    Exercise(
-        id = "u43_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "buku elektronik / e-book",
+        targetTranslation = "buku elektronik",
         sentenceWithBlank = "电子书 (________)",
         targetHanzi = "电子书",
         targetPinyin = "diànzǐshū",
@@ -128,87 +77,137 @@ val bab43Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("d", "i", "a", "n", "z", "s", "h", "u", "e", "o", "b", "g"),
         audioToSpeak = "电子书"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya mengunduh e-book baru di internet.)
+    Exercise(
+        id = "u43_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 网站 资料 很 全",
+        targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        targetTranslation = "Materi di situs web ini sangat lengkap.",
+        options = listOf(
+            "Materi di situs web ini sangat lengkap.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Materi di situs web ini sangat lengkap.",
+        audioToSpeak = "这个网站资料很全。"
+    ),
+    Exercise(
+        id = "u43_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坐 地铁 时戴 耳机 听歌",
+        targetPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
+        targetTranslation = "Saat naik MRT pakai earphone mendengarkan lagu.",
+        options = listOf(
+            "Saat naik MRT pakai earphone mendengarkan lagu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat naik MRT pakai earphone mendengarkan lagu.",
+        audioToSpeak = "坐地铁时戴耳机听歌。"
+    ),
+    Exercise(
+        id = "u43_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 网站 资料 很 全",
+        targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        targetTranslation = "Materi di situs web ini sangat lengkap.",
+        sentenceWithBlank = "Materi di situs web ini sangat lengkap. (arti 网站 = ________)",
+        options = listOf("situs web", "buku elektronik", "headphone", "koran cetak"),
+        correctAnswer = "situs web",
+        audioToSpeak = "这个网站资料很全。"
+    ),
     Exercise(
         id = "u43_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya mengunduh e-book baru di internet.",
-        targetHanzi = "我 在 网上 下载 了 新 电子书 。",
-        targetPinyin = "Wǒ zài wǎngshang xiàzài le xīn diànzǐshū .",
-        wordChips = listOf("我:wǒ", "在:zài", "网上:wǎngshang", "下载:xiàzài", "了:le", "新:xīn", "电子书:diànzǐshū", "。:."),
-        correctAnswer = "我,在,网上,下载,了,新,电子书,。",
-        audioToSpeak = "我在网上下载了新电子书。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Materi di situs web ini sangat lengkap.",
+        targetHanzi = "这个 网站 资料 很 全",
+        targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        wordChips = listOf("这个:Zhège", "网站:wǎngzhàn", "资料:zīliào", "很:hěn", "全:quán"),
+        correctAnswer = "这个,网站,资料,很,全",
+        illustrationRes = 0,
+        audioToSpeak = "这个网站资料很全。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Website & E-Book)
     Exercise(
-        id = "u43_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s1_p1_m10_1", "网站", "wǎngzhàn", "situs web"),
-            MatchPairItem("u43_s1_p1_m10_2", "电子书", "diànzǐshū", "e-book"),
-            MatchPairItem("u43_s1_p1_m3", "下载", "xiàzài", "mengunduh"),
-            MatchPairItem("u43_s1_p1_m4", "资料", "zīliào", "materi data")
-        )
+        id = "u43_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat naik MRT pakai earphone mendengarkan lagu.",
+        targetHanzi = "坐 地铁 时戴 耳机 听歌",
+        targetPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
+        wordChips = listOf("坐:Zuò", "地铁:dìtiě", "时戴:shídài", "耳机:ěrjī", "听歌:tīnggē"),
+        correctAnswer = "坐,地铁,时戴,耳机,听歌",
+        audioToSpeak = "坐地铁时戴耳机听歌。"
     )
 )
 
 val bab43Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (耳机 -> headphone)
     Exercise(
         id = "u43_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "耳机",
-        targetPinyin = "ěrjī",
-        targetTranslation = "headphone",
-        correctAnswer = "headphone",
-        audioToSpeak = "耳机",
+        targetHanzi = "电子书",
+        targetPinyin = "diànzǐshū",
+        targetTranslation = "buku elektronik",
+        correctAnswer = "buku elektronik",
+        audioToSpeak = "电子书",
         pictureOptions = listOf(
-            PictureOption("u43_s1_p2_opt1", "headphone", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u43_s1_p2_opt2", "koran", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u43_s1_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u43_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u43_s1_p2_p1_1", "buku elektronik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u43_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di tempat tenang dengar lagu pakailah earphone.)
     Exercise(
         id = "u43_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di tempat tenang saat dengar lagu tolong pakai earphone.",
-        targetHanzi = "在 安静 的 地方 听歌 请 戴 耳机 。",
-        targetPinyin = "Zài ānjìng de dìfang tīnggē qǐng dài ěrjī .",
-        wordChips = listOf("在:zài", "安静:ānjìng", "的:de", "地方:dìfang", "听歌:tīnggē", "请:qǐng", "戴:dài", "耳机:ěrjī", "。:."),
-        correctAnswer = "在,安静,的,地方,听歌,请,戴,耳机,。",
-        audioToSpeak = "在安静的公共场所听音乐时请自觉佩戴耳机。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "耳机",
+        targetPinyin = "ěrjī",
+        targetTranslation = "headphone / earphone",
+        correctAnswer = "headphone / earphone",
+        audioToSpeak = "耳机",
+        pictureOptions = listOf(
+            PictureOption("u43_s1_p2_p2_1", "headphone / earphone", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u43_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u43_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u43_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Earphone & Koran)
     Exercise(
         id = "u43_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u43_s1_p2_m1", "耳机", "ěrjī", "earphone / headphone"),
-            MatchPairItem("u43_s1_p2_m2", "报纸", "bàozhǐ", "koran / surat kabar"),
-            MatchPairItem("u43_s1_p2_m3", "喝茶", "hēchá", "minum teh"),
-            MatchPairItem("u43_s1_p2_m4", "戴上", "dàishang", "mengenakan")
+            MatchPairItem("u43_s1_p2_q3_1", "电子书", "diànzǐshū", "buku elektronik"),
+            MatchPairItem("u43_s1_p2_q3_2", "耳机", "ěrjī", "headphone / earphone"),
+            MatchPairItem("u43_s1_p2_q3_3", "网站", "wǎngzhàn", "situs web"),
+            MatchPairItem("u43_s1_p2_q3_4", "报纸", "bàozhǐ", "koran cetak")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (headphone -> ěrjī)
     Exercise(
         id = "u43_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "earphone / headphone",
+        targetTranslation = "buku elektronik",
+        sentenceWithBlank = "电子书 (________)",
+        targetHanzi = "电子书",
+        targetPinyin = "diànzǐshū",
+        correctAnswer = "dianzishu",
+        keyboardKeys = listOf("d", "i", "a", "n", "z", "s", "h", "u", "e", "o", "b", "g"),
+        audioToSpeak = "电子书"
+    ),
+    Exercise(
+        id = "u43_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "headphone / earphone",
         sentenceWithBlank = "耳机 (________)",
         targetHanzi = "耳机",
         targetPinyin = "ěrjī",
@@ -216,94 +215,71 @@ val bab43Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("e", "r", "j", "i", "a", "o", "u", "b", "d", "g", "h", "l"),
         audioToSpeak = "耳机"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u43_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kakek tiap pagi saat minum teh membaca koran.",
-        targetHanzi = "爷爷 每天 早晨 喝 茶 的 时候 读 报纸 。",
-        targetPinyin = "Yéye měitiān zǎochen hē chá de shíhou dú bàozhǐ .",
-        wordChips = listOf("爷爷:yéye", "每天:měitiān", "早晨:zǎochen", "喝:hē", "茶:chá", "的:de", "时候:shíhou", "读:dú", "报纸:bàozhǐ", "。:."),
-        correctAnswer = "爷爷,每天,早晨,喝,茶,的,时候,读,报纸,。",
-        illustrationRes = 0,
-        audioToSpeak = "爷爷每天早晨喝茶的时候喜欢浏览当天的报纸。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u43_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 副 新 耳机 的 音质 非常 清楚 。",
-        targetPinyin = "Zhè fù xīn ěrjī de yīnzhì fēicháng qīngchu .",
-        targetTranslation = "Headphone baru ini kualitas suaranya sangat jernih.",
-        correctAnswer = "Zhè fù xīn ěrjī de yīnzhì fēicháng qīngchu .\n这 副 新 耳机 的 音质 非常 清楚 。",
+        targetHanzi = "出差时在 平板上看 电子书 既轻便 又省 空间",
+        targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
+        targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
         options = listOf(
-            "Zhè fù xīn ěrjī de yīnzhì fēicháng qīngchu .\n这 副 新 耳机 的 音质 非常 清楚 。",
-            "Nà tái xīn diànnǎo de píngmù fēicháng míngliàng .\n那 台 新 电脑 的 屏幕 非常 明亮 。",
-            "Zhè bù xīn shǒujī de fǎnyìng fēicháng língmǐn .\n这 部 新 手机 的 反应 非常 灵敏 。"
+            "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这副新耳机的音质非常清楚。"
+        correctAnswer = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
+        audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (报纸 -> koran)
     Exercise(
         id = "u43_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "报纸",
-        targetPinyin = "bàozhǐ",
-        targetTranslation = "koran",
-        correctAnswer = "koran",
-        audioToSpeak = "报纸",
-        pictureOptions = listOf(
-            PictureOption("u43_s1_p2_opt7_1", "koran", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s1_p2_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u43_s1_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s1_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个免费 学习网站 每天都 更新 实用的 口语音频",
+        targetPinyin = "Zhègèmiǎnfèi xuéxíwǎngzhàn měitiāndōu gēngxīn shíyòngde kǒuyǔyīnpín",
+        targetTranslation = "Situs belajar gratis ini setiap hari memperbarui audio percakapan praktis.",
+        options = listOf(
+            "Situs belajar gratis ini setiap hari memperbarui audio percakapan praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Situs belajar gratis ini setiap hari memperbarui audio percakapan praktis.",
+        audioToSpeak = "这个免费学习网站每天都更新实用的口语音频。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (koran -> bàozhǐ)
     Exercise(
         id = "u43_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "koran",
-        sentenceWithBlank = "报纸 (________)",
-        targetHanzi = "报纸",
-        targetPinyin = "bàozhǐ",
-        correctAnswer = "baozhi",
-        keyboardKeys = listOf("b", "a", "o", "z", "h", "i", "e", "u", "d", "g", "j", "l"),
-        audioToSpeak = "报纸"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出差时在 平板上看 电子书 既轻便 又省 空间",
+        targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
+        targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
+        sentenceWithBlank = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang. (arti 电子书 = ________)",
+        options = listOf("buku elektronik", "situs web", "headphone", "koran cetak"),
+        correctAnswer = "buku elektronik",
+        audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di atas meja ada koran hari ini dan teh.)
     Exercise(
         id = "u43_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di atas meja ada koran hari ini dan secangkir teh.",
-        targetHanzi = "桌 上 放 着 今天的 报纸 和 茶 。",
-        targetPinyin = "Zhuō shang fàng zhe jīntiānde bàozhǐ hé chá .",
-        wordChips = listOf("桌:zhuō", "上:shang", "放:fàng", "着:zhe", "今天的:jīntiānde", "报纸:bàozhǐ", "和:hé", "茶:chá", "。:."),
-        correctAnswer = "桌,上,放,着,今天的,报纸,和,茶,。",
-        audioToSpeak = "桌上放着今天的报纸和茶。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
+        targetHanzi = "出差时在 平板上看 电子书 既轻便 又省 空间",
+        targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
+        wordChips = listOf("出差时在:Chūchāishízài", "平板上看:píngbǎnshàngkàn", "电子书:diànzǐshū", "既轻便:jìqīngbiàn", "又省:yòushěng", "空间:kōngjiān"),
+        correctAnswer = "出差时在,平板上看,电子书,既轻便,又省,空间",
+        illustrationRes = 0,
+        audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Headphone & Koran)
     Exercise(
-        id = "u43_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u43_s1_p2_m10_1", "耳机", "ěrjī", "earphone"),
-            MatchPairItem("u43_s1_p2_m10_2", "报纸", "bàozhǐ", "koran"),
-            MatchPairItem("u43_s1_p2_m3", "音质", "yīnzhì", "kualitas suara"),
-            MatchPairItem("u43_s1_p2_m4", "今天", "jīntiān", "hari ini")
-        )
+        id = "u43_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Situs belajar gratis ini setiap hari memperbarui audio percakapan praktis.",
+        targetHanzi = "这个免费 学习网站 每天都 更新 实用的 口语音频",
+        targetPinyin = "Zhègèmiǎnfèi xuéxíwǎngzhàn měitiāndōu gēngxīn shíyòngde kǒuyǔyīnpín",
+        wordChips = listOf("这个免费:Zhègèmiǎnfèi", "学习网站:xuéxíwǎngzhàn", "每天都:měitiāndōu", "更新:gēngxīn", "实用的:shíyòngde", "口语音频:kǒuyǔyīnpín"),
+        correctAnswer = "这个免费,学习网站,每天都,更新,实用的,口语音频",
+        audioToSpeak = "这个免费学习网站每天都更新实用的口语音频。"
     )
 )

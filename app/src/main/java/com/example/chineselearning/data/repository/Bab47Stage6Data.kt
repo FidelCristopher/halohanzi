@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 47 - Stage 6: Cerdas, Tekun & Ramah Hangat
+ * Kosakata: 聪明 (cōngming), 认真 (rènzhēn), 热情 (rèqíng)
+ */
+
+val bab47Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u47_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聪明",
+        targetPinyin = "cōngming",
+        targetTranslation = "cerdas / pintar",
+        correctAnswer = "cerdas / pintar",
+        audioToSpeak = "聪明",
+        pictureOptions = listOf(
+            PictureOption("u47_s6_p1_p1_1", "cerdas / pintar", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u47_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认真",
+        targetPinyin = "rènzhēn",
+        targetTranslation = "sungguh-sungguh / tekun",
+        correctAnswer = "sungguh-sungguh / tekun",
+        audioToSpeak = "认真",
+        pictureOptions = listOf(
+            PictureOption("u47_s6_p1_p2_1", "sungguh-sungguh / tekun", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u47_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u47_s6_p1_q3_1", "聪明", "cōngming", "cerdas / pintar"),
+            MatchPairItem("u47_s6_p1_q3_2", "认真", "rènzhēn", "sungguh-sungguh / tekun"),
+            MatchPairItem("u47_s6_p1_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s6_p1_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cerdas / pintar",
+        sentenceWithBlank = "聪明 (________)",
+        targetHanzi = "聪明",
+        targetPinyin = "cōngming",
+        correctAnswer = "congming",
+        keyboardKeys = listOf("c", "o", "n", "g", "m", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "聪明"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sungguh-sungguh / tekun",
+        sentenceWithBlank = "认真 (________)",
+        targetHanzi = "认真",
+        targetPinyin = "rènzhēn",
+        correctAnswer = "renzhen",
+        keyboardKeys = listOf("r", "e", "n", "z", "h", "a", "i", "o", "u", "b", "d", "g"),
+        audioToSpeak = "认真"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 小朋友 又聪明 又 礼貌",
+        targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
+        options = listOf(
+            "Anak kecil ini selain cerdas juga sopan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak kecil ini selain cerdas juga sopan.",
+        audioToSpeak = "这个小朋友又聪明又礼貌。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "当地 居民对 游客 非常 热情",
+        targetPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
+        targetTranslation = "Warga setempat sangat ramah terhadap wisatawan.",
+        options = listOf(
+            "Warga setempat sangat ramah terhadap wisatawan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Warga setempat sangat ramah terhadap wisatawan.",
+        audioToSpeak = "当地居民对游客非常热情。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 小朋友 又聪明 又 礼貌",
+        targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
+        sentenceWithBlank = "Anak kecil ini selain cerdas juga sopan. (arti 聪明 = ________)",
+        options = listOf("cerdas", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "cerdas",
+        audioToSpeak = "这个小朋友又聪明又礼貌。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
+        targetHanzi = "这个 小朋友 又聪明 又 礼貌",
+        targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        wordChips = listOf("这个:Zhègè", "小朋友:xiǎopéngyou", "又聪明:yòucōngming", "又:yòu", "礼貌:lǐmào"),
+        correctAnswer = "这个,小朋友,又聪明,又,礼貌",
+        illustrationRes = 0,
+        audioToSpeak = "这个小朋友又聪明又礼貌。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Warga setempat sangat ramah terhadap wisatawan.",
+        targetHanzi = "当地 居民对 游客 非常 热情",
+        targetPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
+        wordChips = listOf("当地:Dāngdì", "居民对:jūmínduì", "游客:yóukè", "非常:fēicháng", "热情:rèqíng"),
+        correctAnswer = "当地,居民对,游客,非常,热情",
+        audioToSpeak = "当地居民对游客非常热情。"
+    )
+)
+
+val bab47Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u47_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认真",
+        targetPinyin = "rènzhēn",
+        targetTranslation = "sungguh-sungguh / tekun",
+        correctAnswer = "sungguh-sungguh / tekun",
+        audioToSpeak = "认真",
+        pictureOptions = listOf(
+            PictureOption("u47_s6_p2_p1_1", "sungguh-sungguh / tekun", "", R.drawable.art_edu_study, true),
+            PictureOption("u47_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "热情",
+        targetPinyin = "rèqíng",
+        targetTranslation = "ramah hangat",
+        correctAnswer = "ramah hangat",
+        audioToSpeak = "热情",
+        pictureOptions = listOf(
+            PictureOption("u47_s6_p2_p2_1", "ramah hangat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u47_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u47_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u47_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u47_s6_p2_q3_1", "认真", "rènzhēn", "sungguh-sungguh / tekun"),
+            MatchPairItem("u47_s6_p2_q3_2", "热情", "rèqíng", "ramah hangat"),
+            MatchPairItem("u47_s6_p2_q3_3", "音乐", "yīnyuè", "musik / melodi"),
+            MatchPairItem("u47_s6_p2_q3_4", "晚会", "wǎnhuì", "pesta gala malam")
+        )
+    ),
+    Exercise(
+        id = "u47_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sungguh-sungguh / tekun",
+        sentenceWithBlank = "认真 (________)",
+        targetHanzi = "认真",
+        targetPinyin = "rènzhēn",
+        correctAnswer = "renzhen",
+        keyboardKeys = listOf("r", "e", "n", "z", "h", "a", "i", "o", "u", "b", "d", "g"),
+        audioToSpeak = "认真"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ramah hangat",
+        sentenceWithBlank = "热情 (________)",
+        targetHanzi = "热情",
+        targetPinyin = "rèqíng",
+        correctAnswer = "reqing",
+        keyboardKeys = listOf("r", "e", "q", "i", "n", "g", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "热情"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她不仅 天资聪明 而且做任何 事情都 非常认真 细致",
+        targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
+        targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
+        options = listOf(
+            "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
+        audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "刚搬到新 社区热情的 邻居就 送来了自己 烤的小 饼干",
+        targetPinyin = "Gāngbāndàoxīn shèqūrèqíngde línjūjiù sòngláilezìjǐ kǎodexiǎo bǐnggān",
+        targetTranslation = "Baru pindah ke kompleks baru, tetangga yang ramah langsung mengantar kue buatan sendiri.",
+        options = listOf(
+            "Baru pindah ke kompleks baru, tetangga yang ramah langsung mengantar kue buatan sendiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Baru pindah ke kompleks baru, tetangga yang ramah langsung mengantar kue buatan sendiri.",
+        audioToSpeak = "刚搬到新社区热情的邻居就送来了自己烤的小饼干。"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "她不仅 天资聪明 而且做任何 事情都 非常认真 细致",
+        targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
+        targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
+        sentenceWithBlank = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal. (arti 认真 = ________)",
+        options = listOf("sungguh-sungguh", "musik", "pesta gala malam", "acara pertunjukan"),
+        correctAnswer = "sungguh-sungguh",
+        audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
+        targetHanzi = "她不仅 天资聪明 而且做任何 事情都 非常认真 细致",
+        targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
+        wordChips = listOf("她不仅:Tābùjǐn", "天资聪明:tiānzīcōngming", "而且做任何:érqiězuòrènhé", "事情都:shìqingdōu", "非常认真:fēichángrènzhēn", "细致:xìzhì"),
+        correctAnswer = "她不仅,天资聪明,而且做任何,事情都,非常认真,细致",
+        illustrationRes = 0,
+        audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"
+    ),
+    Exercise(
+        id = "u47_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Baru pindah ke kompleks baru, tetangga yang ramah langsung mengantar kue buatan sendiri.",
+        targetHanzi = "刚搬到新 社区热情的 邻居就 送来了自己 烤的小 饼干",
+        targetPinyin = "Gāngbāndàoxīn shèqūrèqíngde línjūjiù sòngláilezìjǐ kǎodexiǎo bǐnggān",
+        wordChips = listOf("刚搬到新:Gāngbāndàoxīn", "社区热情的:shèqūrèqíngde", "邻居就:línjūjiù", "送来了自己:sòngláilezìjǐ", "烤的小:kǎodexiǎo", "饼干:bǐnggān"),
+        correctAnswer = "刚搬到新,社区热情的,邻居就,送来了自己,烤的小,饼干",
+        audioToSpeak = "刚搬到新社区热情的邻居就送来了自己烤的小饼干。"
+    )
+)

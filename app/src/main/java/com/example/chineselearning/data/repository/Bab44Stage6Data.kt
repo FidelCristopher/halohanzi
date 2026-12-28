@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 44 - Stage 6: Pisang, Kambing & Ayam
+ * Kosakata: 香蕉 (xiāngjiāo), 羊 (yáng), 鸡 (jī)
+ */
+
+val bab44Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u44_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "香蕉",
+        targetPinyin = "xiāngjiāo",
+        targetTranslation = "pisang",
+        correctAnswer = "pisang",
+        audioToSpeak = "香蕉",
+        pictureOptions = listOf(
+            PictureOption("u44_s6_p1_p1_1", "pisang", "", R.drawable.art_two_friends, true),
+            PictureOption("u44_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "羊",
+        targetPinyin = "yáng",
+        targetTranslation = "kambing / domba",
+        correctAnswer = "kambing / domba",
+        audioToSpeak = "羊",
+        pictureOptions = listOf(
+            PictureOption("u44_s6_p1_p2_1", "kambing / domba", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u44_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u44_s6_p1_q3_1", "香蕉", "xiāngjiāo", "pisang"),
+            MatchPairItem("u44_s6_p1_q3_2", "羊", "yáng", "kambing / domba"),
+            MatchPairItem("u44_s6_p1_q3_3", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s6_p1_q3_4", "银行卡", "yínhángkǎ", "kartu bank / debit")
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pisang",
+        sentenceWithBlank = "香蕉 (________)",
+        targetHanzi = "香蕉",
+        targetPinyin = "xiāngjiāo",
+        correctAnswer = "xiangjiao",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "j", "o", "e", "u", "b", "d", "h"),
+        audioToSpeak = "香蕉"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kambing / domba",
+        sentenceWithBlank = "羊 (________)",
+        targetHanzi = "羊",
+        targetPinyin = "yáng",
+        correctAnswer = "yang",
+        keyboardKeys = listOf("y", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "羊"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每天 吃根 香蕉 补充 能量",
+        targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
+        options = listOf(
+            "Setiap hari makan sepotong pisang menambah energi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap hari makan sepotong pisang menambah energi.",
+        audioToSpeak = "每天吃根香蕉补充能量。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "草原 上有 成群 的白 羊",
+        targetPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
+        targetTranslation = "Di padang rumput ada kawanan domba putih.",
+        options = listOf(
+            "Di padang rumput ada kawanan domba putih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di padang rumput ada kawanan domba putih.",
+        audioToSpeak = "草原上有成群的白羊。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每天 吃根 香蕉 补充 能量",
+        targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
+        sentenceWithBlank = "Setiap hari makan sepotong pisang menambah energi. (arti 香蕉 = ________)",
+        options = listOf("pisang", "bank", "kartu bank", "kartu kredit"),
+        correctAnswer = "pisang",
+        audioToSpeak = "每天吃根香蕉补充能量。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
+        targetHanzi = "每天 吃根 香蕉 补充 能量",
+        targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        wordChips = listOf("每天:Měitiān", "吃根:chīgēn", "香蕉:xiāngjiāo", "补充:bǔchōng", "能量:néngliàng"),
+        correctAnswer = "每天,吃根,香蕉,补充,能量",
+        illustrationRes = 0,
+        audioToSpeak = "每天吃根香蕉补充能量。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di padang rumput ada kawanan domba putih.",
+        targetHanzi = "草原 上有 成群 的白 羊",
+        targetPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
+        wordChips = listOf("草原:Cǎoyuán", "上有:shàngyǒu", "成群:chéngqún", "的白:debái", "羊:yáng"),
+        correctAnswer = "草原,上有,成群,的白,羊",
+        audioToSpeak = "草原上有成群的白羊。"
+    )
+)
+
+val bab44Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u44_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "羊",
+        targetPinyin = "yáng",
+        targetTranslation = "kambing / domba",
+        correctAnswer = "kambing / domba",
+        audioToSpeak = "羊",
+        pictureOptions = listOf(
+            PictureOption("u44_s6_p2_p1_1", "kambing / domba", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u44_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鸡",
+        targetPinyin = "jī",
+        targetTranslation = "ayam",
+        correctAnswer = "ayam",
+        audioToSpeak = "鸡",
+        pictureOptions = listOf(
+            PictureOption("u44_s6_p2_p2_1", "ayam", "", R.drawable.art_edu_study, true),
+            PictureOption("u44_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u44_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u44_s6_p2_q3_1", "羊", "yáng", "kambing / domba"),
+            MatchPairItem("u44_s6_p2_q3_2", "鸡", "jī", "ayam"),
+            MatchPairItem("u44_s6_p2_q3_3", "银行", "yínháng", "bank"),
+            MatchPairItem("u44_s6_p2_q3_4", "银行卡", "yínhángkǎ", "kartu bank / debit")
+        )
+    ),
+    Exercise(
+        id = "u44_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kambing / domba",
+        sentenceWithBlank = "羊 (________)",
+        targetHanzi = "羊",
+        targetPinyin = "yáng",
+        correctAnswer = "yang",
+        keyboardKeys = listOf("y", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "羊"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ayam",
+        sentenceWithBlank = "鸡 (________)",
+        targetHanzi = "鸡",
+        targetPinyin = "jī",
+        correctAnswer = "ji",
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "鸡"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈炖了 一锅 热腾腾 的鸡汤 屋里满是 香味",
+        targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
+        targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
+        options = listOf(
+            "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
+        audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "运动后吃 一根香蕉 再喝点 温水能 快速恢复 体力",
+        targetPinyin = "Yùndònghòuchī yìgēnxiāngjiāo zàihēdiǎn wēnshuǐnéng kuàisùhuīfù tǐlì",
+        targetTranslation = "Setelah olahraga makan pisang dan minum air hangat cepat memulihkan tenaga.",
+        options = listOf(
+            "Setelah olahraga makan pisang dan minum air hangat cepat memulihkan tenaga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah olahraga makan pisang dan minum air hangat cepat memulihkan tenaga.",
+        audioToSpeak = "运动后吃一根香蕉再喝点温水能快速恢复体力。"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妈妈炖了 一锅 热腾腾 的鸡汤 屋里满是 香味",
+        targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
+        targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
+        sentenceWithBlank = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap. (arti 羊 = ________)",
+        options = listOf("kambing", "bank", "kartu bank", "kartu kredit"),
+        correctAnswer = "kambing",
+        audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
+        targetHanzi = "妈妈炖了 一锅 热腾腾 的鸡汤 屋里满是 香味",
+        targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
+        wordChips = listOf("妈妈炖了:Māmadùnle", "一锅:yìguō", "热腾腾:rètēngtēng", "的鸡汤:dejītāng", "屋里满是:wūlǐmǎnshì", "香味:xiāngwèi"),
+        correctAnswer = "妈妈炖了,一锅,热腾腾,的鸡汤,屋里满是,香味",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"
+    ),
+    Exercise(
+        id = "u44_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah olahraga makan pisang dan minum air hangat cepat memulihkan tenaga.",
+        targetHanzi = "运动后吃 一根香蕉 再喝点 温水能 快速恢复 体力",
+        targetPinyin = "Yùndònghòuchī yìgēnxiāngjiāo zàihēdiǎn wēnshuǐnéng kuàisùhuīfù tǐlì",
+        wordChips = listOf("运动后吃:Yùndònghòuchī", "一根香蕉:yìgēnxiāngjiāo", "再喝点:zàihēdiǎn", "温水能:wēnshuǐnéng", "快速恢复:kuàisùhuīfù", "体力:tǐlì"),
+        correctAnswer = "运动后吃,一根香蕉,再喝点,温水能,快速恢复,体力",
+        audioToSpeak = "运动后吃一根香蕉再喝点温水能快速恢复体力。"
+    )
+)
