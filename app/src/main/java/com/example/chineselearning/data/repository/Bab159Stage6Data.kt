@@ -34,7 +34,7 @@ val bab159Stage6Part1Exercises = listOf(
         correctAnswer = "Peralatan / perangkat",
         audioToSpeak = "设备",
         pictureOptions = listOf(
-            PictureOption("u159_s6_p1_opt2_1", "Peralatan / perangkat", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u159_s6_p1_opt2_1", "Peralatan / perangkat", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u159_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u159_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u159_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab159Stage6Part2Exercises = listOf(
         correctAnswer = "Peralatan / perangkat",
         audioToSpeak = "设备",
         pictureOptions = listOf(
-            PictureOption("u159_s6_p2_opt1_1", "Peralatan / perangkat", "", R.drawable.art_etq_bow, true),
+            PictureOption("u159_s6_p2_opt1_1", "Peralatan / perangkat", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u159_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u159_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u159_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

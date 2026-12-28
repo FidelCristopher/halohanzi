@@ -168,7 +168,7 @@ val bab60Stage3Part2Exercises = listOf(
         correctAnswer = "Menjelaskan / petunjuk",
         audioToSpeak = "说明",
         pictureOptions = listOf(
-            PictureOption("u60_s3_p2_opt2_1", "Menjelaskan / petunjuk", "", R.drawable.art_sun_morning, true),
+            PictureOption("u60_s3_p2_opt2_1", "Menjelaskan / petunjuk", "", R.drawable.art_search_magnifier, true),
             PictureOption("u60_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u60_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u60_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

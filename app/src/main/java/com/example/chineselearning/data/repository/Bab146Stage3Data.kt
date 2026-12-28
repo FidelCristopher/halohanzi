@@ -34,7 +34,7 @@ val bab146Stage3Part1Exercises = listOf(
         correctAnswer = "Menyelidiki / riset lapangan",
         audioToSpeak = "调研",
         pictureOptions = listOf(
-            PictureOption("u146_s3_p1_opt2_1", "Menyelidiki / riset lapangan", "", R.drawable.art_edu_study, true),
+            PictureOption("u146_s3_p1_opt2_1", "Menyelidiki / riset lapangan", "", R.drawable.art_search_magnifier, true),
             PictureOption("u146_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u146_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u146_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab146Stage3Part2Exercises = listOf(
         correctAnswer = "Menyelidiki / riset lapangan",
         audioToSpeak = "调研",
         pictureOptions = listOf(
-            PictureOption("u146_s3_p2_opt1_1", "Menyelidiki / riset lapangan", "", R.drawable.art_edu_study, true),
+            PictureOption("u146_s3_p2_opt1_1", "Menyelidiki / riset lapangan", "", R.drawable.art_search_magnifier, true),
             PictureOption("u146_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u146_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u146_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

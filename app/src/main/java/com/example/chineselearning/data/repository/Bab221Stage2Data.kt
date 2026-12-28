@@ -17,7 +17,7 @@ val bab221Stage2Part1Exercises = listOf(
         correctAnswer = "emisi / pembuangan",
         audioToSpeak = "排放",
         pictureOptions = listOf(
-            PictureOption("u221_s2_p1_opt1_1", "emisi / pembuangan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u221_s2_p1_opt1_1", "emisi / pembuangan", "", R.drawable.art_eco_recycle, true),
             PictureOption("u221_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u221_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u221_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab221Stage2Part2Exercises = listOf(
         correctAnswer = "terbarukan / daur ulang",
         audioToSpeak = "再生",
         pictureOptions = listOf(
-            PictureOption("u221_s2_p2_opt2_1", "terbarukan / daur ulang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u221_s2_p2_opt2_1", "terbarukan / daur ulang", "", R.drawable.art_eco_recycle, true),
             PictureOption("u221_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u221_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u221_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

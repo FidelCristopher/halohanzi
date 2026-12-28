@@ -17,7 +17,7 @@ val bab220Stage2Part1Exercises = listOf(
         correctAnswer = "orbit / rel kereta",
         audioToSpeak = "轨道",
         pictureOptions = listOf(
-            PictureOption("u220_s2_p1_opt1_1", "orbit / rel kereta", "", R.drawable.art_tour_airport, true),
+            PictureOption("u220_s2_p1_opt1_1", "orbit / rel kereta", "", R.drawable.art_space_rocket, true),
             PictureOption("u220_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u220_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u220_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

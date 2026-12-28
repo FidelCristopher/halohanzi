@@ -168,7 +168,7 @@ val bab180Stage4Part2Exercises = listOf(
         correctAnswer = "set, stel, perangkat",
         audioToSpeak = "套",
         pictureOptions = listOf(
-            PictureOption("u180_s4_p2_opt2_1", "set, stel, perangkat", "", R.drawable.art_fam_home, true),
+            PictureOption("u180_s4_p2_opt2_1", "set, stel, perangkat", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u180_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u180_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u180_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

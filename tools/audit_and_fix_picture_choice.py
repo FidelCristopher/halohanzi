@@ -35,6 +35,11 @@ SEMANTIC_RULES = [
     ("art_pay_cashier", ["membayar", "kasir", "tagihan", "pesanan", "kuitansi", "cicilan", "transfer"], ["支付", "结账", "付款", "买单", "订单", "发票", "收银", "转账", "分期", "刷卡"]),
     ("art_target_goal", ["target", "sasaran", "rencana", "efek", "hasil", "akhirnya", "final", "tujuan", "ekspektasi"], ["目标", "计划", "效果", "最终", "预期", "规划", "目的"]),
     ("art_edu_author", ["penulis", "pengarang", "mengedit", "editor", "menyusun", "menulis", "tesis", "makalah", "karangan"], ["作者", "编辑", "编写", "论文", "作文", "作家", "稿"]),
+    ("art_art_actor", ["aktor", "pemeran", "komedi", "xiangsheng", "pertunjukan", "pementasan", "teater", "gladi resik"], ["演员", "喜剧", "相声", "演出", "排练", "剧", "演"]),
+    ("art_eco_recycle", ["plastik", "daur ulang", "rendah karbon", "ramah lingkungan", "ekologi", "terbarukan", "penghijauan", "emisi"], ["塑料", "回收", "低碳", "环保", "循环", "生态", "再生", "绿化"]),
+    ("art_search_magnifier", ["mencari data", "mengeksplorasi", "menjelajahi", "petunjuk", "jejak", "menyelidiki", "survei", "riset lapangan"], ["查找", "探索", "线索", "调查", "调研", "查", "探"]),
+    ("art_tech_ai_robot", ["kecerdasan buatan", "digitalisasi", "teknologi tinggi", "mesin", "mekanis", "otomatis", "instrumen", "perangkat"], ["人工智能", "数字化", "高新技术", "机械", "仪器", "智能", "科技"]),
+    ("art_space_rocket", ["luar angkasa", "antariksa", "orbit", "astronomi", "satelit", "planet", "roket"], ["太空", "轨道", "天文", "卫星", "航天", "宇宙"]),
 
     # Time & Calendar
     ("art_acc_wristwatch", ["jam tangan", "arloji"], ["手表", "腕表"]),

@@ -17,7 +17,7 @@ val bab178Stage2Part1Exercises = listOf(
         correctAnswer = "faktor, unsur",
         audioToSpeak = "因素",
         pictureOptions = listOf(
-            PictureOption("u178_s2_p1_opt1_1", "faktor, unsur", "", R.drawable.art_edu_study, true),
+            PictureOption("u178_s2_p1_opt1_1", "faktor, unsur", "", R.drawable.art_art_actor, true),
             PictureOption("u178_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u178_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u178_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

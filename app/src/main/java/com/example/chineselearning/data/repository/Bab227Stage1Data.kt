@@ -17,7 +17,7 @@ val bab227Stage1Part1Exercises = listOf(
         correctAnswer = "teknologi tinggi / mutakhir",
         audioToSpeak = "高新技术",
         pictureOptions = listOf(
-            PictureOption("u227_s1_p1_opt1_1", "teknologi tinggi / mutakhir", "", R.drawable.art_body_height, true),
+            PictureOption("u227_s1_p1_opt1_1", "teknologi tinggi / mutakhir", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u227_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u227_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u227_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

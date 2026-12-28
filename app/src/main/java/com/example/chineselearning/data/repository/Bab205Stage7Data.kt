@@ -17,7 +17,7 @@ val bab205Stage7Part1Exercises = listOf(
         correctAnswer = "xiangsheng (komedi dialog t.",
         audioToSpeak = "相声",
         pictureOptions = listOf(
-            PictureOption("u205_s7_p1_opt1_1", "xiangsheng (komedi dialog t.", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u205_s7_p1_opt1_1", "xiangsheng (komedi dialog t.", "", R.drawable.art_art_actor, true),
             PictureOption("u205_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u205_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u205_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

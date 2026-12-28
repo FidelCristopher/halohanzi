@@ -17,7 +17,7 @@ val bab68Stage4Part1Exercises = listOf(
         correctAnswer = "Memeriksa / melihat",
         audioToSpeak = "查看",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p1_opt1_1", "Memeriksa / melihat", "", R.drawable.art_digi_internet, true),
+            PictureOption("u68_s4_p1_opt1_1", "Memeriksa / melihat", "", R.drawable.art_search_magnifier, true),
             PictureOption("u68_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u68_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u68_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

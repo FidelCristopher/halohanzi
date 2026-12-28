@@ -17,7 +17,7 @@ val bab142Stage1Part1Exercises = listOf(
         correctAnswer = "mendaur ulang",
         audioToSpeak = "回收",
         pictureOptions = listOf(
-            PictureOption("u142_s1_p1_opt1_1", "mendaur ulang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u142_s1_p1_opt1_1", "mendaur ulang", "", R.drawable.art_eco_recycle, true),
             PictureOption("u142_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u142_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u142_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
