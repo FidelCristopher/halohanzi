@@ -17,7 +17,7 @@ val bab60Stage5Part1Exercises = listOf(
         correctAnswer = "Saran / menyarankan",
         audioToSpeak = "建议",
         pictureOptions = listOf(
-            PictureOption("u60_s5_p1_opt1_1", "Saran / menyarankan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u60_s5_p1_opt1_1", "Saran / menyarankan", "", R.drawable.art_fam_home, true),
             PictureOption("u60_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u60_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u60_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab60Stage5Part2Exercises = listOf(
         correctAnswer = "Menolak",
         audioToSpeak = "拒绝",
         pictureOptions = listOf(
-            PictureOption("u60_s5_p2_opt2_1", "Menolak", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u60_s5_p2_opt2_1", "Menolak", "", R.drawable.art_mod_wrong, true),
             PictureOption("u60_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u60_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u60_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

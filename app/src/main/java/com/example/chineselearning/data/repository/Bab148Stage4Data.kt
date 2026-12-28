@@ -17,7 +17,7 @@ val bab148Stage4Part1Exercises = listOf(
         correctAnswer = "Kaligrafi",
         audioToSpeak = "书法",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p1_opt1_1", "Kaligrafi", "", R.drawable.art_log_question, true),
+            PictureOption("u148_s4_p1_opt1_1", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u148_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u148_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u148_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,10 +168,10 @@ val bab148Stage4Part2Exercises = listOf(
         correctAnswer = "Khas / unik milik",
         audioToSpeak = "特有",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p2_opt2_1", "Khas / unik milik", "", R.drawable.art_rel_care, true),
+            PictureOption("u148_s4_p2_opt2_1", "Khas / unik milik", "", R.drawable.art_food_noodles, true),
             PictureOption("u148_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u148_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u148_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u148_s4_p2_opt2_4", "mie", "", R.drawable.art_food_cake, false)
         )
     ),
 

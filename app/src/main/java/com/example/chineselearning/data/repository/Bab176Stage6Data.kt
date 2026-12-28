@@ -17,7 +17,7 @@ val bab176Stage6Part1Exercises = listOf(
         correctAnswer = "berturut-turut",
         audioToSpeak = "先后",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p1_opt1_1", "berturut-turut", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u176_s6_p1_opt1_1", "berturut-turut", "", R.drawable.art_pos_front, true),
             PictureOption("u176_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u176_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u176_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

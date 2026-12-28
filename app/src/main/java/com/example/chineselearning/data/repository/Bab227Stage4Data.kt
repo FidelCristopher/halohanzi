@@ -17,7 +17,7 @@ val bab227Stage4Part1Exercises = listOf(
         correctAnswer = "kelas atas / high-end",
         audioToSpeak = "高端",
         pictureOptions = listOf(
-            PictureOption("u227_s4_p1_opt1_1", "kelas atas / high-end", "", R.drawable.art_rel_couple, true),
+            PictureOption("u227_s4_p1_opt1_1", "kelas atas / high-end", "", R.drawable.art_pos_up, true),
             PictureOption("u227_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u227_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u227_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab227Stage4Part1Exercises = listOf(
         correctAnswer = "tingkat tinggi",
         audioToSpeak = "高层",
         pictureOptions = listOf(
-            PictureOption("u227_s4_p1_opt2_1", "tingkat tinggi", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u227_s4_p1_opt2_1", "tingkat tinggi", "", R.drawable.art_body_height, true),
             PictureOption("u227_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u227_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u227_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab227Stage4Part2Exercises = listOf(
         correctAnswer = "tingkat tinggi",
         audioToSpeak = "高层",
         pictureOptions = listOf(
-            PictureOption("u227_s4_p2_opt1_1", "tingkat tinggi", "", R.drawable.art_fam_home, true),
+            PictureOption("u227_s4_p2_opt1_1", "tingkat tinggi", "", R.drawable.art_body_height, true),
             PictureOption("u227_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u227_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u227_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

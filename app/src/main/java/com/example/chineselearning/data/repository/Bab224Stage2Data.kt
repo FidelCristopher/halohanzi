@@ -17,7 +17,7 @@ val bab224Stage2Part1Exercises = listOf(
         correctAnswer = "banjir bandang",
         audioToSpeak = "洪水",
         pictureOptions = listOf(
-            PictureOption("u224_s2_p1_opt1_1", "banjir bandang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u224_s2_p1_opt1_1", "banjir bandang", "", R.drawable.art_weather_rain, true),
             PictureOption("u224_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u224_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u224_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab224Stage2Part1Exercises = listOf(
         correctAnswer = "kebakaran",
         audioToSpeak = "火灾",
         pictureOptions = listOf(
-            PictureOption("u224_s2_p1_opt2_1", "kebakaran", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u224_s2_p1_opt2_1", "kebakaran", "", R.drawable.art_weather_hot, true),
             PictureOption("u224_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u224_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u224_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab224Stage2Part2Exercises = listOf(
         correctAnswer = "kebakaran",
         audioToSpeak = "火灾",
         pictureOptions = listOf(
-            PictureOption("u224_s2_p2_opt1_1", "kebakaran", "", R.drawable.art_rel_couple, true),
+            PictureOption("u224_s2_p2_opt1_1", "kebakaran", "", R.drawable.art_weather_hot, true),
             PictureOption("u224_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u224_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u224_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab224Stage2Part2Exercises = listOf(
         correctAnswer = "merendam / kebanjiran",
         audioToSpeak = "淹",
         pictureOptions = listOf(
-            PictureOption("u224_s2_p2_opt2_1", "merendam / kebanjiran", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u224_s2_p2_opt2_1", "merendam / kebanjiran", "", R.drawable.art_weather_rain, true),
             PictureOption("u224_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u224_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u224_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

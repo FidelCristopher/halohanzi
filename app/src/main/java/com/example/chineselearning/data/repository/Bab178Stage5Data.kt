@@ -34,7 +34,7 @@ val bab178Stage5Part1Exercises = listOf(
         correctAnswer = "judul, topik, soal",
         audioToSpeak = "题目",
         pictureOptions = listOf(
-            PictureOption("u178_s5_p1_opt2_1", "judul, topik, soal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u178_s5_p1_opt2_1", "judul, topik, soal", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u178_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u178_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u178_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab178Stage5Part2Exercises = listOf(
         correctAnswer = "judul, topik, soal",
         audioToSpeak = "题目",
         pictureOptions = listOf(
-            PictureOption("u178_s5_p2_opt1_1", "judul, topik, soal", "", R.drawable.art_rel_care, true),
+            PictureOption("u178_s5_p2_opt1_1", "judul, topik, soal", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u178_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u178_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u178_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab178Stage5Part2Exercises = listOf(
         correctAnswer = "menasihati, membujuk",
         audioToSpeak = "劝",
         pictureOptions = listOf(
-            PictureOption("u178_s5_p2_opt2_1", "menasihati, membujuk", "", R.drawable.art_rel_couple, true),
+            PictureOption("u178_s5_p2_opt2_1", "menasihati, membujuk", "", R.drawable.art_food_rice, true),
             PictureOption("u178_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u178_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u178_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

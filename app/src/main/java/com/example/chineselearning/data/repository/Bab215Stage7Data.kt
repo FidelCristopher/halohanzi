@@ -17,7 +17,7 @@ val bab215Stage7Part1Exercises = listOf(
         correctAnswer = "menikahi (memperistri)",
         audioToSpeak = "娶",
         pictureOptions = listOf(
-            PictureOption("u215_s7_p1_opt1_1", "menikahi (memperistri)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u215_s7_p1_opt1_1", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true),
             PictureOption("u215_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u215_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

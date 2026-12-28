@@ -17,7 +17,7 @@ val bab102Stage2Part1Exercises = listOf(
         correctAnswer = "Satuan film / karya",
         audioToSpeak = "部",
         pictureOptions = listOf(
-            PictureOption("u102_s2_p1_opt1_1", "Satuan film / karya", "", R.drawable.art_digi_internet, true),
+            PictureOption("u102_s2_p1_opt1_1", "Satuan film / karya", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u102_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u102_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u102_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab102Stage2Part1Exercises = listOf(
         correctAnswer = "Satuan artikel / tulisan",
         audioToSpeak = "篇",
         pictureOptions = listOf(
-            PictureOption("u102_s2_p1_opt2_1", "Satuan artikel / tulisan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u102_s2_p1_opt2_1", "Satuan artikel / tulisan", "", R.drawable.art_body_mouth, true),
             PictureOption("u102_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u102_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u102_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab102Stage2Part2Exercises = listOf(
         correctAnswer = "Satuan artikel / tulisan",
         audioToSpeak = "篇",
         pictureOptions = listOf(
-            PictureOption("u102_s2_p2_opt1_1", "Satuan artikel / tulisan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u102_s2_p2_opt1_1", "Satuan artikel / tulisan", "", R.drawable.art_body_mouth, true),
             PictureOption("u102_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u102_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u102_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab102Stage2Part2Exercises = listOf(
         correctAnswer = "Satuan lagu / puisi",
         audioToSpeak = "首",
         pictureOptions = listOf(
-            PictureOption("u102_s2_p2_opt2_1", "Satuan lagu / puisi", "", R.drawable.art_etq_bow, true),
+            PictureOption("u102_s2_p2_opt2_1", "Satuan lagu / puisi", "", R.drawable.art_pos_front, true),
             PictureOption("u102_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u102_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u102_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

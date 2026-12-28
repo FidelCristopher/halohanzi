@@ -34,7 +34,7 @@ val bab149Stage4Part1Exercises = listOf(
         correctAnswer = "Komponen / kandungan",
         audioToSpeak = "成分",
         pictureOptions = listOf(
-            PictureOption("u149_s4_p1_opt2_1", "Komponen / kandungan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u149_s4_p1_opt2_1", "Komponen / kandungan", "", R.drawable.art_time_clock, true),
             PictureOption("u149_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u149_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u149_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab149Stage4Part2Exercises = listOf(
         correctAnswer = "Komponen / kandungan",
         audioToSpeak = "成分",
         pictureOptions = listOf(
-            PictureOption("u149_s4_p2_opt1_1", "Komponen / kandungan", "", R.drawable.art_fam_home, true),
+            PictureOption("u149_s4_p2_opt1_1", "Komponen / kandungan", "", R.drawable.art_time_clock, true),
             PictureOption("u149_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u149_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u149_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab149Stage4Part2Exercises = listOf(
         correctAnswer = "Jelas / mencolok",
         audioToSpeak = "明显",
         pictureOptions = listOf(
-            PictureOption("u149_s4_p2_opt2_1", "Jelas / mencolok", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u149_s4_p2_opt2_1", "Jelas / mencolok", "", R.drawable.art_sun_morning, true),
             PictureOption("u149_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u149_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u149_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

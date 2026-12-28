@@ -34,7 +34,7 @@ val bab103Stage3Part1Exercises = listOf(
         correctAnswer = "Selain itu",
         audioToSpeak = "此外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p1_opt2_1", "Selain itu", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u103_s3_p1_opt2_1", "Selain itu", "", R.drawable.art_pos_out, true),
             PictureOption("u103_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u103_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u103_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab103Stage3Part2Exercises = listOf(
         correctAnswer = "Selain itu",
         audioToSpeak = "此外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p2_opt1_1", "Selain itu", "", R.drawable.art_rel_couple, true),
+            PictureOption("u103_s3_p2_opt1_1", "Selain itu", "", R.drawable.art_pos_out, true),
             PictureOption("u103_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u103_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u103_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab103Stage3Part2Exercises = listOf(
         correctAnswer = "Selain itu / yang lain",
         audioToSpeak = "另外",
         pictureOptions = listOf(
-            PictureOption("u103_s3_p2_opt2_1", "Selain itu / yang lain", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u103_s3_p2_opt2_1", "Selain itu / yang lain", "", R.drawable.art_pos_out, true),
             PictureOption("u103_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab131Stage4Part1Exercises = listOf(
         correctAnswer = "kondisi, situasi",
         audioToSpeak = "状况",
         pictureOptions = listOf(
-            PictureOption("u131_s4_p1_opt1_1", "kondisi, situasi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u131_s4_p1_opt1_1", "kondisi, situasi", "", R.drawable.art_pos_in, true),
             PictureOption("u131_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u131_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u131_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab131Stage4Part2Exercises = listOf(
         correctAnswer = "peduli, memedulikan",
         audioToSpeak = "在乎",
         pictureOptions = listOf(
-            PictureOption("u131_s4_p2_opt2_1", "peduli, memedulikan", "", R.drawable.art_gram_future, true),
+            PictureOption("u131_s4_p2_opt2_1", "peduli, memedulikan", "", R.drawable.art_rel_care, true),
             PictureOption("u131_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u131_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u131_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

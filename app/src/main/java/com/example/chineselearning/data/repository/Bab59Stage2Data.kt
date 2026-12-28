@@ -17,7 +17,7 @@ val bab59Stage2Part1Exercises = listOf(
         correctAnswer = "Jujur",
         audioToSpeak = "诚实",
         pictureOptions = listOf(
-            PictureOption("u59_s2_p1_opt1_1", "Jujur", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u59_s2_p1_opt1_1", "Jujur", "", R.drawable.art_rel_care, true),
             PictureOption("u59_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u59_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u59_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab59Stage2Part2Exercises = listOf(
         correctAnswer = "Positif / aktif",
         audioToSpeak = "积极",
         pictureOptions = listOf(
-            PictureOption("u59_s2_p2_opt2_1", "Positif / aktif", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u59_s2_p2_opt2_1", "Positif / aktif", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u59_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u59_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u59_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

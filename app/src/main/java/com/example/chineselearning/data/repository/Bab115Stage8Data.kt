@@ -17,7 +17,7 @@ val bab115Stage8Part1Exercises = listOf(
         correctAnswer = "Garpu",
         audioToSpeak = "叉子",
         pictureOptions = listOf(
-            PictureOption("u115_s8_p1_opt1_1", "Garpu", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u115_s8_p1_opt1_1", "Garpu", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s8_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u115_s8_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u115_s8_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab115Stage8Part1Exercises = listOf(
         correctAnswer = "Kipas tangan",
         audioToSpeak = "扇子",
         pictureOptions = listOf(
-            PictureOption("u115_s8_p1_opt2_1", "Kipas tangan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u115_s8_p1_opt2_1", "Kipas tangan", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s8_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u115_s8_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u115_s8_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab115Stage8Part2Exercises = listOf(
         correctAnswer = "Kipas tangan",
         audioToSpeak = "扇子",
         pictureOptions = listOf(
-            PictureOption("u115_s8_p2_opt1_1", "Kipas tangan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u115_s8_p2_opt1_1", "Kipas tangan", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s8_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u115_s8_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u115_s8_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

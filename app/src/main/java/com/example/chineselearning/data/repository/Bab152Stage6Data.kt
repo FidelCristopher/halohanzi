@@ -168,7 +168,7 @@ val bab152Stage6Part2Exercises = listOf(
         correctAnswer = "Pada awalnya",
         audioToSpeak = "最初",
         pictureOptions = listOf(
-            PictureOption("u152_s6_p2_opt2_1", "Pada awalnya", "", R.drawable.art_edu_school, true),
+            PictureOption("u152_s6_p2_opt2_1", "Pada awalnya", "", R.drawable.art_pos_front, true),
             PictureOption("u152_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u152_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u152_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

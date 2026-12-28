@@ -168,7 +168,7 @@ val bab207Stage2Part2Exercises = listOf(
         correctAnswer = "berlutut",
         audioToSpeak = "跪",
         pictureOptions = listOf(
-            PictureOption("u207_s2_p2_opt2_1", "berlutut", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u207_s2_p2_opt2_1", "berlutut", "", R.drawable.art_etq_bow, true),
             PictureOption("u207_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u207_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u207_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

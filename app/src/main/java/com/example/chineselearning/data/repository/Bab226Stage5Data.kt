@@ -17,7 +17,7 @@ val bab226Stage5Part1Exercises = listOf(
         correctAnswer = "belum tentu",
         audioToSpeak = "未必",
         pictureOptions = listOf(
-            PictureOption("u226_s5_p1_opt1_1", "belum tentu", "", R.drawable.art_med_healthy, true),
+            PictureOption("u226_s5_p1_opt1_1", "belum tentu", "", R.drawable.art_gram_future, true),
             PictureOption("u226_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u226_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u226_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -168,7 +168,7 @@ val bab57Stage3Part2Exercises = listOf(
         correctAnswer = "Makan bersama",
         audioToSpeak = "聚餐",
         pictureOptions = listOf(
-            PictureOption("u57_s3_p2_opt2_1", "Makan bersama", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u57_s3_p2_opt2_1", "Makan bersama", "", R.drawable.art_food_restaurant, true),
             PictureOption("u57_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u57_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u57_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

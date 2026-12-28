@@ -17,7 +17,7 @@ val bab205Stage4Part1Exercises = listOf(
         correctAnswer = "muka / gengsi / kehormatan",
         audioToSpeak = "面子",
         pictureOptions = listOf(
-            PictureOption("u205_s4_p1_opt1_1", "muka / gengsi / kehormatan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u205_s4_p1_opt1_1", "muka / gengsi / kehormatan", "", R.drawable.art_body_face, true),
             PictureOption("u205_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u205_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u205_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab205Stage4Part1Exercises = listOf(
         correctAnswer = "kekuasaan / wewenang",
         audioToSpeak = "权力",
         pictureOptions = listOf(
-            PictureOption("u205_s4_p1_opt2_1", "kekuasaan / wewenang", "", R.drawable.art_log_question, true),
+            PictureOption("u205_s4_p1_opt2_1", "kekuasaan / wewenang", "", R.drawable.art_sport_running, true),
             PictureOption("u205_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u205_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u205_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab205Stage4Part2Exercises = listOf(
         correctAnswer = "kekuasaan / wewenang",
         audioToSpeak = "权力",
         pictureOptions = listOf(
-            PictureOption("u205_s4_p2_opt1_1", "kekuasaan / wewenang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u205_s4_p2_opt1_1", "kekuasaan / wewenang", "", R.drawable.art_sport_running, true),
             PictureOption("u205_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u205_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u205_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab205Stage4Part2Exercises = listOf(
         correctAnswer = "lisan / secara verbal",
         audioToSpeak = "口头",
         pictureOptions = listOf(
-            PictureOption("u205_s4_p2_opt2_1", "lisan / secara verbal", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u205_s4_p2_opt2_1", "lisan / secara verbal", "", R.drawable.art_body_mouth, true),
             PictureOption("u205_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u205_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

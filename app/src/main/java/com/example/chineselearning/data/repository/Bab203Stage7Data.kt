@@ -34,7 +34,7 @@ val bab203Stage7Part1Exercises = listOf(
         correctAnswer = "menyelinap masuk",
         audioToSpeak = "钻",
         pictureOptions = listOf(
-            PictureOption("u203_s7_p1_opt2_1", "menyelinap masuk", "", R.drawable.art_edu_study, true),
+            PictureOption("u203_s7_p1_opt2_1", "menyelinap masuk", "", R.drawable.art_pos_in, true),
             PictureOption("u203_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u203_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u203_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,7 +150,7 @@ val bab203Stage7Part2Exercises = listOf(
         correctAnswer = "menyelinap masuk",
         audioToSpeak = "钻",
         pictureOptions = listOf(
-            PictureOption("u203_s7_p2_opt1_1", "menyelinap masuk", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u203_s7_p2_opt1_1", "menyelinap masuk", "", R.drawable.art_pos_in, true),
             PictureOption("u203_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u203_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u203_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

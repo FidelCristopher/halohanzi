@@ -17,7 +17,7 @@ val bab105Stage2Part1Exercises = listOf(
         correctAnswer = "Seluruh / semua",
         audioToSpeak = "全部",
         pictureOptions = listOf(
-            PictureOption("u105_s2_p1_opt1_1", "Seluruh / semua", "", R.drawable.art_rel_couple, true),
+            PictureOption("u105_s2_p1_opt1_1", "Seluruh / semua", "", R.drawable.art_med_healthy, true),
             PictureOption("u105_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u105_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u105_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab105Stage2Part2Exercises = listOf(
         correctAnswer = "Utuh / genap / seluruh",
         audioToSpeak = "整",
         pictureOptions = listOf(
-            PictureOption("u105_s2_p2_opt2_1", "Utuh / genap / seluruh", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u105_s2_p2_opt2_1", "Utuh / genap / seluruh", "", R.drawable.art_med_healthy, true),
             PictureOption("u105_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u105_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u105_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

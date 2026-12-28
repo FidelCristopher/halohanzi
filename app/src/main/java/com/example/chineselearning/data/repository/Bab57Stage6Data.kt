@@ -17,7 +17,7 @@ val bab57Stage6Part1Exercises = listOf(
         correctAnswer = "Pemalu / malu",
         audioToSpeak = "害羞",
         pictureOptions = listOf(
-            PictureOption("u57_s6_p1_opt1_1", "Pemalu / malu", "", R.drawable.art_cal_today, true),
+            PictureOption("u57_s6_p1_opt1_1", "Pemalu / malu", "", R.drawable.art_mod_wrong, true),
             PictureOption("u57_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u57_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u57_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab57Stage6Part2Exercises = listOf(
         correctAnswer = "Saat ini",
         audioToSpeak = "目前",
         pictureOptions = listOf(
-            PictureOption("u57_s6_p2_opt2_1", "Saat ini", "", R.drawable.art_rel_couple, true),
+            PictureOption("u57_s6_p2_opt2_1", "Saat ini", "", R.drawable.art_pos_front, true),
             PictureOption("u57_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u57_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u57_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

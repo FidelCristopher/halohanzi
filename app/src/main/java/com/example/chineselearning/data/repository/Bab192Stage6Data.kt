@@ -34,7 +34,7 @@ val bab192Stage6Part1Exercises = listOf(
         correctAnswer = "berlangsung selama",
         audioToSpeak = "为期",
         pictureOptions = listOf(
-            PictureOption("u192_s6_p1_opt2_1", "berlangsung selama", "", R.drawable.art_cal_today, true),
+            PictureOption("u192_s6_p1_opt2_1", "berlangsung selama", "", R.drawable.art_calendar_clock, true),
             PictureOption("u192_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u192_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u192_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab192Stage6Part2Exercises = listOf(
         correctAnswer = "panti jompo",
         audioToSpeak = "养老院",
         pictureOptions = listOf(
-            PictureOption("u192_s6_p2_opt2_1", "panti jompo", "", R.drawable.art_rel_care, true),
+            PictureOption("u192_s6_p2_opt2_1", "panti jompo", "", R.drawable.art_fam_home, true),
             PictureOption("u192_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u192_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u192_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

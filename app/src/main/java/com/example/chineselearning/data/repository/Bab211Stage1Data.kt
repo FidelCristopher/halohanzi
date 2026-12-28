@@ -17,7 +17,7 @@ val bab211Stage1Part1Exercises = listOf(
         correctAnswer = "mencicipi / menikmati rasa",
         audioToSpeak = "品尝",
         pictureOptions = listOf(
-            PictureOption("u211_s1_p1_opt1_1", "mencicipi / menikmati rasa", "", R.drawable.art_fam_home, true),
+            PictureOption("u211_s1_p1_opt1_1", "mencicipi / menikmati rasa", "", R.drawable.art_food_restaurant, true),
             PictureOption("u211_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u211_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u211_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab211Stage1Part1Exercises = listOf(
         correctAnswer = "nafsu makan",
         audioToSpeak = "食欲",
         pictureOptions = listOf(
-            PictureOption("u211_s1_p1_opt2_1", "nafsu makan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u211_s1_p1_opt2_1", "nafsu makan", "", R.drawable.art_action_eat, true),
             PictureOption("u211_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u211_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u211_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab211Stage1Part2Exercises = listOf(
         correctAnswer = "nafsu makan",
         audioToSpeak = "食欲",
         pictureOptions = listOf(
-            PictureOption("u211_s1_p2_opt1_1", "nafsu makan", "", R.drawable.art_edu_study, true),
+            PictureOption("u211_s1_p2_opt1_1", "nafsu makan", "", R.drawable.art_action_eat, true),
             PictureOption("u211_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u211_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u211_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab211Stage1Part2Exercises = listOf(
         correctAnswer = "indra perasa",
         audioToSpeak = "味觉",
         pictureOptions = listOf(
-            PictureOption("u211_s1_p2_opt2_1", "indra perasa", "", R.drawable.art_edu_school, true),
+            PictureOption("u211_s1_p2_opt2_1", "indra perasa", "", R.drawable.art_food_restaurant, true),
             PictureOption("u211_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u211_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u211_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

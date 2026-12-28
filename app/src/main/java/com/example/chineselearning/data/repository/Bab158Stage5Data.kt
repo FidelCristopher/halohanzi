@@ -17,7 +17,7 @@ val bab158Stage5Part1Exercises = listOf(
         correctAnswer = "Berbagi",
         audioToSpeak = "分享",
         pictureOptions = listOf(
-            PictureOption("u158_s5_p1_opt1_1", "Berbagi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u158_s5_p1_opt1_1", "Berbagi", "", R.drawable.art_time_clock, true),
             PictureOption("u158_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u158_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u158_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

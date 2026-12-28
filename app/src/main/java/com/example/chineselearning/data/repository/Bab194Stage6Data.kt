@@ -17,7 +17,7 @@ val bab194Stage6Part1Exercises = listOf(
         correctAnswer = "menghadang / menghentikan",
         audioToSpeak = "拦",
         pictureOptions = listOf(
-            PictureOption("u194_s6_p1_opt1_1", "menghadang / menghentikan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u194_s6_p1_opt1_1", "menghadang / menghentikan", "", R.drawable.art_trans_taxi, true),
             PictureOption("u194_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u194_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u194_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab194Stage6Part2Exercises = listOf(
         correctAnswer = "menangkap (ikan/buruan)",
         audioToSpeak = "捕",
         pictureOptions = listOf(
-            PictureOption("u194_s6_p2_opt2_1", "menangkap (ikan/buruan)", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u194_s6_p2_opt2_1", "menangkap (ikan/buruan)", "", R.drawable.art_eval_trophy, true),
             PictureOption("u194_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u194_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u194_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

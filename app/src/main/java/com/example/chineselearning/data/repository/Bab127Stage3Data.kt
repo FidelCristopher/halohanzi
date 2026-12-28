@@ -17,7 +17,7 @@ val bab127Stage3Part1Exercises = listOf(
         correctAnswer = "meraih, menangkap",
         audioToSpeak = "抓",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p1_opt1_1", "meraih, menangkap", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u127_s3_p1_opt1_1", "meraih, menangkap", "", R.drawable.art_eval_trophy, true),
             PictureOption("u127_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u127_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u127_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab127Stage3Part2Exercises = listOf(
         correctAnswer = "menarik keluar; merokok",
         audioToSpeak = "抽",
         pictureOptions = listOf(
-            PictureOption("u127_s3_p2_opt2_1", "menarik keluar; merokok", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u127_s3_p2_opt2_1", "menarik keluar; merokok", "", R.drawable.art_pos_out, true),
             PictureOption("u127_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u127_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u127_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

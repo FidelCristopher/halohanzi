@@ -34,7 +34,7 @@ val bab204Stage1Part1Exercises = listOf(
         correctAnswer = "di kalangan rakyat",
         audioToSpeak = "民间",
         pictureOptions = listOf(
-            PictureOption("u204_s1_p1_opt2_1", "di kalangan rakyat", "", R.drawable.art_log_question, true),
+            PictureOption("u204_s1_p1_opt2_1", "di kalangan rakyat", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u204_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u204_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u204_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab204Stage1Part2Exercises = listOf(
         correctAnswer = "di kalangan rakyat",
         audioToSpeak = "民间",
         pictureOptions = listOf(
-            PictureOption("u204_s1_p2_opt1_1", "di kalangan rakyat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u204_s1_p2_opt1_1", "di kalangan rakyat", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u204_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u204_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u204_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab204Stage1Part2Exercises = listOf(
         correctAnswer = "lagu daerah / lagu rakyat",
         audioToSpeak = "民歌",
         pictureOptions = listOf(
-            PictureOption("u204_s1_p2_opt2_1", "lagu daerah / lagu rakyat", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u204_s1_p2_opt2_1", "lagu daerah / lagu rakyat", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u204_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u204_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u204_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

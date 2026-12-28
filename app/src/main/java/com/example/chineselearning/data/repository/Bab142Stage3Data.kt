@@ -17,7 +17,7 @@ val bab142Stage3Part1Exercises = listOf(
         correctAnswer = "hakikat, esensi",
         audioToSpeak = "本质",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p1_opt1_1", "hakikat, esensi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u142_s3_p1_opt1_1", "hakikat, esensi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u142_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u142_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u142_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab142Stage3Part1Exercises = listOf(
         correctAnswer = "sifat, karakteristik",
         audioToSpeak = "性质",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p1_opt2_1", "sifat, karakteristik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u142_s3_p1_opt2_1", "sifat, karakteristik", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u142_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u142_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u142_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab142Stage3Part2Exercises = listOf(
         correctAnswer = "sifat, karakteristik",
         audioToSpeak = "性质",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p2_opt1_1", "sifat, karakteristik", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u142_s3_p2_opt1_1", "sifat, karakteristik", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u142_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u142_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u142_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab142Stage3Part2Exercises = listOf(
         correctAnswer = "unik, khas",
         audioToSpeak = "独特",
         pictureOptions = listOf(
-            PictureOption("u142_s3_p2_opt2_1", "unik, khas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u142_s3_p2_opt2_1", "unik, khas", "", R.drawable.art_person_single, true),
             PictureOption("u142_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u142_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u142_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

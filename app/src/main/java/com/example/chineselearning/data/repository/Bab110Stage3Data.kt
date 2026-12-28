@@ -168,7 +168,7 @@ val bab110Stage3Part2Exercises = listOf(
         correctAnswer = "Memapah / menopang",
         audioToSpeak = "扶",
         pictureOptions = listOf(
-            PictureOption("u110_s3_p2_opt2_1", "Memapah / menopang", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u110_s3_p2_opt2_1", "Memapah / menopang", "", R.drawable.art_rel_care, true),
             PictureOption("u110_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u110_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u110_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

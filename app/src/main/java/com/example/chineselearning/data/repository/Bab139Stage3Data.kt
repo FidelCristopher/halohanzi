@@ -17,7 +17,7 @@ val bab139Stage3Part1Exercises = listOf(
         correctAnswer = "hewan peliharaan",
         audioToSpeak = "宠物",
         pictureOptions = listOf(
-            PictureOption("u139_s3_p1_opt1_1", "hewan peliharaan", "", R.drawable.art_log_question, true),
+            PictureOption("u139_s3_p1_opt1_1", "hewan peliharaan", "", R.drawable.art_nature_bird, true),
             PictureOption("u139_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u139_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u139_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab139Stage3Part2Exercises = listOf(
         correctAnswer = "lincah, gesit, fleksibel",
         audioToSpeak = "灵活",
         pictureOptions = listOf(
-            PictureOption("u139_s3_p2_opt2_1", "lincah, gesit, fleksibel", "", R.drawable.art_rel_care, true),
+            PictureOption("u139_s3_p2_opt2_1", "lincah, gesit, fleksibel", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u139_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u139_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u139_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

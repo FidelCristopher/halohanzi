@@ -34,7 +34,7 @@ val bab118Stage4Part1Exercises = listOf(
         correctAnswer = "Sentimeter",
         audioToSpeak = "厘米",
         pictureOptions = listOf(
-            PictureOption("u118_s4_p1_opt2_1", "Sentimeter", "", R.drawable.art_med_healthy, true),
+            PictureOption("u118_s4_p1_opt2_1", "Sentimeter", "", R.drawable.art_food_rice, true),
             PictureOption("u118_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u118_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u118_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab118Stage4Part2Exercises = listOf(
         correctAnswer = "Sentimeter",
         audioToSpeak = "厘米",
         pictureOptions = listOf(
-            PictureOption("u118_s4_p2_opt1_1", "Sentimeter", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u118_s4_p2_opt1_1", "Sentimeter", "", R.drawable.art_food_rice, true),
             PictureOption("u118_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u118_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u118_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab118Stage4Part2Exercises = listOf(
         correctAnswer = "Atas bawah / sekitar",
         audioToSpeak = "上下",
         pictureOptions = listOf(
-            PictureOption("u118_s4_p2_opt2_1", "Atas bawah / sekitar", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u118_s4_p2_opt2_1", "Atas bawah / sekitar", "", R.drawable.art_pos_down, true),
             PictureOption("u118_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u118_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u118_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab132Stage4Part1Exercises = listOf(
         correctAnswer = "berjuang keras, menyusun",
         audioToSpeak = "拼",
         pictureOptions = listOf(
-            PictureOption("u132_s4_p1_opt1_1", "berjuang keras, menyusun", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u132_s4_p1_opt1_1", "berjuang keras, menyusun", "", R.drawable.art_yuan_currency, true),
             PictureOption("u132_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u132_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u132_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

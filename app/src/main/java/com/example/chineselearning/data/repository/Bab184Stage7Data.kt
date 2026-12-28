@@ -17,7 +17,7 @@ val bab184Stage7Part1Exercises = listOf(
         correctAnswer = "unit, bab, blok",
         audioToSpeak = "单元",
         pictureOptions = listOf(
-            PictureOption("u184_s7_p1_opt1_1", "unit, bab, blok", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u184_s7_p1_opt1_1", "unit, bab, blok", "", R.drawable.art_edu_notebook, true),
             PictureOption("u184_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u184_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u184_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

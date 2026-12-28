@@ -17,7 +17,7 @@ val bab147Stage1Part1Exercises = listOf(
         correctAnswer = "Judul",
         audioToSpeak = "标题",
         pictureOptions = listOf(
-            PictureOption("u147_s1_p1_opt1_1", "Judul", "", R.drawable.art_log_question, true),
+            PictureOption("u147_s1_p1_opt1_1", "Judul", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u147_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u147_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u147_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab147Stage1Part1Exercises = listOf(
         correctAnswer = "Tema utama",
         audioToSpeak = "主题",
         pictureOptions = listOf(
-            PictureOption("u147_s1_p1_opt2_1", "Tema utama", "", R.drawable.art_cal_today, true),
+            PictureOption("u147_s1_p1_opt2_1", "Tema utama", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u147_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u147_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u147_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab147Stage1Part2Exercises = listOf(
         correctAnswer = "Tema utama",
         audioToSpeak = "主题",
         pictureOptions = listOf(
-            PictureOption("u147_s1_p2_opt1_1", "Tema utama", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u147_s1_p2_opt1_1", "Tema utama", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u147_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u147_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u147_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab147Stage1Part2Exercises = listOf(
         correctAnswer = "Topik bahasan",
         audioToSpeak = "话题",
         pictureOptions = listOf(
-            PictureOption("u147_s1_p2_opt2_1", "Topik bahasan", "", R.drawable.art_rel_care, true),
+            PictureOption("u147_s1_p2_opt2_1", "Topik bahasan", "", R.drawable.art_body_mouth, true),
             PictureOption("u147_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u147_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u147_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

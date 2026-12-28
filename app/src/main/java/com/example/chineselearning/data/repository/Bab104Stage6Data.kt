@@ -17,7 +17,7 @@ val bab104Stage6Part1Exercises = listOf(
         correctAnswer = "Khususnya / terutama",
         audioToSpeak = "尤其",
         pictureOptions = listOf(
-            PictureOption("u104_s6_p1_opt1_1", "Khususnya / terutama", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u104_s6_p1_opt1_1", "Khususnya / terutama", "", R.drawable.art_pos_front, true),
             PictureOption("u104_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u104_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u104_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab104Stage6Part2Exercises = listOf(
         correctAnswer = "Alami / tentu saja",
         audioToSpeak = "自然",
         pictureOptions = listOf(
-            PictureOption("u104_s6_p2_opt2_1", "Alami / tentu saja", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u104_s6_p2_opt2_1", "Alami / tentu saja", "", R.drawable.art_nature_flower, true),
             PictureOption("u104_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u104_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab206Stage1Part1Exercises = listOf(
         correctAnswer = "sel (biologi)",
         audioToSpeak = "细胞",
         pictureOptions = listOf(
-            PictureOption("u206_s1_p1_opt1_1", "sel (biologi)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u206_s1_p1_opt1_1", "sel (biologi)", "", R.drawable.art_med_healthy, true),
             PictureOption("u206_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u206_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u206_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab206Stage1Part1Exercises = listOf(
         correctAnswer = "gen",
         audioToSpeak = "基因",
         pictureOptions = listOf(
-            PictureOption("u206_s1_p1_opt2_1", "gen", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u206_s1_p1_opt2_1", "gen", "", R.drawable.art_med_healthy, true),
             PictureOption("u206_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u206_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u206_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab206Stage1Part2Exercises = listOf(
         correctAnswer = "gen",
         audioToSpeak = "基因",
         pictureOptions = listOf(
-            PictureOption("u206_s1_p2_opt1_1", "gen", "", R.drawable.art_edu_school, true),
+            PictureOption("u206_s1_p2_opt1_1", "gen", "", R.drawable.art_med_healthy, true),
             PictureOption("u206_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u206_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u206_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab206Stage1Part2Exercises = listOf(
         correctAnswer = "saraf",
         audioToSpeak = "神经",
         pictureOptions = listOf(
-            PictureOption("u206_s1_p2_opt2_1", "saraf", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u206_s1_p2_opt2_1", "saraf", "", R.drawable.art_med_healthy, true),
             PictureOption("u206_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u206_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u206_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

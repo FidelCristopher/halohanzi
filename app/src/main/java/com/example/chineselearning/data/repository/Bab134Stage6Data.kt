@@ -17,7 +17,7 @@ val bab134Stage6Part1Exercises = listOf(
         correctAnswer = "dalam beberapa tahun terakh.",
         audioToSpeak = "近年来",
         pictureOptions = listOf(
-            PictureOption("u134_s6_p1_opt1_1", "dalam beberapa tahun terakh.", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u134_s6_p1_opt1_1", "dalam beberapa tahun terakh.", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u134_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u134_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u134_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab134Stage6Part2Exercises = listOf(
         correctAnswer = "mahir, ahli dalam",
         audioToSpeak = "擅长",
         pictureOptions = listOf(
-            PictureOption("u134_s6_p2_opt2_1", "mahir, ahli dalam", "", R.drawable.art_log_question, true),
+            PictureOption("u134_s6_p2_opt2_1", "mahir, ahli dalam", "", R.drawable.art_pos_in, true),
             PictureOption("u134_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u134_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u134_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

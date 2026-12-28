@@ -168,7 +168,7 @@ val bab153Stage6Part2Exercises = listOf(
         correctAnswer = "Langka / sulit didapat",
         audioToSpeak = "难得",
         pictureOptions = listOf(
-            PictureOption("u153_s6_p2_opt2_1", "Langka / sulit didapat", "", R.drawable.art_digi_camera, true),
+            PictureOption("u153_s6_p2_opt2_1", "Langka / sulit didapat", "", R.drawable.art_log_question, true),
             PictureOption("u153_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u153_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u153_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab109Stage4Part1Exercises = listOf(
         correctAnswer = "Kepribadian",
         audioToSpeak = "个性",
         pictureOptions = listOf(
-            PictureOption("u109_s4_p1_opt1_1", "Kepribadian", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u109_s4_p1_opt1_1", "Kepribadian", "", R.drawable.art_person_single, true),
             PictureOption("u109_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u109_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u109_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab109Stage4Part1Exercises = listOf(
         correctAnswer = "Tokoh / sosok",
         audioToSpeak = "人物",
         pictureOptions = listOf(
-            PictureOption("u109_s4_p1_opt2_1", "Tokoh / sosok", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u109_s4_p1_opt2_1", "Tokoh / sosok", "", R.drawable.art_rel_uncle, true),
             PictureOption("u109_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u109_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u109_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab109Stage4Part2Exercises = listOf(
         correctAnswer = "Tokoh / sosok",
         audioToSpeak = "人物",
         pictureOptions = listOf(
-            PictureOption("u109_s4_p2_opt1_1", "Tokoh / sosok", "", R.drawable.art_digi_internet, true),
+            PictureOption("u109_s4_p2_opt1_1", "Tokoh / sosok", "", R.drawable.art_rel_uncle, true),
             PictureOption("u109_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u109_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u109_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

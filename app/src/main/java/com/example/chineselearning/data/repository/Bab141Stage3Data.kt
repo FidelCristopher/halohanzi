@@ -17,7 +17,7 @@ val bab141Stage3Part1Exercises = listOf(
         correctAnswer = "bertenaga listrik",
         audioToSpeak = "电动",
         pictureOptions = listOf(
-            PictureOption("u141_s3_p1_opt1_1", "bertenaga listrik", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u141_s3_p1_opt1_1", "bertenaga listrik", "", R.drawable.art_digi_internet, true),
             PictureOption("u141_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u141_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u141_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab141Stage3Part1Exercises = listOf(
         correctAnswer = "mengisi daya",
         audioToSpeak = "充电",
         pictureOptions = listOf(
-            PictureOption("u141_s3_p1_opt2_1", "mengisi daya", "", R.drawable.art_edu_study, true),
+            PictureOption("u141_s3_p1_opt2_1", "mengisi daya", "", R.drawable.art_weather_sunny, true),
             PictureOption("u141_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u141_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u141_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab141Stage3Part2Exercises = listOf(
         correctAnswer = "mengisi daya",
         audioToSpeak = "充电",
         pictureOptions = listOf(
-            PictureOption("u141_s3_p2_opt1_1", "mengisi daya", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u141_s3_p2_opt1_1", "mengisi daya", "", R.drawable.art_weather_sunny, true),
             PictureOption("u141_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u141_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u141_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab141Stage3Part2Exercises = listOf(
         correctAnswer = "gerbong kereta",
         audioToSpeak = "车厢",
         pictureOptions = listOf(
-            PictureOption("u141_s3_p2_opt2_1", "gerbong kereta", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u141_s3_p2_opt2_1", "gerbong kereta", "", R.drawable.art_trans_car, true),
             PictureOption("u141_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u141_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u141_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

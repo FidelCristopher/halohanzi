@@ -17,7 +17,7 @@ val bab206Stage6Part1Exercises = listOf(
         correctAnswer = "tolong!",
         audioToSpeak = "救命",
         pictureOptions = listOf(
-            PictureOption("u206_s6_p1_opt1_1", "tolong!", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u206_s6_p1_opt1_1", "tolong!", "", R.drawable.art_person_dokter, true),
             PictureOption("u206_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u206_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u206_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab206Stage6Part1Exercises = listOf(
         correctAnswer = "kapal-kapal",
         audioToSpeak = "船只",
         pictureOptions = listOf(
-            PictureOption("u206_s6_p1_opt2_1", "kapal-kapal", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u206_s6_p1_opt2_1", "kapal-kapal", "", R.drawable.art_trans_train, true),
             PictureOption("u206_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u206_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u206_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab206Stage6Part2Exercises = listOf(
         correctAnswer = "kapal-kapal",
         audioToSpeak = "船只",
         pictureOptions = listOf(
-            PictureOption("u206_s6_p2_opt1_1", "kapal-kapal", "", R.drawable.art_etq_gift, true),
+            PictureOption("u206_s6_p2_opt1_1", "kapal-kapal", "", R.drawable.art_trans_train, true),
             PictureOption("u206_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u206_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u206_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab206Stage6Part2Exercises = listOf(
         correctAnswer = "pertengahan bulan (tgl 11–2.",
         audioToSpeak = "中旬",
         pictureOptions = listOf(
-            PictureOption("u206_s6_p2_opt2_1", "pertengahan bulan (tgl 11–2.", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u206_s6_p2_opt2_1", "pertengahan bulan (tgl 11–2.", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u206_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u206_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u206_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

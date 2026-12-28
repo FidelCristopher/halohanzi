@@ -34,7 +34,7 @@ val bab119Stage7Part1Exercises = listOf(
         correctAnswer = "Bunga mawar",
         audioToSpeak = "玫瑰",
         pictureOptions = listOf(
-            PictureOption("u119_s7_p1_opt2_1", "Bunga mawar", "", R.drawable.art_med_healthy, true),
+            PictureOption("u119_s7_p1_opt2_1", "Bunga mawar", "", R.drawable.art_nature_flower, true),
             PictureOption("u119_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u119_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u119_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,10 +150,10 @@ val bab119Stage7Part2Exercises = listOf(
         correctAnswer = "Bunga mawar",
         audioToSpeak = "玫瑰",
         pictureOptions = listOf(
-            PictureOption("u119_s7_p2_opt1_1", "Bunga mawar", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u119_s7_p2_opt1_1", "Bunga mawar", "", R.drawable.art_nature_flower, true),
             PictureOption("u119_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u119_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u119_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u119_s7_p2_opt1_4", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
 

@@ -17,7 +17,7 @@ val bab118Stage7Part1Exercises = listOf(
         correctAnswer = "Kontribusi / menyumbang",
         audioToSpeak = "贡献",
         pictureOptions = listOf(
-            PictureOption("u118_s7_p1_opt1_1", "Kontribusi / menyumbang", "", R.drawable.art_cal_today, true),
+            PictureOption("u118_s7_p1_opt1_1", "Kontribusi / menyumbang", "", R.drawable.art_rel_aunt, true),
             PictureOption("u118_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u118_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u118_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab118Stage7Part1Exercises = listOf(
         correctAnswer = "Rela / tidak sayang",
         audioToSpeak = "舍得",
         pictureOptions = listOf(
-            PictureOption("u118_s7_p1_opt2_1", "Rela / tidak sayang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u118_s7_p1_opt2_1", "Rela / tidak sayang", "", R.drawable.art_rel_care, true),
             PictureOption("u118_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u118_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u118_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

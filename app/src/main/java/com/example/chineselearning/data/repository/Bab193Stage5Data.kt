@@ -17,7 +17,7 @@ val bab193Stage5Part1Exercises = listOf(
         correctAnswer = "proporsi / porsi",
         audioToSpeak = "比重",
         pictureOptions = listOf(
-            PictureOption("u193_s5_p1_opt1_1", "proporsi / porsi", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u193_s5_p1_opt1_1", "proporsi / porsi", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u193_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u193_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u193_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab193Stage5Part2Exercises = listOf(
         correctAnswer = "adat istiadat / tradisi",
         audioToSpeak = "习俗",
         pictureOptions = listOf(
-            PictureOption("u193_s5_p2_opt1_1", "adat istiadat / tradisi", "", R.drawable.art_cal_today, true),
+            PictureOption("u193_s5_p2_opt1_1", "adat istiadat / tradisi", "", R.drawable.art_hobby_painting, true),
             PictureOption("u193_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u193_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u193_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab193Stage5Part2Exercises = listOf(
         correctAnswer = "menduga / menebak",
         audioToSpeak = "猜测",
         pictureOptions = listOf(
-            PictureOption("u193_s5_p2_opt2_1", "menduga / menebak", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u193_s5_p2_opt2_1", "menduga / menebak", "", R.drawable.art_log_question, true),
             PictureOption("u193_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u193_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u193_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab173Stage6Part1Exercises = listOf(
         correctAnswer = "Berpidato / pidato",
         audioToSpeak = "演讲",
         pictureOptions = listOf(
-            PictureOption("u173_s6_p1_opt1_1", "Berpidato / pidato", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u173_s6_p1_opt1_1", "Berpidato / pidato", "", R.drawable.art_edu_classroom, true),
             PictureOption("u173_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u173_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u173_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab173Stage6Part1Exercises = listOf(
         correctAnswer = "Pesona / daya tarik",
         audioToSpeak = "魅力",
         pictureOptions = listOf(
-            PictureOption("u173_s6_p1_opt2_1", "Pesona / daya tarik", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u173_s6_p1_opt2_1", "Pesona / daya tarik", "", R.drawable.art_sport_running, true),
             PictureOption("u173_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u173_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u173_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab173Stage6Part2Exercises = listOf(
         correctAnswer = "Pesona / daya tarik",
         audioToSpeak = "魅力",
         pictureOptions = listOf(
-            PictureOption("u173_s6_p2_opt1_1", "Pesona / daya tarik", "", R.drawable.art_edu_school, true),
+            PictureOption("u173_s6_p2_opt1_1", "Pesona / daya tarik", "", R.drawable.art_sport_running, true),
             PictureOption("u173_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u173_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u173_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab173Stage6Part2Exercises = listOf(
         correctAnswer = "Nona",
         audioToSpeak = "小姐",
         pictureOptions = listOf(
-            PictureOption("u173_s6_p2_opt2_1", "Nona", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u173_s6_p2_opt2_1", "Nona", "", R.drawable.art_child_girl, true),
             PictureOption("u173_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u173_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u173_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

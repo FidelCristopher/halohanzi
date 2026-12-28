@@ -17,7 +17,7 @@ val bab59Stage3Part1Exercises = listOf(
         correctAnswer = "Berani",
         audioToSpeak = "敢",
         pictureOptions = listOf(
-            PictureOption("u59_s3_p1_opt1_1", "Berani", "", R.drawable.art_digi_internet, true),
+            PictureOption("u59_s3_p1_opt1_1", "Berani", "", R.drawable.art_sport_fitness, true),
             PictureOption("u59_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u59_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u59_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab59Stage3Part1Exercises = listOf(
         correctAnswer = "Berani / gagah",
         audioToSpeak = "勇敢",
         pictureOptions = listOf(
-            PictureOption("u59_s3_p1_opt2_1", "Berani / gagah", "", R.drawable.art_digi_camera, true),
+            PictureOption("u59_s3_p1_opt2_1", "Berani / gagah", "", R.drawable.art_sport_fitness, true),
             PictureOption("u59_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u59_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u59_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab59Stage3Part2Exercises = listOf(
         correctAnswer = "Berani / gagah",
         audioToSpeak = "勇敢",
         pictureOptions = listOf(
-            PictureOption("u59_s3_p2_opt1_1", "Berani / gagah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u59_s3_p2_opt1_1", "Berani / gagah", "", R.drawable.art_sport_fitness, true),
             PictureOption("u59_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u59_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u59_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab59Stage3Part2Exercises = listOf(
         correctAnswer = "Percaya diri",
         audioToSpeak = "自信",
         pictureOptions = listOf(
-            PictureOption("u59_s3_p2_opt2_1", "Percaya diri", "", R.drawable.art_etq_bow, true),
+            PictureOption("u59_s3_p2_opt2_1", "Percaya diri", "", R.drawable.art_rel_care, true),
             PictureOption("u59_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u59_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u59_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

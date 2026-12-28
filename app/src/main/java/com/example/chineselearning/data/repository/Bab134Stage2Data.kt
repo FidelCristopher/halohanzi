@@ -17,7 +17,7 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "orang dewasa",
         audioToSpeak = "成人",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p1_opt1_1", "orang dewasa", "", R.drawable.art_etq_bow, true),
+            PictureOption("u134_s2_p1_opt1_1", "orang dewasa", "", R.drawable.art_eval_trophy, true),
             PictureOption("u134_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u134_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u134_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "anggota",
         audioToSpeak = "成员",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_etq_gift, true),
+            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_eval_trophy, true),
             PictureOption("u134_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u134_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u134_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab134Stage2Part2Exercises = listOf(
         correctAnswer = "anggota",
         audioToSpeak = "成员",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p2_opt1_1", "anggota", "", R.drawable.art_gram_future, true),
+            PictureOption("u134_s2_p2_opt1_1", "anggota", "", R.drawable.art_eval_trophy, true),
             PictureOption("u134_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u134_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab134Stage2Part2Exercises = listOf(
         correctAnswer = "usia, umur",
         audioToSpeak = "年纪",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p2_opt2_1", "usia, umur", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u134_s2_p2_opt2_1", "usia, umur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u134_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u134_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u134_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

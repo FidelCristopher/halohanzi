@@ -168,7 +168,7 @@ val bab129Stage1Part2Exercises = listOf(
         correctAnswer = "mengobati, perawatan",
         audioToSpeak = "治疗",
         pictureOptions = listOf(
-            PictureOption("u129_s1_p2_opt2_1", "mengobati, perawatan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u129_s1_p2_opt2_1", "mengobati, perawatan", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u129_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u129_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u129_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

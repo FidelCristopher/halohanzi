@@ -17,7 +17,7 @@ val bab174Stage6Part1Exercises = listOf(
         correctAnswer = "Agen / perantara",
         audioToSpeak = "中介",
         pictureOptions = listOf(
-            PictureOption("u174_s6_p1_opt1_1", "Agen / perantara", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u174_s6_p1_opt1_1", "Agen / perantara", "", R.drawable.art_pos_right, true),
             PictureOption("u174_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u174_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u174_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab174Stage6Part1Exercises = listOf(
         correctAnswer = "Pertengahan",
         audioToSpeak = "中期",
         pictureOptions = listOf(
-            PictureOption("u174_s6_p1_opt2_1", "Pertengahan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u174_s6_p1_opt2_1", "Pertengahan", "", R.drawable.art_calendar_clock, true),
             PictureOption("u174_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u174_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u174_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab174Stage6Part2Exercises = listOf(
         correctAnswer = "Pertengahan",
         audioToSpeak = "中期",
         pictureOptions = listOf(
-            PictureOption("u174_s6_p2_opt1_1", "Pertengahan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u174_s6_p2_opt1_1", "Pertengahan", "", R.drawable.art_calendar_clock, true),
             PictureOption("u174_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u174_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u174_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab174Stage6Part2Exercises = listOf(
         correctAnswer = "Menanggung / menahan",
         audioToSpeak = "承受",
         pictureOptions = listOf(
-            PictureOption("u174_s6_p2_opt2_1", "Menanggung / menahan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u174_s6_p2_opt2_1", "Menanggung / menahan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u174_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u174_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u174_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

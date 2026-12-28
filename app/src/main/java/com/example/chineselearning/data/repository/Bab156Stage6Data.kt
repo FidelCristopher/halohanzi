@@ -17,7 +17,7 @@ val bab156Stage6Part1Exercises = listOf(
         correctAnswer = "Mencoba",
         audioToSpeak = "尝试",
         pictureOptions = listOf(
-            PictureOption("u156_s6_p1_opt1_1", "Mencoba", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u156_s6_p1_opt1_1", "Mencoba", "", R.drawable.art_food_restaurant, true),
             PictureOption("u156_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u156_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u156_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab156Stage6Part2Exercises = listOf(
         correctAnswer = "Berorientasi pada",
         audioToSpeak = "面向",
         pictureOptions = listOf(
-            PictureOption("u156_s6_p2_opt2_1", "Berorientasi pada", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u156_s6_p2_opt2_1", "Berorientasi pada", "", R.drawable.art_food_noodles, true),
             PictureOption("u156_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u156_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u156_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

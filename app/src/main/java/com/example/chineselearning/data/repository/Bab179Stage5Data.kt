@@ -34,7 +34,7 @@ val bab179Stage5Part1Exercises = listOf(
         correctAnswer = "berlebihan, melampaui batas",
         audioToSpeak = "过度",
         pictureOptions = listOf(
-            PictureOption("u179_s5_p1_opt2_1", "berlebihan, melampaui batas", "", R.drawable.art_med_healthy, true),
+            PictureOption("u179_s5_p1_opt2_1", "berlebihan, melampaui batas", "", R.drawable.art_gram_future, true),
             PictureOption("u179_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u179_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u179_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab179Stage5Part2Exercises = listOf(
         correctAnswer = "berlebihan, melampaui batas",
         audioToSpeak = "过度",
         pictureOptions = listOf(
-            PictureOption("u179_s5_p2_opt1_1", "berlebihan, melampaui batas", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u179_s5_p2_opt1_1", "berlebihan, melampaui batas", "", R.drawable.art_gram_future, true),
             PictureOption("u179_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u179_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u179_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab179Stage5Part2Exercises = listOf(
         correctAnswer = "cukup, lumayan; sepadan",
         audioToSpeak = "相当",
         pictureOptions = listOf(
-            PictureOption("u179_s5_p2_opt2_1", "cukup, lumayan; sepadan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u179_s5_p2_opt2_1", "cukup, lumayan; sepadan", "", R.drawable.art_digi_camera, true),
             PictureOption("u179_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u179_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u179_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

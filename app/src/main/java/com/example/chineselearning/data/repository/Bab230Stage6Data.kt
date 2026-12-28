@@ -17,7 +17,7 @@ val bab230Stage6Part1Exercises = listOf(
         correctAnswer = "minuman (di restoran)",
         audioToSpeak = "酒水",
         pictureOptions = listOf(
-            PictureOption("u230_s6_p1_opt1_1", "minuman (di restoran)", "", R.drawable.art_fam_home, true),
+            PictureOption("u230_s6_p1_opt1_1", "minuman (di restoran)", "", R.drawable.art_food_tea, true),
             PictureOption("u230_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u230_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u230_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab230Stage6Part1Exercises = listOf(
         correctAnswer = "loncat indah (olahraga)",
         audioToSpeak = "跳水",
         pictureOptions = listOf(
-            PictureOption("u230_s6_p1_opt2_1", "loncat indah (olahraga)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u230_s6_p1_opt2_1", "loncat indah (olahraga)", "", R.drawable.art_sport_swim, true),
             PictureOption("u230_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u230_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u230_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab230Stage6Part2Exercises = listOf(
         correctAnswer = "loncat indah (olahraga)",
         audioToSpeak = "跳水",
         pictureOptions = listOf(
-            PictureOption("u230_s6_p2_opt1_1", "loncat indah (olahraga)", "", R.drawable.art_edu_study, true),
+            PictureOption("u230_s6_p2_opt1_1", "loncat indah (olahraga)", "", R.drawable.art_sport_swim, true),
             PictureOption("u230_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u230_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u230_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab230Stage6Part2Exercises = listOf(
         correctAnswer = "citra / gambar digital",
         audioToSpeak = "图像",
         pictureOptions = listOf(
-            PictureOption("u230_s6_p2_opt2_1", "citra / gambar digital", "", R.drawable.art_edu_school, true),
+            PictureOption("u230_s6_p2_opt2_1", "citra / gambar digital", "", R.drawable.art_digi_camera, true),
             PictureOption("u230_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u230_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u230_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

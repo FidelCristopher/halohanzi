@@ -17,7 +17,7 @@ val bab228Stage4Part1Exercises = listOf(
         correctAnswer = "kendaraan bermotor",
         audioToSpeak = "机动车",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p1_opt1_1", "kendaraan bermotor", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u228_s4_p1_opt1_1", "kendaraan bermotor", "", R.drawable.art_trans_car, true),
             PictureOption("u228_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u228_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u228_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab228Stage4Part1Exercises = listOf(
         correctAnswer = "memasukkan bagasi",
         audioToSpeak = "托运",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p1_opt2_1", "memasukkan bagasi", "", R.drawable.art_edu_study, true),
+            PictureOption("u228_s4_p1_opt2_1", "memasukkan bagasi", "", R.drawable.art_cloth_bag, true),
             PictureOption("u228_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u228_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u228_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,8 +151,8 @@ val bab228Stage4Part2Exercises = listOf(
         correctAnswer = "memasukkan bagasi",
         audioToSpeak = "托运",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p2_opt1_1", "memasukkan bagasi", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u228_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u228_s4_p2_opt1_1", "memasukkan bagasi", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u228_s4_p2_opt1_2", "tas", "", R.drawable.art_food_cake, false),
             PictureOption("u228_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u228_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -168,7 +168,7 @@ val bab228Stage4Part2Exercises = listOf(
         correctAnswer = "keras / padat kuat",
         audioToSpeak = "坚硬",
         pictureOptions = listOf(
-            PictureOption("u228_s4_p2_opt2_1", "keras / padat kuat", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u228_s4_p2_opt2_1", "keras / padat kuat", "", R.drawable.art_sport_fitness, true),
             PictureOption("u228_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u228_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u228_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

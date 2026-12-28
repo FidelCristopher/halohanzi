@@ -34,7 +34,7 @@ val bab102Stage7Part1Exercises = listOf(
         correctAnswer = "Cukup",
         audioToSpeak = "够",
         pictureOptions = listOf(
-            PictureOption("u102_s7_p1_opt2_1", "Cukup", "", R.drawable.art_log_question, true),
+            PictureOption("u102_s7_p1_opt2_1", "Cukup", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u102_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u102_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u102_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab102Stage7Part2Exercises = listOf(
         correctAnswer = "Cukup",
         audioToSpeak = "够",
         pictureOptions = listOf(
-            PictureOption("u102_s7_p2_opt1_1", "Cukup", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u102_s7_p2_opt1_1", "Cukup", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u102_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u102_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u102_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

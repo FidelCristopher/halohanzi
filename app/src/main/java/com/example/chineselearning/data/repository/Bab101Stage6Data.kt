@@ -168,7 +168,7 @@ val bab101Stage6Part2Exercises = listOf(
         correctAnswer = "Lagi pula / bahas nanti",
         audioToSpeak = "再说",
         pictureOptions = listOf(
-            PictureOption("u101_s6_p2_opt2_1", "Lagi pula / bahas nanti", "", R.drawable.art_digi_camera, true),
+            PictureOption("u101_s6_p2_opt2_1", "Lagi pula / bahas nanti", "", R.drawable.art_body_mouth, true),
             PictureOption("u101_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u101_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u101_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

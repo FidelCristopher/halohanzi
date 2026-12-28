@@ -17,7 +17,7 @@ val bab190Stage5Part1Exercises = listOf(
         correctAnswer = "tidak diragukan lagi",
         audioToSpeak = "无疑",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p1_opt1_1", "tidak diragukan lagi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u190_s5_p1_opt1_1", "tidak diragukan lagi", "", R.drawable.art_log_question, true),
             PictureOption("u190_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u190_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u190_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab190Stage5Part2Exercises = listOf(
         correctAnswer = "tidak masalah / masa bodoh",
         audioToSpeak = "无所谓",
         pictureOptions = listOf(
-            PictureOption("u190_s5_p2_opt2_1", "tidak masalah / masa bodoh", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u190_s5_p2_opt2_1", "tidak masalah / masa bodoh", "", R.drawable.art_mod_wrong, true),
             PictureOption("u190_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u190_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u190_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

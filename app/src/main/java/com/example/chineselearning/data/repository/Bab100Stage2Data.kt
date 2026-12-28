@@ -17,7 +17,7 @@ val bab100Stage2Part1Exercises = listOf(
         correctAnswer = "Perbedaan / membedakan",
         audioToSpeak = "区别",
         pictureOptions = listOf(
-            PictureOption("u100_s2_p1_opt1_1", "Perbedaan / membedakan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u100_s2_p1_opt1_1", "Perbedaan / membedakan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u100_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u100_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u100_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab100Stage2Part1Exercises = listOf(
         correctAnswer = "Ciri khas / karakteristik",
         audioToSpeak = "特点",
         pictureOptions = listOf(
-            PictureOption("u100_s2_p1_opt2_1", "Ciri khas / karakteristik", "", R.drawable.art_med_healthy, true),
+            PictureOption("u100_s2_p1_opt2_1", "Ciri khas / karakteristik", "", R.drawable.art_time_clock, true),
             PictureOption("u100_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u100_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u100_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab100Stage2Part2Exercises = listOf(
         correctAnswer = "Ciri khas / karakteristik",
         audioToSpeak = "特点",
         pictureOptions = listOf(
-            PictureOption("u100_s2_p2_opt1_1", "Ciri khas / karakteristik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u100_s2_p2_opt1_1", "Ciri khas / karakteristik", "", R.drawable.art_time_clock, true),
             PictureOption("u100_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u100_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u100_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

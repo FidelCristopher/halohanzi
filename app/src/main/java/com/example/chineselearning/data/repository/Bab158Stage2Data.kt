@@ -17,7 +17,7 @@ val bab158Stage2Part1Exercises = listOf(
         correctAnswer = "Memimpin / pemimpin",
         audioToSpeak = "领导",
         pictureOptions = listOf(
-            PictureOption("u158_s2_p1_opt1_1", "Memimpin / pemimpin", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u158_s2_p1_opt1_1", "Memimpin / pemimpin", "", R.drawable.art_action_sleep, true),
             PictureOption("u158_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u158_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u158_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab158Stage2Part1Exercises = listOf(
         correctAnswer = "Membimbing / mengarahkan",
         audioToSpeak = "指导",
         pictureOptions = listOf(
-            PictureOption("u158_s2_p1_opt2_1", "Membimbing / mengarahkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u158_s2_p1_opt2_1", "Membimbing / mengarahkan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u158_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u158_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u158_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab158Stage2Part2Exercises = listOf(
         correctAnswer = "Sutradara / mengarahkan",
         audioToSpeak = "导演",
         pictureOptions = listOf(
-            PictureOption("u158_s2_p2_opt2_1", "Sutradara / mengarahkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u158_s2_p2_opt2_1", "Sutradara / mengarahkan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u158_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u158_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u158_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

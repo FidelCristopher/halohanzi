@@ -17,10 +17,10 @@ val bab136Stage5Part1Exercises = listOf(
         correctAnswer = "hidangan laut",
         audioToSpeak = "海鲜",
         pictureOptions = listOf(
-            PictureOption("u136_s5_p1_opt1_1", "hidangan laut", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u136_s5_p1_opt1_1", "hidangan laut", "", R.drawable.art_nature_flower, true),
             PictureOption("u136_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u136_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u136_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u136_s5_p1_opt1_4", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -34,7 +34,7 @@ val bab136Stage5Part1Exercises = listOf(
         correctAnswer = "bea cukai",
         audioToSpeak = "海关",
         pictureOptions = listOf(
-            PictureOption("u136_s5_p1_opt2_1", "bea cukai", "", R.drawable.art_log_question, true),
+            PictureOption("u136_s5_p1_opt2_1", "bea cukai", "", R.drawable.art_nature_flower, true),
             PictureOption("u136_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u136_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u136_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab136Stage5Part2Exercises = listOf(
         correctAnswer = "bea cukai",
         audioToSpeak = "海关",
         pictureOptions = listOf(
-            PictureOption("u136_s5_p2_opt1_1", "bea cukai", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u136_s5_p2_opt1_1", "bea cukai", "", R.drawable.art_nature_flower, true),
             PictureOption("u136_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u136_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u136_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab136Stage5Part2Exercises = listOf(
         correctAnswer = "berkonsultasi, bertanya",
         audioToSpeak = "咨询",
         pictureOptions = listOf(
-            PictureOption("u136_s5_p2_opt2_1", "berkonsultasi, bertanya", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u136_s5_p2_opt2_1", "berkonsultasi, bertanya", "", R.drawable.art_log_question, true),
             PictureOption("u136_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u136_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u136_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

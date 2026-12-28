@@ -17,7 +17,7 @@ val bab194Stage1Part1Exercises = listOf(
         correctAnswer = "kejujuran / integritas",
         audioToSpeak = "诚信",
         pictureOptions = listOf(
-            PictureOption("u194_s1_p1_opt1_1", "kejujuran / integritas", "", R.drawable.art_cal_today, true),
+            PictureOption("u194_s1_p1_opt1_1", "kejujuran / integritas", "", R.drawable.art_rel_care, true),
             PictureOption("u194_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u194_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u194_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab194Stage1Part1Exercises = listOf(
         correctAnswer = "mempercayai penuh",
         audioToSpeak = "信赖",
         pictureOptions = listOf(
-            PictureOption("u194_s1_p1_opt2_1", "mempercayai penuh", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u194_s1_p1_opt2_1", "mempercayai penuh", "", R.drawable.art_rel_care, true),
             PictureOption("u194_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u194_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u194_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

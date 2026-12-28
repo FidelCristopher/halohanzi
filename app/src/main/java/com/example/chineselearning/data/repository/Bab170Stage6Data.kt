@@ -17,7 +17,7 @@ val bab170Stage6Part1Exercises = listOf(
         correctAnswer = "Melampaui / melebihi",
         audioToSpeak = "超出",
         pictureOptions = listOf(
-            PictureOption("u170_s6_p1_opt1_1", "Melampaui / melebihi", "", R.drawable.art_etq_bow, true),
+            PictureOption("u170_s6_p1_opt1_1", "Melampaui / melebihi", "", R.drawable.art_gram_future, true),
             PictureOption("u170_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u170_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u170_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab170Stage6Part1Exercises = listOf(
         correctAnswer = "Keluar / mengundurkan diri",
         audioToSpeak = "退出",
         pictureOptions = listOf(
-            PictureOption("u170_s6_p1_opt2_1", "Keluar / mengundurkan diri", "", R.drawable.art_etq_gift, true),
+            PictureOption("u170_s6_p1_opt2_1", "Keluar / mengundurkan diri", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u170_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u170_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab170Stage6Part2Exercises = listOf(
         correctAnswer = "Keluar / mengundurkan diri",
         audioToSpeak = "退出",
         pictureOptions = listOf(
-            PictureOption("u170_s6_p2_opt1_1", "Keluar / mengundurkan diri", "", R.drawable.art_gram_future, true),
+            PictureOption("u170_s6_p2_opt1_1", "Keluar / mengundurkan diri", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u170_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u170_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab170Stage6Part2Exercises = listOf(
         correctAnswer = "Mencurahkan / mengorbankan",
         audioToSpeak = "付出",
         pictureOptions = listOf(
-            PictureOption("u170_s6_p2_opt2_1", "Mencurahkan / mengorbankan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u170_s6_p2_opt2_1", "Mencurahkan / mengorbankan", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u170_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u170_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

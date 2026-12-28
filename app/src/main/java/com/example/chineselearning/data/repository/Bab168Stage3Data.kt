@@ -17,7 +17,7 @@ val bab168Stage3Part1Exercises = listOf(
         correctAnswer = "Hak",
         audioToSpeak = "权利",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p1_opt1_1", "Hak", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u168_s3_p1_opt1_1", "Hak", "", R.drawable.art_yuan_currency, true),
             PictureOption("u168_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u168_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u168_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab168Stage3Part2Exercises = listOf(
         correctAnswer = "Adil",
         audioToSpeak = "公平",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p2_opt2_1", "Adil", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u168_s3_p2_opt2_1", "Adil", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u168_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u168_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u168_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

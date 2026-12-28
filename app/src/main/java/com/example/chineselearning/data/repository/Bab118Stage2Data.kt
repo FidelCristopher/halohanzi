@@ -17,8 +17,8 @@ val bab118Stage2Part1Exercises = listOf(
         correctAnswer = "Beras",
         audioToSpeak = "大米",
         pictureOptions = listOf(
-            PictureOption("u118_s2_p1_opt1_1", "Beras", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u118_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u118_s2_p1_opt1_1", "Beras", "", R.drawable.art_food_rice, true),
+            PictureOption("u118_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_cake, false),
             PictureOption("u118_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u118_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )

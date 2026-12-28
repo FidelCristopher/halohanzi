@@ -17,7 +17,7 @@ val bab175Stage5Part1Exercises = listOf(
         correctAnswer = "Kurs mata uang",
         audioToSpeak = "汇率",
         pictureOptions = listOf(
-            PictureOption("u175_s5_p1_opt1_1", "Kurs mata uang", "", R.drawable.art_edu_school, true),
+            PictureOption("u175_s5_p1_opt1_1", "Kurs mata uang", "", R.drawable.art_yuan_currency, true),
             PictureOption("u175_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u175_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u175_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab175Stage5Part1Exercises = listOf(
         correctAnswer = "Diterima",
         audioToSpeak = "录取",
         pictureOptions = listOf(
-            PictureOption("u175_s5_p1_opt2_1", "Diterima", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u175_s5_p1_opt2_1", "Diterima", "", R.drawable.art_edu_notebook, true),
             PictureOption("u175_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u175_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u175_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,7 +150,7 @@ val bab175Stage5Part2Exercises = listOf(
         correctAnswer = "Diterima",
         audioToSpeak = "录取",
         pictureOptions = listOf(
-            PictureOption("u175_s5_p2_opt1_1", "Diterima", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u175_s5_p2_opt1_1", "Diterima", "", R.drawable.art_edu_notebook, true),
             PictureOption("u175_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u175_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u175_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

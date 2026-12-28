@@ -17,7 +17,7 @@ val bab140Stage6Part1Exercises = listOf(
         correctAnswer = "sendirian",
         audioToSpeak = "独自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p1_opt1_1", "sendirian", "", R.drawable.art_log_question, true),
+            PictureOption("u140_s6_p1_opt1_1", "sendirian", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u140_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u140_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab140Stage6Part1Exercises = listOf(
         correctAnswer = "sendiri, secara langsung",
         audioToSpeak = "亲自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p1_opt2_1", "sendiri, secara langsung", "", R.drawable.art_cal_today, true),
+            PictureOption("u140_s6_p1_opt2_1", "sendiri, secara langsung", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u140_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u140_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab140Stage6Part2Exercises = listOf(
         correctAnswer = "sendiri, secara langsung",
         audioToSpeak = "亲自",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p2_opt1_1", "sendiri, secara langsung", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u140_s6_p2_opt1_1", "sendiri, secara langsung", "", R.drawable.art_person_single, true),
             PictureOption("u140_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u140_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u140_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab140Stage6Part2Exercises = listOf(
         correctAnswer = "otomatis",
         audioToSpeak = "自动",
         pictureOptions = listOf(
-            PictureOption("u140_s6_p2_opt2_1", "otomatis", "", R.drawable.art_rel_care, true),
+            PictureOption("u140_s6_p2_opt2_1", "otomatis", "", R.drawable.art_nature_bird, true),
             PictureOption("u140_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u140_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u140_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

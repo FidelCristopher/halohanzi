@@ -168,7 +168,7 @@ val bab170Stage3Part2Exercises = listOf(
         correctAnswer = "Mengunggah",
         audioToSpeak = "上传",
         pictureOptions = listOf(
-            PictureOption("u170_s3_p2_opt2_1", "Mengunggah", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u170_s3_p2_opt2_1", "Mengunggah", "", R.drawable.art_pos_up, true),
             PictureOption("u170_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u170_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u170_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

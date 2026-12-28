@@ -168,7 +168,7 @@ val bab141Stage1Part2Exercises = listOf(
         correctAnswer = "mengembangkan, mengolah",
         audioToSpeak = "开发",
         pictureOptions = listOf(
-            PictureOption("u141_s1_p2_opt2_1", "mengembangkan, mengolah", "", R.drawable.art_log_question, true),
+            PictureOption("u141_s1_p2_opt2_1", "mengembangkan, mengolah", "", R.drawable.art_body_hair, true),
             PictureOption("u141_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u141_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u141_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab157Stage2Part1Exercises = listOf(
         correctAnswer = "Konferensi / rapat umum",
         audioToSpeak = "大会",
         pictureOptions = listOf(
-            PictureOption("u157_s2_p1_opt1_1", "Konferensi / rapat umum", "", R.drawable.art_rel_couple, true),
+            PictureOption("u157_s2_p1_opt1_1", "Konferensi / rapat umum", "", R.drawable.art_work_gentleman, true),
             PictureOption("u157_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u157_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u157_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab157Stage2Part2Exercises = listOf(
         correctAnswer = "Foto bersama",
         audioToSpeak = "合影",
         pictureOptions = listOf(
-            PictureOption("u157_s2_p2_opt2_1", "Foto bersama", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u157_s2_p2_opt2_1", "Foto bersama", "", R.drawable.art_digi_camera, true),
             PictureOption("u157_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u157_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u157_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

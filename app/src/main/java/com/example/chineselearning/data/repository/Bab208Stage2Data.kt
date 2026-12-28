@@ -17,7 +17,7 @@ val bab208Stage2Part1Exercises = listOf(
         correctAnswer = "menular / menularkan",
         audioToSpeak = "传染",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p1_opt1_1", "menular / menularkan", "", R.drawable.art_log_question, true),
+            PictureOption("u208_s2_p1_opt1_1", "menular / menularkan", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u208_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u208_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab208Stage2Part1Exercises = listOf(
         correctAnswer = "penyakit menular",
         audioToSpeak = "传染病",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p1_opt2_1", "penyakit menular", "", R.drawable.art_cal_today, true),
+            PictureOption("u208_s2_p1_opt2_1", "penyakit menular", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u208_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u208_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab208Stage2Part2Exercises = listOf(
         correctAnswer = "penyakit menular",
         audioToSpeak = "传染病",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p2_opt1_1", "penyakit menular", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u208_s2_p2_opt1_1", "penyakit menular", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u208_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab208Stage2Part2Exercises = listOf(
         correctAnswer = "gejala penyakit",
         audioToSpeak = "症状",
         pictureOptions = listOf(
-            PictureOption("u208_s2_p2_opt2_1", "gejala penyakit", "", R.drawable.art_rel_care, true),
+            PictureOption("u208_s2_p2_opt2_1", "gejala penyakit", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u208_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u208_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

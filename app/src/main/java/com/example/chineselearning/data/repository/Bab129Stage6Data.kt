@@ -34,7 +34,7 @@ val bab129Stage6Part1Exercises = listOf(
         correctAnswer = "basah, lembap",
         audioToSpeak = "湿",
         pictureOptions = listOf(
-            PictureOption("u129_s6_p1_opt2_1", "basah, lembap", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u129_s6_p1_opt2_1", "basah, lembap", "", R.drawable.art_weather_rain, true),
             PictureOption("u129_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u129_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u129_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab129Stage6Part2Exercises = listOf(
         correctAnswer = "basah, lembap",
         audioToSpeak = "湿",
         pictureOptions = listOf(
-            PictureOption("u129_s6_p2_opt1_1", "basah, lembap", "", R.drawable.art_log_question, true),
+            PictureOption("u129_s6_p2_opt1_1", "basah, lembap", "", R.drawable.art_weather_rain, true),
             PictureOption("u129_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u129_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u129_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

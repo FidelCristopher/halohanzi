@@ -17,7 +17,7 @@ val bab214Stage2Part1Exercises = listOf(
         correctAnswer = "mutiara",
         audioToSpeak = "珍珠",
         pictureOptions = listOf(
-            PictureOption("u214_s2_p1_opt1_1", "mutiara", "", R.drawable.art_rel_care, true),
+            PictureOption("u214_s2_p1_opt1_1", "mutiara", "", R.drawable.art_hobby_painting, true),
             PictureOption("u214_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u214_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u214_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab214Stage2Part1Exercises = listOf(
         correctAnswer = "perhiasan / permata",
         audioToSpeak = "珠宝",
         pictureOptions = listOf(
-            PictureOption("u214_s2_p1_opt2_1", "perhiasan / permata", "", R.drawable.art_rel_couple, true),
+            PictureOption("u214_s2_p1_opt2_1", "perhiasan / permata", "", R.drawable.art_hobby_painting, true),
             PictureOption("u214_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u214_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u214_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab214Stage2Part2Exercises = listOf(
         correctAnswer = "perhiasan / permata",
         audioToSpeak = "珠宝",
         pictureOptions = listOf(
-            PictureOption("u214_s2_p2_opt1_1", "perhiasan / permata", "", R.drawable.art_med_healthy, true),
+            PictureOption("u214_s2_p2_opt1_1", "perhiasan / permata", "", R.drawable.art_hobby_painting, true),
             PictureOption("u214_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u214_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u214_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab214Stage2Part2Exercises = listOf(
         correctAnswer = "jaket bulu angsa (musim din.",
         audioToSpeak = "羽绒服",
         pictureOptions = listOf(
-            PictureOption("u214_s2_p2_opt2_1", "jaket bulu angsa (musim din.", "", R.drawable.art_fam_home, true),
+            PictureOption("u214_s2_p2_opt2_1", "jaket bulu angsa (musim din.", "", R.drawable.art_weather_cold, true),
             PictureOption("u214_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u214_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u214_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

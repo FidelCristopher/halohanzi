@@ -168,7 +168,7 @@ val bab171Stage1Part2Exercises = listOf(
         correctAnswer = "Program / prosedur",
         audioToSpeak = "程序",
         pictureOptions = listOf(
-            PictureOption("u171_s1_p2_opt2_1", "Program / prosedur", "", R.drawable.art_etq_bow, true),
+            PictureOption("u171_s1_p2_opt2_1", "Program / prosedur", "", R.drawable.art_calendar_clock, true),
             PictureOption("u171_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u171_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u171_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

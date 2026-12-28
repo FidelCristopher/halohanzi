@@ -17,7 +17,7 @@ val bab216Stage1Part1Exercises = listOf(
         correctAnswer = "tepi (sungai/laut)",
         audioToSpeak = "岸",
         pictureOptions = listOf(
-            PictureOption("u216_s1_p1_opt1_1", "tepi (sungai/laut)", "", R.drawable.art_med_healthy, true),
+            PictureOption("u216_s1_p1_opt1_1", "tepi (sungai/laut)", "", R.drawable.art_nature_flower, true),
             PictureOption("u216_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u216_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u216_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab216Stage1Part1Exercises = listOf(
         correctAnswer = "garis pantai",
         audioToSpeak = "海岸",
         pictureOptions = listOf(
-            PictureOption("u216_s1_p1_opt2_1", "garis pantai", "", R.drawable.art_fam_home, true),
+            PictureOption("u216_s1_p1_opt2_1", "garis pantai", "", R.drawable.art_nature_flower, true),
             PictureOption("u216_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u216_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u216_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab216Stage1Part2Exercises = listOf(
         correctAnswer = "garis pantai",
         audioToSpeak = "海岸",
         pictureOptions = listOf(
-            PictureOption("u216_s1_p2_opt1_1", "garis pantai", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u216_s1_p2_opt1_1", "garis pantai", "", R.drawable.art_nature_flower, true),
             PictureOption("u216_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u216_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u216_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab216Stage1Part2Exercises = listOf(
         correctAnswer = "pesisir / sepanjang pantai",
         audioToSpeak = "沿海",
         pictureOptions = listOf(
-            PictureOption("u216_s1_p2_opt2_1", "pesisir / sepanjang pantai", "", R.drawable.art_edu_study, true),
+            PictureOption("u216_s1_p2_opt2_1", "pesisir / sepanjang pantai", "", R.drawable.art_nature_flower, true),
             PictureOption("u216_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u216_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u216_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab104Stage4Part1Exercises = listOf(
         correctAnswer = "Sangat / amat",
         audioToSpeak = "十分",
         pictureOptions = listOf(
-            PictureOption("u104_s4_p1_opt1_1", "Sangat / amat", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u104_s4_p1_opt1_1", "Sangat / amat", "", R.drawable.art_time_clock, true),
             PictureOption("u104_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u104_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u104_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab104Stage4Part2Exercises = listOf(
         correctAnswer = "Seluruhnya / lengkap",
         audioToSpeak = "全",
         pictureOptions = listOf(
-            PictureOption("u104_s4_p2_opt2_1", "Seluruhnya / lengkap", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u104_s4_p2_opt2_1", "Seluruhnya / lengkap", "", R.drawable.art_med_healthy, true),
             PictureOption("u104_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u104_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u104_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

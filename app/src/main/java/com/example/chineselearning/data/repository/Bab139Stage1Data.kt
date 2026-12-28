@@ -17,7 +17,7 @@ val bab139Stage1Part1Exercises = listOf(
         correctAnswer = "gajah",
         audioToSpeak = "大象",
         pictureOptions = listOf(
-            PictureOption("u139_s1_p1_opt1_1", "gajah", "", R.drawable.art_edu_school, true),
+            PictureOption("u139_s1_p1_opt1_1", "gajah", "", R.drawable.art_work_gentleman, true),
             PictureOption("u139_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u139_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u139_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab139Stage1Part1Exercises = listOf(
         correctAnswer = "monyet",
         audioToSpeak = "猴子",
         pictureOptions = listOf(
-            PictureOption("u139_s1_p1_opt2_1", "monyet", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u139_s1_p1_opt2_1", "monyet", "", R.drawable.art_child_boy, true),
             PictureOption("u139_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u139_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u139_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab139Stage1Part2Exercises = listOf(
         correctAnswer = "monyet",
         audioToSpeak = "猴子",
         pictureOptions = listOf(
-            PictureOption("u139_s1_p2_opt1_1", "monyet", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u139_s1_p2_opt1_1", "monyet", "", R.drawable.art_child_boy, true),
             PictureOption("u139_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u139_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u139_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab139Stage1Part2Exercises = listOf(
         correctAnswer = "babi",
         audioToSpeak = "猪",
         pictureOptions = listOf(
-            PictureOption("u139_s1_p2_opt2_1", "babi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u139_s1_p2_opt2_1", "babi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u139_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u139_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u139_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

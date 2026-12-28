@@ -17,7 +17,7 @@ val bab133Stage5Part1Exercises = listOf(
         correctAnswer = "berbahaya",
         audioToSpeak = "有害",
         pictureOptions = listOf(
-            PictureOption("u133_s5_p1_opt1_1", "berbahaya", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u133_s5_p1_opt1_1", "berbahaya", "", R.drawable.art_mod_wrong, true),
             PictureOption("u133_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u133_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u133_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab191Stage5Part1Exercises = listOf(
         correctAnswer = "daya hidup / vitalitas",
         audioToSpeak = "生命力",
         pictureOptions = listOf(
-            PictureOption("u191_s5_p1_opt1_1", "daya hidup / vitalitas", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u191_s5_p1_opt1_1", "daya hidup / vitalitas", "", R.drawable.art_med_healthy, true),
             PictureOption("u191_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u191_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u191_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,10 +34,10 @@ val bab191Stage5Part1Exercises = listOf(
         correctAnswer = "liar (tumbuhan/hewan)",
         audioToSpeak = "野生",
         pictureOptions = listOf(
-            PictureOption("u191_s5_p1_opt2_1", "liar (tumbuhan/hewan)", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u191_s5_p1_opt2_1", "liar (tumbuhan/hewan)", "", R.drawable.art_nature_bird, true),
             PictureOption("u191_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u191_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u191_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u191_s5_p1_opt2_4", "burung", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab191Stage5Part2Exercises = listOf(
         correctAnswer = "liar (tumbuhan/hewan)",
         audioToSpeak = "野生",
         pictureOptions = listOf(
-            PictureOption("u191_s5_p2_opt1_1", "liar (tumbuhan/hewan)", "", R.drawable.art_digi_camera, true),
+            PictureOption("u191_s5_p2_opt1_1", "liar (tumbuhan/hewan)", "", R.drawable.art_nature_bird, true),
             PictureOption("u191_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u191_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u191_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab191Stage5Part2Exercises = listOf(
         correctAnswer = "bunga anggrek",
         audioToSpeak = "兰花",
         pictureOptions = listOf(
-            PictureOption("u191_s5_p2_opt2_1", "bunga anggrek", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u191_s5_p2_opt2_1", "bunga anggrek", "", R.drawable.art_nature_flower, true),
             PictureOption("u191_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u191_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u191_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab177Stage5Part1Exercises = listOf(
         correctAnswer = "maju, berkembang pesat",
         audioToSpeak = "发达",
         pictureOptions = listOf(
-            PictureOption("u177_s5_p1_opt1_1", "maju, berkembang pesat", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u177_s5_p1_opt1_1", "maju, berkembang pesat", "", R.drawable.art_body_hair, true),
             PictureOption("u177_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u177_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u177_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab175Stage7Part1Exercises = listOf(
         correctAnswer = "Kakek (dari ibu)",
         audioToSpeak = "外公",
         pictureOptions = listOf(
-            PictureOption("u175_s7_p1_opt1_1", "Kakek (dari ibu)", "", R.drawable.art_log_question, true),
+            PictureOption("u175_s7_p1_opt1_1", "Kakek (dari ibu)", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u175_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u175_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u175_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab175Stage7Part1Exercises = listOf(
         correctAnswer = "Nenek (dari ibu)",
         audioToSpeak = "外婆",
         pictureOptions = listOf(
-            PictureOption("u175_s7_p1_opt2_1", "Nenek (dari ibu)", "", R.drawable.art_cal_today, true),
+            PictureOption("u175_s7_p1_opt2_1", "Nenek (dari ibu)", "", R.drawable.art_fam_grandmother, true),
             PictureOption("u175_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u175_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u175_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab175Stage7Part2Exercises = listOf(
         correctAnswer = "Nenek (dari ibu)",
         audioToSpeak = "外婆",
         pictureOptions = listOf(
-            PictureOption("u175_s7_p2_opt1_1", "Nenek (dari ibu)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u175_s7_p2_opt1_1", "Nenek (dari ibu)", "", R.drawable.art_fam_grandmother, true),
             PictureOption("u175_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u175_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u175_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab175Stage7Part2Exercises = listOf(
         correctAnswer = "Sangat / luar biasa",
         audioToSpeak = "格外",
         pictureOptions = listOf(
-            PictureOption("u175_s7_p2_opt2_1", "Sangat / luar biasa", "", R.drawable.art_rel_care, true),
+            PictureOption("u175_s7_p2_opt2_1", "Sangat / luar biasa", "", R.drawable.art_pos_out, true),
             PictureOption("u175_s7_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u175_s7_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u175_s7_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,10 +17,10 @@ val bab119Stage1Part1Exercises = listOf(
         correctAnswer = "Menumis",
         audioToSpeak = "炒",
         pictureOptions = listOf(
-            PictureOption("u119_s1_p1_opt1_1", "Menumis", "", R.drawable.art_digi_internet, true),
+            PictureOption("u119_s1_p1_opt1_1", "Menumis", "", R.drawable.art_food_noodles, true),
             PictureOption("u119_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u119_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u119_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u119_s1_p1_opt1_4", "mie", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,7 +34,7 @@ val bab119Stage1Part1Exercises = listOf(
         correctAnswer = "Merebus",
         audioToSpeak = "煮",
         pictureOptions = listOf(
-            PictureOption("u119_s1_p1_opt2_1", "Merebus", "", R.drawable.art_digi_camera, true),
+            PictureOption("u119_s1_p1_opt2_1", "Merebus", "", R.drawable.art_trans_train, true),
             PictureOption("u119_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u119_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u119_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab119Stage1Part2Exercises = listOf(
         correctAnswer = "Merebus",
         audioToSpeak = "煮",
         pictureOptions = listOf(
-            PictureOption("u119_s1_p2_opt1_1", "Merebus", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u119_s1_p2_opt1_1", "Merebus", "", R.drawable.art_trans_train, true),
             PictureOption("u119_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u119_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u119_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

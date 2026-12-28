@@ -17,7 +17,7 @@ val bab145Stage7Part1Exercises = listOf(
         correctAnswer = "bersembunyi, menyembunyikan",
         audioToSpeak = "藏",
         pictureOptions = listOf(
-            PictureOption("u145_s7_p1_opt1_1", "bersembunyi, menyembunyikan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u145_s7_p1_opt1_1", "bersembunyi, menyembunyikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u145_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u145_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u145_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

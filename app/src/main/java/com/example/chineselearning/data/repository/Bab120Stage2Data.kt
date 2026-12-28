@@ -34,7 +34,7 @@ val bab120Stage2Part1Exercises = listOf(
         correctAnswer = "Membungkus / mengemas",
         audioToSpeak = "打包",
         pictureOptions = listOf(
-            PictureOption("u120_s2_p1_opt2_1", "Membungkus / mengemas", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u120_s2_p1_opt2_1", "Membungkus / mengemas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u120_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u120_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u120_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab120Stage2Part2Exercises = listOf(
         correctAnswer = "Membungkus / mengemas",
         audioToSpeak = "打包",
         pictureOptions = listOf(
-            PictureOption("u120_s2_p2_opt1_1", "Membungkus / mengemas", "", R.drawable.art_rel_couple, true),
+            PictureOption("u120_s2_p2_opt1_1", "Membungkus / mengemas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u120_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u120_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u120_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab120Stage2Part2Exercises = listOf(
         correctAnswer = "Menanyakan / mencari tahu",
         audioToSpeak = "打听",
         pictureOptions = listOf(
-            PictureOption("u120_s2_p2_opt2_1", "Menanyakan / mencari tahu", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u120_s2_p2_opt2_1", "Menanyakan / mencari tahu", "", R.drawable.art_body_ear, true),
             PictureOption("u120_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u120_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u120_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

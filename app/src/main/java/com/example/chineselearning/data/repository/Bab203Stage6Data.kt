@@ -17,7 +17,7 @@ val bab203Stage6Part1Exercises = listOf(
         correctAnswer = "pesanan (order)",
         audioToSpeak = "订单",
         pictureOptions = listOf(
-            PictureOption("u203_s6_p1_opt1_1", "pesanan (order)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u203_s6_p1_opt1_1", "pesanan (order)", "", R.drawable.art_edu_notebook, true),
             PictureOption("u203_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u203_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab203Stage6Part1Exercises = listOf(
         correctAnswer = "mikrofon",
         audioToSpeak = "麦克风",
         pictureOptions = listOf(
-            PictureOption("u203_s6_p1_opt2_1", "mikrofon", "", R.drawable.art_rel_care, true),
+            PictureOption("u203_s6_p1_opt2_1", "mikrofon", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u203_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u203_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u203_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab203Stage6Part2Exercises = listOf(
         correctAnswer = "mikrofon",
         audioToSpeak = "麦克风",
         pictureOptions = listOf(
-            PictureOption("u203_s6_p2_opt1_1", "mikrofon", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u203_s6_p2_opt1_1", "mikrofon", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u203_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u203_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u203_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab203Stage6Part2Exercises = listOf(
         correctAnswer = "tegak lurus / vertikal",
         audioToSpeak = "垂直",
         pictureOptions = listOf(
-            PictureOption("u203_s6_p2_opt2_1", "tegak lurus / vertikal", "", R.drawable.art_med_healthy, true),
+            PictureOption("u203_s6_p2_opt2_1", "tegak lurus / vertikal", "", R.drawable.art_pos_up, true),
             PictureOption("u203_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u203_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u203_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

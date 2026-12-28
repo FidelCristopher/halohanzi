@@ -17,7 +17,7 @@ val bab110Stage4Part1Exercises = listOf(
         correctAnswer = "Datang berkunjung",
         audioToSpeak = "前来",
         pictureOptions = listOf(
-            PictureOption("u110_s4_p1_opt1_1", "Datang berkunjung", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u110_s4_p1_opt1_1", "Datang berkunjung", "", R.drawable.art_pos_front, true),
             PictureOption("u110_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u110_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u110_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

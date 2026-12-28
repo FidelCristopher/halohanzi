@@ -17,7 +17,7 @@ val bab201Stage3Part1Exercises = listOf(
         correctAnswer = "saling membantu",
         audioToSpeak = "互助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p1_opt1_1", "saling membantu", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u201_s3_p1_opt1_1", "saling membantu", "", R.drawable.art_two_friends, true),
             PictureOption("u201_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u201_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u201_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab201Stage3Part1Exercises = listOf(
         correctAnswer = "menolong / menyelamatkan",
         audioToSpeak = "救助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p1_opt2_1", "menolong / menyelamatkan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u201_s3_p1_opt2_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true),
             PictureOption("u201_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u201_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u201_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab201Stage3Part2Exercises = listOf(
         correctAnswer = "menolong / menyelamatkan",
         audioToSpeak = "救助",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p2_opt1_1", "menolong / menyelamatkan", "", R.drawable.art_cal_today, true),
+            PictureOption("u201_s3_p2_opt1_1", "menolong / menyelamatkan", "", R.drawable.art_rel_care, true),
             PictureOption("u201_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u201_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u201_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab201Stage3Part2Exercises = listOf(
         correctAnswer = "pertolongan pertama (P3K)",
         audioToSpeak = "急救",
         pictureOptions = listOf(
-            PictureOption("u201_s3_p2_opt2_1", "pertolongan pertama (P3K)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u201_s3_p2_opt2_1", "pertolongan pertama (P3K)", "", R.drawable.art_person_dokter, true),
             PictureOption("u201_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u201_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u201_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

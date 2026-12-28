@@ -34,7 +34,7 @@ val bab105Stage6Part1Exercises = listOf(
         correctAnswer = "Halus / tipis / teliti",
         audioToSpeak = "细",
         pictureOptions = listOf(
-            PictureOption("u105_s6_p1_opt2_1", "Halus / tipis / teliti", "", R.drawable.art_fam_home, true),
+            PictureOption("u105_s6_p1_opt2_1", "Halus / tipis / teliti", "", R.drawable.art_hobby_painting, true),
             PictureOption("u105_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u105_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u105_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab105Stage6Part2Exercises = listOf(
         correctAnswer = "Halus / tipis / teliti",
         audioToSpeak = "细",
         pictureOptions = listOf(
-            PictureOption("u105_s6_p2_opt1_1", "Halus / tipis / teliti", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u105_s6_p2_opt1_1", "Halus / tipis / teliti", "", R.drawable.art_hobby_painting, true),
             PictureOption("u105_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u105_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u105_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab105Stage6Part2Exercises = listOf(
         correctAnswer = "Sesekali",
         audioToSpeak = "偶尔",
         pictureOptions = listOf(
-            PictureOption("u105_s6_p2_opt2_1", "Sesekali", "", R.drawable.art_edu_study, true),
+            PictureOption("u105_s6_p2_opt2_1", "Sesekali", "", R.drawable.art_person_single, true),
             PictureOption("u105_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u105_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u105_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

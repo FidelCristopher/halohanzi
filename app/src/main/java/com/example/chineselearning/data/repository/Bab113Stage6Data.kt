@@ -17,7 +17,7 @@ val bab113Stage6Part1Exercises = listOf(
         correctAnswer = "Jenis / tipe",
         audioToSpeak = "类型",
         pictureOptions = listOf(
-            PictureOption("u113_s6_p1_opt1_1", "Jenis / tipe", "", R.drawable.art_etq_gift, true),
+            PictureOption("u113_s6_p1_opt1_1", "Jenis / tipe", "", R.drawable.art_work_clipboard, true),
             PictureOption("u113_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u113_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u113_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab113Stage6Part1Exercises = listOf(
         correctAnswer = "Milik / termasuk",
         audioToSpeak = "属于",
         pictureOptions = listOf(
-            PictureOption("u113_s6_p1_opt2_1", "Milik / termasuk", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u113_s6_p1_opt2_1", "Milik / termasuk", "", R.drawable.art_pos_in, true),
             PictureOption("u113_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u113_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u113_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab113Stage6Part2Exercises = listOf(
         correctAnswer = "Milik / termasuk",
         audioToSpeak = "属于",
         pictureOptions = listOf(
-            PictureOption("u113_s6_p2_opt1_1", "Milik / termasuk", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u113_s6_p2_opt1_1", "Milik / termasuk", "", R.drawable.art_pos_in, true),
             PictureOption("u113_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u113_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u113_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

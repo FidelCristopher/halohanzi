@@ -17,7 +17,7 @@ val bab130Stage1Part1Exercises = listOf(
         correctAnswer = "nutrisi, gizi",
         audioToSpeak = "营养",
         pictureOptions = listOf(
-            PictureOption("u130_s1_p1_opt1_1", "nutrisi, gizi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u130_s1_p1_opt1_1", "nutrisi, gizi", "", R.drawable.art_work_office, true),
             PictureOption("u130_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u130_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u130_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab130Stage1Part2Exercises = listOf(
         correctAnswer = "menyerap",
         audioToSpeak = "吸收",
         pictureOptions = listOf(
-            PictureOption("u130_s1_p2_opt2_1", "menyerap", "", R.drawable.art_gram_future, true),
+            PictureOption("u130_s1_p2_opt2_1", "menyerap", "", R.drawable.art_yuan_currency, true),
             PictureOption("u130_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u130_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u130_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

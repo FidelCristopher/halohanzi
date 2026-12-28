@@ -17,7 +17,7 @@ val bab161Stage7Part1Exercises = listOf(
         correctAnswer = "Bagaimanapun juga",
         audioToSpeak = "毕竟",
         pictureOptions = listOf(
-            PictureOption("u161_s7_p1_opt1_1", "Bagaimanapun juga", "", R.drawable.art_fam_home, true),
+            PictureOption("u161_s7_p1_opt1_1", "Bagaimanapun juga", "", R.drawable.art_digi_internet, true),
             PictureOption("u161_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u161_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u161_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab108Stage4Part1Exercises = listOf(
         correctAnswer = "Kesalahan / kelalaian",
         audioToSpeak = "失误",
         pictureOptions = listOf(
-            PictureOption("u108_s4_p1_opt1_1", "Kesalahan / kelalaian", "", R.drawable.art_fam_home, true),
+            PictureOption("u108_s4_p1_opt1_1", "Kesalahan / kelalaian", "", R.drawable.art_mod_wrong, true),
             PictureOption("u108_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u108_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u108_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab108Stage4Part1Exercises = listOf(
         correctAnswer = "Meskipun / sekalipun",
         audioToSpeak = "哪怕",
         pictureOptions = listOf(
-            PictureOption("u108_s4_p1_opt2_1", "Meskipun / sekalipun", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u108_s4_p1_opt2_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
             PictureOption("u108_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u108_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab108Stage4Part2Exercises = listOf(
         correctAnswer = "Meskipun / sekalipun",
         audioToSpeak = "哪怕",
         pictureOptions = listOf(
-            PictureOption("u108_s4_p2_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_edu_study, true),
+            PictureOption("u108_s4_p2_opt1_1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
             PictureOption("u108_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u108_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u108_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

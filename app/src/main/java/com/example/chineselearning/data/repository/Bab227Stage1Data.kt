@@ -17,7 +17,7 @@ val bab227Stage1Part1Exercises = listOf(
         correctAnswer = "teknologi tinggi / mutakhir",
         audioToSpeak = "高新技术",
         pictureOptions = listOf(
-            PictureOption("u227_s1_p1_opt1_1", "teknologi tinggi / mutakhir", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u227_s1_p1_opt1_1", "teknologi tinggi / mutakhir", "", R.drawable.art_body_height, true),
             PictureOption("u227_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u227_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u227_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab227Stage1Part1Exercises = listOf(
         correctAnswer = "terobosan / menembus",
         audioToSpeak = "突破",
         pictureOptions = listOf(
-            PictureOption("u227_s1_p1_opt2_1", "terobosan / menembus", "", R.drawable.art_edu_study, true),
+            PictureOption("u227_s1_p1_opt2_1", "terobosan / menembus", "", R.drawable.art_eval_trophy, true),
             PictureOption("u227_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u227_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u227_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab227Stage1Part2Exercises = listOf(
         correctAnswer = "terobosan / menembus",
         audioToSpeak = "突破",
         pictureOptions = listOf(
-            PictureOption("u227_s1_p2_opt1_1", "terobosan / menembus", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u227_s1_p2_opt1_1", "terobosan / menembus", "", R.drawable.art_eval_trophy, true),
             PictureOption("u227_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u227_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u227_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab227Stage1Part2Exercises = listOf(
         correctAnswer = "hak paten",
         audioToSpeak = "专利",
         pictureOptions = listOf(
-            PictureOption("u227_s1_p2_opt2_1", "hak paten", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u227_s1_p2_opt2_1", "hak paten", "", R.drawable.art_digi_internet, true),
             PictureOption("u227_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u227_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u227_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

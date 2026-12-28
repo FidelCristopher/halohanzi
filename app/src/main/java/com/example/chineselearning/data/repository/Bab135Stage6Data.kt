@@ -17,7 +17,7 @@ val bab135Stage6Part1Exercises = listOf(
         correctAnswer = "mitos, legenda",
         audioToSpeak = "神话",
         pictureOptions = listOf(
-            PictureOption("u135_s6_p1_opt1_1", "mitos, legenda", "", R.drawable.art_cal_today, true),
+            PictureOption("u135_s6_p1_opt1_1", "mitos, legenda", "", R.drawable.art_food_noodles, true),
             PictureOption("u135_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u135_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u135_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab135Stage6Part1Exercises = listOf(
         correctAnswer = "misterius",
         audioToSpeak = "神秘",
         pictureOptions = listOf(
-            PictureOption("u135_s6_p1_opt2_1", "misterius", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u135_s6_p1_opt2_1", "misterius", "", R.drawable.art_food_noodles, true),
             PictureOption("u135_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u135_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u135_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,10 +151,10 @@ val bab135Stage6Part2Exercises = listOf(
         correctAnswer = "misterius",
         audioToSpeak = "神秘",
         pictureOptions = listOf(
-            PictureOption("u135_s6_p2_opt1_1", "misterius", "", R.drawable.art_rel_care, true),
+            PictureOption("u135_s6_p2_opt1_1", "misterius", "", R.drawable.art_food_noodles, true),
             PictureOption("u135_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u135_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u135_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u135_s6_p2_opt1_4", "mie", "", R.drawable.art_food_cake, false)
         )
     ),
 

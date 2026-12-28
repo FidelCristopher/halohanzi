@@ -17,7 +17,7 @@ val bab121Stage7Part1Exercises = listOf(
         correctAnswer = "Memulai / memprakarsai",
         audioToSpeak = "发起",
         pictureOptions = listOf(
-            PictureOption("u121_s7_p1_opt1_1", "Memulai / memprakarsai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u121_s7_p1_opt1_1", "Memulai / memprakarsai", "", R.drawable.art_body_hair, true),
             PictureOption("u121_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u121_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u121_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

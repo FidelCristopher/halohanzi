@@ -17,7 +17,7 @@ val bab228Stage6Part1Exercises = listOf(
         correctAnswer = "membaca nyaring",
         audioToSpeak = "朗读",
         pictureOptions = listOf(
-            PictureOption("u228_s6_p1_opt1_1", "membaca nyaring", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u228_s6_p1_opt1_1", "membaca nyaring", "", R.drawable.art_body_mouth, true),
             PictureOption("u228_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u228_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u228_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab228Stage6Part1Exercises = listOf(
         correctAnswer = "akrab / erat",
         audioToSpeak = "亲密",
         pictureOptions = listOf(
-            PictureOption("u228_s6_p1_opt2_1", "akrab / erat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u228_s6_p1_opt2_1", "akrab / erat", "", R.drawable.art_rel_couple, true),
             PictureOption("u228_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u228_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u228_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab228Stage6Part2Exercises = listOf(
         correctAnswer = "akrab / erat",
         audioToSpeak = "亲密",
         pictureOptions = listOf(
-            PictureOption("u228_s6_p2_opt1_1", "akrab / erat", "", R.drawable.art_cal_today, true),
+            PictureOption("u228_s6_p2_opt1_1", "akrab / erat", "", R.drawable.art_rel_couple, true),
             PictureOption("u228_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u228_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u228_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

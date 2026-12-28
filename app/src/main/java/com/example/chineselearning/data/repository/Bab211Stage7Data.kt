@@ -17,7 +17,7 @@ val bab211Stage7Part1Exercises = listOf(
         correctAnswer = "prajurit / tentara",
         audioToSpeak = "兵",
         pictureOptions = listOf(
-            PictureOption("u211_s7_p1_opt1_1", "prajurit / tentara", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u211_s7_p1_opt1_1", "prajurit / tentara", "", R.drawable.art_person_single, true),
             PictureOption("u211_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u211_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u211_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

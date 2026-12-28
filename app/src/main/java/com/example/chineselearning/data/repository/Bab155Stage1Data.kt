@@ -17,7 +17,7 @@ val bab155Stage1Part1Exercises = listOf(
         correctAnswer = "Kebijaksanaan",
         audioToSpeak = "智慧",
         pictureOptions = listOf(
-            PictureOption("u155_s1_p1_opt1_1", "Kebijaksanaan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u155_s1_p1_opt1_1", "Kebijaksanaan", "", R.drawable.art_edu_study, true),
             PictureOption("u155_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u155_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u155_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab155Stage1Part2Exercises = listOf(
         correctAnswer = "Klasik / mahakarya",
         audioToSpeak = "经典",
         pictureOptions = listOf(
-            PictureOption("u155_s1_p2_opt2_1", "Klasik / mahakarya", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u155_s1_p2_opt2_1", "Klasik / mahakarya", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u155_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u155_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u155_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

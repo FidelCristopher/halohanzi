@@ -34,7 +34,7 @@ val bab227Stage5Part1Exercises = listOf(
         correctAnswer = "program diploma / spesialis",
         audioToSpeak = "专科",
         pictureOptions = listOf(
-            PictureOption("u227_s5_p1_opt2_1", "program diploma / spesialis", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u227_s5_p1_opt2_1", "program diploma / spesialis", "", R.drawable.art_edu_school, true),
             PictureOption("u227_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u227_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u227_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab227Stage5Part2Exercises = listOf(
         correctAnswer = "program diploma / spesialis",
         audioToSpeak = "专科",
         pictureOptions = listOf(
-            PictureOption("u227_s5_p2_opt1_1", "program diploma / spesialis", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u227_s5_p2_opt1_1", "program diploma / spesialis", "", R.drawable.art_edu_school, true),
             PictureOption("u227_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u227_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u227_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab227Stage5Part2Exercises = listOf(
         correctAnswer = "khusus / sangat (lisan)",
         audioToSpeak = "特",
         pictureOptions = listOf(
-            PictureOption("u227_s5_p2_opt2_1", "khusus / sangat (lisan)", "", R.drawable.art_digi_internet, true),
+            PictureOption("u227_s5_p2_opt2_1", "khusus / sangat (lisan)", "", R.drawable.art_body_mouth, true),
             PictureOption("u227_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u227_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u227_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

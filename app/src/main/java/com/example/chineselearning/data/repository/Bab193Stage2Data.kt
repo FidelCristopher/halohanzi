@@ -17,7 +17,7 @@ val bab193Stage2Part1Exercises = listOf(
         correctAnswer = "diri sendiri / ego",
         audioToSpeak = "自我",
         pictureOptions = listOf(
-            PictureOption("u193_s2_p1_opt1_1", "diri sendiri / ego", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u193_s2_p1_opt1_1", "diri sendiri / ego", "", R.drawable.art_person_single, true),
             PictureOption("u193_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u193_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u193_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab193Stage2Part1Exercises = listOf(
         correctAnswer = "swalayan / mandiri",
         audioToSpeak = "自助",
         pictureOptions = listOf(
-            PictureOption("u193_s2_p1_opt2_1", "swalayan / mandiri", "", R.drawable.art_rel_care, true),
+            PictureOption("u193_s2_p1_opt2_1", "swalayan / mandiri", "", R.drawable.art_person_single, true),
             PictureOption("u193_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u193_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u193_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab193Stage2Part2Exercises = listOf(
         correctAnswer = "swalayan / mandiri",
         audioToSpeak = "自助",
         pictureOptions = listOf(
-            PictureOption("u193_s2_p2_opt1_1", "swalayan / mandiri", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u193_s2_p2_opt1_1", "swalayan / mandiri", "", R.drawable.art_person_single, true),
             PictureOption("u193_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u193_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u193_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab193Stage2Part2Exercises = listOf(
         correctAnswer = "melepaskan diri dari",
         audioToSpeak = "摆脱",
         pictureOptions = listOf(
-            PictureOption("u193_s2_p2_opt2_1", "melepaskan diri dari", "", R.drawable.art_med_healthy, true),
+            PictureOption("u193_s2_p2_opt2_1", "melepaskan diri dari", "", R.drawable.art_fam_table, true),
             PictureOption("u193_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u193_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u193_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

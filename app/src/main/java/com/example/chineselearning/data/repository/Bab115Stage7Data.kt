@@ -17,7 +17,7 @@ val bab115Stage7Part1Exercises = listOf(
         correctAnswer = "Kelinci",
         audioToSpeak = "兔子",
         pictureOptions = listOf(
-            PictureOption("u115_s7_p1_opt1_1", "Kelinci", "", R.drawable.art_edu_school, true),
+            PictureOption("u115_s7_p1_opt1_1", "Kelinci", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u115_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u115_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab115Stage7Part1Exercises = listOf(
         correctAnswer = "Bebek",
         audioToSpeak = "鸭子",
         pictureOptions = listOf(
-            PictureOption("u115_s7_p1_opt2_1", "Bebek", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u115_s7_p1_opt2_1", "Bebek", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u115_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u115_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,7 +150,7 @@ val bab115Stage7Part2Exercises = listOf(
         correctAnswer = "Bebek",
         audioToSpeak = "鸭子",
         pictureOptions = listOf(
-            PictureOption("u115_s7_p2_opt1_1", "Bebek", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u115_s7_p2_opt1_1", "Bebek", "", R.drawable.art_child_boy, true),
             PictureOption("u115_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u115_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u115_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab223Stage5Part1Exercises = listOf(
         correctAnswer = "otak / pikiran",
         audioToSpeak = "脑子",
         pictureOptions = listOf(
-            PictureOption("u223_s5_p1_opt1_1", "otak / pikiran", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u223_s5_p1_opt1_1", "otak / pikiran", "", R.drawable.art_edu_study, true),
             PictureOption("u223_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u223_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u223_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab223Stage5Part1Exercises = listOf(
         correctAnswer = "kualitas diri / karakter",
         audioToSpeak = "素质",
         pictureOptions = listOf(
-            PictureOption("u223_s5_p1_opt2_1", "kualitas diri / karakter", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u223_s5_p1_opt2_1", "kualitas diri / karakter", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u223_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u223_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u223_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab223Stage5Part2Exercises = listOf(
         correctAnswer = "kualitas diri / karakter",
         audioToSpeak = "素质",
         pictureOptions = listOf(
-            PictureOption("u223_s5_p2_opt1_1", "kualitas diri / karakter", "", R.drawable.art_etq_gift, true),
+            PictureOption("u223_s5_p2_opt1_1", "kualitas diri / karakter", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u223_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u223_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u223_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

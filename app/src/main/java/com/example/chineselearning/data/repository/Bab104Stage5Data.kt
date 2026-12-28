@@ -17,7 +17,7 @@ val bab104Stage5Part1Exercises = listOf(
         correctAnswer = "Sebenarnya / faktanya",
         audioToSpeak = "实际上",
         pictureOptions = listOf(
-            PictureOption("u104_s5_p1_opt1_1", "Sebenarnya / faktanya", "", R.drawable.art_etq_gift, true),
+            PictureOption("u104_s5_p1_opt1_1", "Sebenarnya / faktanya", "", R.drawable.art_log_question, true),
             PictureOption("u104_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u104_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u104_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab104Stage5Part2Exercises = listOf(
         correctAnswer = "Sebenarnya / tepatnya",
         audioToSpeak = "究竟",
         pictureOptions = listOf(
-            PictureOption("u104_s5_p2_opt1_1", "Sebenarnya / tepatnya", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u104_s5_p2_opt1_1", "Sebenarnya / tepatnya", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u104_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u104_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u104_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab104Stage5Part2Exercises = listOf(
         correctAnswer = "Sesungguhnya",
         audioToSpeak = "并",
         pictureOptions = listOf(
-            PictureOption("u104_s5_p2_opt2_1", "Sesungguhnya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u104_s5_p2_opt2_1", "Sesungguhnya", "", R.drawable.art_weather_snow, true),
             PictureOption("u104_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u104_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u104_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

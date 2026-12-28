@@ -17,7 +17,7 @@ val bab139Stage6Part1Exercises = listOf(
         correctAnswer = "sudah sejak lama",
         audioToSpeak = "早已",
         pictureOptions = listOf(
-            PictureOption("u139_s6_p1_opt1_1", "sudah sejak lama", "", R.drawable.art_etq_gift, true),
+            PictureOption("u139_s6_p1_opt1_1", "sudah sejak lama", "", R.drawable.art_time_clock, true),
             PictureOption("u139_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u139_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u139_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab139Stage6Part1Exercises = listOf(
         correctAnswer = "meninggal dunia",
         audioToSpeak = "去世",
         pictureOptions = listOf(
-            PictureOption("u139_s6_p1_opt2_1", "meninggal dunia", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u139_s6_p1_opt2_1", "meninggal dunia", "", R.drawable.art_tour_travel, true),
             PictureOption("u139_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u139_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u139_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab139Stage6Part2Exercises = listOf(
         correctAnswer = "meninggal dunia",
         audioToSpeak = "去世",
         pictureOptions = listOf(
-            PictureOption("u139_s6_p2_opt1_1", "meninggal dunia", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u139_s6_p2_opt1_1", "meninggal dunia", "", R.drawable.art_tour_travel, true),
             PictureOption("u139_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u139_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u139_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab139Stage6Part2Exercises = listOf(
         correctAnswer = "album foto",
         audioToSpeak = "相册",
         pictureOptions = listOf(
-            PictureOption("u139_s6_p2_opt2_1", "album foto", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u139_s6_p2_opt2_1", "album foto", "", R.drawable.art_digi_camera, true),
             PictureOption("u139_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u139_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u139_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

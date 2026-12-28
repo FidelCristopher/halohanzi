@@ -17,7 +17,7 @@ val bab154Stage5Part1Exercises = listOf(
         correctAnswer = "Sertifikat",
         audioToSpeak = "证书",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt1_1", "Sertifikat", "", R.drawable.art_edu_study, true),
+            PictureOption("u154_s5_p1_opt1_1", "Sertifikat", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u154_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u154_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u154_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab154Stage5Part1Exercises = listOf(
         correctAnswer = "Merujuk / referensi",
         audioToSpeak = "参考",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt2_1", "Merujuk / referensi", "", R.drawable.art_edu_school, true),
+            PictureOption("u154_s5_p1_opt2_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u154_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u154_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u154_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab198Stage3Part1Exercises = listOf(
         correctAnswer = "pabrik / produsen",
         audioToSpeak = "厂家",
         pictureOptions = listOf(
-            PictureOption("u198_s3_p1_opt1_1", "pabrik / produsen", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u198_s3_p1_opt1_1", "pabrik / produsen", "", R.drawable.art_work_office, true),
             PictureOption("u198_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u198_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u198_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab198Stage3Part1Exercises = listOf(
         correctAnswer = "mempekerjakan",
         audioToSpeak = "用人",
         pictureOptions = listOf(
-            PictureOption("u198_s3_p1_opt2_1", "mempekerjakan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u198_s3_p1_opt2_1", "mempekerjakan", "", R.drawable.art_work_office, true),
             PictureOption("u198_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u198_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u198_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab198Stage3Part2Exercises = listOf(
         correctAnswer = "mempekerjakan",
         audioToSpeak = "用人",
         pictureOptions = listOf(
-            PictureOption("u198_s3_p2_opt1_1", "mempekerjakan", "", R.drawable.art_edu_school, true),
+            PictureOption("u198_s3_p2_opt1_1", "mempekerjakan", "", R.drawable.art_work_office, true),
             PictureOption("u198_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u198_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u198_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

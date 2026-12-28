@@ -17,7 +17,7 @@ val bab172Stage7Part1Exercises = listOf(
         correctAnswer = "Mendaftar antrean dokter",
         audioToSpeak = "挂号",
         pictureOptions = listOf(
-            PictureOption("u172_s7_p1_opt1_1", "Mendaftar antrean dokter", "", R.drawable.art_edu_study, true),
+            PictureOption("u172_s7_p1_opt1_1", "Mendaftar antrean dokter", "", R.drawable.art_person_dokter, true),
             PictureOption("u172_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u172_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u172_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

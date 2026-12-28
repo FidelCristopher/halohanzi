@@ -17,7 +17,7 @@ val bab107Stage5Part1Exercises = listOf(
         correctAnswer = "Memanaskan",
         audioToSpeak = "加热",
         pictureOptions = listOf(
-            PictureOption("u107_s5_p1_opt1_1", "Memanaskan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u107_s5_p1_opt1_1", "Memanaskan", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u107_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u107_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab107Stage5Part1Exercises = listOf(
         correctAnswer = "Panas / kalori",
         audioToSpeak = "热量",
         pictureOptions = listOf(
-            PictureOption("u107_s5_p1_opt2_1", "Panas / kalori", "", R.drawable.art_edu_study, true),
+            PictureOption("u107_s5_p1_opt2_1", "Panas / kalori", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u107_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u107_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab107Stage5Part2Exercises = listOf(
         correctAnswer = "Panas / kalori",
         audioToSpeak = "热量",
         pictureOptions = listOf(
-            PictureOption("u107_s5_p2_opt1_1", "Panas / kalori", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u107_s5_p2_opt1_1", "Panas / kalori", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u107_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u107_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

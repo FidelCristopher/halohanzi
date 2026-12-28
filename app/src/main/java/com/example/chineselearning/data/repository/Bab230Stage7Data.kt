@@ -34,7 +34,7 @@ val bab230Stage7Part1Exercises = listOf(
         correctAnswer = "khusus / sengaja demi",
         audioToSpeak = "特地",
         pictureOptions = listOf(
-            PictureOption("u230_s7_p1_opt2_1", "khusus / sengaja demi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u230_s7_p1_opt2_1", "khusus / sengaja demi", "", R.drawable.art_food_noodles, true),
             PictureOption("u230_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u230_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u230_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,10 +150,10 @@ val bab230Stage7Part2Exercises = listOf(
         correctAnswer = "khusus / sengaja demi",
         audioToSpeak = "特地",
         pictureOptions = listOf(
-            PictureOption("u230_s7_p2_opt1_1", "khusus / sengaja demi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u230_s7_p2_opt1_1", "khusus / sengaja demi", "", R.drawable.art_food_noodles, true),
             PictureOption("u230_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u230_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u230_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u230_s7_p2_opt1_4", "mie", "", R.drawable.art_food_cake, false)
         )
     ),
 

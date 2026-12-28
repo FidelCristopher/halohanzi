@@ -17,7 +17,7 @@ val bab143Stage2Part1Exercises = listOf(
         correctAnswer = "pusat, tengah",
         audioToSpeak = "中心",
         pictureOptions = listOf(
-            PictureOption("u143_s2_p1_opt1_1", "pusat, tengah", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u143_s2_p1_opt1_1", "pusat, tengah", "", R.drawable.art_med_healthy, true),
             PictureOption("u143_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u143_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u143_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab143Stage2Part1Exercises = listOf(
         correctAnswer = "di tengah, di antara",
         audioToSpeak = "当中",
         pictureOptions = listOf(
-            PictureOption("u143_s2_p1_opt2_1", "di tengah, di antara", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u143_s2_p1_opt2_1", "di tengah, di antara", "", R.drawable.art_pos_right, true),
             PictureOption("u143_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u143_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u143_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab143Stage2Part2Exercises = listOf(
         correctAnswer = "di tengah, di antara",
         audioToSpeak = "当中",
         pictureOptions = listOf(
-            PictureOption("u143_s2_p2_opt1_1", "di tengah, di antara", "", R.drawable.art_digi_internet, true),
+            PictureOption("u143_s2_p2_opt1_1", "di tengah, di antara", "", R.drawable.art_pos_right, true),
             PictureOption("u143_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u143_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u143_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

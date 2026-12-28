@@ -17,7 +17,7 @@ val bab181Stage7Part1Exercises = listOf(
         correctAnswer = "sangat diperlukan, wajib ada",
         audioToSpeak = "必需",
         pictureOptions = listOf(
-            PictureOption("u181_s7_p1_opt1_1", "sangat diperlukan, wajib ada", "", R.drawable.art_rel_care, true),
+            PictureOption("u181_s7_p1_opt1_1", "sangat diperlukan, wajib ada", "", R.drawable.art_med_headache, true),
             PictureOption("u181_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u181_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u181_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

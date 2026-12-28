@@ -17,7 +17,7 @@ val bab174Stage3Part1Exercises = listOf(
         correctAnswer = "Tionghoa / Tiongkok",
         audioToSpeak = "中华",
         pictureOptions = listOf(
-            PictureOption("u174_s3_p1_opt1_1", "Tionghoa / Tiongkok", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u174_s3_p1_opt1_1", "Tionghoa / Tiongkok", "", R.drawable.art_pos_right, true),
             PictureOption("u174_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u174_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u174_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab174Stage3Part1Exercises = listOf(
         correctAnswer = "Bangsa Tionghoa",
         audioToSpeak = "中华民族",
         pictureOptions = listOf(
-            PictureOption("u174_s3_p1_opt2_1", "Bangsa Tionghoa", "", R.drawable.art_etq_bow, true),
+            PictureOption("u174_s3_p1_opt2_1", "Bangsa Tionghoa", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u174_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u174_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u174_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab174Stage3Part2Exercises = listOf(
         correctAnswer = "Bangsa Tionghoa",
         audioToSpeak = "中华民族",
         pictureOptions = listOf(
-            PictureOption("u174_s3_p2_opt1_1", "Bangsa Tionghoa", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u174_s3_p2_opt1_1", "Bangsa Tionghoa", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u174_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u174_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u174_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

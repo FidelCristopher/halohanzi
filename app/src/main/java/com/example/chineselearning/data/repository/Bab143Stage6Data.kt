@@ -34,7 +34,7 @@ val bab143Stage6Part1Exercises = listOf(
         correctAnswer = "mendalam, berdampak luas",
         audioToSpeak = "深远",
         pictureOptions = listOf(
-            PictureOption("u143_s6_p1_opt2_1", "mendalam, berdampak luas", "", R.drawable.art_digi_internet, true),
+            PictureOption("u143_s6_p1_opt2_1", "mendalam, berdampak luas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u143_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u143_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab143Stage6Part2Exercises = listOf(
         correctAnswer = "mendalam, berdampak luas",
         audioToSpeak = "深远",
         pictureOptions = listOf(
-            PictureOption("u143_s6_p2_opt1_1", "mendalam, berdampak luas", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u143_s6_p2_opt1_1", "mendalam, berdampak luas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u143_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u143_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab143Stage6Part2Exercises = listOf(
         correctAnswer = "menyeluruh, tuntas",
         audioToSpeak = "彻底",
         pictureOptions = listOf(
-            PictureOption("u143_s6_p2_opt2_1", "menyeluruh, tuntas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u143_s6_p2_opt2_1", "menyeluruh, tuntas", "", R.drawable.art_pos_in, true),
             PictureOption("u143_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u143_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u143_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab119Stage6Part1Exercises = listOf(
         correctAnswer = "Kuliner / katering",
         audioToSpeak = "餐饮",
         pictureOptions = listOf(
-            PictureOption("u119_s6_p1_opt1_1", "Kuliner / katering", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u119_s6_p1_opt1_1", "Kuliner / katering", "", R.drawable.art_food_restaurant, true),
             PictureOption("u119_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u119_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u119_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab119Stage6Part1Exercises = listOf(
         correctAnswer = "Mengkonsumsi / dapat dimakan",
         audioToSpeak = "食用",
         pictureOptions = listOf(
-            PictureOption("u119_s6_p1_opt2_1", "Mengkonsumsi / dapat dimakan", "", R.drawable.art_log_question, true),
+            PictureOption("u119_s6_p1_opt2_1", "Mengkonsumsi / dapat dimakan", "", R.drawable.art_action_eat, true),
             PictureOption("u119_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u119_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u119_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab119Stage6Part2Exercises = listOf(
         correctAnswer = "Mengkonsumsi / dapat dimakan",
         audioToSpeak = "食用",
         pictureOptions = listOf(
-            PictureOption("u119_s6_p2_opt1_1", "Mengkonsumsi / dapat dimakan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u119_s6_p2_opt1_1", "Mengkonsumsi / dapat dimakan", "", R.drawable.art_action_eat, true),
             PictureOption("u119_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u119_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u119_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

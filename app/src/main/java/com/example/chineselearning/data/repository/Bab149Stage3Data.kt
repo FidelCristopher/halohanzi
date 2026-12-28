@@ -168,7 +168,7 @@ val bab149Stage3Part2Exercises = listOf(
         correctAnswer = "Prinsip / akal sehat",
         audioToSpeak = "道理",
         pictureOptions = listOf(
-            PictureOption("u149_s3_p2_opt2_1", "Prinsip / akal sehat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u149_s3_p2_opt2_1", "Prinsip / akal sehat", "", R.drawable.art_edu_study, true),
             PictureOption("u149_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u149_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u149_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

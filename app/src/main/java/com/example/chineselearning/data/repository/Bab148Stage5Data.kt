@@ -17,7 +17,7 @@ val bab148Stage5Part1Exercises = listOf(
         correctAnswer = "Satuan angkatan / edisi",
         audioToSpeak = "届",
         pictureOptions = listOf(
-            PictureOption("u148_s5_p1_opt1_1", "Satuan angkatan / edisi", "", R.drawable.art_med_healthy, true),
+            PictureOption("u148_s5_p1_opt1_1", "Satuan angkatan / edisi", "", R.drawable.art_body_mouth, true),
             PictureOption("u148_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u148_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u148_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab148Stage5Part2Exercises = listOf(
         correctAnswer = "Satuan kuda / kain",
         audioToSpeak = "匹",
         pictureOptions = listOf(
-            PictureOption("u148_s5_p2_opt2_1", "Satuan kuda / kain", "", R.drawable.art_edu_study, true),
+            PictureOption("u148_s5_p2_opt2_1", "Satuan kuda / kain", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u148_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u148_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u148_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

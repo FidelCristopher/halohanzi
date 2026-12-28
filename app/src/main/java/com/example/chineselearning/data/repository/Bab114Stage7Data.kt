@@ -17,7 +17,7 @@ val bab114Stage7Part1Exercises = listOf(
         correctAnswer = "Mengganti rugi",
         audioToSpeak = "赔",
         pictureOptions = listOf(
-            PictureOption("u114_s7_p1_opt1_1", "Mengganti rugi", "", R.drawable.art_med_healthy, true),
+            PictureOption("u114_s7_p1_opt1_1", "Mengganti rugi", "", R.drawable.art_yuan_currency, true),
             PictureOption("u114_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u114_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u114_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab199Stage1Part1Exercises = listOf(
         correctAnswer = "jamuan makan / pesta resmi",
         audioToSpeak = "宴会",
         pictureOptions = listOf(
-            PictureOption("u199_s1_p1_opt1_1", "jamuan makan / pesta resmi", "", R.drawable.art_log_question, true),
+            PictureOption("u199_s1_p1_opt1_1", "jamuan makan / pesta resmi", "", R.drawable.art_food_restaurant, true),
             PictureOption("u199_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u199_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u199_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab199Stage1Part1Exercises = listOf(
         correctAnswer = "menjamu / melayani tamu",
         audioToSpeak = "招待",
         pictureOptions = listOf(
-            PictureOption("u199_s1_p1_opt2_1", "menjamu / melayani tamu", "", R.drawable.art_cal_today, true),
+            PictureOption("u199_s1_p1_opt2_1", "menjamu / melayani tamu", "", R.drawable.art_etq_bow, true),
             PictureOption("u199_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u199_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u199_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab199Stage1Part2Exercises = listOf(
         correctAnswer = "menjamu / melayani tamu",
         audioToSpeak = "招待",
         pictureOptions = listOf(
-            PictureOption("u199_s1_p2_opt1_1", "menjamu / melayani tamu", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u199_s1_p2_opt1_1", "menjamu / melayani tamu", "", R.drawable.art_etq_bow, true),
             PictureOption("u199_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u199_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u199_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab199Stage1Part2Exercises = listOf(
         correctAnswer = "bergaul / berurusan dengan",
         audioToSpeak = "打交道",
         pictureOptions = listOf(
-            PictureOption("u199_s1_p2_opt2_1", "bergaul / berurusan dengan", "", R.drawable.art_rel_care, true),
+            PictureOption("u199_s1_p2_opt2_1", "bergaul / berurusan dengan", "", R.drawable.art_two_friends, true),
             PictureOption("u199_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u199_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u199_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

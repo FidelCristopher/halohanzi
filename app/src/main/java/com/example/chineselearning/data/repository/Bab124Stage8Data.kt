@@ -17,7 +17,7 @@ val bab124Stage8Part1Exercises = listOf(
         correctAnswer = "Isi ulang / top up",
         audioToSpeak = "充值",
         pictureOptions = listOf(
-            PictureOption("u124_s8_p1_opt1_1", "Isi ulang / top up", "", R.drawable.art_edu_school, true),
+            PictureOption("u124_s8_p1_opt1_1", "Isi ulang / top up", "", R.drawable.art_pos_in, true),
             PictureOption("u124_s8_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u124_s8_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u124_s8_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab124Stage8Part1Exercises = listOf(
         correctAnswer = "Ibu kota provinsi",
         audioToSpeak = "省会",
         pictureOptions = listOf(
-            PictureOption("u124_s8_p1_opt2_1", "Ibu kota provinsi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u124_s8_p1_opt2_1", "Ibu kota provinsi", "", R.drawable.art_fam_home, true),
             PictureOption("u124_s8_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u124_s8_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u124_s8_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,7 +150,7 @@ val bab124Stage8Part2Exercises = listOf(
         correctAnswer = "Ibu kota provinsi",
         audioToSpeak = "省会",
         pictureOptions = listOf(
-            PictureOption("u124_s8_p2_opt1_1", "Ibu kota provinsi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u124_s8_p2_opt1_1", "Ibu kota provinsi", "", R.drawable.art_fam_home, true),
             PictureOption("u124_s8_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u124_s8_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u124_s8_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

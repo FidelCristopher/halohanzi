@@ -17,7 +17,7 @@ val bab108Stage8Part1Exercises = listOf(
         correctAnswer = "Mendalam / menyeluruh",
         audioToSpeak = "深入",
         pictureOptions = listOf(
-            PictureOption("u108_s8_p1_opt1_1", "Mendalam / menyeluruh", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u108_s8_p1_opt1_1", "Mendalam / menyeluruh", "", R.drawable.art_pos_in, true),
             PictureOption("u108_s8_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u108_s8_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u108_s8_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

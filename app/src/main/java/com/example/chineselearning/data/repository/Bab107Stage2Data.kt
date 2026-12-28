@@ -17,7 +17,7 @@ val bab107Stage2Part1Exercises = listOf(
         correctAnswer = "Hangat / menghangatkan",
         audioToSpeak = "温暖",
         pictureOptions = listOf(
-            PictureOption("u107_s2_p1_opt1_1", "Hangat / menghangatkan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u107_s2_p1_opt1_1", "Hangat / menghangatkan", "", R.drawable.art_cloth_coat, true),
             PictureOption("u107_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u107_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u107_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab107Stage2Part1Exercises = listOf(
         correctAnswer = "Meriah / antusias",
         audioToSpeak = "热烈",
         pictureOptions = listOf(
-            PictureOption("u107_s2_p1_opt2_1", "Meriah / antusias", "", R.drawable.art_digi_internet, true),
+            PictureOption("u107_s2_p1_opt2_1", "Meriah / antusias", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u107_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u107_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab107Stage2Part2Exercises = listOf(
         correctAnswer = "Meriah / antusias",
         audioToSpeak = "热烈",
         pictureOptions = listOf(
-            PictureOption("u107_s2_p2_opt1_1", "Meriah / antusias", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u107_s2_p2_opt1_1", "Meriah / antusias", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u107_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u107_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab107Stage2Part2Exercises = listOf(
         correctAnswer = "Ramah / suka menolong",
         audioToSpeak = "热心",
         pictureOptions = listOf(
-            PictureOption("u107_s2_p2_opt2_1", "Ramah / suka menolong", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u107_s2_p2_opt2_1", "Ramah / suka menolong", "", R.drawable.art_weather_hot, true),
             PictureOption("u107_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u107_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u107_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

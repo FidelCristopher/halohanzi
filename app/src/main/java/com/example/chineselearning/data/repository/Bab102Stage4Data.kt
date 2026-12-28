@@ -168,7 +168,7 @@ val bab102Stage4Part2Exercises = listOf(
         correctAnswer = "Satuan gedung",
         audioToSpeak = "座",
         pictureOptions = listOf(
-            PictureOption("u102_s4_p2_opt2_1", "Satuan gedung", "", R.drawable.art_fam_home, true),
+            PictureOption("u102_s4_p2_opt2_1", "Satuan gedung", "", R.drawable.art_fam_chair, true),
             PictureOption("u102_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u102_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u102_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

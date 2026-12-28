@@ -17,7 +17,7 @@ val bab191Stage4Part1Exercises = listOf(
         correctAnswer = "mengasosiasikan / teringat",
         audioToSpeak = "联想",
         pictureOptions = listOf(
-            PictureOption("u191_s4_p1_opt1_1", "mengasosiasikan / teringat", "", R.drawable.art_med_healthy, true),
+            PictureOption("u191_s4_p1_opt1_1", "mengasosiasikan / teringat", "", R.drawable.art_nature_bird, true),
             PictureOption("u191_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u191_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u191_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab191Stage4Part1Exercises = listOf(
         correctAnswer = "negatif / sisi buruk",
         audioToSpeak = "负面",
         pictureOptions = listOf(
-            PictureOption("u191_s4_p1_opt2_1", "negatif / sisi buruk", "", R.drawable.art_fam_home, true),
+            PictureOption("u191_s4_p1_opt2_1", "negatif / sisi buruk", "", R.drawable.art_mod_wrong, true),
             PictureOption("u191_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u191_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u191_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab191Stage4Part2Exercises = listOf(
         correctAnswer = "negatif / sisi buruk",
         audioToSpeak = "负面",
         pictureOptions = listOf(
-            PictureOption("u191_s4_p2_opt1_1", "negatif / sisi buruk", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u191_s4_p2_opt1_1", "negatif / sisi buruk", "", R.drawable.art_mod_wrong, true),
             PictureOption("u191_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u191_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u191_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab191Stage4Part2Exercises = listOf(
         correctAnswer = "justru / sebenarnya",
         audioToSpeak = "倒是",
         pictureOptions = listOf(
-            PictureOption("u191_s4_p2_opt2_1", "justru / sebenarnya", "", R.drawable.art_edu_study, true),
+            PictureOption("u191_s4_p2_opt2_1", "justru / sebenarnya", "", R.drawable.art_trans_car, true),
             PictureOption("u191_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u191_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u191_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

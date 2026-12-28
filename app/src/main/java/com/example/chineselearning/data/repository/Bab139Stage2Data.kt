@@ -34,7 +34,7 @@ val bab139Stage2Part1Exercises = listOf(
         correctAnswer = "serangga",
         audioToSpeak = "昆虫",
         pictureOptions = listOf(
-            PictureOption("u139_s2_p1_opt2_1", "serangga", "", R.drawable.art_etq_bow, true),
+            PictureOption("u139_s2_p1_opt2_1", "serangga", "", R.drawable.art_nature_bird, true),
             PictureOption("u139_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u139_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u139_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab139Stage2Part2Exercises = listOf(
         correctAnswer = "serangga",
         audioToSpeak = "昆虫",
         pictureOptions = listOf(
-            PictureOption("u139_s2_p2_opt1_1", "serangga", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u139_s2_p2_opt1_1", "serangga", "", R.drawable.art_nature_bird, true),
             PictureOption("u139_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u139_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u139_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab139Stage2Part2Exercises = listOf(
         correctAnswer = "serangga kecil, ulat",
         audioToSpeak = "虫子",
         pictureOptions = listOf(
-            PictureOption("u139_s2_p2_opt2_1", "serangga kecil, ulat", "", R.drawable.art_gram_future, true),
+            PictureOption("u139_s2_p2_opt2_1", "serangga kecil, ulat", "", R.drawable.art_nature_bird, true),
             PictureOption("u139_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u139_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u139_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

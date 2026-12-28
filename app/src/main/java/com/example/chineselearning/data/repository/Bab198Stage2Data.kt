@@ -17,7 +17,7 @@ val bab198Stage2Part1Exercises = listOf(
         correctAnswer = "jalanan / sudut jalan",
         audioToSpeak = "街头",
         pictureOptions = listOf(
-            PictureOption("u198_s2_p1_opt1_1", "jalanan / sudut jalan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u198_s2_p1_opt1_1", "jalanan / sudut jalan", "", R.drawable.art_trans_train_station, true),
             PictureOption("u198_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u198_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u198_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab198Stage2Part1Exercises = listOf(
         correctAnswer = "padat / berdesakan",
         audioToSpeak = "拥挤",
         pictureOptions = listOf(
-            PictureOption("u198_s2_p1_opt2_1", "padat / berdesakan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u198_s2_p1_opt2_1", "padat / berdesakan", "", R.drawable.art_trans_train_station, true),
             PictureOption("u198_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u198_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u198_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab198Stage2Part2Exercises = listOf(
         correctAnswer = "padat / berdesakan",
         audioToSpeak = "拥挤",
         pictureOptions = listOf(
-            PictureOption("u198_s2_p2_opt1_1", "padat / berdesakan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u198_s2_p2_opt1_1", "padat / berdesakan", "", R.drawable.art_trans_train_station, true),
             PictureOption("u198_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u198_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u198_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab198Stage2Part2Exercises = listOf(
         correctAnswer = "kota kecil / pekan",
         audioToSpeak = "镇",
         pictureOptions = listOf(
-            PictureOption("u198_s2_p2_opt2_1", "kota kecil / pekan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u198_s2_p2_opt2_1", "kota kecil / pekan", "", R.drawable.art_fam_home, true),
             PictureOption("u198_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u198_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u198_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

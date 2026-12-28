@@ -17,7 +17,7 @@ val bab218Stage7Part1Exercises = listOf(
         correctAnswer = "berjongkok",
         audioToSpeak = "蹲",
         pictureOptions = listOf(
-            PictureOption("u218_s7_p1_opt1_1", "berjongkok", "", R.drawable.art_med_healthy, true),
+            PictureOption("u218_s7_p1_opt1_1", "berjongkok", "", R.drawable.art_pos_down, true),
             PictureOption("u218_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u218_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u218_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab218Stage7Part1Exercises = listOf(
         correctAnswer = "lagu / melodi",
         audioToSpeak = "曲",
         pictureOptions = listOf(
-            PictureOption("u218_s7_p1_opt2_1", "lagu / melodi", "", R.drawable.art_fam_home, true),
+            PictureOption("u218_s7_p1_opt2_1", "lagu / melodi", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u218_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u218_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u218_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab218Stage7Part2Exercises = listOf(
         correctAnswer = "lagu / melodi",
         audioToSpeak = "曲",
         pictureOptions = listOf(
-            PictureOption("u218_s7_p2_opt1_1", "lagu / melodi", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u218_s7_p2_opt1_1", "lagu / melodi", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u218_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u218_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u218_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

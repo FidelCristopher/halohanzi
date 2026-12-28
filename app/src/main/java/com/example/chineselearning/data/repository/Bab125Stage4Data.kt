@@ -17,7 +17,7 @@ val bab125Stage4Part1Exercises = listOf(
         correctAnswer = "Paket / membungkus",
         audioToSpeak = "包裹",
         pictureOptions = listOf(
-            PictureOption("u125_s4_p1_opt1_1", "Paket / membungkus", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u125_s4_p1_opt1_1", "Paket / membungkus", "", R.drawable.art_cloth_bag, true),
             PictureOption("u125_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u125_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u125_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab125Stage4Part1Exercises = listOf(
         correctAnswer = "Kemasan / mengemas",
         audioToSpeak = "包装",
         pictureOptions = listOf(
-            PictureOption("u125_s4_p1_opt2_1", "Kemasan / mengemas", "", R.drawable.art_digi_internet, true),
+            PictureOption("u125_s4_p1_opt2_1", "Kemasan / mengemas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u125_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u125_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u125_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab125Stage4Part2Exercises = listOf(
         correctAnswer = "Kemasan / mengemas",
         audioToSpeak = "包装",
         pictureOptions = listOf(
-            PictureOption("u125_s4_p2_opt1_1", "Kemasan / mengemas", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u125_s4_p2_opt1_1", "Kemasan / mengemas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u125_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u125_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u125_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

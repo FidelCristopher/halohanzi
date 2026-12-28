@@ -17,7 +17,7 @@ val bab161Stage1Part1Exercises = listOf(
         correctAnswer = "Rekening / akun",
         audioToSpeak = "账户",
         pictureOptions = listOf(
-            PictureOption("u161_s1_p1_opt1_1", "Rekening / akun", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u161_s1_p1_opt1_1", "Rekening / akun", "", R.drawable.art_fam_home, true),
             PictureOption("u161_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u161_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u161_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab161Stage1Part2Exercises = listOf(
         correctAnswer = "Deposito / tabungan",
         audioToSpeak = "存款",
         pictureOptions = listOf(
-            PictureOption("u161_s1_p2_opt2_1", "Deposito / tabungan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u161_s1_p2_opt2_1", "Deposito / tabungan", "", R.drawable.art_nature_flower, true),
             PictureOption("u161_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u161_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u161_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

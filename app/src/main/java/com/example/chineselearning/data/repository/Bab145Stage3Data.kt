@@ -168,7 +168,7 @@ val bab145Stage3Part2Exercises = listOf(
         correctAnswer = "timun",
         audioToSpeak = "黄瓜",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p2_opt2_1", "timun", "", R.drawable.art_fam_home, true),
+            PictureOption("u145_s3_p2_opt2_1", "timun", "", R.drawable.art_med_healthy, true),
             PictureOption("u145_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u145_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u145_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

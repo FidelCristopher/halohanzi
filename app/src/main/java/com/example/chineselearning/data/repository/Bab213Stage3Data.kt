@@ -17,7 +17,7 @@ val bab213Stage3Part1Exercises = listOf(
         correctAnswer = "turnamen",
         audioToSpeak = "赛事",
         pictureOptions = listOf(
-            PictureOption("u213_s3_p1_opt1_1", "turnamen", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u213_s3_p1_opt1_1", "turnamen", "", R.drawable.art_sport_soccer, true),
             PictureOption("u213_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u213_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u213_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab213Stage3Part1Exercises = listOf(
         correctAnswer = "kompetisi / lomba",
         audioToSpeak = "竞赛",
         pictureOptions = listOf(
-            PictureOption("u213_s3_p1_opt2_1", "kompetisi / lomba", "", R.drawable.art_med_healthy, true),
+            PictureOption("u213_s3_p1_opt2_1", "kompetisi / lomba", "", R.drawable.art_sport_soccer, true),
             PictureOption("u213_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u213_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u213_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab213Stage3Part2Exercises = listOf(
         correctAnswer = "kompetisi / lomba",
         audioToSpeak = "竞赛",
         pictureOptions = listOf(
-            PictureOption("u213_s3_p2_opt1_1", "kompetisi / lomba", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u213_s3_p2_opt1_1", "kompetisi / lomba", "", R.drawable.art_sport_soccer, true),
             PictureOption("u213_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u213_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u213_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab213Stage3Part2Exercises = listOf(
         correctAnswer = "stadion / gedung olahraga",
         audioToSpeak = "场馆",
         pictureOptions = listOf(
-            PictureOption("u213_s3_p2_opt2_1", "stadion / gedung olahraga", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u213_s3_p2_opt2_1", "stadion / gedung olahraga", "", R.drawable.art_sport_soccer, true),
             PictureOption("u213_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u213_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u213_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

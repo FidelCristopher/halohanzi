@@ -17,7 +17,7 @@ val bab107Stage3Part1Exercises = listOf(
         correctAnswer = "Optimis",
         audioToSpeak = "乐观",
         pictureOptions = listOf(
-            PictureOption("u107_s3_p1_opt1_1", "Optimis", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u107_s3_p1_opt1_1", "Optimis", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u107_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u107_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u107_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab107Stage3Part2Exercises = listOf(
         correctAnswer = "Subjektif",
         audioToSpeak = "主观",
         pictureOptions = listOf(
-            PictureOption("u107_s3_p2_opt2_1", "Subjektif", "", R.drawable.art_log_question, true),
+            PictureOption("u107_s3_p2_opt2_1", "Subjektif", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u107_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u107_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u107_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

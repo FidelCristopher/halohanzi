@@ -17,7 +17,7 @@ val bab171Stage7Part1Exercises = listOf(
         correctAnswer = "Kabarnya / konon",
         audioToSpeak = "据说",
         pictureOptions = listOf(
-            PictureOption("u171_s7_p1_opt1_1", "Kabarnya / konon", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u171_s7_p1_opt1_1", "Kabarnya / konon", "", R.drawable.art_body_mouth, true),
             PictureOption("u171_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u171_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u171_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab101Stage7Part1Exercises = listOf(
         correctAnswer = "Sejak / dari",
         audioToSpeak = "自",
         pictureOptions = listOf(
-            PictureOption("u101_s7_p1_opt1_1", "Sejak / dari", "", R.drawable.art_etq_bow, true),
+            PictureOption("u101_s7_p1_opt1_1", "Sejak / dari", "", R.drawable.art_person_single, true),
             PictureOption("u101_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u101_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u101_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

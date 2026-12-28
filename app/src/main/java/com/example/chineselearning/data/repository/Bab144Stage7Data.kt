@@ -17,7 +17,7 @@ val bab144Stage7Part1Exercises = listOf(
         correctAnswer = "lokal, daerah sendiri",
         audioToSpeak = "本地",
         pictureOptions = listOf(
-            PictureOption("u144_s7_p1_opt1_1", "lokal, daerah sendiri", "", R.drawable.art_cal_today, true),
+            PictureOption("u144_s7_p1_opt1_1", "lokal, daerah sendiri", "", R.drawable.art_person_single, true),
             PictureOption("u144_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u144_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u144_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab157Stage1Part1Exercises = listOf(
         correctAnswer = "Melapor tugas / check-in",
         audioToSpeak = "报到",
         pictureOptions = listOf(
-            PictureOption("u157_s1_p1_opt1_1", "Melapor tugas / check-in", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u157_s1_p1_opt1_1", "Melapor tugas / check-in", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u157_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u157_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u157_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab157Stage1Part1Exercises = listOf(
         correctAnswer = "Melaporkan berita / berita",
         audioToSpeak = "报道",
         pictureOptions = listOf(
-            PictureOption("u157_s1_p1_opt2_1", "Melaporkan berita / berita", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u157_s1_p1_opt2_1", "Melaporkan berita / berita", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u157_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u157_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u157_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab157Stage1Part2Exercises = listOf(
         correctAnswer = "Melaporkan berita / berita",
         audioToSpeak = "报道",
         pictureOptions = listOf(
-            PictureOption("u157_s1_p2_opt1_1", "Melaporkan berita / berita", "", R.drawable.art_cal_today, true),
+            PictureOption("u157_s1_p2_opt1_1", "Melaporkan berita / berita", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u157_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u157_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u157_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab157Stage1Part2Exercises = listOf(
         correctAnswer = "Laporan / melaporkan",
         audioToSpeak = "报告",
         pictureOptions = listOf(
-            PictureOption("u157_s1_p2_opt2_1", "Laporan / melaporkan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u157_s1_p2_opt2_1", "Laporan / melaporkan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u157_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u157_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u157_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

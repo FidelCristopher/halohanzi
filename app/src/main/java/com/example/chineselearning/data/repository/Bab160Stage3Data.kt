@@ -168,10 +168,10 @@ val bab160Stage3Part2Exercises = listOf(
         correctAnswer = "Merekomendasikan",
         audioToSpeak = "推荐",
         pictureOptions = listOf(
-            PictureOption("u160_s3_p2_opt2_1", "Merekomendasikan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u160_s3_p2_opt2_1", "Merekomendasikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u160_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u160_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u160_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u160_s3_p2_opt2_4", "burung", "", R.drawable.art_food_cake, false)
         )
     ),
 

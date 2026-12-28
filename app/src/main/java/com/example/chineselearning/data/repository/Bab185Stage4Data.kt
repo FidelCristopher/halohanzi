@@ -34,7 +34,7 @@ val bab185Stage4Part1Exercises = listOf(
         correctAnswer = "kaya akan, memiliki",
         audioToSpeak = "富有",
         pictureOptions = listOf(
-            PictureOption("u185_s4_p1_opt2_1", "kaya akan, memiliki", "", R.drawable.art_rel_care, true),
+            PictureOption("u185_s4_p1_opt2_1", "kaya akan, memiliki", "", R.drawable.art_food_noodles, true),
             PictureOption("u185_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u185_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u185_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,10 +151,10 @@ val bab185Stage4Part2Exercises = listOf(
         correctAnswer = "kaya akan, memiliki",
         audioToSpeak = "富有",
         pictureOptions = listOf(
-            PictureOption("u185_s4_p2_opt1_1", "kaya akan, memiliki", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u185_s4_p2_opt1_1", "kaya akan, memiliki", "", R.drawable.art_food_noodles, true),
             PictureOption("u185_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u185_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u185_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+            PictureOption("u185_s4_p2_opt1_4", "mie", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -168,7 +168,7 @@ val bab185Stage4Part2Exercises = listOf(
         correctAnswer = "ciri khas, keunikan",
         audioToSpeak = "特色",
         pictureOptions = listOf(
-            PictureOption("u185_s4_p2_opt2_1", "ciri khas, keunikan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u185_s4_p2_opt2_1", "ciri khas, keunikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u185_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u185_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u185_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

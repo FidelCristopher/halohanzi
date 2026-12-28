@@ -17,7 +17,7 @@ val bab174Stage4Part1Exercises = listOf(
         correctAnswer = "Pengobatan",
         audioToSpeak = "中医",
         pictureOptions = listOf(
-            PictureOption("u174_s4_p1_opt1_1", "Pengobatan", "", R.drawable.art_log_question, true),
+            PictureOption("u174_s4_p1_opt1_1", "Pengobatan", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u174_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u174_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u174_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab174Stage4Part1Exercises = listOf(
         correctAnswer = "Obat tradisional Tiongkok",
         audioToSpeak = "中药",
         pictureOptions = listOf(
-            PictureOption("u174_s4_p1_opt2_1", "Obat tradisional Tiongkok", "", R.drawable.art_cal_today, true),
+            PictureOption("u174_s4_p1_opt2_1", "Obat tradisional Tiongkok", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u174_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u174_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab174Stage4Part2Exercises = listOf(
         correctAnswer = "Obat tradisional Tiongkok",
         audioToSpeak = "中药",
         pictureOptions = listOf(
-            PictureOption("u174_s4_p2_opt1_1", "Obat tradisional Tiongkok", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u174_s4_p2_opt1_1", "Obat tradisional Tiongkok", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u174_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u174_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u174_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

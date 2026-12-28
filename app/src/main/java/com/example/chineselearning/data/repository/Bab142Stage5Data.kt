@@ -34,7 +34,7 @@ val bab142Stage5Part1Exercises = listOf(
         correctAnswer = "bebas; kebebasan",
         audioToSpeak = "自由",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p1_opt2_1", "bebas; kebebasan", "", R.drawable.art_rel_care, true),
+            PictureOption("u142_s5_p1_opt2_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
             PictureOption("u142_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u142_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u142_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab142Stage5Part2Exercises = listOf(
         correctAnswer = "bebas; kebebasan",
         audioToSpeak = "自由",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p2_opt1_1", "bebas; kebebasan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u142_s5_p2_opt1_1", "bebas; kebebasan", "", R.drawable.art_person_single, true),
             PictureOption("u142_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u142_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u142_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab142Stage5Part2Exercises = listOf(
         correctAnswer = "berasal dari",
         audioToSpeak = "出自",
         pictureOptions = listOf(
-            PictureOption("u142_s5_p2_opt2_1", "berasal dari", "", R.drawable.art_med_healthy, true),
+            PictureOption("u142_s5_p2_opt2_1", "berasal dari", "", R.drawable.art_food_rice, true),
             PictureOption("u142_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u142_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u142_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

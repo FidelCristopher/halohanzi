@@ -17,7 +17,7 @@ val bab117Stage3Part1Exercises = listOf(
         correctAnswer = "Peralatan listrik",
         audioToSpeak = "电器",
         pictureOptions = listOf(
-            PictureOption("u117_s3_p1_opt1_1", "Peralatan listrik", "", R.drawable.art_etq_bow, true),
+            PictureOption("u117_s3_p1_opt1_1", "Peralatan listrik", "", R.drawable.art_digi_internet, true),
             PictureOption("u117_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u117_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u117_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab117Stage3Part1Exercises = listOf(
         correctAnswer = "Peralatan rumah tangga",
         audioToSpeak = "家电",
         pictureOptions = listOf(
-            PictureOption("u117_s3_p1_opt2_1", "Peralatan rumah tangga", "", R.drawable.art_etq_gift, true),
+            PictureOption("u117_s3_p1_opt2_1", "Peralatan rumah tangga", "", R.drawable.art_fam_home, true),
             PictureOption("u117_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u117_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u117_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab117Stage3Part2Exercises = listOf(
         correctAnswer = "Peralatan rumah tangga",
         audioToSpeak = "家电",
         pictureOptions = listOf(
-            PictureOption("u117_s3_p2_opt1_1", "Peralatan rumah tangga", "", R.drawable.art_gram_future, true),
+            PictureOption("u117_s3_p2_opt1_1", "Peralatan rumah tangga", "", R.drawable.art_fam_home, true),
             PictureOption("u117_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u117_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u117_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab117Stage3Part2Exercises = listOf(
         correctAnswer = "Menonton siaran TV",
         audioToSpeak = "收看",
         pictureOptions = listOf(
-            PictureOption("u117_s3_p2_opt2_1", "Menonton siaran TV", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u117_s3_p2_opt2_1", "Menonton siaran TV", "", R.drawable.art_yuan_currency, true),
             PictureOption("u117_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u117_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u117_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

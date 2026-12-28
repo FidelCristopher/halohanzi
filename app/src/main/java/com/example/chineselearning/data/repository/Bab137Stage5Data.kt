@@ -17,7 +17,7 @@ val bab137Stage5Part1Exercises = listOf(
         correctAnswer = "triwulan, kuartal",
         audioToSpeak = "季度",
         pictureOptions = listOf(
-            PictureOption("u137_s5_p1_opt1_1", "triwulan, kuartal", "", R.drawable.art_rel_care, true),
+            PictureOption("u137_s5_p1_opt1_1", "triwulan, kuartal", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u137_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u137_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u137_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab137Stage5Part2Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "如何",
         pictureOptions = listOf(
-            PictureOption("u137_s5_p2_opt2_1", "bagaimana", "", R.drawable.art_fam_home, true),
+            PictureOption("u137_s5_p2_opt2_1", "bagaimana", "", R.drawable.art_log_question, true),
             PictureOption("u137_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u137_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u137_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

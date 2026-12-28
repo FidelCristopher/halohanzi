@@ -34,7 +34,7 @@ val bab124Stage1Part1Exercises = listOf(
         correctAnswer = "Hari Nasional",
         audioToSpeak = "国庆",
         pictureOptions = listOf(
-            PictureOption("u124_s1_p1_opt2_1", "Hari Nasional", "", R.drawable.art_digi_internet, true),
+            PictureOption("u124_s1_p1_opt2_1", "Hari Nasional", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u124_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u124_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u124_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab124Stage1Part2Exercises = listOf(
         correctAnswer = "Hari Nasional",
         audioToSpeak = "国庆",
         pictureOptions = listOf(
-            PictureOption("u124_s1_p2_opt1_1", "Hari Nasional", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u124_s1_p2_opt1_1", "Hari Nasional", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u124_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u124_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab124Stage1Part2Exercises = listOf(
         correctAnswer = "Awal tahun",
         audioToSpeak = "年初",
         pictureOptions = listOf(
-            PictureOption("u124_s1_p2_opt2_1", "Awal tahun", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u124_s1_p2_opt2_1", "Awal tahun", "", R.drawable.art_pos_front, true),
             PictureOption("u124_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u124_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u124_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

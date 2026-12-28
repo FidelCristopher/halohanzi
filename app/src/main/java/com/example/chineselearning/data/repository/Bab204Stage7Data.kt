@@ -34,7 +34,7 @@ val bab204Stage7Part1Exercises = listOf(
         correctAnswer = "menyemprot / memancur",
         audioToSpeak = "喷",
         pictureOptions = listOf(
-            PictureOption("u204_s7_p1_opt2_1", "menyemprot / memancur", "", R.drawable.art_digi_internet, true),
+            PictureOption("u204_s7_p1_opt2_1", "menyemprot / memancur", "", R.drawable.art_pos_out, true),
             PictureOption("u204_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u204_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u204_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab204Stage7Part2Exercises = listOf(
         correctAnswer = "menyemprot / memancur",
         audioToSpeak = "喷",
         pictureOptions = listOf(
-            PictureOption("u204_s7_p2_opt1_1", "menyemprot / memancur", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s7_p2_opt1_1", "menyemprot / memancur", "", R.drawable.art_pos_out, true),
             PictureOption("u204_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u204_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u204_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

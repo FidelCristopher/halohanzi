@@ -17,7 +17,7 @@ val bab180Stage6Part1Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk b.",
         audioToSpeak = "朵",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u180_s6_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
             PictureOption("u180_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u180_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u180_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab180Stage6Part2Exercises = listOf(
         correctAnswer = "baris, deret; bidang usaha",
         audioToSpeak = "行",
         pictureOptions = listOf(
-            PictureOption("u180_s6_p2_opt2_1", "baris, deret; bidang usaha", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u180_s6_p2_opt2_1", "baris, deret; bidang usaha", "", R.drawable.art_trans_go, true),
             PictureOption("u180_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u180_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u180_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

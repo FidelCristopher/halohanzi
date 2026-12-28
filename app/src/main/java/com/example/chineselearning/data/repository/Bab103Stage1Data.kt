@@ -17,7 +17,7 @@ val bab103Stage1Part1Exercises = listOf(
         correctAnswer = "Karena / disebabkan oleh",
         audioToSpeak = "由于",
         pictureOptions = listOf(
-            PictureOption("u103_s1_p1_opt1_1", "Karena / disebabkan oleh", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u103_s1_p1_opt1_1", "Karena / disebabkan oleh", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u103_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

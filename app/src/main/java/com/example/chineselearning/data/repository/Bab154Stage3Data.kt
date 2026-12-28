@@ -17,7 +17,7 @@ val bab154Stage3Part1Exercises = listOf(
         correctAnswer = "Tingkat / level",
         audioToSpeak = "级",
         pictureOptions = listOf(
-            PictureOption("u154_s3_p1_opt1_1", "Tingkat / level", "", R.drawable.art_gram_future, true),
+            PictureOption("u154_s3_p1_opt1_1", "Tingkat / level", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u154_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u154_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u154_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab154Stage3Part1Exercises = listOf(
         correctAnswer = "Naik tingkat / upgrade",
         audioToSpeak = "升级",
         pictureOptions = listOf(
-            PictureOption("u154_s3_p1_opt2_1", "Naik tingkat / upgrade", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u154_s3_p1_opt2_1", "Naik tingkat / upgrade", "", R.drawable.art_pos_up, true),
             PictureOption("u154_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u154_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u154_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab154Stage3Part2Exercises = listOf(
         correctAnswer = "Naik tingkat / upgrade",
         audioToSpeak = "升级",
         pictureOptions = listOf(
-            PictureOption("u154_s3_p2_opt1_1", "Naik tingkat / upgrade", "", R.drawable.art_log_question, true),
+            PictureOption("u154_s3_p2_opt1_1", "Naik tingkat / upgrade", "", R.drawable.art_pos_up, true),
             PictureOption("u154_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u154_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u154_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab154Stage3Part2Exercises = listOf(
         correctAnswer = "Super / sangat",
         audioToSpeak = "超级",
         pictureOptions = listOf(
-            PictureOption("u154_s3_p2_opt2_1", "Super / sangat", "", R.drawable.art_cal_today, true),
+            PictureOption("u154_s3_p2_opt2_1", "Super / sangat", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u154_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u154_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u154_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

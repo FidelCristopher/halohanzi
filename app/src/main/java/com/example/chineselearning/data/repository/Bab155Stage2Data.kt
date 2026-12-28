@@ -17,7 +17,7 @@ val bab155Stage2Part1Exercises = listOf(
         correctAnswer = "Menguasai",
         audioToSpeak = "掌握",
         pictureOptions = listOf(
-            PictureOption("u155_s2_p1_opt1_1", "Menguasai", "", R.drawable.art_etq_gift, true),
+            PictureOption("u155_s2_p1_opt1_1", "Menguasai", "", R.drawable.art_digi_internet, true),
             PictureOption("u155_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u155_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u155_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab155Stage2Part2Exercises = listOf(
         correctAnswer = "Pelatihan / melatih",
         audioToSpeak = "培训",
         pictureOptions = listOf(
-            PictureOption("u155_s2_p2_opt2_1", "Pelatihan / melatih", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u155_s2_p2_opt2_1", "Pelatihan / melatih", "", R.drawable.art_person_guru, true),
             PictureOption("u155_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u155_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u155_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab141Stage5Part1Exercises = listOf(
         correctAnswer = "dibuka, peresmian",
         audioToSpeak = "开幕",
         pictureOptions = listOf(
-            PictureOption("u141_s5_p1_opt1_1", "dibuka, peresmian", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u141_s5_p1_opt1_1", "dibuka, peresmian", "", R.drawable.art_work_clipboard, true),
             PictureOption("u141_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u141_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u141_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab141Stage5Part2Exercises = listOf(
         correctAnswer = "upacara pembukaan",
         audioToSpeak = "开幕式",
         pictureOptions = listOf(
-            PictureOption("u141_s5_p2_opt1_1", "upacara pembukaan", "", R.drawable.art_cal_today, true),
+            PictureOption("u141_s5_p2_opt1_1", "upacara pembukaan", "", R.drawable.art_hobby_painting, true),
             PictureOption("u141_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u141_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u141_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab141Stage5Part2Exercises = listOf(
         correctAnswer = "mengadakan, menyelenggarakan",
         audioToSpeak = "召开",
         pictureOptions = listOf(
-            PictureOption("u141_s5_p2_opt2_1", "mengadakan, menyelenggarakan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u141_s5_p2_opt2_1", "mengadakan, menyelenggarakan", "", R.drawable.art_pos_out, true),
             PictureOption("u141_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u141_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u141_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab208Stage5Part1Exercises = listOf(
         correctAnswer = "mewarnai / terpapar",
         audioToSpeak = "染",
         pictureOptions = listOf(
-            PictureOption("u208_s5_p1_opt1_1", "mewarnai / terpapar", "", R.drawable.art_etq_gift, true),
+            PictureOption("u208_s5_p1_opt1_1", "mewarnai / terpapar", "", R.drawable.art_body_hair, true),
             PictureOption("u208_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u208_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab208Stage5Part1Exercises = listOf(
         correctAnswer = "penampilan luar",
         audioToSpeak = "外表",
         pictureOptions = listOf(
-            PictureOption("u208_s5_p1_opt2_1", "penampilan luar", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u208_s5_p1_opt2_1", "penampilan luar", "", R.drawable.art_body_face, true),
             PictureOption("u208_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u208_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u208_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab208Stage5Part2Exercises = listOf(
         correctAnswer = "penampilan luar",
         audioToSpeak = "外表",
         pictureOptions = listOf(
-            PictureOption("u208_s5_p2_opt1_1", "penampilan luar", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u208_s5_p2_opt1_1", "penampilan luar", "", R.drawable.art_body_face, true),
             PictureOption("u208_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u208_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u208_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab208Stage5Part2Exercises = listOf(
         correctAnswer = "panas terik",
         audioToSpeak = "炎热",
         pictureOptions = listOf(
-            PictureOption("u208_s5_p2_opt2_1", "panas terik", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u208_s5_p2_opt2_1", "panas terik", "", R.drawable.art_weather_hot, true),
             PictureOption("u208_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u208_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u208_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

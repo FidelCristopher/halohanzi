@@ -17,7 +17,7 @@ val bab191Stage6Part1Exercises = listOf(
         correctAnswer = "meminta pertolongan",
         audioToSpeak = "求救",
         pictureOptions = listOf(
-            PictureOption("u191_s6_p1_opt1_1", "meminta pertolongan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u191_s6_p1_opt1_1", "meminta pertolongan", "", R.drawable.art_person_dokter, true),
             PictureOption("u191_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u191_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u191_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab191Stage6Part1Exercises = listOf(
         correctAnswer = "sengatan panas (heatstroke)",
         audioToSpeak = "中暑",
         pictureOptions = listOf(
-            PictureOption("u191_s6_p1_opt2_1", "sengatan panas (heatstroke)", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u191_s6_p1_opt2_1", "sengatan panas (heatstroke)", "", R.drawable.art_weather_hot, true),
             PictureOption("u191_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u191_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u191_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab191Stage6Part2Exercises = listOf(
         correctAnswer = "sengatan panas (heatstroke)",
         audioToSpeak = "中暑",
         pictureOptions = listOf(
-            PictureOption("u191_s6_p2_opt1_1", "sengatan panas (heatstroke)", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u191_s6_p2_opt1_1", "sengatan panas (heatstroke)", "", R.drawable.art_weather_hot, true),
             PictureOption("u191_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u191_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u191_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab205Stage1Part1Exercises = listOf(
         correctAnswer = "kehormatan / penghargaan",
         audioToSpeak = "荣誉",
         pictureOptions = listOf(
-            PictureOption("u205_s1_p1_opt1_1", "kehormatan / penghargaan", "", R.drawable.art_rel_care, true),
+            PictureOption("u205_s1_p1_opt1_1", "kehormatan / penghargaan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u205_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u205_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u205_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab205Stage1Part1Exercises = listOf(
         correctAnswer = "reputasi / ketenaran",
         audioToSpeak = "名气",
         pictureOptions = listOf(
-            PictureOption("u205_s1_p1_opt2_1", "reputasi / ketenaran", "", R.drawable.art_rel_couple, true),
+            PictureOption("u205_s1_p1_opt2_1", "reputasi / ketenaran", "", R.drawable.art_eval_trophy, true),
             PictureOption("u205_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u205_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u205_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab205Stage1Part2Exercises = listOf(
         correctAnswer = "reputasi / ketenaran",
         audioToSpeak = "名气",
         pictureOptions = listOf(
-            PictureOption("u205_s1_p2_opt1_1", "reputasi / ketenaran", "", R.drawable.art_med_healthy, true),
+            PictureOption("u205_s1_p2_opt1_1", "reputasi / ketenaran", "", R.drawable.art_eval_trophy, true),
             PictureOption("u205_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u205_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u205_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab205Stage1Part2Exercises = listOf(
         correctAnswer = "terkenal / tersohor",
         audioToSpeak = "闻名",
         pictureOptions = listOf(
-            PictureOption("u205_s1_p2_opt2_1", "terkenal / tersohor", "", R.drawable.art_fam_home, true),
+            PictureOption("u205_s1_p2_opt2_1", "terkenal / tersohor", "", R.drawable.art_eval_trophy, true),
             PictureOption("u205_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u205_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u205_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

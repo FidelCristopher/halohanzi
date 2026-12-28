@@ -17,7 +17,7 @@ val bab170Stage2Part1Exercises = listOf(
         correctAnswer = "Media",
         audioToSpeak = "媒体",
         pictureOptions = listOf(
-            PictureOption("u170_s2_p1_opt1_1", "Media", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u170_s2_p1_opt1_1", "Media", "", R.drawable.art_sport_soccer, true),
             PictureOption("u170_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u170_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u170_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab170Stage2Part2Exercises = listOf(
         correctAnswer = "Meramalkan / prakiraan",
         audioToSpeak = "预报",
         pictureOptions = listOf(
-            PictureOption("u170_s2_p2_opt2_1", "Meramalkan / prakiraan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u170_s2_p2_opt2_1", "Meramalkan / prakiraan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u170_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u170_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u170_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

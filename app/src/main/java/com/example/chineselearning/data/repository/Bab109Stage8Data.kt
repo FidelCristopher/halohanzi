@@ -17,7 +17,7 @@ val bab109Stage8Part1Exercises = listOf(
         correctAnswer = "Kualitas",
         audioToSpeak = "品",
         pictureOptions = listOf(
-            PictureOption("u109_s8_p1_opt1_1", "Kualitas", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u109_s8_p1_opt1_1", "Kualitas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u109_s8_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u109_s8_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u109_s8_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,7 +150,7 @@ val bab109Stage8Part2Exercises = listOf(
         correctAnswer = "Sekali pakai / sekaligus",
         audioToSpeak = "一次性",
         pictureOptions = listOf(
-            PictureOption("u109_s8_p2_opt1_1", "Sekali pakai / sekaligus", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u109_s8_p2_opt1_1", "Sekali pakai / sekaligus", "", R.drawable.art_digi_internet, true),
             PictureOption("u109_s8_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u109_s8_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u109_s8_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
