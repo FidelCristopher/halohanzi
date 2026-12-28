@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab191Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u191_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "欲望",
+        targetPinyin = "yùwàng",
+        targetTranslation = "hasrat / keinginan kuat",
+        correctAnswer = "hasrat / keinginan kuat",
+        audioToSpeak = "欲望",
+        pictureOptions = listOf(
+            PictureOption("u191_s3_p1_opt1_1", "hasrat / keinginan kuat", "", R.drawable.art_log_question, true),
+            PictureOption("u191_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u191_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u191_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "急切",
+        targetPinyin = "jíqiè",
+        targetTranslation = "sangat mendesak / tak sabar",
+        correctAnswer = "sangat mendesak / tak sabar",
+        audioToSpeak = "急切",
+        pictureOptions = listOf(
+            PictureOption("u191_s3_p1_opt2_1", "sangat mendesak / tak sabar", "", R.drawable.art_cal_today, true),
+            PictureOption("u191_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u191_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u191_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u191_s3_p1_m3_1", "欲望", "yùwàng", "hasrat / keinginan kuat"),
+            MatchPairItem("u191_s3_p1_m3_2", "急切", "jíqiè", "sangat mendesak / tak sabar"),
+            MatchPairItem("u191_s3_p1_m3_3", "求职", "qiúzhí", "melamar pekerjaan")
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hasrat / keinginan kuat",
+        sentenceWithBlank = "欲望 (________)",
+        targetHanzi = "欲望",
+        targetPinyin = "yùwàng",
+        correctAnswer = "yuwang",
+        keyboardKeys = listOf("y", "u", "w", "a", "n", "g", "e", "i", "o", "h", "s", "t"),
+        audioToSpeak = "欲望"
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sangat mendesak / tak sabar",
+        sentenceWithBlank = "急切 (________)",
+        targetHanzi = "急切",
+        targetPinyin = "jíqiè",
+        correctAnswer = "jiqie",
+        keyboardKeys = listOf("j", "i", "q", "e", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "急切"
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "要 学会 控制 自己 的 消费 欲望",
+        targetPinyin = "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng",
+        targetTranslation = "Harus belajar mengendalikan hasrat belanja sendiri.",
+        correctAnswer = "Harus belajar mengendalikan hasrat belanja sendiri.",
+        audioToSpeak = "要学会控制自己的消费欲望",
+        options = listOf(
+            "Harus belajar mengendalikan hasrat belanja sendiri.",
+            "Dia sangat mendambakan kesempatan kuliah di luar negeri.",
+            "Dia tidak sabar ingin tahu hasil wawancara.",
+            "Musim kelulusan adalah puncak mahasiswa melamar kerja."
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 急切 地 想 知道 面试 结果",
+        targetPinyin = "Tā jíqiè de xiǎng zhīdào miànshì jiéguǒ",
+        targetTranslation = "Dia tidak sabar ingin tahu hasil wawancara.",
+        correctAnswer = "Dia tidak sabar ingin tahu hasil wawancara.",
+        illustrationRes = 0,
+        audioToSpeak = "他急切地想知道面试结果",
+        options = listOf(
+            "Dia tidak sabar ingin tahu hasil wawancara.",
+            "Melihat daun merah saya langsung teringat musim gugur.",
+            "Jangan selalu menyerap emosi negatif.",
+            "Model baju ini sebenarnya cukup bagus."
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harus belajar mengendalikan hasrat belanja sendiri.",
+        targetHanzi = "要 学会 控制 自己 的 消费 欲望",
+        targetPinyin = "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng",
+        wordChips = listOf("要:Yào", "学会:xuéhuì", "控制:kòngzhì", "自己:zìjǐ", "的:de", "消费:xiāofèi", "欲望:yùwàng"),
+        correctAnswer = "要,学会,控制,自己,的,消费,欲望",
+        illustrationRes = 0,
+        audioToSpeak = "要学会控制自己的消费欲望"
+    ),
+
+    Exercise(
+        id = "u191_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Dia tidak sabar ingin tahu hasil wawancara.",
+        targetHanzi = "他 急切 地 想 知道 面试 结果",
+        targetPinyin = "Tā jíqiè de xiǎng zhīdào miànshì jiéguǒ",
+        wordChips = listOf("他:Tā", "急切:jíqiè", "地:de", "想:xiǎng", "知道:zhīdào", "面试:miànshì", "结果:jiéguǒ"),
+        correctAnswer = "他,急切,地,想,知道,面试,结果",
+        audioToSpeak = "他急切地想知道面试结果"
+    )
+)
+
+val bab191Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u191_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "急切",
+        targetPinyin = "jíqiè",
+        targetTranslation = "sangat mendesak / tak sabar",
+        correctAnswer = "sangat mendesak / tak sabar",
+        audioToSpeak = "急切",
+        pictureOptions = listOf(
+            PictureOption("u191_s3_p2_opt1_1", "sangat mendesak / tak sabar", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u191_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u191_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u191_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "求职",
+        targetPinyin = "qiúzhí",
+        targetTranslation = "melamar pekerjaan",
+        correctAnswer = "melamar pekerjaan",
+        audioToSpeak = "求职",
+        pictureOptions = listOf(
+            PictureOption("u191_s3_p2_opt2_1", "melamar pekerjaan", "", R.drawable.art_rel_care, true),
+            PictureOption("u191_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u191_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u191_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u191_s3_p2_m3_1", "欲望", "yùwàng", "hasrat / keinginan kuat"),
+            MatchPairItem("u191_s3_p2_m3_2", "急切", "jíqiè", "sangat mendesak / tak sabar"),
+            MatchPairItem("u191_s3_p2_m3_3", "求职", "qiúzhí", "melamar pekerjaan")
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sangat mendesak / tak sabar",
+        sentenceWithBlank = "急切 (________)",
+        targetHanzi = "急切",
+        targetPinyin = "jíqiè",
+        correctAnswer = "jiqie",
+        keyboardKeys = listOf("j", "i", "q", "e", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "急切"
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melamar pekerjaan",
+        sentenceWithBlank = "求职 (________)",
+        targetHanzi = "求职",
+        targetPinyin = "qiúzhí",
+        correctAnswer = "qiuzhi",
+        keyboardKeys = listOf("q", "i", "u", "z", "h", "a", "e", "o", "n", "g", "s", "t"),
+        audioToSpeak = "求职"
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "毕业 季 是 大学生 求职 的 高峰期",
+        targetPinyin = "Bìyè jì shì dàxuéshēng qiúzhí de gāofēngqī",
+        targetTranslation = "Musim kelulusan adalah puncak mahasiswa melamar kerja.",
+        correctAnswer = "Musim kelulusan adalah puncak mahasiswa melamar kerja.",
+        audioToSpeak = "毕业季是大学生求职的高峰期",
+        options = listOf(
+            "Musim kelulusan adalah puncak mahasiswa melamar kerja.",
+            "Harus belajar mengendalikan hasrat belanja sendiri.",
+            "Dia tidak sabar ingin tahu hasil wawancara.",
+            "Saat melamar kerja CV harus ditulis ringkas dan jelas."
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "求职 时 简历 要 写 得 简洁 清楚",
+        targetPinyin = "Qiúzhí shí jiǎnlì yào xiě de jiǎnjié qīngchu",
+        targetTranslation = "Saat melamar kerja CV harus ditulis ringkas dan jelas.",
+        correctAnswer = "Saat melamar kerja CV harus ditulis ringkas dan jelas.",
+        illustrationRes = 0,
+        audioToSpeak = "求职时简历要写得简洁清楚",
+        options = listOf(
+            "Saat melamar kerja CV harus ditulis ringkas dan jelas.",
+            "Jangan selalu menyerap emosi negatif.",
+            "Model baju ini sebenarnya cukup bagus.",
+            "Begadang berlebihan membawa banyak dampak negatif."
+        )
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim kelulusan adalah puncak mahasiswa melamar kerja.",
+        targetHanzi = "毕业 季 是 大学生 求职 的 高峰期",
+        targetPinyin = "Bìyè jì shì dàxuéshēng qiúzhí de gāofēngqī",
+        wordChips = listOf("毕业:Bìyè", "季:jì", "是:shì", "大学生:dàxuéshēng", "求职:qiúzhí", "的:de", "高峰期:gāofēngqī"),
+        correctAnswer = "毕业,季,是,大学生,求职,的,高峰期",
+        illustrationRes = 0,
+        audioToSpeak = "毕业季是大学生求职的高峰期"
+    ),
+
+    Exercise(
+        id = "u191_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Saat melamar kerja CV harus ditulis ringkas dan jelas.",
+        targetHanzi = "求职 时 简历 要 写 得 简洁 清楚",
+        targetPinyin = "Qiúzhí shí jiǎnlì yào xiě de jiǎnjié qīngchu",
+        wordChips = listOf("求职:Qiúzhí", "时:shí", "简历:jiǎnlì", "要:yào", "写:xiě", "得:de", "简洁:jiǎnjié", "清楚:qīngchu"),
+        correctAnswer = "求职,时,简历,要,写,得,简洁,清楚",
+        audioToSpeak = "求职时简历要写得简洁清楚"
+    )
+)
