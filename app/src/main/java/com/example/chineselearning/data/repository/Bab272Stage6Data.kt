@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 272 - Stage 6: Padat Bermakna, Menahan & Mengendalikan
+ * Kosakata: 充实 (chōngshí), 抑制 (yìzhì), 约束 (yuēshù)
+ */
+
+val bab272Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u272_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "充实",
+        targetPinyin = "chōngshí",
+        targetTranslation = "padat bermakna / kaya",
+        correctAnswer = "padat bermakna / kaya",
+        audioToSpeak = "充实",
+        pictureOptions = listOf(
+            PictureOption("u272_s6_p1_p1_1", "padat bermakna / kaya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u272_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u272_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u272_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "抑制",
+        targetPinyin = "yìzhì",
+        targetTranslation = "menahan / menekan",
+        correctAnswer = "menahan / menekan",
+        audioToSpeak = "抑制",
+        pictureOptions = listOf(
+            PictureOption("u272_s6_p1_p2_1", "menahan / menekan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u272_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u272_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u272_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u272_s6_p1_q3_1", "充实", "chōngshí", "padat bermakna / kaya"),
+            MatchPairItem("u272_s6_p1_q3_2", "抑制", "yìzhì", "menahan / menekan"),
+            MatchPairItem("u272_s6_p1_q3_3", "启动", "qǐdòng", "memulai / meluncurkan"),
+            MatchPairItem("u272_s6_p1_q3_4", "开启", "kāiqǐ", "membuka babak baru")
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "padat bermakna / kaya",
+        sentenceWithBlank = "充实 (________)",
+        targetHanzi = "充实",
+        targetPinyin = "chōngshí",
+        correctAnswer = "chongshi",
+        keyboardKeys = listOf("c", "h", "o", "n", "g", "s", "i", "a", "e", "u", "b", "d"),
+        audioToSpeak = "充实"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menahan / menekan",
+        sentenceWithBlank = "抑制 (________)",
+        targetHanzi = "抑制",
+        targetPinyin = "yìzhì",
+        correctAnswer = "yizhi",
+        keyboardKeys = listOf("y", "i", "z", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "抑制"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看书 运动 做饭 这个 周末 过得 非常 充实",
+        targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        options = listOf(
+            "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        audioToSpeak = "看书运动做饭这个周末过得非常充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "听到 获奖 消息她 难以 抑制 内心 的 喜悦",
+        targetPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
+        targetTranslation = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+        options = listOf(
+            "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+        audioToSpeak = "听到获奖消息她难以抑制内心的喜悦。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "看书 运动 做饭 这个 周末 过得 非常 充实",
+        targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        sentenceWithBlank = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna. (arti 充实 = ________)",
+        options = listOf("padat bermakna", "memulai", "membuka babak baru", "merintis"),
+        correctAnswer = "padat bermakna",
+        audioToSpeak = "看书运动做饭这个周末过得非常充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        targetHanzi = "看书 运动 做饭 这个 周末 过得 非常 充实",
+        targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        wordChips = listOf("看书:Kànshū", "运动:yùndòng", "做饭:zuòfàn", "这个:zhège", "周末:zhōumò", "过得:guòde", "非常:fēicháng", "充实:chōngshí"),
+        correctAnswer = "看书,运动,做饭,这个,周末,过得,非常,充实",
+        illustrationRes = 0,
+        audioToSpeak = "看书运动做饭这个周末过得非常充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+        targetHanzi = "听到 获奖 消息她 难以 抑制 内心 的 喜悦",
+        targetPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
+        wordChips = listOf("听到:Tīngdào", "获奖:huòjiǎng", "消息她:xiāoxitā", "难以:nányǐ", "抑制:yìzhì", "内心:nèixīn", "的:de", "喜悦:xǐyuè"),
+        correctAnswer = "听到,获奖,消息她,难以,抑制,内心,的,喜悦",
+        audioToSpeak = "听到获奖消息她难以抑制内心的喜悦。"
+    )
+)
+
+val bab272Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u272_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "抑制",
+        targetPinyin = "yìzhì",
+        targetTranslation = "menahan / menekan",
+        correctAnswer = "menahan / menekan",
+        audioToSpeak = "抑制",
+        pictureOptions = listOf(
+            PictureOption("u272_s6_p2_p1_1", "menahan / menekan", "", R.drawable.art_edu_study, true),
+            PictureOption("u272_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u272_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u272_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "约束",
+        targetPinyin = "yuēshù",
+        targetTranslation = "mengendalikan diri / aturan",
+        correctAnswer = "mengendalikan diri / aturan",
+        audioToSpeak = "约束",
+        pictureOptions = listOf(
+            PictureOption("u272_s6_p2_p2_1", "mengendalikan diri / aturan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u272_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u272_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u272_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u272_s6_p2_q3_1", "抑制", "yìzhì", "menahan / menekan"),
+            MatchPairItem("u272_s6_p2_q3_2", "约束", "yuēshù", "mengendalikan diri / aturan"),
+            MatchPairItem("u272_s6_p2_q3_3", "启动", "qǐdòng", "memulai / meluncurkan"),
+            MatchPairItem("u272_s6_p2_q3_4", "开启", "kāiqǐ", "membuka babak baru")
+        )
+    ),
+    Exercise(
+        id = "u272_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menahan / menekan",
+        sentenceWithBlank = "抑制 (________)",
+        targetHanzi = "抑制",
+        targetPinyin = "yìzhì",
+        correctAnswer = "yizhi",
+        keyboardKeys = listOf("y", "i", "z", "h", "a", "e", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "抑制"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengendalikan diri / aturan",
+        sentenceWithBlank = "约束 (________)",
+        targetHanzi = "约束",
+        targetPinyin = "yuēshù",
+        correctAnswer = "yueshu",
+        keyboardKeys = listOf("y", "u", "e", "s", "h", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "约束"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "自觉 约束 自己的 行为 是 成熟 的 表现",
+        targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
+        targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
+        options = listOf(
+            "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
+        audioToSpeak = "自觉约束自己的行为是成熟的表现。"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "多 参加 社会 实践 能让 假期 更 充实",
+        targetPinyin = "Duō cānjiā shèhuì shíjiàn néngràng jiàqī gèng chōngshí",
+        targetTranslation = "Banyak ikut kegiatan sosial membuat liburan lebih berisi.",
+        options = listOf(
+            "Banyak ikut kegiatan sosial membuat liburan lebih berisi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Banyak ikut kegiatan sosial membuat liburan lebih berisi.",
+        audioToSpeak = "多参加社会实践能让假期更充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "自觉 约束 自己的 行为 是 成熟 的 表现",
+        targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
+        targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
+        sentenceWithBlank = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan. (arti 抑制 = ________)",
+        options = listOf("menahan", "memulai", "membuka babak baru", "merintis"),
+        correctAnswer = "menahan",
+        audioToSpeak = "自觉约束自己的行为是成熟的表现。"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
+        targetHanzi = "自觉 约束 自己的 行为 是 成熟 的 表现",
+        targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
+        wordChips = listOf("自觉:Zìjué", "约束:yuēshù", "自己的:zìjǐde", "行为:xíngwéi", "是:shì", "成熟:chéngshú", "的:de", "表现:biǎoxiàn"),
+        correctAnswer = "自觉,约束,自己的,行为,是,成熟,的,表现",
+        illustrationRes = 0,
+        audioToSpeak = "自觉约束自己的行为是成熟的表现。"
+    ),
+    Exercise(
+        id = "u272_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Banyak ikut kegiatan sosial membuat liburan lebih berisi.",
+        targetHanzi = "多 参加 社会 实践 能让 假期 更 充实",
+        targetPinyin = "Duō cānjiā shèhuì shíjiàn néngràng jiàqī gèng chōngshí",
+        wordChips = listOf("多:Duō", "参加:cānjiā", "社会:shèhuì", "实践:shíjiàn", "能让:néngràng", "假期:jiàqī", "更:gèng", "充实:chōngshí"),
+        correctAnswer = "多,参加,社会,实践,能让,假期,更,充实",
+        audioToSpeak = "多参加社会实践能让假期更充实。"
+    )
+)

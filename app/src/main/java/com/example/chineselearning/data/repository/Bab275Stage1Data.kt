@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 275 - Stage 1: Menguasai Mahir, Konsisten & Tingkatan
+ * Kosakata: 精通 (jīngtōng), 一贯 (yíguàn), 层次 (céngcì)
+ */
+
+val bab275Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u275_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "精通",
+        targetPinyin = "jīngtōng",
+        targetTranslation = "menguasai dengan mahir",
+        correctAnswer = "menguasai dengan mahir",
+        audioToSpeak = "精通",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p1_p1_1", "menguasai dengan mahir", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u275_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一贯",
+        targetPinyin = "yíguàn",
+        targetTranslation = "konsisten / selalu",
+        correctAnswer = "konsisten / selalu",
+        audioToSpeak = "一贯",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p1_p2_1", "konsisten / selalu", "", R.drawable.art_edu_study, true),
+            PictureOption("u275_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u275_s1_p1_q3_1", "精通", "jīngtōng", "menguasai dengan mahir"),
+            MatchPairItem("u275_s1_p1_q3_2", "一贯", "yíguàn", "konsisten / selalu"),
+            MatchPairItem("u275_s1_p1_q3_3", "层次", "céngcì", "tingkatan / lapisan"),
+            MatchPairItem("u275_s1_p1_q3_4", "高峰", "gāofēng", "puncak / jam sibuk")
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menguasai dengan mahir",
+        sentenceWithBlank = "精通 (________)",
+        targetHanzi = "精通",
+        targetPinyin = "jīngtōng",
+        correctAnswer = "jingtong",
+        keyboardKeys = listOf("j", "i", "n", "g", "t", "o", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "精通"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "konsisten / selalu",
+        sentenceWithBlank = "一贯 (________)",
+        targetHanzi = "一贯",
+        targetPinyin = "yíguàn",
+        correctAnswer = "yiguan",
+        keyboardKeys = listOf("y", "i", "g", "u", "a", "n", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "一贯"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她不仅 精通 中文 还 熟练 掌握 了 日语",
+        targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        options = listOf(
+            "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 老店 一贯 坚持 用 新鲜 食材 做菜",
+        targetPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
+        targetTranslation = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+        options = listOf(
+            "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+        audioToSpeak = "这家老店一贯坚持用新鲜食材做菜。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "她不仅 精通 中文 还 熟练 掌握 了 日语",
+        targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        sentenceWithBlank = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang. (arti 精通 = ________)",
+        options = listOf("menguasai dengan mahir", "konsisten", "tingkatan", "puncak"),
+        correctAnswer = "menguasai dengan mahir",
+        audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        targetHanzi = "她不仅 精通 中文 还 熟练 掌握 了 日语",
+        targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        wordChips = listOf("她不仅:Tābùjǐn", "精通:jīngtōng", "中文:Zhōngwén", "还:hái", "熟练:shúliàn", "掌握:zhǎngwò", "了:le", "日语:Rìyǔ"),
+        correctAnswer = "她不仅,精通,中文,还,熟练,掌握,了,日语",
+        illustrationRes = 0,
+        audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+        targetHanzi = "这家 老店 一贯 坚持 用 新鲜 食材 做菜",
+        targetPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
+        wordChips = listOf("这家:Zhèjiā", "老店:lǎodiàn", "一贯:yíguàn", "坚持:jiānchí", "用:yòng", "新鲜:xīnxiān", "食材:shícái", "做菜:zuòcài"),
+        correctAnswer = "这家,老店,一贯,坚持,用,新鲜,食材,做菜",
+        audioToSpeak = "这家老店一贯坚持用新鲜食材做菜。"
+    )
+)
+
+val bab275Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u275_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一贯",
+        targetPinyin = "yíguàn",
+        targetTranslation = "konsisten / selalu",
+        correctAnswer = "konsisten / selalu",
+        audioToSpeak = "一贯",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p2_p1_1", "konsisten / selalu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u275_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "层次",
+        targetPinyin = "céngcì",
+        targetTranslation = "tingkatan / lapisan",
+        correctAnswer = "tingkatan / lapisan",
+        audioToSpeak = "层次",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p2_p2_1", "tingkatan / lapisan", "", R.drawable.art_two_friends, true),
+            PictureOption("u275_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u275_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u275_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u275_s1_p2_q3_1", "一贯", "yíguàn", "konsisten / selalu"),
+            MatchPairItem("u275_s1_p2_q3_2", "层次", "céngcì", "tingkatan / lapisan"),
+            MatchPairItem("u275_s1_p2_q3_3", "精通", "jīngtōng", "menguasai dengan mahir"),
+            MatchPairItem("u275_s1_p2_q3_4", "高峰", "gāofēng", "puncak / jam sibuk")
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "konsisten / selalu",
+        sentenceWithBlank = "一贯 (________)",
+        targetHanzi = "一贯",
+        targetPinyin = "yíguàn",
+        correctAnswer = "yiguan",
+        keyboardKeys = listOf("y", "i", "g", "u", "a", "n", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "一贯"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tingkatan / lapisan",
+        sentenceWithBlank = "层次 (________)",
+        targetHanzi = "层次",
+        targetPinyin = "céngcì",
+        correctAnswer = "cengci",
+        keyboardKeys = listOf("c", "e", "n", "g", "i", "a", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "层次"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这道 甜品 口感 层次 丰富 甜而 不腻",
+        targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
+        targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
+        options = listOf(
+            "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
+        audioToSpeak = "这道甜品口感层次丰富甜而不腻。"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坚持 每天 练习 你也 能 精通 这门 技能",
+        targetPinyin = "Jiānchí měitiān liànxí nǐyě néng jīngtōng zhèmén jìnéng",
+        targetTranslation = "Rutin berlatih setiap hari, kamu juga bisa menguasai keahlian ini.",
+        options = listOf(
+            "Rutin berlatih setiap hari, kamu juga bisa menguasai keahlian ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rutin berlatih setiap hari, kamu juga bisa menguasai keahlian ini.",
+        audioToSpeak = "坚持每天练习你也能精通这门技能。"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这道 甜品 口感 层次 丰富 甜而 不腻",
+        targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
+        targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
+        sentenceWithBlank = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek. (arti 一贯 = ________)",
+        options = listOf("konsisten", "menguasai dengan mahir", "tingkatan", "puncak"),
+        correctAnswer = "konsisten",
+        audioToSpeak = "这道甜品口感层次丰富甜而不腻。"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
+        targetHanzi = "这道 甜品 口感 层次 丰富 甜而 不腻",
+        targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
+        wordChips = listOf("这道:Zhèdào", "甜品:tiánpǐn", "口感:kǒugǎn", "层次:céngcì", "丰富:fēngfù", "甜而:tián'ér", "不腻:búnì"),
+        correctAnswer = "这道,甜品,口感,层次,丰富,甜而,不腻",
+        illustrationRes = 0,
+        audioToSpeak = "这道甜品口感层次丰富甜而不腻。"
+    ),
+    Exercise(
+        id = "u275_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Rutin berlatih setiap hari, kamu juga bisa menguasai keahlian ini.",
+        targetHanzi = "坚持 每天 练习 你也 能 精通 这门 技能",
+        targetPinyin = "Jiānchí měitiān liànxí nǐyě néng jīngtōng zhèmén jìnéng",
+        wordChips = listOf("坚持:Jiānchí", "每天:měitiān", "练习:liànxí", "你也:nǐyě", "能:néng", "精通:jīngtōng", "这门:zhèmén", "技能:jìnéng"),
+        correctAnswer = "坚持,每天,练习,你也,能,精通,这门,技能",
+        audioToSpeak = "坚持每天练习你也能精通这门技能。"
+    )
+)

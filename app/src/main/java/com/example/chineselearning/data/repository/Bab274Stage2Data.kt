@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 274 - Stage 2: Kaget Bukan Main, Lautan Manusia & Gumam Sendiri
+ * Kosakata: 大吃一惊 (dàchīyījīng), 人山人海 (rénshānrénhǎi), 自言自语 (zìyánzìyǔ)
+ */
+
+val bab274Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u274_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大吃一惊",
+        targetPinyin = "dàchīyījīng",
+        targetTranslation = "sangat terkejut",
+        correctAnswer = "sangat terkejut",
+        audioToSpeak = "大吃一惊",
+        pictureOptions = listOf(
+            PictureOption("u274_s2_p1_p1_1", "sangat terkejut", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u274_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人山人海",
+        targetPinyin = "rénshānrénhǎi",
+        targetTranslation = "lautan manusia / ramai sekali",
+        correctAnswer = "lautan manusia / ramai sekali",
+        audioToSpeak = "人山人海",
+        pictureOptions = listOf(
+            PictureOption("u274_s2_p1_p2_1", "lautan manusia / ramai sekali", "", R.drawable.art_edu_study, true),
+            PictureOption("u274_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s2_p1_q3_1", "大吃一惊", "dàchīyījīng", "sangat terkejut"),
+            MatchPairItem("u274_s2_p1_q3_2", "人山人海", "rénshānrénhǎi", "lautan manusia / ramai sekali"),
+            MatchPairItem("u274_s2_p1_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s2_p1_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sangat terkejut",
+        sentenceWithBlank = "大吃一惊 (________)",
+        targetHanzi = "大吃一惊",
+        targetPinyin = "dàchīyījīng",
+        correctAnswer = "dachiyijing",
+        keyboardKeys = listOf("d", "a", "c", "h", "i", "y", "j", "n", "g", "e", "o", "u"),
+        audioToSpeak = "大吃一惊"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lautan manusia / ramai sekali",
+        sentenceWithBlank = "人山人海 (________)",
+        targetHanzi = "人山人海",
+        targetPinyin = "rénshānrénhǎi",
+        correctAnswer = "renshanrenhai",
+        keyboardKeys = listOf("r", "e", "n", "s", "h", "a", "i", "o", "u", "b", "d", "g"),
+        audioToSpeak = "人山人海"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看到 老朋友 突然 出现 我 真是 大吃一惊",
+        targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        options = listOf(
+            "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "国庆 假期 热门 景区 简直 是 人山人海",
+        targetPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
+        targetTranslation = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+        options = listOf(
+            "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+        audioToSpeak = "国庆假期热门景区简直是人山人海。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "看到 老朋友 突然 出现 我 真是 大吃一惊",
+        targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        sentenceWithBlank = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut. (arti 大吃一惊 = ________)",
+        options = listOf("sangat terkejut", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "sangat terkejut",
+        audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        targetHanzi = "看到 老朋友 突然 出现 我 真是 大吃一惊",
+        targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        wordChips = listOf("看到:Kàndào", "老朋友:lǎopéngyou", "突然:tūrán", "出现:chūxiàn", "我:wǒ", "真是:zhēnshì", "大吃一惊:dàchīyījīng"),
+        correctAnswer = "看到,老朋友,突然,出现,我,真是,大吃一惊",
+        illustrationRes = 0,
+        audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+        targetHanzi = "国庆 假期 热门 景区 简直 是 人山人海",
+        targetPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
+        wordChips = listOf("国庆:Guóqìng", "假期:jiàqī", "热门:rèmén", "景区:jǐngqū", "简直:jiǎnzhí", "是:shì", "人山人海:rénshānrénhǎi"),
+        correctAnswer = "国庆,假期,热门,景区,简直,是,人山人海",
+        audioToSpeak = "国庆假期热门景区简直是人山人海。"
+    )
+)
+
+val bab274Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u274_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人山人海",
+        targetPinyin = "rénshānrénhǎi",
+        targetTranslation = "lautan manusia / ramai sekali",
+        correctAnswer = "lautan manusia / ramai sekali",
+        audioToSpeak = "人山人海",
+        pictureOptions = listOf(
+            PictureOption("u274_s2_p2_p1_1", "lautan manusia / ramai sekali", "", R.drawable.art_tour_travel, true),
+            PictureOption("u274_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自言自语",
+        targetPinyin = "zìyánzìyǔ",
+        targetTranslation = "berbicara sendiri",
+        correctAnswer = "berbicara sendiri",
+        audioToSpeak = "自言自语",
+        pictureOptions = listOf(
+            PictureOption("u274_s2_p2_p2_1", "berbicara sendiri", "", R.drawable.art_two_friends, true),
+            PictureOption("u274_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s2_p2_q3_1", "人山人海", "rénshānrénhǎi", "lautan manusia / ramai sekali"),
+            MatchPairItem("u274_s2_p2_q3_2", "自言自语", "zìyánzìyǔ", "berbicara sendiri"),
+            MatchPairItem("u274_s2_p2_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s2_p2_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lautan manusia / ramai sekali",
+        sentenceWithBlank = "人山人海 (________)",
+        targetHanzi = "人山人海",
+        targetPinyin = "rénshānrénhǎi",
+        correctAnswer = "renshanrenhai",
+        keyboardKeys = listOf("r", "e", "n", "s", "h", "a", "i", "o", "u", "b", "d", "g"),
+        audioToSpeak = "人山人海"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berbicara sendiri",
+        sentenceWithBlank = "自言自语 (________)",
+        targetHanzi = "自言自语",
+        targetPinyin = "zìyánzìyǔ",
+        correctAnswer = "ziyanziyu",
+        keyboardKeys = listOf("z", "i", "y", "a", "n", "u", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "自言自语"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 看着 菜单 一边 思考 一边 自言自语",
+        targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
+        targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
+        options = listOf(
+            "Dia melihat menu sambil berpikir dan bergumam sendiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
+        audioToSpeak = "他看着菜单一边思考一边自言自语。"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "夜市 开张 那天 街上 挤得 人山人海 非常 热闹",
+        targetPinyin = "Yèshì kāizhāng nàtiān jiēshàng jǐde rénshānrénhǎi fēicháng rènao",
+        targetTranslation = "Hari pembukaan pasar malam, jalanan padat lautan manusia sangat ramai.",
+        options = listOf(
+            "Hari pembukaan pasar malam, jalanan padat lautan manusia sangat ramai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari pembukaan pasar malam, jalanan padat lautan manusia sangat ramai.",
+        audioToSpeak = "夜市开张那天街上挤得人山人海非常热闹。"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 看着 菜单 一边 思考 一边 自言自语",
+        targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
+        targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
+        sentenceWithBlank = "Dia melihat menu sambil berpikir dan bergumam sendiri. (arti 人山人海 = ________)",
+        options = listOf("lautan manusia", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "lautan manusia",
+        audioToSpeak = "他看着菜单一边思考一边自言自语。"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
+        targetHanzi = "他 看着 菜单 一边 思考 一边 自言自语",
+        targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
+        wordChips = listOf("他:Tā", "看着:kànzhe", "菜单:càidān", "一边:yìbiān", "思考:sīkǎo", "一边:yìbiān", "自言自语:zìyánzìyǔ"),
+        correctAnswer = "他,看着,菜单,一边,思考,一边,自言自语",
+        illustrationRes = 0,
+        audioToSpeak = "他看着菜单一边思考一边自言自语。"
+    ),
+    Exercise(
+        id = "u274_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hari pembukaan pasar malam, jalanan padat lautan manusia sangat ramai.",
+        targetHanzi = "夜市 开张 那天 街上 挤得 人山人海 非常 热闹",
+        targetPinyin = "Yèshì kāizhāng nàtiān jiēshàng jǐde rénshānrénhǎi fēicháng rènao",
+        wordChips = listOf("夜市:Yèshì", "开张:kāizhāng", "那天:nàtiān", "街上:jiēshàng", "挤得:jǐde", "人山人海:rénshānrénhǎi", "非常:fēicháng", "热闹:rènao"),
+        correctAnswer = "夜市,开张,那天,街上,挤得,人山人海,非常,热闹",
+        audioToSpeak = "夜市开张那天街上挤得人山人海非常热闹。"
+    )
+)
