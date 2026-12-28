@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 4: Situasi, Babak Permainan & Tokoh Utama
+ * Kosakata: 局面 (júmiàn), 局 (jú), 主角 (zhǔjué)
+ */
+
+val bab253Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "局面",
+        targetPinyin = "júmiàn",
+        targetTranslation = "situasi / keadaan",
+        correctAnswer = "situasi / keadaan",
+        audioToSpeak = "局面",
+        pictureOptions = listOf(
+            PictureOption("u253_s4_p1_p1_1", "situasi / keadaan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u253_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "局",
+        targetPinyin = "jú",
+        targetTranslation = "babak / biro",
+        correctAnswer = "babak / biro",
+        audioToSpeak = "局",
+        pictureOptions = listOf(
+            PictureOption("u253_s4_p1_p2_1", "babak / biro", "", R.drawable.art_two_friends, true),
+            PictureOption("u253_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s4_p1_q3_1", "局面", "júmiàn", "situasi / keadaan"),
+            MatchPairItem("u253_s4_p1_q3_2", "局", "jú", "babak / biro"),
+            MatchPairItem("u253_s4_p1_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s4_p1_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "situasi / keadaan",
+        sentenceWithBlank = "局面 (________)",
+        targetHanzi = "局面",
+        targetPinyin = "júmiàn",
+        correctAnswer = "jumian",
+        keyboardKeys = listOf("j", "u", "m", "i", "a", "n", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "局面"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "babak / biro",
+        sentenceWithBlank = "局 (________)",
+        targetHanzi = "局",
+        targetPinyin = "jú",
+        correctAnswer = "ju",
+        keyboardKeys = listOf("j", "u", "a", "e", "i", "o", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "局"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经过 大家 努力 终于 打开 了 新 局面",
+        targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        options = listOf(
+            "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        audioToSpeak = "经过大家努力终于打开了新局面。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "晚饭 后 爸爸 和我 下了 两 局 象棋",
+        targetPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
+        targetTranslation = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+        options = listOf(
+            "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+        audioToSpeak = "晚饭后爸爸和我下了两局象棋。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "经过 大家 努力 终于 打开 了 新 局面",
+        targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        sentenceWithBlank = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah. (arti 局面 = ________)",
+        options = listOf("situasi", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "situasi",
+        audioToSpeak = "经过大家努力终于打开了新局面。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        targetHanzi = "经过 大家 努力 终于 打开 了 新 局面",
+        targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        wordChips = listOf("经过:Jīngguò", "大家:dàjiā", "努力:nǔlì", "终于:zhōngyú", "打开:dǎkāi", "了:le", "新:xīn", "局面:júmiàn"),
+        correctAnswer = "经过,大家,努力,终于,打开,了,新,局面",
+        illustrationRes = 0,
+        audioToSpeak = "经过大家努力终于打开了新局面。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+        targetHanzi = "晚饭 后 爸爸 和我 下了 两 局 象棋",
+        targetPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
+        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "爸爸:bàba", "和我:héwǒ", "下了:xiàle", "两:liǎng", "局:jú", "象棋:xiàngqí"),
+        correctAnswer = "晚饭,后,爸爸,和我,下了,两,局,象棋",
+        audioToSpeak = "晚饭后爸爸和我下了两局象棋。"
+    )
+)
+
+val bab253Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "局",
+        targetPinyin = "jú",
+        targetTranslation = "babak / biro",
+        correctAnswer = "babak / biro",
+        audioToSpeak = "局",
+        pictureOptions = listOf(
+            PictureOption("u253_s4_p2_p1_1", "babak / biro", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u253_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主角",
+        targetPinyin = "zhǔjué",
+        targetTranslation = "tokoh utama",
+        correctAnswer = "tokoh utama",
+        audioToSpeak = "主角",
+        pictureOptions = listOf(
+            PictureOption("u253_s4_p2_p2_1", "tokoh utama", "", R.drawable.art_shop_mall, true),
+            PictureOption("u253_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s4_p2_q3_1", "局", "jú", "babak / biro"),
+            MatchPairItem("u253_s4_p2_q3_2", "主角", "zhǔjué", "tokoh utama"),
+            MatchPairItem("u253_s4_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s4_p2_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "babak / biro",
+        sentenceWithBlank = "局 (________)",
+        targetHanzi = "局",
+        targetPinyin = "jú",
+        correctAnswer = "ju",
+        keyboardKeys = listOf("j", "u", "a", "e", "i", "o", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "局"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tokoh utama",
+        sentenceWithBlank = "主角 (________)",
+        targetHanzi = "主角",
+        targetPinyin = "zhǔjué",
+        correctAnswer = "zhujue",
+        keyboardKeys = listOf("z", "h", "u", "j", "e", "a", "i", "o", "b", "d", "g", "l"),
+        audioToSpeak = "主角"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这部 电影 的 主角 演技 非常 自然 感人",
+        targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
+        targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
+        options = listOf(
+            "Akting tokoh utama film ini sangat alami dan menyentuh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akting tokoh utama film ini sangat alami dan menyentuh.",
+        audioToSpeak = "这部电影的主角演技非常自然感人。"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 是你 生日 你 就是 派对 的 主角",
+        targetPinyin = "Jīntiān shìnǐ shēngrì nǐ jiùshì pàiduì de zhǔjué",
+        targetTranslation = "Hari ini ulang tahunmu, kamulah bintang utama pestanya.",
+        options = listOf(
+            "Hari ini ulang tahunmu, kamulah bintang utama pestanya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari ini ulang tahunmu, kamulah bintang utama pestanya.",
+        audioToSpeak = "今天是你生日你就是派对的主角。"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这部 电影 的 主角 演技 非常 自然 感人",
+        targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
+        targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
+        sentenceWithBlank = "Akting tokoh utama film ini sangat alami dan menyentuh. (arti 局 = ________)",
+        options = listOf("babak", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "babak",
+        audioToSpeak = "这部电影的主角演技非常自然感人。"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
+        targetHanzi = "这部 电影 的 主角 演技 非常 自然 感人",
+        targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
+        wordChips = listOf("这部:Zhèbù", "电影:diànyǐng", "的:de", "主角:zhǔjué", "演技:yǎnjì", "非常:fēicháng", "自然:zìrán", "感人:gǎnrén"),
+        correctAnswer = "这部,电影,的,主角,演技,非常,自然,感人",
+        illustrationRes = 0,
+        audioToSpeak = "这部电影的主角演技非常自然感人。"
+    ),
+    Exercise(
+        id = "u253_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hari ini ulang tahunmu, kamulah bintang utama pestanya.",
+        targetHanzi = "今天 是你 生日 你 就是 派对 的 主角",
+        targetPinyin = "Jīntiān shìnǐ shēngrì nǐ jiùshì pàiduì de zhǔjué",
+        wordChips = listOf("今天:Jīntiān", "是你:shìnǐ", "生日:shēngrì", "你:nǐ", "就是:jiùshì", "派对:pàiduì", "的:de", "主角:zhǔjué"),
+        correctAnswer = "今天,是你,生日,你,就是,派对,的,主角",
+        audioToSpeak = "今天是你生日你就是派对的主角。"
+    )
+)

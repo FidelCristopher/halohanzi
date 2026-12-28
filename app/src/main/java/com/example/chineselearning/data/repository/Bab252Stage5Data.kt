@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 252 - Stage 5: Bersih, Terang & Secukupnya
+ * Kosakata: 清洁 (qīngjié), 明亮 (míngliàng), 适度 (shìdù)
+ */
+
+val bab252Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u252_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "清洁",
+        targetPinyin = "qīngjié",
+        targetTranslation = "bersih / membersihkan",
+        correctAnswer = "bersih / membersihkan",
+        audioToSpeak = "清洁",
+        pictureOptions = listOf(
+            PictureOption("u252_s5_p1_p1_1", "bersih / membersihkan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u252_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "明亮",
+        targetPinyin = "míngliàng",
+        targetTranslation = "terang benderang",
+        correctAnswer = "terang benderang",
+        audioToSpeak = "明亮",
+        pictureOptions = listOf(
+            PictureOption("u252_s5_p1_p2_1", "terang benderang", "", R.drawable.art_two_friends, true),
+            PictureOption("u252_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u252_s5_p1_q3_1", "清洁", "qīngjié", "bersih / membersihkan"),
+            MatchPairItem("u252_s5_p1_q3_2", "明亮", "míngliàng", "terang benderang"),
+            MatchPairItem("u252_s5_p1_q3_3", "监测", "jiāncè", "memantau / monitoring"),
+            MatchPairItem("u252_s5_p1_q3_4", "监督", "jiāndū", "mengawasi")
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bersih / membersihkan",
+        sentenceWithBlank = "清洁 (________)",
+        targetHanzi = "清洁",
+        targetPinyin = "qīngjié",
+        correctAnswer = "qingjie",
+        keyboardKeys = listOf("q", "i", "n", "g", "j", "e", "a", "o", "u", "b", "d", "h"),
+        audioToSpeak = "清洁"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terang benderang",
+        sentenceWithBlank = "明亮 (________)",
+        targetHanzi = "明亮",
+        targetPinyin = "míngliàng",
+        correctAnswer = "mingliang",
+        keyboardKeys = listOf("m", "i", "n", "g", "l", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "明亮"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "阿姨 每天 把 办公室 打扫 得 非常 清洁",
+        targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
+        targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
+        options = listOf(
+            "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
+        audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这间新 教室 宽敞 又 明亮 大家 很 喜欢",
+        targetPinyin = "Zhèjiānxīn jiàoshì kuānchang yòu míngliàng dàjiā hěn xǐhuan",
+        targetTranslation = "Ruang kelas baru ini luas dan terang, semua orang suka.",
+        options = listOf(
+            "Ruang kelas baru ini luas dan terang, semua orang suka.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ruang kelas baru ini luas dan terang, semua orang suka.",
+        audioToSpeak = "这间新教室宽敞又明亮大家很喜欢。"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "阿姨 每天 把 办公室 打扫 得 非常 清洁",
+        targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
+        targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
+        sentenceWithBlank = "Bibi setiap hari membersihkan kantor dengan sangat bersih. (arti 清洁 = ________)",
+        options = listOf("bersih", "memantau", "mengawasi", "transparan"),
+        correctAnswer = "bersih",
+        audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
+        targetHanzi = "阿姨 每天 把 办公室 打扫 得 非常 清洁",
+        targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
+        wordChips = listOf("阿姨:Āyí", "每天:měitiān", "把:bǎ", "办公室:bàngōngshì", "打扫:dǎsǎo", "得:de", "非常:fēicháng", "清洁:qīngjié"),
+        correctAnswer = "阿姨,每天,把,办公室,打扫,得,非常,清洁",
+        illustrationRes = 0,
+        audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
+    ),
+    Exercise(
+        id = "u252_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ruang kelas baru ini luas dan terang, semua orang suka.",
+        targetHanzi = "这间新 教室 宽敞 又 明亮 大家 很 喜欢",
+        targetPinyin = "Zhèjiānxīn jiàoshì kuānchang yòu míngliàng dàjiā hěn xǐhuan",
+        wordChips = listOf("这间新:Zhèjiānxīn", "教室:jiàoshì", "宽敞:kuānchang", "又:yòu", "明亮:míngliàng", "大家:dàjiā", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "这间新,教室,宽敞,又,明亮,大家,很,喜欢",
+        audioToSpeak = "这间新教室宽敞又明亮大家很喜欢。"
+    )
+)
+
+val bab252Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u252_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "明亮",
+        targetPinyin = "míngliàng",
+        targetTranslation = "terang benderang",
+        correctAnswer = "terang benderang",
+        audioToSpeak = "明亮",
+        pictureOptions = listOf(
+            PictureOption("u252_s5_p2_p1_1", "terang benderang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u252_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "适度",
+        targetPinyin = "shìdù",
+        targetTranslation = "secukupnya / moderat",
+        correctAnswer = "secukupnya / moderat",
+        audioToSpeak = "适度",
+        pictureOptions = listOf(
+            PictureOption("u252_s5_p2_p2_1", "secukupnya / moderat", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u252_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u252_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u252_s5_p2_q3_1", "明亮", "míngliàng", "terang benderang"),
+            MatchPairItem("u252_s5_p2_q3_2", "适度", "shìdù", "secukupnya / moderat"),
+            MatchPairItem("u252_s5_p2_q3_3", "监测", "jiāncè", "memantau / monitoring"),
+            MatchPairItem("u252_s5_p2_q3_4", "监督", "jiāndū", "mengawasi")
+        )
+    ),
+    Exercise(
+        id = "u252_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terang benderang",
+        sentenceWithBlank = "明亮 (________)",
+        targetHanzi = "明亮",
+        targetPinyin = "míngliàng",
+        correctAnswer = "mingliang",
+        keyboardKeys = listOf("m", "i", "n", "g", "l", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "明亮"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "secukupnya / moderat",
+        sentenceWithBlank = "适度 (________)",
+        targetHanzi = "适度",
+        targetPinyin = "shìdù",
+        correctAnswer = "shidu",
+        keyboardKeys = listOf("s", "h", "i", "d", "u", "a", "e", "o", "b", "g", "j", "l"),
+        audioToSpeak = "适度"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "工作 劳累 时 适度 休息 能 提高 效率",
+        targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
+        targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
+        options = listOf(
+            "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
+        audioToSpeak = "工作劳累时适度休息能提高效率。"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "多 用 清洁 能源 有利于 保护 地球 环境",
+        targetPinyin = "Duō yòng qīngjié néngyuán yǒulìyú bǎohù dìqiú huánjìng",
+        targetTranslation = "Lebih banyak memakai energi bersih baik untuk melindungi bumi.",
+        options = listOf(
+            "Lebih banyak memakai energi bersih baik untuk melindungi bumi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Lebih banyak memakai energi bersih baik untuk melindungi bumi.",
+        audioToSpeak = "多用清洁能源有利于保护地球环境。"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "工作 劳累 时 适度 休息 能 提高 效率",
+        targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
+        targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
+        sentenceWithBlank = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi. (arti 明亮 = ________)",
+        options = listOf("terang benderang", "memantau", "mengawasi", "transparan"),
+        correctAnswer = "terang benderang",
+        audioToSpeak = "工作劳累时适度休息能提高效率。"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
+        targetHanzi = "工作 劳累 时 适度 休息 能 提高 效率",
+        targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
+        wordChips = listOf("工作:Gōngzuò", "劳累:láolèi", "时:shí", "适度:shìdù", "休息:xiūxi", "能:néng", "提高:tígāo", "效率:xiàolǜ"),
+        correctAnswer = "工作,劳累,时,适度,休息,能,提高,效率",
+        illustrationRes = 0,
+        audioToSpeak = "工作劳累时适度休息能提高效率。"
+    ),
+    Exercise(
+        id = "u252_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Lebih banyak memakai energi bersih baik untuk melindungi bumi.",
+        targetHanzi = "多 用 清洁 能源 有利于 保护 地球 环境",
+        targetPinyin = "Duō yòng qīngjié néngyuán yǒulìyú bǎohù dìqiú huánjìng",
+        wordChips = listOf("多:Duō", "用:yòng", "清洁:qīngjié", "能源:néngyuán", "有利于:yǒulìyú", "保护:bǎohù", "地球:dìqiú", "环境:huánjìng"),
+        correctAnswer = "多,用,清洁,能源,有利于,保护,地球,环境",
+        audioToSpeak = "多用清洁能源有利于保护地球环境。"
+    )
+)

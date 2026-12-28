@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 1: Lokal, Wilayah & Perairan
+ * Kosakata: 本土 (běntǔ), 地域 (dìyù), 海域 (hǎiyù)
+ */
+
+val bab253Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本土",
+        targetPinyin = "běntǔ",
+        targetTranslation = "lokal / dalam negeri",
+        correctAnswer = "lokal / dalam negeri",
+        audioToSpeak = "本土",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p1_p1_1", "lokal / dalam negeri", "", R.drawable.art_pos_in, true),
+            PictureOption("u253_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        targetTranslation = "wilayah / kawasan",
+        correctAnswer = "wilayah / kawasan",
+        audioToSpeak = "地域",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p1_p2_1", "wilayah / kawasan", "", R.drawable.art_fam_father, true),
+            PictureOption("u253_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s1_p1_q3_1", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s1_p1_q3_2", "地域", "dìyù", "wilayah / kawasan"),
+            MatchPairItem("u253_s1_p1_q3_3", "海域", "hǎiyù", "wilayah perairan laut"),
+            MatchPairItem("u253_s1_p1_q3_4", "出境", "chūjìng", "keluar negeri / imigrasi keluar")
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lokal / dalam negeri",
+        sentenceWithBlank = "本土 (________)",
+        targetHanzi = "本土",
+        targetPinyin = "běntǔ",
+        correctAnswer = "bentu",
+        keyboardKeys = listOf("b", "e", "n", "t", "u", "a", "i", "o", "d", "g", "h", "j"),
+        audioToSpeak = "本土"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "wilayah / kawasan",
+        sentenceWithBlank = "地域 (________)",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        correctAnswer = "diyu",
+        keyboardKeys = listOf("d", "i", "y", "u", "a", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "地域"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这几年 本土 咖啡 品牌 发展 得 很 快",
+        targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        options = listOf(
+            "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        audioToSpeak = "这几年本土咖啡品牌发展得很快。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "不同 地域 的 饮食 习惯 各 有 特色",
+        targetPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
+        targetTranslation = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+        options = listOf(
+            "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+        audioToSpeak = "不同地域的饮食习惯各有特色。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这几年 本土 咖啡 品牌 发展 得 很 快",
+        targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        sentenceWithBlank = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat. (arti 本土 = ________)",
+        options = listOf("lokal", "wilayah", "wilayah perairan laut", "keluar negeri"),
+        correctAnswer = "lokal",
+        audioToSpeak = "这几年本土咖啡品牌发展得很快。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        targetHanzi = "这几年 本土 咖啡 品牌 发展 得 很 快",
+        targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        wordChips = listOf("这几年:Zhèjǐnián", "本土:běntǔ", "咖啡:kāfēi", "品牌:pǐnpái", "发展:fāzhǎn", "得:de", "很:hěn", "快:kuài"),
+        correctAnswer = "这几年,本土,咖啡,品牌,发展,得,很,快",
+        illustrationRes = 0,
+        audioToSpeak = "这几年本土咖啡品牌发展得很快。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+        targetHanzi = "不同 地域 的 饮食 习惯 各 有 特色",
+        targetPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
+        wordChips = listOf("不同:Bùtóng", "地域:dìyù", "的:de", "饮食:yǐnshí", "习惯:xíguàn", "各:gè", "有:yǒu", "特色:tèsè"),
+        correctAnswer = "不同,地域,的,饮食,习惯,各,有,特色",
+        audioToSpeak = "不同地域的饮食习惯各有特色。"
+    )
+)
+
+val bab253Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        targetTranslation = "wilayah / kawasan",
+        correctAnswer = "wilayah / kawasan",
+        audioToSpeak = "地域",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p2_p1_1", "wilayah / kawasan", "", R.drawable.art_fam_father, true),
+            PictureOption("u253_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "海域",
+        targetPinyin = "hǎiyù",
+        targetTranslation = "wilayah perairan laut",
+        correctAnswer = "wilayah perairan laut",
+        audioToSpeak = "海域",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p2_p2_1", "wilayah perairan laut", "", R.drawable.art_food_water, true),
+            PictureOption("u253_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s1_p2_q3_1", "地域", "dìyù", "wilayah / kawasan"),
+            MatchPairItem("u253_s1_p2_q3_2", "海域", "hǎiyù", "wilayah perairan laut"),
+            MatchPairItem("u253_s1_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s1_p2_q3_4", "出境", "chūjìng", "keluar negeri / imigrasi keluar")
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "wilayah / kawasan",
+        sentenceWithBlank = "地域 (________)",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        correctAnswer = "diyu",
+        keyboardKeys = listOf("d", "i", "y", "u", "a", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "地域"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "wilayah perairan laut",
+        sentenceWithBlank = "海域 (________)",
+        targetHanzi = "海域",
+        targetPinyin = "hǎiyù",
+        correctAnswer = "haiyu",
+        keyboardKeys = listOf("h", "a", "i", "y", "u", "e", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "海域"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这片 海域 水质 清澈 很 适合 潜水",
+        targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
+        targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
+        options = listOf(
+            "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
+        audioToSpeak = "这片海域水质清澈很适合潜水。"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "互联网 打破 了 人们 交流 的 地域 限制",
+        targetPinyin = "Hùliánwǎng dǎpò le rénmen jiāoliú de dìyù xiànzhì",
+        targetTranslation = "Internet menembus batasan wilayah dalam komunikasi manusia.",
+        options = listOf(
+            "Internet menembus batasan wilayah dalam komunikasi manusia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Internet menembus batasan wilayah dalam komunikasi manusia.",
+        audioToSpeak = "互联网打破了人们交流的地域限制。"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这片 海域 水质 清澈 很 适合 潜水",
+        targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
+        targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
+        sentenceWithBlank = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam. (arti 地域 = ________)",
+        options = listOf("wilayah", "lokal", "wilayah perairan laut", "keluar negeri"),
+        correctAnswer = "wilayah",
+        audioToSpeak = "这片海域水质清澈很适合潜水。"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
+        targetHanzi = "这片 海域 水质 清澈 很 适合 潜水",
+        targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
+        wordChips = listOf("这片:Zhèpiàn", "海域:hǎiyù", "水质:shuǐzhì", "清澈:qīngchè", "很:hěn", "适合:shìhé", "潜水:qiánshuǐ"),
+        correctAnswer = "这片,海域,水质,清澈,很,适合,潜水",
+        illustrationRes = 0,
+        audioToSpeak = "这片海域水质清澈很适合潜水。"
+    ),
+    Exercise(
+        id = "u253_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Internet menembus batasan wilayah dalam komunikasi manusia.",
+        targetHanzi = "互联网 打破 了 人们 交流 的 地域 限制",
+        targetPinyin = "Hùliánwǎng dǎpò le rénmen jiāoliú de dìyù xiànzhì",
+        wordChips = listOf("互联网:Hùliánwǎng", "打破:dǎpò", "了:le", "人们:rénmen", "交流:jiāoliú", "的:de", "地域:dìyù", "限制:xiànzhì"),
+        correctAnswer = "互联网,打破,了,人们,交流,的,地域,限制",
+        audioToSpeak = "互联网打破了人们交流的地域限制。"
+    )
+)

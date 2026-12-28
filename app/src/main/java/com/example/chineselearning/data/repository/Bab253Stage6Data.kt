@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 6: Horizontal, Vertikal & Penggaris
+ * Kosakata: 横 (héng), 竖 (shù), 尺 (chǐ)
+ */
+
+val bab253Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "横",
+        targetPinyin = "héng",
+        targetTranslation = "horizontal / mendatar",
+        correctAnswer = "horizontal / mendatar",
+        audioToSpeak = "横",
+        pictureOptions = listOf(
+            PictureOption("u253_s6_p1_p1_1", "horizontal / mendatar", "", R.drawable.art_edu_study, true),
+            PictureOption("u253_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "竖",
+        targetPinyin = "shù",
+        targetTranslation = "vertikal / tegak",
+        correctAnswer = "vertikal / tegak",
+        audioToSpeak = "竖",
+        pictureOptions = listOf(
+            PictureOption("u253_s6_p1_p2_1", "vertikal / tegak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u253_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s6_p1_q3_1", "横", "héng", "horizontal / mendatar"),
+            MatchPairItem("u253_s6_p1_q3_2", "竖", "shù", "vertikal / tegak"),
+            MatchPairItem("u253_s6_p1_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s6_p1_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "horizontal / mendatar",
+        sentenceWithBlank = "横 (________)",
+        targetHanzi = "横",
+        targetPinyin = "héng",
+        correctAnswer = "heng",
+        keyboardKeys = listOf("h", "e", "n", "g", "a", "i", "o", "u", "b", "d", "j", "l"),
+        audioToSpeak = "横"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "vertikal / tegak",
+        sentenceWithBlank = "竖 (________)",
+        targetHanzi = "竖",
+        targetPinyin = "shù",
+        correctAnswer = "shu",
+        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "竖"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "写 汉字 时 通常 先写 横再 写 竖",
+        targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        options = listOf(
+            "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        audioToSpeak = "写汉字时通常先写横再写竖。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 借 我 一把 尺 画 一条 直线",
+        targetPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
+        targetTranslation = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+        options = listOf(
+            "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+        audioToSpeak = "请借我一把尺画一条直线。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "写 汉字 时 通常 先写 横再 写 竖",
+        targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        sentenceWithBlank = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak. (arti 横 = ________)",
+        options = listOf("horizontal", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "horizontal",
+        audioToSpeak = "写汉字时通常先写横再写竖。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        targetHanzi = "写 汉字 时 通常 先写 横再 写 竖",
+        targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        wordChips = listOf("写:Xiě", "汉字:Hànzì", "时:shí", "通常:tōngcháng", "先写:xiānxiě", "横再:héngzài", "写:xiě", "竖:shù"),
+        correctAnswer = "写,汉字,时,通常,先写,横再,写,竖",
+        illustrationRes = 0,
+        audioToSpeak = "写汉字时通常先写横再写竖。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+        targetHanzi = "请 借 我 一把 尺 画 一条 直线",
+        targetPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
+        wordChips = listOf("请:Qǐng", "借:jiè", "我:wǒ", "一把:yìbǎ", "尺:chǐ", "画:huà", "一条:yìtiáo", "直线:zhíxiàn"),
+        correctAnswer = "请,借,我,一把,尺,画,一条,直线",
+        audioToSpeak = "请借我一把尺画一条直线。"
+    )
+)
+
+val bab253Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "竖",
+        targetPinyin = "shù",
+        targetTranslation = "vertikal / tegak",
+        correctAnswer = "vertikal / tegak",
+        audioToSpeak = "竖",
+        pictureOptions = listOf(
+            PictureOption("u253_s6_p2_p1_1", "vertikal / tegak", "", R.drawable.art_two_friends, true),
+            PictureOption("u253_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尺",
+        targetPinyin = "chǐ",
+        targetTranslation = "penggaris / satuan kaki",
+        correctAnswer = "penggaris / satuan kaki",
+        audioToSpeak = "尺",
+        pictureOptions = listOf(
+            PictureOption("u253_s6_p2_p2_1", "penggaris / satuan kaki", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u253_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s6_p2_q3_1", "竖", "shù", "vertikal / tegak"),
+            MatchPairItem("u253_s6_p2_q3_2", "尺", "chǐ", "penggaris / satuan kaki"),
+            MatchPairItem("u253_s6_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s6_p2_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "vertikal / tegak",
+        sentenceWithBlank = "竖 (________)",
+        targetHanzi = "竖",
+        targetPinyin = "shù",
+        correctAnswer = "shu",
+        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "竖"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "penggaris / satuan kaki",
+        sentenceWithBlank = "尺 (________)",
+        targetHanzi = "尺",
+        targetPinyin = "chǐ",
+        correctAnswer = "chi",
+        keyboardKeys = listOf("c", "h", "i", "a", "e", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "尺"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "看 视频 时把 手机 横 过来 画面 更大",
+        targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
+        targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
+        options = listOf(
+            "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
+        audioToSpeak = "看视频时把手机横过来画面更大。"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这件 衬衫 是细 竖 条纹 显得 很 精神",
+        targetPinyin = "Zhèjiàn chènshān shìxì shù tiáowén xiǎnde hěn jīngshen",
+        targetTranslation = "Kemeja ini bergaris vertikal tipis sehingga terlihat sangat rapi.",
+        options = listOf(
+            "Kemeja ini bergaris vertikal tipis sehingga terlihat sangat rapi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kemeja ini bergaris vertikal tipis sehingga terlihat sangat rapi.",
+        audioToSpeak = "这件衬衫是细竖条纹显得很精神。"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "看 视频 时把 手机 横 过来 画面 更大",
+        targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
+        targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
+        sentenceWithBlank = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar. (arti 竖 = ________)",
+        options = listOf("vertikal", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "vertikal",
+        audioToSpeak = "看视频时把手机横过来画面更大。"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
+        targetHanzi = "看 视频 时把 手机 横 过来 画面 更大",
+        targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
+        wordChips = listOf("看:Kàn", "视频:shìpín", "时把:shíbǎ", "手机:shǒujī", "横:héng", "过来:guòlái", "画面:huàmiàn", "更大:gèngdà"),
+        correctAnswer = "看,视频,时把,手机,横,过来,画面,更大",
+        illustrationRes = 0,
+        audioToSpeak = "看视频时把手机横过来画面更大。"
+    ),
+    Exercise(
+        id = "u253_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kemeja ini bergaris vertikal tipis sehingga terlihat sangat rapi.",
+        targetHanzi = "这件 衬衫 是细 竖 条纹 显得 很 精神",
+        targetPinyin = "Zhèjiàn chènshān shìxì shù tiáowén xiǎnde hěn jīngshen",
+        wordChips = listOf("这件:Zhèjiàn", "衬衫:chènshān", "是细:shìxì", "竖:shù", "条纹:tiáowén", "显得:xiǎnde", "很:hěn", "精神:jīngshen"),
+        correctAnswer = "这件,衬衫,是细,竖,条纹,显得,很,精神",
+        audioToSpeak = "这件衬衫是细竖条纹显得很精神。"
+    )
+)
