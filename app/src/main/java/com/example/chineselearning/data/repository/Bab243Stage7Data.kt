@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 243 - Stage 7: Bercampur & Berperang
+ * Kosakata: 混 (hùn), 打仗 (dǎzhàng)
+ */
+
+val bab243Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u243_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "混",
+        targetPinyin = "hùn",
+        targetTranslation = "bercampur / membaur",
+        correctAnswer = "bercampur / membaur",
+        audioToSpeak = "混",
+        pictureOptions = listOf(
+            PictureOption("u243_s7_p1_p1_1", "bercampur / membaur", "", R.drawable.art_two_friends, true),
+            PictureOption("u243_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打仗",
+        targetPinyin = "dǎzhàng",
+        targetTranslation = "berperang",
+        correctAnswer = "berperang",
+        audioToSpeak = "打仗",
+        pictureOptions = listOf(
+            PictureOption("u243_s7_p1_p2_1", "berperang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u243_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s7_p1_q3_1", "混", "hùn", "bercampur / membaur"),
+            MatchPairItem("u243_s7_p1_q3_2", "打仗", "dǎzhàng", "berperang"),
+            MatchPairItem("u243_s7_p1_q3_3", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s7_p1_q3_4", "主导", "zhǔdǎo", "memimpin / mendominasi")
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bercampur / membaur",
+        sentenceWithBlank = "混 (________)",
+        targetHanzi = "混",
+        targetPinyin = "hùn",
+        correctAnswer = "hun",
+        keyboardKeys = listOf("h", "u", "n", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "混"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berperang",
+        sentenceWithBlank = "打仗 (________)",
+        targetHanzi = "打仗",
+        targetPinyin = "dǎzhàng",
+        correctAnswer = "dazhang",
+        keyboardKeys = listOf("d", "a", "z", "h", "n", "g", "e", "i", "o", "u", "b", "j"),
+        audioToSpeak = "打仗"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 不要 把 生食 和 熟食 混 在一起",
+        targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
+        targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
+        options = listOf(
+            "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
+        audioToSpeak = "请不要把生食和熟食混在一起。"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "全世界 人民 都 渴望 和平 反对 打仗",
+        targetPinyin = "Quánshìjiè rénmín dōu kěwàng hépíng fǎnduì dǎzhàng",
+        targetTranslation = "Rakyat seluruh dunia mendambakan perdamaian dan menolak peperangan.",
+        options = listOf(
+            "Rakyat seluruh dunia mendambakan perdamaian dan menolak peperangan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rakyat seluruh dunia mendambakan perdamaian dan menolak peperangan.",
+        audioToSpeak = "全世界人民都渴望和平反对打仗。"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 不要 把 生食 和 熟食 混 在一起",
+        targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
+        targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
+        sentenceWithBlank = "Tolong jangan mencampur makanan mentah dan matang jadi satu. (arti 混 = ________)",
+        options = listOf("bercampur", "pegawai", "memimpin", "bersemangat maju"),
+        correctAnswer = "bercampur",
+        audioToSpeak = "请不要把生食和熟食混在一起。"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
+        targetHanzi = "请 不要 把 生食 和 熟食 混 在一起",
+        targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
+        wordChips = listOf("请:Qǐng", "不要:búyào", "把:bǎ", "生食:shēngshí", "和:hé", "熟食:shúshí", "混:hùn", "在一起:zàiyìqǐ"),
+        correctAnswer = "请,不要,把,生食,和,熟食,混,在一起",
+        illustrationRes = 0,
+        audioToSpeak = "请不要把生食和熟食混在一起。"
+    ),
+    Exercise(
+        id = "u243_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Rakyat seluruh dunia mendambakan perdamaian dan menolak peperangan.",
+        targetHanzi = "全世界 人民 都 渴望 和平 反对 打仗",
+        targetPinyin = "Quánshìjiè rénmín dōu kěwàng hépíng fǎnduì dǎzhàng",
+        wordChips = listOf("全世界:Quánshìjiè", "人民:rénmín", "都:dōu", "渴望:kěwàng", "和平:hépíng", "反对:fǎnduì", "打仗:dǎzhàng"),
+        correctAnswer = "全世界,人民,都,渴望,和平,反对,打仗",
+        audioToSpeak = "全世界人民都渴望和平反对打仗。"
+    )
+)
+
+val bab243Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u243_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "混",
+        targetPinyin = "hùn",
+        targetTranslation = "bercampur / membaur",
+        correctAnswer = "bercampur / membaur",
+        audioToSpeak = "混",
+        pictureOptions = listOf(
+            PictureOption("u243_s7_p2_p1_1", "bercampur / membaur", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u243_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打仗",
+        targetPinyin = "dǎzhàng",
+        targetTranslation = "berperang",
+        correctAnswer = "berperang",
+        audioToSpeak = "打仗",
+        pictureOptions = listOf(
+            PictureOption("u243_s7_p2_p2_1", "berperang", "", R.drawable.art_edu_study, true),
+            PictureOption("u243_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s7_p2_q3_1", "混", "hùn", "bercampur / membaur"),
+            MatchPairItem("u243_s7_p2_q3_2", "打仗", "dǎzhàng", "berperang"),
+            MatchPairItem("u243_s7_p2_q3_3", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s7_p2_q3_4", "主导", "zhǔdǎo", "memimpin / mendominasi")
+        )
+    ),
+    Exercise(
+        id = "u243_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bercampur / membaur",
+        sentenceWithBlank = "混 (________)",
+        targetHanzi = "混",
+        targetPinyin = "hùn",
+        correctAnswer = "hun",
+        keyboardKeys = listOf("h", "u", "n", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "混"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berperang",
+        sentenceWithBlank = "打仗 (________)",
+        targetHanzi = "打仗",
+        targetPinyin = "dǎzhàng",
+        correctAnswer = "dazhang",
+        keyboardKeys = listOf("d", "a", "z", "h", "n", "g", "e", "i", "o", "u", "b", "j"),
+        audioToSpeak = "打仗"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 刚来 公司 几天 就 和 大家 混熟了",
+        targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
+        targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
+        options = listOf(
+            "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
+        audioToSpeak = "他刚来公司几天就和大家混熟了。"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这部 历史电影 还原 了 古代 打仗 的 场景",
+        targetPinyin = "Zhèbù lìshǐdiànyǐng huányuán le gǔdài dǎzhàng de chǎngjǐng",
+        targetTranslation = "Film sejarah ini menggambarkan kembali adegan perang zaman kuno.",
+        options = listOf(
+            "Film sejarah ini menggambarkan kembali adegan perang zaman kuno.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Film sejarah ini menggambarkan kembali adegan perang zaman kuno.",
+        audioToSpeak = "这部历史电影还原了古代打仗的场景。"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 刚来 公司 几天 就 和 大家 混熟了",
+        targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
+        targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
+        sentenceWithBlank = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang. (arti 混 = ________)",
+        options = listOf("bercampur", "pegawai", "memimpin", "bersemangat maju"),
+        correctAnswer = "bercampur",
+        audioToSpeak = "他刚来公司几天就和大家混熟了。"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
+        targetHanzi = "他 刚来 公司 几天 就 和 大家 混熟了",
+        targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
+        wordChips = listOf("他:Tā", "刚来:gānglái", "公司:gōngsī", "几天:jǐtiān", "就:jiù", "和:hé", "大家:dàjiā", "混熟了:hùnshúle"),
+        correctAnswer = "他,刚来,公司,几天,就,和,大家,混熟了",
+        illustrationRes = 0,
+        audioToSpeak = "他刚来公司几天就和大家混熟了。"
+    ),
+    Exercise(
+        id = "u243_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Film sejarah ini menggambarkan kembali adegan perang zaman kuno.",
+        targetHanzi = "这部 历史电影 还原 了 古代 打仗 的 场景",
+        targetPinyin = "Zhèbù lìshǐdiànyǐng huányuán le gǔdài dǎzhàng de chǎngjǐng",
+        wordChips = listOf("这部:Zhèbù", "历史电影:lìshǐdiànyǐng", "还原:huányuán", "了:le", "古代:gǔdài", "打仗:dǎzhàng", "的:de", "场景:chǎngjǐng"),
+        correctAnswer = "这部,历史电影,还原,了,古代,打仗,的,场景",
+        audioToSpeak = "这部历史电影还原了古代打仗的场景。"
+    )
+)

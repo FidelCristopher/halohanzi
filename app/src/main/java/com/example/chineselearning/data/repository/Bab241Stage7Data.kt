@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 241 - Stage 7: Dada & Pembuluh Darah
+ * Kosakata: 胸 (xiōng), 血管 (xuèguǎn)
+ */
+
+val bab241Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u241_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胸",
+        targetPinyin = "xiōng",
+        targetTranslation = "dada",
+        correctAnswer = "dada",
+        audioToSpeak = "胸",
+        pictureOptions = listOf(
+            PictureOption("u241_s7_p1_p1_1", "dada", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u241_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血管",
+        targetPinyin = "xuèguǎn",
+        targetTranslation = "pembuluh darah",
+        correctAnswer = "pembuluh darah",
+        audioToSpeak = "血管",
+        pictureOptions = listOf(
+            PictureOption("u241_s7_p1_p2_1", "pembuluh darah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u241_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u241_s7_p1_q3_1", "胸", "xiōng", "dada"),
+            MatchPairItem("u241_s7_p1_q3_2", "血管", "xuèguǎn", "pembuluh darah"),
+            MatchPairItem("u241_s7_p1_q3_3", "分工", "fēngōng", "pembagian kerja"),
+            MatchPairItem("u241_s7_p1_q3_4", "协调", "xiétiáo", "berkoordinasi")
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dada",
+        sentenceWithBlank = "胸 (________)",
+        targetHanzi = "胸",
+        targetPinyin = "xiōng",
+        correctAnswer = "xiong",
+        keyboardKeys = listOf("x", "i", "o", "n", "g", "a", "e", "u", "b", "d", "h", "j"),
+        audioToSpeak = "胸"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pembuluh darah",
+        sentenceWithBlank = "血管 (________)",
+        targetHanzi = "血管",
+        targetPinyin = "xuèguǎn",
+        correctAnswer = "xueguan",
+        keyboardKeys = listOf("x", "u", "e", "g", "a", "n", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "血管"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "走路 时 要 挺起 胸 保持 良好 姿势",
+        targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        options = listOf(
+            "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        audioToSpeak = "走路时要挺起胸保持良好姿势。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "多 吃 蔬菜 有助于 保护 血管 健康",
+        targetPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
+        targetTranslation = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+        options = listOf(
+            "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+        audioToSpeak = "多吃蔬菜有助于保护血管健康。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "走路 时 要 挺起 胸 保持 良好 姿势",
+        targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        sentenceWithBlank = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik. (arti 胸 = ________)",
+        options = listOf("dada", "pembagian kerja", "berkoordinasi", "pengawas"),
+        correctAnswer = "dada",
+        audioToSpeak = "走路时要挺起胸保持良好姿势。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        targetHanzi = "走路 时 要 挺起 胸 保持 良好 姿势",
+        targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        wordChips = listOf("走路:Zǒulù", "时:shí", "要:yào", "挺起:tǐngqǐ", "胸:xiōng", "保持:bǎochí", "良好:liánghǎo", "姿势:zīshì"),
+        correctAnswer = "走路,时,要,挺起,胸,保持,良好,姿势",
+        illustrationRes = 0,
+        audioToSpeak = "走路时要挺起胸保持良好姿势。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+        targetHanzi = "多 吃 蔬菜 有助于 保护 血管 健康",
+        targetPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
+        wordChips = listOf("多:Duō", "吃:chī", "蔬菜:shūcài", "有助于:yǒuzhùyú", "保护:bǎohù", "血管:xuèguǎn", "健康:jiànkāng"),
+        correctAnswer = "多,吃,蔬菜,有助于,保护,血管,健康",
+        audioToSpeak = "多吃蔬菜有助于保护血管健康。"
+    )
+)
+
+val bab241Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u241_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胸",
+        targetPinyin = "xiōng",
+        targetTranslation = "dada",
+        correctAnswer = "dada",
+        audioToSpeak = "胸",
+        pictureOptions = listOf(
+            PictureOption("u241_s7_p2_p1_1", "dada", "", R.drawable.art_edu_study, true),
+            PictureOption("u241_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血管",
+        targetPinyin = "xuèguǎn",
+        targetTranslation = "pembuluh darah",
+        correctAnswer = "pembuluh darah",
+        audioToSpeak = "血管",
+        pictureOptions = listOf(
+            PictureOption("u241_s7_p2_p2_1", "pembuluh darah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u241_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u241_s7_p2_q3_1", "胸", "xiōng", "dada"),
+            MatchPairItem("u241_s7_p2_q3_2", "血管", "xuèguǎn", "pembuluh darah"),
+            MatchPairItem("u241_s7_p2_q3_3", "分工", "fēngōng", "pembagian kerja"),
+            MatchPairItem("u241_s7_p2_q3_4", "协调", "xiétiáo", "berkoordinasi")
+        )
+    ),
+    Exercise(
+        id = "u241_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dada",
+        sentenceWithBlank = "胸 (________)",
+        targetHanzi = "胸",
+        targetPinyin = "xiōng",
+        correctAnswer = "xiong",
+        keyboardKeys = listOf("x", "i", "o", "n", "g", "a", "e", "u", "b", "d", "h", "j"),
+        audioToSpeak = "胸"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pembuluh darah",
+        sentenceWithBlank = "血管 (________)",
+        targetHanzi = "血管",
+        targetPinyin = "xuèguǎn",
+        correctAnswer = "xueguan",
+        keyboardKeys = listOf("x", "u", "e", "g", "a", "n", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "血管"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "适度 运动 能 让 血管 更 有 弹性",
+        targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
+        targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
+        options = listOf(
+            "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
+        audioToSpeak = "适度运动能让血管更有弹性。"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 拍了拍 胸 自信地 表示 没问题",
+        targetPinyin = "Tā pāilepāi xiōng zìxìnde biǎoshì méiwèntí",
+        targetTranslation = "Dia menepuk dadanya dan berkata dengan percaya diri bahwa tidak masalah.",
+        options = listOf(
+            "Dia menepuk dadanya dan berkata dengan percaya diri bahwa tidak masalah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia menepuk dadanya dan berkata dengan percaya diri bahwa tidak masalah.",
+        audioToSpeak = "他拍了拍胸自信地表示没问题。"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "适度 运动 能 让 血管 更 有 弹性",
+        targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
+        targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
+        sentenceWithBlank = "Olahraga teratur dapat membuat pembuluh darah lebih elastis. (arti 胸 = ________)",
+        options = listOf("dada", "pembagian kerja", "berkoordinasi", "pengawas"),
+        correctAnswer = "dada",
+        audioToSpeak = "适度运动能让血管更有弹性。"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
+        targetHanzi = "适度 运动 能 让 血管 更 有 弹性",
+        targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
+        wordChips = listOf("适度:Shìdù", "运动:yùndòng", "能:néng", "让:ràng", "血管:xuèguǎn", "更:gèng", "有:yǒu", "弹性:tánxìng"),
+        correctAnswer = "适度,运动,能,让,血管,更,有,弹性",
+        illustrationRes = 0,
+        audioToSpeak = "适度运动能让血管更有弹性。"
+    ),
+    Exercise(
+        id = "u241_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia menepuk dadanya dan berkata dengan percaya diri bahwa tidak masalah.",
+        targetHanzi = "他 拍了拍 胸 自信地 表示 没问题",
+        targetPinyin = "Tā pāilepāi xiōng zìxìnde biǎoshì méiwèntí",
+        wordChips = listOf("他:Tā", "拍了拍:pāilepāi", "胸:xiōng", "自信地:zìxìnde", "表示:biǎoshì", "没问题:méiwèntí"),
+        correctAnswer = "他,拍了拍,胸,自信地,表示,没问题",
+        audioToSpeak = "他拍了拍胸自信地表示没问题。"
+    )
+)

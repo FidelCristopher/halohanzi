@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 245 - Stage 3: Saluran Distribusi, Membagikan & Faktur
+ * Kosakata: 渠道 (qúdào), 发放 (fāfàng), 发票 (fāpiào)
+ */
+
+val bab245Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u245_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "渠道",
+        targetPinyin = "qúdào",
+        targetTranslation = "saluran / kanal",
+        correctAnswer = "saluran / kanal",
+        audioToSpeak = "渠道",
+        pictureOptions = listOf(
+            PictureOption("u245_s3_p1_p1_1", "saluran / kanal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u245_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发放",
+        targetPinyin = "fāfàng",
+        targetTranslation = "membagikan / menyalurkan",
+        correctAnswer = "membagikan / menyalurkan",
+        audioToSpeak = "发放",
+        pictureOptions = listOf(
+            PictureOption("u245_s3_p1_p2_1", "membagikan / menyalurkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s3_p1_q3_1", "渠道", "qúdào", "saluran / kanal"),
+            MatchPairItem("u245_s3_p1_q3_2", "发放", "fāfàng", "membagikan / menyalurkan"),
+            MatchPairItem("u245_s3_p1_q3_3", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s3_p1_q3_4", "储存", "chǔcún", "menyimpan persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saluran / kanal",
+        sentenceWithBlank = "渠道 (________)",
+        targetHanzi = "渠道",
+        targetPinyin = "qúdào",
+        correctAnswer = "qudao",
+        keyboardKeys = listOf("q", "u", "d", "a", "o", "e", "i", "b", "g", "h", "j", "l"),
+        audioToSpeak = "渠道"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membagikan / menyalurkan",
+        sentenceWithBlank = "发放 (________)",
+        targetHanzi = "发放",
+        targetPinyin = "fāfàng",
+        correctAnswer = "fafang",
+        keyboardKeys = listOf("f", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "发放"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 通过 正规 渠道 购买 演唱会 门票",
+        targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
+        options = listOf(
+            "Mohon beli tiket konser melalui saluran resmi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mohon beli tiket konser melalui saluran resmi.",
+        audioToSpeak = "请通过正规渠道购买演唱会门票。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "公司 每月 十号 准时 发放 工资",
+        targetPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
+        targetTranslation = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+        options = listOf(
+            "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+        audioToSpeak = "公司每月十号准时发放工资。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 通过 正规 渠道 购买 演唱会 门票",
+        targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
+        sentenceWithBlank = "Mohon beli tiket konser melalui saluran resmi. (arti 渠道 = ________)",
+        options = listOf("saluran", "gudang", "menyimpan persediaan", "menyimpan data"),
+        correctAnswer = "saluran",
+        audioToSpeak = "请通过正规渠道购买演唱会门票。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
+        targetHanzi = "请 通过 正规 渠道 购买 演唱会 门票",
+        targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        wordChips = listOf("请:Qǐng", "通过:tōngguò", "正规:zhèngguī", "渠道:qúdào", "购买:gòumǎi", "演唱会:yǎnchànghuì", "门票:ménpiào"),
+        correctAnswer = "请,通过,正规,渠道,购买,演唱会,门票",
+        illustrationRes = 0,
+        audioToSpeak = "请通过正规渠道购买演唱会门票。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+        targetHanzi = "公司 每月 十号 准时 发放 工资",
+        targetPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
+        wordChips = listOf("公司:Gōngsī", "每月:měiyuè", "十号:shíhào", "准时:zhǔnshí", "发放:fāfàng", "工资:gōngzī"),
+        correctAnswer = "公司,每月,十号,准时,发放,工资",
+        audioToSpeak = "公司每月十号准时发放工资。"
+    )
+)
+
+val bab245Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u245_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发放",
+        targetPinyin = "fāfàng",
+        targetTranslation = "membagikan / menyalurkan",
+        correctAnswer = "membagikan / menyalurkan",
+        audioToSpeak = "发放",
+        pictureOptions = listOf(
+            PictureOption("u245_s3_p2_p1_1", "membagikan / menyalurkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u245_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发票",
+        targetPinyin = "fāpiào",
+        targetTranslation = "faktur / nota resmi",
+        correctAnswer = "faktur / nota resmi",
+        audioToSpeak = "发票",
+        pictureOptions = listOf(
+            PictureOption("u245_s3_p2_p2_1", "faktur / nota resmi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u245_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s3_p2_q3_1", "发放", "fāfàng", "membagikan / menyalurkan"),
+            MatchPairItem("u245_s3_p2_q3_2", "发票", "fāpiào", "faktur / nota resmi"),
+            MatchPairItem("u245_s3_p2_q3_3", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s3_p2_q3_4", "储存", "chǔcún", "menyimpan persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membagikan / menyalurkan",
+        sentenceWithBlank = "发放 (________)",
+        targetHanzi = "发放",
+        targetPinyin = "fāfàng",
+        correctAnswer = "fafang",
+        keyboardKeys = listOf("f", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "发放"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "faktur / nota resmi",
+        sentenceWithBlank = "发票 (________)",
+        targetHanzi = "发票",
+        targetPinyin = "fāpiào",
+        correctAnswer = "fapiao",
+        keyboardKeys = listOf("f", "a", "p", "i", "o", "e", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "发票"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "您好 麻烦 帮我 开 一张 电子 发票",
+        targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
+        targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
+        options = listOf(
+            "Permisi, tolong bantu buatkan selembar faktur elektronik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
+        audioToSpeak = "您好麻烦帮我开一张电子发票。"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "志愿者 正在 广场 发放 环保 宣传单",
+        targetPinyin = "Zhìyuànzhě zhèngzài guǎngchǎng fāfàng huánbǎo xuānchuándān",
+        targetTranslation = "Relawan sedang membagikan brosur lingkungan di alun-alun.",
+        options = listOf(
+            "Relawan sedang membagikan brosur lingkungan di alun-alun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Relawan sedang membagikan brosur lingkungan di alun-alun.",
+        audioToSpeak = "志愿者正在广场发放环保宣传单。"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "您好 麻烦 帮我 开 一张 电子 发票",
+        targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
+        targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
+        sentenceWithBlank = "Permisi, tolong bantu buatkan selembar faktur elektronik. (arti 发放 = ________)",
+        options = listOf("membagikan", "gudang", "menyimpan persediaan", "menyimpan data"),
+        correctAnswer = "membagikan",
+        audioToSpeak = "您好麻烦帮我开一张电子发票。"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
+        targetHanzi = "您好 麻烦 帮我 开 一张 电子 发票",
+        targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
+        wordChips = listOf("您好:Nínhǎo", "麻烦:máfan", "帮我:bāngwǒ", "开:kāi", "一张:yìzhāng", "电子:diànzǐ", "发票:fāpiào"),
+        correctAnswer = "您好,麻烦,帮我,开,一张,电子,发票",
+        illustrationRes = 0,
+        audioToSpeak = "您好麻烦帮我开一张电子发票。"
+    ),
+    Exercise(
+        id = "u245_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Relawan sedang membagikan brosur lingkungan di alun-alun.",
+        targetHanzi = "志愿者 正在 广场 发放 环保 宣传单",
+        targetPinyin = "Zhìyuànzhě zhèngzài guǎngchǎng fāfàng huánbǎo xuānchuándān",
+        wordChips = listOf("志愿者:Zhìyuànzhě", "正在:zhèngzài", "广场:guǎngchǎng", "发放:fāfàng", "环保:huánbǎo", "宣传单:xuānchuándān"),
+        correctAnswer = "志愿者,正在,广场,发放,环保,宣传单",
+        audioToSpeak = "志愿者正在广场发放环保宣传单。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 242 - Stage 7: Menderita Penyakit & Golongan Darah
+ * Kosakata: 患 (huàn), 血型 (xuèxíng)
+ */
+
+val bab242Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u242_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "患",
+        targetPinyin = "huàn",
+        targetTranslation = "menderita (penyakit)",
+        correctAnswer = "menderita (penyakit)",
+        audioToSpeak = "患",
+        pictureOptions = listOf(
+            PictureOption("u242_s7_p1_p1_1", "menderita (penyakit)", "", R.drawable.art_person_dokter, true),
+            PictureOption("u242_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u242_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u242_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血型",
+        targetPinyin = "xuèxíng",
+        targetTranslation = "golongan darah",
+        correctAnswer = "golongan darah",
+        audioToSpeak = "血型",
+        pictureOptions = listOf(
+            PictureOption("u242_s7_p1_p2_1", "golongan darah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u242_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u242_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u242_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u242_s7_p1_q3_1", "患", "huàn", "menderita (penyakit)"),
+            MatchPairItem("u242_s7_p1_q3_2", "血型", "xuèxíng", "golongan darah"),
+            MatchPairItem("u242_s7_p1_q3_3", "谈判", "tánpàn", "bernegosiasi"),
+            MatchPairItem("u242_s7_p1_q3_4", "谈论", "tánlùn", "membicarakan / berdiskusi")
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menderita (penyakit)",
+        sentenceWithBlank = "患 (________)",
+        targetHanzi = "患",
+        targetPinyin = "huàn",
+        correctAnswer = "huan",
+        keyboardKeys = listOf("h", "u", "a", "n", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "患"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "golongan darah",
+        sentenceWithBlank = "血型 (________)",
+        targetHanzi = "血型",
+        targetPinyin = "xuèxíng",
+        correctAnswer = "xuexing",
+        keyboardKeys = listOf("x", "u", "e", "i", "n", "g", "a", "o", "b", "d", "h", "j"),
+        audioToSpeak = "血型"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "换季 时 注意 保暖 防止 患 感冒",
+        targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        options = listOf(
+            "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        audioToSpeak = "换季时注意保暖防止患感冒。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "体检 报告 上 写着 我 的 血型",
+        targetPinyin = "Tǐjiǎn bàogào shàng xiězhe wǒ de xuèxíng",
+        targetTranslation = "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+        options = listOf(
+            "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+        audioToSpeak = "体检报告上写着我的血型。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "换季 时 注意 保暖 防止 患 感冒",
+        targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        sentenceWithBlank = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu. (arti 患 = ________)",
+        options = listOf("menderita (penyakit)", "bernegosiasi", "membicarakan", "wawancara"),
+        correctAnswer = "menderita (penyakit)",
+        audioToSpeak = "换季时注意保暖防止患感冒。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        targetHanzi = "换季 时 注意 保暖 防止 患 感冒",
+        targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        wordChips = listOf("换季:Huànjì", "时:shí", "注意:zhùyì", "保暖:bǎonuǎn", "防止:fángzhǐ", "患:huàn", "感冒:gǎnmào"),
+        correctAnswer = "换季,时,注意,保暖,防止,患,感冒",
+        illustrationRes = 0,
+        audioToSpeak = "换季时注意保暖防止患感冒。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+        targetHanzi = "体检 报告 上 写着 我 的 血型",
+        targetPinyin = "Tǐjiǎn bàogào shàng xiězhe wǒ de xuèxíng",
+        wordChips = listOf("体检:Tǐjiǎn", "报告:bàogào", "上:shàng", "写着:xiězhe", "我:wǒ", "的:de", "血型:xuèxíng"),
+        correctAnswer = "体检,报告,上,写着,我,的,血型",
+        audioToSpeak = "体检报告上写着我的血型。"
+    )
+)
+
+val bab242Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u242_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "患",
+        targetPinyin = "huàn",
+        targetTranslation = "menderita (penyakit)",
+        correctAnswer = "menderita (penyakit)",
+        audioToSpeak = "患",
+        pictureOptions = listOf(
+            PictureOption("u242_s7_p2_p1_1", "menderita (penyakit)", "", R.drawable.art_person_dokter, true),
+            PictureOption("u242_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u242_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u242_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血型",
+        targetPinyin = "xuèxíng",
+        targetTranslation = "golongan darah",
+        correctAnswer = "golongan darah",
+        audioToSpeak = "血型",
+        pictureOptions = listOf(
+            PictureOption("u242_s7_p2_p2_1", "golongan darah", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u242_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u242_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u242_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u242_s7_p2_q3_1", "患", "huàn", "menderita (penyakit)"),
+            MatchPairItem("u242_s7_p2_q3_2", "血型", "xuèxíng", "golongan darah"),
+            MatchPairItem("u242_s7_p2_q3_3", "谈判", "tánpàn", "bernegosiasi"),
+            MatchPairItem("u242_s7_p2_q3_4", "谈论", "tánlùn", "membicarakan / berdiskusi")
+        )
+    ),
+    Exercise(
+        id = "u242_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menderita (penyakit)",
+        sentenceWithBlank = "患 (________)",
+        targetHanzi = "患",
+        targetPinyin = "huàn",
+        correctAnswer = "huan",
+        keyboardKeys = listOf("h", "u", "a", "n", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "患"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "golongan darah",
+        sentenceWithBlank = "血型 (________)",
+        targetHanzi = "血型",
+        targetPinyin = "xuèxíng",
+        correctAnswer = "xuexing",
+        keyboardKeys = listOf("x", "u", "e", "i", "n", "g", "a", "o", "b", "d", "h", "j"),
+        audioToSpeak = "血型"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 知道 自己 是 什么 血型 吗",
+        targetPinyin = "Nǐ zhīdào zìjǐ shì shénme xuèxíng ma",
+        targetTranslation = "Apakah kamu tahu apa golongan darahmu?",
+        options = listOf(
+            "Apakah kamu tahu apa golongan darahmu?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apakah kamu tahu apa golongan darahmu?",
+        audioToSpeak = "你知道自己是什么血型吗。"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爷爷 患 高血压 多年 饮食 一直 很 清淡",
+        targetPinyin = "Yéye huàn gāoxuèyā duōnián yǐnshí yìzhí hěn qīngdàn",
+        targetTranslation = "Kakek sudah bertahun-tahun menderita hipertensi sehingga makannya selalu rendah garam.",
+        options = listOf(
+            "Kakek sudah bertahun-tahun menderita hipertensi sehingga makannya selalu rendah garam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kakek sudah bertahun-tahun menderita hipertensi sehingga makannya selalu rendah garam.",
+        audioToSpeak = "爷爷患高血压多年饮食一直很清淡。"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 知道 自己 是 什么 血型 吗",
+        targetPinyin = "Nǐ zhīdào zìjǐ shì shénme xuèxíng ma",
+        targetTranslation = "Apakah kamu tahu apa golongan darahmu?",
+        sentenceWithBlank = "Apakah kamu tahu apa golongan darahmu? (arti 患 = ________)",
+        options = listOf("menderita (penyakit)", "bernegosiasi", "membicarakan", "wawancara"),
+        correctAnswer = "menderita (penyakit)",
+        audioToSpeak = "你知道自己是什么血型吗。"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Apakah kamu tahu apa golongan darahmu?",
+        targetHanzi = "你 知道 自己 是 什么 血型 吗",
+        targetPinyin = "Nǐ zhīdào zìjǐ shì shénme xuèxíng ma",
+        wordChips = listOf("你:Nǐ", "知道:zhīdào", "自己:zìjǐ", "是:shì", "什么:shénme", "血型:xuèxíng", "吗:ma"),
+        correctAnswer = "你,知道,自己,是,什么,血型,吗",
+        illustrationRes = 0,
+        audioToSpeak = "你知道自己是什么血型吗。"
+    ),
+    Exercise(
+        id = "u242_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kakek sudah bertahun-tahun menderita hipertensi sehingga makannya selalu rendah garam.",
+        targetHanzi = "爷爷 患 高血压 多年 饮食 一直 很 清淡",
+        targetPinyin = "Yéye huàn gāoxuèyā duōnián yǐnshí yìzhí hěn qīngdàn",
+        wordChips = listOf("爷爷:Yéye", "患:huàn", "高血压:gāoxuèyā", "多年:duōnián", "饮食:yǐnshí", "一直:yìzhí", "很:hěn", "清淡:qīngdàn"),
+        correctAnswer = "爷爷,患,高血压,多年,饮食,一直,很,清淡",
+        audioToSpeak = "爷爷患高血压多年饮食一直很清淡。"
+    )
+)

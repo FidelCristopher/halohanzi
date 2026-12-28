@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 243 - Stage 4: Sisi, Garpu & Lingkaran
+ * Kosakata: 侧 (cè), 叉 (chā), 圈 (quān)
+ */
+
+val bab243Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u243_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "侧",
+        targetPinyin = "cè",
+        targetTranslation = "sisi / sebelah",
+        correctAnswer = "sisi / sebelah",
+        audioToSpeak = "侧",
+        pictureOptions = listOf(
+            PictureOption("u243_s4_p1_p1_1", "sisi / sebelah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u243_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "叉",
+        targetPinyin = "chā",
+        targetTranslation = "garpu / menyilang",
+        correctAnswer = "garpu / menyilang",
+        audioToSpeak = "叉",
+        pictureOptions = listOf(
+            PictureOption("u243_s4_p1_p2_1", "garpu / menyilang", "", R.drawable.art_two_friends, true),
+            PictureOption("u243_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s4_p1_q3_1", "侧", "cè", "sisi / sebelah"),
+            MatchPairItem("u243_s4_p1_q3_2", "叉", "chā", "garpu / menyilang"),
+            MatchPairItem("u243_s4_p1_q3_3", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s4_p1_q3_4", "主导", "zhǔdǎo", "memimpin / mendominasi")
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sisi / sebelah",
+        sentenceWithBlank = "侧 (________)",
+        targetHanzi = "侧",
+        targetPinyin = "cè",
+        correctAnswer = "ce",
+        keyboardKeys = listOf("c", "e", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "侧"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "garpu / menyilang",
+        sentenceWithBlank = "叉 (________)",
+        targetHanzi = "叉",
+        targetPinyin = "chā",
+        correctAnswer = "cha",
+        keyboardKeys = listOf("c", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "叉"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "道路 两 侧 种满了 高大的 梧桐树",
+        targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        options = listOf(
+            "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        audioToSpeak = "道路两侧种满了高大的梧桐树。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "吃 西餐 时 通常 左手 拿叉 右手 拿刀",
+        targetPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
+        targetTranslation = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+        options = listOf(
+            "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+        audioToSpeak = "吃西餐时通常左手拿叉右手拿刀。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "道路 两 侧 种满了 高大的 梧桐树",
+        targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        sentenceWithBlank = "Kedua sisi jalan ditanami penuh pohon besar yang rindang. (arti 侧 = ________)",
+        options = listOf("sisi", "pegawai", "memimpin", "bersemangat maju"),
+        correctAnswer = "sisi",
+        audioToSpeak = "道路两侧种满了高大的梧桐树。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        targetHanzi = "道路 两 侧 种满了 高大的 梧桐树",
+        targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        wordChips = listOf("道路:Dàolù", "两:liǎng", "侧:cè", "种满了:zhòngmǎnle", "高大的:gāodàde", "梧桐树:wútóngshù"),
+        correctAnswer = "道路,两,侧,种满了,高大的,梧桐树",
+        illustrationRes = 0,
+        audioToSpeak = "道路两侧种满了高大的梧桐树。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+        targetHanzi = "吃 西餐 时 通常 左手 拿叉 右手 拿刀",
+        targetPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
+        wordChips = listOf("吃:Chī", "西餐:xīcān", "时:shí", "通常:tōngcháng", "左手:zuǒshǒu", "拿叉:náchā", "右手:yòushǒu", "拿刀:nádāo"),
+        correctAnswer = "吃,西餐,时,通常,左手,拿叉,右手,拿刀",
+        audioToSpeak = "吃西餐时通常左手拿叉右手拿刀。"
+    )
+)
+
+val bab243Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u243_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "叉",
+        targetPinyin = "chā",
+        targetTranslation = "garpu / menyilang",
+        correctAnswer = "garpu / menyilang",
+        audioToSpeak = "叉",
+        pictureOptions = listOf(
+            PictureOption("u243_s4_p2_p1_1", "garpu / menyilang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u243_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "圈",
+        targetPinyin = "quān",
+        targetTranslation = "lingkaran / putaran",
+        correctAnswer = "lingkaran / putaran",
+        audioToSpeak = "圈",
+        pictureOptions = listOf(
+            PictureOption("u243_s4_p2_p2_1", "lingkaran / putaran", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u243_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s4_p2_q3_1", "叉", "chā", "garpu / menyilang"),
+            MatchPairItem("u243_s4_p2_q3_2", "圈", "quān", "lingkaran / putaran"),
+            MatchPairItem("u243_s4_p2_q3_3", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s4_p2_q3_4", "主导", "zhǔdǎo", "memimpin / mendominasi")
+        )
+    ),
+    Exercise(
+        id = "u243_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "garpu / menyilang",
+        sentenceWithBlank = "叉 (________)",
+        targetHanzi = "叉",
+        targetPinyin = "chā",
+        correctAnswer = "cha",
+        keyboardKeys = listOf("c", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "叉"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lingkaran / putaran",
+        sentenceWithBlank = "圈 (________)",
+        targetHanzi = "圈",
+        targetPinyin = "quān",
+        correctAnswer = "quan",
+        keyboardKeys = listOf("q", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "圈"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "晚饭 后 我 绕着 公园 跑了 三 圈",
+        targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
+        targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
+        options = listOf(
+            "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
+        audioToSpeak = "晚饭后我绕着公园跑了三圈。"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 把 重点 词语 用 红笔 圈 出来",
+        targetPinyin = "Qǐng bǎ zhòngdiǎn cíyǔ yòng hóngbǐ quān chūlái",
+        targetTranslation = "Tolong lingkari kosakata penting dengan pena merah.",
+        options = listOf(
+            "Tolong lingkari kosakata penting dengan pena merah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong lingkari kosakata penting dengan pena merah.",
+        audioToSpeak = "请把重点词语用红笔圈出来。"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "晚饭 后 我 绕着 公园 跑了 三 圈",
+        targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
+        targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
+        sentenceWithBlank = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran. (arti 叉 = ________)",
+        options = listOf("garpu", "pegawai", "memimpin", "bersemangat maju"),
+        correctAnswer = "garpu",
+        audioToSpeak = "晚饭后我绕着公园跑了三圈。"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
+        targetHanzi = "晚饭 后 我 绕着 公园 跑了 三 圈",
+        targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
+        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "我:wǒ", "绕着:ràozhe", "公园:gōngyuán", "跑了:pǎole", "三:sān", "圈:quān"),
+        correctAnswer = "晚饭,后,我,绕着,公园,跑了,三,圈",
+        illustrationRes = 0,
+        audioToSpeak = "晚饭后我绕着公园跑了三圈。"
+    ),
+    Exercise(
+        id = "u243_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong lingkari kosakata penting dengan pena merah.",
+        targetHanzi = "请 把 重点 词语 用 红笔 圈 出来",
+        targetPinyin = "Qǐng bǎ zhòngdiǎn cíyǔ yòng hóngbǐ quān chūlái",
+        wordChips = listOf("请:Qǐng", "把:bǎ", "重点:zhòngdiǎn", "词语:cíyǔ", "用:yòng", "红笔:hóngbǐ", "圈:quān", "出来:chūlái"),
+        correctAnswer = "请,把,重点,词语,用,红笔,圈,出来",
+        audioToSpeak = "请把重点词语用红笔圈出来。"
+    )
+)

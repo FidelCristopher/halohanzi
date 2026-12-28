@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 244 - Stage 2: Rugi, Tutup Usaha & Bangkrut
+ * Kosakata: 亏损 (kuīsǔn), 倒闭 (dǎobì), 破产 (pòchǎn)
+ */
+
+val bab244Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u244_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亏损",
+        targetPinyin = "kuīsǔn",
+        targetTranslation = "mengalami kerugian",
+        correctAnswer = "mengalami kerugian",
+        audioToSpeak = "亏损",
+        pictureOptions = listOf(
+            PictureOption("u244_s2_p1_p1_1", "mengalami kerugian", "", R.drawable.art_food_noodles, true),
+            PictureOption("u244_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u244_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u244_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "倒闭",
+        targetPinyin = "dǎobì",
+        targetTranslation = "tutup usaha / gulung tikar",
+        correctAnswer = "tutup usaha / gulung tikar",
+        audioToSpeak = "倒闭",
+        pictureOptions = listOf(
+            PictureOption("u244_s2_p1_p2_1", "tutup usaha / gulung tikar", "", R.drawable.art_edu_study, true),
+            PictureOption("u244_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u244_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u244_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u244_s2_p1_q3_1", "亏损", "kuīsǔn", "mengalami kerugian"),
+            MatchPairItem("u244_s2_p1_q3_2", "倒闭", "dǎobì", "tutup usaha / gulung tikar"),
+            MatchPairItem("u244_s2_p1_q3_3", "厂商", "chǎngshāng", "pabrikan / produsen"),
+            MatchPairItem("u244_s2_p1_q3_4", "创办", "chuàngbàn", "mendirikan usaha")
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengalami kerugian",
+        sentenceWithBlank = "亏损 (________)",
+        targetHanzi = "亏损",
+        targetPinyin = "kuīsǔn",
+        correctAnswer = "kuisun",
+        keyboardKeys = listOf("k", "u", "i", "s", "n", "a", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "亏损"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tutup usaha / gulung tikar",
+        sentenceWithBlank = "倒闭 (________)",
+        targetHanzi = "倒闭",
+        targetPinyin = "dǎobì",
+        correctAnswer = "daobi",
+        keyboardKeys = listOf("d", "a", "o", "b", "i", "e", "u", "g", "h", "j", "l", "m"),
+        audioToSpeak = "倒闭"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经过 调整 这家 店 终于 扭转 了 亏损",
+        targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        options = listOf(
+            "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        audioToSpeak = "经过调整这家店终于扭转了亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "因为 经营 不善 街角 那家 书店 倒闭 了",
+        targetPinyin = "Yīnwèi jīngyíng búshàn jiējiǎo nàjiā shūdiàn dǎobì le",
+        targetTranslation = "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+        options = listOf(
+            "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+        audioToSpeak = "因为经营不善街角那家书店倒闭了。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "经过 调整 这家 店 终于 扭转 了 亏损",
+        targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        sentenceWithBlank = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian. (arti 亏损 = ________)",
+        options = listOf("mengalami kerugian", "pabrikan", "mendirikan usaha", "memperluas"),
+        correctAnswer = "mengalami kerugian",
+        audioToSpeak = "经过调整这家店终于扭转了亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        targetHanzi = "经过 调整 这家 店 终于 扭转 了 亏损",
+        targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        wordChips = listOf("经过:Jīngguò", "调整:tiáozhěng", "这家:zhèjiā", "店:diàn", "终于:zhōngyú", "扭转:niǔzhuǎn", "了:le", "亏损:kuīsǔn"),
+        correctAnswer = "经过,调整,这家,店,终于,扭转,了,亏损",
+        illustrationRes = 0,
+        audioToSpeak = "经过调整这家店终于扭转了亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+        targetHanzi = "因为 经营 不善 街角 那家 书店 倒闭 了",
+        targetPinyin = "Yīnwèi jīngyíng búshàn jiējiǎo nàjiā shūdiàn dǎobì le",
+        wordChips = listOf("因为:Yīnwèi", "经营:jīngyíng", "不善:búshàn", "街角:jiējiǎo", "那家:nàjiā", "书店:shūdiàn", "倒闭:dǎobì", "了:le"),
+        correctAnswer = "因为,经营,不善,街角,那家,书店,倒闭,了",
+        audioToSpeak = "因为经营不善街角那家书店倒闭了。"
+    )
+)
+
+val bab244Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u244_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "倒闭",
+        targetPinyin = "dǎobì",
+        targetTranslation = "tutup usaha / gulung tikar",
+        correctAnswer = "tutup usaha / gulung tikar",
+        audioToSpeak = "倒闭",
+        pictureOptions = listOf(
+            PictureOption("u244_s2_p2_p1_1", "tutup usaha / gulung tikar", "", R.drawable.art_tour_travel, true),
+            PictureOption("u244_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u244_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u244_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "破产",
+        targetPinyin = "pòchǎn",
+        targetTranslation = "bangkrut / pailit",
+        correctAnswer = "bangkrut / pailit",
+        audioToSpeak = "破产",
+        pictureOptions = listOf(
+            PictureOption("u244_s2_p2_p2_1", "bangkrut / pailit", "", R.drawable.art_two_friends, true),
+            PictureOption("u244_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u244_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u244_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u244_s2_p2_q3_1", "倒闭", "dǎobì", "tutup usaha / gulung tikar"),
+            MatchPairItem("u244_s2_p2_q3_2", "破产", "pòchǎn", "bangkrut / pailit"),
+            MatchPairItem("u244_s2_p2_q3_3", "厂商", "chǎngshāng", "pabrikan / produsen"),
+            MatchPairItem("u244_s2_p2_q3_4", "创办", "chuàngbàn", "mendirikan usaha")
+        )
+    ),
+    Exercise(
+        id = "u244_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tutup usaha / gulung tikar",
+        sentenceWithBlank = "倒闭 (________)",
+        targetHanzi = "倒闭",
+        targetPinyin = "dǎobì",
+        correctAnswer = "daobi",
+        keyboardKeys = listOf("d", "a", "o", "b", "i", "e", "u", "g", "h", "j", "l", "m"),
+        audioToSpeak = "倒闭"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bangkrut / pailit",
+        sentenceWithBlank = "破产 (________)",
+        targetHanzi = "破产",
+        targetPinyin = "pòchǎn",
+        correctAnswer = "pochan",
+        keyboardKeys = listOf("p", "o", "c", "h", "a", "n", "e", "i", "u", "b", "d", "g"),
+        audioToSpeak = "破产"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "如果 盲目 扩张 企业 很 容易 面临 破产",
+        targetPinyin = "Rúguǒ mángmù kuòzhāng qǐyè hěn róngyì miànlín pòchǎn",
+        targetTranslation = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
+        options = listOf(
+            "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
+        audioToSpeak = "如果盲目扩张企业很容易面临破产。"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "合理 控制 成本 能 有效 避免 经营 亏损",
+        targetPinyin = "Hélǐ kòngzhì chéngběn néng yǒuxiào bìmiǎn jīngyíng kuīsǔn",
+        targetTranslation = "Mengontrol biaya dengan bijak dapat menghindari kerugian usaha.",
+        options = listOf(
+            "Mengontrol biaya dengan bijak dapat menghindari kerugian usaha.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mengontrol biaya dengan bijak dapat menghindari kerugian usaha.",
+        audioToSpeak = "合理控制成本能有效避免经营亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "如果 盲目 扩张 企业 很 容易 面临 破产",
+        targetPinyin = "Rúguǒ mángmù kuòzhāng qǐyè hěn róngyì miànlín pòchǎn",
+        targetTranslation = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
+        sentenceWithBlank = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut. (arti 倒闭 = ________)",
+        options = listOf("tutup usaha", "pabrikan", "mendirikan usaha", "memperluas"),
+        correctAnswer = "tutup usaha",
+        audioToSpeak = "如果盲目扩张企业很容易面临破产。"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
+        targetHanzi = "如果 盲目 扩张 企业 很 容易 面临 破产",
+        targetPinyin = "Rúguǒ mángmù kuòzhāng qǐyè hěn róngyì miànlín pòchǎn",
+        wordChips = listOf("如果:Rúguǒ", "盲目:mángmù", "扩张:kuòzhāng", "企业:qǐyè", "很:hěn", "容易:róngyì", "面临:miànlín", "破产:pòchǎn"),
+        correctAnswer = "如果,盲目,扩张,企业,很,容易,面临,破产",
+        illustrationRes = 0,
+        audioToSpeak = "如果盲目扩张企业很容易面临破产。"
+    ),
+    Exercise(
+        id = "u244_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mengontrol biaya dengan bijak dapat menghindari kerugian usaha.",
+        targetHanzi = "合理 控制 成本 能 有效 避免 经营 亏损",
+        targetPinyin = "Hélǐ kòngzhì chéngběn néng yǒuxiào bìmiǎn jīngyíng kuīsǔn",
+        wordChips = listOf("合理:Hélǐ", "控制:kòngzhì", "成本:chéngběn", "能:néng", "有效:yǒuxiào", "避免:bìmiǎn", "经营:jīngyíng", "亏损:kuīsǔn"),
+        correctAnswer = "合理,控制,成本,能,有效,避免,经营,亏损",
+        audioToSpeak = "合理控制成本能有效避免经营亏损。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 243 - Stage 1: Staf, Memimpin & Berkemajuan
+ * Kosakata: 职员 (zhíyuán), 主导 (zhǔdǎo), 上进 (shàngjìn)
+ */
+
+val bab243Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u243_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "职员",
+        targetPinyin = "zhíyuán",
+        targetTranslation = "pegawai / staf kantor",
+        correctAnswer = "pegawai / staf kantor",
+        audioToSpeak = "职员",
+        pictureOptions = listOf(
+            PictureOption("u243_s1_p1_p1_1", "pegawai / staf kantor", "", R.drawable.art_work_office, true),
+            PictureOption("u243_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        targetTranslation = "memimpin / mendominasi",
+        correctAnswer = "memimpin / mendominasi",
+        audioToSpeak = "主导",
+        pictureOptions = listOf(
+            PictureOption("u243_s1_p1_p2_1", "memimpin / mendominasi", "", R.drawable.art_food_rice, true),
+            PictureOption("u243_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s1_p1_q3_1", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s1_p1_q3_2", "主导", "zhǔdǎo", "memimpin / mendominasi"),
+            MatchPairItem("u243_s1_p1_q3_3", "上进", "shàngjìn", "bersemangat maju"),
+            MatchPairItem("u243_s1_p1_q3_4", "拜访", "bàifǎng", "mengunjungi (formal)")
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pegawai / staf kantor",
+        sentenceWithBlank = "职员 (________)",
+        targetHanzi = "职员",
+        targetPinyin = "zhíyuán",
+        correctAnswer = "zhiyuan",
+        keyboardKeys = listOf("z", "h", "i", "y", "u", "a", "n", "e", "o", "b", "d", "g"),
+        audioToSpeak = "职员"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memimpin / mendominasi",
+        sentenceWithBlank = "主导 (________)",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        correctAnswer = "zhudao",
+        keyboardKeys = listOf("z", "h", "u", "d", "a", "o", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "主导"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这栋 写字楼 里 有 上千 名 公司 职员",
+        targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        options = listOf(
+            "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        audioToSpeak = "这栋写字楼里有上千名公司职员。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 重点 项目 由 李经理 负责 主导",
+        targetPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
+        targetTranslation = "Proyek utama ini dipimpin oleh Manajer Li.",
+        options = listOf(
+            "Proyek utama ini dipimpin oleh Manajer Li.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Proyek utama ini dipimpin oleh Manajer Li.",
+        audioToSpeak = "这个重点项目由李经理负责主导。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这栋 写字楼 里 有 上千 名 公司 职员",
+        targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        sentenceWithBlank = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan. (arti 职员 = ________)",
+        options = listOf("pegawai", "memimpin", "bersemangat maju", "mengunjungi (formal)"),
+        correctAnswer = "pegawai",
+        audioToSpeak = "这栋写字楼里有上千名公司职员。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        targetHanzi = "这栋 写字楼 里 有 上千 名 公司 职员",
+        targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        wordChips = listOf("这栋:Zhèdòng", "写字楼:xiězìlóu", "里:lǐ", "有:yǒu", "上千:shàngqiān", "名:míng", "公司:gōngsī", "职员:zhíyuán"),
+        correctAnswer = "这栋,写字楼,里,有,上千,名,公司,职员",
+        illustrationRes = 0,
+        audioToSpeak = "这栋写字楼里有上千名公司职员。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Proyek utama ini dipimpin oleh Manajer Li.",
+        targetHanzi = "这个 重点 项目 由 李经理 负责 主导",
+        targetPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
+        wordChips = listOf("这个:Zhège", "重点:zhòngdiǎn", "项目:xiàngmù", "由:yóu", "李经理:Lǐjīnglǐ", "负责:fùzé", "主导:zhǔdǎo"),
+        correctAnswer = "这个,重点,项目,由,李经理,负责,主导",
+        audioToSpeak = "这个重点项目由李经理负责主导。"
+    )
+)
+
+val bab243Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u243_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        targetTranslation = "memimpin / mendominasi",
+        correctAnswer = "memimpin / mendominasi",
+        audioToSpeak = "主导",
+        pictureOptions = listOf(
+            PictureOption("u243_s1_p2_p1_1", "memimpin / mendominasi", "", R.drawable.art_food_rice, true),
+            PictureOption("u243_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上进",
+        targetPinyin = "shàngjìn",
+        targetTranslation = "bersemangat maju",
+        correctAnswer = "bersemangat maju",
+        audioToSpeak = "上进",
+        pictureOptions = listOf(
+            PictureOption("u243_s1_p2_p2_1", "bersemangat maju", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u243_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u243_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u243_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u243_s1_p2_q3_1", "主导", "zhǔdǎo", "memimpin / mendominasi"),
+            MatchPairItem("u243_s1_p2_q3_2", "上进", "shàngjìn", "bersemangat maju"),
+            MatchPairItem("u243_s1_p2_q3_3", "职员", "zhíyuán", "pegawai / staf kantor"),
+            MatchPairItem("u243_s1_p2_q3_4", "拜访", "bàifǎng", "mengunjungi (formal)")
+        )
+    ),
+    Exercise(
+        id = "u243_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memimpin / mendominasi",
+        sentenceWithBlank = "主导 (________)",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        correctAnswer = "zhudao",
+        keyboardKeys = listOf("z", "h", "u", "d", "a", "o", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "主导"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bersemangat maju",
+        sentenceWithBlank = "上进 (________)",
+        targetHanzi = "上进",
+        targetPinyin = "shàngjìn",
+        correctAnswer = "shangjin",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "上进"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 是 个 非常 上进 的 年轻人",
+        targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
+        targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
+        options = listOf(
+            "Dia adalah anak muda yang sangat bersemangat untuk maju.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
+        audioToSpeak = "他是个非常上进的年轻人。"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新 职员 入职 前 需要 参加 岗前 培训",
+        targetPinyin = "Xīn zhíyuán rùzhí qián xūyào cānjiā gǎngqián péixùn",
+        targetTranslation = "Pegawai baru perlu mengikuti pelatihan sebelum mulai bekerja.",
+        options = listOf(
+            "Pegawai baru perlu mengikuti pelatihan sebelum mulai bekerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pegawai baru perlu mengikuti pelatihan sebelum mulai bekerja.",
+        audioToSpeak = "新职员入职前需要参加岗前培训。"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 是 个 非常 上进 的 年轻人",
+        targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
+        targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
+        sentenceWithBlank = "Dia adalah anak muda yang sangat bersemangat untuk maju. (arti 主导 = ________)",
+        options = listOf("memimpin", "pegawai", "bersemangat maju", "mengunjungi (formal)"),
+        correctAnswer = "memimpin",
+        audioToSpeak = "他是个非常上进的年轻人。"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
+        targetHanzi = "他 是 个 非常 上进 的 年轻人",
+        targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
+        wordChips = listOf("他:Tā", "是:shì", "个:gè", "非常:fēicháng", "上进:shàngjìn", "的:de", "年轻人:niánqīngrén"),
+        correctAnswer = "他,是,个,非常,上进,的,年轻人",
+        illustrationRes = 0,
+        audioToSpeak = "他是个非常上进的年轻人。"
+    ),
+    Exercise(
+        id = "u243_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pegawai baru perlu mengikuti pelatihan sebelum mulai bekerja.",
+        targetHanzi = "新 职员 入职 前 需要 参加 岗前 培训",
+        targetPinyin = "Xīn zhíyuán rùzhí qián xūyào cānjiā gǎngqián péixùn",
+        wordChips = listOf("新:Xīn", "职员:zhíyuán", "入职:rùzhí", "前:qián", "需要:xūyào", "参加:cānjiā", "岗前:gǎngqián", "培训:péixùn"),
+        correctAnswer = "新,职员,入职,前,需要,参加,岗前,培训",
+        audioToSpeak = "新职员入职前需要参加岗前培训。"
+    )
+)
