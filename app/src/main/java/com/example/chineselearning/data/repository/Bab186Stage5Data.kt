@@ -34,7 +34,7 @@ val bab186Stage5Part1Exercises = listOf(
         correctAnswer = "komedi",
         audioToSpeak = "喜剧",
         pictureOptions = listOf(
-            PictureOption("u186_s5_p1_opt2_1", "komedi", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u186_s5_p1_opt2_1", "komedi", "", R.drawable.art_art_actor, true),
             PictureOption("u186_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u186_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u186_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab186Stage5Part2Exercises = listOf(
         correctAnswer = "komedi",
         audioToSpeak = "喜剧",
         pictureOptions = listOf(
-            PictureOption("u186_s5_p2_opt1_1", "komedi", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u186_s5_p2_opt1_1", "komedi", "", R.drawable.art_art_actor, true),
             PictureOption("u186_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u186_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u186_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

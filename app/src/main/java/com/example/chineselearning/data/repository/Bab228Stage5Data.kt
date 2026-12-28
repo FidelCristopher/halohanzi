@@ -34,7 +34,7 @@ val bab228Stage5Part1Exercises = listOf(
         correctAnswer = "latihan pementasan",
         audioToSpeak = "排练",
         pictureOptions = listOf(
-            PictureOption("u228_s5_p1_opt2_1", "latihan pementasan", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u228_s5_p1_opt2_1", "latihan pementasan", "", R.drawable.art_art_actor, true),
             PictureOption("u228_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u228_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u228_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab228Stage5Part2Exercises = listOf(
         correctAnswer = "latihan pementasan",
         audioToSpeak = "排练",
         pictureOptions = listOf(
-            PictureOption("u228_s5_p2_opt1_1", "latihan pementasan", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u228_s5_p2_opt1_1", "latihan pementasan", "", R.drawable.art_art_actor, true),
             PictureOption("u228_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u228_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u228_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

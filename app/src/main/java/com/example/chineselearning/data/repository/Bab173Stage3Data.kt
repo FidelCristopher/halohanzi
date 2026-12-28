@@ -168,7 +168,7 @@ val bab173Stage3Part2Exercises = listOf(
         correctAnswer = "Gedung teater",
         audioToSpeak = "剧场",
         pictureOptions = listOf(
-            PictureOption("u173_s3_p2_opt2_1", "Gedung teater", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u173_s3_p2_opt2_1", "Gedung teater", "", R.drawable.art_art_actor, true),
             PictureOption("u173_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u173_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u173_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

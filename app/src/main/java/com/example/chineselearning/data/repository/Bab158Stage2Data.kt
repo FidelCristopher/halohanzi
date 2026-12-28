@@ -168,7 +168,7 @@ val bab158Stage2Part2Exercises = listOf(
         correctAnswer = "Sutradara / mengarahkan",
         audioToSpeak = "导演",
         pictureOptions = listOf(
-            PictureOption("u158_s2_p2_opt2_1", "Sutradara / mengarahkan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u158_s2_p2_opt2_1", "Sutradara / mengarahkan", "", R.drawable.art_art_actor, true),
             PictureOption("u158_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u158_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u158_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
