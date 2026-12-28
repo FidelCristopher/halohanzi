@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 241 - Stage 4: Memadukan, Melengkapi & Satu Paket
+ * Kosakata: 搭配 (dāpèi), 配备 (pèibèi), 配套 (pèitào)
+ */
+
+val bab241Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u241_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "搭配",
+        targetPinyin = "dāpèi",
+        targetTranslation = "memadukan / kombinasi",
+        correctAnswer = "memadukan / kombinasi",
+        audioToSpeak = "搭配",
+        pictureOptions = listOf(
+            PictureOption("u241_s4_p1_p1_1", "memadukan / kombinasi", "", R.drawable.art_food_rice, true),
+            PictureOption("u241_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "配备",
+        targetPinyin = "pèibèi",
+        targetTranslation = "melengkapi fasilitas",
+        correctAnswer = "melengkapi fasilitas",
+        audioToSpeak = "配备",
+        pictureOptions = listOf(
+            PictureOption("u241_s4_p1_p2_1", "melengkapi fasilitas", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u241_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u241_s4_p1_q3_1", "搭配", "dāpèi", "memadukan / kombinasi"),
+            MatchPairItem("u241_s4_p1_q3_2", "配备", "pèibèi", "melengkapi fasilitas"),
+            MatchPairItem("u241_s4_p1_q3_3", "分工", "fēngōng", "pembagian kerja"),
+            MatchPairItem("u241_s4_p1_q3_4", "协调", "xiétiáo", "berkoordinasi")
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memadukan / kombinasi",
+        sentenceWithBlank = "搭配 (________)",
+        targetHanzi = "搭配",
+        targetPinyin = "dāpèi",
+        correctAnswer = "dapei",
+        keyboardKeys = listOf("d", "a", "p", "e", "i", "o", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "搭配"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melengkapi fasilitas",
+        sentenceWithBlank = "配备 (________)",
+        targetHanzi = "配备",
+        targetPinyin = "pèibèi",
+        correctAnswer = "peibei",
+        keyboardKeys = listOf("p", "e", "i", "b", "a", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "配备"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这件 衬衫 搭配 牛仔裤 非常 好看",
+        targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        options = listOf(
+            "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每间 教室 都 配备 了 投影仪 和 空调",
+        targetPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
+        targetTranslation = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+        options = listOf(
+            "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+        audioToSpeak = "每间教室都配备了投影仪和空调。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这件 衬衫 搭配 牛仔裤 非常 好看",
+        targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        sentenceWithBlank = "Kemeja ini dipadukan dengan celana jins sangat bagus. (arti 搭配 = ________)",
+        options = listOf("memadukan", "pembagian kerja", "berkoordinasi", "pengawas"),
+        correctAnswer = "memadukan",
+        audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        targetHanzi = "这件 衬衫 搭配 牛仔裤 非常 好看",
+        targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        wordChips = listOf("这件:Zhèjiàn", "衬衫:chènshān", "搭配:dāpèi", "牛仔裤:niúzǎikù", "非常:fēicháng", "好看:hǎokàn"),
+        correctAnswer = "这件,衬衫,搭配,牛仔裤,非常,好看",
+        illustrationRes = 0,
+        audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+        targetHanzi = "每间 教室 都 配备 了 投影仪 和 空调",
+        targetPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
+        wordChips = listOf("每间:Měijiān", "教室:jiàoshì", "都:dōu", "配备:pèibèi", "了:le", "投影仪:tóuyǐngyí", "和:hé", "空调:kōngtiáo"),
+        correctAnswer = "每间,教室,都,配备,了,投影仪,和,空调",
+        audioToSpeak = "每间教室都配备了投影仪和空调。"
+    )
+)
+
+val bab241Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u241_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "配备",
+        targetPinyin = "pèibèi",
+        targetTranslation = "melengkapi fasilitas",
+        correctAnswer = "melengkapi fasilitas",
+        audioToSpeak = "配备",
+        pictureOptions = listOf(
+            PictureOption("u241_s4_p2_p1_1", "melengkapi fasilitas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u241_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "配套",
+        targetPinyin = "pèitào",
+        targetTranslation = "fasilitas pendukung",
+        correctAnswer = "fasilitas pendukung",
+        audioToSpeak = "配套",
+        pictureOptions = listOf(
+            PictureOption("u241_s4_p2_p2_1", "fasilitas pendukung", "", R.drawable.art_edu_study, true),
+            PictureOption("u241_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u241_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u241_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u241_s4_p2_q3_1", "配备", "pèibèi", "melengkapi fasilitas"),
+            MatchPairItem("u241_s4_p2_q3_2", "配套", "pèitào", "fasilitas pendukung"),
+            MatchPairItem("u241_s4_p2_q3_3", "分工", "fēngōng", "pembagian kerja"),
+            MatchPairItem("u241_s4_p2_q3_4", "协调", "xiétiáo", "berkoordinasi")
+        )
+    ),
+    Exercise(
+        id = "u241_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melengkapi fasilitas",
+        sentenceWithBlank = "配备 (________)",
+        targetHanzi = "配备",
+        targetPinyin = "pèibèi",
+        correctAnswer = "peibei",
+        keyboardKeys = listOf("p", "e", "i", "b", "a", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "配备"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "fasilitas pendukung",
+        sentenceWithBlank = "配套 (________)",
+        targetHanzi = "配套",
+        targetPinyin = "pèitào",
+        correctAnswer = "peitao",
+        keyboardKeys = listOf("p", "e", "i", "t", "a", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "配套"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 新小区 周边 的 配套 设施 很 全",
+        targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
+        targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
+        options = listOf(
+            "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
+        audioToSpeak = "这个新小区周边的配套设施很全。"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "饮食 要 注意 荤素 搭配 才 更 健康",
+        targetPinyin = "Yǐnshí yào zhùyì hūnsù dāpèi cái gèng jiànkāng",
+        targetTranslation = "Pola makan harus memadukan sayur dan daging agar lebih sehat.",
+        options = listOf(
+            "Pola makan harus memadukan sayur dan daging agar lebih sehat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pola makan harus memadukan sayur dan daging agar lebih sehat.",
+        audioToSpeak = "饮食要注意荤素搭配才更健康。"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 新小区 周边 的 配套 设施 很 全",
+        targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
+        targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
+        sentenceWithBlank = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap. (arti 配备 = ________)",
+        options = listOf("melengkapi fasilitas", "pembagian kerja", "berkoordinasi", "pengawas"),
+        correctAnswer = "melengkapi fasilitas",
+        audioToSpeak = "这个新小区周边的配套设施很全。"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
+        targetHanzi = "这个 新小区 周边 的 配套 设施 很 全",
+        targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
+        wordChips = listOf("这个:Zhège", "新小区:xīnxiǎoqū", "周边:zhōubiān", "的:de", "配套:pèitào", "设施:shèshī", "很:hěn", "全:quán"),
+        correctAnswer = "这个,新小区,周边,的,配套,设施,很,全",
+        illustrationRes = 0,
+        audioToSpeak = "这个新小区周边的配套设施很全。"
+    ),
+    Exercise(
+        id = "u241_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pola makan harus memadukan sayur dan daging agar lebih sehat.",
+        targetHanzi = "饮食 要 注意 荤素 搭配 才 更 健康",
+        targetPinyin = "Yǐnshí yào zhùyì hūnsù dāpèi cái gèng jiànkāng",
+        wordChips = listOf("饮食:Yǐnshí", "要:yào", "注意:zhùyì", "荤素:hūnsù", "搭配:dāpèi", "才:cái", "更:gèng", "健康:jiànkāng"),
+        correctAnswer = "饮食,要,注意,荤素,搭配,才,更,健康",
+        audioToSpeak = "饮食要注意荤素搭配才更健康。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 245 - Stage 1: Gudang, Menyimpan & Penyimpanan Data
+ * Kosakata: 仓库 (cāngkù), 储存 (chǔcún), 存储 (cúnchǔ)
+ */
+
+val bab245Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u245_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仓库",
+        targetPinyin = "cāngkù",
+        targetTranslation = "gudang",
+        correctAnswer = "gudang",
+        audioToSpeak = "仓库",
+        pictureOptions = listOf(
+            PictureOption("u245_s1_p1_p1_1", "gudang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        targetTranslation = "menyimpan persediaan",
+        correctAnswer = "menyimpan persediaan",
+        audioToSpeak = "储存",
+        pictureOptions = listOf(
+            PictureOption("u245_s1_p1_p2_1", "menyimpan persediaan", "", R.drawable.art_edu_study, true),
+            PictureOption("u245_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s1_p1_q3_1", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s1_p1_q3_2", "储存", "chǔcún", "menyimpan persediaan"),
+            MatchPairItem("u245_s1_p1_q3_3", "存储", "cúnchǔ", "menyimpan data"),
+            MatchPairItem("u245_s1_p1_q3_4", "供应", "gōngyìng", "memasok / persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gudang",
+        sentenceWithBlank = "仓库 (________)",
+        targetHanzi = "仓库",
+        targetPinyin = "cāngkù",
+        correctAnswer = "cangku",
+        keyboardKeys = listOf("c", "a", "n", "g", "k", "u", "e", "i", "o", "b", "d", "h"),
+        audioToSpeak = "仓库"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyimpan persediaan",
+        sentenceWithBlank = "储存 (________)",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        correctAnswer = "chucun",
+        keyboardKeys = listOf("c", "h", "u", "n", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "储存"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这批 货物 昨晚 已经 全部 运进 仓库",
+        targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        options = listOf(
+            "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        audioToSpeak = "这批货物昨晚已经全部运进仓库。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "红酒 最好 储存 在 阴凉 干燥 的 地方",
+        targetPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
+        targetTranslation = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+        options = listOf(
+            "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+        audioToSpeak = "红酒最好储存在阴凉干燥的地方。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这批 货物 昨晚 已经 全部 运进 仓库",
+        targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        sentenceWithBlank = "Barang-barang ini semalam sudah semuanya masuk ke gudang. (arti 仓库 = ________)",
+        options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "memasok"),
+        correctAnswer = "gudang",
+        audioToSpeak = "这批货物昨晚已经全部运进仓库。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        targetHanzi = "这批 货物 昨晚 已经 全部 运进 仓库",
+        targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        wordChips = listOf("这批:Zhèpī", "货物:huòwù", "昨晚:zuówǎn", "已经:yǐjīng", "全部:quánbù", "运进:yùnjìn", "仓库:cāngkù"),
+        correctAnswer = "这批,货物,昨晚,已经,全部,运进,仓库",
+        illustrationRes = 0,
+        audioToSpeak = "这批货物昨晚已经全部运进仓库。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+        targetHanzi = "红酒 最好 储存 在 阴凉 干燥 的 地方",
+        targetPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
+        wordChips = listOf("红酒:Hóngjiǔ", "最好:zuìhǎo", "储存:chǔcún", "在:zài", "阴凉:yīnliáng", "干燥:gānzào", "的:de", "地方:dìfang"),
+        correctAnswer = "红酒,最好,储存,在,阴凉,干燥,的,地方",
+        audioToSpeak = "红酒最好储存在阴凉干燥的地方。"
+    )
+)
+
+val bab245Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u245_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        targetTranslation = "menyimpan persediaan",
+        correctAnswer = "menyimpan persediaan",
+        audioToSpeak = "储存",
+        pictureOptions = listOf(
+            PictureOption("u245_s1_p2_p1_1", "menyimpan persediaan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u245_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "存储",
+        targetPinyin = "cúnchǔ",
+        targetTranslation = "menyimpan data",
+        correctAnswer = "menyimpan data",
+        audioToSpeak = "存储",
+        pictureOptions = listOf(
+            PictureOption("u245_s1_p2_p2_1", "menyimpan data", "", R.drawable.art_two_friends, true),
+            PictureOption("u245_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u245_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u245_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u245_s1_p2_q3_1", "储存", "chǔcún", "menyimpan persediaan"),
+            MatchPairItem("u245_s1_p2_q3_2", "存储", "cúnchǔ", "menyimpan data"),
+            MatchPairItem("u245_s1_p2_q3_3", "仓库", "cāngkù", "gudang"),
+            MatchPairItem("u245_s1_p2_q3_4", "供应", "gōngyìng", "memasok / persediaan")
+        )
+    ),
+    Exercise(
+        id = "u245_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyimpan persediaan",
+        sentenceWithBlank = "储存 (________)",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        correctAnswer = "chucun",
+        keyboardKeys = listOf("c", "h", "u", "n", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "储存"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyimpan data",
+        sentenceWithBlank = "存储 (________)",
+        targetHanzi = "存储",
+        targetPinyin = "cúnchǔ",
+        correctAnswer = "cunchu",
+        keyboardKeys = listOf("c", "u", "n", "h", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "存储"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "云盘 可以 方便 地 存储 照片 和 文档",
+        targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
+        targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
+        options = listOf(
+            "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
+        audioToSpeak = "云盘可以方便地存储照片和文档。"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "手机 存储 空间 快 满了 得 清理 一下",
+        targetPinyin = "Shǒujī cúnchǔ kōngjiān kuài mǎnle děi qīnglǐ yíxià",
+        targetTranslation = "Ruang penyimpanan ponsel hampir penuh, perlu dibersihkan sebentar.",
+        options = listOf(
+            "Ruang penyimpanan ponsel hampir penuh, perlu dibersihkan sebentar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ruang penyimpanan ponsel hampir penuh, perlu dibersihkan sebentar.",
+        audioToSpeak = "手机存储空间快满了得清理一下。"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "云盘 可以 方便 地 存储 照片 和 文档",
+        targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
+        targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
+        sentenceWithBlank = "Penyimpanan awan memudahkan menyimpan foto dan dokumen. (arti 储存 = ________)",
+        options = listOf("menyimpan persediaan", "gudang", "menyimpan data", "memasok"),
+        correctAnswer = "menyimpan persediaan",
+        audioToSpeak = "云盘可以方便地存储照片和文档。"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
+        targetHanzi = "云盘 可以 方便 地 存储 照片 和 文档",
+        targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
+        wordChips = listOf("云盘:Yúnpán", "可以:kěyǐ", "方便:fāngbiàn", "地:de", "存储:cúnchǔ", "照片:zhàopiàn", "和:hé", "文档:wéndàng"),
+        correctAnswer = "云盘,可以,方便,地,存储,照片,和,文档",
+        illustrationRes = 0,
+        audioToSpeak = "云盘可以方便地存储照片和文档。"
+    ),
+    Exercise(
+        id = "u245_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ruang penyimpanan ponsel hampir penuh, perlu dibersihkan sebentar.",
+        targetHanzi = "手机 存储 空间 快 满了 得 清理 一下",
+        targetPinyin = "Shǒujī cúnchǔ kōngjiān kuài mǎnle děi qīnglǐ yíxià",
+        wordChips = listOf("手机:Shǒujī", "存储:cúnchǔ", "空间:kōngjiān", "快:kuài", "满了:mǎnle", "得:děi", "清理:qīnglǐ", "一下:yíxià"),
+        correctAnswer = "手机,存储,空间,快,满了,得,清理,一下",
+        audioToSpeak = "手机存储空间快满了得清理一下。"
+    )
+)
