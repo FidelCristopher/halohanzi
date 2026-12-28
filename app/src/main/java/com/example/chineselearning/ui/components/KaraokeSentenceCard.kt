@@ -100,8 +100,8 @@ fun KaraokeSentenceCard(
 
             Spacer(modifier = Modifier.height(6.dp))
 
-            val (speaker, parsedItems) = remember(sentence.hanzi, sentence.tokens) {
-                parseSentenceItems(sentence.hanzi, sentence.tokens)
+            val (speaker, parsedItems) = remember(sentence.hanzi, sentence.pinyin, sentence.tokens) {
+                parseSentenceItems(sentence.hanzi, sentence.pinyin, sentence.tokens)
             }
 
             // Ruby Pinyin Text Flow (Character & Token Aligned)
@@ -152,12 +152,100 @@ fun KaraokeSentenceCard(
     }
 }
 
-private sealed interface SentenceItem {
+internal sealed interface SentenceItem {
     data class Token(val token: WordToken, val trailingPunct: String = "") : SentenceItem
     data class Punct(val text: String) : SentenceItem
 }
 
-private fun parseSentenceItems(hanzi: String, tokens: List<WordToken>): Pair<String?, List<SentenceItem>> {
+internal fun isCjkHanzi(c: Char): Boolean = c in '\u4e00'..'\u9fff'
+
+/**
+ * Extracts pure Mandarin pinyin syllables from a full sentence pinyin string,
+ * ignoring punctuation and literal digits/non-pinyin tokens.
+ */
+internal fun extractSentencePinyinSyllables(pinyin: String): List<String> {
+    if (pinyin.isBlank()) return emptyList()
+    // Replace punctuation with spaces, keep letters, tone-marked vowels, apostrophes, and digits
+    val cleaned = pinyin
+        .replace(Regex("[^\\p{L}\\d\\s'’]+"), " ")
+        .trim()
+    if (cleaned.isEmpty()) return emptyList()
+
+    val rawTokens = cleaned.split(Regex("\\s+")).filter { it.isNotBlank() }
+    val syllables = mutableListOf<String>()
+    for (tok in rawTokens) {
+        // Skip pure numbers (e.g. "2025", "38", "1513" if written as digits in pinyin)
+        if (tok.all { it.isDigit() }) continue
+        // Split mixed digit+letter or concatenated syllables
+        val letterParts = Regex("[\\p{L}'’]+").findAll(tok).map { it.value }.toList()
+        for (part in letterParts) {
+            val split = PinyinSyllableSplitter.splitSyllables(part)
+            if (split.isNotEmpty()) {
+                syllables.addAll(split)
+            } else {
+                syllables.add(part)
+            }
+        }
+    }
+    return syllables
+}
+
+/**
+ * Aligns [sentencePinyin] syllables to each character index in [body].
+ * Handles both:
+ *  - digits spelled out as pinyin syllables (e.g. "1513号房" <-> "yī wǔ yī sān hào fáng")
+ *  - digits kept as literal numbers in pinyin (e.g. "2025年" <-> "2025 nián")
+ */
+internal fun alignPinyinToBody(body: String, sentencePinyin: String): Array<String> {
+    val result = Array(body.length) { "" }
+    if (body.isEmpty() || sentencePinyin.isBlank()) return result
+
+    val syllables = extractSentencePinyinSyllables(sentencePinyin)
+    if (syllables.isEmpty()) return result
+
+    val hanziIndices = mutableListOf<Int>()
+    val hanziAndDigitIndices = mutableListOf<Int>()
+    for (i in body.indices) {
+        val c = body[i]
+        if (isCjkHanzi(c)) {
+            hanziIndices.add(i)
+            hanziAndDigitIndices.add(i)
+        } else if (c.isDigit()) {
+            hanziAndDigitIndices.add(i)
+        }
+    }
+
+    // Case 1: Exact match with Hanzi + digits (e.g. "1513号房..." -> "yī wǔ yī sān hào fáng...")
+    if (syllables.size == hanziAndDigitIndices.size) {
+        for (k in hanziAndDigitIndices.indices) {
+            result[hanziAndDigitIndices[k]] = syllables[k]
+        }
+        return result
+    }
+
+    // Case 2: Exact match with Hanzi only (e.g. "2025年" -> "2025 nián")
+    if (syllables.size == hanziIndices.size) {
+        for (k in hanziIndices.indices) {
+            result[hanziIndices[k]] = syllables[k]
+        }
+        return result
+    }
+
+    // Case 3: Approximate alignment (handles Latin words like "Punch"/"AA" or minor count drift)
+    val includeDigits = syllables.size > hanziIndices.size
+    val targetIndices = if (includeDigits) hanziAndDigitIndices else hanziIndices
+    val count = minOf(syllables.size, targetIndices.size)
+    for (k in 0 until count) {
+        result[targetIndices[k]] = syllables[k]
+    }
+    return result
+}
+
+internal fun parseSentenceItems(
+    hanzi: String,
+    pinyin: String = "",
+    tokens: List<WordToken>
+): Pair<String?, List<SentenceItem>> {
     val trimmed = hanzi.trim()
     var speaker: String? = null
     var startIdx = 0
@@ -169,69 +257,90 @@ private fun parseSentenceItems(hanzi: String, tokens: List<WordToken>): Pair<Str
         startIdx = match.range.last + 1
     }
 
-    val items = mutableListOf<SentenceItem>()
-    var currIdx = startIdx
+    val body = trimmed.substring(startIdx)
+    val cleanPinyin = if (speaker != null) {
+        pinyin.trim().replaceFirst(Regex("^[A-Za-z0-9]+[:：]\\s*"), "")
+    } else {
+        pinyin.trim()
+    }
+    val charPinyins = alignPinyinToBody(body, cleanPinyin)
 
-    for (token in tokens) {
-        val findIdx = trimmed.indexOf(token.hanzi, currIdx)
-        if (findIdx != -1) {
-            if (findIdx > currIdx) {
-                val leadingSegment = trimmed.substring(currIdx, findIdx)
-                splitSegmentIntoItems(leadingSegment, items)
-            }
-            currIdx = findIdx + token.hanzi.length
-
-            val punctBuffer = StringBuilder()
-            while (currIdx < trimmed.length && "，。？！：；”’、…".contains(trimmed[currIdx])) {
-                punctBuffer.append(trimmed[currIdx])
-                currIdx++
-            }
-            items.add(SentenceItem.Token(token, trailingPunct = punctBuffer.toString()))
+    // Build non-overlapping token match map strictly within `body` (never insert orphan tokens)
+    val validTokens = tokens.filter { it.hanzi.isNotBlank() && body.contains(it.hanzi) }
+    val matchedTokenAt = HashMap<Int, WordToken>()
+    var scan = 0
+    while (scan < body.length) {
+        val best = validTokens
+            .filter { body.startsWith(it.hanzi, scan) }
+            .maxByOrNull { it.hanzi.length }
+        if (best != null) {
+            matchedTokenAt[scan] = best
+            scan += best.hanzi.length
         } else {
-            items.add(SentenceItem.Token(token))
+            scan++
         }
     }
 
-    if (currIdx < trimmed.length) {
-        val trailingSegment = trimmed.substring(currIdx)
-        splitSegmentIntoItems(trailingSegment, items)
+    val items = mutableListOf<SentenceItem>()
+    val trailingPunctChars = "，。？！：；”’、…"
+    var i = 0
+    while (i < body.length) {
+        val ch = body[i]
+        if (ch.isWhitespace()) {
+            i++
+            continue
+        }
+
+        val matched = matchedTokenAt[i]
+        if (matched != null) {
+            val endIdx = i + matched.hanzi.length
+            val alignedSlice = (i until endIdx)
+                .map { charPinyins[it] }
+                .filter { it.isNotBlank() }
+                .joinToString(" ")
+            val effectiveToken = if (matched.pinyin.isNotBlank()) {
+                matched
+            } else {
+                matched.copy(pinyin = alignedSlice)
+            }
+            i = endIdx
+            val punctBuf = StringBuilder()
+            while (i < body.length && trailingPunctChars.contains(body[i])) {
+                punctBuf.append(body[i])
+                i++
+            }
+            items.add(SentenceItem.Token(effectiveToken, trailingPunct = punctBuf.toString()))
+        } else if (isCjkHanzi(ch)) {
+            val charStr = ch.toString()
+            val alignedPy = charPinyins[i]
+            val lookup = LearningRepository.findToken(charStr)
+            val effectiveToken = if (alignedPy.isNotBlank()) {
+                lookup.copy(pinyin = alignedPy)
+            } else {
+                lookup
+            }
+            i++
+            val punctBuf = StringBuilder()
+            while (i < body.length && trailingPunctChars.contains(body[i])) {
+                punctBuf.append(body[i])
+                i++
+            }
+            items.add(SentenceItem.Token(effectiveToken, trailingPunct = punctBuf.toString()))
+        } else {
+            // Non-Hanzi run (digits, Latin words, punctuation)
+            val buf = StringBuilder()
+            while (i < body.length && !isCjkHanzi(body[i]) && !body[i].isWhitespace() && !matchedTokenAt.containsKey(i)) {
+                buf.append(body[i])
+                i++
+            }
+            val text = buf.toString().trim()
+            if (text.isNotEmpty()) {
+                items.add(SentenceItem.Punct(text))
+            }
+        }
     }
 
     return Pair(speaker, items)
-}
-
-private fun splitSegmentIntoItems(segment: String, targetList: MutableList<SentenceItem>) {
-    var isChineseMode: Boolean? = null
-    val buffer = StringBuilder()
-
-    fun flush() {
-        if (buffer.isNotEmpty()) {
-            val text = buffer.toString()
-            if (isChineseMode == true) {
-                val token = LearningRepository.findToken(text)
-                targetList.add(SentenceItem.Token(token))
-            } else {
-                val punct = text.trim()
-                if (punct.isNotEmpty()) {
-                    targetList.add(SentenceItem.Punct(punct))
-                }
-            }
-            buffer.clear()
-        }
-    }
-
-    for (char in segment) {
-        if (char.isWhitespace()) {
-            continue
-        }
-        val isChinese = char in '\u4e00'..'\u9fa5'
-        if (isChinese != isChineseMode) {
-            flush()
-            isChineseMode = isChinese
-        }
-        buffer.append(char)
-    }
-    flush()
 }
 
 private fun splitPinyinIntoSyllables(pinyin: String, targetCount: Int): List<String> {
