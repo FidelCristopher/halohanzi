@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab223Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u223_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "融化",
+        targetPinyin = "rónghuà",
+        targetTranslation = "mencair / meleleh",
+        correctAnswer = "mencair / meleleh",
+        audioToSpeak = "融化",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p1_opt1_1", "mencair / meleleh", "", R.drawable.art_gram_future, true),
+            PictureOption("u223_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u223_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u223_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常温",
+        targetPinyin = "chángwēn",
+        targetTranslation = "suhu ruang",
+        correctAnswer = "suhu ruang",
+        audioToSpeak = "常温",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p1_opt2_1", "suhu ruang", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u223_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u223_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u223_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u223_s2_p1_m3_1", "融化", "rónghuà", "mencair / meleleh"),
+            MatchPairItem("u223_s2_p1_m3_2", "常温", "chángwēn", "suhu ruang"),
+            MatchPairItem("u223_s2_p1_m3_3", "变质", "biànzhì", "basi / rusak mutunya")
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mencair / meleleh",
+        sentenceWithBlank = "融化 (________)",
+        targetHanzi = "融化",
+        targetPinyin = "rónghuà",
+        correctAnswer = "ronghua",
+        keyboardKeys = listOf("r", "o", "n", "g", "h", "u", "a", "e", "i", "s", "t", "l"),
+        audioToSpeak = "融化"
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "suhu ruang",
+        sentenceWithBlank = "常温 (________)",
+        targetHanzi = "常温",
+        targetPinyin = "chángwēn",
+        correctAnswer = "changwen",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "w", "e", "i", "o", "u", "s", "t"),
+        audioToSpeak = "常温"
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "天气 转暖 山上 的 积雪 开始 慢慢 融化",
+        targetPinyin = "Tiānqì zhuǎnnuǎn shānshàng de jīxuě kāishǐ mànmàn rónghuà",
+        targetTranslation = "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+        correctAnswer = "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+        audioToSpeak = "天气转暖山上的积雪开始慢慢融化",
+        options = listOf(
+            "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+            "Musim panas sisa makanan harus segera masuk kulkas agar tidak basi.",
+            "Es krim kalau tidak segera dimakan akan meleleh.",
+            "Bepergian ke luar negeri ingat bawa adaptor colokan universal."
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 给 我 一 瓶 常温 的 矿泉水 谢谢",
+        targetPinyin = "Qǐng gěi wǒ yì píng chángwēn de kuàngquánshuǐ xièxie",
+        targetTranslation = "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+        correctAnswer = "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+        illustrationRes = 0,
+        audioToSpeak = "请给我一瓶常温的矿泉水谢谢",
+        options = listOf(
+            "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+            "Performa pendinginan laptop keluaran baru ini sangat unggul.",
+            "Gizi cukup sangat krusial bagi tumbuh kembang fisik remaja.",
+            "Ganti sudut pandang dan ubah pola pikir, masalah jadi sederhana."
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+        targetHanzi = "天气 转暖 山上 的 积雪 开始 慢慢 融化",
+        targetPinyin = "Tiānqì zhuǎnnuǎn shānshàng de jīxuě kāishǐ mànmàn rónghuà",
+        wordChips = listOf("天气:Tiānqì", "转暖:zhuǎnnuǎn", "山上:shānshàng", "的:de", "积雪:jīxuě", "开始:kāishǐ", "慢慢:mànmàn", "融化:rónghuà"),
+        correctAnswer = "天气,转暖,山上,的,积雪,开始,慢慢,融化",
+        illustrationRes = 0,
+        audioToSpeak = "天气转暖山上的积雪开始慢慢融化"
+    ),
+
+    Exercise(
+        id = "u223_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+        targetHanzi = "请 给 我 一 瓶 常温 的 矿泉水 谢谢",
+        targetPinyin = "Qǐng gěi wǒ yì píng chángwēn de kuàngquánshuǐ xièxie",
+        wordChips = listOf("请:Qǐng", "给:gěi", "我:wǒ", "一:yì", "瓶:píng", "常温:chángwēn", "的:de", "矿泉水:kuàngquánshuǐ", "谢谢:xièxie"),
+        correctAnswer = "请,给,我,一,瓶,常温,的,矿泉水,谢谢",
+        audioToSpeak = "请给我一瓶常温的矿泉水谢谢"
+    )
+)
+
+val bab223Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u223_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常温",
+        targetPinyin = "chángwēn",
+        targetTranslation = "suhu ruang",
+        correctAnswer = "suhu ruang",
+        audioToSpeak = "常温",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p2_opt1_1", "suhu ruang", "", R.drawable.art_log_question, true),
+            PictureOption("u223_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u223_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u223_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "变质",
+        targetPinyin = "biànzhì",
+        targetTranslation = "basi / rusak mutunya",
+        correctAnswer = "basi / rusak mutunya",
+        audioToSpeak = "变质",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p2_opt2_1", "basi / rusak mutunya", "", R.drawable.art_cal_today, true),
+            PictureOption("u223_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u223_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u223_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u223_s2_p2_m3_1", "融化", "rónghuà", "mencair / meleleh"),
+            MatchPairItem("u223_s2_p2_m3_2", "常温", "chángwēn", "suhu ruang"),
+            MatchPairItem("u223_s2_p2_m3_3", "变质", "biànzhì", "basi / rusak mutunya")
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "suhu ruang",
+        sentenceWithBlank = "常温 (________)",
+        targetHanzi = "常温",
+        targetPinyin = "chángwēn",
+        correctAnswer = "changwen",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "w", "e", "i", "o", "u", "s", "t"),
+        audioToSpeak = "常温"
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "basi / rusak mutunya",
+        sentenceWithBlank = "变质 (________)",
+        targetHanzi = "变质",
+        targetPinyin = "biànzhì",
+        correctAnswer = "bianzhi",
+        keyboardKeys = listOf("b", "i", "a", "n", "z", "h", "e", "o", "u", "g", "s", "t"),
+        audioToSpeak = "变质"
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "夏天 剩菜 要 及时 放进 冰箱 防止 变质",
+        targetPinyin = "Xiàtiān shèngcài yào jíshí fàngjìn bīngxiāng fángzhǐ biànzhì",
+        targetTranslation = "Musim panas sisa makanan harus segera masuk kulkas agar tidak basi.",
+        correctAnswer = "Musim panas sisa makanan harus segera masuk kulkas agar tidak basi.",
+        audioToSpeak = "夏天剩菜要及时放进冰箱防止变质",
+        options = listOf(
+            "Musim panas sisa makanan harus segera masuk kulkas agar tidak basi.",
+            "Es krim kalau tidak segera dimakan akan meleleh.",
+            "Bepergian ke luar negeri ingat bawa adaptor colokan universal.",
+            "Performa pendinginan laptop keluaran baru ini sangat unggul."
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "冰淇淋 再 不 吃 就 要 融化 了",
+        targetPinyin = "Bīngqílín zài bù chī jiù yào rónghuà le",
+        targetTranslation = "Es krim kalau tidak segera dimakan akan meleleh.",
+        correctAnswer = "Es krim kalau tidak segera dimakan akan meleleh.",
+        illustrationRes = 0,
+        audioToSpeak = "冰淇淋再不吃就要融化了",
+        options = listOf(
+            "Es krim kalau tidak segera dimakan akan meleleh.",
+            "Gizi cukup sangat krusial bagi tumbuh kembang fisik remaja.",
+            "Ganti sudut pandang dan ubah pola pikir, masalah jadi sederhana.",
+            "Eksperimen seru membangkitkan kecintaan anak-anak pada sains."
+        )
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim panas sisa makanan harus segera masuk kulkas agar tidak basi.",
+        targetHanzi = "夏天 剩菜 要 及时 放进 冰箱 防止 变质",
+        targetPinyin = "Xiàtiān shèngcài yào jíshí fàngjìn bīngxiāng fángzhǐ biànzhì",
+        wordChips = listOf("夏天:Xiàtiān", "剩菜:shèngcài", "要:yào", "及时:jíshí", "放进:fàngjìn", "冰箱:bīngxiāng", "防止:fángzhǐ", "变质:biànzhì"),
+        correctAnswer = "夏天,剩菜,要,及时,放进,冰箱,防止,变质",
+        illustrationRes = 0,
+        audioToSpeak = "夏天剩菜要及时放进冰箱防止变质"
+    ),
+
+    Exercise(
+        id = "u223_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Es krim kalau tidak segera dimakan akan meleleh.",
+        targetHanzi = "冰淇淋 再 不 吃 就 要 融化 了",
+        targetPinyin = "Bīngqílín zài bù chī jiù yào rónghuà le",
+        wordChips = listOf("冰淇淋:Bīngqílín", "再:zài", "不:bù", "吃:chī", "就:jiù", "要:yào", "融化:rónghuà", "了:le"),
+        correctAnswer = "冰淇淋,再,不,吃,就,要,融化,了",
+        audioToSpeak = "冰淇淋再不吃就要融化了"
+    )
+)
