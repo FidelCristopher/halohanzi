@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 233 - Stage 5: Kata Bantu: Untai, Tetes & Topi
+ * Kosakata: 串 (chuàn), 滴 (dī), 顶 (dǐng)
+ */
+
+val bab233Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u233_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "串",
+        targetPinyin = "chuàn",
+        targetTranslation = "untai / tusuk",
+        correctAnswer = "untai / tusuk",
+        audioToSpeak = "串",
+        pictureOptions = listOf(
+            PictureOption("u233_s5_p1_p1_1", "untai / tusuk", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u233_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "滴",
+        targetPinyin = "dī",
+        targetTranslation = "tetes",
+        correctAnswer = "tetes",
+        audioToSpeak = "滴",
+        pictureOptions = listOf(
+            PictureOption("u233_s5_p1_p2_1", "tetes", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u233_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s5_p1_q3_1", "串", "chuàn", "untai / tusuk"),
+            MatchPairItem("u233_s5_p1_q3_2", "滴", "dī", "tetes"),
+            MatchPairItem("u233_s5_p1_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s5_p1_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "untai / tusuk",
+        sentenceWithBlank = "串 (________)",
+        targetHanzi = "串",
+        targetPinyin = "chuàn",
+        correctAnswer = "chuan",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "串"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tetes",
+        sentenceWithBlank = "滴 (________)",
+        targetHanzi = "滴",
+        targetPinyin = "dī",
+        correctAnswer = "di",
+        keyboardKeys = listOf("d", "i", "a", "e", "o", "u", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "滴"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 在 夜市 买 了 一 串 糖葫芦",
+        targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
+        options = listOf(
+            "Saya membeli setusuk manisan buah di pasar malam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya membeli setusuk manisan buah di pasar malam.",
+        audioToSpeak = "我在夜市买了一串糖葫芦。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "窗户 上 落 了 几 滴 雨水",
+        targetPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
+        targetTranslation = "Beberapa tetes air hujan jatuh di kaca jendela.",
+        options = listOf(
+            "Beberapa tetes air hujan jatuh di kaca jendela.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Beberapa tetes air hujan jatuh di kaca jendela.",
+        audioToSpeak = "窗户上落了几滴雨水。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 在 夜市 买 了 一 串 糖葫芦",
+        targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
+        sentenceWithBlank = "Saya membeli setusuk manisan buah di pasar malam. (arti 串 = ________)",
+        options = listOf("untai", "mengukur", "menguji", "akurat dan tepat"),
+        correctAnswer = "untai",
+        audioToSpeak = "我在夜市买了一串糖葫芦。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
+        targetHanzi = "我 在 夜市 买 了 一 串 糖葫芦",
+        targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        wordChips = listOf("我:Wǒ", "在:zài", "夜市:yèshì", "买:mǎi", "了:le", "一:yí", "串:chuàn", "糖葫芦:tánghúlu"),
+        correctAnswer = "我,在,夜市,买,了,一,串,糖葫芦",
+        illustrationRes = 0,
+        audioToSpeak = "我在夜市买了一串糖葫芦。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Beberapa tetes air hujan jatuh di kaca jendela.",
+        targetHanzi = "窗户 上 落 了 几 滴 雨水",
+        targetPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
+        wordChips = listOf("窗户:Chuānghu", "上:shàng", "落:luò", "了:le", "几:jǐ", "滴:dī", "雨水:yǔshuǐ"),
+        correctAnswer = "窗户,上,落,了,几,滴,雨水",
+        audioToSpeak = "窗户上落了几滴雨水。"
+    )
+)
+
+val bab233Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u233_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "滴",
+        targetPinyin = "dī",
+        targetTranslation = "tetes",
+        correctAnswer = "tetes",
+        audioToSpeak = "滴",
+        pictureOptions = listOf(
+            PictureOption("u233_s5_p2_p1_1", "tetes", "", R.drawable.art_edu_study, true),
+            PictureOption("u233_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "顶",
+        targetPinyin = "dǐng",
+        targetTranslation = "puncak / buah (topi)",
+        correctAnswer = "puncak / buah (topi)",
+        audioToSpeak = "顶",
+        pictureOptions = listOf(
+            PictureOption("u233_s5_p2_p2_1", "puncak / buah (topi)", "", R.drawable.art_food_cake, true),
+            PictureOption("u233_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u233_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u233_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u233_s5_p2_q3_1", "滴", "dī", "tetes"),
+            MatchPairItem("u233_s5_p2_q3_2", "顶", "dǐng", "puncak / buah (topi)"),
+            MatchPairItem("u233_s5_p2_q3_3", "测量", "cèliáng", "mengukur"),
+            MatchPairItem("u233_s5_p2_q3_4", "检测", "jiǎncè", "menguji / mendeteksi")
+        )
+    ),
+    Exercise(
+        id = "u233_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tetes",
+        sentenceWithBlank = "滴 (________)",
+        targetHanzi = "滴",
+        targetPinyin = "dī",
+        correctAnswer = "di",
+        keyboardKeys = listOf("d", "i", "a", "e", "o", "u", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "滴"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "puncak / buah (topi)",
+        sentenceWithBlank = "顶 (________)",
+        targetHanzi = "顶",
+        targetPinyin = "dǐng",
+        correctAnswer = "ding",
+        keyboardKeys = listOf("d", "i", "n", "g", "a", "e", "o", "u", "b", "h", "j", "l"),
+        audioToSpeak = "顶"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "太阳 很 晒 我 戴了 一顶 草帽",
+        targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
+        targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
+        options = listOf(
+            "Matahari sangat terik, saya memakai sebuah topi jerami.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Matahari sangat terik, saya memakai sebuah topi jerami.",
+        audioToSpeak = "太阳很晒我戴了一顶草帽。"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "桌子上 放着 一 串 家门 钥匙",
+        targetPinyin = "Zhuōzishàng fàngzhe yí chuàn jiāmén yàoshi",
+        targetTranslation = "Di atas meja tergeletak serangkaian kunci pintu rumah.",
+        options = listOf(
+            "Di atas meja tergeletak serangkaian kunci pintu rumah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di atas meja tergeletak serangkaian kunci pintu rumah.",
+        audioToSpeak = "桌子上放着一串家门钥匙。"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "太阳 很 晒 我 戴了 一顶 草帽",
+        targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
+        targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
+        sentenceWithBlank = "Matahari sangat terik, saya memakai sebuah topi jerami. (arti 滴 = ________)",
+        options = listOf("tetes", "mengukur", "menguji", "akurat dan tepat"),
+        correctAnswer = "tetes",
+        audioToSpeak = "太阳很晒我戴了一顶草帽。"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
+        targetHanzi = "太阳 很 晒 我 戴了 一顶 草帽",
+        targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
+        wordChips = listOf("太阳:Tàiyáng", "很:hěn", "晒:shài", "我:wǒ", "戴了:dàile", "一顶:yìdǐng", "草帽:cǎomào"),
+        correctAnswer = "太阳,很,晒,我,戴了,一顶,草帽",
+        illustrationRes = 0,
+        audioToSpeak = "太阳很晒我戴了一顶草帽。"
+    ),
+    Exercise(
+        id = "u233_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di atas meja tergeletak serangkaian kunci pintu rumah.",
+        targetHanzi = "桌子上 放着 一 串 家门 钥匙",
+        targetPinyin = "Zhuōzishàng fàngzhe yí chuàn jiāmén yàoshi",
+        wordChips = listOf("桌子上:Zhuōzishàng", "放着:fàngzhe", "一:yí", "串:chuàn", "家门:jiāmén", "钥匙:yàoshi"),
+        correctAnswer = "桌子上,放着,一,串,家门,钥匙",
+        audioToSpeak = "桌子上放着一串家门钥匙。"
+    )
+)

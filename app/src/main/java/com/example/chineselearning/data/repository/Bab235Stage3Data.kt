@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 235 - Stage 3: Dampak, Sains Populer & Peringkat
+ * Kosakata: 冲击 (chōngjī), 科普 (kēpǔ), 等级 (děngjí)
+ */
+
+val bab235Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u235_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "冲击",
+        targetPinyin = "chōngjī",
+        targetTranslation = "dampak / guncangan",
+        correctAnswer = "dampak / guncangan",
+        audioToSpeak = "冲击",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p1_p1_1", "dampak / guncangan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u235_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "科普",
+        targetPinyin = "kēpǔ",
+        targetTranslation = "edukasi sains populer",
+        correctAnswer = "edukasi sains populer",
+        audioToSpeak = "科普",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p1_p2_1", "edukasi sains populer", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u235_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u235_s3_p1_q3_1", "冲击", "chōngjī", "dampak / guncangan"),
+            MatchPairItem("u235_s3_p1_q3_2", "科普", "kēpǔ", "edukasi sains populer"),
+            MatchPairItem("u235_s3_p1_q3_3", "步骤", "bùzhòu", "langkah / tahapan"),
+            MatchPairItem("u235_s3_p1_q3_4", "初步", "chūbù", "awal / pendahuluan")
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dampak / guncangan",
+        sentenceWithBlank = "冲击 (________)",
+        targetHanzi = "冲击",
+        targetPinyin = "chōngjī",
+        correctAnswer = "chongji",
+        keyboardKeys = listOf("c", "h", "o", "n", "g", "j", "i", "a", "e", "u", "b", "d"),
+        audioToSpeak = "冲击"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "edukasi sains populer",
+        sentenceWithBlank = "科普 (________)",
+        targetHanzi = "科普",
+        targetPinyin = "kēpǔ",
+        correctAnswer = "kepu",
+        keyboardKeys = listOf("k", "e", "p", "u", "a", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "科普"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "网购 给 传统 商店 带来 了 很大 冲击",
+        targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        options = listOf(
+            "Belanja daring membawa dampak besar bagi toko tradisional.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        audioToSpeak = "网购给传统商店带来了很大冲击。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 很 喜欢 看 有趣 的 科普 短视频",
+        targetPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
+        targetTranslation = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+        options = listOf(
+            "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+        audioToSpeak = "我很喜欢看有趣的科普短视频。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "网购 给 传统 商店 带来 了 很大 冲击",
+        targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        sentenceWithBlank = "Belanja daring membawa dampak besar bagi toko tradisional. (arti 冲击 = ________)",
+        options = listOf("dampak", "langkah", "awal", "progres"),
+        correctAnswer = "dampak",
+        audioToSpeak = "网购给传统商店带来了很大冲击。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        targetHanzi = "网购 给 传统 商店 带来 了 很大 冲击",
+        targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        wordChips = listOf("网购:Wǎnggòu", "给:gěi", "传统:chuántǒng", "商店:shāngdiàn", "带来:dàilái", "了:le", "很大:hěndà", "冲击:chōngjī"),
+        correctAnswer = "网购,给,传统,商店,带来,了,很大,冲击",
+        illustrationRes = 0,
+        audioToSpeak = "网购给传统商店带来了很大冲击。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+        targetHanzi = "我 很 喜欢 看 有趣 的 科普 短视频",
+        targetPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
+        wordChips = listOf("我:Wǒ", "很:hěn", "喜欢:xǐhuan", "看:kàn", "有趣:yǒuqù", "的:de", "科普:kēpǔ", "短视频:duǎnshìpín"),
+        correctAnswer = "我,很,喜欢,看,有趣,的,科普,短视频",
+        audioToSpeak = "我很喜欢看有趣的科普短视频。"
+    )
+)
+
+val bab235Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u235_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "科普",
+        targetPinyin = "kēpǔ",
+        targetTranslation = "edukasi sains populer",
+        correctAnswer = "edukasi sains populer",
+        audioToSpeak = "科普",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p2_p1_1", "edukasi sains populer", "", R.drawable.art_edu_study, true),
+            PictureOption("u235_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "等级",
+        targetPinyin = "děngjí",
+        targetTranslation = "tingkatan / peringkat",
+        correctAnswer = "tingkatan / peringkat",
+        audioToSpeak = "等级",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p2_p2_1", "tingkatan / peringkat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u235_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u235_s3_p2_q3_1", "科普", "kēpǔ", "edukasi sains populer"),
+            MatchPairItem("u235_s3_p2_q3_2", "等级", "děngjí", "tingkatan / peringkat"),
+            MatchPairItem("u235_s3_p2_q3_3", "步骤", "bùzhòu", "langkah / tahapan"),
+            MatchPairItem("u235_s3_p2_q3_4", "初步", "chūbù", "awal / pendahuluan")
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "edukasi sains populer",
+        sentenceWithBlank = "科普 (________)",
+        targetHanzi = "科普",
+        targetPinyin = "kēpǔ",
+        correctAnswer = "kepu",
+        keyboardKeys = listOf("k", "e", "p", "u", "a", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "科普"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tingkatan / peringkat",
+        sentenceWithBlank = "等级 (________)",
+        targetHanzi = "等级",
+        targetPinyin = "děngjí",
+        correctAnswer = "dengji",
+        keyboardKeys = listOf("d", "e", "n", "g", "j", "i", "a", "o", "u", "b", "h", "l"),
+        audioToSpeak = "等级"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 茶叶 按 质量 分为 三个 等级",
+        targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
+        targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
+        options = listOf(
+            "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
+        audioToSpeak = "这个茶叶按质量分为三个等级。"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "博物馆 周末 会 举办 免费 科普 讲座",
+        targetPinyin = "Bówùguǎn zhōumò huì jǔbàn miǎnfèi kēpǔ jiǎngzuò",
+        targetTranslation = "Museum akan mengadakan seminar sains populer gratis akhir pekan ini.",
+        options = listOf(
+            "Museum akan mengadakan seminar sains populer gratis akhir pekan ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Museum akan mengadakan seminar sains populer gratis akhir pekan ini.",
+        audioToSpeak = "博物馆周末会举办免费科普讲座。"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 茶叶 按 质量 分为 三个 等级",
+        targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
+        targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
+        sentenceWithBlank = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya. (arti 科普 = ________)",
+        options = listOf("edukasi sains populer", "langkah", "awal", "progres"),
+        correctAnswer = "edukasi sains populer",
+        audioToSpeak = "这个茶叶按质量分为三个等级。"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
+        targetHanzi = "这个 茶叶 按 质量 分为 三个 等级",
+        targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
+        wordChips = listOf("这个:Zhège", "茶叶:cháyè", "按:àn", "质量:zhìliàng", "分为:fēnwéi", "三个:sāngè", "等级:děngjí"),
+        correctAnswer = "这个,茶叶,按,质量,分为,三个,等级",
+        illustrationRes = 0,
+        audioToSpeak = "这个茶叶按质量分为三个等级。"
+    ),
+    Exercise(
+        id = "u235_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Museum akan mengadakan seminar sains populer gratis akhir pekan ini.",
+        targetHanzi = "博物馆 周末 会 举办 免费 科普 讲座",
+        targetPinyin = "Bówùguǎn zhōumò huì jǔbàn miǎnfèi kēpǔ jiǎngzuò",
+        wordChips = listOf("博物馆:Bówùguǎn", "周末:zhōumò", "会:huì", "举办:jǔbàn", "免费:miǎnfèi", "科普:kēpǔ", "讲座:jiǎngzuò"),
+        correctAnswer = "博物馆,周末,会,举办,免费,科普,讲座",
+        audioToSpeak = "博物馆周末会举办免费科普讲座。"
+    )
+)
