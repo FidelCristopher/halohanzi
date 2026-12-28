@@ -17,7 +17,7 @@ val bab209Stage5Part1Exercises = listOf(
         correctAnswer = "mengalami",
         audioToSpeak = "遭到",
         pictureOptions = listOf(
-            PictureOption("u209_s5_p1_opt1_1", "mengalami", "", R.drawable.art_log_question, true),
+            PictureOption("u209_s5_p1_opt1_1", "mengalami", "", R.drawable.art_nature_flower, true),
             PictureOption("u209_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u209_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u209_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

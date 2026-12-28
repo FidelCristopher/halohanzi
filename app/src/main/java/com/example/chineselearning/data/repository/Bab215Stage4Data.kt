@@ -17,7 +17,7 @@ val bab215Stage4Part1Exercises = listOf(
         correctAnswer = "lahir / tercipta",
         audioToSpeak = "诞生",
         pictureOptions = listOf(
-            PictureOption("u215_s4_p1_opt1_1", "lahir / tercipta", "", R.drawable.art_gram_future, true),
+            PictureOption("u215_s4_p1_opt1_1", "lahir / tercipta", "", R.drawable.art_person_murid, true),
             PictureOption("u215_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u215_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u215_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab215Stage4Part1Exercises = listOf(
         correctAnswer = "mengadaptasi (karya)",
         audioToSpeak = "改编",
         pictureOptions = listOf(
-            PictureOption("u215_s4_p1_opt2_1", "mengadaptasi (karya)", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u215_s4_p1_opt2_1", "mengadaptasi (karya)", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u215_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u215_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u215_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab215Stage4Part2Exercises = listOf(
         correctAnswer = "mengadaptasi (karya)",
         audioToSpeak = "改编",
         pictureOptions = listOf(
-            PictureOption("u215_s4_p2_opt1_1", "mengadaptasi (karya)", "", R.drawable.art_log_question, true),
+            PictureOption("u215_s4_p2_opt1_1", "mengadaptasi (karya)", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u215_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u215_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

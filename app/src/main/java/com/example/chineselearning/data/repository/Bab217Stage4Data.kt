@@ -17,7 +17,7 @@ val bab217Stage4Part1Exercises = listOf(
         correctAnswer = "suasana / atmosfer",
         audioToSpeak = "氛围",
         pictureOptions = listOf(
-            PictureOption("u217_s4_p1_opt1_1", "suasana / atmosfer", "", R.drawable.art_med_healthy, true),
+            PictureOption("u217_s4_p1_opt1_1", "suasana / atmosfer", "", R.drawable.art_weather_sunny, true),
             PictureOption("u217_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u217_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u217_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab217Stage4Part1Exercises = listOf(
         correctAnswer = "suasana (acara/ruangan)",
         audioToSpeak = "气氛",
         pictureOptions = listOf(
-            PictureOption("u217_s4_p1_opt2_1", "suasana (acara/ruangan)", "", R.drawable.art_fam_home, true),
+            PictureOption("u217_s4_p1_opt2_1", "suasana (acara/ruangan)", "", R.drawable.art_weather_sunny, true),
             PictureOption("u217_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u217_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u217_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab217Stage4Part2Exercises = listOf(
         correctAnswer = "suasana (acara/ruangan)",
         audioToSpeak = "气氛",
         pictureOptions = listOf(
-            PictureOption("u217_s4_p2_opt1_1", "suasana (acara/ruangan)", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u217_s4_p2_opt1_1", "suasana (acara/ruangan)", "", R.drawable.art_weather_sunny, true),
             PictureOption("u217_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u217_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u217_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab217Stage4Part2Exercises = listOf(
         correctAnswer = "terpapar / terbongkar",
         audioToSpeak = "暴露",
         pictureOptions = listOf(
-            PictureOption("u217_s4_p2_opt2_1", "terpapar / terbongkar", "", R.drawable.art_edu_study, true),
+            PictureOption("u217_s4_p2_opt2_1", "terpapar / terbongkar", "", R.drawable.art_pos_out, true),
             PictureOption("u217_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u217_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u217_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

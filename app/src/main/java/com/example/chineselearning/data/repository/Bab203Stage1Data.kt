@@ -17,7 +17,7 @@ val bab203Stage1Part1Exercises = listOf(
         correctAnswer = "ketertiban / tatanan",
         audioToSpeak = "秩序",
         pictureOptions = listOf(
-            PictureOption("u203_s1_p1_opt1_1", "ketertiban / tatanan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u203_s1_p1_opt1_1", "ketertiban / tatanan", "", R.drawable.art_rel_care, true),
             PictureOption("u203_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u203_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u203_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab203Stage1Part2Exercises = listOf(
         correctAnswer = "menjaga / memelihara",
         audioToSpeak = "维护",
         pictureOptions = listOf(
-            PictureOption("u203_s1_p2_opt2_1", "menjaga / memelihara", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u203_s1_p2_opt2_1", "menjaga / memelihara", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u203_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u203_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u203_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

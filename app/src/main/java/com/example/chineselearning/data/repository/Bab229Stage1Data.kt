@@ -17,7 +17,7 @@ val bab229Stage1Part1Exercises = listOf(
         correctAnswer = "terhubung internet / online",
         audioToSpeak = "联网",
         pictureOptions = listOf(
-            PictureOption("u229_s1_p1_opt1_1", "terhubung internet / online", "", R.drawable.art_etq_bow, true),
+            PictureOption("u229_s1_p1_opt1_1", "terhubung internet / online", "", R.drawable.art_digi_internet, true),
             PictureOption("u229_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u229_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u229_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab229Stage1Part1Exercises = listOf(
         correctAnswer = "jarak jauh (remote)",
         audioToSpeak = "远程",
         pictureOptions = listOf(
-            PictureOption("u229_s1_p1_opt2_1", "jarak jauh (remote)", "", R.drawable.art_etq_gift, true),
+            PictureOption("u229_s1_p1_opt2_1", "jarak jauh (remote)", "", R.drawable.art_work_office, true),
             PictureOption("u229_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u229_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u229_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab229Stage1Part2Exercises = listOf(
         correctAnswer = "jarak jauh (remote)",
         audioToSpeak = "远程",
         pictureOptions = listOf(
-            PictureOption("u229_s1_p2_opt1_1", "jarak jauh (remote)", "", R.drawable.art_gram_future, true),
+            PictureOption("u229_s1_p2_opt1_1", "jarak jauh (remote)", "", R.drawable.art_work_office, true),
             PictureOption("u229_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u229_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u229_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab229Stage1Part2Exercises = listOf(
         correctAnswer = "jaring / jaringan internet",
         audioToSpeak = "网",
         pictureOptions = listOf(
-            PictureOption("u229_s1_p2_opt2_1", "jaring / jaringan internet", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u229_s1_p2_opt2_1", "jaring / jaringan internet", "", R.drawable.art_digi_internet, true),
             PictureOption("u229_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u229_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u229_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

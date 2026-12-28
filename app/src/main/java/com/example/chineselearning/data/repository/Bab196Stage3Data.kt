@@ -17,7 +17,7 @@ val bab196Stage3Part1Exercises = listOf(
         correctAnswer = "anggota keluarga",
         audioToSpeak = "家属",
         pictureOptions = listOf(
-            PictureOption("u196_s3_p1_opt1_1", "anggota keluarga", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u196_s3_p1_opt1_1", "anggota keluarga", "", R.drawable.art_fam_home, true),
             PictureOption("u196_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u196_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u196_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab196Stage3Part1Exercises = listOf(
         correctAnswer = "kampung halaman",
         audioToSpeak = "家园",
         pictureOptions = listOf(
-            PictureOption("u196_s3_p1_opt2_1", "kampung halaman", "", R.drawable.art_log_question, true),
+            PictureOption("u196_s3_p1_opt2_1", "kampung halaman", "", R.drawable.art_fam_home, true),
             PictureOption("u196_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u196_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u196_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab196Stage3Part2Exercises = listOf(
         correctAnswer = "kampung halaman",
         audioToSpeak = "家园",
         pictureOptions = listOf(
-            PictureOption("u196_s3_p2_opt1_1", "kampung halaman", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u196_s3_p2_opt1_1", "kampung halaman", "", R.drawable.art_fam_home, true),
             PictureOption("u196_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u196_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u196_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

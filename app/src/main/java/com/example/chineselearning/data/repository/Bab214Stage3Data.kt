@@ -17,7 +17,7 @@ val bab214Stage3Part1Exercises = listOf(
         correctAnswer = "senyuman",
         audioToSpeak = "笑容",
         pictureOptions = listOf(
-            PictureOption("u214_s3_p1_opt1_1", "senyuman", "", R.drawable.art_edu_study, true),
+            PictureOption("u214_s3_p1_opt1_1", "senyuman", "", R.drawable.art_body_face, true),
             PictureOption("u214_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u214_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u214_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab214Stage3Part1Exercises = listOf(
         correctAnswer = "tepat / pas / sesuai",
         audioToSpeak = "恰当",
         pictureOptions = listOf(
-            PictureOption("u214_s3_p1_opt2_1", "tepat / pas / sesuai", "", R.drawable.art_edu_school, true),
+            PictureOption("u214_s3_p1_opt2_1", "tepat / pas / sesuai", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u214_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u214_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u214_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab214Stage3Part2Exercises = listOf(
         correctAnswer = "tepat / pas / sesuai",
         audioToSpeak = "恰当",
         pictureOptions = listOf(
-            PictureOption("u214_s3_p2_opt1_1", "tepat / pas / sesuai", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u214_s3_p2_opt1_1", "tepat / pas / sesuai", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u214_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u214_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u214_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab214Stage3Part2Exercises = listOf(
         correctAnswer = "cenderung / kecenderungan",
         audioToSpeak = "倾向",
         pictureOptions = listOf(
-            PictureOption("u214_s3_p2_opt2_1", "cenderung / kecenderungan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u214_s3_p2_opt2_1", "cenderung / kecenderungan", "", R.drawable.art_gram_future, true),
             PictureOption("u214_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u214_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u214_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

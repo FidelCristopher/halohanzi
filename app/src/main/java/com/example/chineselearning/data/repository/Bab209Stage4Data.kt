@@ -17,7 +17,7 @@ val bab209Stage4Part1Exercises = listOf(
         correctAnswer = "jawaban / balasan resmi",
         audioToSpeak = "答复",
         pictureOptions = listOf(
-            PictureOption("u209_s4_p1_opt1_1", "jawaban / balasan resmi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u209_s4_p1_opt1_1", "jawaban / balasan resmi", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u209_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u209_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u209_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab209Stage4Part1Exercises = listOf(
         correctAnswer = "dapat / berhasil terlaksana",
         audioToSpeak = "得以",
         pictureOptions = listOf(
-            PictureOption("u209_s4_p1_opt2_1", "dapat / berhasil terlaksana", "", R.drawable.art_etq_bow, true),
+            PictureOption("u209_s4_p1_opt2_1", "dapat / berhasil terlaksana", "", R.drawable.art_eval_trophy, true),
             PictureOption("u209_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u209_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u209_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab209Stage4Part2Exercises = listOf(
         correctAnswer = "dapat / berhasil terlaksana",
         audioToSpeak = "得以",
         pictureOptions = listOf(
-            PictureOption("u209_s4_p2_opt1_1", "dapat / berhasil terlaksana", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u209_s4_p2_opt1_1", "dapat / berhasil terlaksana", "", R.drawable.art_eval_trophy, true),
             PictureOption("u209_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u209_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u209_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab209Stage4Part2Exercises = listOf(
         correctAnswer = "berusaha / mencoba",
         audioToSpeak = "试图",
         pictureOptions = listOf(
-            PictureOption("u209_s4_p2_opt2_1", "berusaha / mencoba", "", R.drawable.art_gram_future, true),
+            PictureOption("u209_s4_p2_opt2_1", "berusaha / mencoba", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u209_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u209_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u209_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

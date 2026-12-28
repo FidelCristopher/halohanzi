@@ -17,7 +17,7 @@ val bab215Stage3Part1Exercises = listOf(
         correctAnswer = "cocok / sesuai",
         audioToSpeak = "适宜",
         pictureOptions = listOf(
-            PictureOption("u215_s3_p1_opt1_1", "cocok / sesuai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u215_s3_p1_opt1_1", "cocok / sesuai", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u215_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u215_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u215_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab215Stage3Part2Exercises = listOf(
         correctAnswer = "yang sesuai / terkait",
         audioToSpeak = "相应",
         pictureOptions = listOf(
-            PictureOption("u215_s3_p2_opt1_1", "yang sesuai / terkait", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u215_s3_p2_opt1_1", "yang sesuai / terkait", "", R.drawable.art_digi_camera, true),
             PictureOption("u215_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u215_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u215_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab215Stage3Part2Exercises = listOf(
         correctAnswer = "bersatu / kompak",
         audioToSpeak = "团结",
         pictureOptions = listOf(
-            PictureOption("u215_s3_p2_opt2_1", "bersatu / kompak", "", R.drawable.art_etq_bow, true),
+            PictureOption("u215_s3_p2_opt2_1", "bersatu / kompak", "", R.drawable.art_two_friends, true),
             PictureOption("u215_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u215_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

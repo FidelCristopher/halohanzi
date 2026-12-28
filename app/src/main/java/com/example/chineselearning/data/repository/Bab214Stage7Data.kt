@@ -17,7 +17,7 @@ val bab214Stage7Part1Exercises = listOf(
         correctAnswer = "Amerika Utara",
         audioToSpeak = "北美洲",
         pictureOptions = listOf(
-            PictureOption("u214_s7_p1_opt1_1", "Amerika Utara", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u214_s7_p1_opt1_1", "Amerika Utara", "", R.drawable.art_tour_travel, true),
             PictureOption("u214_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u214_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u214_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab214Stage7Part1Exercises = listOf(
         correctAnswer = "Amerika Selatan",
         audioToSpeak = "南美洲",
         pictureOptions = listOf(
-            PictureOption("u214_s7_p1_opt2_1", "Amerika Selatan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u214_s7_p1_opt2_1", "Amerika Selatan", "", R.drawable.art_tour_travel, true),
             PictureOption("u214_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u214_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u214_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab214Stage7Part2Exercises = listOf(
         correctAnswer = "Amerika Selatan",
         audioToSpeak = "南美洲",
         pictureOptions = listOf(
-            PictureOption("u214_s7_p2_opt1_1", "Amerika Selatan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u214_s7_p2_opt1_1", "Amerika Selatan", "", R.drawable.art_tour_travel, true),
             PictureOption("u214_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u214_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u214_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

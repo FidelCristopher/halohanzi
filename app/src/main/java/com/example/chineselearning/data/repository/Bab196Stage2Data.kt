@@ -17,7 +17,7 @@ val bab196Stage2Part1Exercises = listOf(
         correctAnswer = "orang yang lebih tua / tetua",
         audioToSpeak = "长辈",
         pictureOptions = listOf(
-            PictureOption("u196_s2_p1_opt1_1", "orang yang lebih tua / tetua", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u196_s2_p1_opt1_1", "orang yang lebih tua / tetua", "", R.drawable.art_fam_father, true),
             PictureOption("u196_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u196_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u196_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab196Stage2Part1Exercises = listOf(
         correctAnswer = "leluhur / nenek moyang",
         audioToSpeak = "祖先",
         pictureOptions = listOf(
-            PictureOption("u196_s2_p1_opt2_1", "leluhur / nenek moyang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u196_s2_p1_opt2_1", "leluhur / nenek moyang", "", R.drawable.art_fam_father, true),
             PictureOption("u196_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u196_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u196_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab196Stage2Part2Exercises = listOf(
         correctAnswer = "leluhur / nenek moyang",
         audioToSpeak = "祖先",
         pictureOptions = listOf(
-            PictureOption("u196_s2_p2_opt1_1", "leluhur / nenek moyang", "", R.drawable.art_etq_gift, true),
+            PictureOption("u196_s2_p2_opt1_1", "leluhur / nenek moyang", "", R.drawable.art_fam_father, true),
             PictureOption("u196_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u196_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u196_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab196Stage2Part2Exercises = listOf(
         correctAnswer = "keturunan / generasi penerus",
         audioToSpeak = "后代",
         pictureOptions = listOf(
-            PictureOption("u196_s2_p2_opt2_1", "keturunan / generasi penerus", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u196_s2_p2_opt2_1", "keturunan / generasi penerus", "", R.drawable.art_pos_down, true),
             PictureOption("u196_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u196_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u196_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

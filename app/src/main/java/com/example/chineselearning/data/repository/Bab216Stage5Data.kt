@@ -17,7 +17,7 @@ val bab216Stage5Part1Exercises = listOf(
         correctAnswer = "semula / awalnya",
         audioToSpeak = "原本",
         pictureOptions = listOf(
-            PictureOption("u216_s5_p1_opt1_1", "semula / awalnya", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u216_s5_p1_opt1_1", "semula / awalnya", "", R.drawable.art_pos_front, true),
             PictureOption("u216_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u216_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u216_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab216Stage5Part1Exercises = listOf(
         correctAnswer = "sebelumnya / dulu",
         audioToSpeak = "原先",
         pictureOptions = listOf(
-            PictureOption("u216_s5_p1_opt2_1", "sebelumnya / dulu", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u216_s5_p1_opt2_1", "sebelumnya / dulu", "", R.drawable.art_pos_front, true),
             PictureOption("u216_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u216_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u216_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab216Stage5Part2Exercises = listOf(
         correctAnswer = "sebelumnya / dulu",
         audioToSpeak = "原先",
         pictureOptions = listOf(
-            PictureOption("u216_s5_p2_opt1_1", "sebelumnya / dulu", "", R.drawable.art_edu_school, true),
+            PictureOption("u216_s5_p2_opt1_1", "sebelumnya / dulu", "", R.drawable.art_pos_front, true),
             PictureOption("u216_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u216_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u216_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab216Stage5Part2Exercises = listOf(
         correctAnswer = "tergesa-gesa / buru-buru",
         audioToSpeak = "匆匆",
         pictureOptions = listOf(
-            PictureOption("u216_s5_p2_opt2_1", "tergesa-gesa / buru-buru", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u216_s5_p2_opt2_1", "tergesa-gesa / buru-buru", "", R.drawable.art_trans_go, true),
             PictureOption("u216_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u216_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u216_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

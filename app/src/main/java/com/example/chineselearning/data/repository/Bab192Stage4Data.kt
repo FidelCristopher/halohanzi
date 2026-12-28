@@ -17,7 +17,7 @@ val bab192Stage4Part1Exercises = listOf(
         correctAnswer = "alami / natural",
         audioToSpeak = "天然",
         pictureOptions = listOf(
-            PictureOption("u192_s4_p1_opt1_1", "alami / natural", "", R.drawable.art_edu_school, true),
+            PictureOption("u192_s4_p1_opt1_1", "alami / natural", "", R.drawable.art_weather_sunny, true),
             PictureOption("u192_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u192_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u192_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab192Stage4Part2Exercises = listOf(
         correctAnswer = "seluruh dunia",
         audioToSpeak = "天下",
         pictureOptions = listOf(
-            PictureOption("u192_s4_p2_opt2_1", "seluruh dunia", "", R.drawable.art_digi_internet, true),
+            PictureOption("u192_s4_p2_opt2_1", "seluruh dunia", "", R.drawable.art_weather_sunny, true),
             PictureOption("u192_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u192_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u192_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

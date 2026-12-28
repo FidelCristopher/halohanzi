@@ -17,7 +17,7 @@ val bab193Stage6Part1Exercises = listOf(
         correctAnswer = "menghindar / berteduh",
         audioToSpeak = "避",
         pictureOptions = listOf(
-            PictureOption("u193_s6_p1_opt1_1", "menghindar / berteduh", "", R.drawable.art_rel_couple, true),
+            PictureOption("u193_s6_p1_opt1_1", "menghindar / berteduh", "", R.drawable.art_cloth_umbrella, true),
             PictureOption("u193_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u193_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u193_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab193Stage6Part2Exercises = listOf(
         correctAnswer = "menjadi",
         audioToSpeak = "成",
         pictureOptions = listOf(
-            PictureOption("u193_s6_p2_opt2_1", "menjadi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u193_s6_p2_opt2_1", "menjadi", "", R.drawable.art_eval_trophy, true),
             PictureOption("u193_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u193_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u193_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

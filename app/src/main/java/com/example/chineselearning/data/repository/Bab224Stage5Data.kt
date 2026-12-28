@@ -34,7 +34,7 @@ val bab224Stage5Part1Exercises = listOf(
         correctAnswer = "tahap akhir / pascaproduksi",
         audioToSpeak = "后期",
         pictureOptions = listOf(
-            PictureOption("u224_s5_p1_opt2_1", "tahap akhir / pascaproduksi", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u224_s5_p1_opt2_1", "tahap akhir / pascaproduksi", "", R.drawable.art_calendar_clock, true),
             PictureOption("u224_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u224_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u224_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab224Stage5Part2Exercises = listOf(
         correctAnswer = "tahap akhir / pascaproduksi",
         audioToSpeak = "后期",
         pictureOptions = listOf(
-            PictureOption("u224_s5_p2_opt1_1", "tahap akhir / pascaproduksi", "", R.drawable.art_log_question, true),
+            PictureOption("u224_s5_p2_opt1_1", "tahap akhir / pascaproduksi", "", R.drawable.art_calendar_clock, true),
             PictureOption("u224_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u224_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u224_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab224Stage5Part2Exercises = listOf(
         correctAnswer = "ke depannya / mundur",
         audioToSpeak = "往后",
         pictureOptions = listOf(
-            PictureOption("u224_s5_p2_opt2_1", "ke depannya / mundur", "", R.drawable.art_cal_today, true),
+            PictureOption("u224_s5_p2_opt2_1", "ke depannya / mundur", "", R.drawable.art_gram_future, true),
             PictureOption("u224_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u224_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u224_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

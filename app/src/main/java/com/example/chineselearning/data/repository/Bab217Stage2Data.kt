@@ -17,7 +17,7 @@ val bab217Stage2Part1Exercises = listOf(
         correctAnswer = "guntur / petir",
         audioToSpeak = "雷",
         pictureOptions = listOf(
-            PictureOption("u217_s2_p1_opt1_1", "guntur / petir", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u217_s2_p1_opt1_1", "guntur / petir", "", R.drawable.art_weather_sunny, true),
             PictureOption("u217_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u217_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u217_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab217Stage2Part1Exercises = listOf(
         correctAnswer = "angin dan hujan / cobaan",
         audioToSpeak = "风雨",
         pictureOptions = listOf(
-            PictureOption("u217_s2_p1_opt2_1", "angin dan hujan / cobaan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u217_s2_p1_opt2_1", "angin dan hujan / cobaan", "", R.drawable.art_weather_rain, true),
             PictureOption("u217_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u217_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u217_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab217Stage2Part2Exercises = listOf(
         correctAnswer = "angin dan hujan / cobaan",
         audioToSpeak = "风雨",
         pictureOptions = listOf(
-            PictureOption("u217_s2_p2_opt1_1", "angin dan hujan / cobaan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u217_s2_p2_opt1_1", "angin dan hujan / cobaan", "", R.drawable.art_weather_rain, true),
             PictureOption("u217_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u217_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u217_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab217Stage2Part2Exercises = listOf(
         correctAnswer = "kering / kemarau",
         audioToSpeak = "干旱",
         pictureOptions = listOf(
-            PictureOption("u217_s2_p2_opt2_1", "kering / kemarau", "", R.drawable.art_gram_future, true),
+            PictureOption("u217_s2_p2_opt2_1", "kering / kemarau", "", R.drawable.art_weather_hot, true),
             PictureOption("u217_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u217_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u217_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

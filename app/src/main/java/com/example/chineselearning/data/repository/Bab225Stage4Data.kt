@@ -17,7 +17,7 @@ val bab225Stage4Part1Exercises = listOf(
         correctAnswer = "cahaya bulan",
         audioToSpeak = "月光",
         pictureOptions = listOf(
-            PictureOption("u225_s4_p1_opt1_1", "cahaya bulan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u225_s4_p1_opt1_1", "cahaya bulan", "", R.drawable.art_sun_morning, true),
             PictureOption("u225_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u225_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u225_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab225Stage4Part1Exercises = listOf(
         correctAnswer = "bersinar / bercahaya",
         audioToSpeak = "发光",
         pictureOptions = listOf(
-            PictureOption("u225_s4_p1_opt2_1", "bersinar / bercahaya", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u225_s4_p1_opt2_1", "bersinar / bercahaya", "", R.drawable.art_sun_morning, true),
             PictureOption("u225_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u225_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u225_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab225Stage4Part2Exercises = listOf(
         correctAnswer = "bersinar / bercahaya",
         audioToSpeak = "发光",
         pictureOptions = listOf(
-            PictureOption("u225_s4_p2_opt1_1", "bersinar / bercahaya", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u225_s4_p2_opt1_1", "bersinar / bercahaya", "", R.drawable.art_sun_morning, true),
             PictureOption("u225_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u225_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u225_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab225Stage4Part2Exercises = listOf(
         correctAnswer = "waktu / masa",
         audioToSpeak = "时光",
         pictureOptions = listOf(
-            PictureOption("u225_s4_p2_opt2_1", "waktu / masa", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u225_s4_p2_opt2_1", "waktu / masa", "", R.drawable.art_time_clock, true),
             PictureOption("u225_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u225_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u225_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

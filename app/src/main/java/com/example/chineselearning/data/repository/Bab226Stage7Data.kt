@@ -17,7 +17,7 @@ val bab226Stage7Part1Exercises = listOf(
         correctAnswer = "lembap",
         audioToSpeak = "潮湿",
         pictureOptions = listOf(
-            PictureOption("u226_s7_p1_opt1_1", "lembap", "", R.drawable.art_etq_gift, true),
+            PictureOption("u226_s7_p1_opt1_1", "lembap", "", R.drawable.art_weather_rain, true),
             PictureOption("u226_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u226_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u226_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,8 +34,8 @@ val bab226Stage7Part1Exercises = listOf(
         correctAnswer = "ronde",
         audioToSpeak = "汤圆",
         pictureOptions = listOf(
-            PictureOption("u226_s7_p1_opt2_1", "ronde", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u226_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u226_s7_p1_opt2_1", "ronde", "", R.drawable.art_food_rice, true),
+            PictureOption("u226_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_cake, false),
             PictureOption("u226_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u226_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -150,7 +150,7 @@ val bab226Stage7Part2Exercises = listOf(
         correctAnswer = "ronde",
         audioToSpeak = "汤圆",
         pictureOptions = listOf(
-            PictureOption("u226_s7_p2_opt1_1", "ronde", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u226_s7_p2_opt1_1", "ronde", "", R.drawable.art_food_rice, true),
             PictureOption("u226_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u226_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u226_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

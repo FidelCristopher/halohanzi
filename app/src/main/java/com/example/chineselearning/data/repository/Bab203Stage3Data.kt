@@ -17,7 +17,7 @@ val bab203Stage3Part1Exercises = listOf(
         correctAnswer = "kacau / semrawut",
         audioToSpeak = "混乱",
         pictureOptions = listOf(
-            PictureOption("u203_s3_p1_opt1_1", "kacau / semrawut", "", R.drawable.art_fam_home, true),
+            PictureOption("u203_s3_p1_opt1_1", "kacau / semrawut", "", R.drawable.art_mod_wrong, true),
             PictureOption("u203_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u203_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u203_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab203Stage3Part1Exercises = listOf(
         correctAnswer = "berbahaya / nyaris",
         audioToSpeak = "险",
         pictureOptions = listOf(
-            PictureOption("u203_s3_p1_opt2_1", "berbahaya / nyaris", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u203_s3_p1_opt2_1", "berbahaya / nyaris", "", R.drawable.art_mod_wrong, true),
             PictureOption("u203_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u203_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u203_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab203Stage3Part2Exercises = listOf(
         correctAnswer = "berbahaya / nyaris",
         audioToSpeak = "险",
         pictureOptions = listOf(
-            PictureOption("u203_s3_p2_opt1_1", "berbahaya / nyaris", "", R.drawable.art_edu_study, true),
+            PictureOption("u203_s3_p2_opt1_1", "berbahaya / nyaris", "", R.drawable.art_mod_wrong, true),
             PictureOption("u203_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u203_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab203Stage3Part2Exercises = listOf(
         correctAnswer = "tersembunyi / menyembunyikan",
         audioToSpeak = "隐藏",
         pictureOptions = listOf(
-            PictureOption("u203_s3_p2_opt2_1", "tersembunyi / menyembunyikan", "", R.drawable.art_edu_school, true),
+            PictureOption("u203_s3_p2_opt2_1", "tersembunyi / menyembunyikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u203_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u203_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u203_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

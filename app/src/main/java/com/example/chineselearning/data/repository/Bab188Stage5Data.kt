@@ -17,7 +17,7 @@ val bab188Stage5Part1Exercises = listOf(
         correctAnswer = "kehilangan",
         audioToSpeak = "丧失",
         pictureOptions = listOf(
-            PictureOption("u188_s5_p1_opt1_1", "kehilangan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u188_s5_p1_opt1_1", "kehilangan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u188_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u188_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u188_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab188Stage5Part1Exercises = listOf(
         correctAnswer = "fokus / pusat perhatian",
         audioToSpeak = "焦点",
         pictureOptions = listOf(
-            PictureOption("u188_s5_p1_opt2_1", "fokus / pusat perhatian", "", R.drawable.art_log_question, true),
+            PictureOption("u188_s5_p1_opt2_1", "fokus / pusat perhatian", "", R.drawable.art_time_clock, true),
             PictureOption("u188_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u188_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u188_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab188Stage5Part2Exercises = listOf(
         correctAnswer = "fokus / pusat perhatian",
         audioToSpeak = "焦点",
         pictureOptions = listOf(
-            PictureOption("u188_s5_p2_opt1_1", "fokus / pusat perhatian", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u188_s5_p2_opt1_1", "fokus / pusat perhatian", "", R.drawable.art_time_clock, true),
             PictureOption("u188_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u188_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u188_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab188Stage5Part2Exercises = listOf(
         correctAnswer = "mengurangi stres",
         audioToSpeak = "减压",
         pictureOptions = listOf(
-            PictureOption("u188_s5_p2_opt2_1", "mengurangi stres", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u188_s5_p2_opt2_1", "mengurangi stres", "", R.drawable.art_med_headache, true),
             PictureOption("u188_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u188_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u188_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

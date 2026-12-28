@@ -17,7 +17,7 @@ val bab226Stage6Part1Exercises = listOf(
         correctAnswer = "akhirnya (lega)",
         audioToSpeak = "总算",
         pictureOptions = listOf(
-            PictureOption("u226_s6_p1_opt1_1", "akhirnya (lega)", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u226_s6_p1_opt1_1", "akhirnya (lega)", "", R.drawable.art_work_gentleman, true),
             PictureOption("u226_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u226_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u226_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab226Stage6Part1Exercises = listOf(
         correctAnswer = "usia / umur",
         audioToSpeak = "岁数",
         pictureOptions = listOf(
-            PictureOption("u226_s6_p1_opt2_1", "usia / umur", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u226_s6_p1_opt2_1", "usia / umur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u226_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u226_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u226_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab226Stage6Part2Exercises = listOf(
         correctAnswer = "usia / umur",
         audioToSpeak = "岁数",
         pictureOptions = listOf(
-            PictureOption("u226_s6_p2_opt1_1", "usia / umur", "", R.drawable.art_digi_camera, true),
+            PictureOption("u226_s6_p2_opt1_1", "usia / umur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u226_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u226_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u226_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab226Stage6Part2Exercises = listOf(
         correctAnswer = "tinggal sebentar / melamun",
         audioToSpeak = "呆",
         pictureOptions = listOf(
-            PictureOption("u226_s6_p2_opt2_1", "tinggal sebentar / melamun", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u226_s6_p2_opt2_1", "tinggal sebentar / melamun", "", R.drawable.art_time_clock, true),
             PictureOption("u226_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u226_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u226_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab210Stage4Part1Exercises = listOf(
         correctAnswer = "pemadam kebakaran",
         audioToSpeak = "消防",
         pictureOptions = listOf(
-            PictureOption("u210_s4_p1_opt1_1", "pemadam kebakaran", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u210_s4_p1_opt1_1", "pemadam kebakaran", "", R.drawable.art_weather_hot, true),
             PictureOption("u210_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u210_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u210_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab210Stage4Part1Exercises = listOf(
         correctAnswer = "bebas / menghindari",
         audioToSpeak = "免",
         pictureOptions = listOf(
-            PictureOption("u210_s4_p1_opt2_1", "bebas / menghindari", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u210_s4_p1_opt2_1", "bebas / menghindari", "", R.drawable.art_med_healthy, true),
             PictureOption("u210_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u210_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u210_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab210Stage4Part2Exercises = listOf(
         correctAnswer = "bebas / menghindari",
         audioToSpeak = "免",
         pictureOptions = listOf(
-            PictureOption("u210_s4_p2_opt1_1", "bebas / menghindari", "", R.drawable.art_cal_today, true),
+            PictureOption("u210_s4_p2_opt1_1", "bebas / menghindari", "", R.drawable.art_med_healthy, true),
             PictureOption("u210_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u210_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u210_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab210Stage4Part2Exercises = listOf(
         correctAnswer = "tak terhindarkan",
         audioToSpeak = "难免",
         pictureOptions = listOf(
-            PictureOption("u210_s4_p2_opt2_1", "tak terhindarkan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u210_s4_p2_opt2_1", "tak terhindarkan", "", R.drawable.art_med_healthy, true),
             PictureOption("u210_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u210_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u210_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

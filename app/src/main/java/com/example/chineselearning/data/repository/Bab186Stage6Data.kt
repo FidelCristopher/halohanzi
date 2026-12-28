@@ -17,7 +17,7 @@ val bab186Stage6Part1Exercises = listOf(
         correctAnswer = "tekstur rasa di mulut",
         audioToSpeak = "口感",
         pictureOptions = listOf(
-            PictureOption("u186_s6_p1_opt1_1", "tekstur rasa di mulut", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u186_s6_p1_opt1_1", "tekstur rasa di mulut", "", R.drawable.art_food_restaurant, true),
             PictureOption("u186_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u186_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u186_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab186Stage6Part1Exercises = listOf(
         correctAnswer = "anime / komik animasi",
         audioToSpeak = "动漫",
         pictureOptions = listOf(
-            PictureOption("u186_s6_p1_opt2_1", "anime / komik animasi", "", R.drawable.art_gram_future, true),
+            PictureOption("u186_s6_p1_opt2_1", "anime / komik animasi", "", R.drawable.art_hobby_painting, true),
             PictureOption("u186_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u186_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u186_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab186Stage6Part2Exercises = listOf(
         correctAnswer = "kartu",
         audioToSpeak = "卡片",
         pictureOptions = listOf(
-            PictureOption("u186_s6_p2_opt2_1", "kartu", "", R.drawable.art_log_question, true),
+            PictureOption("u186_s6_p2_opt2_1", "kartu", "", R.drawable.art_edu_notebook, true),
             PictureOption("u186_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u186_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u186_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

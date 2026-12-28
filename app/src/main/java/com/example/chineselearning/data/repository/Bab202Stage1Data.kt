@@ -17,7 +17,7 @@ val bab202Stage1Part1Exercises = listOf(
         correctAnswer = "mengalir / berpindah-pindah",
         audioToSpeak = "流动",
         pictureOptions = listOf(
-            PictureOption("u202_s1_p1_opt1_1", "mengalir / berpindah-pindah", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u202_s1_p1_opt1_1", "mengalir / berpindah-pindah", "", R.drawable.art_trans_go, true),
             PictureOption("u202_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u202_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u202_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab202Stage1Part1Exercises = listOf(
         correctAnswer = "imigran / bermigrasi",
         audioToSpeak = "移民",
         pictureOptions = listOf(
-            PictureOption("u202_s1_p1_opt2_1", "imigran / bermigrasi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u202_s1_p1_opt2_1", "imigran / bermigrasi", "", R.drawable.art_tour_passport, true),
             PictureOption("u202_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u202_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u202_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab202Stage1Part2Exercises = listOf(
         correctAnswer = "imigran / bermigrasi",
         audioToSpeak = "移民",
         pictureOptions = listOf(
-            PictureOption("u202_s1_p2_opt1_1", "imigran / bermigrasi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u202_s1_p2_opt1_1", "imigran / bermigrasi", "", R.drawable.art_tour_passport, true),
             PictureOption("u202_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u202_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u202_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

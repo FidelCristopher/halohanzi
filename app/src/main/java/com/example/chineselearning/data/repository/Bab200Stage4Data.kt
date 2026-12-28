@@ -17,7 +17,7 @@ val bab200Stage4Part1Exercises = listOf(
         correctAnswer = "aktif / hidup / semarak",
         audioToSpeak = "活跃",
         pictureOptions = listOf(
-            PictureOption("u200_s4_p1_opt1_1", "aktif / hidup / semarak", "", R.drawable.art_log_question, true),
+            PictureOption("u200_s4_p1_opt1_1", "aktif / hidup / semarak", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u200_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u200_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u200_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab200Stage4Part1Exercises = listOf(
         correctAnswer = "waktu nyata (real-time)",
         audioToSpeak = "实时",
         pictureOptions = listOf(
-            PictureOption("u200_s4_p1_opt2_1", "waktu nyata (real-time)", "", R.drawable.art_cal_today, true),
+            PictureOption("u200_s4_p1_opt2_1", "waktu nyata (real-time)", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u200_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u200_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u200_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab200Stage4Part2Exercises = listOf(
         correctAnswer = "waktu nyata (real-time)",
         audioToSpeak = "实时",
         pictureOptions = listOf(
-            PictureOption("u200_s4_p2_opt1_1", "waktu nyata (real-time)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u200_s4_p2_opt1_1", "waktu nyata (real-time)", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u200_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u200_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u200_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab200Stage4Part2Exercises = listOf(
         correctAnswer = "kecepatan per jam",
         audioToSpeak = "时速",
         pictureOptions = listOf(
-            PictureOption("u200_s4_p2_opt2_1", "kecepatan per jam", "", R.drawable.art_rel_care, true),
+            PictureOption("u200_s4_p2_opt2_1", "kecepatan per jam", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u200_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u200_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u200_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

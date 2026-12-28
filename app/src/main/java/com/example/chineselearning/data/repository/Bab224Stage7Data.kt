@@ -17,7 +17,7 @@ val bab224Stage7Part1Exercises = listOf(
         correctAnswer = "rapuh / rentan",
         audioToSpeak = "脆弱",
         pictureOptions = listOf(
-            PictureOption("u224_s7_p1_opt1_1", "rapuh / rentan", "", R.drawable.art_edu_study, true),
+            PictureOption("u224_s7_p1_opt1_1", "rapuh / rentan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u224_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u224_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u224_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab224Stage7Part1Exercises = listOf(
         correctAnswer = "tahun-tahun",
         audioToSpeak = "岁月",
         pictureOptions = listOf(
-            PictureOption("u224_s7_p1_opt2_1", "tahun-tahun", "", R.drawable.art_edu_school, true),
+            PictureOption("u224_s7_p1_opt2_1", "tahun-tahun", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u224_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u224_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u224_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab224Stage7Part2Exercises = listOf(
         correctAnswer = "tahun-tahun",
         audioToSpeak = "岁月",
         pictureOptions = listOf(
-            PictureOption("u224_s7_p2_opt1_1", "tahun-tahun", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u224_s7_p2_opt1_1", "tahun-tahun", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u224_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u224_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u224_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

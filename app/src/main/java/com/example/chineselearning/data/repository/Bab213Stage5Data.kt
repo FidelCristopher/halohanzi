@@ -17,7 +17,7 @@ val bab213Stage5Part1Exercises = listOf(
         correctAnswer = "undian berhadiah",
         audioToSpeak = "抽奖",
         pictureOptions = listOf(
-            PictureOption("u213_s5_p1_opt1_1", "undian berhadiah", "", R.drawable.art_etq_bow, true),
+            PictureOption("u213_s5_p1_opt1_1", "undian berhadiah", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u213_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u213_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u213_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab213Stage5Part1Exercises = listOf(
         correctAnswer = "menang undian",
         audioToSpeak = "中奖",
         pictureOptions = listOf(
-            PictureOption("u213_s5_p1_opt2_1", "menang undian", "", R.drawable.art_etq_gift, true),
+            PictureOption("u213_s5_p1_opt2_1", "menang undian", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u213_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u213_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u213_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab213Stage5Part2Exercises = listOf(
         correctAnswer = "menang undian",
         audioToSpeak = "中奖",
         pictureOptions = listOf(
-            PictureOption("u213_s5_p2_opt1_1", "menang undian", "", R.drawable.art_gram_future, true),
+            PictureOption("u213_s5_p2_opt1_1", "menang undian", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u213_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u213_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u213_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab213Stage5Part2Exercises = listOf(
         correctAnswer = "memuji",
         audioToSpeak = "夸奖",
         pictureOptions = listOf(
-            PictureOption("u213_s5_p2_opt2_1", "memuji", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u213_s5_p2_opt2_1", "memuji", "", R.drawable.art_body_mouth, true),
             PictureOption("u213_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u213_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u213_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

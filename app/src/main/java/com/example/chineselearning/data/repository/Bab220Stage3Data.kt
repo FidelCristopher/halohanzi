@@ -17,7 +17,7 @@ val bab220Stage3Part1Exercises = listOf(
         correctAnswer = "membimbing / mengarahkan",
         audioToSpeak = "引导",
         pictureOptions = listOf(
-            PictureOption("u220_s3_p1_opt1_1", "membimbing / mengarahkan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u220_s3_p1_opt1_1", "membimbing / mengarahkan", "", R.drawable.art_edu_classroom, true),
             PictureOption("u220_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u220_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u220_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab220Stage3Part1Exercises = listOf(
         correctAnswer = "memicu / menimbulkan",
         audioToSpeak = "引发",
         pictureOptions = listOf(
-            PictureOption("u220_s3_p1_opt2_1", "memicu / menimbulkan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u220_s3_p1_opt2_1", "memicu / menimbulkan", "", R.drawable.art_body_hair, true),
             PictureOption("u220_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u220_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u220_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab220Stage3Part2Exercises = listOf(
         correctAnswer = "memicu / menimbulkan",
         audioToSpeak = "引发",
         pictureOptions = listOf(
-            PictureOption("u220_s3_p2_opt1_1", "memicu / menimbulkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u220_s3_p2_opt1_1", "memicu / menimbulkan", "", R.drawable.art_body_hair, true),
             PictureOption("u220_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u220_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u220_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

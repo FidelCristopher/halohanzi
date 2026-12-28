@@ -17,7 +17,7 @@ val bab218Stage6Part1Exercises = listOf(
         correctAnswer = "tugas dan tanggung jawab",
         audioToSpeak = "职责",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p1_opt1_1", "tugas dan tanggung jawab", "", R.drawable.art_log_question, true),
+            PictureOption("u218_s6_p1_opt1_1", "tugas dan tanggung jawab", "", R.drawable.art_work_office, true),
             PictureOption("u218_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u218_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u218_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab218Stage6Part1Exercises = listOf(
         correctAnswer = "mengakui kesalahan",
         audioToSpeak = "认错",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p1_opt2_1", "mengakui kesalahan", "", R.drawable.art_cal_today, true),
+            PictureOption("u218_s6_p1_opt2_1", "mengakui kesalahan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u218_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u218_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u218_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab218Stage6Part2Exercises = listOf(
         correctAnswer = "mengakui kesalahan",
         audioToSpeak = "认错",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p2_opt1_1", "mengakui kesalahan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u218_s6_p2_opt1_1", "mengakui kesalahan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u218_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u218_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u218_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab218Stage6Part2Exercises = listOf(
         correctAnswer = "terburu-buru / tergesa-gesa",
         audioToSpeak = "匆忙",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p2_opt2_1", "terburu-buru / tergesa-gesa", "", R.drawable.art_rel_care, true),
+            PictureOption("u218_s6_p2_opt2_1", "terburu-buru / tergesa-gesa", "", R.drawable.art_trans_go, true),
             PictureOption("u218_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u218_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u218_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

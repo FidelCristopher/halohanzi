@@ -17,7 +17,7 @@ val bab215Stage1Part1Exercises = listOf(
         correctAnswer = "lelah / keletihan",
         audioToSpeak = "疲劳",
         pictureOptions = listOf(
-            PictureOption("u215_s1_p1_opt1_1", "lelah / keletihan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u215_s1_p1_opt1_1", "lelah / keletihan", "", R.drawable.art_med_headache, true),
             PictureOption("u215_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u215_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab215Stage1Part1Exercises = listOf(
         correctAnswer = "tidak nyaman (badan)",
         audioToSpeak = "不适",
         pictureOptions = listOf(
-            PictureOption("u215_s1_p1_opt2_1", "tidak nyaman (badan)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u215_s1_p1_opt2_1", "tidak nyaman (badan)", "", R.drawable.art_med_headache, true),
             PictureOption("u215_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u215_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u215_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab215Stage1Part2Exercises = listOf(
         correctAnswer = "tidak nyaman (badan)",
         audioToSpeak = "不适",
         pictureOptions = listOf(
-            PictureOption("u215_s1_p2_opt1_1", "tidak nyaman (badan)", "", R.drawable.art_rel_couple, true),
+            PictureOption("u215_s1_p2_opt1_1", "tidak nyaman (badan)", "", R.drawable.art_med_headache, true),
             PictureOption("u215_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u215_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u215_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab215Stage1Part2Exercises = listOf(
         correctAnswer = "menahan / menanggung",
         audioToSpeak = "忍受",
         pictureOptions = listOf(
-            PictureOption("u215_s1_p2_opt2_1", "menahan / menanggung", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u215_s1_p2_opt2_1", "menahan / menanggung", "", R.drawable.art_eval_trophy, true),
             PictureOption("u215_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u215_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u215_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

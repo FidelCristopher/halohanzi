@@ -17,7 +17,7 @@ val bab197Stage2Part1Exercises = listOf(
         correctAnswer = "rumahan / sehari-hari",
         audioToSpeak = "家常",
         pictureOptions = listOf(
-            PictureOption("u197_s2_p1_opt1_1", "rumahan / sehari-hari", "", R.drawable.art_gram_future, true),
+            PictureOption("u197_s2_p1_opt1_1", "rumahan / sehari-hari", "", R.drawable.art_fam_home, true),
             PictureOption("u197_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u197_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u197_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab197Stage2Part1Exercises = listOf(
         correctAnswer = "bersantap / makan",
         audioToSpeak = "用餐",
         pictureOptions = listOf(
-            PictureOption("u197_s2_p1_opt2_1", "bersantap / makan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u197_s2_p1_opt2_1", "bersantap / makan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u197_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u197_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u197_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab197Stage2Part2Exercises = listOf(
         correctAnswer = "bersantap / makan",
         audioToSpeak = "用餐",
         pictureOptions = listOf(
-            PictureOption("u197_s2_p2_opt1_1", "bersantap / makan", "", R.drawable.art_log_question, true),
+            PictureOption("u197_s2_p2_opt1_1", "bersantap / makan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u197_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u197_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u197_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab197Stage2Part2Exercises = listOf(
         correctAnswer = "air minum",
         audioToSpeak = "饮用水",
         pictureOptions = listOf(
-            PictureOption("u197_s2_p2_opt2_1", "air minum", "", R.drawable.art_cal_today, true),
+            PictureOption("u197_s2_p2_opt2_1", "air minum", "", R.drawable.art_food_water, true),
             PictureOption("u197_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u197_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u197_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

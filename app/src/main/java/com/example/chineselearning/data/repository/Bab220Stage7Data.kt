@@ -17,7 +17,7 @@ val bab220Stage7Part1Exercises = listOf(
         correctAnswer = "renyah / garing / nyaring",
         audioToSpeak = "脆",
         pictureOptions = listOf(
-            PictureOption("u220_s7_p1_opt1_1", "renyah / garing / nyaring", "", R.drawable.art_digi_camera, true),
+            PictureOption("u220_s7_p1_opt1_1", "renyah / garing / nyaring", "", R.drawable.art_mod_wrong, true),
             PictureOption("u220_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u220_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u220_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab220Stage7Part1Exercises = listOf(
         correctAnswer = "cerdik / luar biasa bagus",
         audioToSpeak = "妙",
         pictureOptions = listOf(
-            PictureOption("u220_s7_p1_opt2_1", "cerdik / luar biasa bagus", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u220_s7_p1_opt2_1", "cerdik / luar biasa bagus", "", R.drawable.art_pos_out, true),
             PictureOption("u220_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u220_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u220_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab220Stage7Part2Exercises = listOf(
         correctAnswer = "cerdik / luar biasa bagus",
         audioToSpeak = "妙",
         pictureOptions = listOf(
-            PictureOption("u220_s7_p2_opt1_1", "cerdik / luar biasa bagus", "", R.drawable.art_etq_bow, true),
+            PictureOption("u220_s7_p2_opt1_1", "cerdik / luar biasa bagus", "", R.drawable.art_pos_out, true),
             PictureOption("u220_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u220_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u220_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

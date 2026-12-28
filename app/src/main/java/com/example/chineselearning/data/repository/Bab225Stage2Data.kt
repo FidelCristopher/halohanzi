@@ -17,7 +17,7 @@ val bab225Stage2Part1Exercises = listOf(
         correctAnswer = "mempesona / menawan",
         audioToSpeak = "迷人",
         pictureOptions = listOf(
-            PictureOption("u225_s2_p1_opt1_1", "mempesona / menawan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u225_s2_p1_opt1_1", "mempesona / menawan", "", R.drawable.art_weather_snow, true),
             PictureOption("u225_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u225_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u225_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab225Stage2Part1Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "观光",
         pictureOptions = listOf(
-            PictureOption("u225_s2_p1_opt2_1", "berwisata", "", R.drawable.art_fam_home, true),
+            PictureOption("u225_s2_p1_opt2_1", "berwisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u225_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u225_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u225_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab225Stage2Part2Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "观光",
         pictureOptions = listOf(
-            PictureOption("u225_s2_p2_opt1_1", "berwisata", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u225_s2_p2_opt1_1", "berwisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u225_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u225_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u225_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab225Stage2Part2Exercises = listOf(
         correctAnswer = "tempat wisata terkenal",
         audioToSpeak = "名胜",
         pictureOptions = listOf(
-            PictureOption("u225_s2_p2_opt2_1", "tempat wisata terkenal", "", R.drawable.art_edu_study, true),
+            PictureOption("u225_s2_p2_opt2_1", "tempat wisata terkenal", "", R.drawable.art_tour_travel, true),
             PictureOption("u225_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u225_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u225_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab224Stage6Part1Exercises = listOf(
         correctAnswer = "mundur",
         audioToSpeak = "后退",
         pictureOptions = listOf(
-            PictureOption("u224_s6_p1_opt1_1", "mundur", "", R.drawable.art_rel_care, true),
+            PictureOption("u224_s6_p1_opt1_1", "mundur", "", R.drawable.art_trans_go, true),
             PictureOption("u224_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u224_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u224_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab224Stage6Part2Exercises = listOf(
         correctAnswer = "sesuai dengan",
         audioToSpeak = "对应",
         pictureOptions = listOf(
-            PictureOption("u224_s6_p2_opt2_1", "sesuai dengan", "", R.drawable.art_fam_home, true),
+            PictureOption("u224_s6_p2_opt2_1", "sesuai dengan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u224_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u224_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u224_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

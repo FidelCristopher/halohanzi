@@ -17,7 +17,7 @@ val bab197Stage3Part1Exercises = listOf(
         correctAnswer = "kepala keluarga",
         audioToSpeak = "户",
         pictureOptions = listOf(
-            PictureOption("u197_s3_p1_opt1_1", "kepala keluarga", "", R.drawable.art_rel_care, true),
+            PictureOption("u197_s3_p1_opt1_1", "kepala keluarga", "", R.drawable.art_fam_home, true),
             PictureOption("u197_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u197_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u197_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab197Stage3Part1Exercises = listOf(
         correctAnswer = "sumur",
         audioToSpeak = "井",
         pictureOptions = listOf(
-            PictureOption("u197_s3_p1_opt2_1", "sumur", "", R.drawable.art_rel_couple, true),
+            PictureOption("u197_s3_p1_opt2_1", "sumur", "", R.drawable.art_food_water, true),
             PictureOption("u197_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u197_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u197_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab197Stage3Part2Exercises = listOf(
         correctAnswer = "sumur",
         audioToSpeak = "井",
         pictureOptions = listOf(
-            PictureOption("u197_s3_p2_opt1_1", "sumur", "", R.drawable.art_med_healthy, true),
+            PictureOption("u197_s3_p2_opt1_1", "sumur", "", R.drawable.art_food_water, true),
             PictureOption("u197_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u197_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u197_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab197Stage3Part2Exercises = listOf(
         correctAnswer = "menjemur / menganginkan",
         audioToSpeak = "晾",
         pictureOptions = listOf(
-            PictureOption("u197_s3_p2_opt2_1", "menjemur / menganginkan", "", R.drawable.art_fam_home, true),
+            PictureOption("u197_s3_p2_opt2_1", "menjemur / menganginkan", "", R.drawable.art_clean_bath, true),
             PictureOption("u197_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u197_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u197_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

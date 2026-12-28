@@ -17,7 +17,7 @@ val bab198Stage1Part1Exercises = listOf(
         correctAnswer = "kota metropolitan",
         audioToSpeak = "都市",
         pictureOptions = listOf(
-            PictureOption("u198_s1_p1_opt1_1", "kota metropolitan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u198_s1_p1_opt1_1", "kota metropolitan", "", R.drawable.art_fam_home, true),
             PictureOption("u198_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u198_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u198_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab198Stage1Part1Exercises = listOf(
         correctAnswer = "kota dan pekan",
         audioToSpeak = "城镇",
         pictureOptions = listOf(
-            PictureOption("u198_s1_p1_opt2_1", "kota dan pekan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u198_s1_p1_opt2_1", "kota dan pekan", "", R.drawable.art_fam_home, true),
             PictureOption("u198_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u198_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u198_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab198Stage1Part2Exercises = listOf(
         correctAnswer = "kota dan pekan",
         audioToSpeak = "城镇",
         pictureOptions = listOf(
-            PictureOption("u198_s1_p2_opt1_1", "kota dan pekan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u198_s1_p2_opt1_1", "kota dan pekan", "", R.drawable.art_fam_home, true),
             PictureOption("u198_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u198_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u198_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab198Stage1Part2Exercises = listOf(
         correctAnswer = "ribuan rumah tangga",
         audioToSpeak = "千家万户",
         pictureOptions = listOf(
-            PictureOption("u198_s1_p2_opt2_1", "ribuan rumah tangga", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u198_s1_p2_opt2_1", "ribuan rumah tangga", "", R.drawable.art_fam_home, true),
             PictureOption("u198_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u198_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u198_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

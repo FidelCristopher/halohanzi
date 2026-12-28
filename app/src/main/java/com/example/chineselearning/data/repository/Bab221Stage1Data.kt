@@ -17,7 +17,7 @@ val bab221Stage1Part1Exercises = listOf(
         correctAnswer = "ekologi / ekosistem",
         audioToSpeak = "生态",
         pictureOptions = listOf(
-            PictureOption("u221_s1_p1_opt1_1", "ekologi / ekosistem", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u221_s1_p1_opt1_1", "ekologi / ekosistem", "", R.drawable.art_nature_flower, true),
             PictureOption("u221_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u221_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u221_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab221Stage1Part2Exercises = listOf(
         correctAnswer = "penghijauan",
         audioToSpeak = "绿化",
         pictureOptions = listOf(
-            PictureOption("u221_s1_p2_opt2_1", "penghijauan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u221_s1_p2_opt2_1", "penghijauan", "", R.drawable.art_nature_flower, true),
             PictureOption("u221_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u221_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u221_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

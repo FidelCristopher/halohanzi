@@ -17,7 +17,7 @@ val bab192Stage2Part1Exercises = listOf(
         correctAnswer = "teknik / trik",
         audioToSpeak = "技巧",
         pictureOptions = listOf(
-            PictureOption("u192_s2_p1_opt1_1", "teknik / trik", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u192_s2_p1_opt1_1", "teknik / trik", "", R.drawable.art_digi_internet, true),
             PictureOption("u192_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u192_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u192_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab192Stage2Part2Exercises = listOf(
         correctAnswer = "keahlian / keterampilan seni",
         audioToSpeak = "技艺",
         pictureOptions = listOf(
-            PictureOption("u192_s2_p2_opt1_1", "keahlian / keterampilan seni", "", R.drawable.art_cal_today, true),
+            PictureOption("u192_s2_p2_opt1_1", "keahlian / keterampilan seni", "", R.drawable.art_hobby_painting, true),
             PictureOption("u192_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u192_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u192_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab229Stage3Part1Exercises = listOf(
         correctAnswer = "lampiran (email) / aksesori",
         audioToSpeak = "附件",
         pictureOptions = listOf(
-            PictureOption("u229_s3_p1_opt1_1", "lampiran (email) / aksesori", "", R.drawable.art_fam_home, true),
+            PictureOption("u229_s3_p1_opt1_1", "lampiran (email) / aksesori", "", R.drawable.art_edu_notebook, true),
             PictureOption("u229_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u229_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u229_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab229Stage3Part1Exercises = listOf(
         correctAnswer = "subtitle / takarir",
         audioToSpeak = "字幕",
         pictureOptions = listOf(
-            PictureOption("u229_s3_p1_opt2_1", "subtitle / takarir", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u229_s3_p1_opt2_1", "subtitle / takarir", "", R.drawable.art_digi_camera, true),
             PictureOption("u229_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u229_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u229_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab229Stage3Part2Exercises = listOf(
         correctAnswer = "subtitle / takarir",
         audioToSpeak = "字幕",
         pictureOptions = listOf(
-            PictureOption("u229_s3_p2_opt1_1", "subtitle / takarir", "", R.drawable.art_edu_study, true),
+            PictureOption("u229_s3_p2_opt1_1", "subtitle / takarir", "", R.drawable.art_digi_camera, true),
             PictureOption("u229_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u229_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u229_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab229Stage3Part2Exercises = listOf(
         correctAnswer = "menempati / mendominasi",
         audioToSpeak = "占据",
         pictureOptions = listOf(
-            PictureOption("u229_s3_p2_opt2_1", "menempati / mendominasi", "", R.drawable.art_edu_school, true),
+            PictureOption("u229_s3_p2_opt2_1", "menempati / mendominasi", "", R.drawable.art_food_noodles, true),
             PictureOption("u229_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u229_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u229_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

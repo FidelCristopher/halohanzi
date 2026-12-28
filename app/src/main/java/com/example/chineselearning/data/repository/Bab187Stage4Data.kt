@@ -17,7 +17,7 @@ val bab187Stage4Part1Exercises = listOf(
         correctAnswer = "peduli / memikirkan",
         audioToSpeak = "在意",
         pictureOptions = listOf(
-            PictureOption("u187_s4_p1_opt1_1", "peduli / memikirkan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u187_s4_p1_opt1_1", "peduli / memikirkan", "", R.drawable.art_rel_care, true),
             PictureOption("u187_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u187_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u187_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab187Stage4Part1Exercises = listOf(
         correctAnswer = "menghambat / rintangan",
         audioToSpeak = "阻碍",
         pictureOptions = listOf(
-            PictureOption("u187_s4_p1_opt2_1", "menghambat / rintangan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u187_s4_p1_opt2_1", "menghambat / rintangan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u187_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u187_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u187_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab187Stage4Part2Exercises = listOf(
         correctAnswer = "menghambat / rintangan",
         audioToSpeak = "阻碍",
         pictureOptions = listOf(
-            PictureOption("u187_s4_p2_opt1_1", "menghambat / rintangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u187_s4_p2_opt1_1", "menghambat / rintangan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u187_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u187_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u187_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab187Stage4Part2Exercises = listOf(
         correctAnswer = "tidak memedulikan",
         audioToSpeak = "不顾",
         pictureOptions = listOf(
-            PictureOption("u187_s4_p2_opt2_1", "tidak memedulikan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u187_s4_p2_opt2_1", "tidak memedulikan", "", R.drawable.art_person_guru, true),
             PictureOption("u187_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u187_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u187_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

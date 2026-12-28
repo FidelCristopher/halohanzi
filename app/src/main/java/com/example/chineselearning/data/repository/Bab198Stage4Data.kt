@@ -17,7 +17,7 @@ val bab198Stage4Part1Exercises = listOf(
         correctAnswer = "dini hari",
         audioToSpeak = "凌晨",
         pictureOptions = listOf(
-            PictureOption("u198_s4_p1_opt1_1", "dini hari", "", R.drawable.art_digi_internet, true),
+            PictureOption("u198_s4_p1_opt1_1", "dini hari", "", R.drawable.art_time_clock, true),
             PictureOption("u198_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u198_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u198_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab198Stage4Part2Exercises = listOf(
         correctAnswer = "kering (udara/kulit)",
         audioToSpeak = "干燥",
         pictureOptions = listOf(
-            PictureOption("u198_s4_p2_opt2_1", "kering (udara/kulit)", "", R.drawable.art_etq_bow, true),
+            PictureOption("u198_s4_p2_opt2_1", "kering (udara/kulit)", "", R.drawable.art_weather_hot, true),
             PictureOption("u198_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u198_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u198_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

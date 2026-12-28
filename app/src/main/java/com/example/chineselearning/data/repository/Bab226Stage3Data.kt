@@ -17,7 +17,7 @@ val bab226Stage3Part1Exercises = listOf(
         correctAnswer = "tiba / datang (era/musim)",
         audioToSpeak = "来临",
         pictureOptions = listOf(
-            PictureOption("u226_s3_p1_opt1_1", "tiba / datang (era/musim)", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u226_s3_p1_opt1_1", "tiba / datang (era/musim)", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u226_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u226_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u226_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab226Stage3Part1Exercises = listOf(
         correctAnswer = "belakangan ini",
         audioToSpeak = "近来",
         pictureOptions = listOf(
-            PictureOption("u226_s3_p1_opt2_1", "belakangan ini", "", R.drawable.art_etq_bow, true),
+            PictureOption("u226_s3_p1_opt2_1", "belakangan ini", "", R.drawable.art_cal_today, true),
             PictureOption("u226_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u226_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u226_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab226Stage3Part2Exercises = listOf(
         correctAnswer = "belakangan ini",
         audioToSpeak = "近来",
         pictureOptions = listOf(
-            PictureOption("u226_s3_p2_opt1_1", "belakangan ini", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u226_s3_p2_opt1_1", "belakangan ini", "", R.drawable.art_cal_today, true),
             PictureOption("u226_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u226_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u226_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab226Stage3Part2Exercises = listOf(
         correctAnswer = "hilir mudik / berhubungan",
         audioToSpeak = "来往",
         pictureOptions = listOf(
-            PictureOption("u226_s3_p2_opt2_1", "hilir mudik / berhubungan", "", R.drawable.art_gram_future, true),
+            PictureOption("u226_s3_p2_opt2_1", "hilir mudik / berhubungan", "", R.drawable.art_nature_flower, true),
             PictureOption("u226_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u226_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u226_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

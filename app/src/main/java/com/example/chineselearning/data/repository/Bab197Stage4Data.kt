@@ -17,7 +17,7 @@ val bab197Stage4Part1Exercises = listOf(
         correctAnswer = "beberapa hari lalu",
         audioToSpeak = "日前",
         pictureOptions = listOf(
-            PictureOption("u197_s4_p1_opt1_1", "beberapa hari lalu", "", R.drawable.art_edu_study, true),
+            PictureOption("u197_s4_p1_opt1_1", "beberapa hari lalu", "", R.drawable.art_cal_today, true),
             PictureOption("u197_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u197_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u197_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab197Stage4Part1Exercises = listOf(
         correctAnswer = "siang dan malam",
         audioToSpeak = "日夜",
         pictureOptions = listOf(
-            PictureOption("u197_s4_p1_opt2_1", "siang dan malam", "", R.drawable.art_edu_school, true),
+            PictureOption("u197_s4_p1_opt2_1", "siang dan malam", "", R.drawable.art_time_clock, true),
             PictureOption("u197_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u197_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u197_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab197Stage4Part2Exercises = listOf(
         correctAnswer = "siang dan malam",
         audioToSpeak = "日夜",
         pictureOptions = listOf(
-            PictureOption("u197_s4_p2_opt1_1", "siang dan malam", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u197_s4_p2_opt1_1", "siang dan malam", "", R.drawable.art_time_clock, true),
             PictureOption("u197_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u197_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u197_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab197Stage4Part2Exercises = listOf(
         correctAnswer = "hari demi hari semakin",
         audioToSpeak = "日益",
         pictureOptions = listOf(
-            PictureOption("u197_s4_p2_opt2_1", "hari demi hari semakin", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u197_s4_p2_opt2_1", "hari demi hari semakin", "", R.drawable.art_cal_today, true),
             PictureOption("u197_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u197_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u197_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

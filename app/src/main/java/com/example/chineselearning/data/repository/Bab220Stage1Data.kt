@@ -17,7 +17,7 @@ val bab220Stage1Part1Exercises = listOf(
         correctAnswer = "luar angkasa",
         audioToSpeak = "太空",
         pictureOptions = listOf(
-            PictureOption("u220_s1_p1_opt1_1", "luar angkasa", "", R.drawable.art_cal_today, true),
+            PictureOption("u220_s1_p1_opt1_1", "luar angkasa", "", R.drawable.art_tour_airport, true),
             PictureOption("u220_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u220_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u220_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab220Stage1Part1Exercises = listOf(
         correctAnswer = "astronomi",
         audioToSpeak = "天文",
         pictureOptions = listOf(
-            PictureOption("u220_s1_p1_opt2_1", "astronomi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u220_s1_p1_opt2_1", "astronomi", "", R.drawable.art_weather_sunny, true),
             PictureOption("u220_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u220_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u220_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab220Stage1Part2Exercises = listOf(
         correctAnswer = "astronomi",
         audioToSpeak = "天文",
         pictureOptions = listOf(
-            PictureOption("u220_s1_p2_opt1_1", "astronomi", "", R.drawable.art_rel_care, true),
+            PictureOption("u220_s1_p2_opt1_1", "astronomi", "", R.drawable.art_weather_sunny, true),
             PictureOption("u220_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u220_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u220_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab220Stage1Part2Exercises = listOf(
         correctAnswer = "mengeksplorasi / menjelajahi",
         audioToSpeak = "探索",
         pictureOptions = listOf(
-            PictureOption("u220_s1_p2_opt2_1", "mengeksplorasi / menjelajahi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u220_s1_p2_opt2_1", "mengeksplorasi / menjelajahi", "", R.drawable.art_log_question, true),
             PictureOption("u220_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u220_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u220_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -34,7 +34,7 @@ val bab204Stage3Part1Exercises = listOf(
         correctAnswer = "gelar / julukan",
         audioToSpeak = "称号",
         pictureOptions = listOf(
-            PictureOption("u204_s3_p1_opt2_1", "gelar / julukan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u204_s3_p1_opt2_1", "gelar / julukan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u204_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u204_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u204_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab204Stage3Part2Exercises = listOf(
         correctAnswer = "gelar / julukan",
         audioToSpeak = "称号",
         pictureOptions = listOf(
-            PictureOption("u204_s3_p2_opt1_1", "gelar / julukan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u204_s3_p2_opt1_1", "gelar / julukan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u204_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u204_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u204_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab204Stage3Part2Exercises = listOf(
         correctAnswer = "slogan / yel-yel",
         audioToSpeak = "口号",
         pictureOptions = listOf(
-            PictureOption("u204_s3_p2_opt2_1", "slogan / yel-yel", "", R.drawable.art_digi_camera, true),
+            PictureOption("u204_s3_p2_opt2_1", "slogan / yel-yel", "", R.drawable.art_body_mouth, true),
             PictureOption("u204_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u204_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u204_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

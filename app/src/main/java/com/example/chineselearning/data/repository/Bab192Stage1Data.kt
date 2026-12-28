@@ -17,7 +17,7 @@ val bab192Stage1Part1Exercises = listOf(
         correctAnswer = "bakat seni / talenta",
         audioToSpeak = "才华",
         pictureOptions = listOf(
-            PictureOption("u192_s1_p1_opt1_1", "bakat seni / talenta", "", R.drawable.art_digi_camera, true),
+            PictureOption("u192_s1_p1_opt1_1", "bakat seni / talenta", "", R.drawable.art_edu_study, true),
             PictureOption("u192_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u192_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u192_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab192Stage1Part1Exercises = listOf(
         correctAnswer = "kemampuan / kecakapan",
         audioToSpeak = "才能",
         pictureOptions = listOf(
-            PictureOption("u192_s1_p1_opt2_1", "kemampuan / kecakapan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u192_s1_p1_opt2_1", "kemampuan / kecakapan", "", R.drawable.art_edu_study, true),
             PictureOption("u192_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u192_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u192_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab192Stage1Part2Exercises = listOf(
         correctAnswer = "kemampuan / kecakapan",
         audioToSpeak = "才能",
         pictureOptions = listOf(
-            PictureOption("u192_s1_p2_opt1_1", "kemampuan / kecakapan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u192_s1_p2_opt1_1", "kemampuan / kecakapan", "", R.drawable.art_edu_study, true),
             PictureOption("u192_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u192_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u192_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab192Stage1Part2Exercises = listOf(
         correctAnswer = "jenius / berbakat luar biasa",
         audioToSpeak = "天才",
         pictureOptions = listOf(
-            PictureOption("u192_s1_p2_opt2_1", "jenius / berbakat luar biasa", "", R.drawable.art_etq_gift, true),
+            PictureOption("u192_s1_p2_opt2_1", "jenius / berbakat luar biasa", "", R.drawable.art_edu_study, true),
             PictureOption("u192_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u192_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u192_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab217Stage7Part1Exercises = listOf(
         correctAnswer = "mencuri / diam-diam",
         audioToSpeak = "偷",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p1_opt1_1", "mencuri / diam-diam", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u217_s7_p1_opt1_1", "mencuri / diam-diam", "", R.drawable.art_mod_wrong, true),
             PictureOption("u217_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u217_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u217_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab217Stage7Part1Exercises = listOf(
         correctAnswer = "membunuh",
         audioToSpeak = "杀",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p1_opt2_1", "membunuh", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u217_s7_p1_opt2_1", "membunuh", "", R.drawable.art_mod_wrong, true),
             PictureOption("u217_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u217_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u217_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,7 +150,7 @@ val bab217Stage7Part2Exercises = listOf(
         correctAnswer = "membunuh",
         audioToSpeak = "杀",
         pictureOptions = listOf(
-            PictureOption("u217_s7_p2_opt1_1", "membunuh", "", R.drawable.art_rel_couple, true),
+            PictureOption("u217_s7_p2_opt1_1", "membunuh", "", R.drawable.art_mod_wrong, true),
             PictureOption("u217_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u217_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u217_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

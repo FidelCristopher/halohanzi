@@ -17,7 +17,7 @@ val bab205Stage5Part1Exercises = listOf(
         correctAnswer = "lokasi",
         audioToSpeak = "场地",
         pictureOptions = listOf(
-            PictureOption("u205_s5_p1_opt1_1", "lokasi", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u205_s5_p1_opt1_1", "lokasi", "", R.drawable.art_sport_soccer, true),
             PictureOption("u205_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u205_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u205_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

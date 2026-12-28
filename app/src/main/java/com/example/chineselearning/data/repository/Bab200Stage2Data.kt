@@ -34,7 +34,7 @@ val bab200Stage2Part1Exercises = listOf(
         correctAnswer = "ketinggalan zaman / usang",
         audioToSpeak = "过时",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p1_opt2_1", "ketinggalan zaman / usang", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u200_s2_p1_opt2_1", "ketinggalan zaman / usang", "", R.drawable.art_mod_wrong, true),
             PictureOption("u200_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u200_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u200_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab200Stage2Part2Exercises = listOf(
         correctAnswer = "ketinggalan zaman / usang",
         audioToSpeak = "过时",
         pictureOptions = listOf(
-            PictureOption("u200_s2_p2_opt1_1", "ketinggalan zaman / usang", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u200_s2_p2_opt1_1", "ketinggalan zaman / usang", "", R.drawable.art_mod_wrong, true),
             PictureOption("u200_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u200_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u200_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -168,7 +168,7 @@ val bab216Stage4Part2Exercises = listOf(
         correctAnswer = "aura / pembawaan elegan",
         audioToSpeak = "气质",
         pictureOptions = listOf(
-            PictureOption("u216_s4_p2_opt2_1", "aura / pembawaan elegan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u216_s4_p2_opt2_1", "aura / pembawaan elegan", "", R.drawable.art_weather_sunny, true),
             PictureOption("u216_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u216_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u216_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

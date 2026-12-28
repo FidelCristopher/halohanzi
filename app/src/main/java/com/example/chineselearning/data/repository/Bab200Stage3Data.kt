@@ -17,7 +17,7 @@ val bab200Stage3Part1Exercises = listOf(
         correctAnswer = "perbedaan / disparitas",
         audioToSpeak = "差异",
         pictureOptions = listOf(
-            PictureOption("u200_s3_p1_opt1_1", "perbedaan / disparitas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u200_s3_p1_opt1_1", "perbedaan / disparitas", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u200_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u200_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u200_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab200Stage3Part2Exercises = listOf(
         correctAnswer = "abstrak",
         audioToSpeak = "抽象",
         pictureOptions = listOf(
-            PictureOption("u200_s3_p2_opt2_1", "abstrak", "", R.drawable.art_gram_future, true),
+            PictureOption("u200_s3_p2_opt2_1", "abstrak", "", R.drawable.art_log_question, true),
             PictureOption("u200_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u200_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u200_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

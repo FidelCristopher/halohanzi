@@ -17,7 +17,7 @@ val bab200Stage7Part1Exercises = listOf(
         correctAnswer = "kursi roda",
         audioToSpeak = "轮椅",
         pictureOptions = listOf(
-            PictureOption("u200_s7_p1_opt1_1", "kursi roda", "", R.drawable.art_etq_gift, true),
+            PictureOption("u200_s7_p1_opt1_1", "kursi roda", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u200_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u200_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u200_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab200Stage7Part1Exercises = listOf(
         correctAnswer = "korban luka",
         audioToSpeak = "伤员",
         pictureOptions = listOf(
-            PictureOption("u200_s7_p1_opt2_1", "korban luka", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u200_s7_p1_opt2_1", "korban luka", "", R.drawable.art_med_headache, true),
             PictureOption("u200_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u200_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u200_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab200Stage7Part2Exercises = listOf(
         correctAnswer = "korban luka",
         audioToSpeak = "伤员",
         pictureOptions = listOf(
-            PictureOption("u200_s7_p2_opt1_1", "korban luka", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u200_s7_p2_opt1_1", "korban luka", "", R.drawable.art_med_headache, true),
             PictureOption("u200_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u200_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u200_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

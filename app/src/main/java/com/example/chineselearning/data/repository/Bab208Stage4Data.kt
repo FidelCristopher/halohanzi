@@ -17,7 +17,7 @@ val bab208Stage4Part1Exercises = listOf(
         correctAnswer = "keracunan",
         audioToSpeak = "中毒",
         pictureOptions = listOf(
-            PictureOption("u208_s4_p1_opt1_1", "keracunan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u208_s4_p1_opt1_1", "keracunan", "", R.drawable.art_med_headache, true),
             PictureOption("u208_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u208_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u208_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab208Stage4Part1Exercises = listOf(
         correctAnswer = "disabilitas / cacat fisik",
         audioToSpeak = "残疾",
         pictureOptions = listOf(
-            PictureOption("u208_s4_p1_opt2_1", "disabilitas / cacat fisik", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u208_s4_p1_opt2_1", "disabilitas / cacat fisik", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u208_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u208_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u208_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab208Stage4Part2Exercises = listOf(
         correctAnswer = "disabilitas / cacat fisik",
         audioToSpeak = "残疾",
         pictureOptions = listOf(
-            PictureOption("u208_s4_p2_opt1_1", "disabilitas / cacat fisik", "", R.drawable.art_digi_camera, true),
+            PictureOption("u208_s4_p2_opt1_1", "disabilitas / cacat fisik", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u208_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u208_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u208_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

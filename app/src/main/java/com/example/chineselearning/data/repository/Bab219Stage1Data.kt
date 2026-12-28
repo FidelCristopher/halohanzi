@@ -17,7 +17,7 @@ val bab219Stage1Part1Exercises = listOf(
         correctAnswer = "berkembang biak",
         audioToSpeak = "繁殖",
         pictureOptions = listOf(
-            PictureOption("u219_s1_p1_opt1_1", "berkembang biak", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u219_s1_p1_opt1_1", "berkembang biak", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u219_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u219_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,10 +34,10 @@ val bab219Stage1Part1Exercises = listOf(
         correctAnswer = "ikan hiu",
         audioToSpeak = "鲨鱼",
         pictureOptions = listOf(
-            PictureOption("u219_s1_p1_opt2_1", "ikan hiu", "", R.drawable.art_gram_future, true),
+            PictureOption("u219_s1_p1_opt2_1", "ikan hiu", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u219_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u219_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u219_s1_p1_opt2_4", "burung", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab219Stage1Part2Exercises = listOf(
         correctAnswer = "ikan hiu",
         audioToSpeak = "鲨鱼",
         pictureOptions = listOf(
-            PictureOption("u219_s1_p2_opt1_1", "ikan hiu", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u219_s1_p2_opt1_1", "ikan hiu", "", R.drawable.art_nature_bird, true),
             PictureOption("u219_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u219_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u219_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

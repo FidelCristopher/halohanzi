@@ -17,7 +17,7 @@ val bab190Stage6Part1Exercises = listOf(
         correctAnswer = "menutup (mata/mulut)",
         audioToSpeak = "闭",
         pictureOptions = listOf(
-            PictureOption("u190_s6_p1_opt1_1", "menutup (mata/mulut)", "", R.drawable.art_digi_internet, true),
+            PictureOption("u190_s6_p1_opt1_1", "menutup (mata/mulut)", "", R.drawable.art_body_mouth, true),
             PictureOption("u190_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u190_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u190_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab190Stage6Part1Exercises = listOf(
         correctAnswer = "bengkak",
         audioToSpeak = "肿",
         pictureOptions = listOf(
-            PictureOption("u190_s6_p1_opt2_1", "bengkak", "", R.drawable.art_digi_camera, true),
+            PictureOption("u190_s6_p1_opt2_1", "bengkak", "", R.drawable.art_med_headache, true),
             PictureOption("u190_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u190_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u190_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab190Stage6Part2Exercises = listOf(
         correctAnswer = "bengkak",
         audioToSpeak = "肿",
         pictureOptions = listOf(
-            PictureOption("u190_s6_p2_opt1_1", "bengkak", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u190_s6_p2_opt1_1", "bengkak", "", R.drawable.art_med_headache, true),
             PictureOption("u190_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u190_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u190_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab190Stage6Part2Exercises = listOf(
         correctAnswer = "tepat sasaran",
         audioToSpeak = "中",
         pictureOptions = listOf(
-            PictureOption("u190_s6_p2_opt2_1", "tepat sasaran", "", R.drawable.art_etq_bow, true),
+            PictureOption("u190_s6_p2_opt2_1", "tepat sasaran", "", R.drawable.art_pos_right, true),
             PictureOption("u190_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u190_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u190_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

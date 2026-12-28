@@ -17,7 +17,7 @@ val bab217Stage6Part1Exercises = listOf(
         correctAnswer = "penanak nasi listrik (rice.",
         audioToSpeak = "电饭锅",
         pictureOptions = listOf(
-            PictureOption("u217_s6_p1_opt1_1", "penanak nasi listrik (rice.", "", R.drawable.art_etq_gift, true),
+            PictureOption("u217_s6_p1_opt1_1", "penanak nasi listrik (rice.", "", R.drawable.art_food_rice, true),
             PictureOption("u217_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u217_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u217_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab217Stage6Part2Exercises = listOf(
         correctAnswer = "bibi (saudari ayah)",
         audioToSpeak = "姑姑",
         pictureOptions = listOf(
-            PictureOption("u217_s6_p2_opt2_1", "bibi (saudari ayah)", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u217_s6_p2_opt2_1", "bibi (saudari ayah)", "", R.drawable.art_rel_aunt, true),
             PictureOption("u217_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u217_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u217_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab212Stage2Part1Exercises = listOf(
         correctAnswer = "jantung",
         audioToSpeak = "心脏",
         pictureOptions = listOf(
-            PictureOption("u212_s2_p1_opt1_1", "jantung", "", R.drawable.art_etq_bow, true),
+            PictureOption("u212_s2_p1_opt1_1", "jantung", "", R.drawable.art_med_healthy, true),
             PictureOption("u212_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u212_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u212_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab212Stage2Part1Exercises = listOf(
         correctAnswer = "vitamin",
         audioToSpeak = "维生素",
         pictureOptions = listOf(
-            PictureOption("u212_s2_p1_opt2_1", "vitamin", "", R.drawable.art_etq_gift, true),
+            PictureOption("u212_s2_p1_opt2_1", "vitamin", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u212_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u212_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u212_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab212Stage2Part2Exercises = listOf(
         correctAnswer = "vitamin",
         audioToSpeak = "维生素",
         pictureOptions = listOf(
-            PictureOption("u212_s2_p2_opt1_1", "vitamin", "", R.drawable.art_gram_future, true),
+            PictureOption("u212_s2_p2_opt1_1", "vitamin", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u212_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u212_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u212_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab212Stage2Part2Exercises = listOf(
         correctAnswer = "menjaga kehangatan tubuh",
         audioToSpeak = "保暖",
         pictureOptions = listOf(
-            PictureOption("u212_s2_p2_opt2_1", "menjaga kehangatan tubuh", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u212_s2_p2_opt2_1", "menjaga kehangatan tubuh", "", R.drawable.art_weather_cold, true),
             PictureOption("u212_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u212_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u212_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

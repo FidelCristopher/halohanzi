@@ -17,7 +17,7 @@ val bab188Stage7Part1Exercises = listOf(
         correctAnswer = "pakaian dalam",
         audioToSpeak = "内衣",
         pictureOptions = listOf(
-            PictureOption("u188_s7_p1_opt1_1", "pakaian dalam", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u188_s7_p1_opt1_1", "pakaian dalam", "", R.drawable.art_pos_in, true),
             PictureOption("u188_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u188_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u188_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab188Stage7Part1Exercises = listOf(
         correctAnswer = "menusuk / mengikat (rambut)",
         audioToSpeak = "扎",
         pictureOptions = listOf(
-            PictureOption("u188_s7_p1_opt2_1", "menusuk / mengikat (rambut)", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u188_s7_p1_opt2_1", "menusuk / mengikat (rambut)", "", R.drawable.art_body_hair, true),
             PictureOption("u188_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u188_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u188_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab188Stage7Part2Exercises = listOf(
         correctAnswer = "menusuk / mengikat (rambut)",
         audioToSpeak = "扎",
         pictureOptions = listOf(
-            PictureOption("u188_s7_p2_opt1_1", "menusuk / mengikat (rambut)", "", R.drawable.art_digi_internet, true),
+            PictureOption("u188_s7_p2_opt1_1", "menusuk / mengikat (rambut)", "", R.drawable.art_body_hair, true),
             PictureOption("u188_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u188_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u188_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
