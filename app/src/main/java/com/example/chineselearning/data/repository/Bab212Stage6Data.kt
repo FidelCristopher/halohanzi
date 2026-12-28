@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab212Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u212_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "偶像",
+        targetPinyin = "ǒuxiàng",
+        targetTranslation = "idola",
+        correctAnswer = "idola",
+        audioToSpeak = "偶像",
+        pictureOptions = listOf(
+            PictureOption("u212_s6_p1_opt1_1", "idola", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u212_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u212_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u212_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "声调",
+        targetPinyin = "shēngdiào",
+        targetTranslation = "nada (bahasa Mandarin)",
+        correctAnswer = "nada (bahasa Mandarin)",
+        audioToSpeak = "声调",
+        pictureOptions = listOf(
+            PictureOption("u212_s6_p1_opt2_1", "nada (bahasa Mandarin)", "", R.drawable.art_gram_future, true),
+            PictureOption("u212_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u212_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u212_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u212_s6_p1_m3_1", "偶像", "ǒuxiàng", "idola"),
+            MatchPairItem("u212_s6_p1_m3_2", "声调", "shēngdiào", "nada (bahasa Mandarin)"),
+            MatchPairItem("u212_s6_p1_m3_3", "扑灭", "pūmiè", "memadamkan (api)")
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "idola",
+        sentenceWithBlank = "偶像 (________)",
+        targetHanzi = "偶像",
+        targetPinyin = "ǒuxiàng",
+        correctAnswer = "ouxiang",
+        keyboardKeys = listOf("o", "u", "x", "i", "a", "n", "g", "e", "h", "s", "t", "l"),
+        audioToSpeak = "偶像"
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nada (bahasa Mandarin)",
+        sentenceWithBlank = "声调 (________)",
+        targetHanzi = "声调",
+        targetPinyin = "shēngdiào",
+        correctAnswer = "shengdiao",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "d", "i", "a", "o", "u", "t", "l"),
+        audioToSpeak = "声调"
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "那 位 奥运 冠军 是 许多 青少年 的 偶像",
+        targetPinyin = "Nà wèi Àoyùn guànjūn shì xǔduō qīngshàonián de ǒuxiàng",
+        targetTranslation = "Juara Olimpiade itu adalah idola banyak remaja.",
+        correctAnswer = "Juara Olimpiade itu adalah idola banyak remaja.",
+        audioToSpeak = "那位奥运冠军是许多青少年的偶像",
+        options = listOf(
+            "Juara Olimpiade itu adalah idola banyak remaja.",
+            "Selesai lari lima km saya berkeringat sekujur tubuh, lega sekali.",
+            "Ide ini sendiri bagus, hanya pelaksanaannya agak sulit.",
+            "Nasihat guru bermanfaat bagiku seumur hidup."
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "学 汉语 一定 要 把 四 个 声调 读 准确",
+        targetPinyin = "Xué Hànyǔ yídìng yào bǎ sì gè shēngdiào dú zhǔnquè",
+        targetTranslation = "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+        correctAnswer = "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+        illustrationRes = 0,
+        audioToSpeak = "学汉语一定要把四个声调读准确",
+        options = listOf(
+            "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+            "Juara Olimpiade itu adalah idola banyak remaja.",
+            "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+            "Asal nadanya tepat orang lain pasti paham apa yang kamu ucapkan."
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Juara Olimpiade itu adalah idola banyak remaja.",
+        targetHanzi = "那 位 奥运 冠军 是 许多 青少年 的 偶像",
+        targetPinyin = "Nà wèi Àoyùn guànjūn shì xǔduō qīngshàonián de ǒuxiàng",
+        wordChips = listOf("那:Nà", "位:wèi", "奥运:Àoyùn", "冠军:guànjūn", "是:shì", "许多:xǔduō", "青少年:qīngshàonián", "的:de", "偶像:ǒuxiàng"),
+        correctAnswer = "那,位,奥运,冠军,是,许多,青少年,的,偶像",
+        illustrationRes = 0,
+        audioToSpeak = "那位奥运冠军是许多青少年的偶像"
+    ),
+
+    Exercise(
+        id = "u212_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+        targetHanzi = "学 汉语 一定 要 把 四 个 声调 读 准确",
+        targetPinyin = "Xué Hànyǔ yídìng yào bǎ sì gè shēngdiào dú zhǔnquè",
+        wordChips = listOf("学:Xué", "汉语:Hànyǔ", "一定:yídìng", "要:yào", "把:bǎ", "四:sì", "个:gè", "声调:shēngdiào", "读:dú", "准确:zhǔnquè"),
+        correctAnswer = "学,汉语,一定,要,把,四,个,声调,读,准确",
+        audioToSpeak = "学汉语一定要把四个声调读准确"
+    )
+)
+
+val bab212Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u212_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "声调",
+        targetPinyin = "shēngdiào",
+        targetTranslation = "nada (bahasa Mandarin)",
+        correctAnswer = "nada (bahasa Mandarin)",
+        audioToSpeak = "声调",
+        pictureOptions = listOf(
+            PictureOption("u212_s6_p2_opt1_1", "nada (bahasa Mandarin)", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u212_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u212_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u212_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扑灭",
+        targetPinyin = "pūmiè",
+        targetTranslation = "memadamkan (api)",
+        correctAnswer = "memadamkan (api)",
+        audioToSpeak = "扑灭",
+        pictureOptions = listOf(
+            PictureOption("u212_s6_p2_opt2_1", "memadamkan (api)", "", R.drawable.art_log_question, true),
+            PictureOption("u212_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u212_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u212_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u212_s6_p2_m3_1", "偶像", "ǒuxiàng", "idola"),
+            MatchPairItem("u212_s6_p2_m3_2", "声调", "shēngdiào", "nada (bahasa Mandarin)"),
+            MatchPairItem("u212_s6_p2_m3_3", "扑灭", "pūmiè", "memadamkan (api)")
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nada (bahasa Mandarin)",
+        sentenceWithBlank = "声调 (________)",
+        targetHanzi = "声调",
+        targetPinyin = "shēngdiào",
+        correctAnswer = "shengdiao",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "d", "i", "a", "o", "u", "t", "l"),
+        audioToSpeak = "声调"
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memadamkan (api)",
+        sentenceWithBlank = "扑灭 (________)",
+        targetHanzi = "扑灭",
+        targetPinyin = "pūmiè",
+        correctAnswer = "pumie",
+        keyboardKeys = listOf("p", "u", "m", "i", "e", "a", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "扑灭"
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "消防员 迅速 赶到 现场 扑灭 了 大火",
+        targetPinyin = "Xiāofángyuán xùnsù gǎndào xiànchǎng pūmiè le dàhuǒ",
+        targetTranslation = "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+        correctAnswer = "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+        audioToSpeak = "消防员迅速赶到现场扑灭了大火",
+        options = listOf(
+            "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+            "Ide ini sendiri bagus, hanya pelaksanaannya agak sulit.",
+            "Nasihat guru bermanfaat bagiku seumur hidup.",
+            "Kuitansi sangat penting, harap simpan dengan baik."
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "只要 声调 准 别人 就 能 听懂 你 说 的 话",
+        targetPinyin = "Zhǐyào shēngdiào zhǔn biérén jiù néng tīngdǒng nǐ shuō de huà",
+        targetTranslation = "Asal nadanya tepat orang lain pasti paham apa yang kamu ucapkan.",
+        correctAnswer = "Asal nadanya tepat orang lain pasti paham apa yang kamu ucapkan.",
+        illustrationRes = 0,
+        audioToSpeak = "只要声调准别人就能听懂你说的话",
+        options = listOf(
+            "Asal nadanya tepat orang lain pasti paham apa yang kamu ucapkan.",
+            "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+            "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+            "Naik sepeda motor wajib memakai helm sesuai aturan."
+        )
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pemadam kebakaran cepat tiba di lokasi dan memadamkan api besar.",
+        targetHanzi = "消防员 迅速 赶到 现场 扑灭 了 大火",
+        targetPinyin = "Xiāofángyuán xùnsù gǎndào xiànchǎng pūmiè le dàhuǒ",
+        wordChips = listOf("消防员:Xiāofángyuán", "迅速:xùnsù", "赶到:gǎndào", "现场:xiànchǎng", "扑灭:pūmiè", "了:le", "大火:dàhuǒ"),
+        correctAnswer = "消防员,迅速,赶到,现场,扑灭,了,大火",
+        illustrationRes = 0,
+        audioToSpeak = "消防员迅速赶到现场扑灭了大火"
+    ),
+
+    Exercise(
+        id = "u212_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Asal nadanya tepat orang lain pasti paham apa yang kamu ucapkan.",
+        targetHanzi = "只要 声调 准 别人 就 能 听懂 你 说 的 话",
+        targetPinyin = "Zhǐyào shēngdiào zhǔn biérén jiù néng tīngdǒng nǐ shuō de huà",
+        wordChips = listOf("只要:Zhǐyào", "声调:shēngdiào", "准:zhǔn", "别人:biérén", "就:jiù", "能:néng", "听懂:tīngdǒng", "你:nǐ", "说:shuō", "的:de", "话:huà"),
+        correctAnswer = "只要,声调,准,别人,就,能,听懂,你,说,的,话",
+        audioToSpeak = "只要声调准别人就能听懂你说的话"
+    )
+)
