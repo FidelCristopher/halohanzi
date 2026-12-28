@@ -4,7 +4,7 @@ import com.example.chineselearning.R
 import com.example.chineselearning.data.model.*
 
 val mandarinBeanStoriesPart3: List<Story> = listOf(
-        // Cerita Mandarin Bean 37: Love (Kasih Sayang) (爱)
+        // Cerita HaloHanzi 37: Love (Kasih Sayang) (爱)
         Story(
             id = "story_love",
             titleHanzi = "爱",
@@ -122,7 +122,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 38: One Yuan (Satu Yuan) (一块钱)
+        // Cerita HaloHanzi 38: One Yuan (Satu Yuan) (一块钱)
         Story(
             id = "story_one_yuan_watermelon",
             titleHanzi = "一块钱",
@@ -243,7 +243,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 39: Teaching cooking (Mengajar Memasak) (教做菜)
+        // Cerita HaloHanzi 39: Teaching cooking (Mengajar Memasak) (教做菜)
         Story(
             id = "story_teaching_cooking",
             titleHanzi = "教做菜",
@@ -355,7 +355,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 40: Boyfriend (Pacar) (男朋友)
+        // Cerita HaloHanzi 40: Boyfriend (Pacar) (男朋友)
         Story(
             id = "story_boyfriend",
             titleHanzi = "男朋友",
@@ -480,7 +480,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 41: New friend (Teman Baru di Kafe) (新朋友)
+        // Cerita HaloHanzi 41: New friend (Teman Baru di Kafe) (新朋友)
         Story(
             id = "story_new_friend_coffee",
             titleHanzi = "新朋友",
@@ -588,7 +588,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 42: My Birthday (Hari Ulang Tahunku) (我的生日)
+        // Cerita HaloHanzi 42: My Birthday (Hari Ulang Tahunku) (我的生日)
         Story(
             id = "story_my_birthday",
             titleHanzi = "我的生日",
@@ -695,7 +695,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 43: My Mother (Ibu Saya) (我的妈妈)
+        // Cerita HaloHanzi 43: My Mother (Ibu Saya) (我的妈妈)
         Story(
             id = "story_my_mother",
             titleHanzi = "我的妈妈",
@@ -804,7 +804,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 44: My Father (Ayah Saya) (我的爸爸)
+        // Cerita HaloHanzi 44: My Father (Ayah Saya) (我的爸爸)
         Story(
             id = "story_my_father",
             titleHanzi = "我的爸爸",
@@ -899,7 +899,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 45: Wait for you in the car (Menunggumu di Mobil) (在车里等你)
+        // Cerita HaloHanzi 45: Wait for you in the car (Menunggumu di Mobil) (在车里等你)
         Story(
             id = "story_wait_in_the_car",
             titleHanzi = "在车里等你",
@@ -995,7 +995,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 46: Tongue Twister: four and ten (Latihan Nada: Empat dan Sepuluh) (四和十)
+        // Cerita HaloHanzi 46: Tongue Twister: four and ten (Latihan Nada: Empat dan Sepuluh) (四和十)
         Story(
             id = "story_tongue_twister_four_ten",
             titleHanzi = "四和十",
@@ -1081,7 +1081,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 47: Leap Year (Tahun Kabisat) (闰年)
+        // Cerita HaloHanzi 47: Leap Year (Tahun Kabisat) (闰年)
         Story(
             id = "story_leap_year",
             titleHanzi = "闰年",
@@ -1178,7 +1178,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 48: One of my days (Keseharianku) (我的一天)
+        // Cerita HaloHanzi 48: One of my days (Keseharianku) (我的一天)
         Story(
             id = "story_one_of_my_days",
             titleHanzi = "我的一天",
@@ -1279,7 +1279,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 49: The birthdays of children (Ulang Tahun Anak-anak) (孩子的生日)
+        // Cerita HaloHanzi 49: The birthdays of children (Ulang Tahun Anak-anak) (孩子的生日)
         Story(
             id = "story_birthdays_of_children",
             titleHanzi = "孩子的生日",
@@ -1374,7 +1374,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 50: Be late again (Terlambat Lagi) (又迟到了)
+        // Cerita HaloHanzi 50: Be late again (Terlambat Lagi) (又迟到了)
         Story(
             id = "story_be_late_again",
             titleHanzi = "又迟到了",
@@ -1474,7 +1474,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 51: Buy Clothes (Membeli Pakaian) (买衣服)
+        // Cerita HaloHanzi 51: Buy Clothes (Membeli Pakaian) (买衣服)
         Story(
             id = "story_buy_clothes",
             titleHanzi = "买衣服",
@@ -1568,7 +1568,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 52: My Family (Keluargaku) (我的家)
+        // Cerita HaloHanzi 52: My Family (Keluargaku) (我的家)
         Story(
             id = "story_my_family_erica",
             titleHanzi = "我的家",
@@ -1676,7 +1676,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 53: Gift for Mother-in-law (Kado untuk Ibu Mertua) (给丈母娘的礼物)
+        // Cerita HaloHanzi 53: Gift for Mother-in-law (Kado untuk Ibu Mertua) (给丈母娘的礼物)
         Story(
             id = "story_gift_for_mother_in_law",
             titleHanzi = "给丈母娘的礼物",
@@ -1799,7 +1799,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 54: Hello 2018 (Halo, 2018) (你好，2018)
+        // Cerita HaloHanzi 54: Hello 2018 (Halo, 2018) (你好，2018)
         Story(
             id = "story_hello_2018",
             titleHanzi = "你好，2018",
@@ -1973,7 +1973,7 @@ val mandarinBeanStoriesPart3: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 55: Where is the father? (爸爸去哪儿了？)
+        // Cerita HaloHanzi 55: Where is the father? (爸爸去哪儿了？)
         Story(
             id = "story_where_is_father",
             titleHanzi = "爸爸去哪儿了？",

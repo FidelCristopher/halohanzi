@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart14: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 155 (HSK 2): Gift (Hadiah Kejutan)
+        // Cerita HaloHanzi 155 (HSK 2): Gift (Hadiah Kejutan)
         Story(
             id = "story_gift",
             titleHanzi = "礼物",
@@ -174,7 +174,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 156 (HSK 2): Window (Jendela yang Kotor)
+        // Cerita HaloHanzi 156 (HSK 2): Window (Jendela yang Kotor)
         Story(
             id = "story_window",
             titleHanzi = "窗户",
@@ -330,7 +330,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 157 (HSK 2): Smart Dog (Anjing yang Sangat Cerdas)
+        // Cerita HaloHanzi 157 (HSK 2): Smart Dog (Anjing yang Sangat Cerdas)
         Story(
             id = "story_smart_dog",
             titleHanzi = "聪明的狗",
@@ -500,7 +500,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 158 (HSK 2): Who Am I? (Siapakah Aku?)
+        // Cerita HaloHanzi 158 (HSK 2): Who Am I? (Siapakah Aku?)
         Story(
             id = "story_who_am_i_sister",
             titleHanzi = "我是谁？",
@@ -666,7 +666,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 159 (HSK 2): Maternal Love (Kasih Ibu)
+        // Cerita HaloHanzi 159 (HSK 2): Maternal Love (Kasih Ibu)
         Story(
             id = "story_maternal_love",
             titleHanzi = "母爱",
@@ -834,7 +834,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 160 (HSK 2): Nag (Omelan di Dapur)
+        // Cerita HaloHanzi 160 (HSK 2): Nag (Omelan di Dapur)
         Story(
             id = "story_nag",
             titleHanzi = "唠叨",
@@ -979,7 +979,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 161 (HSK 2): Who Knows More? (Siapa yang Tahu Lebih Banyak?)
+        // Cerita HaloHanzi 161 (HSK 2): Who Knows More? (Siapa yang Tahu Lebih Banyak?)
         Story(
             id = "story_who_knows_more",
             titleHanzi = "谁知道得多？",
@@ -1151,7 +1151,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 162 (HSK 2): Ensure Safety (Memastikan Keamanan Bertani)
+        // Cerita HaloHanzi 162 (HSK 2): Ensure Safety (Memastikan Keamanan Bertani)
         Story(
             id = "story_ensure_safety",
             titleHanzi = "确保安全",
@@ -1322,7 +1322,7 @@ val mandarinBeanStoriesPart14: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 163 (HSK 2): The Story Of Fang Zhongyong (Kisah Tragis Si Jenius Fang Zhongyong)
+        // Cerita HaloHanzi 163 (HSK 2): The Story Of Fang Zhongyong (Kisah Tragis Si Jenius Fang Zhongyong)
         Story(
             id = "story_the_story_of_fang_zhongyong",
             titleHanzi = "方仲永的故事",

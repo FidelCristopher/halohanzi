@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart17: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 186 (HSK 2): The difference between China and foreign countries (Perbedaan Tiongkok dan Luar Negeri)
+        // Cerita HaloHanzi 186 (HSK 2): The difference between China and foreign countries (Perbedaan Tiongkok dan Luar Negeri)
         Story(
             id = "story_difference_china_foreign",
             titleHanzi = "中外的不同",
@@ -131,7 +131,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 187 (HSK 2): Winter travel, where to go? (Wisata Musim Dingin, Mau Pergi ke Mana?)
+        // Cerita HaloHanzi 187 (HSK 2): Winter travel, where to go? (Wisata Musim Dingin, Mau Pergi ke Mana?)
         Story(
             id = "story_winter_travel",
             titleHanzi = "冬天去哪玩儿",
@@ -254,7 +254,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 188 (HSK 2): Great Cold (Dahan - Periode Dingin Puncak)
+        // Cerita HaloHanzi 188 (HSK 2): Great Cold (Dahan - Periode Dingin Puncak)
         Story(
             id = "story_great_cold",
             titleHanzi = "大寒",
@@ -420,7 +420,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 189 (HSK 2): Pills to Make You Clever (Obat Pintar)
+        // Cerita HaloHanzi 189 (HSK 2): Pills to Make You Clever (Obat Pintar)
         Story(
             id = "story_clever_pill",
             titleHanzi = "聪明药",
@@ -594,7 +594,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 190 (HSK 2): The Spring Festival (Tahun Baru Imlek - Hari Pertama)
+        // Cerita HaloHanzi 190 (HSK 2): The Spring Festival (Tahun Baru Imlek - Hari Pertama)
         Story(
             id = "story_spring_festival_first_day",
             titleHanzi = "大年初一",
@@ -722,7 +722,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 191 (HSK 2): High-speed Rail Between Xi'an and Chengdu (Kereta Cepat Xi'an - Chengdu)
+        // Cerita HaloHanzi 191 (HSK 2): High-speed Rail Between Xi'an and Chengdu (Kereta Cepat Xi'an - Chengdu)
         Story(
             id = "story_xian_chengdu_rail",
             titleHanzi = "西安-成都",
@@ -867,7 +867,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 192 (HSK 2): Help (Membantu Menulis Kartu Pos)
+        // Cerita HaloHanzi 192 (HSK 2): Help (Membantu Menulis Kartu Pos)
         Story(
             id = "story_help_elderly",
             titleHanzi = "帮忙",
@@ -1043,7 +1043,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 193 (HSK 2): Sleeping (Petinju yang Susah Tidur)
+        // Cerita HaloHanzi 193 (HSK 2): Sleeping (Petinju yang Susah Tidur)
         Story(
             id = "story_boxer_sleeping",
             titleHanzi = "睡觉",
@@ -1146,7 +1146,7 @@ val mandarinBeanStoriesPart17: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 194 (HSK 2): The Ring (Cincin)
+        // Cerita HaloHanzi 194 (HSK 2): The Ring (Cincin)
         Story(
             id = "story_the_ring",
             titleHanzi = "戒指",

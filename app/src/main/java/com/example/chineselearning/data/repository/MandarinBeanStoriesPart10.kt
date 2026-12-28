@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart10: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 119 (HSK 2): Too Many Hobbies (Terlalu Banyak Hobi)
+        // Cerita HaloHanzi 119 (HSK 2): Too Many Hobbies (Terlalu Banyak Hobi)
         Story(
             id = "story_too_many_hobbies",
             titleHanzi = "爱好太多",
@@ -197,7 +197,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 120 (HSK 2): My Good Friend (Sahabat Baikku)
+        // Cerita HaloHanzi 120 (HSK 2): My Good Friend (Sahabat Baikku)
         Story(
             id = "story_my_good_friend",
             titleHanzi = "我的好朋友",
@@ -337,7 +337,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 121 (HSK 2): Prepare for Travel (Bersiap Liburan)
+        // Cerita HaloHanzi 121 (HSK 2): Prepare for Travel (Bersiap Liburan)
         Story(
             id = "story_prepare_for_travel",
             titleHanzi = "准备旅游",
@@ -500,7 +500,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 122 (HSK 2): Dancing (Menari)
+        // Cerita HaloHanzi 122 (HSK 2): Dancing (Menari)
         Story(
             id = "story_dancing",
             titleHanzi = "跳舞",
@@ -715,7 +715,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 123 (HSK 2): Ten Fruits (Sepuluh Buah)
+        // Cerita HaloHanzi 123 (HSK 2): Ten Fruits (Sepuluh Buah)
         Story(
             id = "story_ten_fruits",
             titleHanzi = "十个水果",
@@ -850,7 +850,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 124 (HSK 2): Twice (Dua Kali)
+        // Cerita HaloHanzi 124 (HSK 2): Twice (Dua Kali)
         Story(
             id = "story_twice",
             titleHanzi = "两次",
@@ -1026,7 +1026,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 125 (HSK 2): My Chinese Teacher (Guru Bahasa Mandarinku)
+        // Cerita HaloHanzi 125 (HSK 2): My Chinese Teacher (Guru Bahasa Mandarinku)
         Story(
             id = "story_my_chinese_teacher",
             titleHanzi = "我的汉语老师",
@@ -1178,7 +1178,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 126 (HSK 2): Perfect Son (Putra yang Sempurna)
+        // Cerita HaloHanzi 126 (HSK 2): Perfect Son (Putra yang Sempurna)
         Story(
             id = "story_perfect_son_ballet",
             titleHanzi = "完美儿子",
@@ -1310,7 +1310,7 @@ val mandarinBeanStoriesPart10: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 127 (HSK 2): Thanksgiving (Rasa Syukur)
+        // Cerita HaloHanzi 127 (HSK 2): Thanksgiving (Rasa Syukur)
         Story(
             id = "story_thanksgiving",
             titleHanzi = "感恩",

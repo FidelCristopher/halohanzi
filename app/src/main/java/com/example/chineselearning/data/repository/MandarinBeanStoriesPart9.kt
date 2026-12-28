@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart9: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 110 (HSK 2): Do Things (Mengerjakan Tugas)
+        // Cerita HaloHanzi 110 (HSK 2): Do Things (Mengerjakan Tugas)
         Story(
             id = "story_do_things",
             titleHanzi = "做事",
@@ -168,7 +168,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 111 (HSK 2): Ballet (Tarian Balet)
+        // Cerita HaloHanzi 111 (HSK 2): Ballet (Tarian Balet)
         Story(
             id = "story_ballet",
             titleHanzi = "芭蕾舞",
@@ -313,7 +313,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 112 (HSK 2): Son and Daughter (Anak Laki-laki dan Anak Perempuan)
+        // Cerita HaloHanzi 112 (HSK 2): Son and Daughter (Anak Laki-laki dan Anak Perempuan)
         Story(
             id = "story_son_and_daughter",
             titleHanzi = "儿子和女儿",
@@ -515,7 +515,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 113 (HSK 2): Sleep Earlier (Tidur Lebih Awal)
+        // Cerita HaloHanzi 113 (HSK 2): Sleep Earlier (Tidur Lebih Awal)
         Story(
             id = "story_sleep_earlier",
             titleHanzi = "早点儿睡觉",
@@ -655,7 +655,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 114 (HSK 2): My Bag (Tas Saya)
+        // Cerita HaloHanzi 114 (HSK 2): My Bag (Tas Saya)
         Story(
             id = "story_my_bag",
             titleHanzi = "我的包",
@@ -887,7 +887,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 115 (HSK 2): Lend Money (Meminjamkan Uang)
+        // Cerita HaloHanzi 115 (HSK 2): Lend Money (Meminjamkan Uang)
         Story(
             id = "story_lend_money",
             titleHanzi = "借钱",
@@ -1053,7 +1053,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 116 (HSK 2): It's All His Fault (Semua Adalah Salah Dia)
+        // Cerita HaloHanzi 116 (HSK 2): It's All His Fault (Semua Adalah Salah Dia)
         Story(
             id = "story_all_his_fault",
             titleHanzi = "都是他的错",
@@ -1238,7 +1238,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 117 (HSK 2): Didn't Take the Wrong Place (Tidak Salah Kursi)
+        // Cerita HaloHanzi 117 (HSK 2): Didn't Take the Wrong Place (Tidak Salah Kursi)
         Story(
             id = "story_didnt_take_wrong_place",
             titleHanzi = "没坐错",
@@ -1409,7 +1409,7 @@ val mandarinBeanStoriesPart9: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 118 (HSK 2): Math Exam (Ujian Matematika)
+        // Cerita HaloHanzi 118 (HSK 2): Math Exam (Ujian Matematika)
         Story(
             id = "story_math_exam",
             titleHanzi = "数学考试",

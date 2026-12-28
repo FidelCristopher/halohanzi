@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart20: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 214 (HSK 3): Congratulations (Kegembiraan Ganda: Selamat!)
+        // Cerita HaloHanzi 214 (HSK 3): Congratulations (Kegembiraan Ganda: Selamat!)
         Story(
             id = "story_congratulations",
             titleHanzi = "双喜临门",
@@ -92,7 +92,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 215 (HSK 3): Happy Birthday (Selamat Ulang Tahun Guru Wang)
+        // Cerita HaloHanzi 215 (HSK 3): Happy Birthday (Selamat Ulang Tahun Guru Wang)
         Story(
             id = "story_happy_birthday",
             titleHanzi = "祝王老师生日快乐",
@@ -165,7 +165,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 216 (HSK 3): The Ambulance is Coming (Ambulans Datang)
+        // Cerita HaloHanzi 216 (HSK 3): The Ambulance is Coming (Ambulans Datang)
         Story(
             id = "story_the_ambulance_is_coming",
             titleHanzi = "救护车来了",
@@ -239,7 +239,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 217 (HSK 3): Be a Guest (Bertamu ke Rumah Guru)
+        // Cerita HaloHanzi 217 (HSK 3): Be a Guest (Bertamu ke Rumah Guru)
         Story(
             id = "story_be_a_guest",
             titleHanzi = "去老师家做客",
@@ -314,7 +314,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 218 (HSK 3): Mid-Autumn Festival Gathering (Merayakan Festival Musim Gugur)
+        // Cerita HaloHanzi 218 (HSK 3): Mid-Autumn Festival Gathering (Merayakan Festival Musim Gugur)
         Story(
             id = "story_treat_dinner",
             titleHanzi = "一起过中秋节",
@@ -386,7 +386,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 219 (HSK 3): What Time Do You Finish Class? (Hari Ini Jam Berapa Pulang Sekolah?)
+        // Cerita HaloHanzi 219 (HSK 3): What Time Do You Finish Class? (Hari Ini Jam Berapa Pulang Sekolah?)
         Story(
             id = "story_finish_class",
             titleHanzi = "今天几点下课？",
@@ -460,7 +460,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 220 (HSK 3): Living Habit (Pola Hidup dan Kebiasaan)
+        // Cerita HaloHanzi 220 (HSK 3): Living Habit (Pola Hidup dan Kebiasaan)
         Story(
             id = "story_living_habit",
             titleHanzi = "生活作息习惯",
@@ -534,7 +534,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 221 (HSK 3): What is Your Hobby? (Apa Hobi Kegemaranmu?)
+        // Cerita HaloHanzi 221 (HSK 3): What is Your Hobby? (Apa Hobi Kegemaranmu?)
         Story(
             id = "story_what_is_your_hobby",
             titleHanzi = "你的爱好是什么？",
@@ -608,7 +608,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 222 (HSK 3): Family Portrait (Melihat Foto Keluarga Besar)
+        // Cerita HaloHanzi 222 (HSK 3): Family Portrait (Melihat Foto Keluarga Besar)
         Story(
             id = "story_family_portrait",
             titleHanzi = "全家福照片",
@@ -685,7 +685,7 @@ val mandarinBeanStoriesPart20: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 223 (HSK 3): Weekend Trip (Akhir Pekan Pergi ke Mana?)
+        // Cerita HaloHanzi 223 (HSK 3): Weekend Trip (Akhir Pekan Pergi ke Mana?)
         Story(
             id = "story_weekend_trip",
             titleHanzi = "周末去哪儿了？",

@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart11: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 128 (HSK 2): Social Engagement (Jamuan Dinas Terpaksa)
+        // Cerita HaloHanzi 128 (HSK 2): Social Engagement (Jamuan Dinas Terpaksa)
         Story(
             id = "story_social_engagement",
             titleHanzi = "应酬",
@@ -158,7 +158,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 129 (HSK 2): Signature (Tanda Tangan)
+        // Cerita HaloHanzi 129 (HSK 2): Signature (Tanda Tangan)
         Story(
             id = "story_signature",
             titleHanzi = "签名",
@@ -319,7 +319,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 130 (HSK 2): Wife's Singing (Nyanyian Istri)
+        // Cerita HaloHanzi 130 (HSK 2): Wife's Singing (Nyanyian Istri)
         Story(
             id = "story_wifes_singing",
             titleHanzi = "妻子的歌声",
@@ -474,7 +474,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 131 (HSK 2): The Simplest Common Sense (Akal Sehat yang Paling Sederhana)
+        // Cerita HaloHanzi 131 (HSK 2): The Simplest Common Sense (Akal Sehat yang Paling Sederhana)
         Story(
             id = "story_simplest_common_sense",
             titleHanzi = "简单的常识",
@@ -641,7 +641,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 132 (HSK 2): Be Afraid of the Axe (Takut Pada Kapak)
+        // Cerita HaloHanzi 132 (HSK 2): Be Afraid of the Axe (Takut Pada Kapak)
         Story(
             id = "story_be_afraid_of_the_axe",
             titleHanzi = "害怕斧头",
@@ -788,7 +788,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 133 (HSK 2): Reason for Failing (Alasan Tidak Lulus)
+        // Cerita HaloHanzi 133 (HSK 2): Reason for Failing (Alasan Tidak Lulus)
         Story(
             id = "story_reason_for_failing",
             titleHanzi = "不及格的原因",
@@ -974,7 +974,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 134 (HSK 2): Mother's Joke (Candaan Ibu)
+        // Cerita HaloHanzi 134 (HSK 2): Mother's Joke (Candaan Ibu)
         Story(
             id = "story_mothers_joke",
             titleHanzi = "妈妈的玩笑",
@@ -1150,7 +1150,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 135 (HSK 2): Swimming Lesson (Les Renang Xiao Ming)
+        // Cerita HaloHanzi 135 (HSK 2): Swimming Lesson (Les Renang Xiao Ming)
         Story(
             id = "story_swimming_lesson_xiaoming",
             titleHanzi = "游泳课",
@@ -1351,7 +1351,7 @@ val mandarinBeanStoriesPart11: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 136 (HSK 2): Give Birth to a Puppy (Melahirkan Seekor Anak Anjing)
+        // Cerita HaloHanzi 136 (HSK 2): Give Birth to a Puppy (Melahirkan Seekor Anak Anjing)
         Story(
             id = "story_give_birth_to_puppy",
             titleHanzi = "生一条小狗",

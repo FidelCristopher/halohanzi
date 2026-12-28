@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart24: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 254 (HSK 3): Getting hotter (Musim Panas Ekstrem dan Perubahan Iklim)
+        // Cerita HaloHanzi 254 (HSK 3): Getting hotter (Musim Panas Ekstrem dan Perubahan Iklim)
         Story(
             id = "story_getting_hotter",
             titleHanzi = "酷热的夏天",
@@ -84,7 +84,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 255 (HSK 3): Name (Budaya Nama Tionghoa)
+        // Cerita HaloHanzi 255 (HSK 3): Name (Budaya Nama Tionghoa)
         Story(
             id = "story_name_culture",
             titleHanzi = "中国人的姓名文化",
@@ -159,7 +159,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 256 (HSK 3): An E-mail (Surel dari Masa Lalu)
+        // Cerita HaloHanzi 256 (HSK 3): An E-mail (Surel dari Masa Lalu)
         Story(
             id = "story_an_email",
             titleHanzi = "一封前男友的来信",
@@ -233,7 +233,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 257 (HSK 3): Where is the subway station? (Mencari Stasiun Century Park)
+        // Cerita HaloHanzi 257 (HSK 3): Where is the subway station? (Mencari Stasiun Century Park)
         Story(
             id = "story_century_park_subway",
             titleHanzi = "寻找世纪公园地铁站",
@@ -306,7 +306,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 258 (HSK 3): Send a gift (2) (Pantangan Memberi Hadiah di Tiongkok)
+        // Cerita HaloHanzi 258 (HSK 3): Send a gift (2) (Pantangan Memberi Hadiah di Tiongkok)
         Story(
             id = "story_gift_taboos",
             titleHanzi = "送礼的文化禁忌",
@@ -380,7 +380,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 259 (HSK 3): Send a Gift (1) (Etika Hadiah Pernikahan & Bertamu)
+        // Cerita HaloHanzi 259 (HSK 3): Send a Gift (1) (Etika Hadiah Pernikahan & Bertamu)
         Story(
             id = "story_wedding_gifts",
             titleHanzi = "婚礼送礼与做客之道",
@@ -455,7 +455,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 260 (HSK 3): Favorite Country (Negara Liburan Impian Keluarga)
+        // Cerita HaloHanzi 260 (HSK 3): Favorite Country (Negara Liburan Impian Keluarga)
         Story(
             id = "story_favorite_country",
             titleHanzi = "全家人热爱的旅行国度",
@@ -529,7 +529,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 261 (HSK 3): The Chinese in Germany (Kota Kecil Berjuluk Tiongkok di Jerman)
+        // Cerita HaloHanzi 261 (HSK 3): The Chinese in Germany (Kota Kecil Berjuluk Tiongkok di Jerman)
         Story(
             id = "story_chinese_in_germany",
             titleHanzi = "德国小镇的中国狂欢节",
@@ -603,7 +603,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 262 (HSK 3): Dream Room (Kamar Impian Anak-Anak Shanghai)
+        // Cerita HaloHanzi 262 (HSK 3): Dream Room (Kamar Impian Anak-Anak Shanghai)
         Story(
             id = "story_dream_room",
             titleHanzi = "上海困境儿童的“梦想房间”",
@@ -678,7 +678,7 @@ val mandarinBeanStoriesPart24: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 263 (HSK 3): The Family of Teachers (Empat Generasi Keluarga Guru)
+        // Cerita HaloHanzi 263 (HSK 3): The Family of Teachers (Empat Generasi Keluarga Guru)
         Story(
             id = "story_family_of_teachers",
             titleHanzi = "一家四代的教师世家",

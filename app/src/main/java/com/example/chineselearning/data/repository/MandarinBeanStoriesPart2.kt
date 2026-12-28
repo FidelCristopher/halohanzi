@@ -4,7 +4,7 @@ import com.example.chineselearning.R
 import com.example.chineselearning.data.model.*
 
 val mandarinBeanStoriesPart2: List<Story> = listOf(
-// Cerita Mandarin Bean 19: Lost Girl (迷失的女孩)
+// Cerita HaloHanzi 19: Lost Girl (迷失的女孩)
         Story(
             id = "story_lost_girl",
             titleHanzi = "迷失的女孩",
@@ -151,7 +151,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 20: Playing with Water (玩水)
+        // Cerita HaloHanzi 20: Playing with Water (玩水)
         Story(
             id = "story_playing_with_water",
             titleHanzi = "玩水",
@@ -275,7 +275,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 21: Climb Mountain (爬山)
+        // Cerita HaloHanzi 21: Climb Mountain (爬山)
         Story(
             id = "story_climb_mountain",
             titleHanzi = "爬山",
@@ -395,7 +395,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 22: Learn English (学英语)
+        // Cerita HaloHanzi 22: Learn English (学英语)
         Story(
             id = "story_learn_english",
             titleHanzi = "学英语",
@@ -524,7 +524,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 23: I'm thirsty (我渴了)
+        // Cerita HaloHanzi 23: I'm thirsty (我渴了)
         Story(
             id = "story_im_thirsty",
             titleHanzi = "我渴了",
@@ -694,7 +694,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 24: One Dollar (Satu Yuan) (一块钱)
+        // Cerita HaloHanzi 24: One Dollar (Satu Yuan) (一块钱)
         Story(
             id = "story_one_dollar",
             titleHanzi = "一块钱",
@@ -813,7 +813,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 25: Playful Student (Murid yang Gemar Bermain) (爱玩的学生)
+        // Cerita HaloHanzi 25: Playful Student (Murid yang Gemar Bermain) (爱玩的学生)
         Story(
             id = "story_playful_student",
             titleHanzi = "爱玩的学生",
@@ -942,7 +942,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 26: Forgot to bring books (Lupa Membawa Buku) (忘了带书)
+        // Cerita HaloHanzi 26: Forgot to bring books (Lupa Membawa Buku) (忘了带书)
         Story(
             id = "story_forgot_to_bring_books",
             titleHanzi = "忘了带书",
@@ -1100,7 +1100,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 27: Spring Tour (Wisata Musim Semi) (春游)
+        // Cerita HaloHanzi 27: Spring Tour (Wisata Musim Semi) (春游)
         Story(
             id = "story_spring_tour",
             titleHanzi = "春游",
@@ -1233,7 +1233,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 28: New Friend (Teman Baru) (新朋友)
+        // Cerita HaloHanzi 28: New Friend (Teman Baru) (新朋友)
         Story(
             id = "story_new_friend",
             titleHanzi = "新朋友",
@@ -1373,7 +1373,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 29: Return Goods (Mengembalikan Barang) (退货)
+        // Cerita HaloHanzi 29: Return Goods (Mengembalikan Barang) (退货)
         Story(
             id = "story_return_goods",
             titleHanzi = "退货",
@@ -1493,7 +1493,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 30: Eating Apple (Memakan Apel) (吃苹果)
+        // Cerita HaloHanzi 30: Eating Apple (Memakan Apel) (吃苹果)
         Story(
             id = "story_eating_apple",
             titleHanzi = "吃苹果",
@@ -1615,7 +1615,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 31: Avoid Being Late (Menghindari Terlambat) (避免迟到)
+        // Cerita HaloHanzi 31: Avoid Being Late (Menghindari Terlambat) (避免迟到)
         Story(
             id = "story_avoid_being_late",
             titleHanzi = "避免迟到",
@@ -1729,7 +1729,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 32: Three Years Old (Tiga Tahun) (三岁)
+        // Cerita HaloHanzi 32: Three Years Old (Tiga Tahun) (三岁)
         Story(
             id = "story_three_years_old",
             titleHanzi = "三岁",
@@ -1873,7 +1873,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 33: The Reason for the Hit (Alasan Dipukul) (挨打的原因)
+        // Cerita HaloHanzi 33: The Reason for the Hit (Alasan Dipukul) (挨打的原因)
         Story(
             id = "story_the_reason_for_the_hit",
             titleHanzi = "挨打的原因",
@@ -2009,7 +2009,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 34: Really Don't Know (Benar-benar Tidak Tahu) (真的不知道)
+        // Cerita HaloHanzi 34: Really Don't Know (Benar-benar Tidak Tahu) (真的不知道)
         Story(
             id = "story_really_dont_know",
             titleHanzi = "真的不知道",
@@ -2140,7 +2140,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 35: Check Homework (Memeriksa PR) (检查作业)
+        // Cerita HaloHanzi 35: Check Homework (Memeriksa PR) (检查作业)
         Story(
             id = "story_check_homework",
             titleHanzi = "检查作业",
@@ -2255,7 +2255,7 @@ val mandarinBeanStoriesPart2: List<Story> = listOf(
             )
         ),
 
-        // Cerita Mandarin Bean 36: Plate (Piring) (盘子)
+        // Cerita HaloHanzi 36: Plate (Piring) (盘子)
         Story(
             id = "story_plate",
             titleHanzi = "盘子",

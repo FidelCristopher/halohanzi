@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart8: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 101 (HSK 2): Where Is the Egg? (Di Mana Telurnya?)
+        // Cerita HaloHanzi 101 (HSK 2): Where Is the Egg? (Di Mana Telurnya?)
         Story(
             id = "story_where_is_the_egg",
             titleHanzi = "鸡蛋在哪儿？",
@@ -187,7 +187,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 102 (HSK 2): Lottery (Lotre)
+        // Cerita HaloHanzi 102 (HSK 2): Lottery (Lotre)
         Story(
             id = "story_lottery",
             titleHanzi = "彩票",
@@ -473,7 +473,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 103 (HSK 2): A Day of My Mother (Keseharian Ibuku)
+        // Cerita HaloHanzi 103 (HSK 2): A Day of My Mother (Keseharian Ibuku)
         Story(
             id = "story_day_of_my_mother",
             titleHanzi = "母亲的一天",
@@ -650,7 +650,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 104 (HSK 2): Order Takeaway (Pesan Antar Makanan)
+        // Cerita HaloHanzi 104 (HSK 2): Order Takeaway (Pesan Antar Makanan)
         Story(
             id = "story_order_takeaway",
             titleHanzi = "点外卖",
@@ -811,7 +811,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 105 (HSK 2): Me and Li (Saya dan Li)
+        // Cerita HaloHanzi 105 (HSK 2): Me and Li (Saya dan Li)
         Story(
             id = "story_me_and_li",
             titleHanzi = "我和李",
@@ -957,7 +957,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 106 (HSK 2): One of My Afternoons (Suatu Sore yang Damai)
+        // Cerita HaloHanzi 106 (HSK 2): One of My Afternoons (Suatu Sore yang Damai)
         Story(
             id = "story_one_of_my_afternoons",
             titleHanzi = "我的一个下午",
@@ -1103,7 +1103,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 107 (HSK 2): Take a Walk (Jalan Santai)
+        // Cerita HaloHanzi 107 (HSK 2): Take a Walk (Jalan Santai)
         Story(
             id = "story_take_a_walk",
             titleHanzi = "散步",
@@ -1277,7 +1277,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 108 (HSK 2): Thirsty (Haus)
+        // Cerita HaloHanzi 108 (HSK 2): Thirsty (Haus)
         Story(
             id = "story_thirsty",
             titleHanzi = "渴了",
@@ -1402,7 +1402,7 @@ val mandarinBeanStoriesPart8: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 109 (HSK 2): Send a Letter (Mengirim Surat)
+        // Cerita HaloHanzi 109 (HSK 2): Send a Letter (Mengirim Surat)
         Story(
             id = "story_send_a_letter",
             titleHanzi = "寄信",

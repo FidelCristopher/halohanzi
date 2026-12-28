@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart25: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 264 (HSK 3): Camel Escaped (Unta Kabur ke Kedai Sate)
+        // Cerita HaloHanzi 264 (HSK 3): Camel Escaped (Unta Kabur ke Kedai Sate)
         Story(
             id = "story_camel_escaped",
             titleHanzi = "骆驼逃跑进烧烤店",
@@ -82,7 +82,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 265 (HSK 3): Live and Learn (Nenek Usia 70 Raih Sarjana Seni)
+        // Cerita HaloHanzi 265 (HSK 3): Live and Learn (Nenek Usia 70 Raih Sarjana Seni)
         Story(
             id = "story_live_and_learn",
             titleHanzi = "70岁美院双学士",
@@ -157,7 +157,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 266 (HSK 3): Stealing (Pencuri Modal Taksi 1000 Yuan)
+        // Cerita HaloHanzi 266 (HSK 3): Stealing (Pencuri Modal Taksi 1000 Yuan)
         Story(
             id = "story_thief_hangzhou",
             titleHanzi = "千里打车来偷窃",
@@ -231,7 +231,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 267 (HSK 3): The food that helps sleep (Tiga Makanan Alami Pembantu Tidur)
+        // Cerita HaloHanzi 267 (HSK 3): The food that helps sleep (Tiga Makanan Alami Pembantu Tidur)
         Story(
             id = "story_sleep_food",
             titleHanzi = "有助睡眠的三种食物",
@@ -304,7 +304,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 268 (HSK 3): Language Learning Skills (Kiat Menguasai Bahasa Asing)
+        // Cerita HaloHanzi 268 (HSK 3): Language Learning Skills (Kiat Menguasai Bahasa Asing)
         Story(
             id = "story_language_skills",
             titleHanzi = "学好外语的实用秘诀",
@@ -378,7 +378,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 269 (HSK 3): Whose Surname? (Perdebatan Marga Anak)
+        // Cerita HaloHanzi 269 (HSK 3): Whose Surname? (Perdebatan Marga Anak)
         Story(
             id = "story_whose_surname",
             titleHanzi = "孩子跟谁姓的风波",
@@ -451,7 +451,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 270 (HSK 3): Ask for help (Malu Minta Tolong Saat Tenggelam)
+        // Cerita HaloHanzi 270 (HSK 3): Ask for help (Malu Minta Tolong Saat Tenggelam)
         Story(
             id = "story_ask_for_help_lake",
             titleHanzi = "掉进湖里不好意思呼救",
@@ -524,7 +524,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 271 (HSK 3): Qingdao Beer Festival (Festival Bir Internasional Qingdao)
+        // Cerita HaloHanzi 271 (HSK 3): Qingdao Beer Festival (Festival Bir Internasional Qingdao)
         Story(
             id = "story_qingdao_beer",
             titleHanzi = "青岛国际啤酒节",
@@ -598,7 +598,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 272 (HSK 3): My marriage (Refleksi Sepuluh Tahun Pernikahan)
+        // Cerita HaloHanzi 272 (HSK 3): My marriage (Refleksi Sepuluh Tahun Pernikahan)
         Story(
             id = "story_my_marriage",
             titleHanzi = "十年婚姻的取舍",
@@ -672,7 +672,7 @@ val mandarinBeanStoriesPart25: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 273 (HSK 3): Return Computer (Pencuri yang Mengembalikan Laptop)
+        // Cerita HaloHanzi 273 (HSK 3): Return Computer (Pencuri yang Mengembalikan Laptop)
         Story(
             id = "story_return_computer",
             titleHanzi = "有原则的小偷还电脑",

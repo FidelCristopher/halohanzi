@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart12: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 137 (HSK 2): Five Minutes Early (Datang Lima Menit Lebih Awal)
+        // Cerita HaloHanzi 137 (HSK 2): Five Minutes Early (Datang Lima Menit Lebih Awal)
         Story(
             id = "story_five_minutes_early",
             titleHanzi = "早到五分钟",
@@ -166,7 +166,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 138 (HSK 2): Round Off (Pembulatan Angka)
+        // Cerita HaloHanzi 138 (HSK 2): Round Off (Pembulatan Angka)
         Story(
             id = "story_round_off",
             titleHanzi = "四舍五入",
@@ -324,7 +324,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 139 (HSK 2): Capacity for Liquor (Kapasitas Minum)
+        // Cerita HaloHanzi 139 (HSK 2): Capacity for Liquor (Kapasitas Minum)
         Story(
             id = "story_capacity_for_liquor",
             titleHanzi = "酒量",
@@ -493,7 +493,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 140 (HSK 2): Change a Doctor (Ganti Dokter)
+        // Cerita HaloHanzi 140 (HSK 2): Change a Doctor (Ganti Dokter)
         Story(
             id = "story_change_a_doctor",
             titleHanzi = "换医生",
@@ -647,7 +647,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 141 (HSK 2): Birthday Present (Kado Ulang Tahun)
+        // Cerita HaloHanzi 141 (HSK 2): Birthday Present (Kado Ulang Tahun)
         Story(
             id = "story_birthday_present",
             titleHanzi = "生日礼物",
@@ -804,7 +804,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 142 (HSK 2): This Is a Sad Story (Ini Kisah yang Menyedihkan)
+        // Cerita HaloHanzi 142 (HSK 2): This Is a Sad Story (Ini Kisah yang Menyedihkan)
         Story(
             id = "story_this_is_a_sad_story",
             titleHanzi = "这是一个伤心的故事",
@@ -974,7 +974,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 143 (HSK 2): Learn Chinese in China (Belajar Bahasa Mandarin di Tiongkok)
+        // Cerita HaloHanzi 143 (HSK 2): Learn Chinese in China (Belajar Bahasa Mandarin di Tiongkok)
         Story(
             id = "story_learn_chinese_in_china",
             titleHanzi = "在中国学中文",
@@ -1200,7 +1200,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 144 (HSK 2): Smart Policeman (Polisi yang Cerdik)
+        // Cerita HaloHanzi 144 (HSK 2): Smart Policeman (Polisi yang Cerdik)
         Story(
             id = "story_smart_policeman",
             titleHanzi = "聪明的警察",
@@ -1372,7 +1372,7 @@ val mandarinBeanStoriesPart12: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 145 (HSK 2): Out of Sight (Tidak Kelihatan)
+        // Cerita HaloHanzi 145 (HSK 2): Out of Sight (Tidak Kelihatan)
         Story(
             id = "story_out_of_sight",
             titleHanzi = "看不到",

@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart23: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 244 (HSK 3): Blind Date (Budaya Kencan Buta)
+        // Cerita HaloHanzi 244 (HSK 3): Blind Date (Budaya Kencan Buta)
         Story(
             id = "story_blind_date",
             titleHanzi = "相亲文化",
@@ -84,7 +84,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 245 (HSK 3): Favorite Food (Selera Makanan Anggota Keluarga)
+        // Cerita HaloHanzi 245 (HSK 3): Favorite Food (Selera Makanan Anggota Keluarga)
         Story(
             id = "story_favorite_food",
             titleHanzi = "全家人的饮食偏好",
@@ -160,7 +160,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 246 (HSK 3): Ask for leave (Trik Lucu Minta Izin Bolos)
+        // Cerita HaloHanzi 246 (HSK 3): Ask for leave (Trik Lucu Minta Izin Bolos)
         Story(
             id = "story_kid_ask_leave",
             titleHanzi = "又生了一个小弟弟",
@@ -234,7 +234,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 247 (HSK 3): The Best Car (Mobil Terbaik Nilai 100)
+        // Cerita HaloHanzi 247 (HSK 3): The Best Car (Mobil Terbaik Nilai 100)
         Story(
             id = "story_the_best_car",
             titleHanzi = "满分的车",
@@ -307,7 +307,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 248 (HSK 3): Stereotype (Menghapus Stereotip dan Prasangka)
+        // Cerita HaloHanzi 248 (HSK 3): Stereotype (Menghapus Stereotip dan Prasangka)
         Story(
             id = "story_stereotype",
             titleHanzi = "消除刻板印象",
@@ -383,7 +383,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 249 (HSK 3): Bargain (Kiat Praktis Menawar Harga di Pasar)
+        // Cerita HaloHanzi 249 (HSK 3): Bargain (Kiat Praktis Menawar Harga di Pasar)
         Story(
             id = "story_bargain",
             titleHanzi = "小市场讲价实用攻略",
@@ -456,7 +456,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 250 (HSK 3): The Last Birthday (Hari Ulang Tahun Terakhir)
+        // Cerita HaloHanzi 250 (HSK 3): The Last Birthday (Hari Ulang Tahun Terakhir)
         Story(
             id = "story_the_last_birthday",
             titleHanzi = "最后一个生日",
@@ -531,7 +531,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 251 (HSK 3): Count Numbers (Berhitung Sampai Seratus)
+        // Cerita HaloHanzi 251 (HSK 3): Count Numbers (Berhitung Sampai Seratus)
         Story(
             id = "story_count_numbers",
             titleHanzi = "数数与着火",
@@ -604,7 +604,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 252 (HSK 3): Birthday Present (Kado Ulang Tahun dan Cincin Lamaran)
+        // Cerita HaloHanzi 252 (HSK 3): Birthday Present (Kado Ulang Tahun dan Cincin Lamaran)
         Story(
             id = "story_birthday_ring",
             titleHanzi = "生日礼物与求婚",
@@ -677,7 +677,7 @@ val mandarinBeanStoriesPart23: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 253 (HSK 3): Go Dutch (Budaya Bayar Makan di Tiongkok)
+        // Cerita HaloHanzi 253 (HSK 3): Go Dutch (Budaya Bayar Makan di Tiongkok)
         Story(
             id = "story_go_dutch",
             titleHanzi = "请客与AA制",

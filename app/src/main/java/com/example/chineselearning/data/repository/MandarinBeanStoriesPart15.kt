@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart15: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 164 (HSK 2): Boss (Bos Toko Burung Beo)
+        // Cerita HaloHanzi 164 (HSK 2): Boss (Bos Toko Burung Beo)
         Story(
             id = "story_boss",
             titleHanzi = "老板",
@@ -197,7 +197,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 165 (HSK 2): What to Do on Weekend (Apa Kegiatan di Akhir Pekan)
+        // Cerita HaloHanzi 165 (HSK 2): What to Do on Weekend (Apa Kegiatan di Akhir Pekan)
         Story(
             id = "story_what_to_do_on_weekend",
             titleHanzi = "周末做什么",
@@ -369,7 +369,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 166 (HSK 2): Pick Up Friend (Menjemput Teman di Bandara)
+        // Cerita HaloHanzi 166 (HSK 2): Pick Up Friend (Menjemput Teman di Bandara)
         Story(
             id = "story_pick_up_friend",
             titleHanzi = "接朋友",
@@ -552,7 +552,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 167 (HSK 2): Too Late (Sudah Terlambat)
+        // Cerita HaloHanzi 167 (HSK 2): Too Late (Sudah Terlambat)
         Story(
             id = "story_too_late",
             titleHanzi = "太晚了",
@@ -654,7 +654,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 168 (HSK 2): I Want to Revenge (Aku Ingin Membalas Dendam)
+        // Cerita HaloHanzi 168 (HSK 2): I Want to Revenge (Aku Ingin Membalas Dendam)
         Story(
             id = "story_i_want_to_revenge",
             titleHanzi = "我要报复",
@@ -889,7 +889,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 169 (HSK 2): Why Learning Chinese (Mengapa Belajar Bahasa Mandarin)
+        // Cerita HaloHanzi 169 (HSK 2): Why Learning Chinese (Mengapa Belajar Bahasa Mandarin)
         Story(
             id = "story_why_learning_chinese",
             titleHanzi = "为什么学汉语",
@@ -1008,7 +1008,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 170 (HSK 2): Help Each Other (Saling Membantu Belajar)
+        // Cerita HaloHanzi 170 (HSK 2): Help Each Other (Saling Membantu Belajar)
         Story(
             id = "story_help_each_other",
             titleHanzi = "互相帮助",
@@ -1165,7 +1165,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 171 (HSK 2): Fruits (Buah-buahan Segar)
+        // Cerita HaloHanzi 171 (HSK 2): Fruits (Buah-buahan Segar)
         Story(
             id = "story_fruits",
             titleHanzi = "水果",
@@ -1380,7 +1380,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 172 (HSK 2): Blind and Lantern (Orang Buta dan Lampion)
+        // Cerita HaloHanzi 172 (HSK 2): Blind and Lantern (Orang Buta dan Lampion)
         Story(
             id = "story_blind_and_lantern",
             titleHanzi = "盲人和灯笼",
@@ -1558,7 +1558,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 173 (HSK 2): Learn Chinese in China (Belajar Bahasa Mandarin di Tiongkok)
+        // Cerita HaloHanzi 173 (HSK 2): Learn Chinese in China (Belajar Bahasa Mandarin di Tiongkok)
         Story(
             id = "story_learn_hanyu_in_china",
             titleHanzi = "在中国学汉语",
@@ -1688,7 +1688,7 @@ val mandarinBeanStoriesPart15: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 174 (HSK 2): Rain Season (Musim Hujan)
+        // Cerita HaloHanzi 174 (HSK 2): Rain Season (Musim Hujan)
         Story(
             id = "story_rain_season",
             titleHanzi = "雨季",

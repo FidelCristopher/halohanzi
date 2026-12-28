@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart5: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 74 (HSK 2): It's Hot Today (Hari Ini Sangat Panas)
+        // Cerita HaloHanzi 74 (HSK 2): It's Hot Today (Hari Ini Sangat Panas)
         Story(
             id = "story_its_hot_today",
             titleHanzi = "今天很热",
@@ -102,7 +102,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 75 (HSK 2): What to Eat Today? (Makan Apa Hari Ini?)
+        // Cerita HaloHanzi 75 (HSK 2): What to Eat Today? (Makan Apa Hari Ini?)
         Story(
             id = "story_what_to_eat_today",
             titleHanzi = "今天吃什么？",
@@ -235,7 +235,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 76 (HSK 2): Today is My Birthday (Hari Ini Adalah Hari Ulang Tahunku)
+        // Cerita HaloHanzi 76 (HSK 2): Today is My Birthday (Hari Ini Adalah Hari Ulang Tahunku)
         Story(
             id = "story_today_is_my_birthday",
             titleHanzi = "今天是我的生日",
@@ -407,7 +407,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 77 (HSK 2): Lily Learns Chinese (Lily Belajar Bahasa Mandarin)
+        // Cerita HaloHanzi 77 (HSK 2): Lily Learns Chinese (Lily Belajar Bahasa Mandarin)
         Story(
             id = "story_lily_learns_chinese",
             titleHanzi = "莉莉学中文",
@@ -536,7 +536,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 78 (HSK 2): Do You Know? (Tahukah Kamu?)
+        // Cerita HaloHanzi 78 (HSK 2): Do You Know? (Tahukah Kamu?)
         Story(
             id = "story_do_you_know",
             titleHanzi = "你知道吗？",
@@ -755,7 +755,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 79 (HSK 2): This is My Boyfriend (Ini Adalah Pacar Laki-lakiku)
+        // Cerita HaloHanzi 79 (HSK 2): This is My Boyfriend (Ini Adalah Pacar Laki-lakiku)
         Story(
             id = "story_this_is_my_boyfriend",
             titleHanzi = "这是我男朋友",
@@ -945,7 +945,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 80 (HSK 2): Citizen of the World (Warga Dunia)
+        // Cerita HaloHanzi 80 (HSK 2): Citizen of the World (Warga Dunia)
         Story(
             id = "story_citizen_of_the_world",
             titleHanzi = "世界公民",
@@ -1125,7 +1125,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 81 (HSK 2): Hometown (Kampung Halaman)
+        // Cerita HaloHanzi 81 (HSK 2): Hometown (Kampung Halaman)
         Story(
             id = "story_hometown",
             titleHanzi = "家乡",
@@ -1281,7 +1281,7 @@ val mandarinBeanStoriesPart5: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 82 (HSK 2): I Have Been in China for Three Years (Sudah Tiga Tahun Saya di Tiongkok)
+        // Cerita HaloHanzi 82 (HSK 2): I Have Been in China for Three Years (Sudah Tiga Tahun Saya di Tiongkok)
         Story(
             id = "story_been_in_china_three_years",
             titleHanzi = "我在中国三年了",

@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart18: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 195 (HSK 3): Wang Peng's Day (Hari Wang Peng)
+        // Cerita HaloHanzi 195 (HSK 3): Wang Peng's Day (Hari Wang Peng)
         Story(
             id = "story_wang_pengs_day",
             titleHanzi = "王朋的一天",
@@ -208,7 +208,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 196 (HSK 3): Ears (Telinga)
+        // Cerita HaloHanzi 196 (HSK 3): Ears (Telinga)
         Story(
             id = "story_ears",
             titleHanzi = "耳朵",
@@ -299,7 +299,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 197 (HSK 3): The Strange Person (Orang yang Aneh)
+        // Cerita HaloHanzi 197 (HSK 3): The Strange Person (Orang yang Aneh)
         Story(
             id = "story_the_strange_person",
             titleHanzi = "奇怪的人",
@@ -385,7 +385,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 198 (HSK 3): Eating Pizza (Makan Pizza)
+        // Cerita HaloHanzi 198 (HSK 3): Eating Pizza (Makan Pizza)
         Story(
             id = "story_eating_pizza",
             titleHanzi = "吃披萨",
@@ -469,7 +469,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 199 (HSK 3): Colors and Mood (Warna dan Suasana Hati)
+        // Cerita HaloHanzi 199 (HSK 3): Colors and Mood (Warna dan Suasana Hati)
         Story(
             id = "story_colors_and_mood",
             titleHanzi = "颜色和心情",
@@ -598,7 +598,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 200 (HSK 3): Strawberry Flavor (Rasa Stroberi / Rumput Hambar)
+        // Cerita HaloHanzi 200 (HSK 3): Strawberry Flavor (Rasa Stroberi / Rumput Hambar)
         Story(
             id = "story_strawberry_flavor",
             titleHanzi = "草莓味",
@@ -678,7 +678,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 201 (HSK 3): Different Working Hours (Beragam Pola Jam Kerja)
+        // Cerita HaloHanzi 201 (HSK 3): Different Working Hours (Beragam Pola Jam Kerja)
         Story(
             id = "story_different_working_hours",
             titleHanzi = "不同的工作时间",
@@ -778,7 +778,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 202 (HSK 3): Autumn Outing (Wisata Musim Gugur)
+        // Cerita HaloHanzi 202 (HSK 3): Autumn Outing (Wisata Musim Gugur)
         Story(
             id = "story_autumn_outing",
             titleHanzi = "秋游",
@@ -875,7 +875,7 @@ val mandarinBeanStoriesPart18: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 203 (HSK 3): Walking in High Temperatures (Berjalan di Bawah Terik Suhu Tinggi)
+        // Cerita HaloHanzi 203 (HSK 3): Walking in High Temperatures (Berjalan di Bawah Terik Suhu Tinggi)
         Story(
             id = "story_walking_in_high_temperatures",
             titleHanzi = "高温下行走",

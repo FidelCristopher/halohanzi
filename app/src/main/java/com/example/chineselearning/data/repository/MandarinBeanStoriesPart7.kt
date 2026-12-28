@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart7: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 92 (HSK 2): Bird Nest and Hair (Sarang Burung dan Rambut)
+        // Cerita HaloHanzi 92 (HSK 2): Bird Nest and Hair (Sarang Burung dan Rambut)
         Story(
             id = "story_bird_nest_and_hair",
             titleHanzi = "鸟窝和头发",
@@ -170,7 +170,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 93 (HSK 2): See You There (Sampai Bertemu di Sana / Tidak Boleh Batal)
+        // Cerita HaloHanzi 93 (HSK 2): See You There (Sampai Bertemu di Sana / Tidak Boleh Batal)
         Story(
             id = "story_see_you_there",
             titleHanzi = "不见不散",
@@ -494,7 +494,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 94 (HSK 2): Get Married (Menikah)
+        // Cerita HaloHanzi 94 (HSK 2): Get Married (Menikah)
         Story(
             id = "story_get_married",
             titleHanzi = "结婚",
@@ -806,7 +806,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 95 (HSK 2): Cut Cake (Memotong Kue)
+        // Cerita HaloHanzi 95 (HSK 2): Cut Cake (Memotong Kue)
         Story(
             id = "story_cut_cake",
             titleHanzi = "切蛋糕",
@@ -1041,7 +1041,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 96 (HSK 2): Perfect Son (Anak Laki-laki yang Sempurna)
+        // Cerita HaloHanzi 96 (HSK 2): Perfect Son (Anak Laki-laki yang Sempurna)
         Story(
             id = "story_perfect_son",
             titleHanzi = "完美的儿子",
@@ -1250,7 +1250,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 97 (HSK 2): Girlfriend and Boyfriend (Pacar Perempuan dan Pacar Laki-laki)
+        // Cerita HaloHanzi 97 (HSK 2): Girlfriend and Boyfriend (Pacar Perempuan dan Pacar Laki-laki)
         Story(
             id = "story_girlfriend_and_boyfriend",
             titleHanzi = "女朋友和男朋友",
@@ -1547,7 +1547,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 98 (HSK 2): My New Home (Rumah Baruku)
+        // Cerita HaloHanzi 98 (HSK 2): My New Home (Rumah Baruku)
         Story(
             id = "story_my_new_home",
             titleHanzi = "我的新家",
@@ -1773,7 +1773,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 99 (HSK 2): Where Are You Going? (Kamu Mau Pergi ke Mana?)
+        // Cerita HaloHanzi 99 (HSK 2): Where Are You Going? (Kamu Mau Pergi ke Mana?)
         Story(
             id = "story_where_are_you_going",
             titleHanzi = "你去哪儿？",
@@ -2027,7 +2027,7 @@ val mandarinBeanStoriesPart7: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 100 (HSK 2): My Roommate (Teman Sekamarku)
+        // Cerita HaloHanzi 100 (HSK 2): My Roommate (Teman Sekamarku)
         Story(
             id = "story_my_roommate",
             titleHanzi = "我的室友",
