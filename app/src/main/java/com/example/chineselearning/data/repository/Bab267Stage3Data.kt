@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 267 - Stage 3: Daripada, Entah...Atau & Agar Tidak
+ * Kosakata: 与其 (yǔqí), 要么 (yàome), 以免 (yǐmiǎn)
+ */
+
+val bab267Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u267_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "与其",
+        targetPinyin = "yǔqí",
+        targetTranslation = "daripada",
+        correctAnswer = "daripada",
+        audioToSpeak = "与其",
+        pictureOptions = listOf(
+            PictureOption("u267_s3_p1_p1_1", "daripada", "", R.drawable.art_two_friends, true),
+            PictureOption("u267_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要么",
+        targetPinyin = "yàome",
+        targetTranslation = "entah... atau...",
+        correctAnswer = "entah... atau...",
+        audioToSpeak = "要么",
+        pictureOptions = listOf(
+            PictureOption("u267_s3_p1_p2_1", "entah... atau...", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u267_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s3_p1_q3_1", "与其", "yǔqí", "daripada"),
+            MatchPairItem("u267_s3_p1_q3_2", "要么", "yàome", "entah... atau..."),
+            MatchPairItem("u267_s3_p1_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s3_p1_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "daripada",
+        sentenceWithBlank = "与其 (________)",
+        targetHanzi = "与其",
+        targetPinyin = "yǔqí",
+        correctAnswer = "yuqi",
+        keyboardKeys = listOf("y", "u", "q", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "与其"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "entah... atau...",
+        sentenceWithBlank = "要么 (________)",
+        targetHanzi = "要么",
+        targetPinyin = "yàome",
+        correctAnswer = "yaome",
+        keyboardKeys = listOf("y", "a", "o", "m", "e", "i", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "要么"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "与其 在家 焦虑 不如 立刻 行动 起来",
+        targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        options = listOf(
+            "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        audioToSpeak = "与其在家焦虑不如立刻行动起来。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 要么 去 爬山 要么 去 图书馆 看书",
+        targetPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+        options = listOf(
+            "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+        audioToSpeak = "周末要么去爬山要么去图书馆看书。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "与其 在家 焦虑 不如 立刻 行动 起来",
+        targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        sentenceWithBlank = "Daripada cemas di rumah, lebih baik segera mulai bertindak. (arti 与其 = ________)",
+        options = listOf("daripada", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "daripada",
+        audioToSpeak = "与其在家焦虑不如立刻行动起来。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        targetHanzi = "与其 在家 焦虑 不如 立刻 行动 起来",
+        targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        wordChips = listOf("与其:Yǔqí", "在家:zàijiā", "焦虑:jiāolǜ", "不如:bùrú", "立刻:lìkè", "行动:xíngdòng", "起来:qǐlái"),
+        correctAnswer = "与其,在家,焦虑,不如,立刻,行动,起来",
+        illustrationRes = 0,
+        audioToSpeak = "与其在家焦虑不如立刻行动起来。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+        targetHanzi = "周末 要么 去 爬山 要么 去 图书馆 看书",
+        targetPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
+        wordChips = listOf("周末:Zhōumò", "要么:yàome", "去:qù", "爬山:páshān", "要么:yàome", "去:qù", "图书馆:túshūguǎn", "看书:kànshū"),
+        correctAnswer = "周末,要么,去,爬山,要么,去,图书馆,看书",
+        audioToSpeak = "周末要么去爬山要么去图书馆看书。"
+    )
+)
+
+val bab267Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u267_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要么",
+        targetPinyin = "yàome",
+        targetTranslation = "entah... atau...",
+        correctAnswer = "entah... atau...",
+        audioToSpeak = "要么",
+        pictureOptions = listOf(
+            PictureOption("u267_s3_p2_p1_1", "entah... atau...", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u267_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以免",
+        targetPinyin = "yǐmiǎn",
+        targetTranslation = "agar tidak / supaya jangan",
+        correctAnswer = "agar tidak / supaya jangan",
+        audioToSpeak = "以免",
+        pictureOptions = listOf(
+            PictureOption("u267_s3_p2_p2_1", "agar tidak / supaya jangan", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s3_p2_q3_1", "要么", "yàome", "entah... atau..."),
+            MatchPairItem("u267_s3_p2_q3_2", "以免", "yǐmiǎn", "agar tidak / supaya jangan"),
+            MatchPairItem("u267_s3_p2_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s3_p2_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "entah... atau...",
+        sentenceWithBlank = "要么 (________)",
+        targetHanzi = "要么",
+        targetPinyin = "yàome",
+        correctAnswer = "yaome",
+        keyboardKeys = listOf("y", "a", "o", "m", "e", "i", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "要么"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "agar tidak / supaya jangan",
+        sentenceWithBlank = "以免 (________)",
+        targetHanzi = "以免",
+        targetPinyin = "yǐmiǎn",
+        correctAnswer = "yimian",
+        keyboardKeys = listOf("y", "i", "m", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "以免"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出门 带把 雨伞 以免 下午 突然 下雨 淋湿",
+        targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
+        targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
+        options = listOf(
+            "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
+        audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 提前 备份 文件 以免 电脑 故障 丢失",
+        targetPinyin = "Qǐng tíqián bèifèn wénjiàn yǐmiǎn diànnǎo gùzhàng diūshī",
+        targetTranslation = "Mohon cadangkan berkas lebih awal agar tidak hilang bila komputer rusak.",
+        options = listOf(
+            "Mohon cadangkan berkas lebih awal agar tidak hilang bila komputer rusak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mohon cadangkan berkas lebih awal agar tidak hilang bila komputer rusak.",
+        audioToSpeak = "请提前备份文件以免电脑故障丢失。"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出门 带把 雨伞 以免 下午 突然 下雨 淋湿",
+        targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
+        targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
+        sentenceWithBlank = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan. (arti 要么 = ________)",
+        options = listOf("entah... atau...", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "entah... atau...",
+        audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
+        targetHanzi = "出门 带把 雨伞 以免 下午 突然 下雨 淋湿",
+        targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
+        wordChips = listOf("出门:Chūmén", "带把:dàibǎ", "雨伞:yǔsǎn", "以免:yǐmiǎn", "下午:xiàwǔ", "突然:tūrán", "下雨:xiàyǔ", "淋湿:línshī"),
+        correctAnswer = "出门,带把,雨伞,以免,下午,突然,下雨,淋湿",
+        illustrationRes = 0,
+        audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"
+    ),
+    Exercise(
+        id = "u267_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mohon cadangkan berkas lebih awal agar tidak hilang bila komputer rusak.",
+        targetHanzi = "请 提前 备份 文件 以免 电脑 故障 丢失",
+        targetPinyin = "Qǐng tíqián bèifèn wénjiàn yǐmiǎn diànnǎo gùzhàng diūshī",
+        wordChips = listOf("请:Qǐng", "提前:tíqián", "备份:bèifèn", "文件:wénjiàn", "以免:yǐmiǎn", "电脑:diànnǎo", "故障:gùzhàng", "丢失:diūshī"),
+        correctAnswer = "请,提前,备份,文件,以免,电脑,故障,丢失",
+        audioToSpeak = "请提前备份文件以免电脑故障丢失。"
+    )
+)

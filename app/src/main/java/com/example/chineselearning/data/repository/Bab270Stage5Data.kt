@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 270 - Stage 5: Melipat, Membuka Mata & Menampung
+ * Kosakata: 折 (zhé), 睁 (zhēng), 盛 (chéng)
+ */
+
+val bab270Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u270_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "折",
+        targetPinyin = "zhé",
+        targetTranslation = "melipat / diskon",
+        correctAnswer = "melipat / diskon",
+        audioToSpeak = "折",
+        pictureOptions = listOf(
+            PictureOption("u270_s5_p1_p1_1", "melipat / diskon", "", R.drawable.art_two_friends, true),
+            PictureOption("u270_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "睁",
+        targetPinyin = "zhēng",
+        targetTranslation = "membuka mata",
+        correctAnswer = "membuka mata",
+        audioToSpeak = "睁",
+        pictureOptions = listOf(
+            PictureOption("u270_s5_p1_p2_1", "membuka mata", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u270_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u270_s5_p1_q3_1", "折", "zhé", "melipat / diskon"),
+            MatchPairItem("u270_s5_p1_q3_2", "睁", "zhēng", "membuka mata"),
+            MatchPairItem("u270_s5_p1_q3_3", "优化", "yōuhuà", "mengoptimalkan"),
+            MatchPairItem("u270_s5_p1_q3_4", "进化", "jìnhuà", "evolusi / berkembang maju")
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melipat / diskon",
+        sentenceWithBlank = "折 (________)",
+        targetHanzi = "折",
+        targetPinyin = "zhé",
+        correctAnswer = "zhe",
+        keyboardKeys = listOf("z", "h", "e", "a", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "折"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membuka mata",
+        sentenceWithBlank = "睁 (________)",
+        targetHanzi = "睁",
+        targetPinyin = "zhēng",
+        correctAnswer = "zheng",
+        keyboardKeys = listOf("z", "h", "e", "n", "g", "a", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "睁"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妹妹 灵巧地 用 彩纸 折 了 一只 千纸鹤",
+        targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        options = listOf(
+            "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早上 闹钟 一响 我 立刻 睁开 眼睛 起床",
+        targetPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
+        targetTranslation = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+        options = listOf(
+            "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+        audioToSpeak = "早上闹钟一响我立刻睁开眼睛起床。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妹妹 灵巧地 用 彩纸 折 了 一只 千纸鹤",
+        targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        sentenceWithBlank = "Adik dengan terampil melipat kertas warna menjadi bangau kertas. (arti 折 = ________)",
+        options = listOf("melipat", "mengoptimalkan", "evolusi", "sangat besar"),
+        correctAnswer = "melipat",
+        audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        targetHanzi = "妹妹 灵巧地 用 彩纸 折 了 一只 千纸鹤",
+        targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        wordChips = listOf("妹妹:Mèimei", "灵巧地:língqiǎode", "用:yòng", "彩纸:cǎizhǐ", "折:zhé", "了:le", "一只:yìzhī", "千纸鹤:qiānzhǐhè"),
+        correctAnswer = "妹妹,灵巧地,用,彩纸,折,了,一只,千纸鹤",
+        illustrationRes = 0,
+        audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+        targetHanzi = "早上 闹钟 一响 我 立刻 睁开 眼睛 起床",
+        targetPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
+        wordChips = listOf("早上:Zǎoshang", "闹钟:nàozhōng", "一响:yìxiǎng", "我:wǒ", "立刻:lìkè", "睁开:zhēngkāi", "眼睛:yǎnjing", "起床:qǐchuáng"),
+        correctAnswer = "早上,闹钟,一响,我,立刻,睁开,眼睛,起床",
+        audioToSpeak = "早上闹钟一响我立刻睁开眼睛起床。"
+    )
+)
+
+val bab270Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u270_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "睁",
+        targetPinyin = "zhēng",
+        targetTranslation = "membuka mata",
+        correctAnswer = "membuka mata",
+        audioToSpeak = "睁",
+        pictureOptions = listOf(
+            PictureOption("u270_s5_p2_p1_1", "membuka mata", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u270_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "盛",
+        targetPinyin = "chéng",
+        targetTranslation = "menyendok / menampung",
+        correctAnswer = "menyendok / menampung",
+        audioToSpeak = "盛",
+        pictureOptions = listOf(
+            PictureOption("u270_s5_p2_p2_1", "menyendok / menampung", "", R.drawable.art_edu_study, true),
+            PictureOption("u270_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u270_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u270_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u270_s5_p2_q3_1", "睁", "zhēng", "membuka mata"),
+            MatchPairItem("u270_s5_p2_q3_2", "盛", "chéng", "menyendok / menampung"),
+            MatchPairItem("u270_s5_p2_q3_3", "优化", "yōuhuà", "mengoptimalkan"),
+            MatchPairItem("u270_s5_p2_q3_4", "进化", "jìnhuà", "evolusi / berkembang maju")
+        )
+    ),
+    Exercise(
+        id = "u270_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membuka mata",
+        sentenceWithBlank = "睁 (________)",
+        targetHanzi = "睁",
+        targetPinyin = "zhēng",
+        correctAnswer = "zheng",
+        keyboardKeys = listOf("z", "h", "e", "n", "g", "a", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "睁"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyendok / menampung",
+        sentenceWithBlank = "盛 (________)",
+        targetHanzi = "盛",
+        targetPinyin = "chéng",
+        correctAnswer = "cheng",
+        keyboardKeys = listOf("c", "h", "e", "n", "g", "a", "i", "o", "u", "b", "d", "j"),
+        audioToSpeak = "盛"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈 给我 盛 了 一大碗 热乎乎 的 鸡汤",
+        targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
+        targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
+        options = listOf(
+            "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
+        audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 帮 我 再 盛 半碗 米饭 谢谢",
+        targetPinyin = "Qǐng bāng wǒ zài chéng bànwǎn mǐfàn xièxie",
+        targetTranslation = "Tolong bantu ambilkan saya setengah mangkuk nasi lagi, terima kasih.",
+        options = listOf(
+            "Tolong bantu ambilkan saya setengah mangkuk nasi lagi, terima kasih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong bantu ambilkan saya setengah mangkuk nasi lagi, terima kasih.",
+        audioToSpeak = "请帮我再盛半碗米饭谢谢。"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "妈妈 给我 盛 了 一大碗 热乎乎 的 鸡汤",
+        targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
+        targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
+        sentenceWithBlank = "Ibu menyendokkan saya semangkuk besar sup ayam hangat. (arti 睁 = ________)",
+        options = listOf("membuka mata", "mengoptimalkan", "evolusi", "sangat besar"),
+        correctAnswer = "membuka mata",
+        audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
+        targetHanzi = "妈妈 给我 盛 了 一大碗 热乎乎 的 鸡汤",
+        targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
+        wordChips = listOf("妈妈:Māma", "给我:gěiwǒ", "盛:chéng", "了:le", "一大碗:yídàwǎn", "热乎乎:rèhūhū", "的:de", "鸡汤:jītāng"),
+        correctAnswer = "妈妈,给我,盛,了,一大碗,热乎乎,的,鸡汤",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"
+    ),
+    Exercise(
+        id = "u270_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong bantu ambilkan saya setengah mangkuk nasi lagi, terima kasih.",
+        targetHanzi = "请 帮 我 再 盛 半碗 米饭 谢谢",
+        targetPinyin = "Qǐng bāng wǒ zài chéng bànwǎn mǐfàn xièxie",
+        wordChips = listOf("请:Qǐng", "帮:bāng", "我:wǒ", "再:zài", "盛:chéng", "半碗:bànwǎn", "米饭:mǐfàn", "谢谢:xièxie"),
+        correctAnswer = "请,帮,我,再,盛,半碗,米饭,谢谢",
+        audioToSpeak = "请帮我再盛半碗米饭谢谢。"
+    )
+)

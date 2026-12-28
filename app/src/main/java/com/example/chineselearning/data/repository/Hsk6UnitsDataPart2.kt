@@ -4212,6 +4212,606 @@ val hsk6UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab265Stage7Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_266",
+            unitNumber = 266,
+            title = "Kausalitas Kompleks, Premis, Hipotesis & Deduksi",
+            subtitle = "Premis, Hipotesis & Makna Tersirat, Isyarat, Petunjuk & Kira-Kira, Tahap Awal, Sebelumnya & Berbuah, Membuka Kelas, Tautan & Mengekstrak",
+            bannerTitle = "Kausalitas Kompleks, Premis, Hipotesis & Deduksi",
+            emoji = "",
+            level = "Level 266 (HSK 6)",
+            story = stories.first(),
+            nodes = listOf(
+                PathNode("u266_n1", "Premis, Hipotesis & Makna Tersirat", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u266_l1"),
+                PathNode("u266_n2", "Isyarat, Petunjuk & Kira-Kira", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u266_l2"),
+                PathNode("u266_n3", "Tahap Awal, Sebelumnya & Berbuah", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u266_l3"),
+                PathNode("u266_n4", "Membuka Kelas, Tautan & Mengekstrak", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u266_l4"),
+                PathNode("u266_n5", "Tegas Lugas, Tidak Biasa & Memperbincangkan", Color(0xFF1565C0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u266_l5"),
+                PathNode("u266_n6", "Sengketa, Duta Besar & Mengerahkan Tenaga", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u266_l6"),
+                PathNode("u266_n7", "Permen & Menggoreng/Meledak", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u266_l7"),
+                PathNode("u266_n8", "Kuis Cerita Bab 266", Color(0xFF1565C0), NodeIconType.BOOK, isCompleted = false, lessonId = "u266_l1"),
+                PathNode("u266_n9", "Review & Checkpoint Bab 266", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u266_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u266_l1",
+                    title = "Premis, Hipotesis & Makna Tersirat",
+                    subtitle = "Kosakata 前提, 假设, 含义",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 前提, 假设, 含义.",
+                    newWords = listOf(
+                        Word("w266_1", "前提", "qiántí", "syarat utama / premis", "Kosakata HSK 6", "安全是我们出行旅游的第一前提。", "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí", "Keamanan adalah syarat utama kita saat bepergian wisata.", hskLevel = 6),
+                        Word("w266_2", "假设", "jiǎshè", "andaikan / hipotesis", "Kosakata HSK 6", "安全是我们出行旅游的第一前提。", "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí", "Keamanan adalah syarat utama kita saat bepergian wisata.", hskLevel = 6),
+                        Word("w266_3", "含义", "hányì", "makna / arti mendalam", "Kosakata HSK 6", "安全是我们出行旅游的第一前提。", "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí", "Keamanan adalah syarat utama kita saat bepergian wisata.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage1Part1Exercises,
+                    exercisesPart1 = bab266Stage1Part1Exercises,
+                    exercisesPart2 = bab266Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l2",
+                    title = "Isyarat, Petunjuk & Kira-Kira",
+                    subtitle = "Kosakata 暗示, 提示, 大致",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 暗示, 提示, 大致.",
+                    newWords = listOf(
+                        Word("w266_4", "暗示", "ànshì", "mengisyaratkan / kode", "Kosakata HSK 6", "按照屏幕上的提示操作非常简单。", "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān", "Mengikuti petunjuk di layar sangat mudah dilakukan.", hskLevel = 6),
+                        Word("w266_5", "提示", "tíshì", "petunjuk / notifikasi", "Kosakata HSK 6", "按照屏幕上的提示操作非常简单。", "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān", "Mengikuti petunjuk di layar sangat mudah dilakukan.", hskLevel = 6),
+                        Word("w266_6", "大致", "dàzhì", "kira-kira / garis besar", "Kosakata HSK 6", "按照屏幕上的提示操作非常简单。", "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān", "Mengikuti petunjuk di layar sangat mudah dilakukan.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage2Part1Exercises,
+                    exercisesPart1 = bab266Stage2Part1Exercises,
+                    exercisesPart2 = bab266Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l3",
+                    title = "Tahap Awal, Sebelumnya & Berbuah",
+                    subtitle = "Kosakata 前期, 先前, 结果",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 前期, 先前, 结果.",
+                    newWords = listOf(
+                        Word("w266_7", "前期", "qiánqī", "tahap awal", "Kosakata HSK 6", "前期准备做得越充分后面越顺利。", "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì", "Semakin matang persiapan tahap awal, selanjutnya makin lancar.", hskLevel = 6),
+                        Word("w266_8", "先前", "xiānqián", "sebelumnya", "Kosakata HSK 6", "前期准备做得越充分后面越顺利。", "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì", "Semakin matang persiapan tahap awal, selanjutnya makin lancar.", hskLevel = 6),
+                        Word("w266_9", "结果", "jiēguǒ", "berbuah / hasil", "Kosakata HSK 6", "前期准备做得越充分后面越顺利。", "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì", "Semakin matang persiapan tahap awal, selanjutnya makin lancar.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage3Part1Exercises,
+                    exercisesPart1 = bab266Stage3Part1Exercises,
+                    exercisesPart2 = bab266Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l4",
+                    title = "Membuka Kelas, Tautan & Mengekstrak",
+                    subtitle = "Kosakata 开设, 链接, 提取",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 开设, 链接, 提取.",
+                    newWords = listOf(
+                        Word("w266_10", "开设", "kāishè", "membuka kelas/cabang", "Kosakata HSK 6", "学校这学期新开设了人工智能兴趣课。", "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè", "Sekolah semester ini membuka kelas minat kecerdasan buatan.", hskLevel = 6),
+                        Word("w266_11", "链接", "liànjiē", "tautan / link", "Kosakata HSK 6", "学校这学期新开设了人工智能兴趣课。", "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè", "Sekolah semester ini membuka kelas minat kecerdasan buatan.", hskLevel = 6),
+                        Word("w266_12", "提取", "tíqǔ", "mengambil / mengekstrak", "Kosakata HSK 6", "学校这学期新开设了人工智能兴趣课。", "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè", "Sekolah semester ini membuka kelas minat kecerdasan buatan.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage4Part1Exercises,
+                    exercisesPart1 = bab266Stage4Part1Exercises,
+                    exercisesPart2 = bab266Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l5",
+                    title = "Tegas Lugas, Tidak Biasa & Memperbincangkan",
+                    subtitle = "Kosakata 干脆, 异常, 议论",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 干脆, 异常, 议论.",
+                    newWords = listOf(
+                        Word("w266_13", "干脆", "gāncuì", "langsung saja / tegas", "Kosakata HSK 6", "外面雨越下越大我们干脆在家做饭吧。", "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba", "Di luar hujan makin deras, langsung saja kita masak di rumah.", hskLevel = 6),
+                        Word("w266_14", "异常", "yìcháng", "tidak biasa / sangat", "Kosakata HSK 6", "外面雨越下越大我们干脆在家做饭吧。", "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba", "Di luar hujan makin deras, langsung saja kita masak di rumah.", hskLevel = 6),
+                        Word("w266_15", "议论", "yìlùn", "memperbincangkan", "Kosakata HSK 6", "外面雨越下越大我们干脆在家做饭吧。", "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba", "Di luar hujan makin deras, langsung saja kita masak di rumah.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage5Part1Exercises,
+                    exercisesPart1 = bab266Stage5Part1Exercises,
+                    exercisesPart2 = bab266Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l6",
+                    title = "Sengketa, Duta Besar & Mengerahkan Tenaga",
+                    subtitle = "Kosakata 纠纷, 大使, 使劲",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 纠纷, 大使, 使劲.",
+                    newWords = listOf(
+                        Word("w266_16", "纠纷", "jiūfēn", "perselisihan / sengketa", "Kosakata HSK 6", "邻里之间发生小纠纷最好友好协商。", "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng", "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.", hskLevel = 6),
+                        Word("w266_17", "大使", "dàshǐ", "duta besar", "Kosakata HSK 6", "邻里之间发生小纠纷最好友好协商。", "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng", "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.", hskLevel = 6),
+                        Word("w266_18", "使劲", "shǐjìn", "mengerahkan tenaga", "Kosakata HSK 6", "邻里之间发生小纠纷最好友好协商。", "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng", "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage6Part1Exercises,
+                    exercisesPart1 = bab266Stage6Part1Exercises,
+                    exercisesPart2 = bab266Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u266_l7",
+                    title = "Permen & Menggoreng/Meledak",
+                    subtitle = "Kosakata 糖果, 炸",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 糖果, 炸.",
+                    newWords = listOf(
+                        Word("w266_19", "糖果", "tángguǒ", "permen", "Kosakata HSK 6", "过年时家里桌上摆满了坚果和糖果。", "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ", "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.", hskLevel = 6),
+                        Word("w266_20", "炸", "zhà", "menggoreng / meledak", "Kosakata HSK 6", "过年时家里桌上摆满了坚果和糖果。", "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ", "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.", hskLevel = 6)
+                    ),
+                    exercises = bab266Stage7Part1Exercises,
+                    exercisesPart1 = bab266Stage7Part1Exercises,
+                    exercisesPart2 = bab266Stage7Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_267",
+            unitNumber = 267,
+            title = "Konsesi, Kontras Tajam, Pengecualian & Retorika Balik",
+            subtitle = "Meskipun, Kalaupun & Walau, Kecuali, Selain Itu & Pengecualian, Daripada, Entah...Atau & Agar Tidak, Alasan Mengapa, Oleh Karena Itu & Lebih Lanjut",
+            bannerTitle = "Konsesi, Kontras Tajam, Pengecualian & Retorika Balik",
+            emoji = "",
+            level = "Level 267 (HSK 6)",
+            story = stories.first(),
+            nodes = listOf(
+                PathNode("u267_n1", "Meskipun, Kalaupun & Walau", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u267_l1"),
+                PathNode("u267_n2", "Kecuali, Selain Itu & Pengecualian", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u267_l2"),
+                PathNode("u267_n3", "Daripada, Entah...Atau & Agar Tidak", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u267_l3"),
+                PathNode("u267_n4", "Alasan Mengapa, Oleh Karena Itu & Lebih Lanjut", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u267_l4"),
+                PathNode("u267_n5", "Tak Disangka, Nanti & Sepenuh Hati", Color(0xFF1565C0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u267_l5"),
+                PathNode("u267_n6", "Umpan Balik, Memperkokoh & Menerapkan", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u267_l6"),
+                PathNode("u267_n7", "Membongkar & Mengalihkan Hak", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u267_l7"),
+                PathNode("u267_n8", "Kuis Cerita Bab 267", Color(0xFF1565C0), NodeIconType.BOOK, isCompleted = false, lessonId = "u267_l1"),
+                PathNode("u267_n9", "Review & Checkpoint Bab 267", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u267_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u267_l1",
+                    title = "Meskipun, Kalaupun & Walau",
+                    subtitle = "Kosakata 即便, 就算, 虽",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 即便, 就算, 虽.",
+                    newWords = listOf(
+                        Word("w267_1", "即便", "jíbiàn", "meskipun / sekalipun", "Kosakata HSK 6", "即便工作再忙他也每天坚持读书。", "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū", "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.", hskLevel = 6),
+                        Word("w267_2", "就算", "jiùsuàn", "kalaupun / meskipun", "Kosakata HSK 6", "即便工作再忙他也每天坚持读书。", "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū", "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.", hskLevel = 6),
+                        Word("w267_3", "虽", "suī", "walaupun / meski", "Kosakata HSK 6", "即便工作再忙他也每天坚持读书。", "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū", "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage1Part1Exercises,
+                    exercisesPart1 = bab267Stage1Part1Exercises,
+                    exercisesPart2 = bab267Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l2",
+                    title = "Kecuali, Selain Itu & Pengecualian",
+                    subtitle = "Kosakata 除非, 除, 例外",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 除非, 除, 例外.",
+                    newWords = listOf(
+                        Word("w267_4", "除非", "chúfēi", "kecuali jika", "Kosakata HSK 6", "除非提前预约否则周末很难排到位子。", "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi", "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.", hskLevel = 6),
+                        Word("w267_5", "除", "chú", "kecuali / selain", "Kosakata HSK 6", "除非提前预约否则周末很难排到位子。", "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi", "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.", hskLevel = 6),
+                        Word("w267_6", "例外", "lìwài", "pengecualian", "Kosakata HSK 6", "除非提前预约否则周末很难排到位子。", "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi", "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage2Part1Exercises,
+                    exercisesPart1 = bab267Stage2Part1Exercises,
+                    exercisesPart2 = bab267Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l3",
+                    title = "Daripada, Entah...Atau & Agar Tidak",
+                    subtitle = "Kosakata 与其, 要么, 以免",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 与其, 要么, 以免.",
+                    newWords = listOf(
+                        Word("w267_7", "与其", "yǔqí", "daripada", "Kosakata HSK 6", "与其在家焦虑不如立刻行动起来。", "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái", "Daripada cemas di rumah, lebih baik segera mulai bertindak.", hskLevel = 6),
+                        Word("w267_8", "要么", "yàome", "entah... atau...", "Kosakata HSK 6", "与其在家焦虑不如立刻行动起来。", "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái", "Daripada cemas di rumah, lebih baik segera mulai bertindak.", hskLevel = 6),
+                        Word("w267_9", "以免", "yǐmiǎn", "agar tidak / supaya jangan", "Kosakata HSK 6", "与其在家焦虑不如立刻行动起来。", "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái", "Daripada cemas di rumah, lebih baik segera mulai bertindak.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage3Part1Exercises,
+                    exercisesPart1 = bab267Stage3Part1Exercises,
+                    exercisesPart2 = bab267Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l4",
+                    title = "Alasan Mengapa, Oleh Karena Itu & Lebih Lanjut",
+                    subtitle = "Kosakata 之所以, 为此, 进而",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 之所以, 为此, 进而.",
+                    newWords = listOf(
+                        Word("w267_10", "之所以", "zhīsuǒyǐ", "alasan mengapa", "Kosakata HSK 6", "他之所以进步快是因为每天坚持练习。", "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí", "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.", hskLevel = 6),
+                        Word("w267_11", "为此", "wèicǐ", "untuk itu / karenanya", "Kosakata HSK 6", "他之所以进步快是因为每天坚持练习。", "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí", "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.", hskLevel = 6),
+                        Word("w267_12", "进而", "jìn'ér", "lalu / lebih lanjut", "Kosakata HSK 6", "他之所以进步快是因为每天坚持练习。", "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí", "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage4Part1Exercises,
+                    exercisesPart1 = bab267Stage4Part1Exercises,
+                    exercisesPart2 = bab267Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l5",
+                    title = "Tak Disangka, Nanti & Sepenuh Hati",
+                    subtitle = "Kosakata 不料, 回头, 尽",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 不料, 回头, 尽.",
+                    newWords = listOf(
+                        Word("w267_13", "不料", "búliào", "tak disangka", "Kosakata HSK 6", "早上还是大晴天不料下午突然下雨了。", "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le", "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.", hskLevel = 6),
+                        Word("w267_14", "回头", "huítóu", "nanti / menoleh", "Kosakata HSK 6", "早上还是大晴天不料下午突然下雨了。", "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le", "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.", hskLevel = 6),
+                        Word("w267_15", "尽", "jìn", "sepenuhnya / berusaha maksimal", "Kosakata HSK 6", "早上还是大晴天不料下午突然下雨了。", "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le", "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage5Part1Exercises,
+                    exercisesPart1 = bab267Stage5Part1Exercises,
+                    exercisesPart2 = bab267Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l6",
+                    title = "Umpan Balik, Memperkokoh & Menerapkan",
+                    subtitle = "Kosakata 反馈, 巩固, 加以",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 反馈, 巩固, 加以.",
+                    newWords = listOf(
+                        Word("w267_16", "反馈", "fǎnkuì", "umpan balik / masukan", "Kosakata HSK 6", "欢迎大家积极提出使用体验和反馈。", "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì", "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.", hskLevel = 6),
+                        Word("w267_17", "巩固", "gǒnggù", "memperkuat / memantapkan", "Kosakata HSK 6", "欢迎大家积极提出使用体验和反馈。", "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì", "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.", hskLevel = 6),
+                        Word("w267_18", "加以", "jiāyǐ", "melakukan / menerapkan", "Kosakata HSK 6", "欢迎大家积极提出使用体验和反馈。", "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì", "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage6Part1Exercises,
+                    exercisesPart1 = bab267Stage6Part1Exercises,
+                    exercisesPart2 = bab267Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u267_l7",
+                    title = "Membongkar & Mengalihkan Hak",
+                    subtitle = "Kosakata 拆除, 转让",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 拆除, 转让.",
+                    newWords = listOf(
+                        Word("w267_19", "拆除", "chāichú", "membongkar", "Kosakata HSK 6", "那座破旧的老仓库上个月已经拆除了。", "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le", "Gudang tua yang rusak itu bulan lalu sudah dibongkar.", hskLevel = 6),
+                        Word("w267_20", "转让", "zhuǎnràng", "mengalihkan / oper kontrak", "Kosakata HSK 6", "那座破旧的老仓库上个月已经拆除了。", "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le", "Gudang tua yang rusak itu bulan lalu sudah dibongkar.", hskLevel = 6)
+                    ),
+                    exercises = bab267Stage7Part1Exercises,
+                    exercisesPart1 = bab267Stage7Part1Exercises,
+                    exercisesPart2 = bab267Stage7Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_268",
+            unitNumber = 268,
+            title = "Derajat Ekstrem, Intensitas, Proporsi & Batas",
+            subtitle = "Sangat Amat, Ekstrem & Hebat, Penuh, Cukup & Memadai, Membatasi, Batas Maksimal & Terbatas Pada, Keterbatasan, Tenggat Waktu & Lengkap",
+            bannerTitle = "Derajat Ekstrem, Intensitas, Proporsi & Batas",
+            emoji = "",
+            level = "Level 268 (HSK 6)",
+            story = stories.first(),
+            nodes = listOf(
+                PathNode("u268_n1", "Sangat Amat, Ekstrem & Hebat", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u268_l1"),
+                PathNode("u268_n2", "Penuh, Cukup & Memadai", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u268_l2"),
+                PathNode("u268_n3", "Membatasi, Batas Maksimal & Terbatas Pada", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u268_l3"),
+                PathNode("u268_n4", "Keterbatasan, Tenggat Waktu & Lengkap", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u268_l4"),
+                PathNode("u268_n5", "Akurat, Lensa & Kamera", Color(0xFF1565C0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u268_l5"),
+                PathNode("u268_n6", "Permulaan, Pikiran & Satu Jam", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u268_l6"),
+                PathNode("u268_n7", "Bantal & Lidah", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u268_l7"),
+                PathNode("u268_n8", "Kuis Cerita Bab 268", Color(0xFF1565C0), NodeIconType.BOOK, isCompleted = false, lessonId = "u268_l1"),
+                PathNode("u268_n9", "Review & Checkpoint Bab 268", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u268_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u268_l1",
+                    title = "Sangat Amat, Ekstrem & Hebat",
+                    subtitle = "Kosakata 极为, 极端, 剧烈",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 极为, 极端, 剧烈.",
+                    newWords = listOf(
+                        Word("w268_1", "极为", "jíwéi", "sangat amat", "Kosakata HSK 6", "保持良好睡眠对身体健康极为重要。", "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào", "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.", hskLevel = 6),
+                        Word("w268_2", "极端", "jíduān", "ekstrem", "Kosakata HSK 6", "保持良好睡眠对身体健康极为重要。", "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào", "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.", hskLevel = 6),
+                        Word("w268_3", "剧烈", "jùliè", "hebat / intens / keras", "Kosakata HSK 6", "保持良好睡眠对身体健康极为重要。", "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào", "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage1Part1Exercises,
+                    exercisesPart1 = bab268Stage1Part1Exercises,
+                    exercisesPart2 = bab268Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l2",
+                    title = "Penuh, Cukup & Memadai",
+                    subtitle = "Kosakata 十足, 足, 足以",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 十足, 足, 足以.",
+                    newWords = listOf(
+                        Word("w268_4", "十足", "shízú", "penuh / seratus persen", "Kosakata HSK 6", "充分准备之后他上台时信心十足。", "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú", "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.", hskLevel = 6),
+                        Word("w268_5", "足", "zú", "cukup / penuh", "Kosakata HSK 6", "充分准备之后他上台时信心十足。", "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú", "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.", hskLevel = 6),
+                        Word("w268_6", "足以", "zúyǐ", "cukup untuk", "Kosakata HSK 6", "充分准备之后他上台时信心十足。", "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú", "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage2Part1Exercises,
+                    exercisesPart1 = bab268Stage2Part1Exercises,
+                    exercisesPart2 = bab268Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l3",
+                    title = "Membatasi, Batas Maksimal & Terbatas Pada",
+                    subtitle = "Kosakata 限, 限度, 限于",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 限, 限度, 限于.",
+                    newWords = listOf(
+                        Word("w268_7", "限", "xiàn", "membatasi / kuota", "Kosakata HSK 6", "这款特价咖啡每人限购两杯。", "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi", "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.", hskLevel = 6),
+                        Word("w268_8", "限度", "xiàndù", "batas maksimal", "Kosakata HSK 6", "这款特价咖啡每人限购两杯。", "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi", "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.", hskLevel = 6),
+                        Word("w268_9", "限于", "xiànyú", "terbatas pada", "Kosakata HSK 6", "这款特价咖啡每人限购两杯。", "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi", "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage3Part1Exercises,
+                    exercisesPart1 = bab268Stage3Part1Exercises,
+                    exercisesPart2 = bab268Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l4",
+                    title = "Keterbatasan, Tenggat Waktu & Lengkap",
+                    subtitle = "Kosakata 局限, 期限, 齐全",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 局限, 期限, 齐全.",
+                    newWords = listOf(
+                        Word("w268_10", "局限", "júxiàn", "keterbatasan / terbatas", "Kosakata HSK 6", "不要把自己局限在舒适圈里多去尝试。", "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì", "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.", hskLevel = 6),
+                        Word("w268_11", "期限", "qīxiàn", "batas waktu / tenggat", "Kosakata HSK 6", "不要把自己局限在舒适圈里多去尝试。", "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì", "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.", hskLevel = 6),
+                        Word("w268_12", "齐全", "qíquán", "lengkap serba ada", "Kosakata HSK 6", "不要把自己局限在舒适圈里多去尝试。", "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì", "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage4Part1Exercises,
+                    exercisesPart1 = bab268Stage4Part1Exercises,
+                    exercisesPart2 = bab268Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l5",
+                    title = "Akurat, Lensa & Kamera",
+                    subtitle = "Kosakata 精准, 镜头, 摄像头",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 精准, 镜头, 摄像头.",
+                    newWords = listOf(
+                        Word("w268_13", "精准", "jīngzhǔn", "akurat / presisi", "Kosakata HSK 6", "地图软件的路线导航非常精准好用。", "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng", "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.", hskLevel = 6),
+                        Word("w268_14", "镜头", "jìngtóu", "lensa kamera / adegan", "Kosakata HSK 6", "地图软件的路线导航非常精准好用。", "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng", "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.", hskLevel = 6),
+                        Word("w268_15", "摄像头", "shèxiàngtóu", "kamera pengawas / webcam", "Kosakata HSK 6", "地图软件的路线导航非常精准好用。", "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng", "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage5Part1Exercises,
+                    exercisesPart1 = bab268Stage5Part1Exercises,
+                    exercisesPart2 = bab268Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l6",
+                    title = "Permulaan, Pikiran & Satu Jam",
+                    subtitle = "Kosakata 开头, 头脑, 钟头",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 开头, 头脑, 钟头.",
+                    newWords = listOf(
+                        Word("w268_16", "开头", "kāitóu", "permulaan / awal", "Kosakata HSK 6", "万事开头难迈出第一步就成功一半。", "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn", "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.", hskLevel = 6),
+                        Word("w268_17", "头脑", "tóunǎo", "pikiran / otak", "Kosakata HSK 6", "万事开头难迈出第一步就成功一半。", "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn", "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.", hskLevel = 6),
+                        Word("w268_18", "钟头", "zhōngtóu", "jam (durasi)", "Kosakata HSK 6", "万事开头难迈出第一步就成功一半。", "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn", "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage6Part1Exercises,
+                    exercisesPart1 = bab268Stage6Part1Exercises,
+                    exercisesPart2 = bab268Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u268_l7",
+                    title = "Bantal & Lidah",
+                    subtitle = "Kosakata 枕头, 舌头",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 枕头, 舌头.",
+                    newWords = listOf(
+                        Word("w268_19", "枕头", "zhěntou", "bantal", "Kosakata HSK 6", "换了一个记忆棉枕头昨晚睡得特别香。", "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng", "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.", hskLevel = 6),
+                        Word("w268_20", "舌头", "shétou", "lidah", "Kosakata HSK 6", "换了一个记忆棉枕头昨晚睡得特别香。", "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng", "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.", hskLevel = 6)
+                    ),
+                    exercises = bab268Stage7Part1Exercises,
+                    exercisesPart1 = bab268Stage7Part1Exercises,
+                    exercisesPart2 = bab268Stage7Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_269",
+            unitNumber = 269,
+            title = "Temporalitas Lanjut, Kronologi, Durasi & Momentum",
+            subtitle = "Saat Ini, Sepanjang Tahun & Berlanjut, Seketika, Sekejap & Berturut-turut, Jeda, Bergiliran & Selama Itu, Topik Hangat, Titik Sulit & Kelemahan",
+            bannerTitle = "Temporalitas Lanjut, Kronologi, Durasi & Momentum",
+            emoji = "",
+            level = "Level 269 (HSK 6)",
+            story = stories.first(),
+            nodes = listOf(
+                PathNode("u269_n1", "Saat Ini, Sepanjang Tahun & Berlanjut", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u269_l1"),
+                PathNode("u269_n2", "Seketika, Sekejap & Berturut-turut", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u269_l2"),
+                PathNode("u269_n3", "Jeda, Bergiliran & Selama Itu", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u269_l3"),
+                PathNode("u269_n4", "Topik Hangat, Titik Sulit & Kelemahan", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u269_l4"),
+                PathNode("u269_n5", "Mengklik, Menyalakan & Masa Remaja", Color(0xFF1565C0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u269_l5"),
+                PathNode("u269_n6", "Terhubung, Selisih & Tidak Langsung", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u269_l6"),
+                PathNode("u269_n7", "Mengalir Masuk & Mengalihkan", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u269_l7"),
+                PathNode("u269_n8", "Kuis Cerita Bab 269", Color(0xFF1565C0), NodeIconType.BOOK, isCompleted = false, lessonId = "u269_l1"),
+                PathNode("u269_n9", "Review & Checkpoint Bab 269", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u269_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u269_l1",
+                    title = "Saat Ini, Sepanjang Tahun & Berlanjut",
+                    subtitle = "Kosakata 当今, 常年, 延续",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 当今, 常年, 延续.",
+                    newWords = listOf(
+                        Word("w269_1", "当今", "dāngjīn", "masa kini / zaman sekarang", "Kosakata HSK 6", "当今社会终身学习变得越来越重要。", "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào", "Di masyarakat masa kini, belajar sepanjang hayat makin penting.", hskLevel = 6),
+                        Word("w269_2", "常年", "chángnián", "sepanjang tahun", "Kosakata HSK 6", "当今社会终身学习变得越来越重要。", "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào", "Di masyarakat masa kini, belajar sepanjang hayat makin penting.", hskLevel = 6),
+                        Word("w269_3", "延续", "yánxù", "berlanjut / meneruskan", "Kosakata HSK 6", "当今社会终身学习变得越来越重要。", "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào", "Di masyarakat masa kini, belajar sepanjang hayat makin penting.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage1Part1Exercises,
+                    exercisesPart1 = bab269Stage1Part1Exercises,
+                    exercisesPart2 = bab269Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l2",
+                    title = "Seketika, Sekejap & Berturut-turut",
+                    subtitle = "Kosakata 顿时, 瞬间, 接连",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 顿时, 瞬间, 接连.",
+                    newWords = listOf(
+                        Word("w269_4", "顿时", "dùnshí", "seketika / langsung", "Kosakata HSK 6", "听到录取消息全家人顿时欢呼起来。", "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái", "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.", hskLevel = 6),
+                        Word("w269_5", "瞬间", "shùnjiān", "sekejap / momen singkat", "Kosakata HSK 6", "听到录取消息全家人顿时欢呼起来。", "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái", "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.", hskLevel = 6),
+                        Word("w269_6", "接连", "jiēlián", "berturut-turut", "Kosakata HSK 6", "听到录取消息全家人顿时欢呼起来。", "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái", "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage2Part1Exercises,
+                    exercisesPart1 = bab269Stage2Part1Exercises,
+                    exercisesPart2 = bab269Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l3",
+                    title = "Jeda, Bergiliran & Selama Itu",
+                    subtitle = "Kosakata 间隔, 轮流, 其间",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 间隔, 轮流, 其间.",
+                    newWords = listOf(
+                        Word("w269_7", "间隔", "jiàngé", "jarak waktu / jeda", "Kosakata HSK 6", "早高峰地铁发车间隔只有两分钟。", "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng", "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.", hskLevel = 6),
+                        Word("w269_8", "轮流", "lúnliú", "bergiliran", "Kosakata HSK 6", "早高峰地铁发车间隔只有两分钟。", "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng", "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.", hskLevel = 6),
+                        Word("w269_9", "其间", "qíjiān", "selama waktu itu", "Kosakata HSK 6", "早高峰地铁发车间隔只有两分钟。", "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng", "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage3Part1Exercises,
+                    exercisesPart1 = bab269Stage3Part1Exercises,
+                    exercisesPart2 = bab269Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l4",
+                    title = "Topik Hangat, Titik Sulit & Kelemahan",
+                    subtitle = "Kosakata 热点, 难点, 弱点",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 热点, 难点, 弱点.",
+                    newWords = listOf(
+                        Word("w269_10", "热点", "rèdiǎn", "topik hangat / hotspot", "Kosakata HSK 6", "新能源汽车是今年车展的关注热点。", "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn", "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.", hskLevel = 6),
+                        Word("w269_11", "难点", "nándiǎn", "bagian tersulit", "Kosakata HSK 6", "新能源汽车是今年车展的关注热点。", "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn", "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.", hskLevel = 6),
+                        Word("w269_12", "弱点", "ruòdiǎn", "kelemahan", "Kosakata HSK 6", "新能源汽车是今年车展的关注热点。", "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn", "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage4Part1Exercises,
+                    exercisesPart1 = bab269Stage4Part1Exercises,
+                    exercisesPart2 = bab269Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l5",
+                    title = "Mengklik, Menyalakan & Masa Remaja",
+                    subtitle = "Kosakata 点击, 点燃, 青春期",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 点击, 点燃, 青春期.",
+                    newWords = listOf(
+                        Word("w269_13", "点击", "diǎnjī", "mengklik", "Kosakata HSK 6", "请点击屏幕右下角的按钮确认提交。", "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo", "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.", hskLevel = 6),
+                        Word("w269_14", "点燃", "diǎnrán", "menyalakan api / membakar semangat", "Kosakata HSK 6", "请点击屏幕右下角的按钮确认提交。", "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo", "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.", hskLevel = 6),
+                        Word("w269_15", "青春期", "qīngchūnqī", "masa remaja / pubertas", "Kosakata HSK 6", "请点击屏幕右下角的按钮确认提交。", "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo", "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage5Part1Exercises,
+                    exercisesPart1 = bab269Stage5Part1Exercises,
+                    exercisesPart2 = bab269Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l6",
+                    title = "Terhubung, Selisih & Tidak Langsung",
+                    subtitle = "Kosakata 相连, 相差, 间接",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 相连, 相差, 间接.",
+                    newWords = listOf(
+                        Word("w269_16", "相连", "xiānglián", "saling terhubung", "Kosakata HSK 6", "这两栋教学楼通过空中走廊彼此相连。", "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián", "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.", hskLevel = 6),
+                        Word("w269_17", "相差", "xiāngchà", "berselisih / berbeda", "Kosakata HSK 6", "这两栋教学楼通过空中走廊彼此相连。", "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián", "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.", hskLevel = 6),
+                        Word("w269_18", "间接", "jiànjiē", "tidak langsung", "Kosakata HSK 6", "这两栋教学楼通过空中走廊彼此相连。", "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián", "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage6Part1Exercises,
+                    exercisesPart1 = bab269Stage6Part1Exercises,
+                    exercisesPart2 = bab269Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u269_l7",
+                    title = "Mengalir Masuk & Mengalihkan",
+                    subtitle = "Kosakata 流入, 转移",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 流入, 转移.",
+                    newWords = listOf(
+                        Word("w269_19", "流入", "liúrù", "mengalir masuk", "Kosakata HSK 6", "清澈的溪水顺着山谷缓缓流入大河。", "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé", "Air sungai kecil yang jernih mengalir pelan ke sungai besar.", hskLevel = 6),
+                        Word("w269_20", "转移", "zhuǎnyí", "mengalihkan / memindahkan", "Kosakata HSK 6", "清澈的溪水顺着山谷缓缓流入大河。", "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé", "Air sungai kecil yang jernih mengalir pelan ke sungai besar.", hskLevel = 6)
+                    ),
+                    exercises = bab269Stage7Part1Exercises,
+                    exercisesPart1 = bab269Stage7Part1Exercises,
+                    exercisesPart2 = bab269Stage7Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_270",
+            unitNumber = 270,
+            title = "Perubahan Drastis, Krisis, Titik Balik & Evolusi",
+            subtitle = "Mengoptimalkan, Evolusi & Sangat Besar, Hambatan, Masa Lalu & Sebagian Besar, Berputar, Memutar & Berbalik Badan, Berlari, Berbelok & Berputar",
+            bannerTitle = "Perubahan Drastis, Krisis, Titik Balik & Evolusi",
+            emoji = "",
+            level = "Level 270 (HSK 6)",
+            story = stories.first(),
+            nodes = listOf(
+                PathNode("u270_n1", "Mengoptimalkan, Evolusi & Sangat Besar", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u270_l1"),
+                PathNode("u270_n2", "Hambatan, Masa Lalu & Sebagian Besar", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u270_l2"),
+                PathNode("u270_n3", "Berputar, Memutar & Berbalik Badan", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u270_l3"),
+                PathNode("u270_n4", "Berlari, Berbelok & Berputar", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u270_l4"),
+                PathNode("u270_n5", "Melipat, Membuka Mata & Menampung", Color(0xFF1565C0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u270_l5"),
+                PathNode("u270_n6", "Memainkan Musik, Menempuh Studi & Paman", Color(0xFF1565C0), NodeIconType.CAP, isCompleted = false, lessonId = "u270_l6"),
+                PathNode("u270_n7", "Sudut Ruangan & Penuaan", Color(0xFF1565C0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u270_l7"),
+                PathNode("u270_n8", "Kuis Cerita Bab 270", Color(0xFF1565C0), NodeIconType.BOOK, isCompleted = false, lessonId = "u270_l1"),
+                PathNode("u270_n9", "Review & Checkpoint Bab 270", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u270_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u270_l1",
+                    title = "Mengoptimalkan, Evolusi & Sangat Besar",
+                    subtitle = "Kosakata 优化, 进化, 庞大",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 优化, 进化, 庞大.",
+                    newWords = listOf(
+                        Word("w270_1", "优化", "yōuhuà", "mengoptimalkan", "Kosakata HSK 6", "技术团队不断优化软件的运行速度。", "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù", "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.", hskLevel = 6),
+                        Word("w270_2", "进化", "jìnhuà", "evolusi / berkembang maju", "Kosakata HSK 6", "技术团队不断优化软件的运行速度。", "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù", "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.", hskLevel = 6),
+                        Word("w270_3", "庞大", "pángdà", "sangat besar / masif", "Kosakata HSK 6", "技术团队不断优化软件的运行速度。", "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù", "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage1Part1Exercises,
+                    exercisesPart1 = bab270Stage1Part1Exercises,
+                    exercisesPart2 = bab270Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l2",
+                    title = "Hambatan, Masa Lalu & Sebagian Besar",
+                    subtitle = "Kosakata 挫折, 以往, 大都",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 挫折, 以往, 大都.",
+                    newWords = listOf(
+                        Word("w270_4", "挫折", "cuòzhé", "kegagalan / rintangan", "Kosakata HSK 6", "经历过挫折后他变得更加成熟坚强。", "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng", "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.", hskLevel = 6),
+                        Word("w270_5", "以往", "yǐwǎng", "masa lalu / sebelumnya", "Kosakata HSK 6", "经历过挫折后他变得更加成熟坚强。", "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng", "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.", hskLevel = 6),
+                        Word("w270_6", "大都", "dàdū", "sebagian besar", "Kosakata HSK 6", "经历过挫折后他变得更加成熟坚强。", "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng", "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage2Part1Exercises,
+                    exercisesPart1 = bab270Stage2Part1Exercises,
+                    exercisesPart2 = bab270Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l3",
+                    title = "Berputar, Memutar & Berbalik Badan",
+                    subtitle = "Kosakata 旋转, 转动, 转身",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 旋转, 转动, 转身.",
+                    newWords = listOf(
+                        Word("w270_7", "旋转", "xuánzhuǎn", "berputar melingkar", "Kosakata HSK 6", "游乐园的旋转木马亮起了温暖的灯光。", "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng", "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.", hskLevel = 6),
+                        Word("w270_8", "转动", "zhuàndòng", "memutar / berputar", "Kosakata HSK 6", "游乐园的旋转木马亮起了温暖的灯光。", "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng", "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.", hskLevel = 6),
+                        Word("w270_9", "转身", "zhuǎnshēn", "berbalik badan", "Kosakata HSK 6", "游乐园的旋转木马亮起了温暖的灯光。", "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng", "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage3Part1Exercises,
+                    exercisesPart1 = bab270Stage3Part1Exercises,
+                    exercisesPart2 = bab270Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l4",
+                    title = "Berlari, Berbelok & Berputar",
+                    subtitle = "Kosakata 奔跑, 拐, 转",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 奔跑, 拐, 转.",
+                    newWords = listOf(
+                        Word("w270_10", "奔跑", "bēnpǎo", "berlari kencang", "Kosakata HSK 6", "小狗在绿油油的草坪上欢快地奔跑。", "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo", "Anak anjing berlari riang di atas rumput yang hijau segar.", hskLevel = 6),
+                        Word("w270_11", "拐", "guǎi", "berbelok", "Kosakata HSK 6", "小狗在绿油油的草坪上欢快地奔跑。", "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo", "Anak anjing berlari riang di atas rumput yang hijau segar.", hskLevel = 6),
+                        Word("w270_12", "转", "zhuàn", "berputar / jalan-jalan", "Kosakata HSK 6", "小狗在绿油油的草坪上欢快地奔跑。", "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo", "Anak anjing berlari riang di atas rumput yang hijau segar.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage4Part1Exercises,
+                    exercisesPart1 = bab270Stage4Part1Exercises,
+                    exercisesPart2 = bab270Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l5",
+                    title = "Melipat, Membuka Mata & Menampung",
+                    subtitle = "Kosakata 折, 睁, 盛",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 折, 睁, 盛.",
+                    newWords = listOf(
+                        Word("w270_13", "折", "zhé", "melipat / diskon", "Kosakata HSK 6", "妹妹灵巧地用彩纸折了一只千纸鹤。", "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè", "Adik dengan terampil melipat kertas warna menjadi bangau kertas.", hskLevel = 6),
+                        Word("w270_14", "睁", "zhēng", "membuka mata", "Kosakata HSK 6", "妹妹灵巧地用彩纸折了一只千纸鹤。", "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè", "Adik dengan terampil melipat kertas warna menjadi bangau kertas.", hskLevel = 6),
+                        Word("w270_15", "盛", "chéng", "menyendok / menampung", "Kosakata HSK 6", "妹妹灵巧地用彩纸折了一只千纸鹤。", "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè", "Adik dengan terampil melipat kertas warna menjadi bangau kertas.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage5Part1Exercises,
+                    exercisesPart1 = bab270Stage5Part1Exercises,
+                    exercisesPart2 = bab270Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l6",
+                    title = "Memainkan Musik, Menempuh Studi & Paman",
+                    subtitle = "Kosakata 演奏, 就读, 舅舅",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 演奏, 就读, 舅舅.",
+                    newWords = listOf(
+                        Word("w270_16", "演奏", "yǎnzòu", "memainkan alat musik", "Kosakata HSK 6", "小提琴家在音乐厅精彩演奏了经典名曲。", "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ", "Pemain biola memainkan karya klasik dengan memukau di gedung konser.", hskLevel = 6),
+                        Word("w270_17", "就读", "jiùdú", "menempuh pendidikan di", "Kosakata HSK 6", "小提琴家在音乐厅精彩演奏了经典名曲。", "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ", "Pemain biola memainkan karya klasik dengan memukau di gedung konser.", hskLevel = 6),
+                        Word("w270_18", "舅舅", "jiùjiu", "paman (kakak/adik ibu)", "Kosakata HSK 6", "小提琴家在音乐厅精彩演奏了经典名曲。", "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ", "Pemain biola memainkan karya klasik dengan memukau di gedung konser.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage6Part1Exercises,
+                    exercisesPart1 = bab270Stage6Part1Exercises,
+                    exercisesPart2 = bab270Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u270_l7",
+                    title = "Sudut Ruangan & Penuaan",
+                    subtitle = "Kosakata 角落, 衰老",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 角落, 衰老.",
+                    newWords = listOf(
+                        Word("w270_19", "角落", "jiǎoluò", "sudut / pojok", "Kosakata HSK 6", "咖啡馆安静的角落很适合看书和写字。", "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì", "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.", hskLevel = 6),
+                        Word("w270_20", "衰老", "shuāilǎo", "menua / penuaan", "Kosakata HSK 6", "咖啡馆安静的角落很适合看书和写字。", "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì", "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.", hskLevel = 6)
+                    ),
+                    exercises = bab270Stage7Part1Exercises,
+                    exercisesPart1 = bab270Stage7Part1Exercises,
+                    exercisesPart2 = bab270Stage7Part2Exercises
+                )
+            )
         )
     )
 }
