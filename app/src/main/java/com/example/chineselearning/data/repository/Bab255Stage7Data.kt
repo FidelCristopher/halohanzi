@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 255 - Stage 7: Teko & Menjepit
+ * Kosakata: 壶 (hú), 夹 (jiā)
+ */
+
+val bab255Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u255_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "壶",
+        targetPinyin = "hú",
+        targetTranslation = "teko / ketel",
+        correctAnswer = "teko / ketel",
+        audioToSpeak = "壶",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p1_p1_1", "teko / ketel", "", R.drawable.art_tour_travel, true),
+            PictureOption("u255_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夹",
+        targetPinyin = "jiā",
+        targetTranslation = "menjepit / mengambil dengan sumpit",
+        correctAnswer = "menjepit / mengambil dengan sumpit",
+        audioToSpeak = "夹",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p1_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_two_friends, true),
+            PictureOption("u255_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u255_s7_p1_q3_1", "壶", "hú", "teko / ketel"),
+            MatchPairItem("u255_s7_p1_q3_2", "夹", "jiā", "menjepit / mengambil dengan sumpit"),
+            MatchPairItem("u255_s7_p1_q3_3", "新媒体", "xīnméitǐ", "media baru / digital"),
+            MatchPairItem("u255_s7_p1_q3_4", "多媒体", "duōméitǐ", "multimedia")
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teko / ketel",
+        sentenceWithBlank = "壶 (________)",
+        targetHanzi = "壶",
+        targetPinyin = "hú",
+        correctAnswer = "hu",
+        keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "壶"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menjepit / mengambil dengan sumpit",
+        sentenceWithBlank = "夹 (________)",
+        targetHanzi = "夹",
+        targetPinyin = "jiā",
+        correctAnswer = "jia",
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "夹"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请帮 我 沏 一 壶 热的 乌龙茶 吧",
+        targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
+        options = listOf(
+            "Tolong bantu seduhkan seteko teh oolong panas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong bantu seduhkan seteko teh oolong panas.",
+        audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈 用 筷子 给我 夹 了 一块 红烧肉",
+        targetPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
+        targetTranslation = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+        options = listOf(
+            "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+        audioToSpeak = "妈妈用筷子给我夹了一块红烧肉。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请帮 我 沏 一 壶 热的 乌龙茶 吧",
+        targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
+        sentenceWithBlank = "Tolong bantu seduhkan seteko teh oolong panas. (arti 壶 = ________)",
+        options = listOf("teko", "media baru", "multimedia", "penyiar"),
+        correctAnswer = "teko",
+        audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
+        targetHanzi = "请帮 我 沏 一 壶 热的 乌龙茶 吧",
+        targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "沏:qī", "一:yì", "壶:hú", "热的:rède", "乌龙茶:wūlóngchá", "吧:ba"),
+        correctAnswer = "请帮,我,沏,一,壶,热的,乌龙茶,吧",
+        illustrationRes = 0,
+        audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+        targetHanzi = "妈妈 用 筷子 给我 夹 了 一块 红烧肉",
+        targetPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
+        wordChips = listOf("妈妈:Māma", "用:yòng", "筷子:kuàizi", "给我:gěiwǒ", "夹:jiā", "了:le", "一块:yíkuài", "红烧肉:hóngshāoròu"),
+        correctAnswer = "妈妈,用,筷子,给我,夹,了,一块,红烧肉",
+        audioToSpeak = "妈妈用筷子给我夹了一块红烧肉。"
+    )
+)
+
+val bab255Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u255_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "壶",
+        targetPinyin = "hú",
+        targetTranslation = "teko / ketel",
+        correctAnswer = "teko / ketel",
+        audioToSpeak = "壶",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p2_p1_1", "teko / ketel", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u255_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夹",
+        targetPinyin = "jiā",
+        targetTranslation = "menjepit / mengambil dengan sumpit",
+        correctAnswer = "menjepit / mengambil dengan sumpit",
+        audioToSpeak = "夹",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p2_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u255_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u255_s7_p2_q3_1", "壶", "hú", "teko / ketel"),
+            MatchPairItem("u255_s7_p2_q3_2", "夹", "jiā", "menjepit / mengambil dengan sumpit"),
+            MatchPairItem("u255_s7_p2_q3_3", "新媒体", "xīnméitǐ", "media baru / digital"),
+            MatchPairItem("u255_s7_p2_q3_4", "多媒体", "duōméitǐ", "multimedia")
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teko / ketel",
+        sentenceWithBlank = "壶 (________)",
+        targetHanzi = "壶",
+        targetPinyin = "hú",
+        correctAnswer = "hu",
+        keyboardKeys = listOf("h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "壶"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menjepit / mengambil dengan sumpit",
+        sentenceWithBlank = "夹 (________)",
+        targetHanzi = "夹",
+        targetPinyin = "jiā",
+        correctAnswer = "jia",
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "夹"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请把 这张 书签 夹 在 刚才 读到的 那页",
+        targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
+        targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
+        options = listOf(
+            "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
+        audioToSpeak = "请把这张书签夹在刚才读到的那页。"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "桌上 这把 紫砂 茶 壶 造型 非常 典雅",
+        targetPinyin = "Zhuōshàng zhèbǎ zǐshā chá hú zàoxíng fēicháng diǎnyǎ",
+        targetTranslation = "Teko teh tanah liat di atas meja ini bentuknya sangat elegan.",
+        options = listOf(
+            "Teko teh tanah liat di atas meja ini bentuknya sangat elegan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Teko teh tanah liat di atas meja ini bentuknya sangat elegan.",
+        audioToSpeak = "桌上这把紫砂茶壶造型非常典雅。"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请把 这张 书签 夹 在 刚才 读到的 那页",
+        targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
+        targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
+        sentenceWithBlank = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca. (arti 壶 = ________)",
+        options = listOf("teko", "media baru", "multimedia", "penyiar"),
+        correctAnswer = "teko",
+        audioToSpeak = "请把这张书签夹在刚才读到的那页。"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
+        targetHanzi = "请把 这张 书签 夹 在 刚才 读到的 那页",
+        targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
+        wordChips = listOf("请把:Qǐngbǎ", "这张:zhèzhāng", "书签:shūqiān", "夹:jiā", "在:zài", "刚才:gāngcái", "读到的:dúdàode", "那页:nàyè"),
+        correctAnswer = "请把,这张,书签,夹,在,刚才,读到的,那页",
+        illustrationRes = 0,
+        audioToSpeak = "请把这张书签夹在刚才读到的那页。"
+    ),
+    Exercise(
+        id = "u255_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Teko teh tanah liat di atas meja ini bentuknya sangat elegan.",
+        targetHanzi = "桌上 这把 紫砂 茶 壶 造型 非常 典雅",
+        targetPinyin = "Zhuōshàng zhèbǎ zǐshā chá hú zàoxíng fēicháng diǎnyǎ",
+        wordChips = listOf("桌上:Zhuōshàng", "这把:zhèbǎ", "紫砂:zǐshā", "茶:chá", "壶:hú", "造型:zàoxíng", "非常:fēicháng", "典雅:diǎnyǎ"),
+        correctAnswer = "桌上,这把,紫砂,茶,壶,造型,非常,典雅",
+        audioToSpeak = "桌上这把紫砂茶壶造型非常典雅。"
+    )
+)

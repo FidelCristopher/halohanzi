@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 255 - Stage 2: Koran & Majalah, Menyiarkan & Menerbitkan
+ * Kosakata: 报刊 (bàokān), 播 (bō), 发行 (fāxíng)
+ */
+
+val bab255Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u255_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "报刊",
+        targetPinyin = "bàokān",
+        targetTranslation = "koran dan majalah",
+        correctAnswer = "koran dan majalah",
+        audioToSpeak = "报刊",
+        pictureOptions = listOf(
+            PictureOption("u255_s2_p1_p1_1", "koran dan majalah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u255_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "播",
+        targetPinyin = "bō",
+        targetTranslation = "menyiarkan / memutar",
+        correctAnswer = "menyiarkan / memutar",
+        audioToSpeak = "播",
+        pictureOptions = listOf(
+            PictureOption("u255_s2_p1_p2_1", "menyiarkan / memutar", "", R.drawable.art_two_friends, true),
+            PictureOption("u255_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u255_s2_p1_q3_1", "报刊", "bàokān", "koran dan majalah"),
+            MatchPairItem("u255_s2_p1_q3_2", "播", "bō", "menyiarkan / memutar"),
+            MatchPairItem("u255_s2_p1_q3_3", "新媒体", "xīnméitǐ", "media baru / digital"),
+            MatchPairItem("u255_s2_p1_q3_4", "多媒体", "duōméitǐ", "multimedia")
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "koran dan majalah",
+        sentenceWithBlank = "报刊 (________)",
+        targetHanzi = "报刊",
+        targetPinyin = "bàokān",
+        correctAnswer = "baokan",
+        keyboardKeys = listOf("b", "a", "o", "k", "n", "e", "i", "u", "d", "g", "h", "j"),
+        audioToSpeak = "报刊"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyiarkan / memutar",
+        sentenceWithBlank = "播 (________)",
+        targetHanzi = "播",
+        targetPinyin = "bō",
+        correctAnswer = "bo",
+        keyboardKeys = listOf("b", "o", "a", "e", "i", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "播"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爷爷 每天 早上 都 去 图书馆 翻阅 报刊",
+        targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
+        targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
+        options = listOf(
+            "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
+        audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "咖啡馆 里 正在 轻声 播 着 爵士 音乐",
+        targetPinyin = "Kāfēiguǎn lǐ zhèngzài qīngshēng bō zhe juéshì yīnyuè",
+        targetTranslation = "Di dalam kafe sedang diputar pelan musik jazz.",
+        options = listOf(
+            "Di dalam kafe sedang diputar pelan musik jazz.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di dalam kafe sedang diputar pelan musik jazz.",
+        audioToSpeak = "咖啡馆里正在轻声播着爵士音乐。"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "爷爷 每天 早上 都 去 图书馆 翻阅 报刊",
+        targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
+        targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
+        sentenceWithBlank = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah. (arti 报刊 = ________)",
+        options = listOf("koran dan majalah", "media baru", "multimedia", "penyiar"),
+        correctAnswer = "koran dan majalah",
+        audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
+        targetHanzi = "爷爷 每天 早上 都 去 图书馆 翻阅 报刊",
+        targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
+        wordChips = listOf("爷爷:Yéye", "每天:měitiān", "早上:zǎoshang", "都:dōu", "去:qù", "图书馆:túshūguǎn", "翻阅:fānyuè", "报刊:bàokān"),
+        correctAnswer = "爷爷,每天,早上,都,去,图书馆,翻阅,报刊",
+        illustrationRes = 0,
+        audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
+    ),
+    Exercise(
+        id = "u255_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di dalam kafe sedang diputar pelan musik jazz.",
+        targetHanzi = "咖啡馆 里 正在 轻声 播 着 爵士 音乐",
+        targetPinyin = "Kāfēiguǎn lǐ zhèngzài qīngshēng bō zhe juéshì yīnyuè",
+        wordChips = listOf("咖啡馆:Kāfēiguǎn", "里:lǐ", "正在:zhèngzài", "轻声:qīngshēng", "播:bō", "着:zhe", "爵士:juéshì", "音乐:yīnyuè"),
+        correctAnswer = "咖啡馆,里,正在,轻声,播,着,爵士,音乐",
+        audioToSpeak = "咖啡馆里正在轻声播着爵士音乐。"
+    )
+)
+
+val bab255Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u255_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "播",
+        targetPinyin = "bō",
+        targetTranslation = "menyiarkan / memutar",
+        correctAnswer = "menyiarkan / memutar",
+        audioToSpeak = "播",
+        pictureOptions = listOf(
+            PictureOption("u255_s2_p2_p1_1", "menyiarkan / memutar", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u255_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发行",
+        targetPinyin = "fāxíng",
+        targetTranslation = "menerbitkan / merilis",
+        correctAnswer = "menerbitkan / merilis",
+        audioToSpeak = "发行",
+        pictureOptions = listOf(
+            PictureOption("u255_s2_p2_p2_1", "menerbitkan / merilis", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u255_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u255_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u255_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u255_s2_p2_q3_1", "播", "bō", "menyiarkan / memutar"),
+            MatchPairItem("u255_s2_p2_q3_2", "发行", "fāxíng", "menerbitkan / merilis"),
+            MatchPairItem("u255_s2_p2_q3_3", "新媒体", "xīnméitǐ", "media baru / digital"),
+            MatchPairItem("u255_s2_p2_q3_4", "多媒体", "duōméitǐ", "multimedia")
+        )
+    ),
+    Exercise(
+        id = "u255_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyiarkan / memutar",
+        sentenceWithBlank = "播 (________)",
+        targetHanzi = "播",
+        targetPinyin = "bō",
+        correctAnswer = "bo",
+        keyboardKeys = listOf("b", "o", "a", "e", "i", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "播"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menerbitkan / merilis",
+        sentenceWithBlank = "发行 (________)",
+        targetHanzi = "发行",
+        targetPinyin = "fāxíng",
+        correctAnswer = "faxing",
+        keyboardKeys = listOf("f", "a", "x", "i", "n", "g", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "发行"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 最 喜欢的 歌手 下个月 发行 新 专辑",
+        targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
+        targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
+        options = listOf(
+            "Penyanyi favorit saya akan merilis album baru bulan depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Penyanyi favorit saya akan merilis album baru bulan depan.",
+        audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "晚上 八点 电视台 将 播 出 这部 纪录片",
+        targetPinyin = "Wǎnshang bādiǎn diànshìtái jiāng bō chū zhèbù jìlùpiàn",
+        targetTranslation = "Pukul delapan malam stasiun TV akan menyiarkan dokumenter ini.",
+        options = listOf(
+            "Pukul delapan malam stasiun TV akan menyiarkan dokumenter ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pukul delapan malam stasiun TV akan menyiarkan dokumenter ini.",
+        audioToSpeak = "晚上八点电视台将播出这部纪录片。"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 最 喜欢的 歌手 下个月 发行 新 专辑",
+        targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
+        targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
+        sentenceWithBlank = "Penyanyi favorit saya akan merilis album baru bulan depan. (arti 播 = ________)",
+        options = listOf("menyiarkan", "media baru", "multimedia", "penyiar"),
+        correctAnswer = "menyiarkan",
+        audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
+        targetHanzi = "我 最 喜欢的 歌手 下个月 发行 新 专辑",
+        targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
+        wordChips = listOf("我:Wǒ", "最:zuì", "喜欢的:xǐhuande", "歌手:gēshǒu", "下个月:xiàgèyuè", "发行:fāxíng", "新:xīn", "专辑:zhuānjí"),
+        correctAnswer = "我,最,喜欢的,歌手,下个月,发行,新,专辑",
+        illustrationRes = 0,
+        audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"
+    ),
+    Exercise(
+        id = "u255_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pukul delapan malam stasiun TV akan menyiarkan dokumenter ini.",
+        targetHanzi = "晚上 八点 电视台 将 播 出 这部 纪录片",
+        targetPinyin = "Wǎnshang bādiǎn diànshìtái jiāng bō chū zhèbù jìlùpiàn",
+        wordChips = listOf("晚上:Wǎnshang", "八点:bādiǎn", "电视台:diànshìtái", "将:jiāng", "播:bō", "出:chū", "这部:zhèbù", "纪录片:jìlùpiàn"),
+        correctAnswer = "晚上,八点,电视台,将,播,出,这部,纪录片",
+        audioToSpeak = "晚上八点电视台将播出这部纪录片。"
+    )
+)

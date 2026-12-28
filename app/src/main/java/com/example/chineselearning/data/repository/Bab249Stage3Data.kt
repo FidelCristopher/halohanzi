@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 249 - Stage 3: Menarik Kembali, Melemah & Tertutup
+ * Kosakata: 撤回 (chèhuí), 减弱 (jiǎnruò), 封闭 (fēngbì)
+ */
+
+val bab249Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u249_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "撤回",
+        targetPinyin = "chèhuí",
+        targetTranslation = "menarik kembali pesan",
+        correctAnswer = "menarik kembali pesan",
+        audioToSpeak = "撤回",
+        pictureOptions = listOf(
+            PictureOption("u249_s3_p1_p1_1", "menarik kembali pesan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u249_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "减弱",
+        targetPinyin = "jiǎnruò",
+        targetTranslation = "melemah / berkurang",
+        correctAnswer = "melemah / berkurang",
+        audioToSpeak = "减弱",
+        pictureOptions = listOf(
+            PictureOption("u249_s3_p1_p2_1", "melemah / berkurang", "", R.drawable.art_two_friends, true),
+            PictureOption("u249_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u249_s3_p1_q3_1", "撤回", "chèhuí", "menarik kembali pesan"),
+            MatchPairItem("u249_s3_p1_q3_2", "减弱", "jiǎnruò", "melemah / berkurang"),
+            MatchPairItem("u249_s3_p1_q3_3", "外交", "wàijiāo", "diplomasi"),
+            MatchPairItem("u249_s3_p1_q3_4", "海内外", "hǎinèiwài", "dalam dan luar negeri")
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menarik kembali pesan",
+        sentenceWithBlank = "撤回 (________)",
+        targetHanzi = "撤回",
+        targetPinyin = "chèhuí",
+        correctAnswer = "chehui",
+        keyboardKeys = listOf("c", "h", "e", "u", "i", "a", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "撤回"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melemah / berkurang",
+        sentenceWithBlank = "减弱 (________)",
+        targetHanzi = "减弱",
+        targetPinyin = "jiǎnruò",
+        correctAnswer = "jianruo",
+        keyboardKeys = listOf("j", "i", "a", "n", "r", "u", "o", "e", "b", "d", "g", "h"),
+        audioToSpeak = "减弱"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "发错 消息 后 两分钟 内 可以 撤回",
+        targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        options = listOf(
+            "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        audioToSpeak = "发错消息后两分钟内可以撤回。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "傍晚 时分 台风 的 风力 已经 明显 减弱",
+        targetPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
+        targetTranslation = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+        options = listOf(
+            "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+        audioToSpeak = "傍晚时分台风的风力已经明显减弱。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "发错 消息 后 两分钟 内 可以 撤回",
+        targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        sentenceWithBlank = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali. (arti 撤回 = ________)",
+        options = listOf("menarik kembali pesan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        correctAnswer = "menarik kembali pesan",
+        audioToSpeak = "发错消息后两分钟内可以撤回。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        targetHanzi = "发错 消息 后 两分钟 内 可以 撤回",
+        targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        wordChips = listOf("发错:Fācuò", "消息:xiāoxi", "后:hòu", "两分钟:liǎngfēnzhōng", "内:nèi", "可以:kěyǐ", "撤回:chèhuí"),
+        correctAnswer = "发错,消息,后,两分钟,内,可以,撤回",
+        illustrationRes = 0,
+        audioToSpeak = "发错消息后两分钟内可以撤回。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+        targetHanzi = "傍晚 时分 台风 的 风力 已经 明显 减弱",
+        targetPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
+        wordChips = listOf("傍晚:Bàngwǎn", "时分:shífēn", "台风:táifēng", "的:de", "风力:fēnglì", "已经:yǐjīng", "明显:míngxiǎn", "减弱:jiǎnruò"),
+        correctAnswer = "傍晚,时分,台风,的,风力,已经,明显,减弱",
+        audioToSpeak = "傍晚时分台风的风力已经明显减弱。"
+    )
+)
+
+val bab249Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u249_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "减弱",
+        targetPinyin = "jiǎnruò",
+        targetTranslation = "melemah / berkurang",
+        correctAnswer = "melemah / berkurang",
+        audioToSpeak = "减弱",
+        pictureOptions = listOf(
+            PictureOption("u249_s3_p2_p1_1", "melemah / berkurang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u249_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "封闭",
+        targetPinyin = "fēngbì",
+        targetTranslation = "ditutup / tertutup",
+        correctAnswer = "ditutup / tertutup",
+        audioToSpeak = "封闭",
+        pictureOptions = listOf(
+            PictureOption("u249_s3_p2_p2_1", "ditutup / tertutup", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u249_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u249_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u249_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u249_s3_p2_q3_1", "减弱", "jiǎnruò", "melemah / berkurang"),
+            MatchPairItem("u249_s3_p2_q3_2", "封闭", "fēngbì", "ditutup / tertutup"),
+            MatchPairItem("u249_s3_p2_q3_3", "外交", "wàijiāo", "diplomasi"),
+            MatchPairItem("u249_s3_p2_q3_4", "海内外", "hǎinèiwài", "dalam dan luar negeri")
+        )
+    ),
+    Exercise(
+        id = "u249_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "melemah / berkurang",
+        sentenceWithBlank = "减弱 (________)",
+        targetHanzi = "减弱",
+        targetPinyin = "jiǎnruò",
+        correctAnswer = "jianruo",
+        keyboardKeys = listOf("j", "i", "a", "n", "r", "u", "o", "e", "b", "d", "g", "h"),
+        audioToSpeak = "减弱"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ditutup / tertutup",
+        sentenceWithBlank = "封闭 (________)",
+        targetHanzi = "封闭",
+        targetPinyin = "fēngbì",
+        correctAnswer = "fengbi",
+        keyboardKeys = listOf("f", "e", "n", "g", "b", "i", "a", "o", "u", "d", "h", "j"),
+        audioToSpeak = "封闭"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "因为 道路 维修 这个 路口 暂时 封闭",
+        targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
+        targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
+        options = listOf(
+            "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
+        audioToSpeak = "因为道路维修这个路口暂时封闭。"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "雨势 减弱 后 我们 决定 继续 出发",
+        targetPinyin = "Yǔshì jiǎnruò hòu wǒmen juédìng jìxù chūfā",
+        targetTranslation = "Setelah hujan mereda, kami memutuskan melanjutkan perjalanan.",
+        options = listOf(
+            "Setelah hujan mereda, kami memutuskan melanjutkan perjalanan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah hujan mereda, kami memutuskan melanjutkan perjalanan.",
+        audioToSpeak = "雨势减弱后我们决定继续出发。"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "因为 道路 维修 这个 路口 暂时 封闭",
+        targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
+        targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
+        sentenceWithBlank = "Karena perbaikan jalan, persimpangan ini ditutup sementara. (arti 减弱 = ________)",
+        options = listOf("melemah", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        correctAnswer = "melemah",
+        audioToSpeak = "因为道路维修这个路口暂时封闭。"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
+        targetHanzi = "因为 道路 维修 这个 路口 暂时 封闭",
+        targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
+        wordChips = listOf("因为:Yīnwèi", "道路:dàolù", "维修:wéixiū", "这个:zhège", "路口:lùkǒu", "暂时:zànshí", "封闭:fēngbì"),
+        correctAnswer = "因为,道路,维修,这个,路口,暂时,封闭",
+        illustrationRes = 0,
+        audioToSpeak = "因为道路维修这个路口暂时封闭。"
+    ),
+    Exercise(
+        id = "u249_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah hujan mereda, kami memutuskan melanjutkan perjalanan.",
+        targetHanzi = "雨势 减弱 后 我们 决定 继续 出发",
+        targetPinyin = "Yǔshì jiǎnruò hòu wǒmen juédìng jìxù chūfā",
+        wordChips = listOf("雨势:Yǔshì", "减弱:jiǎnruò", "后:hòu", "我们:wǒmen", "决定:juédìng", "继续:jìxù", "出发:chūfā"),
+        correctAnswer = "雨势,减弱,后,我们,决定,继续,出发",
+        audioToSpeak = "雨势减弱后我们决定继续出发。"
+    )
+)

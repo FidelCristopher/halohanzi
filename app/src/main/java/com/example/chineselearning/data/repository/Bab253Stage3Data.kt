@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 3: Memimpin, Mengomando & Asosiasi
+ * Kosakata: 带领 (dàilǐng), 率领 (shuàilǐng), 协会 (xiéhuì)
+ */
+
+val bab253Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "带领",
+        targetPinyin = "dàilǐng",
+        targetTranslation = "memimpin / membimbing",
+        correctAnswer = "memimpin / membimbing",
+        audioToSpeak = "带领",
+        pictureOptions = listOf(
+            PictureOption("u253_s3_p1_p1_1", "memimpin / membimbing", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "率领",
+        targetPinyin = "shuàilǐng",
+        targetTranslation = "memimpin rombongan/tim",
+        correctAnswer = "memimpin rombongan/tim",
+        audioToSpeak = "率领",
+        pictureOptions = listOf(
+            PictureOption("u253_s3_p1_p2_1", "memimpin rombongan/tim", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s3_p1_q3_1", "带领", "dàilǐng", "memimpin / membimbing"),
+            MatchPairItem("u253_s3_p1_q3_2", "率领", "shuàilǐng", "memimpin rombongan/tim"),
+            MatchPairItem("u253_s3_p1_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s3_p1_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memimpin / membimbing",
+        sentenceWithBlank = "带领 (________)",
+        targetHanzi = "带领",
+        targetPinyin = "dàilǐng",
+        correctAnswer = "dailing",
+        keyboardKeys = listOf("d", "a", "i", "l", "n", "g", "e", "o", "u", "b", "h", "j"),
+        audioToSpeak = "带领"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memimpin rombongan/tim",
+        sentenceWithBlank = "率领 (________)",
+        targetHanzi = "率领",
+        targetPinyin = "shuàilǐng",
+        correctAnswer = "shuailing",
+        keyboardKeys = listOf("s", "h", "u", "a", "i", "l", "n", "g", "e", "o", "b", "d"),
+        audioToSpeak = "率领"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "导游 带领 我们 参观 了 古老的 博物馆",
+        targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        options = listOf(
+            "Pemandu wisata membawa kami mengunjungi museum kuno.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        audioToSpeak = "导游带领我们参观了古老的博物馆。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "队长 率领 全队 赢得 了 联赛 冠军",
+        targetPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
+        targetTranslation = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+        options = listOf(
+            "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+        audioToSpeak = "队长率领全队赢得了联赛冠军。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "导游 带领 我们 参观 了 古老的 博物馆",
+        targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        sentenceWithBlank = "Pemandu wisata membawa kami mengunjungi museum kuno. (arti 带领 = ________)",
+        options = listOf("memimpin", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "memimpin",
+        audioToSpeak = "导游带领我们参观了古老的博物馆。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        targetHanzi = "导游 带领 我们 参观 了 古老的 博物馆",
+        targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        wordChips = listOf("导游:Dǎoyóu", "带领:dàilǐng", "我们:wǒmen", "参观:cānguān", "了:le", "古老的:gǔlǎode", "博物馆:bówùguǎn"),
+        correctAnswer = "导游,带领,我们,参观,了,古老的,博物馆",
+        illustrationRes = 0,
+        audioToSpeak = "导游带领我们参观了古老的博物馆。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+        targetHanzi = "队长 率领 全队 赢得 了 联赛 冠军",
+        targetPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
+        wordChips = listOf("队长:Duìzhǎng", "率领:shuàilǐng", "全队:quánduì", "赢得:yíngdé", "了:le", "联赛:liánsài", "冠军:guànjūn"),
+        correctAnswer = "队长,率领,全队,赢得,了,联赛,冠军",
+        audioToSpeak = "队长率领全队赢得了联赛冠军。"
+    )
+)
+
+val bab253Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "率领",
+        targetPinyin = "shuàilǐng",
+        targetTranslation = "memimpin rombongan/tim",
+        correctAnswer = "memimpin rombongan/tim",
+        audioToSpeak = "率领",
+        pictureOptions = listOf(
+            PictureOption("u253_s3_p2_p1_1", "memimpin rombongan/tim", "", R.drawable.art_food_noodles, true),
+            PictureOption("u253_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "协会",
+        targetPinyin = "xiéhuì",
+        targetTranslation = "asosiasi / perkumpulan",
+        correctAnswer = "asosiasi / perkumpulan",
+        audioToSpeak = "协会",
+        pictureOptions = listOf(
+            PictureOption("u253_s3_p2_p2_1", "asosiasi / perkumpulan", "", R.drawable.art_two_friends, true),
+            PictureOption("u253_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s3_p2_q3_1", "率领", "shuàilǐng", "memimpin rombongan/tim"),
+            MatchPairItem("u253_s3_p2_q3_2", "协会", "xiéhuì", "asosiasi / perkumpulan"),
+            MatchPairItem("u253_s3_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s3_p2_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memimpin rombongan/tim",
+        sentenceWithBlank = "率领 (________)",
+        targetHanzi = "率领",
+        targetPinyin = "shuàilǐng",
+        correctAnswer = "shuailing",
+        keyboardKeys = listOf("s", "h", "u", "a", "i", "l", "n", "g", "e", "o", "b", "d"),
+        audioToSpeak = "率领"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "asosiasi / perkumpulan",
+        sentenceWithBlank = "协会 (________)",
+        targetHanzi = "协会",
+        targetPinyin = "xiéhuì",
+        correctAnswer = "xiehui",
+        keyboardKeys = listOf("x", "i", "e", "h", "u", "a", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "协会"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爷爷 退休 后 加入了 社区 书法 协会",
+        targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
+        targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
+        options = listOf(
+            "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
+        audioToSpeak = "爷爷退休后加入了社区书法协会。"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老师 带领 学生们 去 郊外 写生 画画",
+        targetPinyin = "Lǎoshī dàilǐng xuéshengmen qù jiāowài xiěshēng huàhuà",
+        targetTranslation = "Guru membimbing para siswa pergi melukis di alam terbuka.",
+        options = listOf(
+            "Guru membimbing para siswa pergi melukis di alam terbuka.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Guru membimbing para siswa pergi melukis di alam terbuka.",
+        audioToSpeak = "老师带领学生们去郊外写生画画。"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "爷爷 退休 后 加入了 社区 书法 协会",
+        targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
+        targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
+        sentenceWithBlank = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas. (arti 率领 = ________)",
+        options = listOf("memimpin rombongan", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "memimpin rombongan",
+        audioToSpeak = "爷爷退休后加入了社区书法协会。"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
+        targetHanzi = "爷爷 退休 后 加入了 社区 书法 协会",
+        targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
+        wordChips = listOf("爷爷:Yéye", "退休:tuìxiū", "后:hòu", "加入了:jiārùle", "社区:shèqū", "书法:shūfǎ", "协会:xiéhuì"),
+        correctAnswer = "爷爷,退休,后,加入了,社区,书法,协会",
+        illustrationRes = 0,
+        audioToSpeak = "爷爷退休后加入了社区书法协会。"
+    ),
+    Exercise(
+        id = "u253_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Guru membimbing para siswa pergi melukis di alam terbuka.",
+        targetHanzi = "老师 带领 学生们 去 郊外 写生 画画",
+        targetPinyin = "Lǎoshī dàilǐng xuéshengmen qù jiāowài xiěshēng huàhuà",
+        wordChips = listOf("老师:Lǎoshī", "带领:dàilǐng", "学生们:xuéshengmen", "去:qù", "郊外:jiāowài", "写生:xiěshēng", "画画:huàhuà"),
+        correctAnswer = "老师,带领,学生们,去,郊外,写生,画画",
+        audioToSpeak = "老师带领学生们去郊外写生画画。"
+    )
+)

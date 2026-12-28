@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 254 - Stage 6: Berlebihan, Berbelok & Sekitar
+ * Kosakata: 多余 (duōyú), 拐弯 (guǎiwān), 周边 (zhōubiān)
+ */
+
+val bab254Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u254_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多余",
+        targetPinyin = "duōyú",
+        targetTranslation = "berlebihan / tidak perlu",
+        correctAnswer = "berlebihan / tidak perlu",
+        audioToSpeak = "多余",
+        pictureOptions = listOf(
+            PictureOption("u254_s6_p1_p1_1", "berlebihan / tidak perlu", "", R.drawable.art_two_friends, true),
+            PictureOption("u254_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拐弯",
+        targetPinyin = "guǎiwān",
+        targetTranslation = "berbelok",
+        correctAnswer = "berbelok",
+        audioToSpeak = "拐弯",
+        pictureOptions = listOf(
+            PictureOption("u254_s6_p1_p2_1", "berbelok", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u254_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s6_p1_q3_1", "多余", "duōyú", "berlebihan / tidak perlu"),
+            MatchPairItem("u254_s6_p1_q3_2", "拐弯", "guǎiwān", "berbelok"),
+            MatchPairItem("u254_s6_p1_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s6_p1_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berlebihan / tidak perlu",
+        sentenceWithBlank = "多余 (________)",
+        targetHanzi = "多余",
+        targetPinyin = "duōyú",
+        correctAnswer = "duoyu",
+        keyboardKeys = listOf("d", "u", "o", "y", "a", "e", "i", "b", "g", "h", "j", "l"),
+        audioToSpeak = "多余"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berbelok",
+        sentenceWithBlank = "拐弯 (________)",
+        targetHanzi = "拐弯",
+        targetPinyin = "guǎiwān",
+        correctAnswer = "guaiwan",
+        keyboardKeys = listOf("g", "u", "a", "i", "w", "n", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "拐弯"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 这里 有 一张 多余 的 电影票 你去吗",
+        targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        options = listOf(
+            "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        audioToSpeak = "我这里有一张多余的电影票你去吗。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "前面 路口 向右 拐弯 就是 邮局 了",
+        targetPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
+        targetTranslation = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+        options = listOf(
+            "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+        audioToSpeak = "前面路口向右拐弯就是邮局了。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 这里 有 一张 多余 的 电影票 你去吗",
+        targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        sentenceWithBlank = "Saya punya satu tiket bioskop lebih, kamu mau ikut? (arti 多余 = ________)",
+        options = listOf("berlebihan", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "berlebihan",
+        audioToSpeak = "我这里有一张多余的电影票你去吗。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        targetHanzi = "我 这里 有 一张 多余 的 电影票 你去吗",
+        targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        wordChips = listOf("我:Wǒ", "这里:zhèlǐ", "有:yǒu", "一张:yìzhāng", "多余:duōyú", "的:de", "电影票:diànyǐngpiào", "你去吗:nǐqùma"),
+        correctAnswer = "我,这里,有,一张,多余,的,电影票,你去吗",
+        illustrationRes = 0,
+        audioToSpeak = "我这里有一张多余的电影票你去吗。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+        targetHanzi = "前面 路口 向右 拐弯 就是 邮局 了",
+        targetPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
+        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "向右:xiàngyòu", "拐弯:guǎiwān", "就是:jiùshì", "邮局:yóujú", "了:le"),
+        correctAnswer = "前面,路口,向右,拐弯,就是,邮局,了",
+        audioToSpeak = "前面路口向右拐弯就是邮局了。"
+    )
+)
+
+val bab254Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u254_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拐弯",
+        targetPinyin = "guǎiwān",
+        targetTranslation = "berbelok",
+        correctAnswer = "berbelok",
+        audioToSpeak = "拐弯",
+        pictureOptions = listOf(
+            PictureOption("u254_s6_p2_p1_1", "berbelok", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u254_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周边",
+        targetPinyin = "zhōubiān",
+        targetTranslation = "daerah sekitar / suvenir",
+        correctAnswer = "daerah sekitar / suvenir",
+        audioToSpeak = "周边",
+        pictureOptions = listOf(
+            PictureOption("u254_s6_p2_p2_1", "daerah sekitar / suvenir", "", R.drawable.art_edu_study, true),
+            PictureOption("u254_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s6_p2_q3_1", "拐弯", "guǎiwān", "berbelok"),
+            MatchPairItem("u254_s6_p2_q3_2", "周边", "zhōubiān", "daerah sekitar / suvenir"),
+            MatchPairItem("u254_s6_p2_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s6_p2_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berbelok",
+        sentenceWithBlank = "拐弯 (________)",
+        targetHanzi = "拐弯",
+        targetPinyin = "guǎiwān",
+        correctAnswer = "guaiwan",
+        keyboardKeys = listOf("g", "u", "a", "i", "w", "n", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "拐弯"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "daerah sekitar / suvenir",
+        sentenceWithBlank = "周边 (________)",
+        targetHanzi = "周边",
+        targetPinyin = "zhōubiān",
+        correctAnswer = "zhoubian",
+        keyboardKeys = listOf("z", "h", "o", "u", "b", "i", "a", "n", "e", "d", "g", "j"),
+        audioToSpeak = "周边"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "地铁站 周边 开了 很多 便利店 和 咖啡馆",
+        targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
+        targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
+        options = listOf(
+            "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
+        audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "开车 拐弯 时 请 提前 减速 观察 行人",
+        targetPinyin = "Kāichē guǎiwān shí qǐng tíqián jiǎnsù guānchá xíngrén",
+        targetTranslation = "Saat berbelok menyetir, kurangi kecepatan dan perhatikan pejalan kaki.",
+        options = listOf(
+            "Saat berbelok menyetir, kurangi kecepatan dan perhatikan pejalan kaki.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat berbelok menyetir, kurangi kecepatan dan perhatikan pejalan kaki.",
+        audioToSpeak = "开车拐弯时请提前减速观察行人。"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "地铁站 周边 开了 很多 便利店 和 咖啡馆",
+        targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
+        targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
+        sentenceWithBlank = "Di sekitar stasiun MRT buka banyak minimarket dan kafe. (arti 拐弯 = ________)",
+        options = listOf("berbelok", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "berbelok",
+        audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
+        targetHanzi = "地铁站 周边 开了 很多 便利店 和 咖啡馆",
+        targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
+        wordChips = listOf("地铁站:Dìtiězhàn", "周边:zhōubiān", "开了:kāile", "很多:hěnduō", "便利店:biànlìdiàn", "和:hé", "咖啡馆:kāfēiguǎn"),
+        correctAnswer = "地铁站,周边,开了,很多,便利店,和,咖啡馆",
+        illustrationRes = 0,
+        audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"
+    ),
+    Exercise(
+        id = "u254_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat berbelok menyetir, kurangi kecepatan dan perhatikan pejalan kaki.",
+        targetHanzi = "开车 拐弯 时 请 提前 减速 观察 行人",
+        targetPinyin = "Kāichē guǎiwān shí qǐng tíqián jiǎnsù guānchá xíngrén",
+        wordChips = listOf("开车:Kāichē", "拐弯:guǎiwān", "时:shí", "请:qǐng", "提前:tíqián", "减速:jiǎnsù", "观察:guānchá", "行人:xíngrén"),
+        correctAnswer = "开车,拐弯,时,请,提前,减速,观察,行人",
+        audioToSpeak = "开车拐弯时请提前减速观察行人。"
+    )
+)

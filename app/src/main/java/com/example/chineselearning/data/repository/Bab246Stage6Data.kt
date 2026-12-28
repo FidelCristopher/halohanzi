@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 246 - Stage 6: Pulpen, Cincin & Ilmu Sosial
+ * Kosakata: 钢笔 (gāngbǐ), 戒指 (jièzhi), 文科 (wénkē)
+ */
+
+val bab246Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u246_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "钢笔",
+        targetPinyin = "gāngbǐ",
+        targetTranslation = "pulpen tinta",
+        correctAnswer = "pulpen tinta",
+        audioToSpeak = "钢笔",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_tour_travel, true),
+            PictureOption("u246_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "戒指",
+        targetPinyin = "jièzhi",
+        targetTranslation = "cincin",
+        correctAnswer = "cincin",
+        audioToSpeak = "戒指",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s6_p1_q3_1", "钢笔", "gāngbǐ", "pulpen tinta"),
+            MatchPairItem("u246_s6_p1_q3_2", "戒指", "jièzhi", "cincin"),
+            MatchPairItem("u246_s6_p1_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s6_p1_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pulpen tinta",
+        sentenceWithBlank = "钢笔 (________)",
+        targetHanzi = "钢笔",
+        targetPinyin = "gāngbǐ",
+        correctAnswer = "gangbi",
+        keyboardKeys = listOf("g", "a", "n", "b", "i", "e", "o", "u", "d", "h", "j", "l"),
+        audioToSpeak = "钢笔"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cincin",
+        sentenceWithBlank = "戒指 (________)",
+        targetHanzi = "戒指",
+        targetPinyin = "jièzhi",
+        correctAnswer = "jiezhi",
+        keyboardKeys = listOf("j", "i", "e", "z", "h", "a", "o", "u", "b", "d", "g", "l"),
+        audioToSpeak = "戒指"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爷爷 送给 我 一支 非常 精致的 钢笔",
+        targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        options = listOf(
+            "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她 手上 戴着 一枚 简洁的 银 戒指",
+        targetPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
+        targetTranslation = "Di jarinya melingkar sebuah cincin perak yang simpel.",
+        options = listOf(
+            "Di jarinya melingkar sebuah cincin perak yang simpel.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di jarinya melingkar sebuah cincin perak yang simpel.",
+        audioToSpeak = "她手上戴着一枚简洁的银戒指。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "爷爷 送给 我 一支 非常 精致的 钢笔",
+        targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        sentenceWithBlank = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah. (arti 钢笔 = ________)",
+        options = listOf("pulpen tinta", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "pulpen tinta",
+        audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        targetHanzi = "爷爷 送给 我 一支 非常 精致的 钢笔",
+        targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        wordChips = listOf("爷爷:Yéye", "送给:sònggěi", "我:wǒ", "一支:yìzhī", "非常:fēicháng", "精致的:jīngzhìde", "钢笔:gāngbǐ"),
+        correctAnswer = "爷爷,送给,我,一支,非常,精致的,钢笔",
+        illustrationRes = 0,
+        audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di jarinya melingkar sebuah cincin perak yang simpel.",
+        targetHanzi = "她 手上 戴着 一枚 简洁的 银 戒指",
+        targetPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
+        wordChips = listOf("她:Tā", "手上:shǒushàng", "戴着:dàizhe", "一枚:yìméi", "简洁的:jiǎnjiéde", "银:yín", "戒指:jièzhi"),
+        correctAnswer = "她,手上,戴着,一枚,简洁的,银,戒指",
+        audioToSpeak = "她手上戴着一枚简洁的银戒指。"
+    )
+)
+
+val bab246Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u246_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "戒指",
+        targetPinyin = "jièzhi",
+        targetTranslation = "cincin",
+        correctAnswer = "cincin",
+        audioToSpeak = "戒指",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u246_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文科",
+        targetPinyin = "wénkē",
+        targetTranslation = "jurusan ilmu sosial/sastra",
+        correctAnswer = "jurusan ilmu sosial/sastra",
+        audioToSpeak = "文科",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s6_p2_q3_1", "戒指", "jièzhi", "cincin"),
+            MatchPairItem("u246_s6_p2_q3_2", "文科", "wénkē", "jurusan ilmu sosial/sastra"),
+            MatchPairItem("u246_s6_p2_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s6_p2_q3_4", "法规", "fǎguī", "peraturan perundang-undangan")
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cincin",
+        sentenceWithBlank = "戒指 (________)",
+        targetHanzi = "戒指",
+        targetPinyin = "jièzhi",
+        correctAnswer = "jiezhi",
+        keyboardKeys = listOf("j", "i", "e", "z", "h", "a", "o", "u", "b", "d", "g", "l"),
+        audioToSpeak = "戒指"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jurusan ilmu sosial/sastra",
+        sentenceWithBlank = "文科 (________)",
+        targetHanzi = "文科",
+        targetPinyin = "wénkē",
+        correctAnswer = "wenke",
+        keyboardKeys = listOf("w", "e", "n", "k", "a", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "文科"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "高中 分班 时 姐姐 选择 了 文科",
+        targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
+        targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
+        options = listOf(
+            "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
+        audioToSpeak = "高中分班时姐姐选择了文科。"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "用 钢笔 练字 可以 让 字体 更 好看",
+        targetPinyin = "Yòng gāngbǐ liànzì kěyǐ ràng zìtǐ gèng hǎokàn",
+        targetTranslation = "Berlatih menulis dengan pulpen membuat tulisan tangan lebih rapi.",
+        options = listOf(
+            "Berlatih menulis dengan pulpen membuat tulisan tangan lebih rapi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Berlatih menulis dengan pulpen membuat tulisan tangan lebih rapi.",
+        audioToSpeak = "用钢笔练字可以让字体更好看。"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "高中 分班 时 姐姐 选择 了 文科",
+        targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
+        targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
+        sentenceWithBlank = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial. (arti 戒指 = ________)",
+        options = listOf("cincin", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        correctAnswer = "cincin",
+        audioToSpeak = "高中分班时姐姐选择了文科。"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
+        targetHanzi = "高中 分班 时 姐姐 选择 了 文科",
+        targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
+        wordChips = listOf("高中:Gāozhōng", "分班:fēnbān", "时:shí", "姐姐:jiějie", "选择:xuǎnzé", "了:le", "文科:wénkē"),
+        correctAnswer = "高中,分班,时,姐姐,选择,了,文科",
+        illustrationRes = 0,
+        audioToSpeak = "高中分班时姐姐选择了文科。"
+    ),
+    Exercise(
+        id = "u246_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Berlatih menulis dengan pulpen membuat tulisan tangan lebih rapi.",
+        targetHanzi = "用 钢笔 练字 可以 让 字体 更 好看",
+        targetPinyin = "Yòng gāngbǐ liànzì kěyǐ ràng zìtǐ gèng hǎokàn",
+        wordChips = listOf("用:Yòng", "钢笔:gāngbǐ", "练字:liànzì", "可以:kěyǐ", "让:ràng", "字体:zìtǐ", "更:gèng", "好看:hǎokàn"),
+        correctAnswer = "用,钢笔,练字,可以,让,字体,更,好看",
+        audioToSpeak = "用钢笔练字可以让字体更好看。"
+    )
+)

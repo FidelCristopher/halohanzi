@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 253 - Stage 5: Pekerja Kantoran, Kamar Mandi & Musim Dingin
+ * Kosakata: 白领 (báilǐng), 浴室 (yùshì), 寒冬 (hándōng)
+ */
+
+val bab253Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u253_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "白领",
+        targetPinyin = "báilǐng",
+        targetTranslation = "pekerja kantoran",
+        correctAnswer = "pekerja kantoran",
+        audioToSpeak = "白领",
+        pictureOptions = listOf(
+            PictureOption("u253_s5_p1_p1_1", "pekerja kantoran", "", R.drawable.art_work_office, true),
+            PictureOption("u253_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "浴室",
+        targetPinyin = "yùshì",
+        targetTranslation = "kamar mandi",
+        correctAnswer = "kamar mandi",
+        audioToSpeak = "浴室",
+        pictureOptions = listOf(
+            PictureOption("u253_s5_p1_p2_1", "kamar mandi", "", R.drawable.art_fam_room, true),
+            PictureOption("u253_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s5_p1_q3_1", "白领", "báilǐng", "pekerja kantoran"),
+            MatchPairItem("u253_s5_p1_q3_2", "浴室", "yùshì", "kamar mandi"),
+            MatchPairItem("u253_s5_p1_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s5_p1_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pekerja kantoran",
+        sentenceWithBlank = "白领 (________)",
+        targetHanzi = "白领",
+        targetPinyin = "báilǐng",
+        correctAnswer = "bailing",
+        keyboardKeys = listOf("b", "a", "i", "l", "n", "g", "e", "o", "u", "d", "h", "j"),
+        audioToSpeak = "白领"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kamar mandi",
+        sentenceWithBlank = "浴室 (________)",
+        targetHanzi = "浴室",
+        targetPinyin = "yùshì",
+        correctAnswer = "yushi",
+        keyboardKeys = listOf("y", "u", "s", "h", "i", "a", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "浴室"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中午 写字楼 附近 有 很多 白领 买 咖啡",
+        targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        options = listOf(
+            "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "酒店 的 浴室 干净 宽敞 热水 很 充足",
+        targetPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
+        targetTranslation = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+        options = listOf(
+            "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+        audioToSpeak = "酒店的浴室干净宽敞热水很充足。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "中午 写字楼 附近 有 很多 白领 买 咖啡",
+        targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        sentenceWithBlank = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi. (arti 白领 = ________)",
+        options = listOf("pekerja kantoran", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "pekerja kantoran",
+        audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        targetHanzi = "中午 写字楼 附近 有 很多 白领 买 咖啡",
+        targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        wordChips = listOf("中午:Zhōngwǔ", "写字楼:xiězìlóu", "附近:fùjìn", "有:yǒu", "很多:hěnduō", "白领:báilǐng", "买:mǎi", "咖啡:kāfēi"),
+        correctAnswer = "中午,写字楼,附近,有,很多,白领,买,咖啡",
+        illustrationRes = 0,
+        audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+        targetHanzi = "酒店 的 浴室 干净 宽敞 热水 很 充足",
+        targetPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
+        wordChips = listOf("酒店:Jiǔdiàn", "的:de", "浴室:yùshì", "干净:gānjìng", "宽敞:kuānchang", "热水:rèshuǐ", "很:hěn", "充足:chōngzú"),
+        correctAnswer = "酒店,的,浴室,干净,宽敞,热水,很,充足",
+        audioToSpeak = "酒店的浴室干净宽敞热水很充足。"
+    )
+)
+
+val bab253Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u253_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "浴室",
+        targetPinyin = "yùshì",
+        targetTranslation = "kamar mandi",
+        correctAnswer = "kamar mandi",
+        audioToSpeak = "浴室",
+        pictureOptions = listOf(
+            PictureOption("u253_s5_p2_p1_1", "kamar mandi", "", R.drawable.art_fam_room, true),
+            PictureOption("u253_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "寒冬",
+        targetPinyin = "hándōng",
+        targetTranslation = "musim dingin yang beku",
+        correctAnswer = "musim dingin yang beku",
+        audioToSpeak = "寒冬",
+        pictureOptions = listOf(
+            PictureOption("u253_s5_p2_p2_1", "musim dingin yang beku", "", R.drawable.art_weather_cold, true),
+            PictureOption("u253_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u253_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u253_s5_p2_q3_1", "浴室", "yùshì", "kamar mandi"),
+            MatchPairItem("u253_s5_p2_q3_2", "寒冬", "hándōng", "musim dingin yang beku"),
+            MatchPairItem("u253_s5_p2_q3_3", "本土", "běntǔ", "lokal / dalam negeri"),
+            MatchPairItem("u253_s5_p2_q3_4", "地域", "dìyù", "wilayah / kawasan")
+        )
+    ),
+    Exercise(
+        id = "u253_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kamar mandi",
+        sentenceWithBlank = "浴室 (________)",
+        targetHanzi = "浴室",
+        targetPinyin = "yùshì",
+        correctAnswer = "yushi",
+        keyboardKeys = listOf("y", "u", "s", "h", "i", "a", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "浴室"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "musim dingin yang beku",
+        sentenceWithBlank = "寒冬 (________)",
+        targetHanzi = "寒冬",
+        targetPinyin = "hándōng",
+        correctAnswer = "handong",
+        keyboardKeys = listOf("h", "a", "n", "d", "o", "g", "e", "i", "u", "b", "j", "l"),
+        audioToSpeak = "寒冬"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "寒冬 腊月 喝 一碗 热羊汤 浑身 都 暖和",
+        targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
+        targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
+        options = listOf(
+            "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
+        audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "浴室 地面 容易 滑 洗澡 时 注意 安全",
+        targetPinyin = "Yùshì dìmiàn róngyì huá xǐzǎo shí zhùyì ānquán",
+        targetTranslation = "Lantai kamar mandi mudah licin, hati-hati saat mandi.",
+        options = listOf(
+            "Lantai kamar mandi mudah licin, hati-hati saat mandi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Lantai kamar mandi mudah licin, hati-hati saat mandi.",
+        audioToSpeak = "浴室地面容易滑洗澡时注意安全。"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "寒冬 腊月 喝 一碗 热羊汤 浑身 都 暖和",
+        targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
+        targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
+        sentenceWithBlank = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh. (arti 浴室 = ________)",
+        options = listOf("kamar mandi", "lokal", "wilayah", "wilayah perairan laut"),
+        correctAnswer = "kamar mandi",
+        audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
+        targetHanzi = "寒冬 腊月 喝 一碗 热羊汤 浑身 都 暖和",
+        targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
+        wordChips = listOf("寒冬:Hándōng", "腊月:làyuè", "喝:hē", "一碗:yìwǎn", "热羊汤:rèyángtāng", "浑身:húnshēn", "都:dōu", "暖和:nuǎnhuo"),
+        correctAnswer = "寒冬,腊月,喝,一碗,热羊汤,浑身,都,暖和",
+        illustrationRes = 0,
+        audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"
+    ),
+    Exercise(
+        id = "u253_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Lantai kamar mandi mudah licin, hati-hati saat mandi.",
+        targetHanzi = "浴室 地面 容易 滑 洗澡 时 注意 安全",
+        targetPinyin = "Yùshì dìmiàn róngyì huá xǐzǎo shí zhùyì ānquán",
+        wordChips = listOf("浴室:Yùshì", "地面:dìmiàn", "容易:róngyì", "滑:huá", "洗澡:xǐzǎo", "时:shí", "注意:zhùyì", "安全:ānquán"),
+        correctAnswer = "浴室,地面,容易,滑,洗澡,时,注意,安全",
+        audioToSpeak = "浴室地面容易滑洗澡时注意安全。"
+    )
+)

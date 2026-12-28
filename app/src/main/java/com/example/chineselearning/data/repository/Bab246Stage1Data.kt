@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 246 - Stage 1: Hukum, Aturan & Standar
+ * Kosakata: 法定 (fǎdìng), 法规 (fǎguī), 规范 (guīfàn)
+ */
+
+val bab246Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u246_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法定",
+        targetPinyin = "fǎdìng",
+        targetTranslation = "resmi menurut hukum",
+        correctAnswer = "resmi menurut hukum",
+        audioToSpeak = "法定",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p1_p1_1", "resmi menurut hukum", "", R.drawable.art_food_noodles, true),
+            PictureOption("u246_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        targetTranslation = "peraturan perundang-undangan",
+        correctAnswer = "peraturan perundang-undangan",
+        audioToSpeak = "法规",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p1_p2_1", "peraturan perundang-undangan", "", R.drawable.art_two_friends, true),
+            PictureOption("u246_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s1_p1_q3_1", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s1_p1_q3_2", "法规", "fǎguī", "peraturan perundang-undangan"),
+            MatchPairItem("u246_s1_p1_q3_3", "规范", "guīfàn", "standar / menertibkan"),
+            MatchPairItem("u246_s1_p1_q3_4", "惩罚", "chéngfá", "menghukum")
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "resmi menurut hukum",
+        sentenceWithBlank = "法定 (________)",
+        targetHanzi = "法定",
+        targetPinyin = "fǎdìng",
+        correctAnswer = "fading",
+        keyboardKeys = listOf("f", "a", "d", "i", "n", "g", "e", "o", "u", "b", "h", "j"),
+        audioToSpeak = "法定"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peraturan perundang-undangan",
+        sentenceWithBlank = "法规 (________)",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        correctAnswer = "fagui",
+        keyboardKeys = listOf("f", "a", "g", "u", "i", "e", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "法规"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "国庆节 是 全国 放假 的 法定 节假日",
+        targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
+        options = listOf(
+            "Hari Nasional adalah hari libur resmi nasional.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari Nasional adalah hari libur resmi nasional.",
+        audioToSpeak = "国庆节是全国放假的法定节假日。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每个 公民 都 应该 遵守 交通 法规",
+        targetPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
+        targetTranslation = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+        options = listOf(
+            "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+        audioToSpeak = "每个公民都应该遵守交通法规。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "国庆节 是 全国 放假 的 法定 节假日",
+        targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
+        sentenceWithBlank = "Hari Nasional adalah hari libur resmi nasional. (arti 法定 = ________)",
+        options = listOf("resmi menurut hukum", "peraturan perundang-undangan", "standar", "menghukum"),
+        correctAnswer = "resmi menurut hukum",
+        audioToSpeak = "国庆节是全国放假的法定节假日。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
+        targetHanzi = "国庆节 是 全国 放假 的 法定 节假日",
+        targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        wordChips = listOf("国庆节:Guóqìngjié", "是:shì", "全国:quánguó", "放假:fàngjià", "的:de", "法定:fǎdìng", "节假日:jiéjiàrì"),
+        correctAnswer = "国庆节,是,全国,放假,的,法定,节假日",
+        illustrationRes = 0,
+        audioToSpeak = "国庆节是全国放假的法定节假日。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+        targetHanzi = "每个 公民 都 应该 遵守 交通 法规",
+        targetPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
+        wordChips = listOf("每个:Měigè", "公民:gōngmín", "都:dōu", "应该:yīnggāi", "遵守:zūnshǒu", "交通:jiāotōng", "法规:fǎguī"),
+        correctAnswer = "每个,公民,都,应该,遵守,交通,法规",
+        audioToSpeak = "每个公民都应该遵守交通法规。"
+    )
+)
+
+val bab246Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u246_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        targetTranslation = "peraturan perundang-undangan",
+        correctAnswer = "peraturan perundang-undangan",
+        audioToSpeak = "法规",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p2_p1_1", "peraturan perundang-undangan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u246_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规范",
+        targetPinyin = "guīfàn",
+        targetTranslation = "standar / menertibkan",
+        correctAnswer = "standar / menertibkan",
+        audioToSpeak = "规范",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p2_p2_1", "standar / menertibkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u246_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u246_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u246_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u246_s1_p2_q3_1", "法规", "fǎguī", "peraturan perundang-undangan"),
+            MatchPairItem("u246_s1_p2_q3_2", "规范", "guīfàn", "standar / menertibkan"),
+            MatchPairItem("u246_s1_p2_q3_3", "法定", "fǎdìng", "resmi menurut hukum"),
+            MatchPairItem("u246_s1_p2_q3_4", "惩罚", "chéngfá", "menghukum")
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peraturan perundang-undangan",
+        sentenceWithBlank = "法规 (________)",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        correctAnswer = "fagui",
+        keyboardKeys = listOf("f", "a", "g", "u", "i", "e", "o", "b", "d", "h", "j", "l"),
+        audioToSpeak = "法规"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "standar / menertibkan",
+        sentenceWithBlank = "规范 (________)",
+        targetHanzi = "规范",
+        targetPinyin = "guīfàn",
+        correctAnswer = "guifan",
+        keyboardKeys = listOf("g", "u", "i", "f", "a", "n", "e", "o", "b", "d", "h", "j"),
+        audioToSpeak = "规范"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "写 汉字 时 笔画 顺序 要 尽量 规范",
+        targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
+        targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
+        options = listOf(
+            "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
+        audioToSpeak = "写汉字时笔画顺序要尽量规范。"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新 法规 对 保护 个人 隐私 很有 帮助",
+        targetPinyin = "Xīn fǎguī duì bǎohù gèrén yǐnsī hěnyǒu bāngzhù",
+        targetTranslation = "Peraturan baru sangat membantu melindungi privasi pribadi.",
+        options = listOf(
+            "Peraturan baru sangat membantu melindungi privasi pribadi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Peraturan baru sangat membantu melindungi privasi pribadi.",
+        audioToSpeak = "新法规对保护个人隐私很有帮助。"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "写 汉字 时 笔画 顺序 要 尽量 规范",
+        targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
+        targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
+        sentenceWithBlank = "Saat menulis Hanzi, urutan goresan harus sesuai standar. (arti 法规 = ________)",
+        options = listOf("peraturan perundang-undangan", "resmi menurut hukum", "standar", "menghukum"),
+        correctAnswer = "peraturan perundang-undangan",
+        audioToSpeak = "写汉字时笔画顺序要尽量规范。"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
+        targetHanzi = "写 汉字 时 笔画 顺序 要 尽量 规范",
+        targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
+        wordChips = listOf("写:Xiě", "汉字:Hànzì", "时:shí", "笔画:bǐhuà", "顺序:shùnxù", "要:yào", "尽量:jǐnliàng", "规范:guīfàn"),
+        correctAnswer = "写,汉字,时,笔画,顺序,要,尽量,规范",
+        illustrationRes = 0,
+        audioToSpeak = "写汉字时笔画顺序要尽量规范。"
+    ),
+    Exercise(
+        id = "u246_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Peraturan baru sangat membantu melindungi privasi pribadi.",
+        targetHanzi = "新 法规 对 保护 个人 隐私 很有 帮助",
+        targetPinyin = "Xīn fǎguī duì bǎohù gèrén yǐnsī hěnyǒu bāngzhù",
+        wordChips = listOf("新:Xīn", "法规:fǎguī", "对:duì", "保护:bǎohù", "个人:gèrén", "隐私:yǐnsī", "很有:hěnyǒu", "帮助:bāngzhù"),
+        correctAnswer = "新,法规,对,保护,个人,隐私,很有,帮助",
+        audioToSpeak = "新法规对保护个人隐私很有帮助。"
+    )
+)

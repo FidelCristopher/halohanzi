@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 254 - Stage 7: Gelap & Menelan
+ * Kosakata: 黑暗 (hēi'àn), 吞 (tūn)
+ */
+
+val bab254Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u254_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黑暗",
+        targetPinyin = "hēi'àn",
+        targetTranslation = "gelap gulita",
+        correctAnswer = "gelap gulita",
+        audioToSpeak = "黑暗",
+        pictureOptions = listOf(
+            PictureOption("u254_s7_p1_p1_1", "gelap gulita", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u254_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吞",
+        targetPinyin = "tūn",
+        targetTranslation = "menelan",
+        correctAnswer = "menelan",
+        audioToSpeak = "吞",
+        pictureOptions = listOf(
+            PictureOption("u254_s7_p1_p2_1", "menelan", "", R.drawable.art_edu_study, true),
+            PictureOption("u254_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s7_p1_q3_1", "黑暗", "hēi'àn", "gelap gulita"),
+            MatchPairItem("u254_s7_p1_q3_2", "吞", "tūn", "menelan"),
+            MatchPairItem("u254_s7_p1_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s7_p1_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gelap gulita",
+        sentenceWithBlank = "黑暗 (________)",
+        targetHanzi = "黑暗",
+        targetPinyin = "hēi'àn",
+        correctAnswer = "heian",
+        keyboardKeys = listOf("h", "e", "i", "a", "n", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "黑暗"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menelan",
+        sentenceWithBlank = "吞 (________)",
+        targetHanzi = "吞",
+        targetPinyin = "tūn",
+        correctAnswer = "tun",
+        keyboardKeys = listOf("t", "u", "n", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "吞"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "停电 时 房间 一片 黑暗 我们 点了 蜡烛",
+        targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
+        targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
+        options = listOf(
+            "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
+        audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "吃 东西 要 慢慢 嚼别 一口 吞 下去",
+        targetPinyin = "Chī dōngxi yào mànmàn jiáobié yìkǒu tūn xiàqù",
+        targetTranslation = "Makan harus dikunyah pelan, jangan langsung ditelan sekaligus.",
+        options = listOf(
+            "Makan harus dikunyah pelan, jangan langsung ditelan sekaligus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Makan harus dikunyah pelan, jangan langsung ditelan sekaligus.",
+        audioToSpeak = "吃东西要慢慢嚼别一口吞下去。"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "停电 时 房间 一片 黑暗 我们 点了 蜡烛",
+        targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
+        targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
+        sentenceWithBlank = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin. (arti 黑暗 = ________)",
+        options = listOf("gelap gulita", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "gelap gulita",
+        audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
+        targetHanzi = "停电 时 房间 一片 黑暗 我们 点了 蜡烛",
+        targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
+        wordChips = listOf("停电:Tíngdiàn", "时:shí", "房间:fángjiān", "一片:yípiàn", "黑暗:hēi'àn", "我们:wǒmen", "点了:diǎnle", "蜡烛:làzhú"),
+        correctAnswer = "停电,时,房间,一片,黑暗,我们,点了,蜡烛",
+        illustrationRes = 0,
+        audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
+    ),
+    Exercise(
+        id = "u254_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Makan harus dikunyah pelan, jangan langsung ditelan sekaligus.",
+        targetHanzi = "吃 东西 要 慢慢 嚼别 一口 吞 下去",
+        targetPinyin = "Chī dōngxi yào mànmàn jiáobié yìkǒu tūn xiàqù",
+        wordChips = listOf("吃:Chī", "东西:dōngxi", "要:yào", "慢慢:mànmàn", "嚼别:jiáobié", "一口:yìkǒu", "吞:tūn", "下去:xiàqù"),
+        correctAnswer = "吃,东西,要,慢慢,嚼别,一口,吞,下去",
+        audioToSpeak = "吃东西要慢慢嚼别一口吞下去。"
+    )
+)
+
+val bab254Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u254_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黑暗",
+        targetPinyin = "hēi'àn",
+        targetTranslation = "gelap gulita",
+        correctAnswer = "gelap gulita",
+        audioToSpeak = "黑暗",
+        pictureOptions = listOf(
+            PictureOption("u254_s7_p2_p1_1", "gelap gulita", "", R.drawable.art_tour_travel, true),
+            PictureOption("u254_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吞",
+        targetPinyin = "tūn",
+        targetTranslation = "menelan",
+        correctAnswer = "menelan",
+        audioToSpeak = "吞",
+        pictureOptions = listOf(
+            PictureOption("u254_s7_p2_p2_1", "menelan", "", R.drawable.art_two_friends, true),
+            PictureOption("u254_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u254_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u254_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u254_s7_p2_q3_1", "黑暗", "hēi'àn", "gelap gulita"),
+            MatchPairItem("u254_s7_p2_q3_2", "吞", "tūn", "menelan"),
+            MatchPairItem("u254_s7_p2_q3_3", "危机", "wēijī", "krisis"),
+            MatchPairItem("u254_s7_p2_q3_4", "误解", "wùjiě", "salah paham")
+        )
+    ),
+    Exercise(
+        id = "u254_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gelap gulita",
+        sentenceWithBlank = "黑暗 (________)",
+        targetHanzi = "黑暗",
+        targetPinyin = "hēi'àn",
+        correctAnswer = "heian",
+        keyboardKeys = listOf("h", "e", "i", "a", "n", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "黑暗"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menelan",
+        sentenceWithBlank = "吞 (________)",
+        targetHanzi = "吞",
+        targetPinyin = "tūn",
+        correctAnswer = "tun",
+        keyboardKeys = listOf("t", "u", "n", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "吞"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "吃 药片 时配 温水 会更 容易 吞 下",
+        targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
+        targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
+        options = listOf(
+            "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
+        audioToSpeak = "吃药片时配温水会更容易吞下。"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "隧道 里 虽然 黑暗 但 很快 就 走出去了",
+        targetPinyin = "Suìdào lǐ suīrán hēi'àn dàn hěnkuài jiù zǒuchūqùle",
+        targetTranslation = "Meski di dalam terowongan gelap, kita segera keluar dari sana.",
+        options = listOf(
+            "Meski di dalam terowongan gelap, kita segera keluar dari sana.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meski di dalam terowongan gelap, kita segera keluar dari sana.",
+        audioToSpeak = "隧道里虽然黑暗但很快就走出去了。"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "吃 药片 时配 温水 会更 容易 吞 下",
+        targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
+        targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
+        sentenceWithBlank = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan. (arti 黑暗 = ________)",
+        options = listOf("gelap gulita", "krisis", "salah paham", "sukses sempurna"),
+        correctAnswer = "gelap gulita",
+        audioToSpeak = "吃药片时配温水会更容易吞下。"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
+        targetHanzi = "吃 药片 时配 温水 会更 容易 吞 下",
+        targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
+        wordChips = listOf("吃:Chī", "药片:yàopiàn", "时配:shípèi", "温水:wēnshuǐ", "会更:huìgèng", "容易:róngyì", "吞:tūn", "下:xià"),
+        correctAnswer = "吃,药片,时配,温水,会更,容易,吞,下",
+        illustrationRes = 0,
+        audioToSpeak = "吃药片时配温水会更容易吞下。"
+    ),
+    Exercise(
+        id = "u254_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meski di dalam terowongan gelap, kita segera keluar dari sana.",
+        targetHanzi = "隧道 里 虽然 黑暗 但 很快 就 走出去了",
+        targetPinyin = "Suìdào lǐ suīrán hēi'àn dàn hěnkuài jiù zǒuchūqùle",
+        wordChips = listOf("隧道:Suìdào", "里:lǐ", "虽然:suīrán", "黑暗:hēi'àn", "但:dàn", "很快:hěnkuài", "就:jiù", "走出去了:zǒuchūqùle"),
+        correctAnswer = "隧道,里,虽然,黑暗,但,很快,就,走出去了",
+        audioToSpeak = "隧道里虽然黑暗但很快就走出去了。"
+    )
+)

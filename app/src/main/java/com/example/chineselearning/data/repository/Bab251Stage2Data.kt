@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 251 - Stage 2: Terpilih, Seleksi & Menilai
+ * Kosakata: 当选 (dāngxuǎn), 入选 (rùxuǎn), 评选 (píngxuǎn)
+ */
+
+val bab251Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u251_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当选",
+        targetPinyin = "dāngxuǎn",
+        targetTranslation = "terpilih",
+        correctAnswer = "terpilih",
+        audioToSpeak = "当选",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p1_p1_1", "terpilih", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u251_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "入选",
+        targetPinyin = "rùxuǎn",
+        targetTranslation = "lolos seleksi / terpilih",
+        correctAnswer = "lolos seleksi / terpilih",
+        audioToSpeak = "入选",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p1_p2_1", "lolos seleksi / terpilih", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u251_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u251_s2_p1_q3_1", "当选", "dāngxuǎn", "terpilih"),
+            MatchPairItem("u251_s2_p1_q3_2", "入选", "rùxuǎn", "lolos seleksi / terpilih"),
+            MatchPairItem("u251_s2_p1_q3_3", "公民", "gōngmín", "warga negara"),
+            MatchPairItem("u251_s2_p1_q3_4", "民主", "mínzhǔ", "demokrasi")
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terpilih",
+        sentenceWithBlank = "当选 (________)",
+        targetHanzi = "当选",
+        targetPinyin = "dāngxuǎn",
+        correctAnswer = "dangxuan",
+        keyboardKeys = listOf("d", "a", "n", "g", "x", "u", "e", "i", "o", "b", "h", "j"),
+        audioToSpeak = "当选"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lolos seleksi / terpilih",
+        sentenceWithBlank = "入选 (________)",
+        targetHanzi = "入选",
+        targetPinyin = "rùxuǎn",
+        correctAnswer = "ruxuan",
+        keyboardKeys = listOf("r", "u", "x", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "入选"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家 一致 投票 他 顺利 当选 为 班长",
+        targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        options = listOf(
+            "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        audioToSpeak = "大家一致投票他顺利当选为班长。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 拍的 风景照 入选 了 市级 摄影展",
+        targetPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
+        targetTranslation = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+        options = listOf(
+            "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+        audioToSpeak = "他拍的风景照入选了市级摄影展。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大家 一致 投票 他 顺利 当选 为 班长",
+        targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        sentenceWithBlank = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas. (arti 当选 = ________)",
+        options = listOf("terpilih", "warga negara", "demokrasi", "setara"),
+        correctAnswer = "terpilih",
+        audioToSpeak = "大家一致投票他顺利当选为班长。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        targetHanzi = "大家 一致 投票 他 顺利 当选 为 班长",
+        targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        wordChips = listOf("大家:Dàjiā", "一致:yízhì", "投票:tóupiào", "他:tā", "顺利:shùnlì", "当选:dāngxuǎn", "为:wéi", "班长:bānzhǎng"),
+        correctAnswer = "大家,一致,投票,他,顺利,当选,为,班长",
+        illustrationRes = 0,
+        audioToSpeak = "大家一致投票他顺利当选为班长。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+        targetHanzi = "他 拍的 风景照 入选 了 市级 摄影展",
+        targetPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
+        wordChips = listOf("他:Tā", "拍的:pāide", "风景照:fēngjǐngzhào", "入选:rùxuǎn", "了:le", "市级:shìjí", "摄影展:shèyǐngzhǎn"),
+        correctAnswer = "他,拍的,风景照,入选,了,市级,摄影展",
+        audioToSpeak = "他拍的风景照入选了市级摄影展。"
+    )
+)
+
+val bab251Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u251_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "入选",
+        targetPinyin = "rùxuǎn",
+        targetTranslation = "lolos seleksi / terpilih",
+        correctAnswer = "lolos seleksi / terpilih",
+        audioToSpeak = "入选",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p2_p1_1", "lolos seleksi / terpilih", "", R.drawable.art_edu_study, true),
+            PictureOption("u251_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "评选",
+        targetPinyin = "píngxuǎn",
+        targetTranslation = "memilih / menilai",
+        correctAnswer = "memilih / menilai",
+        audioToSpeak = "评选",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p2_p2_1", "memilih / menilai", "", R.drawable.art_food_noodles, true),
+            PictureOption("u251_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u251_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u251_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u251_s2_p2_q3_1", "入选", "rùxuǎn", "lolos seleksi / terpilih"),
+            MatchPairItem("u251_s2_p2_q3_2", "评选", "píngxuǎn", "memilih / menilai"),
+            MatchPairItem("u251_s2_p2_q3_3", "公民", "gōngmín", "warga negara"),
+            MatchPairItem("u251_s2_p2_q3_4", "民主", "mínzhǔ", "demokrasi")
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lolos seleksi / terpilih",
+        sentenceWithBlank = "入选 (________)",
+        targetHanzi = "入选",
+        targetPinyin = "rùxuǎn",
+        correctAnswer = "ruxuan",
+        keyboardKeys = listOf("r", "u", "x", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "入选"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memilih / menilai",
+        sentenceWithBlank = "评选 (________)",
+        targetHanzi = "评选",
+        targetPinyin = "píngxuǎn",
+        correctAnswer = "pingxuan",
+        keyboardKeys = listOf("p", "i", "n", "g", "x", "u", "a", "e", "o", "b", "d", "h"),
+        audioToSpeak = "评选"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "年底 公司 评选 出了 十位 优秀 员工",
+        targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
+        targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
+        options = listOf(
+            "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
+        audioToSpeak = "年底公司评选出了十位优秀员工。"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "恭喜 你 的 文章 入选 本期 校刊",
+        targetPinyin = "Gōngxǐ nǐ de wénzhāng rùxuǎn běnqī xiàokān",
+        targetTranslation = "Selamat, artikelmu terpilih masuk majalah sekolah edisi ini.",
+        options = listOf(
+            "Selamat, artikelmu terpilih masuk majalah sekolah edisi ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat, artikelmu terpilih masuk majalah sekolah edisi ini.",
+        audioToSpeak = "恭喜你的文章入选本期校刊。"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "年底 公司 评选 出了 十位 优秀 员工",
+        targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
+        targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
+        sentenceWithBlank = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik. (arti 入选 = ________)",
+        options = listOf("lolos seleksi", "warga negara", "demokrasi", "setara"),
+        correctAnswer = "lolos seleksi",
+        audioToSpeak = "年底公司评选出了十位优秀员工。"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
+        targetHanzi = "年底 公司 评选 出了 十位 优秀 员工",
+        targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
+        wordChips = listOf("年底:Niándǐ", "公司:gōngsī", "评选:píngxuǎn", "出了:chūle", "十位:shíwèi", "优秀:yōuxiù", "员工:yuángōng"),
+        correctAnswer = "年底,公司,评选,出了,十位,优秀,员工",
+        illustrationRes = 0,
+        audioToSpeak = "年底公司评选出了十位优秀员工。"
+    ),
+    Exercise(
+        id = "u251_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Selamat, artikelmu terpilih masuk majalah sekolah edisi ini.",
+        targetHanzi = "恭喜 你 的 文章 入选 本期 校刊",
+        targetPinyin = "Gōngxǐ nǐ de wénzhāng rùxuǎn běnqī xiàokān",
+        wordChips = listOf("恭喜:Gōngxǐ", "你:nǐ", "的:de", "文章:wénzhāng", "入选:rùxuǎn", "本期:běnqī", "校刊:xiàokān"),
+        correctAnswer = "恭喜,你,的,文章,入选,本期,校刊",
+        audioToSpeak = "恭喜你的文章入选本期校刊。"
+    )
+)
