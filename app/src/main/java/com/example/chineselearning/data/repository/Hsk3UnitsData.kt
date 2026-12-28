@@ -850,7 +850,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab37Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_38",
             unitNumber = 38,
@@ -970,7 +970,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab38Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_39",
             unitNumber = 39,
@@ -1090,7 +1090,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab39Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_40",
             unitNumber = 40,
@@ -1210,7 +1210,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab40Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_41",
             unitNumber = 41,
@@ -1330,7 +1330,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab41Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_42",
             unitNumber = 42,
@@ -1450,7 +1450,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab42Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_43",
             unitNumber = 43,
@@ -1570,7 +1570,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab43Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_44",
             unitNumber = 44,
@@ -1690,7 +1690,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab44Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_45",
             unitNumber = 45,
@@ -1810,7 +1810,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab45Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_46",
             unitNumber = 46,
@@ -1930,7 +1930,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab46Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_47",
             unitNumber = 47,
@@ -2050,7 +2050,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab47Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_48",
             unitNumber = 48,
@@ -2170,7 +2170,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab48Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_49",
             unitNumber = 49,
@@ -2290,7 +2290,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab49Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_50",
             unitNumber = 50,
@@ -2410,7 +2410,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab50Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_51",
             unitNumber = 51,
@@ -2530,7 +2530,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab51Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_52",
             unitNumber = 52,
@@ -2650,7 +2650,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab52Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_53",
             unitNumber = 53,
@@ -2770,7 +2770,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab53Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_54",
             unitNumber = 54,
@@ -2890,7 +2890,7 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab54Stage7Part2Exercises
                 )
             )
-        )
+        ),
         UnitCourse(
             id = "unit_55",
             unitNumber = 55,
