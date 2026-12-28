@@ -19,10 +19,9 @@ val bab263Stage3Part1Exercises = listOf(
         correctAnswer = "ekspo / pameran besar",
         audioToSpeak = "博览会",
         pictureOptions = listOf(
-            PictureOption("u263_s3_p1_p1_1", "ekspo / pameran besar", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u263_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u263_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u263_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u263_s3_p1_p1_1", "ekspo / pameran besar", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u263_s3_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u263_s3_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab263Stage3Part1Exercises = listOf(
         correctAnswer = "membangun / membuat",
         audioToSpeak = "创建",
         pictureOptions = listOf(
-            PictureOption("u263_s3_p1_p2_1", "membangun / membuat", "", R.drawable.art_sun_morning, true),
-            PictureOption("u263_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u263_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u263_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u263_s3_p1_p2_1", "membangun / membuat", "", R.drawable.art_city_construction, true),
+            PictureOption("u263_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u263_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab263Stage3Part2Exercises = listOf(
         correctAnswer = "membangun / membuat",
         audioToSpeak = "创建",
         pictureOptions = listOf(
-            PictureOption("u263_s3_p2_p1_1", "membangun / membuat", "", R.drawable.art_sun_morning, true),
-            PictureOption("u263_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u263_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u263_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u263_s3_p2_p1_1", "membangun / membuat", "", R.drawable.art_city_construction, true),
+            PictureOption("u263_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u263_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab263Stage3Part2Exercises = listOf(
         correctAnswer = "membahas mendalam",
         audioToSpeak = "探讨",
         pictureOptions = listOf(
-            PictureOption("u263_s3_p2_p2_1", "membahas mendalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u263_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u263_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u263_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u263_s3_p2_p2_1", "membahas mendalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u263_s3_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u263_s3_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(

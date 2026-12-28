@@ -19,10 +19,9 @@ val bab260Stage4Part1Exercises = listOf(
         correctAnswer = "panjang pendeknya",
         audioToSpeak = "长短",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p1_p1_1", "panjang pendeknya", "", R.drawable.art_edu_study, true),
-            PictureOption("u260_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u260_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u260_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u260_s4_p1_p1_1", "panjang pendeknya", "", R.drawable.art_body_height, true),
+            PictureOption("u260_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u260_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab260Stage4Part1Exercises = listOf(
         correctAnswer = "panjang umur",
         audioToSpeak = "长寿",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p1_p2_1", "panjang umur", "", R.drawable.art_tour_travel, true),
-            PictureOption("u260_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u260_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u260_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u260_s4_p1_p2_1", "panjang umur", "", R.drawable.art_med_healthy, true),
+            PictureOption("u260_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u260_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab260Stage4Part2Exercises = listOf(
         correctAnswer = "panjang umur",
         audioToSpeak = "长寿",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p2_p1_1", "panjang umur", "", R.drawable.art_two_friends, true),
-            PictureOption("u260_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u260_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u260_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u260_s4_p2_p1_1", "panjang umur", "", R.drawable.art_med_healthy, true),
+            PictureOption("u260_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u260_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab260Stage4Part2Exercises = listOf(
         correctAnswer = "sangat panjang / lama",
         audioToSpeak = "漫长",
         pictureOptions = listOf(
-            PictureOption("u260_s4_p2_p2_1", "sangat panjang / lama", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u260_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u260_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u260_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u260_s4_p2_p2_1", "sangat panjang / lama", "", R.drawable.art_time_clock, true),
+            PictureOption("u260_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u260_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(

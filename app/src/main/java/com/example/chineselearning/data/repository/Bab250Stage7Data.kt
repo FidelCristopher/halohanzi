@@ -19,10 +19,9 @@ val bab250Stage7Part1Exercises = listOf(
         correctAnswer = "luas membentang",
         audioToSpeak = "广阔",
         pictureOptions = listOf(
-            PictureOption("u250_s7_p1_p1_1", "luas membentang", "", R.drawable.art_tour_travel, true),
-            PictureOption("u250_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u250_s7_p1_p1_1", "luas membentang", "", R.drawable.art_tour_travel, true),
+            PictureOption("u250_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u250_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab250Stage7Part1Exercises = listOf(
         correctAnswer = "senjata",
         audioToSpeak = "武器",
         pictureOptions = listOf(
-            PictureOption("u250_s7_p1_p2_1", "senjata", "", R.drawable.art_two_friends, true),
-            PictureOption("u250_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u250_s7_p1_p2_1", "senjata", "", R.drawable.art_two_friends, true),
+            PictureOption("u250_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab250Stage7Part2Exercises = listOf(
         correctAnswer = "luas membentang",
         audioToSpeak = "广阔",
         pictureOptions = listOf(
-            PictureOption("u250_s7_p2_p1_1", "luas membentang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u250_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u250_s7_p2_p1_1", "luas membentang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u250_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab250Stage7Part2Exercises = listOf(
         correctAnswer = "senjata",
         audioToSpeak = "武器",
         pictureOptions = listOf(
-            PictureOption("u250_s7_p2_p2_1", "senjata", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u250_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u250_s7_p2_p2_1", "senjata", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u250_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(

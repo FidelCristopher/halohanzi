@@ -19,10 +19,9 @@ val bab232Stage2Part1Exercises = listOf(
         correctAnswer = "tahap pengerjaan",
         audioToSpeak = "工序",
         pictureOptions = listOf(
-            PictureOption("u232_s2_p1_p1_1", "tahap pengerjaan", "", R.drawable.art_edu_study, true),
-            PictureOption("u232_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u232_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u232_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u232_s2_p1_p1_1", "tahap pengerjaan", "", R.drawable.art_edu_study, true),
+            PictureOption("u232_s2_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u232_s2_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab232Stage2Part1Exercises = listOf(
         correctAnswer = "alur kerja",
         audioToSpeak = "流程",
         pictureOptions = listOf(
-            PictureOption("u232_s2_p1_p2_1", "alur kerja", "", R.drawable.art_work_office, true),
-            PictureOption("u232_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u232_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u232_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u232_s2_p1_p2_1", "alur kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u232_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u232_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab232Stage2Part2Exercises = listOf(
         correctAnswer = "alur kerja",
         audioToSpeak = "流程",
         pictureOptions = listOf(
-            PictureOption("u232_s2_p2_p1_1", "alur kerja", "", R.drawable.art_work_office, true),
-            PictureOption("u232_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u232_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u232_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u232_s2_p2_p1_1", "alur kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u232_s2_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u232_s2_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab232Stage2Part2Exercises = listOf(
         correctAnswer = "sistem",
         audioToSpeak = "体系",
         pictureOptions = listOf(
-            PictureOption("u232_s2_p2_p2_1", "sistem", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u232_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u232_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u232_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u232_s2_p2_p2_1", "sistem", "", R.drawable.art_law_court, true),
+            PictureOption("u232_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u232_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
         )
     ),
     Exercise(

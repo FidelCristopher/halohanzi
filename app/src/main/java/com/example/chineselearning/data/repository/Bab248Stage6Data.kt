@@ -19,10 +19,9 @@ val bab248Stage6Part1Exercises = listOf(
         correctAnswer = "zat padat",
         audioToSpeak = "固体",
         pictureOptions = listOf(
-            PictureOption("u248_s6_p1_p1_1", "zat padat", "", R.drawable.art_edu_study, true),
-            PictureOption("u248_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u248_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u248_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u248_s6_p1_p1_1", "zat padat", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u248_s6_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u248_s6_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab248Stage6Part1Exercises = listOf(
         correctAnswer = "zat cair",
         audioToSpeak = "液体",
         pictureOptions = listOf(
-            PictureOption("u248_s6_p1_p2_1", "zat cair", "", R.drawable.art_food_water, true),
-            PictureOption("u248_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u248_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u248_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u248_s6_p1_p2_1", "zat cair", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u248_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u248_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab248Stage6Part2Exercises = listOf(
         correctAnswer = "zat cair",
         audioToSpeak = "液体",
         pictureOptions = listOf(
-            PictureOption("u248_s6_p2_p1_1", "zat cair", "", R.drawable.art_food_water, true),
-            PictureOption("u248_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u248_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u248_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u248_s6_p2_p1_1", "zat cair", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u248_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u248_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab248Stage6Part2Exercises = listOf(
         correctAnswer = "kaleng / stoples",
         audioToSpeak = "罐",
         pictureOptions = listOf(
-            PictureOption("u248_s6_p2_p2_1", "kaleng / stoples", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u248_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u248_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u248_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u248_s6_p2_p2_1", "kaleng / stoples", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u248_s6_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u248_s6_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
         )
     ),
     Exercise(

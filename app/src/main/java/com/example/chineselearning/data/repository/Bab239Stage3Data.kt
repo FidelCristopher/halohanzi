@@ -19,10 +19,9 @@ val bab239Stage3Part1Exercises = listOf(
         correctAnswer = "terkenal",
         audioToSpeak = "出名",
         pictureOptions = listOf(
-            PictureOption("u239_s3_p1_p1_1", "terkenal", "", R.drawable.art_tour_travel, true),
-            PictureOption("u239_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s3_p1_p1_1", "terkenal", "", R.drawable.art_pos_out, true),
+            PictureOption("u239_s3_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u239_s3_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab239Stage3Part1Exercises = listOf(
         correctAnswer = "luar biasa / unggul",
         audioToSpeak = "杰出",
         pictureOptions = listOf(
-            PictureOption("u239_s3_p1_p2_1", "luar biasa / unggul", "", R.drawable.art_pos_out, true),
-            PictureOption("u239_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s3_p1_p2_1", "luar biasa / unggul", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u239_s3_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u239_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab239Stage3Part2Exercises = listOf(
         correctAnswer = "luar biasa / unggul",
         audioToSpeak = "杰出",
         pictureOptions = listOf(
-            PictureOption("u239_s3_p2_p1_1", "luar biasa / unggul", "", R.drawable.art_pos_out, true),
-            PictureOption("u239_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s3_p2_p1_1", "luar biasa / unggul", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u239_s3_p2_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u239_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab239Stage3Part2Exercises = listOf(
         correctAnswer = "industri / bidang usaha",
         audioToSpeak = "业",
         pictureOptions = listOf(
-            PictureOption("u239_s3_p2_p2_1", "industri / bidang usaha", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u239_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s3_p2_p2_1", "industri / bidang usaha", "", R.drawable.art_city_construction, true),
+            PictureOption("u239_s3_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u239_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(

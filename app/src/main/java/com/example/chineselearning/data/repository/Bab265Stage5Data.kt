@@ -19,10 +19,9 @@ val bab265Stage5Part1Exercises = listOf(
         correctAnswer = "alam terbuka / luar ruang",
         audioToSpeak = "野外",
         pictureOptions = listOf(
-            PictureOption("u265_s5_p1_p1_1", "alam terbuka / luar ruang", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u265_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s5_p1_p1_1", "alam terbuka / luar ruang", "", R.drawable.art_city_village, true),
+            PictureOption("u265_s5_p1_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u265_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab265Stage5Part1Exercises = listOf(
         correctAnswer = "liar / alam bebas",
         audioToSpeak = "野",
         pictureOptions = listOf(
-            PictureOption("u265_s5_p1_p2_1", "liar / alam bebas", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u265_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s5_p1_p2_1", "liar / alam bebas", "", R.drawable.art_city_village, true),
+            PictureOption("u265_s5_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u265_s5_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab265Stage5Part2Exercises = listOf(
         correctAnswer = "liar / alam bebas",
         audioToSpeak = "野",
         pictureOptions = listOf(
-            PictureOption("u265_s5_p2_p1_1", "liar / alam bebas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s5_p2_p1_1", "liar / alam bebas", "", R.drawable.art_city_village, true),
+            PictureOption("u265_s5_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u265_s5_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab265Stage5Part2Exercises = listOf(
         correctAnswer = "aliran air",
         audioToSpeak = "水流",
         pictureOptions = listOf(
-            PictureOption("u265_s5_p2_p2_1", "aliran air", "", R.drawable.art_food_water, true),
-            PictureOption("u265_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s5_p2_p2_1", "aliran air", "", R.drawable.art_food_water, true),
+            PictureOption("u265_s5_p2_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u265_s5_p2_p2_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(

@@ -19,10 +19,9 @@ val bab254Stage4Part1Exercises = listOf(
         correctAnswer = "menjelaskan / memandu",
         audioToSpeak = "讲解",
         pictureOptions = listOf(
-            PictureOption("u254_s4_p1_p1_1", "menjelaskan / memandu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u254_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u254_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u254_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u254_s4_p1_p1_1", "menjelaskan / memandu", "", R.drawable.art_gram_podium, true),
+            PictureOption("u254_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u254_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab254Stage4Part1Exercises = listOf(
         correctAnswer = "menafsirkan / membedah",
         audioToSpeak = "解读",
         pictureOptions = listOf(
-            PictureOption("u254_s4_p1_p2_1", "menafsirkan / membedah", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u254_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u254_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u254_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u254_s4_p1_p2_1", "menafsirkan / membedah", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u254_s4_p1_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u254_s4_p1_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab254Stage4Part2Exercises = listOf(
         correctAnswer = "menafsirkan / membedah",
         audioToSpeak = "解读",
         pictureOptions = listOf(
-            PictureOption("u254_s4_p2_p1_1", "menafsirkan / membedah", "", R.drawable.art_edu_study, true),
-            PictureOption("u254_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u254_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u254_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u254_s4_p2_p1_1", "menafsirkan / membedah", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u254_s4_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u254_s4_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab254Stage4Part2Exercises = listOf(
         correctAnswer = "menilai keaslian / identifikasi",
         audioToSpeak = "鉴定",
         pictureOptions = listOf(
-            PictureOption("u254_s4_p2_p2_1", "menilai keaslian / identifikasi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u254_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u254_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u254_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u254_s4_p2_p2_1", "menilai keaslian / identifikasi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u254_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u254_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(

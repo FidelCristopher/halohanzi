@@ -19,10 +19,9 @@ val bab256Stage7Part1Exercises = listOf(
         correctAnswer = "kuntum bunga",
         audioToSpeak = "花朵",
         pictureOptions = listOf(
-            PictureOption("u256_s7_p1_p1_1", "kuntum bunga", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u256_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u256_s7_p1_p1_1", "kuntum bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u256_s7_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u256_s7_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab256Stage7Part1Exercises = listOf(
         correctAnswer = "menggali",
         audioToSpeak = "挖",
         pictureOptions = listOf(
-            PictureOption("u256_s7_p1_p2_1", "menggali", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u256_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u256_s7_p1_p2_1", "menggali", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u256_s7_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u256_s7_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab256Stage7Part2Exercises = listOf(
         correctAnswer = "kuntum bunga",
         audioToSpeak = "花朵",
         pictureOptions = listOf(
-            PictureOption("u256_s7_p2_p1_1", "kuntum bunga", "", R.drawable.art_edu_study, true),
-            PictureOption("u256_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u256_s7_p2_p1_1", "kuntum bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u256_s7_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s7_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab256Stage7Part2Exercises = listOf(
         correctAnswer = "menggali",
         audioToSpeak = "挖",
         pictureOptions = listOf(
-            PictureOption("u256_s7_p2_p2_1", "menggali", "", R.drawable.art_tour_travel, true),
-            PictureOption("u256_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u256_s7_p2_p2_1", "menggali", "", R.drawable.art_tour_travel, true),
+            PictureOption("u256_s7_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u256_s7_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
         )
     ),
     Exercise(

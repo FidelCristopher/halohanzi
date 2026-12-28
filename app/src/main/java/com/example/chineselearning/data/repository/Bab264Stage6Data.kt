@@ -19,10 +19,9 @@ val bab264Stage6Part1Exercises = listOf(
         correctAnswer = "meningkat berlipat ganda",
         audioToSpeak = "倍增",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p1_p1_1", "meningkat berlipat ganda", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s6_p1_p1_1", "meningkat berlipat ganda", "", R.drawable.art_pos_up, true),
+            PictureOption("u264_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u264_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab264Stage6Part1Exercises = listOf(
         correctAnswer = "persegi / kuadrat",
         audioToSpeak = "平方",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p1_p2_1", "persegi / kuadrat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u264_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s6_p1_p2_1", "persegi / kuadrat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u264_s6_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u264_s6_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab264Stage6Part2Exercises = listOf(
         correctAnswer = "persegi / kuadrat",
         audioToSpeak = "平方",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p2_p1_1", "persegi / kuadrat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u264_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s6_p2_p1_1", "persegi / kuadrat", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u264_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u264_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab264Stage6Part2Exercises = listOf(
         correctAnswer = "pusing / pening",
         audioToSpeak = "晕",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p2_p2_1", "pusing / pening", "", R.drawable.art_edu_study, true),
-            PictureOption("u264_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s6_p2_p2_1", "pusing / pening", "", R.drawable.art_med_headache, true),
+            PictureOption("u264_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u264_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
         )
     ),
     Exercise(

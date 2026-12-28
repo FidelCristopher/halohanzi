@@ -19,10 +19,9 @@ val bab259Stage5Part1Exercises = listOf(
         correctAnswer = "tiba / sampai tujuan",
         audioToSpeak = "抵达",
         pictureOptions = listOf(
-            PictureOption("u259_s5_p1_p1_1", "tiba / sampai tujuan", "", R.drawable.art_edu_study, true),
-            PictureOption("u259_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u259_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u259_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u259_s5_p1_p1_1", "tiba / sampai tujuan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u259_s5_p1_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u259_s5_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab259Stage5Part1Exercises = listOf(
         correctAnswer = "angin topan",
         audioToSpeak = "台风",
         pictureOptions = listOf(
-            PictureOption("u259_s5_p1_p2_1", "angin topan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u259_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u259_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u259_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u259_s5_p1_p2_1", "angin topan", "", R.drawable.art_weather_rain, true),
+            PictureOption("u259_s5_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u259_s5_p1_p2_3", "roti", "", R.drawable.art_food_bread, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab259Stage5Part2Exercises = listOf(
         correctAnswer = "angin topan",
         audioToSpeak = "台风",
         pictureOptions = listOf(
-            PictureOption("u259_s5_p2_p1_1", "angin topan", "", R.drawable.art_two_friends, true),
-            PictureOption("u259_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u259_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u259_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u259_s5_p2_p1_1", "angin topan", "", R.drawable.art_weather_rain, true),
+            PictureOption("u259_s5_p2_p1_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u259_s5_p2_p1_3", "roti", "", R.drawable.art_food_bread, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab259Stage5Part2Exercises = listOf(
         correctAnswer = "semakin parah / meningkat",
         audioToSpeak = "加剧",
         pictureOptions = listOf(
-            PictureOption("u259_s5_p2_p2_1", "semakin parah / meningkat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u259_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u259_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u259_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u259_s5_p2_p2_1", "semakin parah / meningkat", "", R.drawable.art_pos_up, true),
+            PictureOption("u259_s5_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u259_s5_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
         )
     ),
     Exercise(

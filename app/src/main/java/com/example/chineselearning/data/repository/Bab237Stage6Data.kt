@@ -19,10 +19,9 @@ val bab237Stage6Part1Exercises = listOf(
         correctAnswer = "masa muda",
         audioToSpeak = "青春",
         pictureOptions = listOf(
-            PictureOption("u237_s6_p1_p1_1", "masa muda", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u237_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u237_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u237_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u237_s6_p1_p1_1", "masa muda", "", R.drawable.art_time_clock, true),
+            PictureOption("u237_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u237_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab237Stage6Part1Exercises = listOf(
         correctAnswer = "tarikh Masehi",
         audioToSpeak = "公元",
         pictureOptions = listOf(
-            PictureOption("u237_s6_p1_p2_1", "tarikh Masehi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u237_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u237_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u237_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u237_s6_p1_p2_1", "tarikh Masehi", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u237_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u237_s6_p1_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab237Stage6Part2Exercises = listOf(
         correctAnswer = "tarikh Masehi",
         audioToSpeak = "公元",
         pictureOptions = listOf(
-            PictureOption("u237_s6_p2_p1_1", "tarikh Masehi", "", R.drawable.art_edu_study, true),
-            PictureOption("u237_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u237_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u237_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u237_s6_p2_p1_1", "tarikh Masehi", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u237_s6_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u237_s6_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab237Stage6Part2Exercises = listOf(
         correctAnswer = "anak panah",
         audioToSpeak = "箭",
         pictureOptions = listOf(
-            PictureOption("u237_s6_p2_p2_1", "anak panah", "", R.drawable.art_two_friends, true),
-            PictureOption("u237_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u237_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u237_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u237_s6_p2_p2_1", "anak panah", "", R.drawable.art_two_friends, true),
+            PictureOption("u237_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u237_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
         )
     ),
     Exercise(
