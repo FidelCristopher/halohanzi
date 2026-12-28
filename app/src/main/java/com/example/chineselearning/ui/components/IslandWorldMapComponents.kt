@@ -3400,50 +3400,18 @@ fun IslandChapterSignboard(
         style == SignboardBiomeStyle.UNDERWATER_BIODOME ||
         style == SignboardBiomeStyle.COSMIC_CELESTIAL
 
-    val frameColor = when (style) {
-        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF9C6231)
-        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFF2E8547)
-        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFB08354)
-        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFD14B32)
-        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF8C3B56)
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF4C6E8F)
-        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFB57226)
-        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFF7A5E46)
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFB52B27)
-        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFFB86E32)
-        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerAccent
-        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF28B8C7)
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFE8B948)
+    // Derive billboard palette directly from each island's own IslandWorldTheme
+    // so every chapter signboard harmonizes 100% with its island biome across HSK 1–6.
+    val frameColor = if (isDarkFace) {
+        androidx.compose.ui.graphics.lerp(theme.bannerMid, theme.bannerAccent, 0.35f)
+    } else {
+        theme.bannerMid
     }
-    val rimColor = when (style) {
-        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF6B3E19)
-        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFF1A572B)
-        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFF7A5632)
-        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFF8F2817)
-        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF591F33)
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF2E4761)
-        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFF7A4810)
-        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFF4F3B2B)
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFF7A1714)
-        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFF754016)
-        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerMid
-        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E5C6E)
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFF9E6E14)
-    }
-    val boardFaceColor = when (style) {
-        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFFF6DFB0)         // Warm honey oak wood
-        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFFD8F5E3)         // Fresh celadon mint
-        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFD2F4FA)   // Bright turquoise aqua
-        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFFFE2D4)      // Warm terracotta peach
-        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFFFFE0EC)      // Soft sakura pink
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFFD9EEFF)         // Crisp icy blue
-        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFF7D98C)    // Golden sandstone tablet
-        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFFEBD8C0) // Carved stone ochre
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFFFF0C2)     // Warm imperial gold-ivory
-        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFF154740)     // Deep steampunk teal
-        SignboardBiomeStyle.CYBER_HOLO -> Color(0xFF112645)          // Deep cyber-navy holo
-        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E3D52)  // Deep marine aqua glass
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFF26174A)    // Deep cosmic midnight indigo
+    val rimColor = theme.bannerStart
+    val boardFaceColor = if (isDarkFace) {
+        androidx.compose.ui.graphics.lerp(theme.bannerStart, Color(0xFF0A1424), 0.32f)
+    } else {
+        androidx.compose.ui.graphics.lerp(Color(0xFFFFFFFF), theme.landHighlight, 0.24f)
     }
     val postMainColor = when (style) {
         SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF7D4B22)
