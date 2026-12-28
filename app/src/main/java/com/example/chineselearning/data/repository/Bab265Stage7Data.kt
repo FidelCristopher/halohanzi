@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 265 - Stage 7: Tulang Leher & Mabuk Kendaraan
+ * Kosakata: 颈椎 (jǐngzhuī), 晕车 (yùnchē)
+ */
+
+val bab265Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u265_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "颈椎",
+        targetPinyin = "jǐngzhuī",
+        targetTranslation = "tulang leher (serviks)",
+        correctAnswer = "tulang leher (serviks)",
+        audioToSpeak = "颈椎",
+        pictureOptions = listOf(
+            PictureOption("u265_s7_p1_p1_1", "tulang leher (serviks)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u265_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晕车",
+        targetPinyin = "yùnchē",
+        targetTranslation = "mabuk darat / kendaraan",
+        correctAnswer = "mabuk darat / kendaraan",
+        audioToSpeak = "晕车",
+        pictureOptions = listOf(
+            PictureOption("u265_s7_p1_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u265_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u265_s7_p1_q3_1", "颈椎", "jǐngzhuī", "tulang leher (serviks)"),
+            MatchPairItem("u265_s7_p1_q3_2", "晕车", "yùnchē", "mabuk darat / kendaraan"),
+            MatchPairItem("u265_s7_p1_q3_3", "传承", "chuánchéng", "melestarikan & meneruskan"),
+            MatchPairItem("u265_s7_p1_q3_4", "继承", "jìchéng", "mewarisi")
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tulang leher (serviks)",
+        sentenceWithBlank = "颈椎 (________)",
+        targetHanzi = "颈椎",
+        targetPinyin = "jǐngzhuī",
+        correctAnswer = "jingzhui",
+        keyboardKeys = listOf("j", "i", "n", "g", "z", "h", "u", "a", "e", "o", "b", "d"),
+        audioToSpeak = "颈椎"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mabuk darat / kendaraan",
+        sentenceWithBlank = "晕车 (________)",
+        targetHanzi = "晕车",
+        targetPinyin = "yùnchē",
+        correctAnswer = "yunche",
+        keyboardKeys = listOf("y", "u", "n", "c", "h", "e", "a", "i", "o", "b", "d", "g"),
+        audioToSpeak = "晕车"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "长时间 低头 看 手机 很 容易 伤害 颈椎",
+        targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        options = listOf(
+            "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坐长途 大巴 如果 容易 晕车 可以 坐 前排",
+        targetPinyin = "Zuòchángtú dàbā rúguǒ róngyì yùnchē kěyǐ zuò qiánpái",
+        targetTranslation = "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+        options = listOf(
+            "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+        audioToSpeak = "坐长途大巴如果容易晕车可以坐前排。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "长时间 低头 看 手机 很 容易 伤害 颈椎",
+        targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        sentenceWithBlank = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher. (arti 颈椎 = ________)",
+        options = listOf("tulang leher (serviks)", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        correctAnswer = "tulang leher (serviks)",
+        audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        targetHanzi = "长时间 低头 看 手机 很 容易 伤害 颈椎",
+        targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        wordChips = listOf("长时间:Chángshíjiān", "低头:dītóu", "看:kàn", "手机:shǒujī", "很:hěn", "容易:róngyì", "伤害:shānghài", "颈椎:jǐngzhuī"),
+        correctAnswer = "长时间,低头,看,手机,很,容易,伤害,颈椎",
+        illustrationRes = 0,
+        audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+        targetHanzi = "坐长途 大巴 如果 容易 晕车 可以 坐 前排",
+        targetPinyin = "Zuòchángtú dàbā rúguǒ róngyì yùnchē kěyǐ zuò qiánpái",
+        wordChips = listOf("坐长途:Zuòchángtú", "大巴:dàbā", "如果:rúguǒ", "容易:róngyì", "晕车:yùnchē", "可以:kěyǐ", "坐:zuò", "前排:qiánpái"),
+        correctAnswer = "坐长途,大巴,如果,容易,晕车,可以,坐,前排",
+        audioToSpeak = "坐长途大巴如果容易晕车可以坐前排。"
+    )
+)
+
+val bab265Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u265_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "颈椎",
+        targetPinyin = "jǐngzhuī",
+        targetTranslation = "tulang leher (serviks)",
+        correctAnswer = "tulang leher (serviks)",
+        audioToSpeak = "颈椎",
+        pictureOptions = listOf(
+            PictureOption("u265_s7_p2_p1_1", "tulang leher (serviks)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晕车",
+        targetPinyin = "yùnchē",
+        targetTranslation = "mabuk darat / kendaraan",
+        correctAnswer = "mabuk darat / kendaraan",
+        audioToSpeak = "晕车",
+        pictureOptions = listOf(
+            PictureOption("u265_s7_p2_p2_1", "mabuk darat / kendaraan", "", R.drawable.art_trans_car, true),
+            PictureOption("u265_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u265_s7_p2_q3_1", "颈椎", "jǐngzhuī", "tulang leher (serviks)"),
+            MatchPairItem("u265_s7_p2_q3_2", "晕车", "yùnchē", "mabuk darat / kendaraan"),
+            MatchPairItem("u265_s7_p2_q3_3", "传承", "chuánchéng", "melestarikan & meneruskan"),
+            MatchPairItem("u265_s7_p2_q3_4", "继承", "jìchéng", "mewarisi")
+        )
+    ),
+    Exercise(
+        id = "u265_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tulang leher (serviks)",
+        sentenceWithBlank = "颈椎 (________)",
+        targetHanzi = "颈椎",
+        targetPinyin = "jǐngzhuī",
+        correctAnswer = "jingzhui",
+        keyboardKeys = listOf("j", "i", "n", "g", "z", "h", "u", "a", "e", "o", "b", "d"),
+        audioToSpeak = "颈椎"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mabuk darat / kendaraan",
+        sentenceWithBlank = "晕车 (________)",
+        targetHanzi = "晕车",
+        targetPinyin = "yùnchē",
+        correctAnswer = "yunche",
+        keyboardKeys = listOf("y", "u", "n", "c", "h", "e", "a", "i", "o", "b", "d", "g"),
+        audioToSpeak = "晕车"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "工作 一小时 记得 抬头 放松 一下 颈椎",
+        targetPinyin = "Gōngzuò yìxiǎoshí jìde táitóu fàngsōng yíxià jǐngzhuī",
+        targetTranslation = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
+        options = listOf(
+            "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
+        audioToSpeak = "工作一小时记得抬头放松一下颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "在 车上 看书 很容易 引起 头晕 和 晕车",
+        targetPinyin = "Zài chēshàng kànshū hěnróngyì yǐnqǐ tóuyūn hé yùnchē",
+        targetTranslation = "Membaca buku di dalam mobil sangat mudah memicu pusing dan mabuk darat.",
+        options = listOf(
+            "Membaca buku di dalam mobil sangat mudah memicu pusing dan mabuk darat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Membaca buku di dalam mobil sangat mudah memicu pusing dan mabuk darat.",
+        audioToSpeak = "在车上看书很容易引起头晕和晕车。"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "工作 一小时 记得 抬头 放松 一下 颈椎",
+        targetPinyin = "Gōngzuò yìxiǎoshí jìde táitóu fàngsōng yíxià jǐngzhuī",
+        targetTranslation = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
+        sentenceWithBlank = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher. (arti 颈椎 = ________)",
+        options = listOf("tulang leher (serviks)", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        correctAnswer = "tulang leher (serviks)",
+        audioToSpeak = "工作一小时记得抬头放松一下颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
+        targetHanzi = "工作 一小时 记得 抬头 放松 一下 颈椎",
+        targetPinyin = "Gōngzuò yìxiǎoshí jìde táitóu fàngsōng yíxià jǐngzhuī",
+        wordChips = listOf("工作:Gōngzuò", "一小时:yìxiǎoshí", "记得:jìde", "抬头:táitóu", "放松:fàngsōng", "一下:yíxià", "颈椎:jǐngzhuī"),
+        correctAnswer = "工作,一小时,记得,抬头,放松,一下,颈椎",
+        illustrationRes = 0,
+        audioToSpeak = "工作一小时记得抬头放松一下颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Membaca buku di dalam mobil sangat mudah memicu pusing dan mabuk darat.",
+        targetHanzi = "在 车上 看书 很容易 引起 头晕 和 晕车",
+        targetPinyin = "Zài chēshàng kànshū hěnróngyì yǐnqǐ tóuyūn hé yùnchē",
+        wordChips = listOf("在:Zài", "车上:chēshàng", "看书:kànshū", "很容易:hěnróngyì", "引起:yǐnqǐ", "头晕:tóuyūn", "和:hé", "晕车:yùnchē"),
+        correctAnswer = "在,车上,看书,很容易,引起,头晕,和,晕车",
+        audioToSpeak = "在车上看书很容易引起头晕和晕车。"
+    )
+)

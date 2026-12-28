@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 261 - Stage 4: Perhimpunan, Peserta & Kegunaan
+ * Kosakata: 学会 (xuéhuì), 学员 (xuéyuán), 用处 (yòngchù)
+ */
+
+val bab261Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u261_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学会",
+        targetPinyin = "xuéhuì",
+        targetTranslation = "himpunan ilmiah / menguasai",
+        correctAnswer = "himpunan ilmiah / menguasai",
+        audioToSpeak = "学会",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p1_p1_1", "himpunan ilmiah / menguasai", "", R.drawable.art_food_noodles, true),
+            PictureOption("u261_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u261_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学员",
+        targetPinyin = "xuéyuán",
+        targetTranslation = "peserta pelatihan",
+        correctAnswer = "peserta pelatihan",
+        audioToSpeak = "学员",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p1_p2_1", "peserta pelatihan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u261_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u261_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u261_s4_p1_q3_1", "学会", "xuéhuì", "himpunan ilmiah / menguasai"),
+            MatchPairItem("u261_s4_p1_q3_2", "学员", "xuéyuán", "peserta pelatihan"),
+            MatchPairItem("u261_s4_p1_q3_3", "理念", "lǐniàn", "konsep / prinsip"),
+            MatchPairItem("u261_s4_p1_q3_4", "思路", "sīlù", "alur pemikiran")
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "himpunan ilmiah / menguasai",
+        sentenceWithBlank = "学会 (________)",
+        targetHanzi = "学会",
+        targetPinyin = "xuéhuì",
+        correctAnswer = "xuehui",
+        keyboardKeys = listOf("x", "u", "e", "h", "i", "a", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "学会"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peserta pelatihan",
+        sentenceWithBlank = "学员 (________)",
+        targetHanzi = "学员",
+        targetPinyin = "xuéyuán",
+        correctAnswer = "xueyuan",
+        keyboardKeys = listOf("x", "u", "e", "y", "a", "n", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "学员"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "培训班 的 学员们 都 在 认真 练习 口语",
+        targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
+        options = listOf(
+            "Para peserta kursus semuanya serius berlatih berbicara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Para peserta kursus semuanya serius berlatih berbicara.",
+        audioToSpeak = "培训班的学员们都在认真练习口语。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本 实用 工具书 对我 的 工作 很有 用处",
+        targetPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
+        targetTranslation = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+        options = listOf(
+            "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+        audioToSpeak = "这本实用工具书对我的工作很有用处。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "培训班 的 学员们 都 在 认真 练习 口语",
+        targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
+        sentenceWithBlank = "Para peserta kursus semuanya serius berlatih berbicara. (arti 学会 = ________)",
+        options = listOf("himpunan ilmiah", "konsep", "alur pemikiran", "membayangkan"),
+        correctAnswer = "himpunan ilmiah",
+        audioToSpeak = "培训班的学员们都在认真练习口语。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
+        targetHanzi = "培训班 的 学员们 都 在 认真 练习 口语",
+        targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        wordChips = listOf("培训班:Péixùnbān", "的:de", "学员们:xuéyuánmen", "都:dōu", "在:zài", "认真:rènzhēn", "练习:liànxí", "口语:kǒuyǔ"),
+        correctAnswer = "培训班,的,学员们,都,在,认真,练习,口语",
+        illustrationRes = 0,
+        audioToSpeak = "培训班的学员们都在认真练习口语。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+        targetHanzi = "这本 实用 工具书 对我 的 工作 很有 用处",
+        targetPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
+        wordChips = listOf("这本:Zhèběn", "实用:shíyòng", "工具书:gōngjùshū", "对我:duìwǒ", "的:de", "工作:gōngzuò", "很有:hěnyǒu", "用处:yòngchù"),
+        correctAnswer = "这本,实用,工具书,对我,的,工作,很有,用处",
+        audioToSpeak = "这本实用工具书对我的工作很有用处。"
+    )
+)
+
+val bab261Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u261_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学员",
+        targetPinyin = "xuéyuán",
+        targetTranslation = "peserta pelatihan",
+        correctAnswer = "peserta pelatihan",
+        audioToSpeak = "学员",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p2_p1_1", "peserta pelatihan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u261_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u261_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "用处",
+        targetPinyin = "yòngchù",
+        targetTranslation = "kegunaan / manfaat",
+        correctAnswer = "kegunaan / manfaat",
+        audioToSpeak = "用处",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p2_p2_1", "kegunaan / manfaat", "", R.drawable.art_edu_study, true),
+            PictureOption("u261_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u261_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u261_s4_p2_q3_1", "学员", "xuéyuán", "peserta pelatihan"),
+            MatchPairItem("u261_s4_p2_q3_2", "用处", "yòngchù", "kegunaan / manfaat"),
+            MatchPairItem("u261_s4_p2_q3_3", "理念", "lǐniàn", "konsep / prinsip"),
+            MatchPairItem("u261_s4_p2_q3_4", "思路", "sīlù", "alur pemikiran")
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peserta pelatihan",
+        sentenceWithBlank = "学员 (________)",
+        targetHanzi = "学员",
+        targetPinyin = "xuéyuán",
+        correctAnswer = "xueyuan",
+        keyboardKeys = listOf("x", "u", "e", "y", "a", "n", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "学员"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kegunaan / manfaat",
+        sentenceWithBlank = "用处 (________)",
+        targetHanzi = "用处",
+        targetPinyin = "yòngchù",
+        correctAnswer = "yongchu",
+        keyboardKeys = listOf("y", "o", "n", "g", "c", "h", "u", "a", "e", "i", "b", "d"),
+        audioToSpeak = "用处"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 受邀 加入了 全国 计算机 学会",
+        targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
+        targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
+        options = listOf(
+            "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
+        audioToSpeak = "他受邀加入了全国计算机学会。"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "多学 一门 外语 在 职场 上 用处 很大",
+        targetPinyin = "Duōxué yìmén wàiyǔ zài zhíchǎng shàng yòngchù hěndà",
+        targetTranslation = "Menguasai satu bahasa asing lagi sangat berguna di dunia kerja.",
+        options = listOf(
+            "Menguasai satu bahasa asing lagi sangat berguna di dunia kerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menguasai satu bahasa asing lagi sangat berguna di dunia kerja.",
+        audioToSpeak = "多学一门外语在职场上用处很大。"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 受邀 加入了 全国 计算机 学会",
+        targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
+        targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
+        sentenceWithBlank = "Dia diundang bergabung ke himpunan ilmu komputer nasional. (arti 学员 = ________)",
+        options = listOf("peserta pelatihan", "konsep", "alur pemikiran", "membayangkan"),
+        correctAnswer = "peserta pelatihan",
+        audioToSpeak = "他受邀加入了全国计算机学会。"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
+        targetHanzi = "他 受邀 加入了 全国 计算机 学会",
+        targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
+        wordChips = listOf("他:Tā", "受邀:shòuyāo", "加入了:jiārùle", "全国:quánguó", "计算机:jìsuànjī", "学会:xuéhuì"),
+        correctAnswer = "他,受邀,加入了,全国,计算机,学会",
+        illustrationRes = 0,
+        audioToSpeak = "他受邀加入了全国计算机学会。"
+    ),
+    Exercise(
+        id = "u261_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menguasai satu bahasa asing lagi sangat berguna di dunia kerja.",
+        targetHanzi = "多学 一门 外语 在 职场 上 用处 很大",
+        targetPinyin = "Duōxué yìmén wàiyǔ zài zhíchǎng shàng yòngchù hěndà",
+        wordChips = listOf("多学:Duōxué", "一门:yìmén", "外语:wàiyǔ", "在:zài", "职场:zhíchǎng", "上:shàng", "用处:yòngchù", "很大:hěndà"),
+        correctAnswer = "多学,一门,外语,在,职场,上,用处,很大",
+        audioToSpeak = "多学一门外语在职场上用处很大。"
+    )
+)

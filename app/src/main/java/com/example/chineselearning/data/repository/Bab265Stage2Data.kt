@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 265 - Stage 2: Beragam, Berpadu & Membaur
+ * Kosakata: 多元 (duōyuán), 融合 (rónghé), 融入 (róngrù)
+ */
+
+val bab265Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u265_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多元",
+        targetPinyin = "duōyuán",
+        targetTranslation = "beragam / multikultural",
+        correctAnswer = "beragam / multikultural",
+        audioToSpeak = "多元",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p1_p1_1", "beragam / multikultural", "", R.drawable.art_tour_travel, true),
+            PictureOption("u265_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "融合",
+        targetPinyin = "rónghé",
+        targetTranslation = "berpadu / melebur",
+        correctAnswer = "berpadu / melebur",
+        audioToSpeak = "融合",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p1_p2_1", "berpadu / melebur", "", R.drawable.art_two_friends, true),
+            PictureOption("u265_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u265_s2_p1_q3_1", "多元", "duōyuán", "beragam / multikultural"),
+            MatchPairItem("u265_s2_p1_q3_2", "融合", "rónghé", "berpadu / melebur"),
+            MatchPairItem("u265_s2_p1_q3_3", "传承", "chuánchéng", "melestarikan & meneruskan"),
+            MatchPairItem("u265_s2_p1_q3_4", "继承", "jìchéng", "mewarisi")
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "beragam / multikultural",
+        sentenceWithBlank = "多元 (________)",
+        targetHanzi = "多元",
+        targetPinyin = "duōyuán",
+        correctAnswer = "duoyuan",
+        keyboardKeys = listOf("d", "u", "o", "y", "a", "n", "e", "i", "b", "g", "h", "j"),
+        audioToSpeak = "多元"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berpadu / melebur",
+        sentenceWithBlank = "融合 (________)",
+        targetHanzi = "融合",
+        targetPinyin = "rónghé",
+        correctAnswer = "ronghe",
+        keyboardKeys = listOf("r", "o", "n", "g", "h", "e", "a", "i", "u", "b", "d", "j"),
+        audioToSpeak = "融合"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座 国际化 都市 拥有 非常 多元的 饮食 文化",
+        targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        options = listOf(
+            "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这首 音乐 巧妙 融合了 传统 民乐和 流行 元素",
+        targetPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
+        targetTranslation = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+        options = listOf(
+            "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+        audioToSpeak = "这首音乐巧妙融合了传统民乐和流行元素。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这座 国际化 都市 拥有 非常 多元的 饮食 文化",
+        targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        sentenceWithBlank = "Kota internasional ini memiliki budaya kuliner yang sangat beragam. (arti 多元 = ________)",
+        options = listOf("beragam", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        correctAnswer = "beragam",
+        audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        targetHanzi = "这座 国际化 都市 拥有 非常 多元的 饮食 文化",
+        targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        wordChips = listOf("这座:Zhèzuò", "国际化:guójìhuà", "都市:dūshì", "拥有:yōngyǒu", "非常:fēicháng", "多元的:duōyuánde", "饮食:yǐnshí", "文化:wénhuà"),
+        correctAnswer = "这座,国际化,都市,拥有,非常,多元的,饮食,文化",
+        illustrationRes = 0,
+        audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+        targetHanzi = "这首 音乐 巧妙 融合了 传统 民乐和 流行 元素",
+        targetPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
+        wordChips = listOf("这首:Zhèshǒu", "音乐:yīnyuè", "巧妙:qiǎomiào", "融合了:rónghéle", "传统:chuántǒng", "民乐和:mínyuèhé", "流行:liúxíng", "元素:yuánsù"),
+        correctAnswer = "这首,音乐,巧妙,融合了,传统,民乐和,流行,元素",
+        audioToSpeak = "这首音乐巧妙融合了传统民乐和流行元素。"
+    )
+)
+
+val bab265Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u265_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "融合",
+        targetPinyin = "rónghé",
+        targetTranslation = "berpadu / melebur",
+        correctAnswer = "berpadu / melebur",
+        audioToSpeak = "融合",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p2_p1_1", "berpadu / melebur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "融入",
+        targetPinyin = "róngrù",
+        targetTranslation = "berbaur / menyatu dengan",
+        correctAnswer = "berbaur / menyatu dengan",
+        audioToSpeak = "融入",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p2_p2_1", "berbaur / menyatu dengan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u265_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u265_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u265_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u265_s2_p2_q3_1", "融合", "rónghé", "berpadu / melebur"),
+            MatchPairItem("u265_s2_p2_q3_2", "融入", "róngrù", "berbaur / menyatu dengan"),
+            MatchPairItem("u265_s2_p2_q3_3", "传承", "chuánchéng", "melestarikan & meneruskan"),
+            MatchPairItem("u265_s2_p2_q3_4", "继承", "jìchéng", "mewarisi")
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berpadu / melebur",
+        sentenceWithBlank = "融合 (________)",
+        targetHanzi = "融合",
+        targetPinyin = "rónghé",
+        correctAnswer = "ronghe",
+        keyboardKeys = listOf("r", "o", "n", "g", "h", "e", "a", "i", "u", "b", "d", "j"),
+        audioToSpeak = "融合"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berbaur / menyatu dengan",
+        sentenceWithBlank = "融入 (________)",
+        targetHanzi = "融入",
+        targetPinyin = "róngrù",
+        correctAnswer = "rongru",
+        keyboardKeys = listOf("r", "o", "n", "g", "u", "a", "e", "i", "b", "d", "h", "j"),
+        audioToSpeak = "融入"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 性格 热情 很快就 融入 了 新 集体",
+        targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
+        targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
+        options = listOf(
+            "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
+        audioToSpeak = "他性格热情很快就融入了新集体。"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出国 留学时 积极 参加 社团 能 更快 融入",
+        targetPinyin = "Chūguó liúxuéshí jījí cānjiā shètuán néng gèngkuài róngrù",
+        targetTranslation = "Saat kuliah di luar negeri, aktif di klub membantu lebih cepat berbaur.",
+        options = listOf(
+            "Saat kuliah di luar negeri, aktif di klub membantu lebih cepat berbaur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat kuliah di luar negeri, aktif di klub membantu lebih cepat berbaur.",
+        audioToSpeak = "出国留学时积极参加社团能更快融入。"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 性格 热情 很快就 融入 了 新 集体",
+        targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
+        targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
+        sentenceWithBlank = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru. (arti 融合 = ________)",
+        options = listOf("berpadu", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        correctAnswer = "berpadu",
+        audioToSpeak = "他性格热情很快就融入了新集体。"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
+        targetHanzi = "他 性格 热情 很快就 融入 了 新 集体",
+        targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
+        wordChips = listOf("他:Tā", "性格:xìnggé", "热情:rèqíng", "很快就:hěnkuàijiù", "融入:róngrù", "了:le", "新:xīn", "集体:jítǐ"),
+        correctAnswer = "他,性格,热情,很快就,融入,了,新,集体",
+        illustrationRes = 0,
+        audioToSpeak = "他性格热情很快就融入了新集体。"
+    ),
+    Exercise(
+        id = "u265_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat kuliah di luar negeri, aktif di klub membantu lebih cepat berbaur.",
+        targetHanzi = "出国 留学时 积极 参加 社团 能 更快 融入",
+        targetPinyin = "Chūguó liúxuéshí jījí cānjiā shètuán néng gèngkuài róngrù",
+        wordChips = listOf("出国:Chūguó", "留学时:liúxuéshí", "积极:jījí", "参加:cānjiā", "社团:shètuán", "能:néng", "更快:gèngkuài", "融入:róngrù"),
+        correctAnswer = "出国,留学时,积极,参加,社团,能,更快,融入",
+        audioToSpeak = "出国留学时积极参加社团能更快融入。"
+    )
+)

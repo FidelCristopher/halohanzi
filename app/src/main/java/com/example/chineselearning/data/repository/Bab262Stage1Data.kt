@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 262 - Stage 1: Bahasa Ibu, Tertulis & Pengantar Singkat
+ * Kosakata: 母语 (mǔyǔ), 书面 (shūmiàn), 简介 (jiǎnjiè)
+ */
+
+val bab262Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u262_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "母语",
+        targetPinyin = "mǔyǔ",
+        targetTranslation = "bahasa ibu",
+        correctAnswer = "bahasa ibu",
+        audioToSpeak = "母语",
+        pictureOptions = listOf(
+            PictureOption("u262_s1_p1_p1_1", "bahasa ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u262_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        targetTranslation = "tertulis / ragam tulisan",
+        correctAnswer = "tertulis / ragam tulisan",
+        audioToSpeak = "书面",
+        pictureOptions = listOf(
+            PictureOption("u262_s1_p1_p2_1", "tertulis / ragam tulisan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u262_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s1_p1_q3_1", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s1_p1_q3_2", "书面", "shūmiàn", "tertulis / ragam tulisan"),
+            MatchPairItem("u262_s1_p1_q3_3", "简介", "jiǎnjiè", "profil singkat / sinopsis"),
+            MatchPairItem("u262_s1_p1_q3_4", "当面", "dāngmiàn", "secara langsung / tatap muka")
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bahasa ibu",
+        sentenceWithBlank = "母语 (________)",
+        targetHanzi = "母语",
+        targetPinyin = "mǔyǔ",
+        correctAnswer = "muyu",
+        keyboardKeys = listOf("m", "u", "y", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "母语"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tertulis / ragam tulisan",
+        sentenceWithBlank = "书面 (________)",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        correctAnswer = "shumian",
+        keyboardKeys = listOf("s", "h", "u", "m", "i", "a", "n", "e", "o", "b", "d", "g"),
+        audioToSpeak = "书面"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "除了 母语 之外 她还能 流利 讲 两种 外语",
+        targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        options = listOf(
+            "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        audioToSpeak = "除了母语之外她还能流利讲两种外语。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "正式 场合的 书面 表达 要 尽量 严谨 规范",
+        targetPinyin = "Zhèngshì chǎnghéde shūmiàn biǎodá yào jǐnliàng yánjǐn guīfàn",
+        targetTranslation = "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+        options = listOf(
+            "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+        audioToSpeak = "正式场合的书面表达要尽量严谨规范。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "除了 母语 之外 她还能 流利 讲 两种 外语",
+        targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        sentenceWithBlank = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing. (arti 母语 = ________)",
+        options = listOf("bahasa ibu", "tertulis", "profil singkat", "secara langsung"),
+        correctAnswer = "bahasa ibu",
+        audioToSpeak = "除了母语之外她还能流利讲两种外语。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        targetHanzi = "除了 母语 之外 她还能 流利 讲 两种 外语",
+        targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        wordChips = listOf("除了:Chúle", "母语:mǔyǔ", "之外:zhīwài", "她还能:tāháinéng", "流利:liúlì", "讲:jiǎng", "两种:liǎngzhǒng", "外语:wàiyǔ"),
+        correctAnswer = "除了,母语,之外,她还能,流利,讲,两种,外语",
+        illustrationRes = 0,
+        audioToSpeak = "除了母语之外她还能流利讲两种外语。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+        targetHanzi = "正式 场合的 书面 表达 要 尽量 严谨 规范",
+        targetPinyin = "Zhèngshì chǎnghéde shūmiàn biǎodá yào jǐnliàng yánjǐn guīfàn",
+        wordChips = listOf("正式:Zhèngshì", "场合的:chǎnghéde", "书面:shūmiàn", "表达:biǎodá", "要:yào", "尽量:jǐnliàng", "严谨:yánjǐn", "规范:guīfàn"),
+        correctAnswer = "正式,场合的,书面,表达,要,尽量,严谨,规范",
+        audioToSpeak = "正式场合的书面表达要尽量严谨规范。"
+    )
+)
+
+val bab262Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u262_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        targetTranslation = "tertulis / ragam tulisan",
+        correctAnswer = "tertulis / ragam tulisan",
+        audioToSpeak = "书面",
+        pictureOptions = listOf(
+            PictureOption("u262_s1_p2_p1_1", "tertulis / ragam tulisan", "", R.drawable.art_edu_study, true),
+            PictureOption("u262_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "简介",
+        targetPinyin = "jiǎnjiè",
+        targetTranslation = "profil singkat / sinopsis",
+        correctAnswer = "profil singkat / sinopsis",
+        audioToSpeak = "简介",
+        pictureOptions = listOf(
+            PictureOption("u262_s1_p2_p2_1", "profil singkat / sinopsis", "", R.drawable.art_tour_travel, true),
+            PictureOption("u262_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s1_p2_q3_1", "书面", "shūmiàn", "tertulis / ragam tulisan"),
+            MatchPairItem("u262_s1_p2_q3_2", "简介", "jiǎnjiè", "profil singkat / sinopsis"),
+            MatchPairItem("u262_s1_p2_q3_3", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s1_p2_q3_4", "当面", "dāngmiàn", "secara langsung / tatap muka")
+        )
+    ),
+    Exercise(
+        id = "u262_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tertulis / ragam tulisan",
+        sentenceWithBlank = "书面 (________)",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        correctAnswer = "shumian",
+        keyboardKeys = listOf("s", "h", "u", "m", "i", "a", "n", "e", "o", "b", "d", "g"),
+        audioToSpeak = "书面"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "profil singkat / sinopsis",
+        sentenceWithBlank = "简介 (________)",
+        targetHanzi = "简介",
+        targetPinyin = "jiǎnjiè",
+        correctAnswer = "jianjie",
+        keyboardKeys = listOf("j", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "简介"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这本 书 封底 印着 作者 的 个人 简介",
+        targetPinyin = "Zhèběn shū fēngdǐ yìnzhe zuòzhě de gèrén jiǎnjiè",
+        targetTranslation = "Di sampul belakang buku ini tercetak profil singkat penulis.",
+        options = listOf(
+            "Di sampul belakang buku ini tercetak profil singkat penulis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di sampul belakang buku ini tercetak profil singkat penulis.",
+        audioToSpeak = "这本书封底印着作者的个人简介。"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 假条 需要 提交 一份 书面 申请",
+        targetPinyin = "Qǐng jiàtiáo xūyào tíjiāo yífèn shūmiàn shēnqǐng",
+        targetTranslation = "Izin cuti memerlukan pengajuan permohonan secara tertulis.",
+        options = listOf(
+            "Izin cuti memerlukan pengajuan permohonan secara tertulis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Izin cuti memerlukan pengajuan permohonan secara tertulis.",
+        audioToSpeak = "请假条需要提交一份书面申请。"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这本 书 封底 印着 作者 的 个人 简介",
+        targetPinyin = "Zhèběn shū fēngdǐ yìnzhe zuòzhě de gèrén jiǎnjiè",
+        targetTranslation = "Di sampul belakang buku ini tercetak profil singkat penulis.",
+        sentenceWithBlank = "Di sampul belakang buku ini tercetak profil singkat penulis. (arti 书面 = ________)",
+        options = listOf("tertulis", "bahasa ibu", "profil singkat", "secara langsung"),
+        correctAnswer = "tertulis",
+        audioToSpeak = "这本书封底印着作者的个人简介。"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di sampul belakang buku ini tercetak profil singkat penulis.",
+        targetHanzi = "这本 书 封底 印着 作者 的 个人 简介",
+        targetPinyin = "Zhèběn shū fēngdǐ yìnzhe zuòzhě de gèrén jiǎnjiè",
+        wordChips = listOf("这本:Zhèběn", "书:shū", "封底:fēngdǐ", "印着:yìnzhe", "作者:zuòzhě", "的:de", "个人:gèrén", "简介:jiǎnjiè"),
+        correctAnswer = "这本,书,封底,印着,作者,的,个人,简介",
+        illustrationRes = 0,
+        audioToSpeak = "这本书封底印着作者的个人简介。"
+    ),
+    Exercise(
+        id = "u262_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Izin cuti memerlukan pengajuan permohonan secara tertulis.",
+        targetHanzi = "请 假条 需要 提交 一份 书面 申请",
+        targetPinyin = "Qǐng jiàtiáo xūyào tíjiāo yífèn shūmiàn shēnqǐng",
+        wordChips = listOf("请:Qǐng", "假条:jiàtiáo", "需要:xūyào", "提交:tíjiāo", "一份:yífèn", "书面:shūmiàn", "申请:shēnqǐng"),
+        correctAnswer = "请,假条,需要,提交,一份,书面,申请",
+        audioToSpeak = "请假条需要提交一份书面申请。"
+    )
+)
