@@ -617,6 +617,611 @@ val hsk6UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab190Stage7Part2Exercises
                 )
             )
+        ),
+        // BAB 191: Motivasi, Ambisi, Impian & Pencarian Makna
+        UnitCourse(
+            id = "unit_191",
+            unitNumber = 191,
+            title = "Motivasi, Ambisi, Impian & Pencarian Makna",
+            subtitle = "Cita-cita luhur, ambisi, gairah berkarya, harapan, dan panggilan hidup tingkat HSK 6",
+            bannerTitle = "Motivasi & Impian",
+            emoji = "🚀",
+            level = "Level 191 (HSK 6)",
+            story = stories.getOrElse(190) { stories.first() },
+            nodes = listOf(
+                PathNode("u191_n1", "Motivasi, Dorongan & Semangat", Color(0xFF2563EB), NodeIconType.CAP, isCompleted = false, lessonId = "u191_l1"),
+                PathNode("u191_n2", "Kerinduan, Harapan & Cita-cita", Color(0xFF2563EB), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u191_l2"),
+                PathNode("u191_n3", "Hasrat, Mendesak & Mencari Kerja", Color(0xFF2563EB), NodeIconType.CAP, isCompleted = false, lessonId = "u191_l3"),
+                PathNode("u191_n4", "Asosiasi Pikiran, Sisi Negatif & Justru", Color(0xFF2563EB), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u191_l4"),
+                PathNode("u191_n5", "Daya Hidup, Alam Liar & Bunga Anggrek", Color(0xFF2563EB), NodeIconType.CAP, isCompleted = false, lessonId = "u191_l5"),
+                PathNode("u191_n6", "Meminta Tolong, Sengatan Panas & Usut", Color(0xFF2563EB), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u191_l6"),
+                PathNode("u191_n7", "Tokoh Masyarakat & Nyonya", Color(0xFF2563EB), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u191_l7"),
+                PathNode("u191_n8", "Kuis Cerita Bab 191", Color(0xFF2563EB), NodeIconType.BOOK, isCompleted = false, lessonId = "u191_l1"),
+                PathNode("u191_n9", "Review & Checkpoint Bab 191", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u191_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u191_l1",
+                    title = "Motivasi, Dorongan & Semangat",
+                    subtitle = "Kosakata 动机, 动力, 激励",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 动机, 动力, 激励.",
+                    newWords = listOf(
+                        Word("w191_1", "动机", "dòngjī", "motivasi / motif", "Kosakata", "他学中文的动机很简单", "Tā xué Zhōngwén de dòngjī hěn jiǎndān", "Motivasinya belajar bahasa Mandarin sangat sederhana."),
+                        Word("w191_2", "动力", "dònglì", "tenaga pendorong / semangat", "Kosakata", "老师的话一直激励着我", "Lǎoshī de huà yìzhí jīlì zhe wǒ", "Kata-kata guru selalu menyemangatiku."),
+                        Word("w191_3", "激励", "jīlì", "memotivasi / menyemangati", "Kosakata", "老师的话一直激励着我", "Lǎoshī de huà yìzhí jīlì zhe wǒ", "Kata-kata guru selalu menyemangatiku.")
+                    ),
+                    exercises = bab191Stage1Part1Exercises,
+                    exercisesPart1 = bab191Stage1Part1Exercises,
+                    exercisesPart2 = bab191Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l2",
+                    title = "Kerinduan, Harapan & Cita-cita",
+                    subtitle = "Kosakata 渴望, 盼望, 向往",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 渴望, 盼望, 向往.",
+                    newWords = listOf(
+                        Word("w191_4", "渴望", "kěwàng", "sangat mendambakan", "Kosakata", "孩子们渴望早点见到爸爸", "Háizi men kěwàng zǎodiǎn jiàndào bàba", "Anak-anak sangat mendambakan segera bertemu ayah."),
+                        Word("w191_5", "盼望", "pànwàng", "menanti-nantikan", "Kosakata", "我一直向往安静的海边生活", "Wǒ yìzhí xiàngwǎng ānjìng de hǎibiān shēnghuó", "Saya selalu mengidamkan kehidupan tepi pantai yang tenang."),
+                        Word("w191_6", "向往", "xiàngwǎng", "merindukan / mengidamkan", "Kosakata", "我一直向往安静的海边生活", "Wǒ yìzhí xiàngwǎng ānjìng de hǎibiān shēnghuó", "Saya selalu mengidamkan kehidupan tepi pantai yang tenang.")
+                    ),
+                    exercises = bab191Stage2Part1Exercises,
+                    exercisesPart1 = bab191Stage2Part1Exercises,
+                    exercisesPart2 = bab191Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l3",
+                    title = "Hasrat, Mendesak & Mencari Kerja",
+                    subtitle = "Kosakata 欲望, 急切, 求职",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 欲望, 急切, 求职.",
+                    newWords = listOf(
+                        Word("w191_7", "欲望", "yùwàng", "hasrat / keinginan kuat", "Kosakata", "要学会控制自己的消费欲望", "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng", "Harus belajar mengendalikan hasrat belanja sendiri."),
+                        Word("w191_8", "急切", "jíqiè", "sangat mendesak / tak sabar", "Kosakata", "毕业季是大学生求职的高峰期", "Bìyè jì shì dàxuéshēng qiúzhí de gāofēngqī", "Musim kelulusan adalah puncak mahasiswa melamar kerja."),
+                        Word("w191_9", "求职", "qiúzhí", "melamar pekerjaan", "Kosakata", "毕业季是大学生求职的高峰期", "Bìyè jì shì dàxuéshēng qiúzhí de gāofēngqī", "Musim kelulusan adalah puncak mahasiswa melamar kerja.")
+                    ),
+                    exercises = bab191Stage3Part1Exercises,
+                    exercisesPart1 = bab191Stage3Part1Exercises,
+                    exercisesPart2 = bab191Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l4",
+                    title = "Asosiasi Pikiran, Sisi Negatif & Justru",
+                    subtitle = "Kosakata 联想, 负面, 倒是",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 联想, 负面, 倒是.",
+                    newWords = listOf(
+                        Word("w191_10", "联想", "liánxiǎng", "mengasosiasikan / teringat", "Kosakata", "看到红叶我就联想到了秋天", "Kàndào hóngyè wǒ jiù liánxiǎng dào le qiūtiān", "Melihat daun merah saya langsung teringat musim gugur."),
+                        Word("w191_11", "负面", "fùmiàn", "negatif / sisi buruk", "Kosakata", "这件衣服样式倒是挺好看的", "Zhè jiàn yīfu yàngshì dàoshì tǐng hǎokàn de", "Model baju ini sebenarnya cukup bagus."),
+                        Word("w191_12", "倒是", "dàoshì", "justru / sebenarnya", "Kosakata", "这件衣服样式倒是挺好看的", "Zhè jiàn yīfu yàngshì dàoshì tǐng hǎokàn de", "Model baju ini sebenarnya cukup bagus.")
+                    ),
+                    exercises = bab191Stage4Part1Exercises,
+                    exercisesPart1 = bab191Stage4Part1Exercises,
+                    exercisesPart2 = bab191Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l5",
+                    title = "Daya Hidup, Alam Liar & Bunga Anggrek",
+                    subtitle = "Kosakata 生命力, 野生, 兰花",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 生命力, 野生, 兰花.",
+                    newWords = listOf(
+                        Word("w191_13", "生命力", "shēngmìnglì", "daya hidup / vitalitas", "Kosakata", "沙漠里的植物生命力非常强", "Shāmò lǐ de zhíwù shēngmìnglì fēicháng qiáng", "Tumbuhan di gurun memiliki daya hidup yang sangat kuat."),
+                        Word("w191_14", "野生", "yěshēng", "liar (tumbuhan/hewan)", "Kosakata", "阳台上那盆兰花开得真香", "Yángtái shàng nà pén lánhuā kāi de zhēn xiāng", "Anggrek di balkon itu mekar sangat harum."),
+                        Word("w191_15", "兰花", "lánhuā", "bunga anggrek", "Kosakata", "阳台上那盆兰花开得真香", "Yángtái shàng nà pén lánhuā kāi de zhēn xiāng", "Anggrek di balkon itu mekar sangat harum.")
+                    ),
+                    exercises = bab191Stage5Part1Exercises,
+                    exercisesPart1 = bab191Stage5Part1Exercises,
+                    exercisesPart2 = bab191Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l6",
+                    title = "Meminta Tolong, Sengatan Panas & Usut",
+                    subtitle = "Kosakata 求救, 中暑, 追究",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 求救, 中暑, 追究.",
+                    newWords = listOf(
+                        Word("w191_16", "求救", "qiújiù", "meminta pertolongan", "Kosakata", "迷路时要及时向警方求救", "Mílù shí yào jíshí xiàng jǐngfāng qiújiù", "Saat tersesat harus segera meminta tolong kepada polisi."),
+                        Word("w191_17", "中暑", "zhòngshǔ", "sengatan panas (heatstroke)", "Kosakata", "这次事故的责任必须追究到底", "Zhè cì shìgù de zérèn bìxū zhuījiū dàodǐ", "Tanggung jawab kecelakaan ini harus diusut tuntas."),
+                        Word("w191_18", "追究", "zhuījiū", "mengusut / menuntut tanggung jawab", "Kosakata", "这次事故的责任必须追究到底", "Zhè cì shìgù de zérèn bìxū zhuījiū dàodǐ", "Tanggung jawab kecelakaan ini harus diusut tuntas.")
+                    ),
+                    exercises = bab191Stage6Part1Exercises,
+                    exercisesPart1 = bab191Stage6Part1Exercises,
+                    exercisesPart2 = bab191Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u191_l7",
+                    title = "Tokoh Masyarakat & Nyonya",
+                    subtitle = "Kosakata 人士, 夫人",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 人士, 夫人.",
+                    newWords = listOf(
+                        Word("w191_19", "人士", "rénshì", "tokoh / kalangan", "Kosakata", "许多业内人士参加了这次论坛", "Xǔduō yènèi rénshì cānjiā le zhè cì lùntán", "Banyak tokoh industri menghadiri forum kali ini."),
+                        Word("w191_20", "夫人", "fūrén", "nyonya / istri (hormat)", "Kosakata", "环保人士呼吁减少使用塑料袋", "Huánbǎo rénshì hūyù jiǎnshǎo shǐyòng sùliàodài", "Aktivis lingkungan menyerukan pengurangan kantong plastik.")
+                    ),
+                    exercises = bab191Stage7Part1Exercises,
+                    exercisesPart1 = bab191Stage7Part1Exercises,
+                    exercisesPart2 = bab191Stage7Part2Exercises
+                )
+            )
+        ),
+        // BAB 192: Bakat, Kecerdasan, Keahlian & Potensi Diri
+        UnitCourse(
+            id = "unit_192",
+            unitNumber = 192,
+            title = "Bakat, Kecerdasan, Keahlian & Potensi Diri",
+            subtitle = "Kecerdasan, bakat alami, keterampilan tinggi, dan pengembangan potensi tingkat HSK 6",
+            bannerTitle = "Bakat & Potensi",
+            emoji = "🎨",
+            level = "Level 192 (HSK 6)",
+            story = stories.getOrElse(191) { stories.first() },
+            nodes = listOf(
+                PathNode("u192_n1", "Bakat, Kemampuan & Jenius", Color(0xFFD97706), NodeIconType.CAP, isCompleted = false, lessonId = "u192_l1"),
+                PathNode("u192_n2", "Teknik, Keahlian & Cerdik", Color(0xFFD97706), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u192_l2"),
+                PathNode("u192_n3", "Potensi, Waktu/Upaya & Seniman", Color(0xFFD97706), NodeIconType.CAP, isCompleted = false, lessonId = "u192_l3"),
+                PathNode("u192_n4", "Alami, Buatan Manusia & Dunia", Color(0xFFD97706), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u192_l4"),
+                PathNode("u192_n5", "Cukup, Banyak & Mengapa", Color(0xFFD97706), NodeIconType.CAP, isCompleted = false, lessonId = "u192_l5"),
+                PathNode("u192_n6", "Serba Salah, Berjangka Waktu & Panti Jompo", Color(0xFFD97706), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u192_l6"),
+                PathNode("u192_n7", "Busuk/Rusak & Menangkap", Color(0xFFD97706), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u192_l7"),
+                PathNode("u192_n8", "Kuis Cerita Bab 192", Color(0xFFD97706), NodeIconType.BOOK, isCompleted = false, lessonId = "u192_l1"),
+                PathNode("u192_n9", "Review & Checkpoint Bab 192", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u192_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u192_l1",
+                    title = "Bakat, Kemampuan & Jenius",
+                    subtitle = "Kosakata 才华, 才能, 天才",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 才华, 才能, 天才.",
+                    newWords = listOf(
+                        Word("w192_1", "才华", "cáihuá", "bakat seni / talenta", "Kosakata", "这位年轻音乐家非常有才华", "Zhè wèi niánqīng yīnyuèjiā fēicháng yǒu cáihuá", "Musisi muda ini sangat berbakat."),
+                        Word("w192_2", "才能", "cáinéng", "kemampuan / kecakapan", "Kosakata", "成功不仅靠天才更靠努力", "Chénggōng bùjǐn kào tiāncái gèng kào nǔlì", "Kesuksesan bukan hanya soal jenius tapi lebih pada usaha."),
+                        Word("w192_3", "天才", "tiāncái", "jenius / berbakat luar biasa", "Kosakata", "成功不仅靠天才更靠努力", "Chénggōng bùjǐn kào tiāncái gèng kào nǔlì", "Kesuksesan bukan hanya soal jenius tapi lebih pada usaha.")
+                    ),
+                    exercises = bab192Stage1Part1Exercises,
+                    exercisesPart1 = bab192Stage1Part1Exercises,
+                    exercisesPart2 = bab192Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l2",
+                    title = "Teknik, Keahlian & Cerdik",
+                    subtitle = "Kosakata 技巧, 技艺, 巧妙",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 技巧, 技艺, 巧妙.",
+                    newWords = listOf(
+                        Word("w192_4", "技巧", "jìqiǎo", "teknik / trik", "Kosakata", "掌握沟通技巧对工作很有帮助", "Zhǎngwò gōutōng jìqiǎo duì gōngzuò hěn yǒu bāngzhù", "Menguasai teknik komunikasi sangat membantu pekerjaan."),
+                        Word("w192_5", "技艺", "jìyì", "keahlian / keterampilan seni", "Kosakata", "这个设计构思非常巧妙", "Zhège shèjì gòusī fēicháng qiǎomiào", "Konsep desain ini sangat cerdik."),
+                        Word("w192_6", "巧妙", "qiǎomiào", "cerdik / pintar sekali", "Kosakata", "这个设计构思非常巧妙", "Zhège shèjì gòusī fēicháng qiǎomiào", "Konsep desain ini sangat cerdik.")
+                    ),
+                    exercises = bab192Stage2Part1Exercises,
+                    exercisesPart1 = bab192Stage2Part1Exercises,
+                    exercisesPart2 = bab192Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l3",
+                    title = "Potensi, Waktu/Upaya & Seniman",
+                    subtitle = "Kosakata 潜力, 工夫, 艺人",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 潜力, 工夫, 艺人.",
+                    newWords = listOf(
+                        Word("w192_7", "潜力", "qiánlì", "potensi", "Kosakata", "每个孩子都有无限的潜力", "Měige háizi dōu yǒu wúxiàn de qiánlì", "Setiap anak memiliki potensi tak terbatas."),
+                        Word("w192_8", "工夫", "gōngfu", "waktu / usaha tekun", "Kosakata", "街头艺人的吉他弹得真好听", "Jiētóu yìrén de jítā tán de zhēn hǎotīng", "Petikan gitar seniman jalanan itu sangat merdu."),
+                        Word("w192_9", "艺人", "yìrén", "seniman / artis", "Kosakata", "街头艺人的吉他弹得真好听", "Jiētóu yìrén de jítā tán de zhēn hǎotīng", "Petikan gitar seniman jalanan itu sangat merdu.")
+                    ),
+                    exercises = bab192Stage3Part1Exercises,
+                    exercisesPart1 = bab192Stage3Part1Exercises,
+                    exercisesPart2 = bab192Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l4",
+                    title = "Alami, Buatan Manusia & Dunia",
+                    subtitle = "Kosakata 天然, 人为, 天下",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 天然, 人为, 天下.",
+                    newWords = listOf(
+                        Word("w192_10", "天然", "tiānrán", "alami / natural", "Kosakata", "这种护肤品使用的是天然原料", "Zhè zhǒng hùfūpǐn shǐyòng de shì tiānrán yuánliào", "Produk perawatan kulit ini memakai bahan alami."),
+                        Word("w192_11", "人为", "rénwéi", "buatan manusia / disengaja", "Kosakata", "天下没有免费的午餐", "Tiānxià méiyǒu miǎnfèi de wǔcān", "Di dunia ini tidak ada makan siang gratis."),
+                        Word("w192_12", "天下", "tiānxià", "seluruh dunia / kolong langit", "Kosakata", "天下没有免费的午餐", "Tiānxià méiyǒu miǎnfèi de wǔcān", "Di dunia ini tidak ada makan siang gratis.")
+                    ),
+                    exercises = bab192Stage4Part1Exercises,
+                    exercisesPart1 = bab192Stage4Part1Exercises,
+                    exercisesPart2 = bab192Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l5",
+                    title = "Cukup, Banyak & Mengapa",
+                    subtitle = "Kosakata 较为, 诸多, 为何",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 较为, 诸多, 为何.",
+                    newWords = listOf(
+                        Word("w192_13", "较为", "jiàowéi", "relatif / cukup", "Kosakata", "今年的气候条件较为温和", "Jīnnián de qìhòu tiáojiàn jiàowéi wēnhé", "Kondisi iklim tahun ini relatif sejuk."),
+                        Word("w192_14", "诸多", "zhūduō", "berbagai / banyak", "Kosakata", "你为何突然改变了主意", "Nǐ wèihé tūrán gǎibiàn le zhǔyi", "Mengapa kamu tiba-tiba mengubah keputusan?"),
+                        Word("w192_15", "为何", "wèihé", "mengapa (formal)", "Kosakata", "你为何突然改变了主意", "Nǐ wèihé tūrán gǎibiàn le zhǔyi", "Mengapa kamu tiba-tiba mengubah keputusan?")
+                    ),
+                    exercises = bab192Stage5Part1Exercises,
+                    exercisesPart1 = bab192Stage5Part1Exercises,
+                    exercisesPart2 = bab192Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l6",
+                    title = "Serba Salah, Berjangka Waktu & Panti Jompo",
+                    subtitle = "Kosakata 为难, 为期, 养老院",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 为难, 为期, 养老院.",
+                    newWords = listOf(
+                        Word("w192_16", "为难", "wéinán", "serba salah / mempersulit", "Kosakata", "别为难他了他也做不了主", "Bié wéinán tā le tā yě zuò bù liǎo zhǔ", "Jangan mempersulit dia, dia juga tidak bisa memutuskan."),
+                        Word("w192_17", "为期", "wéiqī", "berlangsung selama", "Kosakata", "周末志愿者们去养老院看望老人", "Zhōumò zhìyuànzhě men qù yǎnglǎoyuàn kànwàng lǎorén", "Akhir pekan para relawan pergi ke panti jompo menjenguk lansia."),
+                        Word("w192_18", "养老院", "yǎnglǎoyuàn", "panti jompo", "Kosakata", "周末志愿者们去养老院看望老人", "Zhōumò zhìyuànzhě men qù yǎnglǎoyuàn kànwàng lǎorén", "Akhir pekan para relawan pergi ke panti jompo menjenguk lansia.")
+                    ),
+                    exercises = bab192Stage6Part1Exercises,
+                    exercisesPart1 = bab192Stage6Part1Exercises,
+                    exercisesPart2 = bab192Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u192_l7",
+                    title = "Busuk/Rusak & Menangkap",
+                    subtitle = "Kosakata 烂, 捉",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 烂, 捉.",
+                    newWords = listOf(
+                        Word("w192_19", "烂", "làn", "busuk / empuk sekali / rusak", "Kosakata", "冰箱里的苹果放太久烂了", "Bīngxiāng lǐ de píngguǒ fàng tài jiǔ làn le", "Apel di kulkas disimpan terlalu lama jadi busuk."),
+                        Word("w192_20", "捉", "zhuō", "menangkap", "Kosakata", "这锅牛肉炖得非常烂", "Zhè guō niúròu dùn de fēicháng làn", "Daging sapi sepanci ini direbus sangat empuk.")
+                    ),
+                    exercises = bab192Stage7Part1Exercises,
+                    exercisesPart1 = bab192Stage7Part1Exercises,
+                    exercisesPart2 = bab192Stage7Part2Exercises
+                )
+            )
+        ),
+        // BAB 193: Kebiasaan, Disiplin, Pengendalian Diri & Kedewasaan
+        UnitCourse(
+            id = "unit_193",
+            unitNumber = 193,
+            title = "Kebiasaan, Disiplin, Pengendalian Diri & Kedewasaan",
+            subtitle = "Disiplin diri, kesabaran, pengendalian emosi, dan kematangan berpikir tingkat HSK 6",
+            bannerTitle = "Disiplin & Dewasa",
+            emoji = "🧭",
+            level = "Level 193 (HSK 6)",
+            story = stories.getOrElse(192) { stories.first() },
+            nodes = listOf(
+                PathNode("u193_n1", "Disiplin Diri, Aturan & Bangga", Color(0xFF059669), NodeIconType.CAP, isCompleted = false, lessonId = "u193_l1"),
+                PathNode("u193_n2", "Diri Sendiri, Mandiri & Lepas dari Kebiasaan", Color(0xFF059669), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u193_l2"),
+                PathNode("u193_n3", "Pagi Cerah, Makanan Ringan & Pikiran Jernih", Color(0xFF059669), NodeIconType.CAP, isCompleted = false, lessonId = "u193_l3"),
+                PathNode("u193_n4", "Berat, Berharga & Titik Fokus", Color(0xFF059669), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u193_l4"),
+                PathNode("u193_n5", "Proporsi, Adat & Menduga", Color(0xFF059669), NodeIconType.CAP, isCompleted = false, lessonId = "u193_l5"),
+                PathNode("u193_n6", "Menghindar, Bersedia & Berhasil", Color(0xFF059669), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u193_l6"),
+                PathNode("u193_n7", "Serigala & Kesehatan Jiwa", Color(0xFF059669), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u193_l7"),
+                PathNode("u193_n8", "Kuis Cerita Bab 193", Color(0xFF059669), NodeIconType.BOOK, isCompleted = false, lessonId = "u193_l1"),
+                PathNode("u193_n9", "Review & Checkpoint Bab 193", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u193_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u193_l1",
+                    title = "Disiplin Diri, Aturan & Bangga",
+                    subtitle = "Kosakata 自律, 纪律, 自豪",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 自律, 纪律, 自豪.",
+                    newWords = listOf(
+                        Word("w193_1", "自律", "zìlǜ", "disiplin diri", "Kosakata", "高度自律让她每天都很高效", "Gāodù zìlǜ ràng tā měitiān dōu hěn gāoxiào", "Disiplin diri yang tinggi membuatnya efisien setiap hari."),
+                        Word("w193_2", "纪律", "jìlǜ", "disiplin / tata tertib", "Kosakata", "父母为她的成绩感到自豪", "Fùmǔ wèi tā de chéngjì gǎndào zìháo", "Orang tua merasa bangga atas prestasinya."),
+                        Word("w193_3", "自豪", "zìháo", "bangga", "Kosakata", "父母为她的成绩感到自豪", "Fùmǔ wèi tā de chéngjì gǎndào zìháo", "Orang tua merasa bangga atas prestasinya.")
+                    ),
+                    exercises = bab193Stage1Part1Exercises,
+                    exercisesPart1 = bab193Stage1Part1Exercises,
+                    exercisesPart2 = bab193Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l2",
+                    title = "Diri Sendiri, Mandiri & Lepas dari Kebiasaan",
+                    subtitle = "Kosakata 自我, 自助, 摆脱",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 自我, 自助, 摆脱.",
+                    newWords = listOf(
+                        Word("w193_4", "自我", "zìwǒ", "diri sendiri / ego", "Kosakata", "面试时要做简短的自我介绍", "Miànshì shí yào zuò jiǎnduǎn de zìwǒ jièshào", "Saat wawancara harus melakukan perkenalan diri singkat."),
+                        Word("w193_5", "自助", "zìzhù", "swalayan / mandiri", "Kosakata", "他决心摆脱熬夜的坏习惯", "Tā juéxīn bǎituō áoyè de huài xíguàn", "Dia bertekad melepaskan diri dari kebiasaan buruk begadang."),
+                        Word("w193_6", "摆脱", "bǎituō", "melepaskan diri dari", "Kosakata", "他决心摆脱熬夜的坏习惯", "Tā juéxīn bǎituō áoyè de huài xíguàn", "Dia bertekad melepaskan diri dari kebiasaan buruk begadang.")
+                    ),
+                    exercises = bab193Stage2Part1Exercises,
+                    exercisesPart1 = bab193Stage2Part1Exercises,
+                    exercisesPart2 = bab193Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l3",
+                    title = "Pagi Cerah, Makanan Ringan & Pikiran Jernih",
+                    subtitle = "Kosakata 清晨, 清淡, 清醒",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 清晨, 清淡, 清醒.",
+                    newWords = listOf(
+                        Word("w193_7", "清晨", "qīngchén", "pagi buta / dini hari", "Kosakata", "清晨的公园空气特别新鲜", "Qīngchén de gōngyuán kōngqì tèbié xīnxiān", "Udara taman di pagi hari sangat segar."),
+                        Word("w193_8", "清淡", "qīngdàn", "ringan / tidak berminyak", "Kosakata", "喝一杯咖啡让我头脑清醒多了", "Hē yì bēi kāfēi ràng wǒ tóunǎo qīngxǐng duō le", "Minum secangkir kopi membuat pikiranku jauh lebih jernih."),
+                        Word("w193_9", "清醒", "qīngxǐng", "sadar / jernih pikiran", "Kosakata", "喝一杯咖啡让我头脑清醒多了", "Hē yì bēi kāfēi ràng wǒ tóunǎo qīngxǐng duō le", "Minum secangkir kopi membuat pikiranku jauh lebih jernih.")
+                    ),
+                    exercises = bab193Stage3Part1Exercises,
+                    exercisesPart1 = bab193Stage3Part1Exercises,
+                    exercisesPart2 = bab193Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l4",
+                    title = "Berat, Berharga & Titik Fokus",
+                    subtitle = "Kosakata 沉重, 贵重, 重心",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 沉重, 贵重, 重心.",
+                    newWords = listOf(
+                        Word("w193_10", "沉重", "chénzhòng", "berat (beban/hati)", "Kosakata", "听到这个消息大家心情都很沉重", "Tīngdào zhège xiāoxi dàjiā xīnqíng dōu hěn chénzhòng", "Mendengar kabar ini hati semua orang terasa berat."),
+                        Word("w193_11", "贵重", "guìzhòng", "berharga / bernilai tinggi", "Kosakata", "今年公司的工作重心是产品研发", "Jīnnián gōngsī de gōngzuò zhòngxīn shì chǎnpǐn yánfā", "Fokus kerja perusahaan tahun ini adalah riset produk."),
+                        Word("w193_12", "重心", "zhòngxīn", "pusat gravitasi / fokus utama", "Kosakata", "今年公司的工作重心是产品研发", "Jīnnián gōngsī de gōngzuò zhòngxīn shì chǎnpǐn yánfā", "Fokus kerja perusahaan tahun ini adalah riset produk.")
+                    ),
+                    exercises = bab193Stage4Part1Exercises,
+                    exercisesPart1 = bab193Stage4Part1Exercises,
+                    exercisesPart2 = bab193Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l5",
+                    title = "Proporsi, Adat & Menduga",
+                    subtitle = "Kosakata 比重, 习俗, 猜测",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 比重, 习俗, 猜测.",
+                    newWords = listOf(
+                        Word("w193_13", "比重", "bǐzhòng", "proporsi / porsi", "Kosakata", "网购在消费中占的比重越来越大", "Wǎnggòu zài xiāofèi zhōng zhàn de bǐzhòng yuèláiyuè dà", "Porsi belanja daring dalam konsumsi semakin besar."),
+                        Word("w193_14", "习俗", "xísú", "adat istiadat / tradisi", "Kosakata", "没有证据之前不要随便猜测", "Méiyǒu zhèngjù zhīqián búyào suíbiàn cāicè", "Sebelum ada bukti jangan sembarangan menduga."),
+                        Word("w193_15", "猜测", "cāicè", "menduga / menebak", "Kosakata", "没有证据之前不要随便猜测", "Méiyǒu zhèngjù zhīqián búyào suíbiàn cāicè", "Sebelum ada bukti jangan sembarangan menduga.")
+                    ),
+                    exercises = bab193Stage5Part1Exercises,
+                    exercisesPart1 = bab193Stage5Part1Exercises,
+                    exercisesPart2 = bab193Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l6",
+                    title = "Menghindar, Bersedia & Berhasil",
+                    subtitle = "Kosakata 避, 肯, 成",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 避, 肯, 成.",
+                    newWords = listOf(
+                        Word("w193_16", "避", "bì", "menghindar / berteduh", "Kosakata", "下雨了我们先去屋檐下避避雨", "Xiàyǔ le wǒmen xiān qù wūyán xià bì bìyǔ", "Hujan turun, ayo kita berteduh di bawah atap dulu."),
+                        Word("w193_17", "肯", "kěn", "bersedia / mau", "Kosakata", "这件事终于办成了", "Zhè jiàn shì zhōngyú bàn chéng le", "Urusan ini akhirnya berhasil diselesaikan."),
+                        Word("w193_18", "成", "chéng", "menjadi / berhasil / sepuluh persen", "Kosakata", "这件事终于办成了", "Zhè jiàn shì zhōngyú bàn chéng le", "Urusan ini akhirnya berhasil diselesaikan.")
+                    ),
+                    exercises = bab193Stage6Part1Exercises,
+                    exercisesPart1 = bab193Stage6Part1Exercises,
+                    exercisesPart2 = bab193Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u193_l7",
+                    title = "Serigala & Kesehatan Jiwa",
+                    subtitle = "Kosakata 狼, 自杀",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 狼, 自杀.",
+                    newWords = listOf(
+                        Word("w193_19", "狼", "láng", "serigala", "Kosakata", "纪录片里介绍了草原上的狼", "Jìlùpiàn lǐ jièshào le cǎoyuán shàng de láng", "Dokumenter itu memperkenalkan serigala di padang rumput."),
+                        Word("w193_20", "自杀", "zìshā", "bunuh diri", "Kosakata", "狼通常是集体合作捕猎的", "Láng tōngcháng shì jítǐ hézuò bǔliè de", "Serigala biasanya bekerja sama berkelompok saat berburu.")
+                    ),
+                    exercises = bab193Stage7Part1Exercises,
+                    exercisesPart1 = bab193Stage7Part1Exercises,
+                    exercisesPart2 = bab193Stage7Part2Exercises
+                )
+            )
+        ),
+        // BAB 194: Relasi Interpersonal, Kepercayaan & Kesetiaan
+        UnitCourse(
+            id = "unit_194",
+            unitNumber = 194,
+            title = "Relasi Interpersonal, Kepercayaan & Kesetiaan",
+            subtitle = "Ikatan batin, kesetiaan, saling percaya, dan kekompakan antarmanusia tingkat HSK 6",
+            bannerTitle = "Kepercayaan & Relasi",
+            emoji = "🤝",
+            level = "Level 194 (HSK 6)",
+            story = stories.getOrElse(193) { stories.first() },
+            nodes = listOf(
+                PathNode("u194_n1", "Integritas, Kepercayaan & Bergantung", Color(0xFF0284C7), NodeIconType.CAP, isCompleted = false, lessonId = "u194_l1"),
+                PathNode("u194_n2", "Rekan, Dekat & Dalam Diam", Color(0xFF0284C7), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u194_l2"),
+                PathNode("u194_n3", "Menitipkan, Membawa & Menetapkan", Color(0xFF0284C7), NodeIconType.CAP, isCompleted = false, lessonId = "u194_l3"),
+                PathNode("u194_n4", "Penipu, Menipu & Tetap Sama", Color(0xFF0284C7), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u194_l4"),
+                PathNode("u194_n5", "Tentara, Tunanetra & Wisatawan", Color(0xFF0284C7), NodeIconType.CAP, isCompleted = false, lessonId = "u194_l5"),
+                PathNode("u194_n6", "Menghadang, Menyalahkan & Menangkap", Color(0xFF0284C7), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u194_l6"),
+                PathNode("u194_n7", "Selotip & Tikus", Color(0xFF0284C7), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u194_l7"),
+                PathNode("u194_n8", "Kuis Cerita Bab 194", Color(0xFF0284C7), NodeIconType.BOOK, isCompleted = false, lessonId = "u194_l1"),
+                PathNode("u194_n9", "Review & Checkpoint Bab 194", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u194_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u194_l1",
+                    title = "Integritas, Kepercayaan & Bergantung",
+                    subtitle = "Kosakata 诚信, 信赖, 依赖",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 诚信, 信赖, 依赖.",
+                    newWords = listOf(
+                        Word("w194_1", "诚信", "chéngxìn", "kejujuran / integritas", "Kosakata", "做生意最重要的就是讲诚信", "Zuò shēngyi zuì zhòngyào de jiùshì jiǎng chéngxìn", "Berbisnis yang paling penting adalah menjaga integritas."),
+                        Word("w194_2", "信赖", "xìnlài", "mempercayai penuh", "Kosakata", "不要过度依赖手机导航", "Búyào guòdù yīlài shǒujī dǎoháng", "Jangan terlalu bergantung pada navigasi ponsel."),
+                        Word("w194_3", "依赖", "yīlài", "bergantung pada", "Kosakata", "不要过度依赖手机导航", "Búyào guòdù yīlài shǒujī dǎoháng", "Jangan terlalu bergantung pada navigasi ponsel.")
+                    ),
+                    exercises = bab194Stage1Part1Exercises,
+                    exercisesPart1 = bab194Stage1Part1Exercises,
+                    exercisesPart2 = bab194Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l2",
+                    title = "Rekan, Dekat & Dalam Diam",
+                    subtitle = "Kosakata 同伴, 贴近, 默默",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 同伴, 贴近, 默默.",
+                    newWords = listOf(
+                        Word("w194_4", "同伴", "tóngbàn", "rekan / teman seperjalanan", "Kosakata", "登山时要时刻照顾好同伴", "Dēngshān shí yào shíkè zhàogu hǎo tóngbàn", "Saat mendaki gunung harus selalu menjaga rekan."),
+                        Word("w194_5", "贴近", "tiējìn", "mendekati / akrab dengan", "Kosakata", "母亲总是在背后默默支持着我", "Mǔqīn zǒngshì zài bèihòu mòmò zhīchí zhe wǒ", "Ibu selalu mendukung saya diam-diam di belakang."),
+                        Word("w194_6", "默默", "mòmò", "diam-diam / tanpa pamrih", "Kosakata", "母亲总是在背后默默支持着我", "Mǔqīn zǒngshì zài bèihòu mòmò zhīchí zhe wǒ", "Ibu selalu mendukung saya diam-diam di belakang.")
+                    ),
+                    exercises = bab194Stage2Part1Exercises,
+                    exercisesPart1 = bab194Stage2Part1Exercises,
+                    exercisesPart2 = bab194Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l3",
+                    title = "Menitipkan, Membawa & Menetapkan",
+                    subtitle = "Kosakata 委托, 携带, 确立",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 委托, 携带, 确立.",
+                    newWords = listOf(
+                        Word("w194_7", "委托", "wěituō", "mempercayakan / menitipkan", "Kosakata", "我委托朋友帮我照看几天猫", "Wǒ wěituō péngyou bāng wǒ zhàokàn jǐtiān māo", "Saya menitipkan kucing pada teman beberapa hari."),
+                        Word("w194_8", "携带", "xiédài", "membawa serta", "Kosakata", "他们已经确立了长期合作关系", "Tāmen yǐjīng quèlì le chángqī hézuò guānxi", "Mereka sudah menetapkan hubungan kerja sama jangka panjang."),
+                        Word("w194_9", "确立", "quèlì", "menetapkan / mengukuhkan", "Kosakata", "他们已经确立了长期合作关系", "Tāmen yǐjīng quèlì le chángqī hézuò guānxi", "Mereka sudah menetapkan hubungan kerja sama jangka panjang.")
+                    ),
+                    exercises = bab194Stage3Part1Exercises,
+                    exercisesPart1 = bab194Stage3Part1Exercises,
+                    exercisesPart2 = bab194Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l4",
+                    title = "Penipu, Menipu & Tetap Sama",
+                    subtitle = "Kosakata 骗子, 欺骗, 依旧",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 骗子, 欺骗, 依旧.",
+                    newWords = listOf(
+                        Word("w194_10", "骗子", "piànzi", "penipu", "Kosakata", "接到陌生电话要小心骗子", "Jiēdào mòshēng diànhuà yào xiǎoxīn piànzi", "Menerima telepon asing harus waspada penipu."),
+                        Word("w194_11", "欺骗", "qīpiàn", "menipu / membohongi", "Kosakata", "十年过去了这里的风景依旧美丽", "Shí nián guòqù le zhèlǐ de fēngjǐng yījiù měilì", "Sepuluh tahun berlalu pemandangan di sini tetap indah."),
+                        Word("w194_12", "依旧", "yījiù", "tetap seperti dulu", "Kosakata", "十年过去了这里的风景依旧美丽", "Shí nián guòqù le zhèlǐ de fēngjǐng yījiù měilì", "Sepuluh tahun berlalu pemandangan di sini tetap indah.")
+                    ),
+                    exercises = bab194Stage4Part1Exercises,
+                    exercisesPart1 = bab194Stage4Part1Exercises,
+                    exercisesPart2 = bab194Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l5",
+                    title = "Tentara, Tunanetra & Wisatawan",
+                    subtitle = "Kosakata 军人, 盲人, 游人",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 军人, 盲人, 游人.",
+                    newWords = listOf(
+                        Word("w194_13", "军人", "jūnrén", "tentara / prajurit", "Kosakata", "哥哥退伍前是一名优秀军人", "Gēge tuìwǔ qián shì yì míng yōuxiù jūnrén", "Kakak sebelum pensiun adalah seorang prajurit unggul."),
+                        Word("w194_14", "盲人", "mángrén", "tunanetra", "Kosakata", "周末西湖边的游人非常多", "Zhōumò Xīhú biān de yóurén fēicháng duō", "Akhir pekan wisatawan di tepi Danau Barat sangat banyak."),
+                        Word("w194_15", "游人", "yóurén", "wisatawan / pengunjung", "Kosakata", "周末西湖边的游人非常多", "Zhōumò Xīhú biān de yóurén fēicháng duō", "Akhir pekan wisatawan di tepi Danau Barat sangat banyak.")
+                    ),
+                    exercises = bab194Stage5Part1Exercises,
+                    exercisesPart1 = bab194Stage5Part1Exercises,
+                    exercisesPart2 = bab194Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l6",
+                    title = "Menghadang, Menyalahkan & Menangkap",
+                    subtitle = "Kosakata 拦, 赖, 捕",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 拦, 赖, 捕.",
+                    newWords = listOf(
+                        Word("w194_16", "拦", "lán", "menghadang / menghentikan", "Kosakata", "他在路边伸手拦了一辆出租车", "Tā zài lùbiān shēnshǒu lán le yí liàng chūzūchē", "Dia melambaikan tangan di pinggir jalan menyetop taksi."),
+                        Word("w194_17", "赖", "lài", "menyalahkan / bermalasan", "Kosakata", "渔民清晨出海捕鱼", "Yúmín qīngchén chūhǎi bǔ yú", "Nelayan pagi-pagi melaut menangkap ikan."),
+                        Word("w194_18", "捕", "bǔ", "menangkap (ikan/buruan)", "Kosakata", "渔民清晨出海捕鱼", "Yúmín qīngchén chūhǎi bǔ yú", "Nelayan pagi-pagi melaut menangkap ikan.")
+                    ),
+                    exercises = bab194Stage6Part1Exercises,
+                    exercisesPart1 = bab194Stage6Part1Exercises,
+                    exercisesPart2 = bab194Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u194_l7",
+                    title = "Selotip & Tikus",
+                    subtitle = "Kosakata 胶带, 老鼠",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 胶带, 老鼠.",
+                    newWords = listOf(
+                        Word("w194_19", "胶带", "jiāodài", "selotip / lakban", "Kosakata", "请帮我用胶带把纸箱封好", "Qǐng bāng wǒ yòng jiāodài bǎ zhǐxiāng fēng hǎo", "Tolong bantu saya merekatkan kardus dengan lakban."),
+                        Word("w194_20", "老鼠", "lǎoshǔ", "tikus", "Kosakata", "书破了可以用透明胶带粘一下", "Shū pò le kěyǐ yòng tòumíng jiāodài zhān yíxià", "Buku yang sobek bisa direkatkan dengan selotip bening.")
+                    ),
+                    exercises = bab194Stage7Part1Exercises,
+                    exercisesPart1 = bab194Stage7Part1Exercises,
+                    exercisesPart2 = bab194Stage7Part2Exercises
+                )
+            )
+        ),
+        // BAB 195: Konflik Batin, Rekonsiliasi & Ketenangan Jiwa
+        UnitCourse(
+            id = "unit_195",
+            unitNumber = 195,
+            title = "Konflik Batin, Rekonsiliasi & Ketenangan Jiwa",
+            subtitle = "Toleransi, pemaafan, ketenangan batin, dan berdamai dengan keadaan tingkat HSK 6",
+            bannerTitle = "Ketenangan Jiwa",
+            emoji = "🕊️",
+            level = "Level 195 (HSK 6)",
+            story = stories.getOrElse(194) { stories.first() },
+            nodes = listOf(
+                PathNode("u195_n1", "Mendengarkan, Menyetujui & Melepaskan Beban", Color(0xFF0D9488), NodeIconType.CAP, isCompleted = false, lessonId = "u195_l1"),
+                PathNode("u195_n2", "Dengan Hati, Cermat & Khusus", Color(0xFF0D9488), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u195_l2"),
+                PathNode("u195_n3", "Mengurai, Menjawab & Memulihkan", Color(0xFF0D9488), NodeIconType.CAP, isCompleted = false, lessonId = "u195_l3"),
+                PathNode("u195_n4", "Bersama, Jauh & Sangat Cepat", Color(0xFF0D9488), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u195_l4"),
+                PathNode("u195_n5", "Bersusah Payah, Melibatkan & Korban", Color(0xFF0D9488), NodeIconType.CAP, isCompleted = false, lessonId = "u195_l5"),
+                PathNode("u195_n6", "Dekapan, Hamil & Menopang dengan Dua Tangan", Color(0xFF0D9488), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u195_l6"),
+                PathNode("u195_n7", "Nenek & Tegas / Keras", Color(0xFF0D9488), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u195_l7"),
+                PathNode("u195_n8", "Kuis Cerita Bab 195", Color(0xFF0D9488), NodeIconType.BOOK, isCompleted = false, lessonId = "u195_l1"),
+                PathNode("u195_n9", "Review & Checkpoint Bab 195", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u195_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u195_l1",
+                    title = "Mendengarkan, Menyetujui & Melepaskan Beban",
+                    subtitle = "Kosakata 倾听, 认同, 释放",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 倾听, 认同, 释放.",
+                    newWords = listOf(
+                        Word("w195_1", "倾听", "qīngtīng", "mendengarkan dengan saksama", "Kosakata", "学会倾听是沟通的第一步", "Xuéhuì qīngtīng shì gōutōng de dìyī bù", "Belajar mendengarkan adalah langkah pertama komunikasi."),
+                        Word("w195_2", "认同", "rèntóng", "setuju / mengakui", "Kosakata", "跑步可以帮我释放工作压力", "Pǎobù kěyǐ bāng wǒ shìfàng gōngzuò yālì", "Berlari bisa membantuku melepaskan tekanan kerja."),
+                        Word("w195_3", "释放", "shìfàng", "melepaskan (tekanan/energi)", "Kosakata", "跑步可以帮我释放工作压力", "Pǎobù kěyǐ bāng wǒ shìfàng gōngzuò yālì", "Berlari bisa membantuku melepaskan tekanan kerja.")
+                    ),
+                    exercises = bab195Stage1Part1Exercises,
+                    exercisesPart1 = bab195Stage1Part1Exercises,
+                    exercisesPart2 = bab195Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l2",
+                    title = "Dengan Hati, Cermat & Khusus",
+                    subtitle = "Kosakata 用心, 精心, 特意",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 用心, 精心, 特意.",
+                    newWords = listOf(
+                        Word("w195_4", "用心", "yòngxīn", "dengan sepenuh hati", "Kosakata", "只要用心做事就会有收获", "Zhǐyào yòngxīn zuò shì jiù huì yǒu shōuhuò", "Asal bekerja sepenuh hati pasti akan ada hasil."),
+                        Word("w195_5", "精心", "jīngxīn", "dengan cermat / penuh perhatian", "Kosakata", "他特意绕路给我买了奶茶", "Tā tèyì ràolù gěi wǒ mǎi le nǎichá", "Dia khusus memutar jalan untuk membelikanku milk tea."),
+                        Word("w195_6", "特意", "tèyì", "khusus / sengaja", "Kosakata", "他特意绕路给我买了奶茶", "Tā tèyì ràolù gěi wǒ mǎi le nǎichá", "Dia khusus memutar jalan untuk membelikanku milk tea.")
+                    ),
+                    exercises = bab195Stage2Part1Exercises,
+                    exercisesPart1 = bab195Stage2Part1Exercises,
+                    exercisesPart2 = bab195Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l3",
+                    title = "Mengurai, Menjawab & Memulihkan",
+                    subtitle = "Kosakata 解, 解答, 还原",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 解, 解答, 还原.",
+                    newWords = listOf(
+                        Word("w195_7", "解", "jiě", "mengurai / memecahkan", "Kosakata", "这道数学题我终于解出来了", "Zhè dào shùxué tí wǒ zhōngyú jiě chūlái le", "Soal matematika ini akhirnya berhasil kupecahkan."),
+                        Word("w195_8", "解答", "jiědá", "menjawab / menjelaskan", "Kosakata", "请把魔方还原成原来的样子", "Qǐng bǎ mófāng huányuán chéng yuánlái de yàngzi", "Tolong kembalikan rubik ke bentuk semula."),
+                        Word("w195_9", "还原", "huányuán", "mengembalikan ke semula", "Kosakata", "请把魔方还原成原来的样子", "Qǐng bǎ mófāng huányuán chéng yuánlái de yàngzi", "Tolong kembalikan rubik ke bentuk semula.")
+                    ),
+                    exercises = bab195Stage3Part1Exercises,
+                    exercisesPart1 = bab195Stage3Part1Exercises,
+                    exercisesPart2 = bab195Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l4",
+                    title = "Bersama, Jauh & Sangat Cepat",
+                    subtitle = "Kosakata 一同, 遥远, 飞速",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 一同, 遥远, 飞速.",
+                    newWords = listOf(
+                        Word("w195_10", "一同", "yìtóng", "bersama-sama", "Kosakata", "明天我们一同去机场接他吧", "Míngtiān wǒmen yìtóng qù jīchǎng jiē tā ba", "Besok ayo kita bersama-sama menjemputnya di bandara."),
+                        Word("w195_11", "遥远", "yáoyuǎn", "jauh sekali", "Kosakata", "近年来科技发展非常飞速", "Jìn nián lái kējì fāzhǎn fēicháng fēisù", "Beberapa tahun terakhir teknologi berkembang sangat pesat."),
+                        Word("w195_12", "飞速", "fēisù", "melaju sangat cepat", "Kosakata", "近年来科技发展非常飞速", "Jìn nián lái kējì fāzhǎn fēicháng fēisù", "Beberapa tahun terakhir teknologi berkembang sangat pesat.")
+                    ),
+                    exercises = bab195Stage4Part1Exercises,
+                    exercisesPart1 = bab195Stage4Part1Exercises,
+                    exercisesPart2 = bab195Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l5",
+                    title = "Bersusah Payah, Melibatkan & Korban",
+                    subtitle = "Kosakata 好容易, 涉及, 伤亡",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 好容易, 涉及, 伤亡.",
+                    newWords = listOf(
+                        Word("w195_13", "好容易", "hǎoróngyì", "dengan susah payah akhirnya", "Kosakata", "我好容易才抢到演唱会门票", "Wǒ hǎoróngyì cái qiǎng dào yǎnchànghuì ménpiào", "Dengan susah payah akhirnya saya dapat tiket konser."),
+                        Word("w195_14", "涉及", "shèjí", "menyangkut / melibatkan", "Kosakata", "幸好这次地震没有造成人员伤亡", "Xìnghǎo zhè cì dìzhèn méiyǒu zàochéng rényuán shāngwáng", "Untungnya gempa kali ini tidak menimbulkan korban jiwa."),
+                        Word("w195_15", "伤亡", "shāngwáng", "korban luka dan jiwa", "Kosakata", "幸好这次地震没有造成人员伤亡", "Xìnghǎo zhè cì dìzhèn méiyǒu zàochéng rényuán shāngwáng", "Untungnya gempa kali ini tidak menimbulkan korban jiwa.")
+                    ),
+                    exercises = bab195Stage5Part1Exercises,
+                    exercisesPart1 = bab195Stage5Part1Exercises,
+                    exercisesPart2 = bab195Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l6",
+                    title = "Dekapan, Hamil & Menopang dengan Dua Tangan",
+                    subtitle = "Kosakata 怀, 怀孕, 捧",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 怀, 怀孕, 捧.",
+                    newWords = listOf(
+                        Word("w195_16", "怀", "huái", "pelukan / mengandung / menyimpan rasa", "Kosakata", "小猫舒服地睡在我怀里", "Xiǎomāo shūfu de shuì zài wǒ huái lǐ", "Anak kucing tidur nyaman di pelukanku."),
+                        Word("w195_17", "怀孕", "huáiyùn", "hamil", "Kosakata", "她手里捧着一束鲜花", "Tā shǒu lǐ pěng zhe yí shù xiānhuā", "Di tangannya dia memegang seikat bunga segar."),
+                        Word("w195_18", "捧", "pěng", "memegang dengan kedua tangan", "Kosakata", "她手里捧着一束鲜花", "Tā shǒu lǐ pěng zhe yí shù xiānhuā", "Di tangannya dia memegang seikat bunga segar.")
+                    ),
+                    exercises = bab195Stage6Part1Exercises,
+                    exercisesPart1 = bab195Stage6Part1Exercises,
+                    exercisesPart2 = bab195Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u195_l7",
+                    title = "Nenek & Tegas / Keras",
+                    subtitle = "Kosakata 老太太, 狠",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 老太太, 狠.",
+                    newWords = listOf(
+                        Word("w195_19", "老太太", "lǎotàitai", "nenek / ibu tua", "Kosakata", "公交车上我给一位老太太让了座", "Gōngjiāochē shàng wǒ gěi yí wèi lǎotàitai ràng le zuò", "Di bus saya memberi tempat duduk pada seorang nenek."),
+                        Word("w195_20", "狠", "hěn", "tegas / tega / kejam", "Kosakata", "那位老太太的笑容特别慈祥", "Nà wèi lǎotàitai de xiàoróng tèbié cíxiáng", "Senyuman nenek itu sangat ramah dan hangat.")
+                    ),
+                    exercises = bab195Stage7Part1Exercises,
+                    exercisesPart1 = bab195Stage7Part1Exercises,
+                    exercisesPart2 = bab195Stage7Part2Exercises
+                )
+            )
         )
     )
 }

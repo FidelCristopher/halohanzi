@@ -166,23 +166,7 @@ val hsk6UnitsPart2: List<UnitCourse> by lazy {{
 '''
         with open(os.path.join(REPO_DIR, "Hsk6UnitsDataPart2.kt"), "w", encoding="utf-8") as f:
             f.write(p2_code)
-        agg_expr = "hsk6UnitsPart1 + hsk6UnitsPart2"
-    else:
-        agg_expr = "hsk6UnitsPart1"
 
-    agg_code = f'''package com.example.chineselearning.data.repository
-
-import com.example.chineselearning.data.model.UnitCourse
-
-/**
- * Aggregated HaloHanzi New HSK 6 Units (Bab 186 - Bab 275).
- */
-val hsk6Units: List<UnitCourse> by lazy {{
-    {agg_expr}
-}}
-'''
-    with open(os.path.join(REPO_DIR, "Hsk6UnitsData.kt"), "w", encoding="utf-8") as f:
-        f.write(agg_code)
 
 
 def main():
