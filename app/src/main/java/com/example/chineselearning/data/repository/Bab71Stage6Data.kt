@@ -168,7 +168,7 @@ val bab71Stage6Part2Exercises = listOf(
         correctAnswer = "Jumlah sedikit",
         audioToSpeak = "少量",
         pictureOptions = listOf(
-            PictureOption("u71_s6_p2_opt2_1", "Jumlah sedikit", "", R.drawable.art_person_murid, true),
+            PictureOption("u71_s6_p2_opt2_1", "Jumlah sedikit", "", R.drawable.art_body_height, true),
             PictureOption("u71_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u71_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u71_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

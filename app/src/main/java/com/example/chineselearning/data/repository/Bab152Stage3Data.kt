@@ -17,7 +17,7 @@ val bab152Stage3Part1Exercises = listOf(
         correctAnswer = "Mengukur",
         audioToSpeak = "测",
         pictureOptions = listOf(
-            PictureOption("u152_s3_p1_opt1_1", "Mengukur", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u152_s3_p1_opt1_1", "Mengukur", "", R.drawable.art_body_height, true),
             PictureOption("u152_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u152_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u152_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab152Stage3Part1Exercises = listOf(
         correctAnswer = "Kadar / kandungan",
         audioToSpeak = "含量",
         pictureOptions = listOf(
-            PictureOption("u152_s3_p1_opt2_1", "Kadar / kandungan", "", R.drawable.art_pos_in, true),
+            PictureOption("u152_s3_p1_opt2_1", "Kadar / kandungan", "", R.drawable.art_body_height, true),
             PictureOption("u152_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u152_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u152_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab152Stage3Part2Exercises = listOf(
         correctAnswer = "Kadar / kandungan",
         audioToSpeak = "含量",
         pictureOptions = listOf(
-            PictureOption("u152_s3_p2_opt1_1", "Kadar / kandungan", "", R.drawable.art_pos_in, true),
+            PictureOption("u152_s3_p2_opt1_1", "Kadar / kandungan", "", R.drawable.art_body_height, true),
             PictureOption("u152_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u152_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u152_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

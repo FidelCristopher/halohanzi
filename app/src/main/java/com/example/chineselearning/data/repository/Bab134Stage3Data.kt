@@ -34,7 +34,7 @@ val bab134Stage3Part1Exercises = listOf(
         correctAnswer = "tumbuh, berkembang",
         audioToSpeak = "生长",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p1_opt2_1", "tumbuh, berkembang", "", R.drawable.art_person_murid, true),
+            PictureOption("u134_s3_p1_opt2_1", "tumbuh, berkembang", "", R.drawable.art_body_height, true),
             PictureOption("u134_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u134_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u134_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab134Stage3Part2Exercises = listOf(
         correctAnswer = "tumbuh, berkembang",
         audioToSpeak = "生长",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p2_opt1_1", "tumbuh, berkembang", "", R.drawable.art_person_murid, true),
+            PictureOption("u134_s3_p2_opt1_1", "tumbuh, berkembang", "", R.drawable.art_body_height, true),
             PictureOption("u134_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u134_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u134_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab134Stage3Part2Exercises = listOf(
         correctAnswer = "memperpanjang",
         audioToSpeak = "延长",
         pictureOptions = listOf(
-            PictureOption("u134_s3_p2_opt2_1", "memperpanjang", "", R.drawable.art_rel_couple, true),
+            PictureOption("u134_s3_p2_opt2_1", "memperpanjang", "", R.drawable.art_body_height, true),
             PictureOption("u134_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u134_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -34,7 +34,7 @@ val bab219Stage4Part1Exercises = listOf(
         correctAnswer = "sering / kerap sekali",
         audioToSpeak = "频繁",
         pictureOptions = listOf(
-            PictureOption("u219_s4_p1_opt2_1", "sering / kerap sekali", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u219_s4_p1_opt2_1", "sering / kerap sekali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u219_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u219_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u219_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab219Stage4Part2Exercises = listOf(
         correctAnswer = "sering / kerap sekali",
         audioToSpeak = "频繁",
         pictureOptions = listOf(
-            PictureOption("u219_s4_p2_opt1_1", "sering / kerap sekali", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u219_s4_p2_opt1_1", "sering / kerap sekali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u219_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u219_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u219_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab101Stage5Part1Exercises = listOf(
         correctAnswer = "Mengulangi / sekali lagi",
         audioToSpeak = "重",
         pictureOptions = listOf(
-            PictureOption("u101_s5_p1_opt1_1", "Mengulangi / sekali lagi", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u101_s5_p1_opt1_1", "Mengulangi / sekali lagi", "", R.drawable.art_body_height, true),
             PictureOption("u101_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u101_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u101_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

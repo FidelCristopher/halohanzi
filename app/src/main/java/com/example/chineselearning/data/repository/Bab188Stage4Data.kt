@@ -168,7 +168,7 @@ val bab188Stage4Part2Exercises = listOf(
         correctAnswer = "membosankan / kering",
         audioToSpeak = "枯燥",
         pictureOptions = listOf(
-            PictureOption("u188_s4_p2_opt2_1", "membosankan / kering", "", R.drawable.art_weather_hot, true),
+            PictureOption("u188_s4_p2_opt2_1", "membosankan / kering", "", R.drawable.art_expr_sigh, true),
             PictureOption("u188_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u188_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u188_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

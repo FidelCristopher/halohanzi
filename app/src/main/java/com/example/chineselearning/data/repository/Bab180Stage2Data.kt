@@ -17,7 +17,7 @@ val bab180Stage2Part1Exercises = listOf(
         correctAnswer = "jumlah, kuantitas",
         audioToSpeak = "量",
         pictureOptions = listOf(
-            PictureOption("u180_s2_p1_opt1_1", "jumlah, kuantitas", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u180_s2_p1_opt1_1", "jumlah, kuantitas", "", R.drawable.art_body_height, true),
             PictureOption("u180_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u180_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u180_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

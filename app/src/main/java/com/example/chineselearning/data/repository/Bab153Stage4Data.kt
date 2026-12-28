@@ -34,7 +34,7 @@ val bab153Stage4Part1Exercises = listOf(
         correctAnswer = "Datar / rata",
         audioToSpeak = "平",
         pictureOptions = listOf(
-            PictureOption("u153_s4_p1_opt2_1", "Datar / rata", "", R.drawable.art_log_question, true),
+            PictureOption("u153_s4_p1_opt2_1", "Datar / rata", "", R.drawable.art_digi_internet, true),
             PictureOption("u153_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u153_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u153_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab153Stage4Part2Exercises = listOf(
         correctAnswer = "Datar / rata",
         audioToSpeak = "平",
         pictureOptions = listOf(
-            PictureOption("u153_s4_p2_opt1_1", "Datar / rata", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u153_s4_p2_opt1_1", "Datar / rata", "", R.drawable.art_digi_internet, true),
             PictureOption("u153_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u153_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u153_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

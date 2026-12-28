@@ -17,7 +17,7 @@ val bab84Stage7Part1Exercises = listOf(
         correctAnswer = "Jumlah besar",
         audioToSpeak = "大量",
         pictureOptions = listOf(
-            PictureOption("u84_s7_p1_opt1_1", "Jumlah besar", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u84_s7_p1_opt1_1", "Jumlah besar", "", R.drawable.art_body_height, true),
             PictureOption("u84_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u84_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u84_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab84Stage7Part1Exercises = listOf(
         correctAnswer = "Umum / meluas",
         audioToSpeak = "普遍",
         pictureOptions = listOf(
-            PictureOption("u84_s7_p1_opt2_1", "Umum / meluas", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u84_s7_p1_opt2_1", "Umum / meluas", "", R.drawable.art_work_clipboard, true),
             PictureOption("u84_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u84_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u84_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab84Stage7Part2Exercises = listOf(
         correctAnswer = "Umum / meluas",
         audioToSpeak = "普遍",
         pictureOptions = listOf(
-            PictureOption("u84_s7_p2_opt1_1", "Umum / meluas", "", R.drawable.art_digi_internet, true),
+            PictureOption("u84_s7_p2_opt1_1", "Umum / meluas", "", R.drawable.art_work_clipboard, true),
             PictureOption("u84_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u84_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u84_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

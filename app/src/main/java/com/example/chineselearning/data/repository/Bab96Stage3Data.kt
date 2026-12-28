@@ -34,7 +34,7 @@ val bab96Stage3Part1Exercises = listOf(
         correctAnswer = "Normal / teratur",
         audioToSpeak = "正常",
         pictureOptions = listOf(
-            PictureOption("u96_s3_p1_opt2_1", "Normal / teratur", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u96_s3_p1_opt2_1", "Normal / teratur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u96_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u96_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u96_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab96Stage3Part2Exercises = listOf(
         correctAnswer = "Normal / teratur",
         audioToSpeak = "正常",
         pictureOptions = listOf(
-            PictureOption("u96_s3_p2_opt1_1", "Normal / teratur", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u96_s3_p2_opt1_1", "Normal / teratur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u96_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u96_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u96_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

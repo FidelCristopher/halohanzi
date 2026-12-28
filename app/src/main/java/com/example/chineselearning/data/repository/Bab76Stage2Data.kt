@@ -168,7 +168,7 @@ val bab76Stage2Part2Exercises = listOf(
         correctAnswer = "Belanja daring",
         audioToSpeak = "网购",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p2_opt2_1", "Belanja daring", "", R.drawable.art_digi_internet, true),
+            PictureOption("u76_s2_p2_opt2_1", "Belanja daring", "", R.drawable.art_yuan_currency, true),
             PictureOption("u76_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u76_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u76_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -168,7 +168,7 @@ val bab215Stage4Part2Exercises = listOf(
         correctAnswer = "akhir / penutup cerita",
         audioToSpeak = "结尾",
         pictureOptions = listOf(
-            PictureOption("u215_s4_p2_opt2_1", "akhir / penutup cerita", "", R.drawable.art_cal_today, true),
+            PictureOption("u215_s4_p2_opt2_1", "akhir / penutup cerita", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u215_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u215_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u215_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

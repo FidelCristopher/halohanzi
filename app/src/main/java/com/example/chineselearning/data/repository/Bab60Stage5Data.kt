@@ -34,7 +34,7 @@ val bab60Stage5Part1Exercises = listOf(
         correctAnswer = "Menerima",
         audioToSpeak = "接受",
         pictureOptions = listOf(
-            PictureOption("u60_s5_p1_opt2_1", "Menerima", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u60_s5_p1_opt2_1", "Menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u60_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u60_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u60_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab60Stage5Part2Exercises = listOf(
         correctAnswer = "Menerima",
         audioToSpeak = "接受",
         pictureOptions = listOf(
-            PictureOption("u60_s5_p2_opt1_1", "Menerima", "", R.drawable.art_edu_school, true),
+            PictureOption("u60_s5_p2_opt1_1", "Menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u60_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u60_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u60_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

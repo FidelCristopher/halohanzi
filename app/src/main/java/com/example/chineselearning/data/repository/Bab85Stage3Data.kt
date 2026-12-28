@@ -34,7 +34,7 @@ val bab85Stage3Part1Exercises = listOf(
         correctAnswer = "Provinsi",
         audioToSpeak = "省",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p1_opt2_1", "Provinsi", "", R.drawable.art_digi_camera, true),
+            PictureOption("u85_s3_p1_opt2_1", "Provinsi", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u85_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u85_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Provinsi",
         audioToSpeak = "省",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_opt1_1", "Provinsi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u85_s3_p2_opt1_1", "Provinsi", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u85_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u85_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Distrik / wilayah",
         audioToSpeak = "区",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u85_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u85_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

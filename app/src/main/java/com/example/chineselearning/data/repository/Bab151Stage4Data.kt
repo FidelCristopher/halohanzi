@@ -34,7 +34,7 @@ val bab151Stage4Part1Exercises = listOf(
         correctAnswer = "Mendaftar akun / registrasi",
         audioToSpeak = "注册",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p1_opt2_1", "Mendaftar akun / registrasi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u151_s4_p1_opt2_1", "Mendaftar akun / registrasi", "", R.drawable.art_work_clipboard, true),
             PictureOption("u151_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u151_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u151_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab151Stage4Part2Exercises = listOf(
         correctAnswer = "Mendaftar akun / registrasi",
         audioToSpeak = "注册",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt1_1", "Mendaftar akun / registrasi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u151_s4_p2_opt1_1", "Mendaftar akun / registrasi", "", R.drawable.art_work_clipboard, true),
             PictureOption("u151_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u151_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u151_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

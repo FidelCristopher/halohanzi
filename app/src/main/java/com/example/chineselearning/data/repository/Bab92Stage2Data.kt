@@ -17,7 +17,7 @@ val bab92Stage2Part1Exercises = listOf(
         correctAnswer = "Novel / fiksi",
         audioToSpeak = "小说",
         pictureOptions = listOf(
-            PictureOption("u92_s2_p1_opt1_1", "Novel / fiksi", "", R.drawable.art_body_mouth, true),
+            PictureOption("u92_s2_p1_opt1_1", "Novel / fiksi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u92_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u92_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u92_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

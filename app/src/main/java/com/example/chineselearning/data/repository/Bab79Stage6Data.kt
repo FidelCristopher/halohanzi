@@ -17,7 +17,7 @@ val bab79Stage6Part1Exercises = listOf(
         correctAnswer = "Bumi",
         audioToSpeak = "地球",
         pictureOptions = listOf(
-            PictureOption("u79_s6_p1_opt1_1", "Bumi", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u79_s6_p1_opt1_1", "Bumi", "", R.drawable.art_tour_travel, true),
             PictureOption("u79_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u79_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u79_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

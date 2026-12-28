@@ -17,7 +17,7 @@ val bab100Stage7Part1Exercises = listOf(
         correctAnswer = "Akan / dengan",
         audioToSpeak = "将",
         pictureOptions = listOf(
-            PictureOption("u100_s7_p1_opt1_1", "Akan / dengan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u100_s7_p1_opt1_1", "Akan / dengan", "", R.drawable.art_gram_future, true),
             PictureOption("u100_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u100_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u100_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

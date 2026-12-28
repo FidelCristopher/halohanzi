@@ -17,7 +17,7 @@ val bab77Stage1Part1Exercises = listOf(
         correctAnswer = "Alamat",
         audioToSpeak = "地址",
         pictureOptions = listOf(
-            PictureOption("u77_s1_p1_opt1_1", "Alamat", "", R.drawable.art_nature_flower, true),
+            PictureOption("u77_s1_p1_opt1_1", "Alamat", "", R.drawable.art_tour_travel, true),
             PictureOption("u77_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u77_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u77_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

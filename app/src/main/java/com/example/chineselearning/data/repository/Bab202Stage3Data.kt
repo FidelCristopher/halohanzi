@@ -17,7 +17,7 @@ val bab202Stage3Part1Exercises = listOf(
         correctAnswer = "mengumpulkan (sampel/data)",
         audioToSpeak = "采集",
         pictureOptions = listOf(
-            PictureOption("u202_s3_p1_opt1_1", "mengumpulkan (sampel/data)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u202_s3_p1_opt1_1", "mengumpulkan (sampel/data)", "", R.drawable.art_digi_internet, true),
             PictureOption("u202_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u202_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u202_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

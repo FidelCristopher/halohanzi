@@ -17,7 +17,7 @@ val bab136Stage3Part1Exercises = listOf(
         correctAnswer = "daratan",
         audioToSpeak = "陆地",
         pictureOptions = listOf(
-            PictureOption("u136_s3_p1_opt1_1", "daratan", "", R.drawable.art_edu_study, true),
+            PictureOption("u136_s3_p1_opt1_1", "daratan", "", R.drawable.art_tour_travel, true),
             PictureOption("u136_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u136_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u136_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

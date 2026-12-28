@@ -17,7 +17,7 @@ val bab68Stage1Part1Exercises = listOf(
         correctAnswer = "Departemen / divisi",
         audioToSpeak = "部门",
         pictureOptions = listOf(
-            PictureOption("u68_s1_p1_opt1_1", "Departemen / divisi", "", R.drawable.art_pos_in, true),
+            PictureOption("u68_s1_p1_opt1_1", "Departemen / divisi", "", R.drawable.art_tour_travel, true),
             PictureOption("u68_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u68_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u68_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab224Stage4Part1Exercises = listOf(
         correctAnswer = "membangun kembali",
         audioToSpeak = "重建",
         pictureOptions = listOf(
-            PictureOption("u224_s4_p1_opt1_1", "membangun kembali", "", R.drawable.art_fam_home, true),
+            PictureOption("u224_s4_p1_opt1_1", "membangun kembali", "", R.drawable.art_body_height, true),
             PictureOption("u224_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u224_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u224_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

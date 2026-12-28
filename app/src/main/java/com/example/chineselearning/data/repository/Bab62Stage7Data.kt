@@ -34,7 +34,7 @@ val bab62Stage7Part1Exercises = listOf(
         correctAnswer = "Sekalian / mumpung",
         audioToSpeak = "顺便",
         pictureOptions = listOf(
-            PictureOption("u62_s7_p1_opt2_1", "Sekalian / mumpung", "", R.drawable.art_fam_home, true),
+            PictureOption("u62_s7_p1_opt2_1", "Sekalian / mumpung", "", R.drawable.art_trans_go, true),
             PictureOption("u62_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u62_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u62_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab62Stage7Part2Exercises = listOf(
         correctAnswer = "Sekalian / mumpung",
         audioToSpeak = "顺便",
         pictureOptions = listOf(
-            PictureOption("u62_s7_p2_opt1_1", "Sekalian / mumpung", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u62_s7_p2_opt1_1", "Sekalian / mumpung", "", R.drawable.art_trans_go, true),
             PictureOption("u62_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u62_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u62_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

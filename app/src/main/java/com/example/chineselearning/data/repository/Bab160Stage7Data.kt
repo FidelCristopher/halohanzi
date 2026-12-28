@@ -17,7 +17,7 @@ val bab160Stage7Part1Exercises = listOf(
         correctAnswer = "Mendorong / memajukan",
         audioToSpeak = "促进",
         pictureOptions = listOf(
-            PictureOption("u160_s7_p1_opt1_1", "Mendorong / memajukan", "", R.drawable.art_pos_in, true),
+            PictureOption("u160_s7_p1_opt1_1", "Mendorong / memajukan", "", R.drawable.art_trans_go, true),
             PictureOption("u160_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u160_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u160_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab215Stage6Part1Exercises = listOf(
         correctAnswer = "berbuah / menghasilkan",
         audioToSpeak = "结",
         pictureOptions = listOf(
-            PictureOption("u215_s6_p1_opt1_1", "berbuah / menghasilkan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u215_s6_p1_opt1_1", "berbuah / menghasilkan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u215_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u215_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u215_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab215Stage6Part1Exercises = listOf(
         correctAnswer = "benda / objek fisik",
         audioToSpeak = "物体",
         pictureOptions = listOf(
-            PictureOption("u215_s6_p1_opt2_1", "benda / objek fisik", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u215_s6_p1_opt2_1", "benda / objek fisik", "", R.drawable.art_med_healthy, true),
             PictureOption("u215_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u215_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u215_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab215Stage6Part2Exercises = listOf(
         correctAnswer = "benda / objek fisik",
         audioToSpeak = "物体",
         pictureOptions = listOf(
-            PictureOption("u215_s6_p2_opt1_1", "benda / objek fisik", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u215_s6_p2_opt1_1", "benda / objek fisik", "", R.drawable.art_med_healthy, true),
             PictureOption("u215_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u215_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u215_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -168,7 +168,7 @@ val bab151Stage2Part2Exercises = listOf(
         correctAnswer = "Menghayati / memahami",
         audioToSpeak = "体会",
         pictureOptions = listOf(
-            PictureOption("u151_s2_p2_opt2_1", "Menghayati / memahami", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u151_s2_p2_opt2_1", "Menghayati / memahami", "", R.drawable.art_med_healthy, true),
             PictureOption("u151_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u151_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u151_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

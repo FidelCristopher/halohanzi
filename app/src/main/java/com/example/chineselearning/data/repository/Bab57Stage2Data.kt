@@ -168,7 +168,7 @@ val bab57Stage2Part2Exercises = listOf(
         correctAnswer = "Menghormati",
         audioToSpeak = "尊重",
         pictureOptions = listOf(
-            PictureOption("u57_s2_p2_opt2_1", "Menghormati", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u57_s2_p2_opt2_1", "Menghormati", "", R.drawable.art_body_height, true),
             PictureOption("u57_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u57_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u57_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

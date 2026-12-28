@@ -34,7 +34,7 @@ val bab164Stage7Part1Exercises = listOf(
         correctAnswer = "Menargetkan / terhadap",
         audioToSpeak = "针对",
         pictureOptions = listOf(
-            PictureOption("u164_s7_p1_opt2_1", "Menargetkan / terhadap", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u164_s7_p1_opt2_1", "Menargetkan / terhadap", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u164_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u164_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u164_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab164Stage7Part2Exercises = listOf(
         correctAnswer = "Menargetkan / terhadap",
         audioToSpeak = "针对",
         pictureOptions = listOf(
-            PictureOption("u164_s7_p2_opt1_1", "Menargetkan / terhadap", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u164_s7_p2_opt1_1", "Menargetkan / terhadap", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u164_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u164_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u164_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

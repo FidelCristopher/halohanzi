@@ -168,7 +168,7 @@ val bab91Stage6Part2Exercises = listOf(
         correctAnswer = "Berperan / memberikan efek",
         audioToSpeak = "起到",
         pictureOptions = listOf(
-            PictureOption("u91_s6_p2_opt2_1", "Berperan / memberikan efek", "", R.drawable.art_etq_gift, true),
+            PictureOption("u91_s6_p2_opt2_1", "Berperan / memberikan efek", "", R.drawable.art_work_clipboard, true),
             PictureOption("u91_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u91_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u91_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

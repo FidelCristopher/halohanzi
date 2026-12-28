@@ -34,7 +34,7 @@ val bab118Stage2Part1Exercises = listOf(
         correctAnswer = "Buah",
         audioToSpeak = "果实",
         pictureOptions = listOf(
-            PictureOption("u118_s2_p1_opt2_1", "Buah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u118_s2_p1_opt2_1", "Buah", "", R.drawable.art_eval_trophy, true),
             PictureOption("u118_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u118_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u118_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,7 +150,7 @@ val bab118Stage2Part2Exercises = listOf(
         correctAnswer = "Buah",
         audioToSpeak = "果实",
         pictureOptions = listOf(
-            PictureOption("u118_s2_p2_opt1_1", "Buah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u118_s2_p2_opt1_1", "Buah", "", R.drawable.art_eval_trophy, true),
             PictureOption("u118_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u118_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u118_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

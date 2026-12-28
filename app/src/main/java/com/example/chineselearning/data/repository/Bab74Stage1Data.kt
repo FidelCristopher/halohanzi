@@ -17,7 +17,7 @@ val bab74Stage1Part1Exercises = listOf(
         correctAnswer = "Kualitas / mutu",
         audioToSpeak = "质量",
         pictureOptions = listOf(
-            PictureOption("u74_s1_p1_opt1_1", "Kualitas / mutu", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u74_s1_p1_opt1_1", "Kualitas / mutu", "", R.drawable.art_body_height, true),
             PictureOption("u74_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u74_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u74_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

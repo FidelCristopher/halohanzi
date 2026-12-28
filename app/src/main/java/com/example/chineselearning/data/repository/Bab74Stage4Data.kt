@@ -34,7 +34,7 @@ val bab74Stage4Part1Exercises = listOf(
         correctAnswer = "Mengukur",
         audioToSpeak = "量",
         pictureOptions = listOf(
-            PictureOption("u74_s4_p1_opt2_1", "Mengukur", "", R.drawable.art_etq_gift, true),
+            PictureOption("u74_s4_p1_opt2_1", "Mengukur", "", R.drawable.art_body_height, true),
             PictureOption("u74_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u74_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u74_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab74Stage4Part2Exercises = listOf(
         correctAnswer = "Mengukur",
         audioToSpeak = "量",
         pictureOptions = listOf(
-            PictureOption("u74_s4_p2_opt1_1", "Mengukur", "", R.drawable.art_gram_future, true),
+            PictureOption("u74_s4_p2_opt1_1", "Mengukur", "", R.drawable.art_body_height, true),
             PictureOption("u74_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u74_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u74_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

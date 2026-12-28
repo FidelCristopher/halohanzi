@@ -34,7 +34,7 @@ val bab59Stage7Part1Exercises = listOf(
         correctAnswer = "Akan segera",
         audioToSpeak = "将要",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p1_opt2_1", "Akan segera", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u59_s7_p1_opt2_1", "Akan segera", "", R.drawable.art_gram_future, true),
             PictureOption("u59_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u59_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u59_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -150,7 +150,7 @@ val bab59Stage7Part2Exercises = listOf(
         correctAnswer = "Akan segera",
         audioToSpeak = "将要",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p2_opt1_1", "Akan segera", "", R.drawable.art_etq_gift, true),
+            PictureOption("u59_s7_p2_opt1_1", "Akan segera", "", R.drawable.art_gram_future, true),
             PictureOption("u59_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u59_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u59_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

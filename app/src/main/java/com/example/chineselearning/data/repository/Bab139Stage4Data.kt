@@ -168,7 +168,7 @@ val bab139Stage4Part2Exercises = listOf(
         correctAnswer = "hidup, menarik, ekspresif",
         audioToSpeak = "生动",
         pictureOptions = listOf(
-            PictureOption("u139_s4_p2_opt2_1", "hidup, menarik, ekspresif", "", R.drawable.art_nature_bird, true),
+            PictureOption("u139_s4_p2_opt2_1", "hidup, menarik, ekspresif", "", R.drawable.art_trans_go, true),
             PictureOption("u139_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u139_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u139_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

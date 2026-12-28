@@ -17,7 +17,7 @@ val bab112Stage8Part1Exercises = listOf(
         correctAnswer = "Mengulang",
         audioToSpeak = "重复",
         pictureOptions = listOf(
-            PictureOption("u112_s8_p1_opt1_1", "Mengulang", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u112_s8_p1_opt1_1", "Mengulang", "", R.drawable.art_body_height, true),
             PictureOption("u112_s8_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u112_s8_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u112_s8_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

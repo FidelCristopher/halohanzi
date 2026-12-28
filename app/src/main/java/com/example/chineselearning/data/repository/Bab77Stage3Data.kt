@@ -34,7 +34,7 @@ val bab77Stage3Part1Exercises = listOf(
         correctAnswer = "Mengulang dari awal",
         audioToSpeak = "重新",
         pictureOptions = listOf(
-            PictureOption("u77_s3_p1_opt2_1", "Mengulang dari awal", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u77_s3_p1_opt2_1", "Mengulang dari awal", "", R.drawable.art_body_height, true),
             PictureOption("u77_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u77_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u77_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab77Stage3Part2Exercises = listOf(
         correctAnswer = "Mengulang dari awal",
         audioToSpeak = "重新",
         pictureOptions = listOf(
-            PictureOption("u77_s3_p2_opt1_1", "Mengulang dari awal", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u77_s3_p2_opt1_1", "Mengulang dari awal", "", R.drawable.art_body_height, true),
             PictureOption("u77_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u77_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u77_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab105Stage2Part1Exercises = listOf(
         correctAnswer = "Seluruh / semua",
         audioToSpeak = "全部",
         pictureOptions = listOf(
-            PictureOption("u105_s2_p1_opt1_1", "Seluruh / semua", "", R.drawable.art_med_healthy, true),
+            PictureOption("u105_s2_p1_opt1_1", "Seluruh / semua", "", R.drawable.art_tour_travel, true),
             PictureOption("u105_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u105_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u105_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

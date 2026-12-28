@@ -17,7 +17,7 @@ val bab140Stage4Part1Exercises = listOf(
         correctAnswer = "memang, sesuai dugaan",
         audioToSpeak = "果然",
         pictureOptions = listOf(
-            PictureOption("u140_s4_p1_opt1_1", "memang, sesuai dugaan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u140_s4_p1_opt1_1", "memang, sesuai dugaan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u140_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u140_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u140_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab56Stage4Part1Exercises = listOf(
         correctAnswer = "Orang tua / wali",
         audioToSpeak = "家长",
         pictureOptions = listOf(
-            PictureOption("u56_s4_p1_opt1_1", "Orang tua / wali", "", R.drawable.art_fam_home, true),
+            PictureOption("u56_s4_p1_opt1_1", "Orang tua / wali", "", R.drawable.art_body_height, true),
             PictureOption("u56_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u56_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u56_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

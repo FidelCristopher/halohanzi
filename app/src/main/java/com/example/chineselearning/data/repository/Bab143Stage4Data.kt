@@ -168,7 +168,7 @@ val bab143Stage4Part2Exercises = listOf(
         correctAnswer = "sepanjang, menyusuri",
         audioToSpeak = "沿",
         pictureOptions = listOf(
-            PictureOption("u143_s4_p2_opt2_1", "sepanjang, menyusuri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u143_s4_p2_opt2_1", "sepanjang, menyusuri", "", R.drawable.art_body_height, true),
             PictureOption("u143_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u143_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u143_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab128Stage7Part1Exercises = listOf(
         correctAnswer = "kolektif, bersama",
         audioToSpeak = "集体",
         pictureOptions = listOf(
-            PictureOption("u128_s7_p1_opt1_1", "kolektif, bersama", "", R.drawable.art_two_friends, true),
+            PictureOption("u128_s7_p1_opt1_1", "kolektif, bersama", "", R.drawable.art_med_healthy, true),
             PictureOption("u128_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u128_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u128_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

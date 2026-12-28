@@ -168,7 +168,7 @@ val bab224Stage1Part2Exercises = listOf(
         correctAnswer = "daerah bencana",
         audioToSpeak = "灾区",
         pictureOptions = listOf(
-            PictureOption("u224_s1_p2_opt2_1", "daerah bencana", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u224_s1_p2_opt2_1", "daerah bencana", "", R.drawable.art_tour_travel, true),
             PictureOption("u224_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u224_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u224_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

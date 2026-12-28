@@ -17,7 +17,7 @@ val bab85Stage2Part1Exercises = listOf(
         correctAnswer = "Bagian utara",
         audioToSpeak = "北部",
         pictureOptions = listOf(
-            PictureOption("u85_s2_p1_opt1_1", "Bagian utara", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u85_s2_p1_opt1_1", "Bagian utara", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u85_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u85_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab85Stage2Part1Exercises = listOf(
         correctAnswer = "Bagian selatan",
         audioToSpeak = "南部",
         pictureOptions = listOf(
-            PictureOption("u85_s2_p1_opt2_1", "Bagian selatan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u85_s2_p1_opt2_1", "Bagian selatan", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u85_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u85_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab85Stage2Part2Exercises = listOf(
         correctAnswer = "Bagian selatan",
         audioToSpeak = "南部",
         pictureOptions = listOf(
-            PictureOption("u85_s2_p2_opt1_1", "Bagian selatan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u85_s2_p2_opt1_1", "Bagian selatan", "", R.drawable.art_tour_travel, true),
             PictureOption("u85_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u85_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u85_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
