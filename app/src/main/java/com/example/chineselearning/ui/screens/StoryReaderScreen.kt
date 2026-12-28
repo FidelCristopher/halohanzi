@@ -47,9 +47,9 @@ fun StoryReaderScreen(
     var activeSentenceIndex by remember { mutableStateOf(-1) }
     var isPlayingAll by remember { mutableStateOf(false) }
     var isLooping by remember { mutableStateOf(false) }
-    var speedIndex by remember { mutableStateOf(1) } // 0 = 0.7x, 1 = 1.0x, 2 = 1.2x
-    val speedValues = listOf(0.75f, 0.95f, 1.2f)
-    val speedLabels = listOf("0.8X", "1.0X", "1.2X")
+    var speedIndex by remember { mutableStateOf(1) } // 0 = 0.7X, 1 = 0.85X (default), 2 = 1.0X, 3 = 1.2X
+    val speedValues = listOf(0.60f, 0.72f, 0.82f, 1.00f)
+    val speedLabels = listOf("0.7X", "0.85X", "1.0X", "1.2X")
 
     // Comprehension Quiz State
     var showQuiz by remember { mutableStateOf(false) }
@@ -92,8 +92,10 @@ fun StoryReaderScreen(
             onDone = {
                 if (autoAdvance && isPlayingAll) {
                     coroutineScope.launch {
-                        delay(500)
-                        playSentence(index + 1, autoAdvance = true)
+                        delay(400)
+                        if (isPlayingAll) {
+                            playSentence(index + 1, autoAdvance = true)
+                        }
                     }
                 } else if (!autoAdvance) {
                     activeSentenceIndex = -1
