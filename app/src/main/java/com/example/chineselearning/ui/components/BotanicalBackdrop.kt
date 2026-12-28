@@ -13,13 +13,12 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.unit.dp
-import com.example.chineselearning.ui.theme.BotanicalLimeTop
-import com.example.chineselearning.ui.theme.BotanicalMintMid
+import com.example.chineselearning.ui.theme.OceanMistMid
+import com.example.chineselearning.ui.theme.OceanSkyTop
 
 /**
- * Shared HaloHanzi Fresh Botanical Lime-Mint ambient sky backdrop
- * featuring soft lime-mint top glow, gentle sunlit edge aura, and dreamy
- * layered pastel mint-white cloud silhouettes.
+ * Shared HaloHanzi Island Archipelago Azure Sky ambient backdrop
+ * harmonized with the HomeScreen bright azure ocean theme.
  */
 @Composable
 fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
@@ -29,9 +28,9 @@ fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
             val h = size.height
             val skyBrush = Brush.verticalGradient(
                 colorStops = arrayOf(
-                    0.0f to BotanicalLimeTop,
-                    0.26f to BotanicalMintMid,
-                    0.58f to Color(0xFFF6FCEB),
+                    0.0f to OceanSkyTop,
+                    0.26f to OceanMistMid,
+                    0.58f to Color(0xFFF2FAFF),
                     0.86f to Color.White,
                     1.0f to Color.White.copy(alpha = 0f)
                 )
@@ -46,14 +45,14 @@ fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
             val leftMistCenter = Offset(w * 0.04f, h * 0.36f)
             val leftMistRadius = (w * 0.42f).coerceAtLeast(1f)
             val leftMistBrush = Brush.radialGradient(
-                colors = listOf(Color(0x45C5EC84), Color.Transparent),
+                colors = listOf(Color(0x457DD3FC), Color.Transparent),
                 center = leftMistCenter,
                 radius = leftMistRadius
             )
             val rightMistCenter = Offset(w * 0.96f, h * 0.42f)
             val rightMistRadius = (w * 0.44f).coerceAtLeast(1f)
             val rightMistBrush = Brush.radialGradient(
-                colors = listOf(Color(0x40C5EC84), Color.Transparent),
+                colors = listOf(Color(0x407DD3FC), Color.Transparent),
                 center = rightMistCenter,
                 radius = rightMistRadius
             )
@@ -68,29 +67,29 @@ fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
                     centerX = w * 0.21f,
                     centerY = h * 0.44f,
                     scale = 1.0f,
-                    baseColor = Color(0xFFF3FBE8),
-                    shadowColor = Color(0xFFDDF0C7)
+                    baseColor = Color(0xFFF0F9FF),
+                    shadowColor = Color(0xFFD6EEFC)
                 )
                 drawBotanicalCloud(
                     centerX = w * 0.72f,
                     centerY = h * 0.56f,
                     scale = 1.25f,
-                    baseColor = Color(0xFFF4FCEB),
-                    shadowColor = Color(0xFFE0F2CC)
+                    baseColor = Color(0xFFF2FAFF),
+                    shadowColor = Color(0xFFD9F0FD)
                 )
                 drawBotanicalCloud(
                     centerX = w * 0.16f,
                     centerY = h * 0.78f,
                     scale = 1.35f,
-                    baseColor = Color(0xFFF4FAEE),
-                    shadowColor = Color(0xFFE3F2D4)
+                    baseColor = Color(0xFFF2F9FE),
+                    shadowColor = Color(0xFFDCF0FC)
                 )
                 drawBotanicalCloud(
                     centerX = w * 0.84f,
                     centerY = h * 0.86f,
                     scale = 1.1f,
-                    baseColor = Color(0xFFF3FAEC),
-                    shadowColor = Color(0xFFE1F1D0)
+                    baseColor = Color(0xFFF0F8FE),
+                    shadowColor = Color(0xFFD8EEFB)
                 )
             }
         }

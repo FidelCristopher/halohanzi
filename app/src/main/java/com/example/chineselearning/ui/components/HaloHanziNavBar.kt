@@ -31,10 +31,10 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.ui.theme.*
 
-// Fresh Botanical Floating Pill Navigation Palette
-private val ActiveNavColor = ForestBanner
-private val InactiveNavColor = Color(0xFF7D8B7B)
-private val FloatingBorderColor = BotanicalBorder
+// Island Archipelago Azure Floating Pill Navigation Palette (Harmonized with HomeScreen)
+private val ActiveNavColor = OceanDeepNav
+private val InactiveNavColor = Color(0xFF64748B)
+private val FloatingBorderColor = OceanNavBorder
 
 data class NavTabItem(
     val title: String,
@@ -84,15 +84,15 @@ fun HaloHanziNavBar(
             .padding(horizontal = 16.dp, vertical = 10.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating white pill surface with subtle forest-tinted ambient shadow
+        // Floating white pill surface with subtle ocean-tinted ambient shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
                     elevation = 16.dp,
                     shape = RoundedCornerShape(28.dp),
-                    spotColor = Color(0x221B3E13),
-                    ambientColor = Color(0x101B3E13)
+                    spotColor = Color(0x220C4A6E),
+                    ambientColor = Color(0x100C4A6E)
                 ),
             shape = RoundedCornerShape(28.dp),
             color = BotanicalSurface,
@@ -159,14 +159,14 @@ fun HaloHanziNavBar(
                                         .background(
                                             Brush.verticalGradient(
                                                 listOf(
-                                                    BotanicalMintMid.copy(alpha = 0.85f * pillAlpha),
-                                                    LeafSoftBg.copy(alpha = 0.9f * pillAlpha)
+                                                    OceanSkyTop.copy(alpha = 0.72f * pillAlpha),
+                                                    OceanSoftBg.copy(alpha = 0.92f * pillAlpha)
                                                 )
                                             )
                                         )
                                         .border(
                                             width = 1.dp,
-                                            color = LeafSoftBorder.copy(alpha = 0.75f * pillAlpha),
+                                            color = OceanSoftBorder.copy(alpha = 0.8f * pillAlpha),
                                             shape = RoundedCornerShape(15.dp)
                                         )
                                 )

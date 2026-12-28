@@ -10,6 +10,15 @@ val BotanicalSurface = Color(0xFFFFFFFF)       // Crisp frosted white card surfa
 val BotanicalBorder = Color(0xFFDCECD2)        // Delicate botanical sage hairline border
 val BotanicalCloudTint = Color(0xFFFFFFFF)     // Soft ambient cloud silhouette tint
 
+// Island Archipelago Azure Ocean Theme Palette (Harmonized Nav & Secondary Screen Headers)
+val OceanSkyTop = Color(0xFFBAE6FD)            // Sunlit azure ocean top glow matching Home ocean (#29ACE6/#56C9F5)
+val OceanMistMid = Color(0xFFE0F2FE)           // Soft transitional azure sky mist
+val OceanDeepNav = Color(0xFF0C4A6E)           // Deep ocean navy anchor for active nav icons & labels
+val OceanAccent = Color(0xFF0284C7)            // Vibrant ocean azure accent
+val OceanSoftBg = Color(0xFFE0F2FE)            // Soft azure pill background
+val OceanSoftBorder = Color(0xFF7DD3FC)        // Crisp sky-azure pill outline
+val OceanNavBorder = Color(0xFFCCE7F5)         // Delicate azure hairline border for floating bars
+
 // Deep Forest Green (Chapter Banners, Hero Cards, Active Navigation)
 val ForestDeep = Color(0xFF1A3B12)             // Deep forest anchor
 val ForestBanner = Color(0xFF1B3E13)           // Chapter banner primary surface
