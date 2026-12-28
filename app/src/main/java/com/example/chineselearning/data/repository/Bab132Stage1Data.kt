@@ -34,7 +34,7 @@ val bab132Stage1Part1Exercises = listOf(
         correctAnswer = "babak final",
         audioToSpeak = "决赛",
         pictureOptions = listOf(
-            PictureOption("u132_s1_p1_opt2_1", "babak final", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u132_s1_p1_opt2_1", "babak final", "", R.drawable.art_target_goal, true),
             PictureOption("u132_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u132_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u132_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab132Stage1Part2Exercises = listOf(
         correctAnswer = "babak final",
         audioToSpeak = "决赛",
         pictureOptions = listOf(
-            PictureOption("u132_s1_p2_opt1_1", "babak final", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u132_s1_p2_opt1_1", "babak final", "", R.drawable.art_target_goal, true),
             PictureOption("u132_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u132_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u132_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

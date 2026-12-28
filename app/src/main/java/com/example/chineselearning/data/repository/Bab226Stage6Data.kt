@@ -17,7 +17,7 @@ val bab226Stage6Part1Exercises = listOf(
         correctAnswer = "akhirnya (lega)",
         audioToSpeak = "总算",
         pictureOptions = listOf(
-            PictureOption("u226_s6_p1_opt1_1", "akhirnya (lega)", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u226_s6_p1_opt1_1", "akhirnya (lega)", "", R.drawable.art_target_goal, true),
             PictureOption("u226_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u226_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u226_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

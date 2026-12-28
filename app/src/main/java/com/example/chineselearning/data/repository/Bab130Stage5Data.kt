@@ -168,7 +168,7 @@ val bab130Stage5Part2Exercises = listOf(
         correctAnswer = "menuai, hasil",
         audioToSpeak = "收获",
         pictureOptions = listOf(
-            PictureOption("u130_s5_p2_opt2_1", "menuai, hasil", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u130_s5_p2_opt2_1", "menuai, hasil", "", R.drawable.art_target_goal, true),
             PictureOption("u130_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u130_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

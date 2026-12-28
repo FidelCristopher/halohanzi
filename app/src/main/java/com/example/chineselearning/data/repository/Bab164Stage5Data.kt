@@ -168,7 +168,7 @@ val bab164Stage5Part2Exercises = listOf(
         correctAnswer = "Mengikat / berbuah hasil",
         audioToSpeak = "结",
         pictureOptions = listOf(
-            PictureOption("u164_s5_p2_opt2_1", "Mengikat / berbuah hasil", "", R.drawable.art_body_hair, true),
+            PictureOption("u164_s5_p2_opt2_1", "Mengikat / berbuah hasil", "", R.drawable.art_target_goal, true),
             PictureOption("u164_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u164_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u164_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

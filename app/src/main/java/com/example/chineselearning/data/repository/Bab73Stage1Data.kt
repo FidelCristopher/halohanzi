@@ -168,7 +168,7 @@ val bab73Stage1Part2Exercises = listOf(
         correctAnswer = "Menghasilkan untung",
         audioToSpeak = "赚",
         pictureOptions = listOf(
-            PictureOption("u73_s1_p2_opt2_1", "Menghasilkan untung", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u73_s1_p2_opt2_1", "Menghasilkan untung", "", R.drawable.art_target_goal, true),
             PictureOption("u73_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u73_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u73_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

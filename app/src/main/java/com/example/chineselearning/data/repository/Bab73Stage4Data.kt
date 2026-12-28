@@ -34,7 +34,7 @@ val bab73Stage4Part1Exercises = listOf(
         correctAnswer = "Akhirnya / final",
         audioToSpeak = "最终",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p1_opt2_1", "Akhirnya / final", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u73_s4_p1_opt2_1", "Akhirnya / final", "", R.drawable.art_target_goal, true),
             PictureOption("u73_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u73_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u73_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab73Stage4Part2Exercises = listOf(
         correctAnswer = "Akhirnya / final",
         audioToSpeak = "最终",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p2_opt1_1", "Akhirnya / final", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u73_s4_p2_opt1_1", "Akhirnya / final", "", R.drawable.art_target_goal, true),
             PictureOption("u73_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u73_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u73_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

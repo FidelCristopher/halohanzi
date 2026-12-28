@@ -34,7 +34,7 @@ val bab164Stage6Part1Exercises = listOf(
         correctAnswer = "Menyusun / terdiri dari",
         audioToSpeak = "组成",
         pictureOptions = listOf(
-            PictureOption("u164_s6_p1_opt2_1", "Menyusun / terdiri dari", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u164_s6_p1_opt2_1", "Menyusun / terdiri dari", "", R.drawable.art_edu_author, true),
             PictureOption("u164_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u164_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u164_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab164Stage6Part2Exercises = listOf(
         correctAnswer = "Menyusun / terdiri dari",
         audioToSpeak = "组成",
         pictureOptions = listOf(
-            PictureOption("u164_s6_p2_opt1_1", "Menyusun / terdiri dari", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u164_s6_p2_opt1_1", "Menyusun / terdiri dari", "", R.drawable.art_edu_author, true),
             PictureOption("u164_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u164_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u164_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

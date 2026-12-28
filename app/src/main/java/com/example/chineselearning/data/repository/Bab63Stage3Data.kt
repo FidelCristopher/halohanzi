@@ -168,7 +168,7 @@ val bab63Stage3Part2Exercises = listOf(
         correctAnswer = "Karangan / esai",
         audioToSpeak = "作文",
         pictureOptions = listOf(
-            PictureOption("u63_s3_p2_opt2_1", "Karangan / esai", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u63_s3_p2_opt2_1", "Karangan / esai", "", R.drawable.art_edu_author, true),
             PictureOption("u63_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u63_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u63_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

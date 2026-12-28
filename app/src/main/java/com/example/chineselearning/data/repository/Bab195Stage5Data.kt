@@ -17,7 +17,7 @@ val bab195Stage5Part1Exercises = listOf(
         correctAnswer = "dengan susah payah akhirnya",
         audioToSpeak = "好容易",
         pictureOptions = listOf(
-            PictureOption("u195_s5_p1_opt1_1", "dengan susah payah akhirnya", "", R.drawable.art_body_face, true),
+            PictureOption("u195_s5_p1_opt1_1", "dengan susah payah akhirnya", "", R.drawable.art_target_goal, true),
             PictureOption("u195_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u195_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u195_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

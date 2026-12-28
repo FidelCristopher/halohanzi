@@ -168,7 +168,7 @@ val bab157Stage6Part2Exercises = listOf(
         correctAnswer = "Menyintesis / menyeluruh",
         audioToSpeak = "综合",
         pictureOptions = listOf(
-            PictureOption("u157_s6_p2_opt2_1", "Menyintesis / menyeluruh", "", R.drawable.art_weather_snow, true),
+            PictureOption("u157_s6_p2_opt2_1", "Menyintesis / menyeluruh", "", R.drawable.art_edu_author, true),
             PictureOption("u157_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u157_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u157_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

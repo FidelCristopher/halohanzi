@@ -33,6 +33,8 @@ SEMANTIC_RULES = [
     ("art_social_party", ["acara kumpul", "reuni", "pesta", "jamuan", "hadirin", "kencan", "janji temu", "ramai"], ["聚会", "宴会", "派对", "各位", "约会", "热闹", "招待", "庆祝"]),
     ("art_social_discussion", ["berdiskusi", "diskusi", "membahas", "menyebutkan", "mengingatkan", "rapat", "mendengarkan"], ["讨论", "商量", "沟通", "交流", "提到", "提醒", "辩论", "热议", "倾听", "谈话", "会议"]),
     ("art_pay_cashier", ["membayar", "kasir", "tagihan", "pesanan", "kuitansi", "cicilan", "transfer"], ["支付", "结账", "付款", "买单", "订单", "发票", "收银", "转账", "分期", "刷卡"]),
+    ("art_target_goal", ["target", "sasaran", "rencana", "efek", "hasil", "akhirnya", "final", "tujuan", "ekspektasi"], ["目标", "计划", "效果", "最终", "预期", "规划", "目的"]),
+    ("art_edu_author", ["penulis", "pengarang", "mengedit", "editor", "menyusun", "menulis", "tesis", "makalah", "karangan"], ["作者", "编辑", "编写", "论文", "作文", "作家", "稿"]),
 
     # Time & Calendar
     ("art_acc_wristwatch", ["jam tangan", "arloji"], ["手表", "腕表"]),

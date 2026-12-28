@@ -17,7 +17,7 @@ val bab199Stage3Part1Exercises = listOf(
         correctAnswer = "perencanaan / merancang",
         audioToSpeak = "规划",
         pictureOptions = listOf(
-            PictureOption("u199_s3_p1_opt1_1", "perencanaan / merancang", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u199_s3_p1_opt1_1", "perencanaan / merancang", "", R.drawable.art_target_goal, true),
             PictureOption("u199_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u199_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u199_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

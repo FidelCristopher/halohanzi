@@ -168,7 +168,7 @@ val bab158Stage3Part2Exercises = listOf(
         correctAnswer = "Menyusun / mengatur",
         audioToSpeak = "排列",
         pictureOptions = listOf(
-            PictureOption("u158_s3_p2_opt2_1", "Menyusun / mengatur", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u158_s3_p2_opt2_1", "Menyusun / mengatur", "", R.drawable.art_edu_author, true),
             PictureOption("u158_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u158_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u158_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
