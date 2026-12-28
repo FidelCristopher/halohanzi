@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 37 - Stage 7: Tepi Jalan & Persimpangan
+ * Kosakata: 路边 (lùbiān), 路口 (lùkǒu)
+ */
+
+val bab37Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u37_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路边",
+        targetPinyin = "lùbiān",
+        targetTranslation = "tepi jalan",
+        correctAnswer = "tepi jalan",
+        audioToSpeak = "路边",
+        pictureOptions = listOf(
+            PictureOption("u37_s7_p1_p1_1", "tepi jalan", "", R.drawable.art_edu_study, true),
+            PictureOption("u37_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路口",
+        targetPinyin = "lùkǒu",
+        targetTranslation = "persimpangan",
+        correctAnswer = "persimpangan",
+        audioToSpeak = "路口",
+        pictureOptions = listOf(
+            PictureOption("u37_s7_p1_p2_1", "persimpangan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u37_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u37_s7_p1_q3_1", "路边", "lùbiān", "tepi jalan"),
+            MatchPairItem("u37_s7_p1_q3_2", "路口", "lùkǒu", "persimpangan"),
+            MatchPairItem("u37_s7_p1_q3_3", "东", "dōng", "timur"),
+            MatchPairItem("u37_s7_p1_q3_4", "东方", "dōngfāng", "arah timur")
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tepi jalan",
+        sentenceWithBlank = "路边 (________)",
+        targetHanzi = "路边",
+        targetPinyin = "lùbiān",
+        correctAnswer = "lubian",
+        keyboardKeys = listOf("l", "u", "b", "i", "a", "n", "e", "o", "d", "g", "h", "j"),
+        audioToSpeak = "路边"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "persimpangan",
+        sentenceWithBlank = "路口 (________)",
+        targetHanzi = "路口",
+        targetPinyin = "lùkǒu",
+        correctAnswer = "lukou",
+        keyboardKeys = listOf("l", "u", "k", "o", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "路口"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "路边 停着 几 辆 车",
+        targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
+        options = listOf(
+            "Di tepi jalan terparkir beberapa mobil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di tepi jalan terparkir beberapa mobil.",
+        audioToSpeak = "路边停着几辆车。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "前面 路口 往 右 拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
+        targetTranslation = "Di persimpangan depan belok ke kanan.",
+        options = listOf(
+            "Di persimpangan depan belok ke kanan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di persimpangan depan belok ke kanan.",
+        audioToSpeak = "前面路口往右拐。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "路边 停着 几 辆 车",
+        targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
+        sentenceWithBlank = "Di tepi jalan terparkir beberapa mobil. (arti 路边 = ________)",
+        options = listOf("tepi jalan", "timur", "arah timur", "barat"),
+        correctAnswer = "tepi jalan",
+        audioToSpeak = "路边停着几辆车。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
+        targetHanzi = "路边 停着 几 辆 车",
+        targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        wordChips = listOf("路边:Lùbiān", "停着:tíngzhe", "几:jǐ", "辆:liàng", "车:chē"),
+        correctAnswer = "路边,停着,几,辆,车",
+        illustrationRes = 0,
+        audioToSpeak = "路边停着几辆车。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di persimpangan depan belok ke kanan.",
+        targetHanzi = "前面 路口 往 右 拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
+        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "往:wǎng", "右:yòu", "拐:guǎi"),
+        correctAnswer = "前面,路口,往,右,拐",
+        audioToSpeak = "前面路口往右拐。"
+    )
+)
+
+val bab37Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u37_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路边",
+        targetPinyin = "lùbiān",
+        targetTranslation = "tepi jalan",
+        correctAnswer = "tepi jalan",
+        audioToSpeak = "路边",
+        pictureOptions = listOf(
+            PictureOption("u37_s7_p2_p1_1", "tepi jalan", "", R.drawable.art_two_friends, true),
+            PictureOption("u37_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路口",
+        targetPinyin = "lùkǒu",
+        targetTranslation = "persimpangan",
+        correctAnswer = "persimpangan",
+        audioToSpeak = "路口",
+        pictureOptions = listOf(
+            PictureOption("u37_s7_p2_p2_1", "persimpangan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u37_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u37_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u37_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u37_s7_p2_q3_1", "路边", "lùbiān", "tepi jalan"),
+            MatchPairItem("u37_s7_p2_q3_2", "路口", "lùkǒu", "persimpangan"),
+            MatchPairItem("u37_s7_p2_q3_3", "东", "dōng", "timur"),
+            MatchPairItem("u37_s7_p2_q3_4", "东方", "dōngfāng", "arah timur")
+        )
+    ),
+    Exercise(
+        id = "u37_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tepi jalan",
+        sentenceWithBlank = "路边 (________)",
+        targetHanzi = "路边",
+        targetPinyin = "lùbiān",
+        correctAnswer = "lubian",
+        keyboardKeys = listOf("l", "u", "b", "i", "a", "n", "e", "o", "d", "g", "h", "j"),
+        audioToSpeak = "路边"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "persimpangan",
+        sentenceWithBlank = "路口 (________)",
+        targetHanzi = "路口",
+        targetPinyin = "lùkǒu",
+        correctAnswer = "lukou",
+        keyboardKeys = listOf("l", "u", "k", "o", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "路口"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天路边 落满了 金黄色的 银杏叶 非常 好看",
+        targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
+        targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
+        options = listOf(
+            "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
+        audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "在下一个 十字路口 左转 就能 看到 医院",
+        targetPinyin = "Zàixiàyígè shízìlùkǒu zuǒzhuǎn jiùnéng kàndào yīyuàn",
+        targetTranslation = "Di persimpangan berikutnya belok kiri langsung terlihat rumah sakit.",
+        options = listOf(
+            "Di persimpangan berikutnya belok kiri langsung terlihat rumah sakit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di persimpangan berikutnya belok kiri langsung terlihat rumah sakit.",
+        audioToSpeak = "在下一个十字路口左转就能看到医院。"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "秋天路边 落满了 金黄色的 银杏叶 非常 好看",
+        targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
+        targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
+        sentenceWithBlank = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah. (arti 路边 = ________)",
+        options = listOf("tepi jalan", "timur", "arah timur", "barat"),
+        correctAnswer = "tepi jalan",
+        audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
+        targetHanzi = "秋天路边 落满了 金黄色的 银杏叶 非常 好看",
+        targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
+        wordChips = listOf("秋天路边:Qiūtiānlùbiān", "落满了:luòmǎnle", "金黄色的:jīnhuángsède", "银杏叶:yínxìngyè", "非常:fēicháng", "好看:hǎokàn"),
+        correctAnswer = "秋天路边,落满了,金黄色的,银杏叶,非常,好看",
+        illustrationRes = 0,
+        audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"
+    ),
+    Exercise(
+        id = "u37_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di persimpangan berikutnya belok kiri langsung terlihat rumah sakit.",
+        targetHanzi = "在下一个 十字路口 左转 就能 看到 医院",
+        targetPinyin = "Zàixiàyígè shízìlùkǒu zuǒzhuǎn jiùnéng kàndào yīyuàn",
+        wordChips = listOf("在下一个:Zàixiàyígè", "十字路口:shízìlùkǒu", "左转:zuǒzhuǎn", "就能:jiùnéng", "看到:kàndào", "医院:yīyuàn"),
+        correctAnswer = "在下一个,十字路口,左转,就能,看到,医院",
+        audioToSpeak = "在下一个十字路口左转就能看到医院。"
+    )
+)

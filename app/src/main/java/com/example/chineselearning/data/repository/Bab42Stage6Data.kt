@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 42 - Stage 6: Mengirim, Menerima & Daftar Nama
+ * Kosakata: 发 (fā), 收 (shōu), 名单 (míngdān)
+ */
+
+val bab42Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u42_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发",
+        targetPinyin = "fā",
+        targetTranslation = "mengirim / membagi",
+        correctAnswer = "mengirim / membagi",
+        audioToSpeak = "发",
+        pictureOptions = listOf(
+            PictureOption("u42_s6_p1_p1_1", "mengirim / membagi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u42_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "收",
+        targetPinyin = "shōu",
+        targetTranslation = "menerima / mengumpulkan",
+        correctAnswer = "menerima / mengumpulkan",
+        audioToSpeak = "收",
+        pictureOptions = listOf(
+            PictureOption("u42_s6_p1_p2_1", "menerima / mengumpulkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u42_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u42_s6_p1_q3_1", "发", "fā", "mengirim / membagi"),
+            MatchPairItem("u42_s6_p1_q3_2", "收", "shōu", "menerima / mengumpulkan"),
+            MatchPairItem("u42_s6_p1_q3_3", "办公室", "bàngōngshì", "ruang kantor"),
+            MatchPairItem("u42_s6_p1_q3_4", "同事", "tóngshì", "rekan kerja")
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengirim / membagi",
+        sentenceWithBlank = "发 (________)",
+        targetHanzi = "发",
+        targetPinyin = "fā",
+        correctAnswer = "fa",
+        keyboardKeys = listOf("f", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "发"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menerima / mengumpulkan",
+        sentenceWithBlank = "收 (________)",
+        targetHanzi = "收",
+        targetPinyin = "shōu",
+        correctAnswer = "shou",
+        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
+        audioToSpeak = "收"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "文件 已经 发给 你 了",
+        targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
+        options = listOf(
+            "Dokumen sudah dikirimkan kepada kamu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dokumen sudah dikirimkan kepada kamu.",
+        audioToSpeak = "文件已经发给你了。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 核对 一下 参会 名单",
+        targetPinyin = "Qǐng héduì yíxià cānhuì míngdān",
+        targetTranslation = "Tolong periksa ulang daftar nama peserta rapat.",
+        options = listOf(
+            "Tolong periksa ulang daftar nama peserta rapat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong periksa ulang daftar nama peserta rapat.",
+        audioToSpeak = "请核对一下参会名单。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "文件 已经 发给 你 了",
+        targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
+        sentenceWithBlank = "Dokumen sudah dikirimkan kepada kamu. (arti 发 = ________)",
+        options = listOf("mengirim", "ruang kantor", "rekan kerja", "manajer"),
+        correctAnswer = "mengirim",
+        audioToSpeak = "文件已经发给你了。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
+        targetHanzi = "文件 已经 发给 你 了",
+        targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        wordChips = listOf("文件:Wénjiàn", "已经:yǐjīng", "发给:fāgěi", "你:nǐ", "了:le"),
+        correctAnswer = "文件,已经,发给,你,了",
+        illustrationRes = 0,
+        audioToSpeak = "文件已经发给你了。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong periksa ulang daftar nama peserta rapat.",
+        targetHanzi = "请 核对 一下 参会 名单",
+        targetPinyin = "Qǐng héduì yíxià cānhuì míngdān",
+        wordChips = listOf("请:Qǐng", "核对:héduì", "一下:yíxià", "参会:cānhuì", "名单:míngdān"),
+        correctAnswer = "请,核对,一下,参会,名单",
+        audioToSpeak = "请核对一下参会名单。"
+    )
+)
+
+val bab42Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u42_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "收",
+        targetPinyin = "shōu",
+        targetTranslation = "menerima / mengumpulkan",
+        correctAnswer = "menerima / mengumpulkan",
+        audioToSpeak = "收",
+        pictureOptions = listOf(
+            PictureOption("u42_s6_p2_p1_1", "menerima / mengumpulkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u42_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "名单",
+        targetPinyin = "míngdān",
+        targetTranslation = "daftar nama",
+        correctAnswer = "daftar nama",
+        audioToSpeak = "名单",
+        pictureOptions = listOf(
+            PictureOption("u42_s6_p2_p2_1", "daftar nama", "", R.drawable.art_tour_travel, true),
+            PictureOption("u42_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u42_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u42_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u42_s6_p2_q3_1", "收", "shōu", "menerima / mengumpulkan"),
+            MatchPairItem("u42_s6_p2_q3_2", "名单", "míngdān", "daftar nama"),
+            MatchPairItem("u42_s6_p2_q3_3", "办公室", "bàngōngshì", "ruang kantor"),
+            MatchPairItem("u42_s6_p2_q3_4", "同事", "tóngshì", "rekan kerja")
+        )
+    ),
+    Exercise(
+        id = "u42_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menerima / mengumpulkan",
+        sentenceWithBlank = "收 (________)",
+        targetHanzi = "收",
+        targetPinyin = "shōu",
+        correctAnswer = "shou",
+        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
+        audioToSpeak = "收"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "daftar nama",
+        sentenceWithBlank = "名单 (________)",
+        targetHanzi = "名单",
+        targetPinyin = "míngdān",
+        correctAnswer = "mingdan",
+        keyboardKeys = listOf("m", "i", "n", "g", "d", "a", "e", "o", "u", "b", "h", "j"),
+        audioToSpeak = "名单"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "财务部 已经收到 发票 下周会 安排 报销",
+        targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
+        targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
+        options = listOf(
+            "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
+        audioToSpeak = "财务部已经收到发票下周会安排报销。"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "获奖名单 公布后 办公室 里响起 了热烈 的掌声",
+        targetPinyin = "Huòjiǎngmíngdān gōngbùhòu bàngōngshì lǐxiǎngqǐ lerèliè dezhǎngshēng",
+        targetTranslation = "Setelah daftar pemenang diumumkan, kantor bergemuruh tepuk tangan meriah.",
+        options = listOf(
+            "Setelah daftar pemenang diumumkan, kantor bergemuruh tepuk tangan meriah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah daftar pemenang diumumkan, kantor bergemuruh tepuk tangan meriah.",
+        audioToSpeak = "获奖名单公布后办公室里响起了热烈的掌声。"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "财务部 已经收到 发票 下周会 安排 报销",
+        targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
+        targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
+        sentenceWithBlank = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya. (arti 收 = ________)",
+        options = listOf("menerima", "ruang kantor", "rekan kerja", "manajer"),
+        correctAnswer = "menerima",
+        audioToSpeak = "财务部已经收到发票下周会安排报销。"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
+        targetHanzi = "财务部 已经收到 发票 下周会 安排 报销",
+        targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
+        wordChips = listOf("财务部:Cáiwùbù", "已经收到:yǐjīngshōudào", "发票:fāpiào", "下周会:xiàzhōuhuì", "安排:ānpái", "报销:bàoxiāo"),
+        correctAnswer = "财务部,已经收到,发票,下周会,安排,报销",
+        illustrationRes = 0,
+        audioToSpeak = "财务部已经收到发票下周会安排报销。"
+    ),
+    Exercise(
+        id = "u42_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah daftar pemenang diumumkan, kantor bergemuruh tepuk tangan meriah.",
+        targetHanzi = "获奖名单 公布后 办公室 里响起 了热烈 的掌声",
+        targetPinyin = "Huòjiǎngmíngdān gōngbùhòu bàngōngshì lǐxiǎngqǐ lerèliè dezhǎngshēng",
+        wordChips = listOf("获奖名单:Huòjiǎngmíngdān", "公布后:gōngbùhòu", "办公室:bàngōngshì", "里响起:lǐxiǎngqǐ", "了热烈:lerèliè", "的掌声:dezhǎngshēng"),
+        correctAnswer = "获奖名单,公布后,办公室,里响起,了热烈,的掌声",
+        audioToSpeak = "获奖名单公布后办公室里响起了热烈的掌声。"
+    )
+)

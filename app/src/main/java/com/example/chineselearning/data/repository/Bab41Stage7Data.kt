@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 41 - Stage 7: Memeriksa & Bahasa Asing
+ * Kosakata: 查 (chá), 外语 (wàiyǔ)
+ */
+
+val bab41Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u41_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "查",
+        targetPinyin = "chá",
+        targetTranslation = "memeriksa / mencari info",
+        correctAnswer = "memeriksa / mencari info",
+        audioToSpeak = "查",
+        pictureOptions = listOf(
+            PictureOption("u41_s7_p1_p1_1", "memeriksa / mencari info", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u41_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u41_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u41_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外语",
+        targetPinyin = "wàiyǔ",
+        targetTranslation = "bahasa asing",
+        correctAnswer = "bahasa asing",
+        audioToSpeak = "外语",
+        pictureOptions = listOf(
+            PictureOption("u41_s7_p1_p2_1", "bahasa asing", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u41_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u41_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u41_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u41_s7_p1_q3_1", "查", "chá", "memeriksa / mencari info"),
+            MatchPairItem("u41_s7_p1_q3_2", "外语", "wàiyǔ", "bahasa asing"),
+            MatchPairItem("u41_s7_p1_q3_3", "语言", "yǔyán", "bahasa"),
+            MatchPairItem("u41_s7_p1_q3_4", "词典", "cídiǎn", "kamus bahasa")
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memeriksa / mencari info",
+        sentenceWithBlank = "查 (________)",
+        targetHanzi = "查",
+        targetPinyin = "chá",
+        correctAnswer = "cha",
+        keyboardKeys = listOf("c", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "查"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bahasa asing",
+        sentenceWithBlank = "外语 (________)",
+        targetHanzi = "外语",
+        targetPinyin = "wàiyǔ",
+        correctAnswer = "waiyu",
+        keyboardKeys = listOf("w", "a", "i", "y", "u", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "外语"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 上网 查 一下 资料",
+        targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        targetTranslation = "Saya cari informasi sebentar di internet.",
+        options = listOf(
+            "Saya cari informasi sebentar di internet.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya cari informasi sebentar di internet.",
+        audioToSpeak = "我上网查一下资料。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "掌握 一门 外语 很 有用",
+        targetPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
+        targetTranslation = "Menguasai satu bahasa asing sangat berguna.",
+        options = listOf(
+            "Menguasai satu bahasa asing sangat berguna.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menguasai satu bahasa asing sangat berguna.",
+        audioToSpeak = "掌握一门外语很有用。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 上网 查 一下 资料",
+        targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        targetTranslation = "Saya cari informasi sebentar di internet.",
+        sentenceWithBlank = "Saya cari informasi sebentar di internet. (arti 查 = ________)",
+        options = listOf("memeriksa", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        correctAnswer = "memeriksa",
+        audioToSpeak = "我上网查一下资料。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya cari informasi sebentar di internet.",
+        targetHanzi = "我 上网 查 一下 资料",
+        targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        wordChips = listOf("我:Wǒ", "上网:shàngwǎng", "查:chá", "一下:yíxià", "资料:zīliào"),
+        correctAnswer = "我,上网,查,一下,资料",
+        illustrationRes = 0,
+        audioToSpeak = "我上网查一下资料。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menguasai satu bahasa asing sangat berguna.",
+        targetHanzi = "掌握 一门 外语 很 有用",
+        targetPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
+        wordChips = listOf("掌握:Zhǎngwò", "一门:yìmén", "外语:wàiyǔ", "很:hěn", "有用:yǒuyòng"),
+        correctAnswer = "掌握,一门,外语,很,有用",
+        audioToSpeak = "掌握一门外语很有用。"
+    )
+)
+
+val bab41Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u41_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "查",
+        targetPinyin = "chá",
+        targetTranslation = "memeriksa / mencari info",
+        correctAnswer = "memeriksa / mencari info",
+        audioToSpeak = "查",
+        pictureOptions = listOf(
+            PictureOption("u41_s7_p2_p1_1", "memeriksa / mencari info", "", R.drawable.art_edu_study, true),
+            PictureOption("u41_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u41_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u41_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外语",
+        targetPinyin = "wàiyǔ",
+        targetTranslation = "bahasa asing",
+        correctAnswer = "bahasa asing",
+        audioToSpeak = "外语",
+        pictureOptions = listOf(
+            PictureOption("u41_s7_p2_p2_1", "bahasa asing", "", R.drawable.art_tour_travel, true),
+            PictureOption("u41_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u41_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u41_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u41_s7_p2_q3_1", "查", "chá", "memeriksa / mencari info"),
+            MatchPairItem("u41_s7_p2_q3_2", "外语", "wàiyǔ", "bahasa asing"),
+            MatchPairItem("u41_s7_p2_q3_3", "语言", "yǔyán", "bahasa"),
+            MatchPairItem("u41_s7_p2_q3_4", "词典", "cídiǎn", "kamus bahasa")
+        )
+    ),
+    Exercise(
+        id = "u41_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memeriksa / mencari info",
+        sentenceWithBlank = "查 (________)",
+        targetHanzi = "查",
+        targetPinyin = "chá",
+        correctAnswer = "cha",
+        keyboardKeys = listOf("c", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "查"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bahasa asing",
+        sentenceWithBlank = "外语 (________)",
+        targetHanzi = "外语",
+        targetPinyin = "wàiyǔ",
+        correctAnswer = "waiyu",
+        keyboardKeys = listOf("w", "a", "i", "y", "u", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "外语"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "遇到不确定 的用法 随时 可以查 词典确认 一下",
+        targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
+        targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
+        options = listOf(
+            "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
+        audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "学习外语 没有捷径 唯有 日积月累 才能流利 表达",
+        targetPinyin = "Xuéxíwàiyǔ méiyǒujiéjìng wéiyǒu rìjīyuèlěi cáinéngliúlì biǎodá",
+        targetTranslation = "Belajar bahasa asing tak ada jalan pintas, hanya ketekunan tiap hari membuatnya lancar.",
+        options = listOf(
+            "Belajar bahasa asing tak ada jalan pintas, hanya ketekunan tiap hari membuatnya lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Belajar bahasa asing tak ada jalan pintas, hanya ketekunan tiap hari membuatnya lancar.",
+        audioToSpeak = "学习外语没有捷径唯有日积月累才能流利表达。"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "遇到不确定 的用法 随时 可以查 词典确认 一下",
+        targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
+        targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
+        sentenceWithBlank = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan. (arti 查 = ________)",
+        options = listOf("memeriksa", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        correctAnswer = "memeriksa",
+        audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
+        targetHanzi = "遇到不确定 的用法 随时 可以查 词典确认 一下",
+        targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
+        wordChips = listOf("遇到不确定:Yùdàobúquèdìng", "的用法:deyòngfǎ", "随时:suíshí", "可以查:kěyǐchá", "词典确认:cídiǎnquèrèn", "一下:yíxià"),
+        correctAnswer = "遇到不确定,的用法,随时,可以查,词典确认,一下",
+        illustrationRes = 0,
+        audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"
+    ),
+    Exercise(
+        id = "u41_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Belajar bahasa asing tak ada jalan pintas, hanya ketekunan tiap hari membuatnya lancar.",
+        targetHanzi = "学习外语 没有捷径 唯有 日积月累 才能流利 表达",
+        targetPinyin = "Xuéxíwàiyǔ méiyǒujiéjìng wéiyǒu rìjīyuèlěi cáinéngliúlì biǎodá",
+        wordChips = listOf("学习外语:Xuéxíwàiyǔ", "没有捷径:méiyǒujiéjìng", "唯有:wéiyǒu", "日积月累:rìjīyuèlěi", "才能流利:cáinéngliúlì", "表达:biǎodá"),
+        correctAnswer = "学习外语,没有捷径,唯有,日积月累,才能流利,表达",
+        audioToSpeak = "学习外语没有捷径唯有日积月累才能流利表达。"
+    )
+)
