@@ -19,9 +19,7 @@ val bab241Stage3Part1Exercises = listOf(
         correctAnswer = "hasil nyata / efektivitas",
         audioToSpeak = "成效",
         pictureOptions = listOf(
-                        PictureOption("u241_s3_p1_p1_1", "hasil nyata / efektivitas", "", R.drawable.art_edu_study, true),
-            PictureOption("u241_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u241_s3_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u241_s3_p1_p1_1", "hasil nyata / efektivitas", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab241Stage3Part1Exercises = listOf(
         correctAnswer = "khasiat / manfaat",
         audioToSpeak = "功效",
         pictureOptions = listOf(
-                        PictureOption("u241_s3_p1_p2_1", "khasiat / manfaat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u241_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u241_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u241_s3_p1_p2_1", "khasiat / manfaat", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab241Stage3Part2Exercises = listOf(
         correctAnswer = "khasiat / manfaat",
         audioToSpeak = "功效",
         pictureOptions = listOf(
-                        PictureOption("u241_s3_p2_p1_1", "khasiat / manfaat", "", R.drawable.art_two_friends, true),
-            PictureOption("u241_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u241_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u241_s3_p2_p1_1", "khasiat / manfaat", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab241Stage3Part2Exercises = listOf(
         correctAnswer = "berkomentar / ulasan",
         audioToSpeak = "评论",
         pictureOptions = listOf(
-                        PictureOption("u241_s3_p2_p2_1", "berkomentar / ulasan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u241_s3_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u241_s3_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u241_s3_p2_p2_1", "berkomentar / ulasan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

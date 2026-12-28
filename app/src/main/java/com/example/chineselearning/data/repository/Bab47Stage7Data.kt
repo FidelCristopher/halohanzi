@@ -19,9 +19,7 @@ val bab47Stage7Part1Exercises = listOf(
         correctAnswer = "sudah lama",
         audioToSpeak = "好久",
         pictureOptions = listOf(
-                        PictureOption("u47_s7_p1_p1_1", "sudah lama", "", R.drawable.art_time_clock, true),
-            PictureOption("u47_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u47_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u47_s7_p1_p1_1", "sudah lama", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab47Stage7Part1Exercises = listOf(
         correctAnswer = "sering dijumpai / umum",
         audioToSpeak = "常见",
         pictureOptions = listOf(
-                        PictureOption("u47_s7_p1_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u47_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u47_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u47_s7_p1_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab47Stage7Part2Exercises = listOf(
         correctAnswer = "sudah lama",
         audioToSpeak = "好久",
         pictureOptions = listOf(
-                        PictureOption("u47_s7_p2_p1_1", "sudah lama", "", R.drawable.art_time_clock, true),
-            PictureOption("u47_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u47_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u47_s7_p2_p1_1", "sudah lama", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab47Stage7Part2Exercises = listOf(
         correctAnswer = "sering dijumpai / umum",
         audioToSpeak = "常见",
         pictureOptions = listOf(
-                        PictureOption("u47_s7_p2_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u47_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u47_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u47_s7_p2_p2_1", "sering dijumpai / umum", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

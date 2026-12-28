@@ -19,9 +19,7 @@ val bab233Stage2Part1Exercises = listOf(
         correctAnswer = "memeriksa / menguji",
         audioToSpeak = "检验",
         pictureOptions = listOf(
-                        PictureOption("u233_s2_p1_p1_1", "memeriksa / menguji", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u233_s2_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u233_s2_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u233_s2_p1_p1_1", "memeriksa / menguji", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab233Stage2Part1Exercises = listOf(
         correctAnswer = "memverifikasi",
         audioToSpeak = "验证",
         pictureOptions = listOf(
-                        PictureOption("u233_s2_p1_p2_1", "memverifikasi", "", R.drawable.art_tour_passport, true),
-            PictureOption("u233_s2_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u233_s2_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u233_s2_p1_p2_1", "memverifikasi", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab233Stage2Part2Exercises = listOf(
         correctAnswer = "memverifikasi",
         audioToSpeak = "验证",
         pictureOptions = listOf(
-                        PictureOption("u233_s2_p2_p1_1", "memverifikasi", "", R.drawable.art_tour_passport, true),
-            PictureOption("u233_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u233_s2_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u233_s2_p2_p1_1", "memverifikasi", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab233Stage2Part2Exercises = listOf(
         correctAnswer = "mengonfirmasi",
         audioToSpeak = "证实",
         pictureOptions = listOf(
-                        PictureOption("u233_s2_p2_p2_1", "mengonfirmasi", "", R.drawable.art_tour_passport, true),
-            PictureOption("u233_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u233_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u233_s2_p2_p2_1", "mengonfirmasi", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(

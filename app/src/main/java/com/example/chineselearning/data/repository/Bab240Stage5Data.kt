@@ -19,9 +19,7 @@ val bab240Stage5Part1Exercises = listOf(
         correctAnswer = "berdebat / bertengkar",
         audioToSpeak = "争吵",
         pictureOptions = listOf(
-                        PictureOption("u240_s5_p1_p1_1", "berdebat / bertengkar", "", R.drawable.art_two_friends, true),
-            PictureOption("u240_s5_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u240_s5_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u240_s5_p1_p1_1", "berdebat / bertengkar", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab240Stage5Part1Exercises = listOf(
         correctAnswer = "memperebutkan",
         audioToSpeak = "争夺",
         pictureOptions = listOf(
-                        PictureOption("u240_s5_p1_p2_1", "memperebutkan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u240_s5_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u240_s5_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u240_s5_p1_p2_1", "memperebutkan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab240Stage5Part2Exercises = listOf(
         correctAnswer = "memperebutkan",
         audioToSpeak = "争夺",
         pictureOptions = listOf(
-                        PictureOption("u240_s5_p2_p1_1", "memperebutkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u240_s5_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u240_s5_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u240_s5_p2_p1_1", "memperebutkan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab240Stage5Part2Exercises = listOf(
         correctAnswer = "di tempat / seketika",
         audioToSpeak = "当场",
         pictureOptions = listOf(
-                        PictureOption("u240_s5_p2_p2_1", "di tempat / seketika", "", R.drawable.art_city_plaza, true),
-            PictureOption("u240_s5_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u240_s5_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u240_s5_p2_p2_1", "di tempat / seketika", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(

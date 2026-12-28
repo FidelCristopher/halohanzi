@@ -19,9 +19,7 @@ val bab46Stage6Part1Exercises = listOf(
         correctAnswer = "peluang / kesempatan",
         audioToSpeak = "机会",
         pictureOptions = listOf(
-                        PictureOption("u46_s6_p1_p1_1", "peluang / kesempatan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u46_s6_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u46_s6_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u46_s6_p1_p1_1", "peluang / kesempatan", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab46Stage6Part1Exercises = listOf(
         correctAnswer = "mendapatkan / meraih",
         audioToSpeak = "得到",
         pictureOptions = listOf(
-                        PictureOption("u46_s6_p1_p2_1", "mendapatkan / meraih", "", R.drawable.art_trans_go, true),
-            PictureOption("u46_s6_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u46_s6_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u46_s6_p1_p2_1", "mendapatkan / meraih", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab46Stage6Part2Exercises = listOf(
         correctAnswer = "mendapatkan / meraih",
         audioToSpeak = "得到",
         pictureOptions = listOf(
-                        PictureOption("u46_s6_p2_p1_1", "mendapatkan / meraih", "", R.drawable.art_trans_go, true),
-            PictureOption("u46_s6_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u46_s6_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u46_s6_p2_p1_1", "mendapatkan / meraih", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab46Stage6Part2Exercises = listOf(
         correctAnswer = "memperoleh",
         audioToSpeak = "得",
         pictureOptions = listOf(
-                        PictureOption("u46_s6_p2_p2_1", "memperoleh", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u46_s6_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u46_s6_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u46_s6_p2_p2_1", "memperoleh", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

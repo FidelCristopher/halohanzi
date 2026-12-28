@@ -19,9 +19,7 @@ val bab254Stage7Part1Exercises = listOf(
         correctAnswer = "gelap gulita",
         audioToSpeak = "黑暗",
         pictureOptions = listOf(
-                        PictureOption("u254_s7_p1_p1_1", "gelap gulita", "", R.drawable.art_sun_morning, true),
-            PictureOption("u254_s7_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u254_s7_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u254_s7_p1_p1_1", "gelap gulita", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab254Stage7Part1Exercises = listOf(
         correctAnswer = "menelan",
         audioToSpeak = "吞",
         pictureOptions = listOf(
-                        PictureOption("u254_s7_p1_p2_1", "menelan", "", R.drawable.art_action_eat, true),
-            PictureOption("u254_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u254_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u254_s7_p1_p2_1", "menelan", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab254Stage7Part2Exercises = listOf(
         correctAnswer = "gelap gulita",
         audioToSpeak = "黑暗",
         pictureOptions = listOf(
-                        PictureOption("u254_s7_p2_p1_1", "gelap gulita", "", R.drawable.art_sun_morning, true),
-            PictureOption("u254_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u254_s7_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u254_s7_p2_p1_1", "gelap gulita", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab254Stage7Part2Exercises = listOf(
         correctAnswer = "menelan",
         audioToSpeak = "吞",
         pictureOptions = listOf(
-                        PictureOption("u254_s7_p2_p2_1", "menelan", "", R.drawable.art_action_eat, true),
-            PictureOption("u254_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u254_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u254_s7_p2_p2_1", "menelan", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(

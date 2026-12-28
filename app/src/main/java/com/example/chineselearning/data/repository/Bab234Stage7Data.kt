@@ -19,9 +19,7 @@ val bab234Stage7Part1Exercises = listOf(
         correctAnswer = "memotong / menyabit",
         audioToSpeak = "割",
         pictureOptions = listOf(
-                        PictureOption("u234_s7_p1_p1_1", "memotong / menyabit", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u234_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u234_s7_p1_p1_1", "memotong / menyabit", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab234Stage7Part1Exercises = listOf(
         correctAnswer = "daun (pintu/jendela)",
         audioToSpeak = "扇",
         pictureOptions = listOf(
-                        PictureOption("u234_s7_p1_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true),
-            PictureOption("u234_s7_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u234_s7_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u234_s7_p1_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab234Stage7Part2Exercises = listOf(
         correctAnswer = "memotong / menyabit",
         audioToSpeak = "割",
         pictureOptions = listOf(
-                        PictureOption("u234_s7_p2_p1_1", "memotong / menyabit", "", R.drawable.art_tour_travel, true),
-            PictureOption("u234_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u234_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u234_s7_p2_p1_1", "memotong / menyabit", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab234Stage7Part2Exercises = listOf(
         correctAnswer = "daun (pintu/jendela)",
         audioToSpeak = "扇",
         pictureOptions = listOf(
-                        PictureOption("u234_s7_p2_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true),
-            PictureOption("u234_s7_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u234_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u234_s7_p2_p2_1", "daun (pintu/jendela)", "", R.drawable.art_fam_table, true))))
         )
     ),
     Exercise(

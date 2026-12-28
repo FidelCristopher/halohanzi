@@ -19,9 +19,7 @@ val bab39Stage2Part1Exercises = listOf(
         correctAnswer = "tamu",
         audioToSpeak = "客人",
         pictureOptions = listOf(
-                        PictureOption("u39_s2_p1_p1_1", "tamu", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u39_s2_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u39_s2_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u39_s2_p1_p1_1", "tamu", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab39Stage2Part1Exercises = listOf(
         correctAnswer = "bertamu",
         audioToSpeak = "做客",
         pictureOptions = listOf(
-                        PictureOption("u39_s2_p1_p2_1", "bertamu", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u39_s2_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u39_s2_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u39_s2_p1_p2_1", "bertamu", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab39Stage2Part2Exercises = listOf(
         correctAnswer = "bertamu",
         audioToSpeak = "做客",
         pictureOptions = listOf(
-                        PictureOption("u39_s2_p2_p1_1", "bertamu", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u39_s2_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u39_s2_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u39_s2_p2_p1_1", "bertamu", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab39Stage2Part2Exercises = listOf(
         correctAnswer = "mentraktir",
         audioToSpeak = "请客",
         pictureOptions = listOf(
-                        PictureOption("u39_s2_p2_p2_1", "mentraktir", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u39_s2_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u39_s2_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u39_s2_p2_p2_1", "mentraktir", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(

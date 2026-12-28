@@ -19,9 +19,7 @@ val bab7Stage3Part1Exercises = listOf(
         correctAnswer = "nasi",
         audioToSpeak = "米饭",
         pictureOptions = listOf(
-                        PictureOption("u7_s3_p1_p1_1", "nasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u7_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u7_s3_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u7_s3_p1_p1_1", "nasi", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab7Stage3Part1Exercises = listOf(
         correctAnswer = "mi",
         audioToSpeak = "面条儿",
         pictureOptions = listOf(
-                        PictureOption("u7_s3_p1_p2_1", "mi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u7_s3_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u7_s3_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u7_s3_p1_p2_1", "mi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab7Stage3Part2Exercises = listOf(
         correctAnswer = "mi",
         audioToSpeak = "面条儿",
         pictureOptions = listOf(
-                        PictureOption("u7_s3_p2_p1_1", "mi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u7_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u7_s3_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u7_s3_p2_p1_1", "mi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab7Stage3Part2Exercises = listOf(
         correctAnswer = "roti",
         audioToSpeak = "面包",
         pictureOptions = listOf(
-                        PictureOption("u7_s3_p2_p2_1", "roti", "", R.drawable.art_food_bread, true),
-            PictureOption("u7_s3_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u7_s3_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u7_s3_p2_p2_1", "roti", "", R.drawable.art_food_bread, true))))
         )
     ),
     Exercise(

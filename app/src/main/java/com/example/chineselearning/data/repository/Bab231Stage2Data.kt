@@ -19,9 +19,7 @@ val bab231Stage2Part1Exercises = listOf(
         correctAnswer = "praktis dan cepat",
         audioToSpeak = "便捷",
         pictureOptions = listOf(
-                        PictureOption("u231_s2_p1_p1_1", "praktis dan cepat", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u231_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u231_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u231_s2_p1_p1_1", "praktis dan cepat", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab231Stage2Part1Exercises = listOf(
         correctAnswer = "lancar tanpa hambatan",
         audioToSpeak = "畅通",
         pictureOptions = listOf(
-                        PictureOption("u231_s2_p1_p2_1", "lancar tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u231_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u231_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u231_s2_p1_p2_1", "lancar tanpa hambatan", "", R.drawable.art_trophy_celebration, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab231Stage2Part2Exercises = listOf(
         correctAnswer = "lancar tanpa hambatan",
         audioToSpeak = "畅通",
         pictureOptions = listOf(
-                        PictureOption("u231_s2_p2_p1_1", "lancar tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u231_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u231_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u231_s2_p2_p1_1", "lancar tanpa hambatan", "", R.drawable.art_trophy_celebration, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab231Stage2Part2Exercises = listOf(
         correctAnswer = "cepat dan efisien",
         audioToSpeak = "快捷",
         pictureOptions = listOf(
-                        PictureOption("u231_s2_p2_p2_1", "cepat dan efisien", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u231_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u231_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u231_s2_p2_p2_1", "cepat dan efisien", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(

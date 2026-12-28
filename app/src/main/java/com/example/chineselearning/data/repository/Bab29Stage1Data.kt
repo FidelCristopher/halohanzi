@@ -19,9 +19,7 @@ val bab29Stage1Part1Exercises = listOf(
         correctAnswer = "karena",
         audioToSpeak = "因为",
         pictureOptions = listOf(
-                        PictureOption("u29_s1_p1_p1_1", "karena", "", R.drawable.art_two_friends, true),
-            PictureOption("u29_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u29_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u29_s1_p1_p1_1", "karena", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab29Stage1Part1Exercises = listOf(
         correctAnswer = "maka / jadi",
         audioToSpeak = "所以",
         pictureOptions = listOf(
-                        PictureOption("u29_s1_p1_p2_1", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u29_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u29_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u29_s1_p1_p2_1", "maka / jadi", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab29Stage1Part2Exercises = listOf(
         correctAnswer = "karena",
         audioToSpeak = "因为",
         pictureOptions = listOf(
-                        PictureOption("u29_s1_p2_p1_1", "karena", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u29_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u29_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u29_s1_p2_p1_1", "karena", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab29Stage1Part2Exercises = listOf(
         correctAnswer = "maka / jadi",
         audioToSpeak = "所以",
         pictureOptions = listOf(
-                        PictureOption("u29_s1_p2_p2_1", "maka / jadi", "", R.drawable.art_edu_study, true),
-            PictureOption("u29_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u29_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u29_s1_p2_p2_1", "maka / jadi", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

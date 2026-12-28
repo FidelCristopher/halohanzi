@@ -19,9 +19,7 @@ val bab7Stage1Part1Exercises = listOf(
         correctAnswer = "makan",
         audioToSpeak = "吃",
         pictureOptions = listOf(
-                        PictureOption("u7_s1_p1_p1_1", "makan", "", R.drawable.art_action_eat, true),
-            PictureOption("u7_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u7_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u7_s1_p1_p1_1", "makan", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab7Stage1Part1Exercises = listOf(
         correctAnswer = "minum",
         audioToSpeak = "喝",
         pictureOptions = listOf(
-                        PictureOption("u7_s1_p1_p2_1", "minum", "", R.drawable.art_action_drink, true),
-            PictureOption("u7_s1_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u7_s1_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u7_s1_p1_p2_1", "minum", "", R.drawable.art_action_drink, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab7Stage1Part2Exercises = listOf(
         correctAnswer = "minum",
         audioToSpeak = "喝",
         pictureOptions = listOf(
-                        PictureOption("u7_s1_p2_p1_1", "minum", "", R.drawable.art_action_drink, true),
-            PictureOption("u7_s1_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u7_s1_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u7_s1_p2_p1_1", "minum", "", R.drawable.art_action_drink, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab7Stage1Part2Exercises = listOf(
         correctAnswer = "air",
         audioToSpeak = "水",
         pictureOptions = listOf(
-                        PictureOption("u7_s1_p2_p2_1", "air", "", R.drawable.art_food_water, true),
-            PictureOption("u7_s1_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u7_s1_p2_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u7_s1_p2_p2_1", "air", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(

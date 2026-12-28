@@ -19,9 +19,7 @@ val bab263Stage2Part1Exercises = listOf(
         correctAnswer = "bepergian wisata",
         audioToSpeak = "出游",
         pictureOptions = listOf(
-                        PictureOption("u263_s2_p1_p1_1", "bepergian wisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u263_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u263_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u263_s2_p1_p1_1", "bepergian wisata", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab263Stage2Part1Exercises = listOf(
         correctAnswer = "perjalanan wisata",
         audioToSpeak = "旅程",
         pictureOptions = listOf(
-                        PictureOption("u263_s2_p1_p2_1", "perjalanan wisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u263_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u263_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u263_s2_p1_p2_1", "perjalanan wisata", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab263Stage2Part2Exercises = listOf(
         correctAnswer = "perjalanan wisata",
         audioToSpeak = "旅程",
         pictureOptions = listOf(
-                        PictureOption("u263_s2_p2_p1_1", "perjalanan wisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u263_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u263_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u263_s2_p2_p1_1", "perjalanan wisata", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab263Stage2Part2Exercises = listOf(
         correctAnswer = "dalam perjalanan",
         audioToSpeak = "旅途",
         pictureOptions = listOf(
-                        PictureOption("u263_s2_p2_p2_1", "dalam perjalanan", "", R.drawable.art_pos_in, true),
-            PictureOption("u263_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u263_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u263_s2_p2_p2_1", "dalam perjalanan", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

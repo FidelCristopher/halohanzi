@@ -19,9 +19,7 @@ val bab21Stage4Part1Exercises = listOf(
         correctAnswer = "keluar rumah",
         audioToSpeak = "出门",
         pictureOptions = listOf(
-                        PictureOption("u21_s4_p1_p1_1", "keluar rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u21_s4_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u21_s4_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u21_s4_p1_p1_1", "keluar rumah", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab21Stage4Part1Exercises = listOf(
         correctAnswer = "naik ke sini",
         audioToSpeak = "上来",
         pictureOptions = listOf(
-                        PictureOption("u21_s4_p1_p2_1", "naik ke sini", "", R.drawable.art_pos_up, true),
-            PictureOption("u21_s4_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u21_s4_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u21_s4_p1_p2_1", "naik ke sini", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab21Stage4Part2Exercises = listOf(
         correctAnswer = "keluar rumah",
         audioToSpeak = "出门",
         pictureOptions = listOf(
-                        PictureOption("u21_s4_p2_p1_1", "keluar rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u21_s4_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u21_s4_p2_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u21_s4_p2_p1_1", "keluar rumah", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab21Stage4Part2Exercises = listOf(
         correctAnswer = "naik ke sini",
         audioToSpeak = "上来",
         pictureOptions = listOf(
-                        PictureOption("u21_s4_p2_p2_1", "naik ke sini", "", R.drawable.art_pos_up, true),
-            PictureOption("u21_s4_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u21_s4_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u21_s4_p2_p2_1", "naik ke sini", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(

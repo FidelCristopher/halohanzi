@@ -19,9 +19,7 @@ val bab51Stage5Part1Exercises = listOf(
         correctAnswer = "mengenali rupa",
         audioToSpeak = "认得",
         pictureOptions = listOf(
-                        PictureOption("u51_s5_p1_p1_1", "mengenali rupa", "", R.drawable.art_two_friends, true),
-            PictureOption("u51_s5_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u51_s5_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u51_s5_p1_p1_1", "mengenali rupa", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab51Stage5Part1Exercises = listOf(
         correctAnswer = "mengingat / mencatat",
         audioToSpeak = "记",
         pictureOptions = listOf(
-                        PictureOption("u51_s5_p1_p2_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u51_s5_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u51_s5_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u51_s5_p1_p2_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab51Stage5Part2Exercises = listOf(
         correctAnswer = "mengingat / mencatat",
         audioToSpeak = "记",
         pictureOptions = listOf(
-                        PictureOption("u51_s5_p2_p1_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u51_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u51_s5_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u51_s5_p2_p1_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab51Stage5Part2Exercises = listOf(
         correctAnswer = "lupa / melupakan",
         audioToSpeak = "忘记",
         pictureOptions = listOf(
-                        PictureOption("u51_s5_p2_p2_1", "lupa / melupakan", "", R.drawable.art_two_friends, true),
-            PictureOption("u51_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u51_s5_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u51_s5_p2_p2_1", "lupa / melupakan", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "bisa / akan",
         audioToSpeak = "会",
         pictureOptions = listOf(
-                        PictureOption("u42_s3_p1_p1_1", "bisa / akan", "", R.drawable.art_gram_future, true),
-            PictureOption("u42_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u42_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u42_s3_p1_p1_1", "bisa / akan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "setuju",
         audioToSpeak = "同意",
         pictureOptions = listOf(
-                        PictureOption("u42_s3_p1_p2_1", "setuju", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u42_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u42_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u42_s3_p1_p2_1", "setuju", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab42Stage3Part2Exercises = listOf(
         correctAnswer = "setuju",
         audioToSpeak = "同意",
         pictureOptions = listOf(
-                        PictureOption("u42_s3_p2_p1_1", "setuju", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u42_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u42_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u42_s3_p2_p1_1", "setuju", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab42Stage3Part2Exercises = listOf(
         correctAnswer = "memutuskan",
         audioToSpeak = "决定",
         pictureOptions = listOf(
-                        PictureOption("u42_s3_p2_p2_1", "memutuskan", "", R.drawable.art_law_court, true),
-            PictureOption("u42_s3_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u42_s3_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u42_s3_p2_p2_1", "memutuskan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(

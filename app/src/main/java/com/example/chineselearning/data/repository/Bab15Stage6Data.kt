@@ -19,9 +19,7 @@ val bab15Stage6Part1Exercises = listOf(
         correctAnswer = "maaf",
         audioToSpeak = "对不起",
         pictureOptions = listOf(
-                        PictureOption("u15_s6_p1_p1_1", "maaf", "", R.drawable.art_etq_bow, true),
-            PictureOption("u15_s6_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u15_s6_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u15_s6_p1_p1_1", "maaf", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab15Stage6Part1Exercises = listOf(
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系",
         pictureOptions = listOf(
-                        PictureOption("u15_s6_p1_p2_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u15_s6_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u15_s6_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u15_s6_p1_p2_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab15Stage6Part2Exercises = listOf(
         correctAnswer = "maaf",
         audioToSpeak = "对不起",
         pictureOptions = listOf(
-                        PictureOption("u15_s6_p2_p1_1", "maaf", "", R.drawable.art_etq_bow, true),
-            PictureOption("u15_s6_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u15_s6_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u15_s6_p2_p1_1", "maaf", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab15Stage6Part2Exercises = listOf(
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系",
         pictureOptions = listOf(
-                        PictureOption("u15_s6_p2_p2_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u15_s6_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u15_s6_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u15_s6_p2_p2_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

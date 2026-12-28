@@ -19,9 +19,7 @@ val bab262Stage2Part1Exercises = listOf(
         correctAnswer = "secara langsung / tatap muka",
         audioToSpeak = "当面",
         pictureOptions = listOf(
-                        PictureOption("u262_s2_p1_p1_1", "secara langsung / tatap muka", "", R.drawable.art_body_face, true),
-            PictureOption("u262_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u262_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u262_s2_p1_p1_1", "secara langsung / tatap muka", "", R.drawable.art_body_face, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab262Stage2Part1Exercises = listOf(
         correctAnswer = "tingkatan / aspek",
         audioToSpeak = "层面",
         pictureOptions = listOf(
-                        PictureOption("u262_s2_p1_p2_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u262_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u262_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u262_s2_p1_p2_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab262Stage2Part2Exercises = listOf(
         correctAnswer = "tingkatan / aspek",
         audioToSpeak = "层面",
         pictureOptions = listOf(
-                        PictureOption("u262_s2_p2_p1_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u262_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u262_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u262_s2_p2_p1_1", "tingkatan / aspek", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab262Stage2Part2Exercises = listOf(
         correctAnswer = "berat sebelah / sepihak",
         audioToSpeak = "片面",
         pictureOptions = listOf(
-                        PictureOption("u262_s2_p2_p2_1", "berat sebelah / sepihak", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u262_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u262_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u262_s2_p2_p2_1", "berat sebelah / sepihak", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(

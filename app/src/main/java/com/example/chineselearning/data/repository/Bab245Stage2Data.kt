@@ -19,9 +19,7 @@ val bab245Stage2Part1Exercises = listOf(
         correctAnswer = "memasok / persediaan",
         audioToSpeak = "供应",
         pictureOptions = listOf(
-                        PictureOption("u245_s2_p1_p1_1", "memasok / persediaan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u245_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u245_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u245_s2_p1_p1_1", "memasok / persediaan", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab245Stage2Part1Exercises = listOf(
         correctAnswer = "menyediakan pasokan",
         audioToSpeak = "供给",
         pictureOptions = listOf(
-                        PictureOption("u245_s2_p1_p2_1", "menyediakan pasokan", "", R.drawable.art_two_friends, true),
-            PictureOption("u245_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u245_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u245_s2_p1_p2_1", "menyediakan pasokan", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab245Stage2Part2Exercises = listOf(
         correctAnswer = "menyediakan pasokan",
         audioToSpeak = "供给",
         pictureOptions = listOf(
-                        PictureOption("u245_s2_p2_p1_1", "menyediakan pasokan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u245_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u245_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u245_s2_p2_p1_1", "menyediakan pasokan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab245Stage2Part2Exercises = listOf(
         correctAnswer = "menyalurkan / mengangkut",
         audioToSpeak = "输送",
         pictureOptions = listOf(
-                        PictureOption("u245_s2_p2_p2_1", "menyalurkan / mengangkut", "", R.drawable.art_etq_gift, true),
-            PictureOption("u245_s2_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u245_s2_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u245_s2_p2_p2_1", "menyalurkan / mengangkut", "", R.drawable.art_etq_gift, true))))
         )
     ),
     Exercise(

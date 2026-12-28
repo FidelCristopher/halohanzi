@@ -19,9 +19,7 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "naskah artikel",
         audioToSpeak = "稿件",
         pictureOptions = listOf(
-                        PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u257_s2_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u257_s2_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u257_s2_p1_p1_1", "naskah artikel", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab257Stage2Part1Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-                        PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u257_s2_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u257_s2_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u257_s2_p1_p2_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "draf tulisan",
         audioToSpeak = "稿子",
         pictureOptions = listOf(
-                        PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u257_s2_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u257_s2_p2_p1_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u257_s2_p2_p1_1", "draf tulisan", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab257Stage2Part2Exercises = listOf(
         correctAnswer = "naskah drama / skenario",
         audioToSpeak = "剧本",
         pictureOptions = listOf(
-                        PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u257_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u257_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u257_s2_p2_p2_1", "naskah drama / skenario", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

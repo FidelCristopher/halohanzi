@@ -19,9 +19,7 @@ val bab24Stage2Part1Exercises = listOf(
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室",
         pictureOptions = listOf(
-                        PictureOption("u24_s2_p1_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s2_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u24_s2_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u24_s2_p1_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab24Stage2Part1Exercises = listOf(
         correctAnswer = "masuk sekolah / awal semester",
         audioToSpeak = "开学",
         pictureOptions = listOf(
-                        PictureOption("u24_s2_p1_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
-            PictureOption("u24_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u24_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u24_s2_p1_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab24Stage2Part2Exercises = listOf(
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室",
         pictureOptions = listOf(
-                        PictureOption("u24_s2_p2_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s2_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u24_s2_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u24_s2_p2_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab24Stage2Part2Exercises = listOf(
         correctAnswer = "masuk sekolah / awal semester",
         audioToSpeak = "开学",
         pictureOptions = listOf(
-                        PictureOption("u24_s2_p2_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
-            PictureOption("u24_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u24_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u24_s2_p2_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true))))
         )
     ),
     Exercise(

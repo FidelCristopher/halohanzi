@@ -19,9 +19,7 @@ val bab266Stage1Part1Exercises = listOf(
         correctAnswer = "syarat utama / premis",
         audioToSpeak = "前提",
         pictureOptions = listOf(
-                        PictureOption("u266_s1_p1_p1_1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u266_s1_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u266_s1_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u266_s1_p1_p1_1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab266Stage1Part1Exercises = listOf(
         correctAnswer = "andaikan / hipotesis",
         audioToSpeak = "假设",
         pictureOptions = listOf(
-                        PictureOption("u266_s1_p1_p2_1", "andaikan / hipotesis", "", R.drawable.art_two_friends, true),
-            PictureOption("u266_s1_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u266_s1_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u266_s1_p1_p2_1", "andaikan / hipotesis", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab266Stage1Part2Exercises = listOf(
         correctAnswer = "andaikan / hipotesis",
         audioToSpeak = "假设",
         pictureOptions = listOf(
-                        PictureOption("u266_s1_p2_p1_1", "andaikan / hipotesis", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u266_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u266_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u266_s1_p2_p1_1", "andaikan / hipotesis", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab266Stage1Part2Exercises = listOf(
         correctAnswer = "makna / arti mendalam",
         audioToSpeak = "含义",
         pictureOptions = listOf(
-                        PictureOption("u266_s1_p2_p2_1", "makna / arti mendalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u266_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u266_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u266_s1_p2_p2_1", "makna / arti mendalam", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

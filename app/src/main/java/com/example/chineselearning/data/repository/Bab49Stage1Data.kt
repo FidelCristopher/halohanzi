@@ -19,9 +19,7 @@ val bab49Stage1Part1Exercises = listOf(
         correctAnswer = "angin",
         audioToSpeak = "风",
         pictureOptions = listOf(
-                        PictureOption("u49_s1_p1_p1_1", "angin", "", R.drawable.art_weather_rain, true),
-            PictureOption("u49_s1_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u49_s1_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u49_s1_p1_p1_1", "angin", "", R.drawable.art_weather_rain, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab49Stage1Part1Exercises = listOf(
         correctAnswer = "bertiup kencang",
         audioToSpeak = "刮",
         pictureOptions = listOf(
-                        PictureOption("u49_s1_p1_p2_1", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s1_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u49_s1_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u49_s1_p1_p2_1", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab49Stage1Part2Exercises = listOf(
         correctAnswer = "bertiup kencang",
         audioToSpeak = "刮",
         pictureOptions = listOf(
-                        PictureOption("u49_s1_p2_p1_1", "bertiup kencang", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u49_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u49_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u49_s1_p2_p1_1", "bertiup kencang", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab49Stage1Part2Exercises = listOf(
         correctAnswer = "sejuk / adem",
         audioToSpeak = "凉快",
         pictureOptions = listOf(
-                        PictureOption("u49_s1_p2_p2_1", "sejuk / adem", "", R.drawable.art_weather_cold, true),
-            PictureOption("u49_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u49_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u49_s1_p2_p2_1", "sejuk / adem", "", R.drawable.art_weather_cold, true))))
         )
     ),
     Exercise(

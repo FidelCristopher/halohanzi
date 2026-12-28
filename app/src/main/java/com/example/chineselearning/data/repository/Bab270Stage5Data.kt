@@ -19,9 +19,7 @@ val bab270Stage5Part1Exercises = listOf(
         correctAnswer = "melipat / diskon",
         audioToSpeak = "折",
         pictureOptions = listOf(
-                        PictureOption("u270_s5_p1_p1_1", "melipat / diskon", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u270_s5_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u270_s5_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u270_s5_p1_p1_1", "melipat / diskon", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab270Stage5Part1Exercises = listOf(
         correctAnswer = "membuka mata",
         audioToSpeak = "睁",
         pictureOptions = listOf(
-                        PictureOption("u270_s5_p1_p2_1", "membuka mata", "", R.drawable.art_gram_future, true),
-            PictureOption("u270_s5_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u270_s5_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u270_s5_p1_p2_1", "membuka mata", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab270Stage5Part2Exercises = listOf(
         correctAnswer = "membuka mata",
         audioToSpeak = "睁",
         pictureOptions = listOf(
-                        PictureOption("u270_s5_p2_p1_1", "membuka mata", "", R.drawable.art_gram_future, true),
-            PictureOption("u270_s5_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u270_s5_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u270_s5_p2_p1_1", "membuka mata", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab270Stage5Part2Exercises = listOf(
         correctAnswer = "menyendok / menampung",
         audioToSpeak = "盛",
         pictureOptions = listOf(
-                        PictureOption("u270_s5_p2_p2_1", "menyendok / menampung", "", R.drawable.art_edu_study, true),
-            PictureOption("u270_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u270_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u270_s5_p2_p2_1", "menyendok / menampung", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

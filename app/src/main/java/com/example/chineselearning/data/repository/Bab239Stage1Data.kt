@@ -19,9 +19,7 @@ val bab239Stage1Part1Exercises = listOf(
         correctAnswer = "perdagangan",
         audioToSpeak = "贸易",
         pictureOptions = listOf(
-                        PictureOption("u239_s1_p1_p1_1", "perdagangan", "", R.drawable.art_shop_mall, true),
-            PictureOption("u239_s1_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u239_s1_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u239_s1_p1_p1_1", "perdagangan", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab239Stage1Part1Exercises = listOf(
         correctAnswer = "merek dagang",
         audioToSpeak = "商标",
         pictureOptions = listOf(
-                        PictureOption("u239_s1_p1_p2_1", "merek dagang", "", R.drawable.art_shop_mall, true),
-            PictureOption("u239_s1_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u239_s1_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u239_s1_p1_p2_1", "merek dagang", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab239Stage1Part2Exercises = listOf(
         correctAnswer = "merek dagang",
         audioToSpeak = "商标",
         pictureOptions = listOf(
-                        PictureOption("u239_s1_p2_p1_1", "merek dagang", "", R.drawable.art_shop_mall, true),
-            PictureOption("u239_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u239_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u239_s1_p2_p1_1", "merek dagang", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab239Stage1Part2Exercises = listOf(
         correctAnswer = "pengeluaran",
         audioToSpeak = "支出",
         pictureOptions = listOf(
-                        PictureOption("u239_s1_p2_p2_1", "pengeluaran", "", R.drawable.art_pos_out, true),
-            PictureOption("u239_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u239_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u239_s1_p2_p2_1", "pengeluaran", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

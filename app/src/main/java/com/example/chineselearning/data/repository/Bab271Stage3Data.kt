@@ -19,9 +19,7 @@ val bab271Stage3Part1Exercises = listOf(
         correctAnswer = "menyayangi / peduli",
         audioToSpeak = "关爱",
         pictureOptions = listOf(
-                        PictureOption("u271_s3_p1_p1_1", "menyayangi / peduli", "", R.drawable.art_rel_couple, true),
-            PictureOption("u271_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u271_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u271_s3_p1_p1_1", "menyayangi / peduli", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage3Part1Exercises = listOf(
         correctAnswer = "perhatian hangat",
         audioToSpeak = "关怀",
         pictureOptions = listOf(
-                        PictureOption("u271_s3_p1_p2_1", "perhatian hangat", "", R.drawable.art_rel_care, true),
-            PictureOption("u271_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u271_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u271_s3_p1_p2_1", "perhatian hangat", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage3Part2Exercises = listOf(
         correctAnswer = "perhatian hangat",
         audioToSpeak = "关怀",
         pictureOptions = listOf(
-                        PictureOption("u271_s3_p2_p1_1", "perhatian hangat", "", R.drawable.art_rel_care, true),
-            PictureOption("u271_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u271_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u271_s3_p2_p1_1", "perhatian hangat", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage3Part2Exercises = listOf(
         correctAnswer = "ramah menyambut tamu",
         audioToSpeak = "好客",
         pictureOptions = listOf(
-                        PictureOption("u271_s3_p2_p2_1", "ramah menyambut tamu", "", R.drawable.art_rel_care, true),
-            PictureOption("u271_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u271_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u271_s3_p2_p2_1", "ramah menyambut tamu", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab245Stage4Part1Exercises = listOf(
         correctAnswer = "urusan / administrasi",
         audioToSpeak = "事务",
         pictureOptions = listOf(
-                        PictureOption("u245_s4_p1_p1_1", "urusan / administrasi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u245_s4_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u245_s4_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u245_s4_p1_p1_1", "urusan / administrasi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab245Stage4Part1Exercises = listOf(
         correctAnswer = "jabatan / tugas",
         audioToSpeak = "职务",
         pictureOptions = listOf(
-                        PictureOption("u245_s4_p1_p2_1", "jabatan / tugas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u245_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u245_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u245_s4_p1_p2_1", "jabatan / tugas", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab245Stage4Part2Exercises = listOf(
         correctAnswer = "jabatan / tugas",
         audioToSpeak = "职务",
         pictureOptions = listOf(
-                        PictureOption("u245_s4_p2_p1_1", "jabatan / tugas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u245_s4_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u245_s4_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u245_s4_p2_p1_1", "jabatan / tugas", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab245Stage4Part2Exercises = listOf(
         correctAnswer = "membangun / menegakkan",
         audioToSpeak = "树立",
         pictureOptions = listOf(
-                        PictureOption("u245_s4_p2_p2_1", "membangun / menegakkan", "", R.drawable.art_city_construction, true),
-            PictureOption("u245_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u245_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u245_s4_p2_p2_1", "membangun / menegakkan", "", R.drawable.art_city_construction, true))))
         )
     ),
     Exercise(

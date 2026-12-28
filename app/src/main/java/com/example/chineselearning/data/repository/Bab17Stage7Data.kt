@@ -19,9 +19,7 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-                        PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u17_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab17Stage7Part1Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
-                        PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u17_s7_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "nama / orang (satuan)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-                        PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u17_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab17Stage7Part2Exercises = listOf(
         correctAnswer = "diri sendiri",
         audioToSpeak = "自己",
         pictureOptions = listOf(
-                        PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u17_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u17_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(

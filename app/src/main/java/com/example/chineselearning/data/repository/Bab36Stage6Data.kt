@@ -19,9 +19,7 @@ val bab36Stage6Part1Exercises = listOf(
         correctAnswer = "pohon",
         audioToSpeak = "树",
         pictureOptions = listOf(
-                        PictureOption("u36_s6_p1_p1_1", "pohon", "", R.drawable.art_city_village, true),
-            PictureOption("u36_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u36_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u36_s6_p1_p1_1", "pohon", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab36Stage6Part1Exercises = listOf(
         correctAnswer = "mengurus / mengadakan",
         audioToSpeak = "办",
         pictureOptions = listOf(
-                        PictureOption("u36_s6_p1_p2_1", "mengurus / mengadakan", "", R.drawable.art_person_guru, true),
-            PictureOption("u36_s6_p1_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u36_s6_p1_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u36_s6_p1_p2_1", "mengurus / mengadakan", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab36Stage6Part2Exercises = listOf(
         correctAnswer = "mengurus / mengadakan",
         audioToSpeak = "办",
         pictureOptions = listOf(
-                        PictureOption("u36_s6_p2_p1_1", "mengurus / mengadakan", "", R.drawable.art_person_guru, true),
-            PictureOption("u36_s6_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u36_s6_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u36_s6_p2_p1_1", "mengurus / mengadakan", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab36Stage6Part2Exercises = listOf(
         correctAnswer = "cara / solusi",
         audioToSpeak = "办法",
         pictureOptions = listOf(
-                        PictureOption("u36_s6_p2_p2_1", "cara / solusi", "", R.drawable.art_log_question, true),
-            PictureOption("u36_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u36_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u36_s6_p2_p2_1", "cara / solusi", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

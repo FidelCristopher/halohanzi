@@ -19,9 +19,7 @@ val bab235Stage5Part1Exercises = listOf(
         correctAnswer = "poli anak / pediatri",
         audioToSpeak = "儿科",
         pictureOptions = listOf(
-                        PictureOption("u235_s5_p1_p1_1", "poli anak / pediatri", "", R.drawable.art_two_friends, true),
-            PictureOption("u235_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u235_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u235_s5_p1_p1_1", "poli anak / pediatri", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab235Stage5Part1Exercises = listOf(
         correctAnswer = "penyakit dalam",
         audioToSpeak = "内科",
         pictureOptions = listOf(
-                        PictureOption("u235_s5_p1_p2_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u235_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u235_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u235_s5_p1_p2_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab235Stage5Part2Exercises = listOf(
         correctAnswer = "penyakit dalam",
         audioToSpeak = "内科",
         pictureOptions = listOf(
-                        PictureOption("u235_s5_p2_p1_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u235_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u235_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u235_s5_p2_p1_1", "penyakit dalam", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab235Stage5Part2Exercises = listOf(
         correctAnswer = "mililiter",
         audioToSpeak = "毫升",
         pictureOptions = listOf(
-                        PictureOption("u235_s5_p2_p2_1", "mililiter", "", R.drawable.art_pos_up, true),
-            PictureOption("u235_s5_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u235_s5_p2_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u235_s5_p2_p2_1", "mililiter", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(

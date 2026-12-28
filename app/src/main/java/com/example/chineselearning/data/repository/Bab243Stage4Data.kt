@@ -19,9 +19,7 @@ val bab243Stage4Part1Exercises = listOf(
         correctAnswer = "sisi / sebelah",
         audioToSpeak = "侧",
         pictureOptions = listOf(
-                        PictureOption("u243_s4_p1_p1_1", "sisi / sebelah", "", R.drawable.art_pos_left, true),
-            PictureOption("u243_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u243_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u243_s4_p1_p1_1", "sisi / sebelah", "", R.drawable.art_pos_left, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab243Stage4Part1Exercises = listOf(
         correctAnswer = "garpu / menyilang",
         audioToSpeak = "叉",
         pictureOptions = listOf(
-                        PictureOption("u243_s4_p1_p2_1", "garpu / menyilang", "", R.drawable.art_two_friends, true),
-            PictureOption("u243_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u243_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u243_s4_p1_p2_1", "garpu / menyilang", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab243Stage4Part2Exercises = listOf(
         correctAnswer = "garpu / menyilang",
         audioToSpeak = "叉",
         pictureOptions = listOf(
-                        PictureOption("u243_s4_p2_p1_1", "garpu / menyilang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u243_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u243_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u243_s4_p2_p1_1", "garpu / menyilang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab243Stage4Part2Exercises = listOf(
         correctAnswer = "lingkaran / putaran",
         audioToSpeak = "圈",
         pictureOptions = listOf(
-                        PictureOption("u243_s4_p2_p2_1", "lingkaran / putaran", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u243_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u243_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u243_s4_p2_p2_1", "lingkaran / putaran", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

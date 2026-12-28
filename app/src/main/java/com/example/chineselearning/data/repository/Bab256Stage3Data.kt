@@ -19,9 +19,7 @@ val bab256Stage3Part1Exercises = listOf(
         correctAnswer = "membimbing / les",
         audioToSpeak = "辅导",
         pictureOptions = listOf(
-                        PictureOption("u256_s3_p1_p1_1", "membimbing / les", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s3_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u256_s3_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u256_s3_p1_p1_1", "membimbing / les", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab256Stage3Part1Exercises = listOf(
         correctAnswer = "berdiskusi ilmiah / seminar",
         audioToSpeak = "研讨",
         pictureOptions = listOf(
-                        PictureOption("u256_s3_p1_p2_1", "berdiskusi ilmiah / seminar", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u256_s3_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u256_s3_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u256_s3_p1_p2_1", "berdiskusi ilmiah / seminar", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab256Stage3Part2Exercises = listOf(
         correctAnswer = "berdiskusi ilmiah / seminar",
         audioToSpeak = "研讨",
         pictureOptions = listOf(
-                        PictureOption("u256_s3_p2_p1_1", "berdiskusi ilmiah / seminar", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u256_s3_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u256_s3_p2_p1_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u256_s3_p2_p1_1", "berdiskusi ilmiah / seminar", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab256Stage3Part2Exercises = listOf(
         correctAnswer = "maestro / pakar besar",
         audioToSpeak = "大师",
         pictureOptions = listOf(
-                        PictureOption("u256_s3_p2_p2_1", "maestro / pakar besar", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s3_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u256_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u256_s3_p2_p2_1", "maestro / pakar besar", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(

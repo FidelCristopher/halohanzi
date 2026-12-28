@@ -19,9 +19,7 @@ val bab246Stage5Part1Exercises = listOf(
         correctAnswer = "tak kuasa menahan",
         audioToSpeak = "不禁",
         pictureOptions = listOf(
-                        PictureOption("u246_s5_p1_p1_1", "tak kuasa menahan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u246_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u246_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u246_s5_p1_p1_1", "tak kuasa menahan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab246Stage5Part1Exercises = listOf(
         correctAnswer = "dingin menusuk",
         audioToSpeak = "严寒",
         pictureOptions = listOf(
-                        PictureOption("u246_s5_p1_p2_1", "dingin menusuk", "", R.drawable.art_weather_cold, true),
-            PictureOption("u246_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u246_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u246_s5_p1_p2_1", "dingin menusuk", "", R.drawable.art_weather_cold, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab246Stage5Part2Exercises = listOf(
         correctAnswer = "dingin menusuk",
         audioToSpeak = "严寒",
         pictureOptions = listOf(
-                        PictureOption("u246_s5_p2_p1_1", "dingin menusuk", "", R.drawable.art_weather_cold, true),
-            PictureOption("u246_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u246_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u246_s5_p2_p1_1", "dingin menusuk", "", R.drawable.art_weather_cold, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab246Stage5Part2Exercises = listOf(
         correctAnswer = "kejahatan / dosa",
         audioToSpeak = "罪",
         pictureOptions = listOf(
-                        PictureOption("u246_s5_p2_p2_1", "kejahatan / dosa", "", R.drawable.art_law_court, true),
-            PictureOption("u246_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u246_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u246_s5_p2_p2_1", "kejahatan / dosa", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(

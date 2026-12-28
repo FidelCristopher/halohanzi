@@ -19,9 +19,7 @@ val bab271Stage4Part1Exercises = listOf(
         correctAnswer = "prioritas / diutamakan",
         audioToSpeak = "优先",
         pictureOptions = listOf(
-                        PictureOption("u271_s4_p1_p1_1", "prioritas / diutamakan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u271_s4_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u271_s4_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u271_s4_p1_p1_1", "prioritas / diutamakan", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage4Part1Exercises = listOf(
         correctAnswer = "berkaitan / terhubung",
         audioToSpeak = "关联",
         pictureOptions = listOf(
-                        PictureOption("u271_s4_p1_p2_1", "berkaitan / terhubung", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u271_s4_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u271_s4_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u271_s4_p1_p2_1", "berkaitan / terhubung", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage4Part2Exercises = listOf(
         correctAnswer = "berkaitan / terhubung",
         audioToSpeak = "关联",
         pictureOptions = listOf(
-                        PictureOption("u271_s4_p2_p1_1", "berkaitan / terhubung", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u271_s4_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u271_s4_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u271_s4_p2_p1_1", "berkaitan / terhubung", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage4Part2Exercises = listOf(
         correctAnswer = "hingga (waktu tertentu)",
         audioToSpeak = "截至",
         pictureOptions = listOf(
-                        PictureOption("u271_s4_p2_p2_1", "hingga (waktu tertentu)", "", R.drawable.art_time_clock, true),
-            PictureOption("u271_s4_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u271_s4_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u271_s4_p2_p2_1", "hingga (waktu tertentu)", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

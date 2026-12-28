@@ -19,9 +19,7 @@ val bab258Stage7Part1Exercises = listOf(
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "洗漱",
         pictureOptions = listOf(
-                        PictureOption("u258_s7_p1_p1_1", "cuci muka dan gosok gigi", "", R.drawable.art_body_face, true),
-            PictureOption("u258_s7_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u258_s7_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u258_s7_p1_p1_1", "cuci muka dan gosok gigi", "", R.drawable.art_body_face, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab258Stage7Part1Exercises = listOf(
         correctAnswer = "lemak",
         audioToSpeak = "脂肪",
         pictureOptions = listOf(
-                        PictureOption("u258_s7_p1_p2_1", "lemak", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u258_s7_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u258_s7_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u258_s7_p1_p2_1", "lemak", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab258Stage7Part2Exercises = listOf(
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "洗漱",
         pictureOptions = listOf(
-                        PictureOption("u258_s7_p2_p1_1", "cuci muka dan gosok gigi", "", R.drawable.art_body_face, true),
-            PictureOption("u258_s7_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u258_s7_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u258_s7_p2_p1_1", "cuci muka dan gosok gigi", "", R.drawable.art_body_face, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab258Stage7Part2Exercises = listOf(
         correctAnswer = "lemak",
         audioToSpeak = "脂肪",
         pictureOptions = listOf(
-                        PictureOption("u258_s7_p2_p2_1", "lemak", "", R.drawable.art_edu_study, true),
-            PictureOption("u258_s7_p2_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u258_s7_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false))
+                                                PictureOption("u258_s7_p2_p2_1", "lemak", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

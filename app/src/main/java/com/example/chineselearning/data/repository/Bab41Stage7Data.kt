@@ -19,9 +19,7 @@ val bab41Stage7Part1Exercises = listOf(
         correctAnswer = "memeriksa / mencari info",
         audioToSpeak = "查",
         pictureOptions = listOf(
-                        PictureOption("u41_s7_p1_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u41_s7_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u41_s7_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u41_s7_p1_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab41Stage7Part1Exercises = listOf(
         correctAnswer = "bahasa asing",
         audioToSpeak = "外语",
         pictureOptions = listOf(
-                        PictureOption("u41_s7_p1_p2_1", "bahasa asing", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u41_s7_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u41_s7_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u41_s7_p1_p2_1", "bahasa asing", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab41Stage7Part2Exercises = listOf(
         correctAnswer = "memeriksa / mencari info",
         audioToSpeak = "查",
         pictureOptions = listOf(
-                        PictureOption("u41_s7_p2_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u41_s7_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u41_s7_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u41_s7_p2_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab41Stage7Part2Exercises = listOf(
         correctAnswer = "bahasa asing",
         audioToSpeak = "外语",
         pictureOptions = listOf(
-                        PictureOption("u41_s7_p2_p2_1", "bahasa asing", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u41_s7_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u41_s7_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u41_s7_p2_p2_1", "bahasa asing", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(

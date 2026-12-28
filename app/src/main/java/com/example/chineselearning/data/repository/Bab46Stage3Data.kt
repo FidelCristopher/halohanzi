@@ -19,9 +19,7 @@ val bab46Stage3Part1Exercises = listOf(
         correctAnswer = "berolahraga / melatih fisik",
         audioToSpeak = "锻炼",
         pictureOptions = listOf(
-                        PictureOption("u46_s3_p1_p1_1", "berolahraga / melatih fisik", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u46_s3_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u46_s3_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u46_s3_p1_p1_1", "berolahraga / melatih fisik", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab46Stage3Part1Exercises = listOf(
         correctAnswer = "olahraga jasmani",
         audioToSpeak = "体育",
         pictureOptions = listOf(
-                        PictureOption("u46_s3_p1_p2_1", "olahraga jasmani", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u46_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u46_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u46_s3_p1_p2_1", "olahraga jasmani", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab46Stage3Part2Exercises = listOf(
         correctAnswer = "olahraga jasmani",
         audioToSpeak = "体育",
         pictureOptions = listOf(
-                        PictureOption("u46_s3_p2_p1_1", "olahraga jasmani", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u46_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u46_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u46_s3_p2_p1_1", "olahraga jasmani", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab46Stage3Part2Exercises = listOf(
         correctAnswer = "gedung olahraga",
         audioToSpeak = "体育馆",
         pictureOptions = listOf(
-                        PictureOption("u46_s3_p2_p2_1", "gedung olahraga", "", R.drawable.art_city_construction, true),
-            PictureOption("u46_s3_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u46_s3_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u46_s3_p2_p2_1", "gedung olahraga", "", R.drawable.art_city_construction, true))))
         )
     ),
     Exercise(

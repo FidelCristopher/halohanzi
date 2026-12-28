@@ -19,9 +19,7 @@ val bab263Stage1Part1Exercises = listOf(
         correctAnswer = "klasik",
         audioToSpeak = "古典",
         pictureOptions = listOf(
-                        PictureOption("u263_s1_p1_p1_1", "klasik", "", R.drawable.art_cul_hongbao, true),
-            PictureOption("u263_s1_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u263_s1_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u263_s1_p1_p1_1", "klasik", "", R.drawable.art_cul_hongbao, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab263Stage1Part1Exercises = listOf(
         correctAnswer = "istana",
         audioToSpeak = "宫",
         pictureOptions = listOf(
-                        PictureOption("u263_s1_p1_p2_1", "istana", "", R.drawable.art_tour_travel, true),
-            PictureOption("u263_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u263_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u263_s1_p1_p2_1", "istana", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab263Stage1Part2Exercises = listOf(
         correctAnswer = "istana",
         audioToSpeak = "宫",
         pictureOptions = listOf(
-                        PictureOption("u263_s1_p2_p1_1", "istana", "", R.drawable.art_two_friends, true),
-            PictureOption("u263_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u263_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u263_s1_p2_p1_1", "istana", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab263Stage1Part2Exercises = listOf(
         correctAnswer = "warisan budaya",
         audioToSpeak = "遗产",
         pictureOptions = listOf(
-                        PictureOption("u263_s1_p2_p2_1", "warisan budaya", "", R.drawable.art_cul_hongbao, true),
-            PictureOption("u263_s1_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u263_s1_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u263_s1_p2_p2_1", "warisan budaya", "", R.drawable.art_cul_hongbao, true))))
         )
     ),
     Exercise(

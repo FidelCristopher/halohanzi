@@ -19,9 +19,7 @@ val bab6Stage1Part1Exercises = listOf(
         correctAnswer = "ayah",
         audioToSpeak = "爸爸",
         pictureOptions = listOf(
-                        PictureOption("u6_s1_p1_p1_1", "ayah", "", R.drawable.art_fam_father, true),
-            PictureOption("u6_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u6_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u6_s1_p1_p1_1", "ayah", "", R.drawable.art_fam_father, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab6Stage1Part1Exercises = listOf(
         correctAnswer = "ibu",
         audioToSpeak = "妈妈",
         pictureOptions = listOf(
-                        PictureOption("u6_s1_p1_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u6_s1_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u6_s1_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u6_s1_p1_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab6Stage1Part2Exercises = listOf(
         correctAnswer = "ayah",
         audioToSpeak = "爸爸",
         pictureOptions = listOf(
-                        PictureOption("u6_s1_p2_p1_1", "ayah", "", R.drawable.art_fam_father, true),
-            PictureOption("u6_s1_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u6_s1_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u6_s1_p2_p1_1", "ayah", "", R.drawable.art_fam_father, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab6Stage1Part2Exercises = listOf(
         correctAnswer = "ibu",
         audioToSpeak = "妈妈",
         pictureOptions = listOf(
-                        PictureOption("u6_s1_p2_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u6_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u6_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u6_s1_p2_p2_1", "ibu", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(

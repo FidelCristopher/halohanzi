@@ -19,9 +19,7 @@ val bab12Stage1Part1Exercises = listOf(
         correctAnswer = "bekerja / pekerjaan",
         audioToSpeak = "工作",
         pictureOptions = listOf(
-                        PictureOption("u12_s1_p1_p1_1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true),
-            PictureOption("u12_s1_p1_p1_2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u12_s1_p1_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false))
+                                                PictureOption("u12_s1_p1_p1_1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab12Stage1Part1Exercises = listOf(
         correctAnswer = "perusahaan / kantor",
         audioToSpeak = "公司",
         pictureOptions = listOf(
-                        PictureOption("u12_s1_p1_p2_1", "perusahaan / kantor", "", R.drawable.art_work_office, true),
-            PictureOption("u12_s1_p1_p2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u12_s1_p1_p2_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
+                                                PictureOption("u12_s1_p1_p2_1", "perusahaan / kantor", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab12Stage1Part2Exercises = listOf(
         correctAnswer = "bekerja / pekerjaan",
         audioToSpeak = "工作",
         pictureOptions = listOf(
-                        PictureOption("u12_s1_p2_p1_1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true),
-            PictureOption("u12_s1_p2_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u12_s1_p2_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
+                                                PictureOption("u12_s1_p2_p1_1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab12Stage1Part2Exercises = listOf(
         correctAnswer = "perusahaan / kantor",
         audioToSpeak = "公司",
         pictureOptions = listOf(
-                        PictureOption("u12_s1_p2_p2_1", "perusahaan / kantor", "", R.drawable.art_work_office, true),
-            PictureOption("u12_s1_p2_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u12_s1_p2_p2_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u12_s1_p2_p2_1", "perusahaan / kantor", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(

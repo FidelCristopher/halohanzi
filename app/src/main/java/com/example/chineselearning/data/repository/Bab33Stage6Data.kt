@@ -19,9 +19,7 @@ val bab33Stage6Part1Exercises = listOf(
         correctAnswer = "biru",
         audioToSpeak = "蓝",
         pictureOptions = listOf(
-                        PictureOption("u33_s6_p1_p1_1", "biru", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u33_s6_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u33_s6_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u33_s6_p1_p1_1", "biru", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab33Stage6Part1Exercises = listOf(
         correctAnswer = "koper / kotak",
         audioToSpeak = "箱子",
         pictureOptions = listOf(
-                        PictureOption("u33_s6_p1_p2_1", "koper / kotak", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u33_s6_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u33_s6_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u33_s6_p1_p2_1", "koper / kotak", "", R.drawable.art_cloth_bag, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab33Stage6Part2Exercises = listOf(
         correctAnswer = "koper / kotak",
         audioToSpeak = "箱子",
         pictureOptions = listOf(
-                        PictureOption("u33_s6_p2_p1_1", "koper / kotak", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u33_s6_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u33_s6_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u33_s6_p2_p1_1", "koper / kotak", "", R.drawable.art_cloth_bag, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab33Stage6Part2Exercises = listOf(
         correctAnswer = "barang bawaan / bagasi",
         audioToSpeak = "行李",
         pictureOptions = listOf(
-                        PictureOption("u33_s6_p2_p2_1", "barang bawaan / bagasi", "", R.drawable.art_shop_mall, true),
-            PictureOption("u33_s6_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u33_s6_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u33_s6_p2_p2_1", "barang bawaan / bagasi", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(

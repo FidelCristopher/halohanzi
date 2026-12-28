@@ -19,9 +19,7 @@ val bab250Stage2Part1Exercises = listOf(
         correctAnswer = "bendera nasional",
         audioToSpeak = "国旗",
         pictureOptions = listOf(
-                        PictureOption("u250_s2_p1_p1_1", "bendera nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u250_s2_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u250_s2_p1_p1_1", "bendera nasional", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab250Stage2Part1Exercises = listOf(
         correctAnswer = "harta nasional",
         audioToSpeak = "国宝",
         pictureOptions = listOf(
-                        PictureOption("u250_s2_p1_p2_1", "harta nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u250_s2_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u250_s2_p1_p2_1", "harta nasional", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab250Stage2Part2Exercises = listOf(
         correctAnswer = "harta nasional",
         audioToSpeak = "国宝",
         pictureOptions = listOf(
-                        PictureOption("u250_s2_p2_p1_1", "harta nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u250_s2_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u250_s2_p2_p1_1", "harta nasional", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab250Stage2Part2Exercises = listOf(
         correctAnswer = "kondisi nasional",
         audioToSpeak = "国情",
         pictureOptions = listOf(
-                        PictureOption("u250_s2_p2_p2_1", "kondisi nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u250_s2_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u250_s2_p2_p2_1", "kondisi nasional", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(

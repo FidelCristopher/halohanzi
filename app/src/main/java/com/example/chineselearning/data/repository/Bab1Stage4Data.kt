@@ -19,9 +19,7 @@ val bab1Stage4Part1Exercises = listOf(
         correctAnswer = "dia (laki-laki)",
         audioToSpeak = "他",
         pictureOptions = listOf(
-                        PictureOption("u1_s4_p1_p1_1", "dia (laki-laki)", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u1_s4_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u1_s4_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u1_s4_p1_p1_1", "dia (laki-laki)", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab1Stage4Part1Exercises = listOf(
         correctAnswer = "apakah (partikel tanya)",
         audioToSpeak = "吗",
         pictureOptions = listOf(
-                        PictureOption("u1_s4_p1_p2_1", "apakah (partikel tanya)", "", R.drawable.art_log_question, true),
-            PictureOption("u1_s4_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u1_s4_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u1_s4_p1_p2_1", "apakah (partikel tanya)", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab1Stage4Part2Exercises = listOf(
         correctAnswer = "dia (laki-laki)",
         audioToSpeak = "他",
         pictureOptions = listOf(
-                        PictureOption("u1_s4_p2_p1_1", "dia (laki-laki)", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u1_s4_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u1_s4_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u1_s4_p2_p1_1", "dia (laki-laki)", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab1Stage4Part2Exercises = listOf(
         correctAnswer = "apakah (partikel tanya)",
         audioToSpeak = "吗",
         pictureOptions = listOf(
-                        PictureOption("u1_s4_p2_p2_1", "apakah (partikel tanya)", "", R.drawable.art_log_question, true),
-            PictureOption("u1_s4_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u1_s4_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u1_s4_p2_p2_1", "apakah (partikel tanya)", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

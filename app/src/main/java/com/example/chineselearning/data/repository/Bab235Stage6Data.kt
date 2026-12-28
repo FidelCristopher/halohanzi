@@ -19,9 +19,7 @@ val bab235Stage6Part1Exercises = listOf(
         correctAnswer = "liter",
         audioToSpeak = "升",
         pictureOptions = listOf(
-                        PictureOption("u235_s6_p1_p1_1", "liter", "", R.drawable.art_pos_up, true),
-            PictureOption("u235_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u235_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u235_s6_p1_p1_1", "liter", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab235Stage6Part1Exercises = listOf(
         correctAnswer = "di hadapan / di dekat",
         audioToSpeak = "跟前",
         pictureOptions = listOf(
-                        PictureOption("u235_s6_p1_p2_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true),
-            PictureOption("u235_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u235_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u235_s6_p1_p2_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab235Stage6Part2Exercises = listOf(
         correctAnswer = "di hadapan / di dekat",
         audioToSpeak = "跟前",
         pictureOptions = listOf(
-                        PictureOption("u235_s6_p2_p1_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true),
-            PictureOption("u235_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u235_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u235_s6_p2_p1_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab235Stage6Part2Exercises = listOf(
         correctAnswer = "yang pertama",
         audioToSpeak = "前者",
         pictureOptions = listOf(
-                        PictureOption("u235_s6_p2_p2_1", "yang pertama", "", R.drawable.art_pos_front, true),
-            PictureOption("u235_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u235_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u235_s6_p2_p2_1", "yang pertama", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(

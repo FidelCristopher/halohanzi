@@ -19,9 +19,7 @@ val bab4Stage5Part1Exercises = listOf(
         correctAnswer = "sekarang",
         audioToSpeak = "现在",
         pictureOptions = listOf(
-                        PictureOption("u4_s5_p1_p1_1", "sekarang", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u4_s5_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u4_s5_p1_p1_1", "sekarang", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab4Stage5Part1Exercises = listOf(
         correctAnswer = "jam / pukul",
         audioToSpeak = "点",
         pictureOptions = listOf(
-                        PictureOption("u4_s5_p1_p2_1", "jam / pukul", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u4_s5_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u4_s5_p1_p2_1", "jam / pukul", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab4Stage5Part2Exercises = listOf(
         correctAnswer = "jam / pukul",
         audioToSpeak = "点",
         pictureOptions = listOf(
-                        PictureOption("u4_s5_p2_p1_1", "jam / pukul", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u4_s5_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u4_s5_p2_p1_1", "jam / pukul", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab4Stage5Part2Exercises = listOf(
         correctAnswer = "menit",
         audioToSpeak = "分",
         pictureOptions = listOf(
-                        PictureOption("u4_s5_p2_p2_1", "menit", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u4_s5_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u4_s5_p2_p2_1", "menit", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab262Stage1Part1Exercises = listOf(
         correctAnswer = "bahasa ibu",
         audioToSpeak = "母语",
         pictureOptions = listOf(
-                        PictureOption("u262_s1_p1_p1_1", "bahasa ibu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u262_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u262_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u262_s1_p1_p1_1", "bahasa ibu", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab262Stage1Part1Exercises = listOf(
         correctAnswer = "tertulis / ragam tulisan",
         audioToSpeak = "书面",
         pictureOptions = listOf(
-                        PictureOption("u262_s1_p1_p2_1", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u262_s1_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u262_s1_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u262_s1_p1_p2_1", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab262Stage1Part2Exercises = listOf(
         correctAnswer = "tertulis / ragam tulisan",
         audioToSpeak = "书面",
         pictureOptions = listOf(
-                        PictureOption("u262_s1_p2_p1_1", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u262_s1_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u262_s1_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u262_s1_p2_p1_1", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab262Stage1Part2Exercises = listOf(
         correctAnswer = "profil singkat / sinopsis",
         audioToSpeak = "简介",
         pictureOptions = listOf(
-                        PictureOption("u262_s1_p2_p2_1", "profil singkat / sinopsis", "", R.drawable.art_tour_travel, true),
-            PictureOption("u262_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u262_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u262_s1_p2_p2_1", "profil singkat / sinopsis", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

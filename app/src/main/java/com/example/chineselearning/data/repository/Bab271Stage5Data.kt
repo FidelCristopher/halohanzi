@@ -19,9 +19,7 @@ val bab271Stage5Part1Exercises = listOf(
         correctAnswer = "pesimis",
         audioToSpeak = "悲观",
         pictureOptions = listOf(
-                        PictureOption("u271_s5_p1_p1_1", "pesimis", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u271_s5_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u271_s5_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u271_s5_p1_p1_1", "pesimis", "", R.drawable.art_expr_sigh, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage5Part1Exercises = listOf(
         correctAnswer = "memperberat / makin parah",
         audioToSpeak = "加重",
         pictureOptions = listOf(
-                        PictureOption("u271_s5_p1_p2_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true),
-            PictureOption("u271_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u271_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u271_s5_p1_p2_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage5Part2Exercises = listOf(
         correctAnswer = "memperberat / makin parah",
         audioToSpeak = "加重",
         pictureOptions = listOf(
-                        PictureOption("u271_s5_p2_p1_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true),
-            PictureOption("u271_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u271_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u271_s5_p2_p1_1", "memperberat / makin parah", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage5Part2Exercises = listOf(
         correctAnswer = "meraih / merebut",
         audioToSpeak = "夺取",
         pictureOptions = listOf(
-                        PictureOption("u271_s5_p2_p2_1", "meraih / merebut", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u271_s5_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u271_s5_p2_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u271_s5_p2_p2_1", "meraih / merebut", "", R.drawable.art_eval_trophy, true))))
         )
     ),
     Exercise(

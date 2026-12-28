@@ -19,9 +19,7 @@ val bab27Stage4Part1Exercises = listOf(
         correctAnswer = "membuka / menyalakan",
         audioToSpeak = "打开",
         pictureOptions = listOf(
-                        PictureOption("u27_s4_p1_p1_1", "membuka / menyalakan", "", R.drawable.art_gram_future, true),
-            PictureOption("u27_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u27_s4_p1_p1_1", "membuka / menyalakan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab27Stage4Part1Exercises = listOf(
         correctAnswer = "tersenyum / tertawa",
         audioToSpeak = "笑",
         pictureOptions = listOf(
-                        PictureOption("u27_s4_p1_p2_1", "tersenyum / tertawa", "", R.drawable.art_body_mouth, true),
-            PictureOption("u27_s4_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u27_s4_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u27_s4_p1_p2_1", "tersenyum / tertawa", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab27Stage4Part2Exercises = listOf(
         correctAnswer = "membuka / menyalakan",
         audioToSpeak = "打开",
         pictureOptions = listOf(
-                        PictureOption("u27_s4_p2_p1_1", "membuka / menyalakan", "", R.drawable.art_gram_future, true),
-            PictureOption("u27_s4_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u27_s4_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u27_s4_p2_p1_1", "membuka / menyalakan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab27Stage4Part2Exercises = listOf(
         correctAnswer = "tersenyum / tertawa",
         audioToSpeak = "笑",
         pictureOptions = listOf(
-                        PictureOption("u27_s4_p2_p2_1", "tersenyum / tertawa", "", R.drawable.art_body_mouth, true),
-            PictureOption("u27_s4_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u27_s4_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u27_s4_p2_p2_1", "tersenyum / tertawa", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(

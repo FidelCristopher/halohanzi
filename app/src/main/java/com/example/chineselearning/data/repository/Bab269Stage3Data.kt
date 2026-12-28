@@ -19,9 +19,7 @@ val bab269Stage3Part1Exercises = listOf(
         correctAnswer = "jarak waktu / jeda",
         audioToSpeak = "间隔",
         pictureOptions = listOf(
-                        PictureOption("u269_s3_p1_p1_1", "jarak waktu / jeda", "", R.drawable.art_time_clock, true),
-            PictureOption("u269_s3_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u269_s3_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u269_s3_p1_p1_1", "jarak waktu / jeda", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab269Stage3Part1Exercises = listOf(
         correctAnswer = "bergiliran",
         audioToSpeak = "轮流",
         pictureOptions = listOf(
-                        PictureOption("u269_s3_p1_p2_1", "bergiliran", "", R.drawable.art_food_water, true),
-            PictureOption("u269_s3_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u269_s3_p1_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u269_s3_p1_p2_1", "bergiliran", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab269Stage3Part2Exercises = listOf(
         correctAnswer = "bergiliran",
         audioToSpeak = "轮流",
         pictureOptions = listOf(
-                        PictureOption("u269_s3_p2_p1_1", "bergiliran", "", R.drawable.art_food_water, true),
-            PictureOption("u269_s3_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u269_s3_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u269_s3_p2_p1_1", "bergiliran", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab269Stage3Part2Exercises = listOf(
         correctAnswer = "selama waktu itu",
         audioToSpeak = "其间",
         pictureOptions = listOf(
-                        PictureOption("u269_s3_p2_p2_1", "selama waktu itu", "", R.drawable.art_time_clock, true),
-            PictureOption("u269_s3_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u269_s3_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u269_s3_p2_p2_1", "selama waktu itu", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab29Stage6Part1Exercises = listOf(
         correctAnswer = "arti / makna",
         audioToSpeak = "意思",
         pictureOptions = listOf(
-                        PictureOption("u29_s6_p1_p1_1", "arti / makna", "", R.drawable.art_two_friends, true),
-            PictureOption("u29_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u29_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u29_s6_p1_p1_1", "arti / makna", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab29Stage6Part1Exercises = listOf(
         correctAnswer = "maaf / permisi / sungkan",
         audioToSpeak = "不好意思",
         pictureOptions = listOf(
-                        PictureOption("u29_s6_p1_p2_1", "maaf / permisi / sungkan", "", R.drawable.art_etq_bow, true),
-            PictureOption("u29_s6_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u29_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u29_s6_p1_p2_1", "maaf / permisi / sungkan", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab29Stage6Part2Exercises = listOf(
         correctAnswer = "arti / makna",
         audioToSpeak = "意思",
         pictureOptions = listOf(
-                        PictureOption("u29_s6_p2_p1_1", "arti / makna", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u29_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u29_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u29_s6_p2_p1_1", "arti / makna", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab29Stage6Part2Exercises = listOf(
         correctAnswer = "maaf / permisi / sungkan",
         audioToSpeak = "不好意思",
         pictureOptions = listOf(
-                        PictureOption("u29_s6_p2_p2_1", "maaf / permisi / sungkan", "", R.drawable.art_etq_bow, true),
-            PictureOption("u29_s6_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u29_s6_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u29_s6_p2_p2_1", "maaf / permisi / sungkan", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(

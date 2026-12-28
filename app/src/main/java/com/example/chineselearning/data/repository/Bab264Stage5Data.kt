@@ -19,9 +19,7 @@ val bab264Stage5Part1Exercises = listOf(
         correctAnswer = "menengadah / melihat ke atas",
         audioToSpeak = "仰",
         pictureOptions = listOf(
-                        PictureOption("u264_s5_p1_p1_1", "menengadah / melihat ke atas", "", R.drawable.art_pos_up, true),
-            PictureOption("u264_s5_p1_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u264_s5_p1_p1_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u264_s5_p1_p1_1", "menengadah / melihat ke atas", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab264Stage5Part1Exercises = listOf(
         correctAnswer = "jejak kaki",
         audioToSpeak = "脚印",
         pictureOptions = listOf(
-                        PictureOption("u264_s5_p1_p2_1", "jejak kaki", "", R.drawable.art_tour_travel, true),
-            PictureOption("u264_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u264_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u264_s5_p1_p2_1", "jejak kaki", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab264Stage5Part2Exercises = listOf(
         correctAnswer = "jejak kaki",
         audioToSpeak = "脚印",
         pictureOptions = listOf(
-                        PictureOption("u264_s5_p2_p1_1", "jejak kaki", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u264_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u264_s5_p2_p1_1", "jejak kaki", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab264Stage5Part2Exercises = listOf(
         correctAnswer = "menikah (bagi wanita)",
         audioToSpeak = "嫁",
         pictureOptions = listOf(
-                        PictureOption("u264_s5_p2_p2_1", "menikah (bagi wanita)", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u264_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u264_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u264_s5_p2_p2_1", "menikah (bagi wanita)", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(

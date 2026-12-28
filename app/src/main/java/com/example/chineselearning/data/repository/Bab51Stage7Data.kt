@@ -19,9 +19,7 @@ val bab51Stage7Part1Exercises = listOf(
         correctAnswer = "sangat banyak",
         audioToSpeak = "好多",
         pictureOptions = listOf(
-                        PictureOption("u51_s7_p1_p1_1", "sangat banyak", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u51_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u51_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u51_s7_p1_p1_1", "sangat banyak", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab51Stage7Part1Exercises = listOf(
         correctAnswer = "selain / di luar",
         audioToSpeak = "以外",
         pictureOptions = listOf(
-                        PictureOption("u51_s7_p1_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true),
-            PictureOption("u51_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u51_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u51_s7_p1_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab51Stage7Part2Exercises = listOf(
         correctAnswer = "sangat banyak",
         audioToSpeak = "好多",
         pictureOptions = listOf(
-                        PictureOption("u51_s7_p2_p1_1", "sangat banyak", "", R.drawable.art_edu_study, true),
-            PictureOption("u51_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u51_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u51_s7_p2_p1_1", "sangat banyak", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab51Stage7Part2Exercises = listOf(
         correctAnswer = "selain / di luar",
         audioToSpeak = "以外",
         pictureOptions = listOf(
-                        PictureOption("u51_s7_p2_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true),
-            PictureOption("u51_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u51_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u51_s7_p2_p2_1", "selain / di luar", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

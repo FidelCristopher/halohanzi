@@ -19,9 +19,7 @@ val bab25Stage7Part1Exercises = listOf(
         correctAnswer = "bergerak",
         audioToSpeak = "动",
         pictureOptions = listOf(
-                        PictureOption("u25_s7_p1_p1_1", "bergerak", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s7_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u25_s7_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u25_s7_p1_p1_1", "bergerak", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab25Stage7Part1Exercises = listOf(
         correctAnswer = "tubuh / kesehatan",
         audioToSpeak = "身体",
         pictureOptions = listOf(
-                        PictureOption("u25_s7_p1_p2_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true),
-            PictureOption("u25_s7_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u25_s7_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u25_s7_p1_p2_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab25Stage7Part2Exercises = listOf(
         correctAnswer = "tubuh / kesehatan",
         audioToSpeak = "身体",
         pictureOptions = listOf(
-                        PictureOption("u25_s7_p2_p1_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true),
-            PictureOption("u25_s7_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u25_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u25_s7_p2_p1_1", "tubuh / kesehatan", "", R.drawable.art_med_healthy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab25Stage7Part2Exercises = listOf(
         correctAnswer = "lelah / capek",
         audioToSpeak = "累",
         pictureOptions = listOf(
-                        PictureOption("u25_s7_p2_p2_1", "lelah / capek", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u25_s7_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u25_s7_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u25_s7_p2_p2_1", "lelah / capek", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(

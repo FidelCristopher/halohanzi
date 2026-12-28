@@ -19,9 +19,7 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "jiwa / batin",
         audioToSpeak = "心灵",
         pictureOptions = listOf(
-                        PictureOption("u264_s1_p1_p1_1", "jiwa / batin", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u264_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u264_s1_p1_p1_1", "jiwa / batin", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-                        PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u264_s1_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u264_s1_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-                        PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u264_s1_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u264_s1_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "ajaib / menakjubkan",
         audioToSpeak = "神奇",
         pictureOptions = listOf(
-                        PictureOption("u264_s1_p2_p2_1", "ajaib / menakjubkan", "", R.drawable.art_action_eat, true),
-            PictureOption("u264_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u264_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u264_s1_p2_p2_1", "ajaib / menakjubkan", "", R.drawable.art_expr_wow, true))))
         )
     ),
     Exercise(

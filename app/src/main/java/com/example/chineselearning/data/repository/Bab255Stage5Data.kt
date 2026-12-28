@@ -19,9 +19,7 @@ val bab255Stage5Part1Exercises = listOf(
         correctAnswer = "baru berkembang / naik daun",
         audioToSpeak = "新兴",
         pictureOptions = listOf(
-                        PictureOption("u255_s5_p1_p1_1", "baru berkembang / naik daun", "", R.drawable.art_gram_future, true),
-            PictureOption("u255_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u255_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u255_s5_p1_p1_1", "baru berkembang / naik daun", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab255Stage5Part1Exercises = listOf(
         correctAnswer = "mendesak / sangat ingin",
         audioToSpeak = "迫切",
         pictureOptions = listOf(
-                        PictureOption("u255_s5_p1_p2_1", "mendesak / sangat ingin", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u255_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u255_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u255_s5_p1_p2_1", "mendesak / sangat ingin", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab255Stage5Part2Exercises = listOf(
         correctAnswer = "mendesak / sangat ingin",
         audioToSpeak = "迫切",
         pictureOptions = listOf(
-                        PictureOption("u255_s5_p2_p1_1", "mendesak / sangat ingin", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u255_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u255_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u255_s5_p2_p1_1", "mendesak / sangat ingin", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab255Stage5Part2Exercises = listOf(
         correctAnswer = "menunda-nunda",
         audioToSpeak = "拖延",
         pictureOptions = listOf(
-                        PictureOption("u255_s5_p2_p2_1", "menunda-nunda", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u255_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u255_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u255_s5_p2_p2_1", "menunda-nunda", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(

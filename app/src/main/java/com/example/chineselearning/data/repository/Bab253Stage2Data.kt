@@ -19,9 +19,7 @@ val bab253Stage2Part1Exercises = listOf(
         correctAnswer = "keluar negeri / imigrasi keluar",
         audioToSpeak = "出境",
         pictureOptions = listOf(
-                        PictureOption("u253_s2_p1_p1_1", "keluar negeri / imigrasi keluar", "", R.drawable.art_pos_out, true),
-            PictureOption("u253_s2_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u253_s2_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u253_s2_p1_p1_1", "keluar negeri / imigrasi keluar", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab253Stage2Part1Exercises = listOf(
         correctAnswer = "masuk negeri / imigrasi masuk",
         audioToSpeak = "入境",
         pictureOptions = listOf(
-                        PictureOption("u253_s2_p1_p2_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u253_s2_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u253_s2_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u253_s2_p1_p2_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab253Stage2Part2Exercises = listOf(
         correctAnswer = "masuk negeri / imigrasi masuk",
         audioToSpeak = "入境",
         pictureOptions = listOf(
-                        PictureOption("u253_s2_p2_p1_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u253_s2_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u253_s2_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u253_s2_p2_p1_1", "masuk negeri / imigrasi masuk", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab253Stage2Part2Exercises = listOf(
         correctAnswer = "sekitar kawasan",
         audioToSpeak = "一带",
         pictureOptions = listOf(
-                        PictureOption("u253_s2_p2_p2_1", "sekitar kawasan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u253_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u253_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u253_s2_p2_p2_1", "sekitar kawasan", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(

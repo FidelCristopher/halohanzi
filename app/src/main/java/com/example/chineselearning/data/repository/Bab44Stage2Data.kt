@@ -19,9 +19,7 @@ val bab44Stage2Part1Exercises = listOf(
         correctAnswer = "kartu",
         audioToSpeak = "卡",
         pictureOptions = listOf(
-                        PictureOption("u44_s2_p1_p1_1", "kartu", "", R.drawable.art_tour_passport, true),
-            PictureOption("u44_s2_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u44_s2_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u44_s2_p1_p1_1", "kartu", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab44Stage2Part1Exercises = listOf(
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "斤",
         pictureOptions = listOf(
-                        PictureOption("u44_s2_p1_p2_1", "jin (500 gram)", "", R.drawable.art_edu_study, true),
-            PictureOption("u44_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u44_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u44_s2_p1_p2_1", "jin (500 gram)", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab44Stage2Part2Exercises = listOf(
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "斤",
         pictureOptions = listOf(
-                        PictureOption("u44_s2_p2_p1_1", "jin (500 gram)", "", R.drawable.art_tour_travel, true),
-            PictureOption("u44_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u44_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u44_s2_p2_p1_1", "jin (500 gram)", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab44Stage2Part2Exercises = listOf(
         correctAnswer = "kilogram (kg)",
         audioToSpeak = "公斤",
         pictureOptions = listOf(
-                        PictureOption("u44_s2_p2_p2_1", "kilogram (kg)", "", R.drawable.art_two_friends, true),
-            PictureOption("u44_s2_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u44_s2_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u44_s2_p2_p2_1", "kilogram (kg)", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

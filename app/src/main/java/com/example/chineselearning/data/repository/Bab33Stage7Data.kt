@@ -19,9 +19,7 @@ val bab33Stage7Part1Exercises = listOf(
         correctAnswer = "sikat gigi",
         audioToSpeak = "牙刷",
         pictureOptions = listOf(
-                        PictureOption("u33_s7_p1_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true),
-            PictureOption("u33_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u33_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u33_s7_p1_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab33Stage7Part1Exercises = listOf(
         correctAnswer = "mandi",
         audioToSpeak = "洗澡",
         pictureOptions = listOf(
-                        PictureOption("u33_s7_p1_p2_1", "mandi", "", R.drawable.art_clean_bath, true),
-            PictureOption("u33_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u33_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u33_s7_p1_p2_1", "mandi", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab33Stage7Part2Exercises = listOf(
         correctAnswer = "sikat gigi",
         audioToSpeak = "牙刷",
         pictureOptions = listOf(
-                        PictureOption("u33_s7_p2_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true),
-            PictureOption("u33_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u33_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u33_s7_p2_p1_1", "sikat gigi", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab33Stage7Part2Exercises = listOf(
         correctAnswer = "mandi",
         audioToSpeak = "洗澡",
         pictureOptions = listOf(
-                        PictureOption("u33_s7_p2_p2_1", "mandi", "", R.drawable.art_clean_bath, true),
-            PictureOption("u33_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u33_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u33_s7_p2_p2_1", "mandi", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(

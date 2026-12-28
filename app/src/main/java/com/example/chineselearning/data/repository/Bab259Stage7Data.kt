@@ -19,9 +19,7 @@ val bab259Stage7Part1Exercises = listOf(
         correctAnswer = "debu",
         audioToSpeak = "灰尘",
         pictureOptions = listOf(
-                        PictureOption("u259_s7_p1_p1_1", "debu", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u259_s7_p1_p1_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u259_s7_p1_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u259_s7_p1_p1_1", "debu", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab259Stage7Part1Exercises = listOf(
         correctAnswer = "bayangan",
         audioToSpeak = "影子",
         pictureOptions = listOf(
-                        PictureOption("u259_s7_p1_p2_1", "bayangan", "", R.drawable.art_edu_study, true),
-            PictureOption("u259_s7_p1_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u259_s7_p1_p2_3", "bandara", "", R.drawable.art_tour_airport, false))
+                                                PictureOption("u259_s7_p1_p2_1", "bayangan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab259Stage7Part2Exercises = listOf(
         correctAnswer = "debu",
         audioToSpeak = "灰尘",
         pictureOptions = listOf(
-                        PictureOption("u259_s7_p2_p1_1", "debu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u259_s7_p2_p1_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u259_s7_p2_p1_3", "bandara", "", R.drawable.art_tour_airport, false))
+                                                PictureOption("u259_s7_p2_p1_1", "debu", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab259Stage7Part2Exercises = listOf(
         correctAnswer = "bayangan",
         audioToSpeak = "影子",
         pictureOptions = listOf(
-                        PictureOption("u259_s7_p2_p2_1", "bayangan", "", R.drawable.art_two_friends, true),
-            PictureOption("u259_s7_p2_p2_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u259_s7_p2_p2_3", "dokter", "", R.drawable.art_person_dokter, false))
+                                                PictureOption("u259_s7_p2_p2_1", "bayangan", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

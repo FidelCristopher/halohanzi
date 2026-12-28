@@ -19,9 +19,7 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "sudut / pojok",
         audioToSpeak = "角落",
         pictureOptions = listOf(
-                        PictureOption("u270_s7_p1_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true),
-            PictureOption("u270_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u270_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u270_s7_p1_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab270Stage7Part1Exercises = listOf(
         correctAnswer = "menua / penuaan",
         audioToSpeak = "衰老",
         pictureOptions = listOf(
-                        PictureOption("u270_s7_p1_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u270_s7_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s7_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u270_s7_p1_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "sudut / pojok",
         audioToSpeak = "角落",
         pictureOptions = listOf(
-                        PictureOption("u270_s7_p2_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true),
-            PictureOption("u270_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u270_s7_p2_p1_1", "sudut / pojok", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab270Stage7Part2Exercises = listOf(
         correctAnswer = "menua / penuaan",
         audioToSpeak = "衰老",
         pictureOptions = listOf(
-                        PictureOption("u270_s7_p2_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u270_s7_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s7_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u270_s7_p2_p2_1", "menua / penuaan", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab12Stage6Part1Exercises = listOf(
         correctAnswer = "melakukan / membuat",
         audioToSpeak = "做",
         pictureOptions = listOf(
-                        PictureOption("u12_s6_p1_p1_1", "melakukan / membuat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u12_s6_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u12_s6_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u12_s6_p1_p1_1", "melakukan / membuat", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab12Stage6Part1Exercises = listOf(
         correctAnswer = "memberi / untuk",
         audioToSpeak = "给",
         pictureOptions = listOf(
-                        PictureOption("u12_s6_p1_p2_1", "memberi / untuk", "", R.drawable.art_etq_gift, true),
-            PictureOption("u12_s6_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u12_s6_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u12_s6_p1_p2_1", "memberi / untuk", "", R.drawable.art_etq_gift, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab12Stage6Part2Exercises = listOf(
         correctAnswer = "melakukan / membuat",
         audioToSpeak = "做",
         pictureOptions = listOf(
-                        PictureOption("u12_s6_p2_p1_1", "melakukan / membuat", "", R.drawable.art_edu_study, true),
-            PictureOption("u12_s6_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u12_s6_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u12_s6_p2_p1_1", "melakukan / membuat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab12Stage6Part2Exercises = listOf(
         correctAnswer = "memberi / untuk",
         audioToSpeak = "给",
         pictureOptions = listOf(
-                        PictureOption("u12_s6_p2_p2_1", "memberi / untuk", "", R.drawable.art_etq_gift, true),
-            PictureOption("u12_s6_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u12_s6_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u12_s6_p2_p2_1", "memberi / untuk", "", R.drawable.art_etq_gift, true))))
         )
     ),
     Exercise(

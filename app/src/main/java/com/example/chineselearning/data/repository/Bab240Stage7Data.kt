@@ -19,9 +19,7 @@ val bab240Stage7Part1Exercises = listOf(
         correctAnswer = "menembak / memancar",
         audioToSpeak = "射",
         pictureOptions = listOf(
-                        PictureOption("u240_s7_p1_p1_1", "menembak / memancar", "", R.drawable.art_tour_travel, true),
-            PictureOption("u240_s7_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u240_s7_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u240_s7_p1_p1_1", "menembak / memancar", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab240Stage7Part1Exercises = listOf(
         correctAnswer = "pencuri",
         audioToSpeak = "小偷儿",
         pictureOptions = listOf(
-                        PictureOption("u240_s7_p1_p2_1", "pencuri", "", R.drawable.art_law_police_station, true),
-            PictureOption("u240_s7_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u240_s7_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u240_s7_p1_p2_1", "pencuri", "", R.drawable.art_law_police_station, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab240Stage7Part2Exercises = listOf(
         correctAnswer = "menembak / memancar",
         audioToSpeak = "射",
         pictureOptions = listOf(
-                        PictureOption("u240_s7_p2_p1_1", "menembak / memancar", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u240_s7_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u240_s7_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u240_s7_p2_p1_1", "menembak / memancar", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab240Stage7Part2Exercises = listOf(
         correctAnswer = "pencuri",
         audioToSpeak = "小偷儿",
         pictureOptions = listOf(
-                        PictureOption("u240_s7_p2_p2_1", "pencuri", "", R.drawable.art_law_police_station, true),
-            PictureOption("u240_s7_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u240_s7_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u240_s7_p2_p2_1", "pencuri", "", R.drawable.art_law_police_station, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab28Stage4Part1Exercises = listOf(
         correctAnswer = "sebegini / begitu",
         audioToSpeak = "这么",
         pictureOptions = listOf(
-                        PictureOption("u28_s4_p1_p1_1", "sebegini / begitu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u28_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u28_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u28_s4_p1_p1_1", "sebegini / begitu", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab28Stage4Part1Exercises = listOf(
         correctAnswer = "seperti ini",
         audioToSpeak = "这样",
         pictureOptions = listOf(
-                        PictureOption("u28_s4_p1_p2_1", "seperti ini", "", R.drawable.art_two_friends, true),
-            PictureOption("u28_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u28_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u28_s4_p1_p2_1", "seperti ini", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab28Stage4Part2Exercises = listOf(
         correctAnswer = "sebegini / begitu",
         audioToSpeak = "这么",
         pictureOptions = listOf(
-                        PictureOption("u28_s4_p2_p1_1", "sebegini / begitu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s4_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u28_s4_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u28_s4_p2_p1_1", "sebegini / begitu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab28Stage4Part2Exercises = listOf(
         correctAnswer = "seperti ini",
         audioToSpeak = "这样",
         pictureOptions = listOf(
-                        PictureOption("u28_s4_p2_p2_1", "seperti ini", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u28_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u28_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u28_s4_p2_p2_1", "seperti ini", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

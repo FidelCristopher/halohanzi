@@ -19,9 +19,7 @@ val bab29Stage5Part1Exercises = listOf(
         correctAnswer = "ingat",
         audioToSpeak = "记得",
         pictureOptions = listOf(
-                        PictureOption("u29_s5_p1_p1_1", "ingat", "", R.drawable.art_edu_study, true),
-            PictureOption("u29_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u29_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u29_s5_p1_p1_1", "ingat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab29Stage5Part1Exercises = listOf(
         correctAnswer = "memperkenalkan",
         audioToSpeak = "介绍",
         pictureOptions = listOf(
-                        PictureOption("u29_s5_p1_p2_1", "memperkenalkan", "", R.drawable.art_gram_podium, true),
-            PictureOption("u29_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u29_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u29_s5_p1_p2_1", "memperkenalkan", "", R.drawable.art_gram_podium, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab29Stage5Part2Exercises = listOf(
         correctAnswer = "ingat",
         audioToSpeak = "记得",
         pictureOptions = listOf(
-                        PictureOption("u29_s5_p2_p1_1", "ingat", "", R.drawable.art_two_friends, true),
-            PictureOption("u29_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u29_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u29_s5_p2_p1_1", "ingat", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab29Stage5Part2Exercises = listOf(
         correctAnswer = "memperkenalkan",
         audioToSpeak = "介绍",
         pictureOptions = listOf(
-                        PictureOption("u29_s5_p2_p2_1", "memperkenalkan", "", R.drawable.art_gram_podium, true),
-            PictureOption("u29_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u29_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u29_s5_p2_p2_1", "memperkenalkan", "", R.drawable.art_gram_podium, true))))
         )
     ),
     Exercise(

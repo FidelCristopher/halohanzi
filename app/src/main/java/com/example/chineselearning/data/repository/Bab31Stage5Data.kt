@@ -19,9 +19,7 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "tetangga",
         audioToSpeak = "邻居",
         pictureOptions = listOf(
-                        PictureOption("u31_s5_p1_p1_1", "tetangga", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u31_s5_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u31_s5_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u31_s5_p1_p1_1", "tetangga", "", R.drawable.art_rel_neighbor, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "orang lain",
         audioToSpeak = "别人",
         pictureOptions = listOf(
-                        PictureOption("u31_s5_p1_p2_1", "orang lain", "", R.drawable.art_person_single, true),
-            PictureOption("u31_s5_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u31_s5_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u31_s5_p1_p2_1", "orang lain", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "orang lain",
         audioToSpeak = "别人",
         pictureOptions = listOf(
-                        PictureOption("u31_s5_p2_p1_1", "orang lain", "", R.drawable.art_person_single, true),
-            PictureOption("u31_s5_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u31_s5_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u31_s5_p2_p1_1", "orang lain", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "kita (akrab)",
         audioToSpeak = "咱们",
         pictureOptions = listOf(
-                        PictureOption("u31_s5_p2_p2_1", "kita (akrab)", "", R.drawable.art_two_friends, true),
-            PictureOption("u31_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u31_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u31_s5_p2_p2_1", "kita (akrab)", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

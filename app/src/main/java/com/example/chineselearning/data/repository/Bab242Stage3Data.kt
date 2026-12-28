@@ -19,9 +19,7 @@ val bab242Stage3Part1Exercises = listOf(
         correctAnswer = "edisi / cetakan",
         audioToSpeak = "版",
         pictureOptions = listOf(
-                        PictureOption("u242_s3_p1_p1_1", "edisi / cetakan", "", R.drawable.art_two_friends, true),
-            PictureOption("u242_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u242_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u242_s3_p1_p1_1", "edisi / cetakan", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab242Stage3Part1Exercises = listOf(
         correctAnswer = "versi",
         audioToSpeak = "版本",
         pictureOptions = listOf(
-                        PictureOption("u242_s3_p1_p2_1", "versi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u242_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u242_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u242_s3_p1_p2_1", "versi", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab242Stage3Part2Exercises = listOf(
         correctAnswer = "versi",
         audioToSpeak = "版本",
         pictureOptions = listOf(
-                        PictureOption("u242_s3_p2_p1_1", "versi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u242_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u242_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u242_s3_p2_p1_1", "versi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab242Stage3Part2Exercises = listOf(
         correctAnswer = "model / jenis / dana",
         audioToSpeak = "款",
         pictureOptions = listOf(
-                        PictureOption("u242_s3_p2_p2_1", "model / jenis / dana", "", R.drawable.art_edu_study, true),
-            PictureOption("u242_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u242_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u242_s3_p2_p2_1", "model / jenis / dana", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

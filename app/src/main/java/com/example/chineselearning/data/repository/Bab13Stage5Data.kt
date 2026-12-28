@@ -19,9 +19,7 @@ val bab13Stage5Part1Exercises = listOf(
         correctAnswer = "turun salju",
         audioToSpeak = "下雪",
         pictureOptions = listOf(
-                        PictureOption("u13_s5_p1_p1_1", "turun salju", "", R.drawable.art_pos_down, true),
-            PictureOption("u13_s5_p1_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u13_s5_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u13_s5_p1_p1_1", "turun salju", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab13Stage5Part1Exercises = listOf(
         correctAnswer = "sangat",
         audioToSpeak = "非常",
         pictureOptions = listOf(
-                        PictureOption("u13_s5_p1_p2_1", "sangat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u13_s5_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u13_s5_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u13_s5_p1_p2_1", "sangat", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab13Stage5Part2Exercises = listOf(
         correctAnswer = "sangat",
         audioToSpeak = "非常",
         pictureOptions = listOf(
-                        PictureOption("u13_s5_p2_p1_1", "sangat", "", R.drawable.art_edu_study, true),
-            PictureOption("u13_s5_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u13_s5_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u13_s5_p2_p1_1", "sangat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab13Stage5Part2Exercises = listOf(
         correctAnswer = "sungguh / benar-benar",
         audioToSpeak = "真",
         pictureOptions = listOf(
-                        PictureOption("u13_s5_p2_p2_1", "sungguh / benar-benar", "", R.drawable.art_tour_travel, true),
-            PictureOption("u13_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u13_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u13_s5_p2_p2_1", "sungguh / benar-benar", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

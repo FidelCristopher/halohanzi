@@ -19,9 +19,7 @@ val bab3Stage4Part1Exercises = listOf(
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "两",
         pictureOptions = listOf(
-                        PictureOption("u3_s4_p1_p1_1", "dua (kuantitas)", "", R.drawable.art_tour_travel, true),
-            PictureOption("u3_s4_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u3_s4_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u3_s4_p1_p1_1", "dua (kuantitas)", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab3Stage4Part1Exercises = listOf(
         correctAnswer = "nol",
         audioToSpeak = "零",
         pictureOptions = listOf(
-                        PictureOption("u3_s4_p1_p2_1", "nol", "", R.drawable.art_two_friends, true),
-            PictureOption("u3_s4_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u3_s4_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u3_s4_p1_p2_1", "nol", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab3Stage4Part2Exercises = listOf(
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "两",
         pictureOptions = listOf(
-                        PictureOption("u3_s4_p2_p1_1", "dua (kuantitas)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u3_s4_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u3_s4_p2_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u3_s4_p2_p1_1", "dua (kuantitas)", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab3Stage4Part2Exercises = listOf(
         correctAnswer = "nol",
         audioToSpeak = "零",
         pictureOptions = listOf(
-                        PictureOption("u3_s4_p2_p2_1", "nol", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u3_s4_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u3_s4_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u3_s4_p2_p2_1", "nol", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

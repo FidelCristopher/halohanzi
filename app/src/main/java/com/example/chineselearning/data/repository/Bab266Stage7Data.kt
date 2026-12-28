@@ -19,9 +19,7 @@ val bab266Stage7Part1Exercises = listOf(
         correctAnswer = "permen",
         audioToSpeak = "糖果",
         pictureOptions = listOf(
-                        PictureOption("u266_s7_p1_p1_1", "permen", "", R.drawable.art_food_cake, true),
-            PictureOption("u266_s7_p1_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u266_s7_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u266_s7_p1_p1_1", "permen", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab266Stage7Part1Exercises = listOf(
         correctAnswer = "menggoreng / meledak",
         audioToSpeak = "炸",
         pictureOptions = listOf(
-                        PictureOption("u266_s7_p1_p2_1", "menggoreng / meledak", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u266_s7_p1_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u266_s7_p1_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u266_s7_p1_p2_1", "menggoreng / meledak", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab266Stage7Part2Exercises = listOf(
         correctAnswer = "permen",
         audioToSpeak = "糖果",
         pictureOptions = listOf(
-                        PictureOption("u266_s7_p2_p1_1", "permen", "", R.drawable.art_food_cake, true),
-            PictureOption("u266_s7_p2_p1_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u266_s7_p2_p1_3", "roti", "", R.drawable.art_food_bread, false))
+                                                PictureOption("u266_s7_p2_p1_1", "permen", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab266Stage7Part2Exercises = listOf(
         correctAnswer = "menggoreng / meledak",
         audioToSpeak = "炸",
         pictureOptions = listOf(
-                        PictureOption("u266_s7_p2_p2_1", "menggoreng / meledak", "", R.drawable.art_tour_travel, true),
-            PictureOption("u266_s7_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u266_s7_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u266_s7_p2_p2_1", "menggoreng / meledak", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

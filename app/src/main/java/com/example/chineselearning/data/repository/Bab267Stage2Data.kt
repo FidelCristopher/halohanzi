@@ -19,9 +19,7 @@ val bab267Stage2Part1Exercises = listOf(
         correctAnswer = "kecuali jika",
         audioToSpeak = "除非",
         pictureOptions = listOf(
-                        PictureOption("u267_s2_p1_p1_1", "kecuali jika", "", R.drawable.art_edu_study, true),
-            PictureOption("u267_s2_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u267_s2_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u267_s2_p1_p1_1", "kecuali jika", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab267Stage2Part1Exercises = listOf(
         correctAnswer = "kecuali / selain",
         audioToSpeak = "除",
         pictureOptions = listOf(
-                        PictureOption("u267_s2_p1_p2_1", "kecuali / selain", "", R.drawable.art_tour_travel, true),
-            PictureOption("u267_s2_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u267_s2_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u267_s2_p1_p2_1", "kecuali / selain", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab267Stage2Part2Exercises = listOf(
         correctAnswer = "kecuali / selain",
         audioToSpeak = "除",
         pictureOptions = listOf(
-                        PictureOption("u267_s2_p2_p1_1", "kecuali / selain", "", R.drawable.art_two_friends, true),
-            PictureOption("u267_s2_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u267_s2_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u267_s2_p2_p1_1", "kecuali / selain", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab267Stage2Part2Exercises = listOf(
         correctAnswer = "pengecualian",
         audioToSpeak = "例外",
         pictureOptions = listOf(
-                        PictureOption("u267_s2_p2_p2_1", "pengecualian", "", R.drawable.art_pos_out, true),
-            PictureOption("u267_s2_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u267_s2_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u267_s2_p2_p2_1", "pengecualian", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab252Stage4Part1Exercises = listOf(
         correctAnswer = "melalui / menembus",
         audioToSpeak = "透过",
         pictureOptions = listOf(
-                        PictureOption("u252_s4_p1_p1_1", "melalui / menembus", "", R.drawable.art_trans_go, true),
-            PictureOption("u252_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u252_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u252_s4_p1_p1_1", "melalui / menembus", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab252Stage4Part1Exercises = listOf(
         correctAnswer = "mengungkapkan / membocorkan",
         audioToSpeak = "透露",
         pictureOptions = listOf(
-                        PictureOption("u252_s4_p1_p2_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true),
-            PictureOption("u252_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u252_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u252_s4_p1_p2_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab252Stage4Part2Exercises = listOf(
         correctAnswer = "mengungkapkan / membocorkan",
         audioToSpeak = "透露",
         pictureOptions = listOf(
-                        PictureOption("u252_s4_p2_p1_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true),
-            PictureOption("u252_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u252_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u252_s4_p2_p1_1", "mengungkapkan / membocorkan", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab252Stage4Part2Exercises = listOf(
         correctAnswer = "menembus / sangat",
         audioToSpeak = "透",
         pictureOptions = listOf(
-                        PictureOption("u252_s4_p2_p2_1", "menembus / sangat", "", R.drawable.art_two_friends, true),
-            PictureOption("u252_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u252_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u252_s4_p2_p2_1", "menembus / sangat", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

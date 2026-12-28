@@ -19,9 +19,7 @@ val bab271Stage1Part1Exercises = listOf(
         correctAnswer = "poin utama",
         audioToSpeak = "要点",
         pictureOptions = listOf(
-                        PictureOption("u271_s1_p1_p1_1", "poin utama", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u271_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u271_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u271_s1_p1_p1_1", "poin utama", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage1Part1Exercises = listOf(
         correctAnswer = "unsur penting / faktor",
         audioToSpeak = "要素",
         pictureOptions = listOf(
-                        PictureOption("u271_s1_p1_p2_1", "unsur penting / faktor", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u271_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u271_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u271_s1_p1_p2_1", "unsur penting / faktor", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage1Part2Exercises = listOf(
         correctAnswer = "unsur penting / faktor",
         audioToSpeak = "要素",
         pictureOptions = listOf(
-                        PictureOption("u271_s1_p2_p1_1", "unsur penting / faktor", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u271_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u271_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u271_s1_p2_p1_1", "unsur penting / faktor", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage1Part2Exercises = listOf(
         correctAnswer = "menimbang / mengukur",
         audioToSpeak = "衡量",
         pictureOptions = listOf(
-                        PictureOption("u271_s1_p2_p2_1", "menimbang / mengukur", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u271_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u271_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u271_s1_p2_p2_1", "menimbang / mengukur", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(

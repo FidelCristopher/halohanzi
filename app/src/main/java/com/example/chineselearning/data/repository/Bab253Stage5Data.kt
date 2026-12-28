@@ -19,9 +19,7 @@ val bab253Stage5Part1Exercises = listOf(
         correctAnswer = "pekerja kantoran",
         audioToSpeak = "白领",
         pictureOptions = listOf(
-                        PictureOption("u253_s5_p1_p1_1", "pekerja kantoran", "", R.drawable.art_work_office, true),
-            PictureOption("u253_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u253_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u253_s5_p1_p1_1", "pekerja kantoran", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab253Stage5Part1Exercises = listOf(
         correctAnswer = "kamar mandi",
         audioToSpeak = "浴室",
         pictureOptions = listOf(
-                        PictureOption("u253_s5_p1_p2_1", "kamar mandi", "", R.drawable.art_clean_bath, true),
-            PictureOption("u253_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u253_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u253_s5_p1_p2_1", "kamar mandi", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab253Stage5Part2Exercises = listOf(
         correctAnswer = "kamar mandi",
         audioToSpeak = "浴室",
         pictureOptions = listOf(
-                        PictureOption("u253_s5_p2_p1_1", "kamar mandi", "", R.drawable.art_clean_bath, true),
-            PictureOption("u253_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u253_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u253_s5_p2_p1_1", "kamar mandi", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab253Stage5Part2Exercises = listOf(
         correctAnswer = "musim dingin yang beku",
         audioToSpeak = "寒冬",
         pictureOptions = listOf(
-                        PictureOption("u253_s5_p2_p2_1", "musim dingin yang beku", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u253_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u253_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u253_s5_p2_p2_1", "musim dingin yang beku", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

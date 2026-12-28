@@ -19,9 +19,7 @@ val bab275Stage2Part1Exercises = listOf(
         correctAnswer = "puncak / jam sibuk",
         audioToSpeak = "高峰",
         pictureOptions = listOf(
-                        PictureOption("u275_s2_p1_p1_1", "puncak / jam sibuk", "", R.drawable.art_city_village, true),
-            PictureOption("u275_s2_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u275_s2_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u275_s2_p1_p1_1", "puncak / jam sibuk", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab275Stage2Part1Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山峰",
         pictureOptions = listOf(
-                        PictureOption("u275_s2_p1_p2_1", "puncak gunung", "", R.drawable.art_city_village, true),
-            PictureOption("u275_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u275_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u275_s2_p1_p2_1", "puncak gunung", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "puncak gunung",
         audioToSpeak = "山峰",
         pictureOptions = listOf(
-                        PictureOption("u275_s2_p2_p1_1", "puncak gunung", "", R.drawable.art_city_village, true),
-            PictureOption("u275_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u275_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u275_s2_p2_p1_1", "puncak gunung", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "titik akhir / garis finis",
         audioToSpeak = "终点",
         pictureOptions = listOf(
-                        PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_gram_future, true),
-            PictureOption("u275_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u275_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(

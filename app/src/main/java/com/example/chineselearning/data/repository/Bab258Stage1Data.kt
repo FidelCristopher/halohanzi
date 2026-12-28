@@ -19,9 +19,7 @@ val bab258Stage1Part1Exercises = listOf(
         correctAnswer = "seni lukis / melukis",
         audioToSpeak = "绘画",
         pictureOptions = listOf(
-                        PictureOption("u258_s1_p1_p1_1", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s1_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u258_s1_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u258_s1_p1_p1_1", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab258Stage1Part1Exercises = listOf(
         correctAnswer = "komik / kartun",
         audioToSpeak = "漫画",
         pictureOptions = listOf(
-                        PictureOption("u258_s1_p1_p2_1", "komik / kartun", "", R.drawable.art_tour_passport, true),
-            PictureOption("u258_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u258_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u258_s1_p1_p2_1", "komik / kartun", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab258Stage1Part2Exercises = listOf(
         correctAnswer = "komik / kartun",
         audioToSpeak = "漫画",
         pictureOptions = listOf(
-                        PictureOption("u258_s1_p2_p1_1", "komik / kartun", "", R.drawable.art_tour_passport, true),
-            PictureOption("u258_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u258_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u258_s1_p2_p1_1", "komik / kartun", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab258Stage1Part2Exercises = listOf(
         correctAnswer = "kaligrafi dan lukisan",
         audioToSpeak = "书画",
         pictureOptions = listOf(
-                        PictureOption("u258_s1_p2_p2_1", "kaligrafi dan lukisan", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s1_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u258_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u258_s1_p2_p2_1", "kaligrafi dan lukisan", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(

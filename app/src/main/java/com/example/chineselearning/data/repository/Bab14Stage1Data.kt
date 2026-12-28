@@ -19,9 +19,7 @@ val bab14Stage1Part1Exercises = listOf(
         correctAnswer = "suka",
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
-                        PictureOption("u14_s1_p1_p1_1", "suka", "", R.drawable.art_two_friends, true),
-            PictureOption("u14_s1_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u14_s1_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u14_s1_p1_p1_1", "suka", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab14Stage1Part1Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-                        PictureOption("u14_s1_p1_p2_1", "cinta / gemar", "", R.drawable.art_rel_couple, true),
-            PictureOption("u14_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u14_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u14_s1_p1_p2_1", "cinta / gemar", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab14Stage1Part2Exercises = listOf(
         correctAnswer = "suka",
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
-                        PictureOption("u14_s1_p2_p1_1", "suka", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u14_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u14_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u14_s1_p2_p1_1", "suka", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab14Stage1Part2Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-                        PictureOption("u14_s1_p2_p2_1", "cinta / gemar", "", R.drawable.art_rel_couple, true),
-            PictureOption("u14_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u14_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u14_s1_p2_p2_1", "cinta / gemar", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab16Stage4Part1Exercises = listOf(
         correctAnswer = "bisa (keahlian) / akan",
         audioToSpeak = "会",
         pictureOptions = listOf(
-                        PictureOption("u16_s4_p1_p1_1", "bisa (keahlian) / akan", "", R.drawable.art_gram_future, true),
-            PictureOption("u16_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u16_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u16_s4_p1_p1_1", "bisa (keahlian) / akan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab16Stage4Part1Exercises = listOf(
         correctAnswer = "ingin / harus",
         audioToSpeak = "要",
         pictureOptions = listOf(
-                        PictureOption("u16_s4_p1_p2_1", "ingin / harus", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u16_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u16_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u16_s4_p1_p2_1", "ingin / harus", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab16Stage4Part2Exercises = listOf(
         correctAnswer = "bisa (keahlian) / akan",
         audioToSpeak = "会",
         pictureOptions = listOf(
-                        PictureOption("u16_s4_p2_p1_1", "bisa (keahlian) / akan", "", R.drawable.art_gram_future, true),
-            PictureOption("u16_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u16_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u16_s4_p2_p1_1", "bisa (keahlian) / akan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab16Stage4Part2Exercises = listOf(
         correctAnswer = "ingin / harus",
         audioToSpeak = "要",
         pictureOptions = listOf(
-                        PictureOption("u16_s4_p2_p2_1", "ingin / harus", "", R.drawable.art_edu_study, true),
-            PictureOption("u16_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u16_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u16_s4_p2_p2_1", "ingin / harus", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

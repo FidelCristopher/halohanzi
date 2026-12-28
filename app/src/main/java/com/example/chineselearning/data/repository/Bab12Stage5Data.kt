@@ -19,9 +19,7 @@ val bab12Stage5Part1Exercises = listOf(
         correctAnswer = "Nyonya / Ibu",
         audioToSpeak = "女士",
         pictureOptions = listOf(
-                        PictureOption("u12_s5_p1_p1_1", "Nyonya / Ibu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u12_s5_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u12_s5_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u12_s5_p1_p1_1", "Nyonya / Ibu", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab12Stage5Part1Exercises = listOf(
         correctAnswer = "mencari",
         audioToSpeak = "找",
         pictureOptions = listOf(
-                        PictureOption("u12_s5_p1_p2_1", "mencari", "", R.drawable.art_two_friends, true),
-            PictureOption("u12_s5_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u12_s5_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u12_s5_p1_p2_1", "mencari", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab12Stage5Part2Exercises = listOf(
         correctAnswer = "Nyonya / Ibu",
         audioToSpeak = "女士",
         pictureOptions = listOf(
-                        PictureOption("u12_s5_p2_p1_1", "Nyonya / Ibu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u12_s5_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u12_s5_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u12_s5_p2_p1_1", "Nyonya / Ibu", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab12Stage5Part2Exercises = listOf(
         correctAnswer = "mencari",
         audioToSpeak = "找",
         pictureOptions = listOf(
-                        PictureOption("u12_s5_p2_p2_1", "mencari", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u12_s5_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u12_s5_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u12_s5_p2_p2_1", "mencari", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

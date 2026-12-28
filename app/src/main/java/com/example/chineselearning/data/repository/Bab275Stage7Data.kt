@@ -19,9 +19,7 @@ val bab275Stage7Part1Exercises = listOf(
         correctAnswer = "lah / deh (partikel ceria)",
         audioToSpeak = "啦",
         pictureOptions = listOf(
-                        PictureOption("u275_s7_p1_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u275_s7_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u275_s7_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u275_s7_p1_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab275Stage7Part1Exercises = listOf(
         correctAnswer = "dong / kan (partikel penegas)",
         audioToSpeak = "嘛",
         pictureOptions = listOf(
-                        PictureOption("u275_s7_p1_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_two_friends, true),
-            PictureOption("u275_s7_p1_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u275_s7_p1_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u275_s7_p1_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab275Stage7Part2Exercises = listOf(
         correctAnswer = "lah / deh (partikel ceria)",
         audioToSpeak = "啦",
         pictureOptions = listOf(
-                        PictureOption("u275_s7_p2_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u275_s7_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u275_s7_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u275_s7_p2_p1_1", "lah / deh (partikel ceria)", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab275Stage7Part2Exercises = listOf(
         correctAnswer = "dong / kan (partikel penegas)",
         audioToSpeak = "嘛",
         pictureOptions = listOf(
-                        PictureOption("u275_s7_p2_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u275_s7_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u275_s7_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u275_s7_p2_p2_1", "dong / kan (partikel penegas)", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(

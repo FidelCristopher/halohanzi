@@ -19,9 +19,7 @@ val bab242Stage4Part1Exercises = listOf(
         correctAnswer = "pinjaman / kredit",
         audioToSpeak = "贷款",
         pictureOptions = listOf(
-                        PictureOption("u242_s4_p1_p1_1", "pinjaman / kredit", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u242_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u242_s4_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u242_s4_p1_p1_1", "pinjaman / kredit", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab242Stage4Part1Exercises = listOf(
         correctAnswer = "mengirim uang / transfer",
         audioToSpeak = "汇款",
         pictureOptions = listOf(
-                        PictureOption("u242_s4_p1_p2_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u242_s4_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u242_s4_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u242_s4_p1_p2_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab242Stage4Part2Exercises = listOf(
         correctAnswer = "mengirim uang / transfer",
         audioToSpeak = "汇款",
         pictureOptions = listOf(
-                        PictureOption("u242_s4_p2_p1_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u242_s4_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u242_s4_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u242_s4_p2_p1_1", "mengirim uang / transfer", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab242Stage4Part2Exercises = listOf(
         correctAnswer = "tersisa / sisa",
         audioToSpeak = "剩余",
         pictureOptions = listOf(
-                        PictureOption("u242_s4_p2_p2_1", "tersisa / sisa", "", R.drawable.art_two_friends, true),
-            PictureOption("u242_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u242_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u242_s4_p2_p2_1", "tersisa / sisa", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

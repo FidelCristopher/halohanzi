@@ -19,9 +19,7 @@ val bab268Stage2Part1Exercises = listOf(
         correctAnswer = "penuh / seratus persen",
         audioToSpeak = "十足",
         pictureOptions = listOf(
-                        PictureOption("u268_s2_p1_p1_1", "penuh / seratus persen", "", R.drawable.art_two_friends, true),
-            PictureOption("u268_s2_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u268_s2_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u268_s2_p1_p1_1", "penuh / seratus persen", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab268Stage2Part1Exercises = listOf(
         correctAnswer = "cukup / penuh",
         audioToSpeak = "足",
         pictureOptions = listOf(
-                        PictureOption("u268_s2_p1_p2_1", "cukup / penuh", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u268_s2_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u268_s2_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u268_s2_p1_p2_1", "cukup / penuh", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab268Stage2Part2Exercises = listOf(
         correctAnswer = "cukup / penuh",
         audioToSpeak = "足",
         pictureOptions = listOf(
-                        PictureOption("u268_s2_p2_p1_1", "cukup / penuh", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u268_s2_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u268_s2_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u268_s2_p2_p1_1", "cukup / penuh", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab268Stage2Part2Exercises = listOf(
         correctAnswer = "cukup untuk",
         audioToSpeak = "足以",
         pictureOptions = listOf(
-                        PictureOption("u268_s2_p2_p2_1", "cukup untuk", "", R.drawable.art_edu_study, true),
-            PictureOption("u268_s2_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u268_s2_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u268_s2_p2_p2_1", "cukup untuk", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

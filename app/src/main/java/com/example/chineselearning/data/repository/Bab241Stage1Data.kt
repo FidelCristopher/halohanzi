@@ -19,9 +19,7 @@ val bab241Stage1Part1Exercises = listOf(
         correctAnswer = "pembagian kerja",
         audioToSpeak = "分工",
         pictureOptions = listOf(
-                        PictureOption("u241_s1_p1_p1_1", "pembagian kerja", "", R.drawable.art_work_office, true),
-            PictureOption("u241_s1_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u241_s1_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u241_s1_p1_p1_1", "pembagian kerja", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab241Stage1Part1Exercises = listOf(
         correctAnswer = "berkoordinasi",
         audioToSpeak = "协调",
         pictureOptions = listOf(
-                        PictureOption("u241_s1_p1_p2_1", "berkoordinasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u241_s1_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u241_s1_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u241_s1_p1_p2_1", "berkoordinasi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab241Stage1Part2Exercises = listOf(
         correctAnswer = "berkoordinasi",
         audioToSpeak = "协调",
         pictureOptions = listOf(
-                        PictureOption("u241_s1_p2_p1_1", "berkoordinasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u241_s1_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u241_s1_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u241_s1_p2_p1_1", "berkoordinasi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab241Stage1Part2Exercises = listOf(
         correctAnswer = "pengawas / kepala bagian",
         audioToSpeak = "主管",
         pictureOptions = listOf(
-                        PictureOption("u241_s1_p2_p2_1", "pengawas / kepala bagian", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u241_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u241_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u241_s1_p2_p2_1", "pengawas / kepala bagian", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

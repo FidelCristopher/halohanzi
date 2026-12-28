@@ -19,9 +19,7 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "teko / ketel",
         audioToSpeak = "壶",
         pictureOptions = listOf(
-                        PictureOption("u255_s7_p1_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true),
-            PictureOption("u255_s7_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u255_s7_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u255_s7_p1_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab255Stage7Part1Exercises = listOf(
         correctAnswer = "menjepit / mengambil dengan sumpit",
         audioToSpeak = "夹",
         pictureOptions = listOf(
-                        PictureOption("u255_s7_p1_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u255_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u255_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u255_s7_p1_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab255Stage7Part2Exercises = listOf(
         correctAnswer = "teko / ketel",
         audioToSpeak = "壶",
         pictureOptions = listOf(
-                        PictureOption("u255_s7_p2_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true),
-            PictureOption("u255_s7_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u255_s7_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u255_s7_p2_p1_1", "teko / ketel", "", R.drawable.art_food_cup, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab255Stage7Part2Exercises = listOf(
         correctAnswer = "menjepit / mengambil dengan sumpit",
         audioToSpeak = "夹",
         pictureOptions = listOf(
-                        PictureOption("u255_s7_p2_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u255_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u255_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u255_s7_p2_p2_1", "menjepit / mengambil dengan sumpit", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(

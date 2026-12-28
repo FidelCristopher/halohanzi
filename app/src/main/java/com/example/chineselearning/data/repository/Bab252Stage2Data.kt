@@ -19,9 +19,7 @@ val bab252Stage2Part1Exercises = listOf(
         correctAnswer = "berjumlah total",
         audioToSpeak = "共计",
         pictureOptions = listOf(
-                        PictureOption("u252_s2_p1_p1_1", "berjumlah total", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u252_s2_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u252_s2_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u252_s2_p1_p1_1", "berjumlah total", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab252Stage2Part1Exercises = listOf(
         correctAnswer = "total keseluruhan",
         audioToSpeak = "总计",
         pictureOptions = listOf(
-                        PictureOption("u252_s2_p1_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u252_s2_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u252_s2_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u252_s2_p1_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab252Stage2Part2Exercises = listOf(
         correctAnswer = "total keseluruhan",
         audioToSpeak = "总计",
         pictureOptions = listOf(
-                        PictureOption("u252_s2_p2_p1_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u252_s2_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u252_s2_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u252_s2_p2_p1_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab252Stage2Part2Exercises = listOf(
         correctAnswer = "saldo tersisa",
         audioToSpeak = "余额",
         pictureOptions = listOf(
-                        PictureOption("u252_s2_p2_p2_1", "saldo tersisa", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u252_s2_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u252_s2_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u252_s2_p2_p2_1", "saldo tersisa", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

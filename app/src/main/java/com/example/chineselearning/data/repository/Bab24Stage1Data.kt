@@ -19,9 +19,7 @@ val bab24Stage1Part1Exercises = listOf(
         correctAnswer = "SMA",
         audioToSpeak = "高中",
         pictureOptions = listOf(
-                        PictureOption("u24_s1_p1_p1_1", "SMA", "", R.drawable.art_pos_in, true),
-            PictureOption("u24_s1_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u24_s1_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u24_s1_p1_p1_1", "SMA", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab24Stage1Part1Exercises = listOf(
         correctAnswer = "kelas / rombongan",
         audioToSpeak = "班",
         pictureOptions = listOf(
-                        PictureOption("u24_s1_p1_p2_1", "kelas / rombongan", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s1_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u24_s1_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u24_s1_p1_p2_1", "kelas / rombongan", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab24Stage1Part2Exercises = listOf(
         correctAnswer = "SMA",
         audioToSpeak = "高中",
         pictureOptions = listOf(
-                        PictureOption("u24_s1_p2_p1_1", "SMA", "", R.drawable.art_pos_in, true),
-            PictureOption("u24_s1_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u24_s1_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u24_s1_p2_p1_1", "SMA", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab24Stage1Part2Exercises = listOf(
         correctAnswer = "kelas / rombongan",
         audioToSpeak = "班",
         pictureOptions = listOf(
-                        PictureOption("u24_s1_p2_p2_1", "kelas / rombongan", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u24_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u24_s1_p2_p2_1", "kelas / rombongan", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(

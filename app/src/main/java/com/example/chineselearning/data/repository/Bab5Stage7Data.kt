@@ -19,9 +19,7 @@ val bab5Stage7Part1Exercises = listOf(
         correctAnswer = "sedang",
         audioToSpeak = "正在",
         pictureOptions = listOf(
-                        PictureOption("u5_s7_p1_p1_1", "sedang", "", R.drawable.art_tour_travel, true),
-            PictureOption("u5_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u5_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u5_s7_p1_p1_1", "sedang", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab5Stage7Part1Exercises = listOf(
         correctAnswer = "sedang / di",
         audioToSpeak = "在",
         pictureOptions = listOf(
-                        PictureOption("u5_s7_p1_p2_1", "sedang / di", "", R.drawable.art_two_friends, true),
-            PictureOption("u5_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u5_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u5_s7_p1_p2_1", "sedang / di", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab5Stage7Part2Exercises = listOf(
         correctAnswer = "sedang / di",
         audioToSpeak = "在",
         pictureOptions = listOf(
-                        PictureOption("u5_s7_p2_p1_1", "sedang / di", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u5_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u5_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u5_s7_p2_p1_1", "sedang / di", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab5Stage7Part2Exercises = listOf(
         correctAnswer = "sebentar / sekali",
         audioToSpeak = "一下",
         pictureOptions = listOf(
-                        PictureOption("u5_s7_p2_p2_1", "sebentar / sekali", "", R.drawable.art_time_clock, true),
-            PictureOption("u5_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u5_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u5_s7_p2_p2_1", "sebentar / sekali", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

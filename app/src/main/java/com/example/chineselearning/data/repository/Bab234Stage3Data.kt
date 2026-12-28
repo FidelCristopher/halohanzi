@@ -19,9 +19,7 @@ val bab234Stage3Part1Exercises = listOf(
         correctAnswer = "lorong / jalur",
         audioToSpeak = "通道",
         pictureOptions = listOf(
-                        PictureOption("u234_s3_p1_p1_1", "lorong / jalur", "", R.drawable.art_tour_travel, true),
-            PictureOption("u234_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u234_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u234_s3_p1_p1_1", "lorong / jalur", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab234Stage3Part1Exercises = listOf(
         correctAnswer = "cara / jalur",
         audioToSpeak = "途径",
         pictureOptions = listOf(
-                        PictureOption("u234_s3_p1_p2_1", "cara / jalur", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u234_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u234_s3_p1_p2_1", "cara / jalur", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab234Stage3Part2Exercises = listOf(
         correctAnswer = "cara / jalur",
         audioToSpeak = "途径",
         pictureOptions = listOf(
-                        PictureOption("u234_s3_p2_p1_1", "cara / jalur", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u234_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u234_s3_p2_p1_1", "cara / jalur", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab234Stage3Part2Exercises = listOf(
         correctAnswer = "berlaku umum",
         audioToSpeak = "通用",
         pictureOptions = listOf(
-                        PictureOption("u234_s3_p2_p2_1", "berlaku umum", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u234_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u234_s3_p2_p2_1", "berlaku umum", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab236Stage3Part1Exercises = listOf(
         correctAnswer = "per kapita / rata-rata",
         audioToSpeak = "人均",
         pictureOptions = listOf(
-                        PictureOption("u236_s3_p1_p1_1", "per kapita / rata-rata", "", R.drawable.art_person_single, true),
-            PictureOption("u236_s3_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u236_s3_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u236_s3_p1_p1_1", "per kapita / rata-rata", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab236Stage3Part1Exercises = listOf(
         correctAnswer = "sumber daya manusia (HR)",
         audioToSpeak = "人事",
         pictureOptions = listOf(
-                        PictureOption("u236_s3_p1_p2_1", "sumber daya manusia (HR)", "", R.drawable.art_person_single, true),
-            PictureOption("u236_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u236_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u236_s3_p1_p2_1", "sumber daya manusia (HR)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab236Stage3Part2Exercises = listOf(
         correctAnswer = "sumber daya manusia (HR)",
         audioToSpeak = "人事",
         pictureOptions = listOf(
-                        PictureOption("u236_s3_p2_p1_1", "sumber daya manusia (HR)", "", R.drawable.art_person_single, true),
-            PictureOption("u236_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u236_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u236_s3_p2_p1_1", "sumber daya manusia (HR)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab236Stage3Part2Exercises = listOf(
         correctAnswer = "pendirian / sudut pandang",
         audioToSpeak = "立场",
         pictureOptions = listOf(
-                        PictureOption("u236_s3_p2_p2_1", "pendirian / sudut pandang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u236_s3_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u236_s3_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u236_s3_p2_p2_1", "pendirian / sudut pandang", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

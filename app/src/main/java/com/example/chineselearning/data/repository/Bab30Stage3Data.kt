@@ -19,9 +19,7 @@ val bab30Stage3Part1Exercises = listOf(
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "次",
         pictureOptions = listOf(
-                        PictureOption("u30_s3_p1_p1_1", "kali (frekuensi)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u30_s3_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u30_s3_p1_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u30_s3_p1_p1_1", "kali (frekuensi)", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab30Stage3Part1Exercises = listOf(
         correctAnswer = "orang (kata satuan sopan)",
         audioToSpeak = "位",
         pictureOptions = listOf(
-                        PictureOption("u30_s3_p1_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_person_single, true),
-            PictureOption("u30_s3_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u30_s3_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u30_s3_p1_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab30Stage3Part2Exercises = listOf(
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "次",
         pictureOptions = listOf(
-                        PictureOption("u30_s3_p2_p1_1", "kali (frekuensi)", "", R.drawable.art_edu_study, true),
-            PictureOption("u30_s3_p2_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u30_s3_p2_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u30_s3_p2_p1_1", "kali (frekuensi)", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab30Stage3Part2Exercises = listOf(
         correctAnswer = "orang (kata satuan sopan)",
         audioToSpeak = "位",
         pictureOptions = listOf(
-                        PictureOption("u30_s3_p2_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_person_single, true),
-            PictureOption("u30_s3_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u30_s3_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u30_s3_p2_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(

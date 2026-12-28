@@ -19,9 +19,7 @@ val bab246Stage7Part1Exercises = listOf(
         correctAnswer = "menantu perempuan / istri",
         audioToSpeak = "媳妇",
         pictureOptions = listOf(
-                        PictureOption("u246_s7_p1_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u246_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u246_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u246_s7_p1_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab246Stage7Part1Exercises = listOf(
         correctAnswer = "bibi / tante",
         audioToSpeak = "姨",
         pictureOptions = listOf(
-                        PictureOption("u246_s7_p1_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true),
-            PictureOption("u246_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u246_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u246_s7_p1_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab246Stage7Part2Exercises = listOf(
         correctAnswer = "menantu perempuan / istri",
         audioToSpeak = "媳妇",
         pictureOptions = listOf(
-                        PictureOption("u246_s7_p2_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u246_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u246_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u246_s7_p2_p1_1", "menantu perempuan / istri", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab246Stage7Part2Exercises = listOf(
         correctAnswer = "bibi / tante",
         audioToSpeak = "姨",
         pictureOptions = listOf(
-                        PictureOption("u246_s7_p2_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true),
-            PictureOption("u246_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u246_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u246_s7_p2_p2_1", "bibi / tante", "", R.drawable.art_rel_aunt, true))))
         )
     ),
     Exercise(

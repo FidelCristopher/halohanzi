@@ -19,9 +19,7 @@ val bab261Stage7Part1Exercises = listOf(
         correctAnswer = "bahu / pundak",
         audioToSpeak = "肩膀",
         pictureOptions = listOf(
-                        PictureOption("u261_s7_p1_p1_1", "bahu / pundak", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u261_s7_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u261_s7_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u261_s7_p1_p1_1", "bahu / pundak", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab261Stage7Part1Exercises = listOf(
         correctAnswer = "bubur",
         audioToSpeak = "粥",
         pictureOptions = listOf(
-                        PictureOption("u261_s7_p1_p2_1", "bubur", "", R.drawable.art_food_rice, true),
-            PictureOption("u261_s7_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u261_s7_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u261_s7_p1_p2_1", "bubur", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab261Stage7Part2Exercises = listOf(
         correctAnswer = "bahu / pundak",
         audioToSpeak = "肩膀",
         pictureOptions = listOf(
-                        PictureOption("u261_s7_p2_p1_1", "bahu / pundak", "", R.drawable.art_edu_study, true),
-            PictureOption("u261_s7_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u261_s7_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u261_s7_p2_p1_1", "bahu / pundak", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab261Stage7Part2Exercises = listOf(
         correctAnswer = "bubur",
         audioToSpeak = "粥",
         pictureOptions = listOf(
-                        PictureOption("u261_s7_p2_p2_1", "bubur", "", R.drawable.art_food_rice, true),
-            PictureOption("u261_s7_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u261_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u261_s7_p2_p2_1", "bubur", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(

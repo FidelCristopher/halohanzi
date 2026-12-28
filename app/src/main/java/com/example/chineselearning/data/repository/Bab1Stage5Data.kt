@@ -19,9 +19,7 @@ val bab1Stage5Part1Exercises = listOf(
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她",
         pictureOptions = listOf(
-                        PictureOption("u1_s5_p1_p1_1", "dia (perempuan)", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u1_s5_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u1_s5_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u1_s5_p1_p1_1", "dia (perempuan)", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab1Stage5Part1Exercises = listOf(
         correctAnswer = "tidak / bukan",
         audioToSpeak = "不",
         pictureOptions = listOf(
-                        PictureOption("u1_s5_p1_p2_1", "tidak / bukan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u1_s5_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u1_s5_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u1_s5_p1_p2_1", "tidak / bukan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab1Stage5Part2Exercises = listOf(
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她",
         pictureOptions = listOf(
-                        PictureOption("u1_s5_p2_p1_1", "dia (perempuan)", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u1_s5_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u1_s5_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u1_s5_p2_p1_1", "dia (perempuan)", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab1Stage5Part2Exercises = listOf(
         correctAnswer = "tidak / bukan",
         audioToSpeak = "不",
         pictureOptions = listOf(
-                        PictureOption("u1_s5_p2_p2_1", "tidak / bukan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u1_s5_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u1_s5_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u1_s5_p2_p2_1", "tidak / bukan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

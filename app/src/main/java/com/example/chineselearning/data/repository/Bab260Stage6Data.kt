@@ -19,9 +19,7 @@ val bab260Stage6Part1Exercises = listOf(
         correctAnswer = "warisan genetik / menurun",
         audioToSpeak = "遗传",
         pictureOptions = listOf(
-                        PictureOption("u260_s6_p1_p1_1", "warisan genetik / menurun", "", R.drawable.art_cul_hongbao, true),
-            PictureOption("u260_s6_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u260_s6_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u260_s6_p1_p1_1", "warisan genetik / menurun", "", R.drawable.art_cul_hongbao, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab260Stage6Part1Exercises = listOf(
         correctAnswer = "penerangan / lampu",
         audioToSpeak = "照明",
         pictureOptions = listOf(
-                        PictureOption("u260_s6_p1_p2_1", "penerangan / lampu", "", R.drawable.art_fam_table, true),
-            PictureOption("u260_s6_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u260_s6_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u260_s6_p1_p2_1", "penerangan / lampu", "", R.drawable.art_fam_table, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab260Stage6Part2Exercises = listOf(
         correctAnswer = "penerangan / lampu",
         audioToSpeak = "照明",
         pictureOptions = listOf(
-                        PictureOption("u260_s6_p2_p1_1", "penerangan / lampu", "", R.drawable.art_fam_table, true),
-            PictureOption("u260_s6_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u260_s6_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u260_s6_p2_p1_1", "penerangan / lampu", "", R.drawable.art_fam_table, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab260Stage6Part2Exercises = listOf(
         correctAnswer = "tengah / pusat",
         audioToSpeak = "中央",
         pictureOptions = listOf(
-                        PictureOption("u260_s6_p2_p2_1", "tengah / pusat", "", R.drawable.art_pos_in, true),
-            PictureOption("u260_s6_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u260_s6_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u260_s6_p2_p2_1", "tengah / pusat", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

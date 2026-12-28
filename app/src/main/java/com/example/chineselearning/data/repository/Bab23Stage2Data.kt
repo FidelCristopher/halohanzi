@@ -19,9 +19,7 @@ val bab23Stage2Part1Exercises = listOf(
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国",
         pictureOptions = listOf(
-                        PictureOption("u23_s2_p1_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true),
-            PictureOption("u23_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u23_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u23_s2_p1_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab23Stage2Part1Exercises = listOf(
         correctAnswer = "bandara",
         audioToSpeak = "机场",
         pictureOptions = listOf(
-                        PictureOption("u23_s2_p1_p2_1", "bandara", "", R.drawable.art_tour_airport, true),
-            PictureOption("u23_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u23_s2_p1_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u23_s2_p1_p2_1", "bandara", "", R.drawable.art_tour_airport, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab23Stage2Part2Exercises = listOf(
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国",
         pictureOptions = listOf(
-                        PictureOption("u23_s2_p2_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true),
-            PictureOption("u23_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u23_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u23_s2_p2_p1_1", "pergi ke luar negeri", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab23Stage2Part2Exercises = listOf(
         correctAnswer = "bandara",
         audioToSpeak = "机场",
         pictureOptions = listOf(
-                        PictureOption("u23_s2_p2_p2_1", "bandara", "", R.drawable.art_tour_airport, true),
-            PictureOption("u23_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u23_s2_p2_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u23_s2_p2_p2_1", "bandara", "", R.drawable.art_tour_airport, true))))
         )
     ),
     Exercise(

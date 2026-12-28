@@ -19,9 +19,7 @@ val bab13Stage2Part1Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么样",
         pictureOptions = listOf(
-                        PictureOption("u13_s2_p1_p1_1", "bagaimana", "", R.drawable.art_log_question, true),
-            PictureOption("u13_s2_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u13_s2_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u13_s2_p1_p1_1", "bagaimana", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab13Stage2Part1Exercises = listOf(
         correctAnswer = "panas",
         audioToSpeak = "热",
         pictureOptions = listOf(
-                        PictureOption("u13_s2_p1_p2_1", "panas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u13_s2_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u13_s2_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u13_s2_p1_p2_1", "panas", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab13Stage2Part2Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎么样",
         pictureOptions = listOf(
-                        PictureOption("u13_s2_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true),
-            PictureOption("u13_s2_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u13_s2_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u13_s2_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab13Stage2Part2Exercises = listOf(
         correctAnswer = "panas",
         audioToSpeak = "热",
         pictureOptions = listOf(
-                        PictureOption("u13_s2_p2_p2_1", "panas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u13_s2_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u13_s2_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u13_s2_p2_p2_1", "panas", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(

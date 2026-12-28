@@ -19,9 +19,7 @@ val bab247Stage5Part1Exercises = listOf(
         correctAnswer = "menghargai / menghormati",
         audioToSpeak = "看得起",
         pictureOptions = listOf(
-                        PictureOption("u247_s5_p1_p1_1", "menghargai / menghormati", "", R.drawable.art_etq_bow, true),
-            PictureOption("u247_s5_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u247_s5_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u247_s5_p1_p1_1", "menghargai / menghormati", "", R.drawable.art_etq_bow, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab247Stage5Part1Exercises = listOf(
         correctAnswer = "meremehkan",
         audioToSpeak = "看不起",
         pictureOptions = listOf(
-                        PictureOption("u247_s5_p1_p2_1", "meremehkan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u247_s5_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u247_s5_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u247_s5_p1_p2_1", "meremehkan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab247Stage5Part2Exercises = listOf(
         correctAnswer = "meremehkan",
         audioToSpeak = "看不起",
         pictureOptions = listOf(
-                        PictureOption("u247_s5_p2_p1_1", "meremehkan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u247_s5_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u247_s5_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u247_s5_p2_p1_1", "meremehkan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab247Stage5Part2Exercises = listOf(
         correctAnswer = "mulai populer / bangkit",
         audioToSpeak = "兴起",
         pictureOptions = listOf(
-                        PictureOption("u247_s5_p2_p2_1", "mulai populer / bangkit", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u247_s5_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u247_s5_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u247_s5_p2_p2_1", "mulai populer / bangkit", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(

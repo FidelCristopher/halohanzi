@@ -19,9 +19,7 @@ val bab25Stage5Part1Exercises = listOf(
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "游",
         pictureOptions = listOf(
-                        PictureOption("u25_s5_p1_p1_1", "berenang (singkat)", "", R.drawable.art_sport_swim, true),
-            PictureOption("u25_s5_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u25_s5_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u25_s5_p1_p1_1", "berenang (singkat)", "", R.drawable.art_sport_swim, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab25Stage5Part1Exercises = listOf(
         correctAnswer = "berenang",
         audioToSpeak = "游泳",
         pictureOptions = listOf(
-                        PictureOption("u25_s5_p1_p2_1", "berenang", "", R.drawable.art_sport_swim, true),
-            PictureOption("u25_s5_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u25_s5_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u25_s5_p1_p2_1", "berenang", "", R.drawable.art_sport_swim, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab25Stage5Part2Exercises = listOf(
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "游",
         pictureOptions = listOf(
-                        PictureOption("u25_s5_p2_p1_1", "berenang (singkat)", "", R.drawable.art_sport_swim, true),
-            PictureOption("u25_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u25_s5_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u25_s5_p2_p1_1", "berenang (singkat)", "", R.drawable.art_sport_swim, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab25Stage5Part2Exercises = listOf(
         correctAnswer = "berenang",
         audioToSpeak = "游泳",
         pictureOptions = listOf(
-                        PictureOption("u25_s5_p2_p2_1", "berenang", "", R.drawable.art_sport_swim, true),
-            PictureOption("u25_s5_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u25_s5_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u25_s5_p2_p2_1", "berenang", "", R.drawable.art_sport_swim, true))))
         )
     ),
     Exercise(

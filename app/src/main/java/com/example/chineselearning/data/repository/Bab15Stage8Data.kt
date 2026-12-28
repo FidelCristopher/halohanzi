@@ -19,9 +19,7 @@ val bab15Stage8Part1Exercises = listOf(
         correctAnswer = "tahu / mengetahui",
         audioToSpeak = "知道",
         pictureOptions = listOf(
-                        PictureOption("u15_s8_p1_p1_1", "tahu / mengetahui", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u15_s8_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u15_s8_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u15_s8_p1_p1_1", "tahu / mengetahui", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab15Stage8Part1Exercises = listOf(
         correctAnswer = "merasa / berpendapat",
         audioToSpeak = "觉得",
         pictureOptions = listOf(
-                        PictureOption("u15_s8_p1_p2_1", "merasa / berpendapat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u15_s8_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u15_s8_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u15_s8_p1_p2_1", "merasa / berpendapat", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab15Stage8Part2Exercises = listOf(
         correctAnswer = "tahu / mengetahui",
         audioToSpeak = "知道",
         pictureOptions = listOf(
-                        PictureOption("u15_s8_p2_p1_1", "tahu / mengetahui", "", R.drawable.art_edu_study, true),
-            PictureOption("u15_s8_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u15_s8_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u15_s8_p2_p1_1", "tahu / mengetahui", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab15Stage8Part2Exercises = listOf(
         correctAnswer = "merasa / berpendapat",
         audioToSpeak = "觉得",
         pictureOptions = listOf(
-                        PictureOption("u15_s8_p2_p2_1", "merasa / berpendapat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u15_s8_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u15_s8_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u15_s8_p2_p2_1", "merasa / berpendapat", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(

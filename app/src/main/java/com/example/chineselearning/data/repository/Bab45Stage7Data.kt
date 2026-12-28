@@ -19,9 +19,7 @@ val bab45Stage7Part1Exercises = listOf(
         correctAnswer = "penting / krusial",
         audioToSpeak = "重要",
         pictureOptions = listOf(
-                        PictureOption("u45_s7_p1_p1_1", "penting / krusial", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u45_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u45_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u45_s7_p1_p1_1", "penting / krusial", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab45Stage7Part1Exercises = listOf(
         correctAnswer = "dampak / memengaruhi",
         audioToSpeak = "影响",
         pictureOptions = listOf(
-                        PictureOption("u45_s7_p1_p2_1", "dampak / memengaruhi", "", R.drawable.art_two_friends, true),
-            PictureOption("u45_s7_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u45_s7_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u45_s7_p1_p2_1", "dampak / memengaruhi", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab45Stage7Part2Exercises = listOf(
         correctAnswer = "penting / krusial",
         audioToSpeak = "重要",
         pictureOptions = listOf(
-                        PictureOption("u45_s7_p2_p1_1", "penting / krusial", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u45_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u45_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u45_s7_p2_p1_1", "penting / krusial", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab45Stage7Part2Exercises = listOf(
         correctAnswer = "dampak / memengaruhi",
         audioToSpeak = "影响",
         pictureOptions = listOf(
-                        PictureOption("u45_s7_p2_p2_1", "dampak / memengaruhi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u45_s7_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u45_s7_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u45_s7_p2_p2_1", "dampak / memengaruhi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab2Stage3Part1Exercises = listOf(
         correctAnswer = "pacar perempuan",
         audioToSpeak = "女朋友",
         pictureOptions = listOf(
-                        PictureOption("u2_s3_p1_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u2_s3_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u2_s3_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u2_s3_p1_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab2Stage3Part1Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-                        PictureOption("u2_s3_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u2_s3_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u2_s3_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u2_s3_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab2Stage3Part2Exercises = listOf(
         correctAnswer = "pacar perempuan",
         audioToSpeak = "女朋友",
         pictureOptions = listOf(
-                        PictureOption("u2_s3_p2_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u2_s3_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u2_s3_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u2_s3_p2_p1_1", "pacar perempuan", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab2Stage3Part2Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-                        PictureOption("u2_s3_p2_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u2_s3_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u2_s3_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u2_s3_p2_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab53Stage5Part1Exercises = listOf(
         correctAnswer = "atau",
         audioToSpeak = "或",
         pictureOptions = listOf(
-                        PictureOption("u53_s5_p1_p1_1", "atau", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u53_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u53_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u53_s5_p1_p1_1", "atau", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab53Stage5Part1Exercises = listOf(
         correctAnswer = "atau (alternatif)",
         audioToSpeak = "或者",
         pictureOptions = listOf(
-                        PictureOption("u53_s5_p1_p2_1", "atau (alternatif)", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u53_s5_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u53_s5_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u53_s5_p1_p2_1", "atau (alternatif)", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab53Stage5Part2Exercises = listOf(
         correctAnswer = "atau (alternatif)",
         audioToSpeak = "或者",
         pictureOptions = listOf(
-                        PictureOption("u53_s5_p2_p1_1", "atau (alternatif)", "", R.drawable.art_edu_study, true),
-            PictureOption("u53_s5_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u53_s5_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u53_s5_p2_p1_1", "atau (alternatif)", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab53Stage5Part2Exercises = listOf(
         correctAnswer = "kemudian",
         audioToSpeak = "然后",
         pictureOptions = listOf(
-                        PictureOption("u53_s5_p2_p2_1", "kemudian", "", R.drawable.art_tour_travel, true),
-            PictureOption("u53_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u53_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u53_s5_p2_p2_1", "kemudian", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

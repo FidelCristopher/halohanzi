@@ -19,9 +19,7 @@ val bab237Stage3Part1Exercises = listOf(
         correctAnswer = "bekerja di bidang profesi",
         audioToSpeak = "从业",
         pictureOptions = listOf(
-                        PictureOption("u237_s3_p1_p1_1", "bekerja di bidang profesi", "", R.drawable.art_work_office, true),
-            PictureOption("u237_s3_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u237_s3_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u237_s3_p1_p1_1", "bekerja di bidang profesi", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab237Stage3Part1Exercises = listOf(
         correctAnswer = "peluang emas",
         audioToSpeak = "机遇",
         pictureOptions = listOf(
-                        PictureOption("u237_s3_p1_p2_1", "peluang emas", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u237_s3_p1_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u237_s3_p1_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u237_s3_p1_p2_1", "peluang emas", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab237Stage3Part2Exercises = listOf(
         correctAnswer = "peluang emas",
         audioToSpeak = "机遇",
         pictureOptions = listOf(
-                        PictureOption("u237_s3_p2_p1_1", "peluang emas", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u237_s3_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u237_s3_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u237_s3_p2_p1_1", "peluang emas", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab237Stage3Part2Exercises = listOf(
         correctAnswer = "momen yang tepat",
         audioToSpeak = "时机",
         pictureOptions = listOf(
-                        PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_edu_study, true),
-            PictureOption("u237_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u237_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

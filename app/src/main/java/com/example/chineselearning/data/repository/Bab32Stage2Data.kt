@@ -19,9 +19,7 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "tinggi badan",
         audioToSpeak = "身高",
         pictureOptions = listOf(
-                        PictureOption("u32_s2_p1_p1_1", "tinggi badan", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u32_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u32_s2_p1_p1_1", "tinggi badan", "", R.drawable.art_body_height, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "rambut",
         audioToSpeak = "头发",
         pictureOptions = listOf(
-                        PictureOption("u32_s2_p1_p2_1", "rambut", "", R.drawable.art_body_hair, true),
-            PictureOption("u32_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u32_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u32_s2_p1_p2_1", "rambut", "", R.drawable.art_body_hair, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "rambut",
         audioToSpeak = "头发",
         pictureOptions = listOf(
-                        PictureOption("u32_s2_p2_p1_1", "rambut", "", R.drawable.art_body_hair, true),
-            PictureOption("u32_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u32_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u32_s2_p2_p1_1", "rambut", "", R.drawable.art_body_hair, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "wajah",
         audioToSpeak = "脸",
         pictureOptions = listOf(
-                        PictureOption("u32_s2_p2_p2_1", "wajah", "", R.drawable.art_body_face, true),
-            PictureOption("u32_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u32_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u32_s2_p2_p2_1", "wajah", "", R.drawable.art_body_face, true))))
         )
     ),
     Exercise(

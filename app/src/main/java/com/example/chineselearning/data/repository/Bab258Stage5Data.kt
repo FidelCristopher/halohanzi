@@ -19,9 +19,7 @@ val bab258Stage5Part1Exercises = listOf(
         correctAnswer = "buku-buku",
         audioToSpeak = "书籍",
         pictureOptions = listOf(
-                        PictureOption("u258_s5_p1_p1_1", "buku-buku", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u258_s5_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u258_s5_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u258_s5_p1_p1_1", "buku-buku", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab258Stage5Part1Exercises = listOf(
         correctAnswer = "gemar belajar",
         audioToSpeak = "好学",
         pictureOptions = listOf(
-                        PictureOption("u258_s5_p1_p2_1", "gemar belajar", "", R.drawable.art_edu_study, true),
-            PictureOption("u258_s5_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u258_s5_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u258_s5_p1_p2_1", "gemar belajar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab258Stage5Part2Exercises = listOf(
         correctAnswer = "gemar belajar",
         audioToSpeak = "好学",
         pictureOptions = listOf(
-                        PictureOption("u258_s5_p2_p1_1", "gemar belajar", "", R.drawable.art_edu_study, true),
-            PictureOption("u258_s5_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u258_s5_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u258_s5_p2_p1_1", "gemar belajar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab258Stage5Part2Exercises = listOf(
         correctAnswer = "saat ini juga",
         audioToSpeak = "此刻",
         pictureOptions = listOf(
-                        PictureOption("u258_s5_p2_p2_1", "saat ini juga", "", R.drawable.art_time_clock, true),
-            PictureOption("u258_s5_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u258_s5_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u258_s5_p2_p2_1", "saat ini juga", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

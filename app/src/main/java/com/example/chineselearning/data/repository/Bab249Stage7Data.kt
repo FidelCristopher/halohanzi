@@ -19,9 +19,7 @@ val bab249Stage7Part1Exercises = listOf(
         correctAnswer = "menggantung",
         audioToSpeak = "吊",
         pictureOptions = listOf(
-                        PictureOption("u249_s7_p1_p1_1", "menggantung", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u249_s7_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u249_s7_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u249_s7_p1_p1_1", "menggantung", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab249Stage7Part1Exercises = listOf(
         correctAnswer = "memasukkan / menyumpal",
         audioToSpeak = "塞",
         pictureOptions = listOf(
-                        PictureOption("u249_s7_p1_p2_1", "memasukkan / menyumpal", "", R.drawable.art_edu_study, true),
-            PictureOption("u249_s7_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u249_s7_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u249_s7_p1_p2_1", "memasukkan / menyumpal", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab249Stage7Part2Exercises = listOf(
         correctAnswer = "menggantung",
         audioToSpeak = "吊",
         pictureOptions = listOf(
-                        PictureOption("u249_s7_p2_p1_1", "menggantung", "", R.drawable.art_tour_travel, true),
-            PictureOption("u249_s7_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u249_s7_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u249_s7_p2_p1_1", "menggantung", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab249Stage7Part2Exercises = listOf(
         correctAnswer = "memasukkan / menyumpal",
         audioToSpeak = "塞",
         pictureOptions = listOf(
-                        PictureOption("u249_s7_p2_p2_1", "memasukkan / menyumpal", "", R.drawable.art_two_friends, true),
-            PictureOption("u249_s7_p2_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u249_s7_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false))
+                                                PictureOption("u249_s7_p2_p2_1", "memasukkan / menyumpal", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

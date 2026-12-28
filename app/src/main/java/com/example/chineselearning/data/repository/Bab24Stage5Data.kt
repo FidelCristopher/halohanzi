@@ -19,9 +19,7 @@ val bab24Stage5Part1Exercises = listOf(
         correctAnswer = "mengajar",
         audioToSpeak = "教",
         pictureOptions = listOf(
-                        PictureOption("u24_s5_p1_p1_1", "mengajar", "", R.drawable.art_person_guru, true),
-            PictureOption("u24_s5_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u24_s5_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u24_s5_p1_p1_1", "mengajar", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab24Stage5Part1Exercises = listOf(
         correctAnswer = "mengerti / paham",
         audioToSpeak = "懂",
         pictureOptions = listOf(
-                        PictureOption("u24_s5_p1_p2_1", "mengerti / paham", "", R.drawable.art_edu_study, true),
-            PictureOption("u24_s5_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u24_s5_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u24_s5_p1_p2_1", "mengerti / paham", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab24Stage5Part2Exercises = listOf(
         correctAnswer = "mengajar",
         audioToSpeak = "教",
         pictureOptions = listOf(
-                        PictureOption("u24_s5_p2_p1_1", "mengajar", "", R.drawable.art_person_guru, true),
-            PictureOption("u24_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u24_s5_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u24_s5_p2_p1_1", "mengajar", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab24Stage5Part2Exercises = listOf(
         correctAnswer = "mengerti / paham",
         audioToSpeak = "懂",
         pictureOptions = listOf(
-                        PictureOption("u24_s5_p2_p2_1", "mengerti / paham", "", R.drawable.art_edu_study, true),
-            PictureOption("u24_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u24_s5_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u24_s5_p2_p2_1", "mengerti / paham", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

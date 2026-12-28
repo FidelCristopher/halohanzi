@@ -19,9 +19,7 @@ val bab52Stage1Part1Exercises = listOf(
         correctAnswer = "partikel disposisi bǎ",
         audioToSpeak = "把",
         pictureOptions = listOf(
-                        PictureOption("u52_s1_p1_p1_1", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u52_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u52_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u52_s1_p1_p1_1", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab52Stage1Part1Exercises = listOf(
         correctAnswer = "oleh (penanda pasif)",
         audioToSpeak = "被",
         pictureOptions = listOf(
-                        PictureOption("u52_s1_p1_p2_1", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u52_s1_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u52_s1_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u52_s1_p1_p2_1", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab52Stage1Part2Exercises = listOf(
         correctAnswer = "oleh (penanda pasif)",
         audioToSpeak = "被",
         pictureOptions = listOf(
-                        PictureOption("u52_s1_p2_p1_1", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u52_s1_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u52_s1_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u52_s1_p2_p1_1", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab52Stage1Part2Exercises = listOf(
         correctAnswer = "berubah menjadi",
         audioToSpeak = "变成",
         pictureOptions = listOf(
-                        PictureOption("u52_s1_p2_p2_1", "berubah menjadi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u52_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u52_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u52_s1_p2_p2_1", "berubah menjadi", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

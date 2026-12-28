@@ -19,9 +19,7 @@ val bab20Stage4Part1Exercises = listOf(
         correctAnswer = "di samping",
         audioToSpeak = "旁边",
         pictureOptions = listOf(
-                        PictureOption("u20_s4_p1_p1_1", "di samping", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s4_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u20_s4_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u20_s4_p1_p1_1", "di samping", "", R.drawable.art_pos_left, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab20Stage4Part1Exercises = listOf(
         correctAnswer = "sisi / permukaan",
         audioToSpeak = "面",
         pictureOptions = listOf(
-                        PictureOption("u20_s4_p1_p2_1", "sisi / permukaan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u20_s4_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u20_s4_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u20_s4_p1_p2_1", "sisi / permukaan", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab20Stage4Part2Exercises = listOf(
         correctAnswer = "di samping",
         audioToSpeak = "旁边",
         pictureOptions = listOf(
-                        PictureOption("u20_s4_p2_p1_1", "di samping", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s4_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u20_s4_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u20_s4_p2_p1_1", "di samping", "", R.drawable.art_pos_left, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab20Stage4Part2Exercises = listOf(
         correctAnswer = "sisi / permukaan",
         audioToSpeak = "面",
         pictureOptions = listOf(
-                        PictureOption("u20_s4_p2_p2_1", "sisi / permukaan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u20_s4_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u20_s4_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u20_s4_p2_p2_1", "sisi / permukaan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

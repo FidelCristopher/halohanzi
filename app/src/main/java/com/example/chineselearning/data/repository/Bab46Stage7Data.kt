@@ -19,9 +19,7 @@ val bab46Stage7Part1Exercises = listOf(
         correctAnswer = "terkenal / masyhur",
         audioToSpeak = "有名",
         pictureOptions = listOf(
-                        PictureOption("u46_s7_p1_p1_1", "terkenal / masyhur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u46_s7_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u46_s7_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u46_s7_p1_p1_1", "terkenal / masyhur", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab46Stage7Part1Exercises = listOf(
         correctAnswer = "kuda",
         audioToSpeak = "马",
         pictureOptions = listOf(
-                        PictureOption("u46_s7_p1_p2_1", "kuda", "", R.drawable.art_nature_bird, true),
-            PictureOption("u46_s7_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u46_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u46_s7_p1_p2_1", "kuda", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab46Stage7Part2Exercises = listOf(
         correctAnswer = "terkenal / masyhur",
         audioToSpeak = "有名",
         pictureOptions = listOf(
-                        PictureOption("u46_s7_p2_p1_1", "terkenal / masyhur", "", R.drawable.art_edu_study, true),
-            PictureOption("u46_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u46_s7_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u46_s7_p2_p1_1", "terkenal / masyhur", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab46Stage7Part2Exercises = listOf(
         correctAnswer = "kuda",
         audioToSpeak = "马",
         pictureOptions = listOf(
-                        PictureOption("u46_s7_p2_p2_1", "kuda", "", R.drawable.art_nature_bird, true),
-            PictureOption("u46_s7_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u46_s7_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u46_s7_p2_p2_1", "kuda", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

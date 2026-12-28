@@ -19,9 +19,7 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "perpustakaan",
         audioToSpeak = "图书馆",
         pictureOptions = listOf(
-                        PictureOption("u47_s3_p1_p1_1", "perpustakaan", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u47_s3_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u47_s3_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u47_s3_p1_p1_1", "perpustakaan", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "minat / hobi",
         audioToSpeak = "兴趣",
         pictureOptions = listOf(
-                        PictureOption("u47_s3_p1_p2_1", "minat / hobi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u47_s3_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u47_s3_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u47_s3_p1_p2_1", "minat / hobi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab47Stage3Part2Exercises = listOf(
         correctAnswer = "minat / hobi",
         audioToSpeak = "兴趣",
         pictureOptions = listOf(
-                        PictureOption("u47_s3_p2_p1_1", "minat / hobi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u47_s3_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u47_s3_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u47_s3_p2_p1_1", "minat / hobi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab47Stage3Part2Exercises = listOf(
         correctAnswer = "tertarik / berminat",
         audioToSpeak = "感兴趣",
         pictureOptions = listOf(
-                        PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_food_noodles, true),
-            PictureOption("u47_s3_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u47_s3_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(

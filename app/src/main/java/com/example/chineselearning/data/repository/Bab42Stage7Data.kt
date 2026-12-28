@@ -19,9 +19,7 @@ val bab42Stage7Part1Exercises = listOf(
         correctAnswer = "pegawai / anggota",
         audioToSpeak = "员",
         pictureOptions = listOf(
-                        PictureOption("u42_s7_p1_p1_1", "pegawai / anggota", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u42_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u42_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u42_s7_p1_p1_1", "pegawai / anggota", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab42Stage7Part1Exercises = listOf(
         correctAnswer = "menyelesaikan (masalah)",
         audioToSpeak = "解决",
         pictureOptions = listOf(
-                        PictureOption("u42_s7_p1_p2_1", "menyelesaikan (masalah)", "", R.drawable.art_log_question, true),
-            PictureOption("u42_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u42_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u42_s7_p1_p2_1", "menyelesaikan (masalah)", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab42Stage7Part2Exercises = listOf(
         correctAnswer = "pegawai / anggota",
         audioToSpeak = "员",
         pictureOptions = listOf(
-                        PictureOption("u42_s7_p2_p1_1", "pegawai / anggota", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u42_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u42_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u42_s7_p2_p1_1", "pegawai / anggota", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab42Stage7Part2Exercises = listOf(
         correctAnswer = "menyelesaikan (masalah)",
         audioToSpeak = "解决",
         pictureOptions = listOf(
-                        PictureOption("u42_s7_p2_p2_1", "menyelesaikan (masalah)", "", R.drawable.art_log_question, true),
-            PictureOption("u42_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u42_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u42_s7_p2_p2_1", "menyelesaikan (masalah)", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

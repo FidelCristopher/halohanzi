@@ -19,9 +19,7 @@ val bab45Stage2Part1Exercises = listOf(
         correctAnswer = "sehat / kesehatan",
         audioToSpeak = "健康",
         pictureOptions = listOf(
-                        PictureOption("u45_s2_p1_p1_1", "sehat / kesehatan", "", R.drawable.art_med_healthy, true),
-            PictureOption("u45_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u45_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u45_s2_p1_p1_1", "sehat / kesehatan", "", R.drawable.art_med_healthy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab45Stage2Part1Exercises = listOf(
         correctAnswer = "demam tinggi",
         audioToSpeak = "发烧",
         pictureOptions = listOf(
-                        PictureOption("u45_s2_p1_p2_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true),
-            PictureOption("u45_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u45_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u45_s2_p1_p2_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab45Stage2Part2Exercises = listOf(
         correctAnswer = "demam tinggi",
         audioToSpeak = "发烧",
         pictureOptions = listOf(
-                        PictureOption("u45_s2_p2_p1_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true),
-            PictureOption("u45_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u45_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u45_s2_p2_p1_1", "demam tinggi", "", R.drawable.art_med_diagnosis, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab45Stage2Part2Exercises = listOf(
         correctAnswer = "flu / masuk angin",
         audioToSpeak = "感冒",
         pictureOptions = listOf(
-                        PictureOption("u45_s2_p2_p2_1", "flu / masuk angin", "", R.drawable.art_med_diagnosis, true),
-            PictureOption("u45_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u45_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u45_s2_p2_p2_1", "flu / masuk angin", "", R.drawable.art_med_diagnosis, true))))
         )
     ),
     Exercise(

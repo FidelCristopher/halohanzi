@@ -19,9 +19,7 @@ val bab40Stage4Part1Exercises = listOf(
         correctAnswer = "catatan ringkas",
         audioToSpeak = "笔记",
         pictureOptions = listOf(
-                        PictureOption("u40_s4_p1_p1_1", "catatan ringkas", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u40_s4_p1_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u40_s4_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u40_s4_p1_p1_1", "catatan ringkas", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab40Stage4Part1Exercises = listOf(
         correctAnswer = "buku catatan",
         audioToSpeak = "笔记本",
         pictureOptions = listOf(
-                        PictureOption("u40_s4_p1_p2_1", "buku catatan", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u40_s4_p1_p2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u40_s4_p1_p2_3", "kemeja", "", R.drawable.art_cloth_shirt, false))
+                                                PictureOption("u40_s4_p1_p2_1", "buku catatan", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab40Stage4Part2Exercises = listOf(
         correctAnswer = "buku catatan",
         audioToSpeak = "笔记本",
         pictureOptions = listOf(
-                        PictureOption("u40_s4_p2_p1_1", "buku catatan", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u40_s4_p2_p1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u40_s4_p2_p1_3", "kemeja", "", R.drawable.art_cloth_shirt, false))
+                                                PictureOption("u40_s4_p2_p1_1", "buku catatan", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab40Stage4Part2Exercises = listOf(
         correctAnswer = "pensil",
         audioToSpeak = "铅笔",
         pictureOptions = listOf(
-                        PictureOption("u40_s4_p2_p2_1", "pensil", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u40_s4_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u40_s4_p2_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u40_s4_p2_p2_1", "pensil", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab265Stage6Part1Exercises = listOf(
         correctAnswer = "jelas-jelas / padahal",
         audioToSpeak = "明明",
         pictureOptions = listOf(
-                        PictureOption("u265_s6_p1_p1_1", "jelas-jelas / padahal", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s6_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u265_s6_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u265_s6_p1_p1_1", "jelas-jelas / padahal", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab265Stage6Part1Exercises = listOf(
         correctAnswer = "bisbol",
         audioToSpeak = "棒球",
         pictureOptions = listOf(
-                        PictureOption("u265_s6_p1_p2_1", "bisbol", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u265_s6_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u265_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u265_s6_p1_p2_1", "bisbol", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab265Stage6Part2Exercises = listOf(
         correctAnswer = "bisbol",
         audioToSpeak = "棒球",
         pictureOptions = listOf(
-                        PictureOption("u265_s6_p2_p1_1", "bisbol", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u265_s6_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u265_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u265_s6_p2_p1_1", "bisbol", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab265Stage6Part2Exercises = listOf(
         correctAnswer = "onde manis / Cap Go Meh",
         audioToSpeak = "元宵",
         pictureOptions = listOf(
-                        PictureOption("u265_s6_p2_p2_1", "onde manis / Cap Go Meh", "", R.drawable.art_food_cake, true),
-            PictureOption("u265_s6_p2_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u265_s6_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u265_s6_p2_p2_1", "onde manis / Cap Go Meh", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(

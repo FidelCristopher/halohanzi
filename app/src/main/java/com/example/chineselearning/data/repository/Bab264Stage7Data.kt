@@ -19,9 +19,7 @@ val bab264Stage7Part1Exercises = listOf(
         correctAnswer = "alkohol / antiseptik",
         audioToSpeak = "酒精",
         pictureOptions = listOf(
-                        PictureOption("u264_s7_p1_p1_1", "alkohol / antiseptik", "", R.drawable.art_food_straw, true),
-            PictureOption("u264_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u264_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u264_s7_p1_p1_1", "alkohol / antiseptik", "", R.drawable.art_food_straw, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab264Stage7Part1Exercises = listOf(
         correctAnswer = "warna cokelat",
         audioToSpeak = "棕色",
         pictureOptions = listOf(
-                        PictureOption("u264_s7_p1_p2_1", "warna cokelat", "", R.drawable.art_food_cake, true),
-            PictureOption("u264_s7_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u264_s7_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u264_s7_p1_p2_1", "warna cokelat", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab264Stage7Part2Exercises = listOf(
         correctAnswer = "alkohol / antiseptik",
         audioToSpeak = "酒精",
         pictureOptions = listOf(
-                        PictureOption("u264_s7_p2_p1_1", "alkohol / antiseptik", "", R.drawable.art_food_straw, true),
-            PictureOption("u264_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u264_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u264_s7_p2_p1_1", "alkohol / antiseptik", "", R.drawable.art_food_straw, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab264Stage7Part2Exercises = listOf(
         correctAnswer = "warna cokelat",
         audioToSpeak = "棕色",
         pictureOptions = listOf(
-                        PictureOption("u264_s7_p2_p2_1", "warna cokelat", "", R.drawable.art_food_cake, true),
-            PictureOption("u264_s7_p2_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u264_s7_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u264_s7_p2_p2_1", "warna cokelat", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(

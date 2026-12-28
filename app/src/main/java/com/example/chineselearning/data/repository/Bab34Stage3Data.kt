@@ -19,9 +19,7 @@ val bab34Stage3Part1Exercises = listOf(
         correctAnswer = "mencicipi",
         audioToSpeak = "尝",
         pictureOptions = listOf(
-                        PictureOption("u34_s3_p1_p1_1", "mencicipi", "", R.drawable.art_action_eat, true),
-            PictureOption("u34_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u34_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u34_s3_p1_p1_1", "mencicipi", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab34Stage3Part1Exercises = listOf(
         correctAnswer = "buku menu",
         audioToSpeak = "菜单",
         pictureOptions = listOf(
-                        PictureOption("u34_s3_p1_p2_1", "buku menu", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u34_s3_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u34_s3_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u34_s3_p1_p2_1", "buku menu", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab34Stage3Part2Exercises = listOf(
         correctAnswer = "buku menu",
         audioToSpeak = "菜单",
         pictureOptions = listOf(
-                        PictureOption("u34_s3_p2_p1_1", "buku menu", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u34_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u34_s3_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u34_s3_p2_p1_1", "buku menu", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab34Stage3Part2Exercises = listOf(
         correctAnswer = "sumpit",
         audioToSpeak = "筷子",
         pictureOptions = listOf(
-                        PictureOption("u34_s3_p2_p2_1", "sumpit", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u34_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u34_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u34_s3_p2_p2_1", "sumpit", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(

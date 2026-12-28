@@ -19,9 +19,7 @@ val bab53Stage4Part1Exercises = listOf(
         correctAnswer = "jika / bila",
         audioToSpeak = "的话",
         pictureOptions = listOf(
-                        PictureOption("u53_s4_p1_p1_1", "jika / bila", "", R.drawable.art_body_mouth, true),
-            PictureOption("u53_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u53_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u53_s4_p1_p1_1", "jika / bila", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab53Stage4Part1Exercises = listOf(
         correctAnswer = "tetapi / namun",
         audioToSpeak = "可是",
         pictureOptions = listOf(
-                        PictureOption("u53_s4_p1_p2_1", "tetapi / namun", "", R.drawable.art_two_friends, true),
-            PictureOption("u53_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u53_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u53_s4_p1_p2_1", "tetapi / namun", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab53Stage4Part2Exercises = listOf(
         correctAnswer = "tetapi / namun",
         audioToSpeak = "可是",
         pictureOptions = listOf(
-                        PictureOption("u53_s4_p2_p1_1", "tetapi / namun", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u53_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u53_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u53_s4_p2_p1_1", "tetapi / namun", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab53Stage4Part2Exercises = listOf(
         correctAnswer = "namun / sungguh",
         audioToSpeak = "可",
         pictureOptions = listOf(
-                        PictureOption("u53_s4_p2_p2_1", "namun / sungguh", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u53_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u53_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u53_s4_p2_p2_1", "namun / sungguh", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab28Stage3Part1Exercises = listOf(
         correctAnswer = "sebegitu / kalau begitu",
         audioToSpeak = "那么",
         pictureOptions = listOf(
-                        PictureOption("u28_s3_p1_p1_1", "sebegitu / kalau begitu", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u28_s3_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u28_s3_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u28_s3_p1_p1_1", "sebegitu / kalau begitu", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab28Stage3Part1Exercises = listOf(
         correctAnswer = "seperti itu",
         audioToSpeak = "那样",
         pictureOptions = listOf(
-                        PictureOption("u28_s3_p1_p2_1", "seperti itu", "", R.drawable.art_edu_study, true),
-            PictureOption("u28_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u28_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u28_s3_p1_p2_1", "seperti itu", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab28Stage3Part2Exercises = listOf(
         correctAnswer = "sebegitu / kalau begitu",
         audioToSpeak = "那么",
         pictureOptions = listOf(
-                        PictureOption("u28_s3_p2_p1_1", "sebegitu / kalau begitu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u28_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u28_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u28_s3_p2_p1_1", "sebegitu / kalau begitu", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab28Stage3Part2Exercises = listOf(
         correctAnswer = "seperti itu",
         audioToSpeak = "那样",
         pictureOptions = listOf(
-                        PictureOption("u28_s3_p2_p2_1", "seperti itu", "", R.drawable.art_two_friends, true),
-            PictureOption("u28_s3_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u28_s3_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u28_s3_p2_p2_1", "seperti itu", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

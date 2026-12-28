@@ -19,9 +19,7 @@ val bab241Stage6Part1Exercises = listOf(
         correctAnswer = "marah / geram",
         audioToSpeak = "愤怒",
         pictureOptions = listOf(
-                        PictureOption("u241_s6_p1_p1_1", "marah / geram", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u241_s6_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u241_s6_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u241_s6_p1_p1_1", "marah / geram", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab241Stage6Part1Exercises = listOf(
         correctAnswer = "menembak (olahraga)",
         audioToSpeak = "射击",
         pictureOptions = listOf(
-                        PictureOption("u241_s6_p1_p2_1", "menembak (olahraga)", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u241_s6_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u241_s6_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u241_s6_p1_p2_1", "menembak (olahraga)", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab241Stage6Part2Exercises = listOf(
         correctAnswer = "menembak (olahraga)",
         audioToSpeak = "射击",
         pictureOptions = listOf(
-                        PictureOption("u241_s6_p2_p1_1", "menembak (olahraga)", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u241_s6_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u241_s6_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u241_s6_p2_p1_1", "menembak (olahraga)", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab241Stage6Part2Exercises = listOf(
         correctAnswer = "kalung",
         audioToSpeak = "项链",
         pictureOptions = listOf(
-                        PictureOption("u241_s6_p2_p2_1", "kalung", "", R.drawable.art_acc_wristwatch, true),
-            PictureOption("u241_s6_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u241_s6_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u241_s6_p2_p2_1", "kalung", "", R.drawable.art_acc_wristwatch, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab256Stage2Part1Exercises = listOf(
         correctAnswer = "tingkat dasar",
         audioToSpeak = "初等",
         pictureOptions = listOf(
-                        PictureOption("u256_s2_p1_p1_1", "tingkat dasar", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u256_s2_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u256_s2_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u256_s2_p1_p1_1", "tingkat dasar", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab256Stage2Part1Exercises = listOf(
         correctAnswer = "tingkat tinggi / lanjut",
         audioToSpeak = "高等",
         pictureOptions = listOf(
-                        PictureOption("u256_s2_p1_p2_1", "tingkat tinggi / lanjut", "", R.drawable.art_gram_future, true),
-            PictureOption("u256_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u256_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u256_s2_p1_p2_1", "tingkat tinggi / lanjut", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab256Stage2Part2Exercises = listOf(
         correctAnswer = "tingkat tinggi / lanjut",
         audioToSpeak = "高等",
         pictureOptions = listOf(
-                        PictureOption("u256_s2_p2_p1_1", "tingkat tinggi / lanjut", "", R.drawable.art_gram_future, true),
-            PictureOption("u256_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u256_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u256_s2_p2_p1_1", "tingkat tinggi / lanjut", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab256Stage2Part2Exercises = listOf(
         correctAnswer = "pengantar / dasar pemula",
         audioToSpeak = "入门",
         pictureOptions = listOf(
-                        PictureOption("u256_s2_p2_p2_1", "pengantar / dasar pemula", "", R.drawable.art_pos_down, true),
-            PictureOption("u256_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u256_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u256_s2_p2_p2_1", "pengantar / dasar pemula", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(

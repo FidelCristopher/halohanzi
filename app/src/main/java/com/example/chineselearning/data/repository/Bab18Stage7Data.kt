@@ -19,9 +19,7 @@ val bab18Stage7Part1Exercises = listOf(
         correctAnswer = "mata",
         audioToSpeak = "眼睛",
         pictureOptions = listOf(
-                        PictureOption("u18_s7_p1_p1_1", "mata", "", R.drawable.art_two_friends, true),
-            PictureOption("u18_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u18_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u18_s7_p1_p1_1", "mata", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab18Stage7Part1Exercises = listOf(
         correctAnswer = "tangan",
         audioToSpeak = "手",
         pictureOptions = listOf(
-                        PictureOption("u18_s7_p1_p2_1", "tangan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u18_s7_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u18_s7_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u18_s7_p1_p2_1", "tangan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab18Stage7Part2Exercises = listOf(
         correctAnswer = "mata",
         audioToSpeak = "眼睛",
         pictureOptions = listOf(
-                        PictureOption("u18_s7_p2_p1_1", "mata", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u18_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u18_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u18_s7_p2_p1_1", "mata", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab18Stage7Part2Exercises = listOf(
         correctAnswer = "tangan",
         audioToSpeak = "手",
         pictureOptions = listOf(
-                        PictureOption("u18_s7_p2_p2_1", "tangan", "", R.drawable.art_edu_study, true),
-            PictureOption("u18_s7_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u18_s7_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u18_s7_p2_p2_1", "tangan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

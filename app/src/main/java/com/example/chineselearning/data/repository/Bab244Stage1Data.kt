@@ -19,9 +19,7 @@ val bab244Stage1Part1Exercises = listOf(
         correctAnswer = "pabrikan / produsen",
         audioToSpeak = "厂商",
         pictureOptions = listOf(
-                        PictureOption("u244_s1_p1_p1_1", "pabrikan / produsen", "", R.drawable.art_city_construction, true),
-            PictureOption("u244_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u244_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u244_s1_p1_p1_1", "pabrikan / produsen", "", R.drawable.art_city_construction, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab244Stage1Part1Exercises = listOf(
         correctAnswer = "mendirikan usaha",
         audioToSpeak = "创办",
         pictureOptions = listOf(
-                        PictureOption("u244_s1_p1_p2_1", "mendirikan usaha", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u244_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u244_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u244_s1_p1_p2_1", "mendirikan usaha", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab244Stage1Part2Exercises = listOf(
         correctAnswer = "mendirikan usaha",
         audioToSpeak = "创办",
         pictureOptions = listOf(
-                        PictureOption("u244_s1_p2_p1_1", "mendirikan usaha", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u244_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u244_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u244_s1_p2_p1_1", "mendirikan usaha", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab244Stage1Part2Exercises = listOf(
         correctAnswer = "memperluas / ekspansi",
         audioToSpeak = "扩展",
         pictureOptions = listOf(
-                        PictureOption("u244_s1_p2_p2_1", "memperluas / ekspansi", "", R.drawable.art_edu_study, true),
-            PictureOption("u244_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u244_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u244_s1_p2_p2_1", "memperluas / ekspansi", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

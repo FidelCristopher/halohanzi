@@ -19,9 +19,7 @@ val bab4Stage6Part1Exercises = listOf(
         correctAnswer = "setengah",
         audioToSpeak = "半",
         pictureOptions = listOf(
-                        PictureOption("u4_s6_p1_p1_1", "setengah", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u4_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u4_s6_p1_p1_1", "setengah", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab4Stage6Part1Exercises = listOf(
         correctAnswer = "jam (durasi)",
         audioToSpeak = "小时",
         pictureOptions = listOf(
-                        PictureOption("u4_s6_p1_p2_1", "jam (durasi)", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u4_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u4_s6_p1_p2_1", "jam (durasi)", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab4Stage6Part2Exercises = listOf(
         correctAnswer = "setengah",
         audioToSpeak = "半",
         pictureOptions = listOf(
-                        PictureOption("u4_s6_p2_p1_1", "setengah", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s6_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u4_s6_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u4_s6_p2_p1_1", "setengah", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab4Stage6Part2Exercises = listOf(
         correctAnswer = "jam (durasi)",
         audioToSpeak = "小时",
         pictureOptions = listOf(
-                        PictureOption("u4_s6_p2_p2_1", "jam (durasi)", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u4_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u4_s6_p2_p2_1", "jam (durasi)", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

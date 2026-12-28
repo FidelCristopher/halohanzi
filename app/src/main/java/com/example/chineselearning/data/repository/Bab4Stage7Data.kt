@@ -19,9 +19,7 @@ val bab4Stage7Part1Exercises = listOf(
         correctAnswer = "waktu",
         audioToSpeak = "时间",
         pictureOptions = listOf(
-                        PictureOption("u4_s7_p1_p1_1", "waktu", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s7_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u4_s7_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u4_s7_p1_p1_1", "waktu", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab4Stage7Part1Exercises = listOf(
         correctAnswer = "ketika / saat",
         audioToSpeak = "时候",
         pictureOptions = listOf(
-                        PictureOption("u4_s7_p1_p2_1", "ketika / saat", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s7_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u4_s7_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u4_s7_p1_p2_1", "ketika / saat", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab4Stage7Part2Exercises = listOf(
         correctAnswer = "ketika / saat",
         audioToSpeak = "时候",
         pictureOptions = listOf(
-                        PictureOption("u4_s7_p2_p1_1", "ketika / saat", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s7_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u4_s7_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u4_s7_p2_p1_1", "ketika / saat", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab4Stage7Part2Exercises = listOf(
         correctAnswer = "menit (durasi)",
         audioToSpeak = "分钟",
         pictureOptions = listOf(
-                        PictureOption("u4_s7_p2_p2_1", "menit (durasi)", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s7_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s7_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u4_s7_p2_p2_1", "menit (durasi)", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab245Stage6Part1Exercises = listOf(
         correctAnswer = "mengikuti",
         audioToSpeak = "跟随",
         pictureOptions = listOf(
-                        PictureOption("u245_s6_p1_p1_1", "mengikuti", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u245_s6_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u245_s6_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u245_s6_p1_p1_1", "mengikuti", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab245Stage6Part1Exercises = listOf(
         correctAnswer = "canggung / kikuk",
         audioToSpeak = "尴尬",
         pictureOptions = listOf(
-                        PictureOption("u245_s6_p1_p2_1", "canggung / kikuk", "", R.drawable.art_edu_study, true),
-            PictureOption("u245_s6_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u245_s6_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u245_s6_p1_p2_1", "canggung / kikuk", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab245Stage6Part2Exercises = listOf(
         correctAnswer = "canggung / kikuk",
         audioToSpeak = "尴尬",
         pictureOptions = listOf(
-                        PictureOption("u245_s6_p2_p1_1", "canggung / kikuk", "", R.drawable.art_tour_travel, true),
-            PictureOption("u245_s6_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u245_s6_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u245_s6_p2_p1_1", "canggung / kikuk", "", R.drawable.art_expr_oops_sorry, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab245Stage6Part2Exercises = listOf(
         correctAnswer = "waduk / bendungan",
         audioToSpeak = "水库",
         pictureOptions = listOf(
-                        PictureOption("u245_s6_p2_p2_1", "waduk / bendungan", "", R.drawable.art_food_water, true),
-            PictureOption("u245_s6_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u245_s6_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u245_s6_p2_p2_1", "waduk / bendungan", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(

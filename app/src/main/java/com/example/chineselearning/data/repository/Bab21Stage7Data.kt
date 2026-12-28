@@ -19,9 +19,7 @@ val bab21Stage7Part1Exercises = listOf(
         correctAnswer = "ke sana / masa lalu",
         audioToSpeak = "过去",
         pictureOptions = listOf(
-                        PictureOption("u21_s7_p1_p1_1", "ke sana / masa lalu", "", R.drawable.art_time_clock, true),
-            PictureOption("u21_s7_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u21_s7_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u21_s7_p1_p1_1", "ke sana / masa lalu", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab21Stage7Part1Exercises = listOf(
         correctAnswer = "kembali ke sini",
         audioToSpeak = "回来",
         pictureOptions = listOf(
-                        PictureOption("u21_s7_p1_p2_1", "kembali ke sini", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u21_s7_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u21_s7_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u21_s7_p1_p2_1", "kembali ke sini", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab21Stage7Part2Exercises = listOf(
         correctAnswer = "kembali ke sini",
         audioToSpeak = "回来",
         pictureOptions = listOf(
-                        PictureOption("u21_s7_p2_p1_1", "kembali ke sini", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u21_s7_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u21_s7_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u21_s7_p2_p1_1", "kembali ke sini", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab21Stage7Part2Exercises = listOf(
         correctAnswer = "pulang / kembali ke sana",
         audioToSpeak = "回去",
         pictureOptions = listOf(
-                        PictureOption("u21_s7_p2_p2_1", "pulang / kembali ke sana", "", R.drawable.art_fam_home, true),
-            PictureOption("u21_s7_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u21_s7_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u21_s7_p2_p2_1", "pulang / kembali ke sana", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(

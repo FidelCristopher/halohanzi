@@ -19,9 +19,7 @@ val bab271Stage6Part1Exercises = listOf(
         correctAnswer = "tingkat kepopuleran / panas",
         audioToSpeak = "热度",
         pictureOptions = listOf(
-                        PictureOption("u271_s6_p1_p1_1", "tingkat kepopuleran / panas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u271_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u271_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u271_s6_p1_p1_1", "tingkat kepopuleran / panas", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage6Part1Exercises = listOf(
         correctAnswer = "runcing / tajam",
         audioToSpeak = "尖",
         pictureOptions = listOf(
-                        PictureOption("u271_s6_p1_p2_1", "runcing / tajam", "", R.drawable.art_time_clock, true),
-            PictureOption("u271_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u271_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u271_s6_p1_p2_1", "runcing / tajam", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage6Part2Exercises = listOf(
         correctAnswer = "runcing / tajam",
         audioToSpeak = "尖",
         pictureOptions = listOf(
-                        PictureOption("u271_s6_p2_p1_1", "runcing / tajam", "", R.drawable.art_time_clock, true),
-            PictureOption("u271_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u271_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u271_s6_p2_p1_1", "runcing / tajam", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage6Part2Exercises = listOf(
         correctAnswer = "menopang / mendukung",
         audioToSpeak = "支",
         pictureOptions = listOf(
-                        PictureOption("u271_s6_p2_p2_1", "menopang / mendukung", "", R.drawable.art_rel_care, true),
-            PictureOption("u271_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u271_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u271_s6_p2_p2_1", "menopang / mendukung", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(

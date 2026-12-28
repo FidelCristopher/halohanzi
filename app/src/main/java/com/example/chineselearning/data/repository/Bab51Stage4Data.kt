@@ -19,9 +19,7 @@ val bab51Stage4Part1Exercises = listOf(
         correctAnswer = "percaya / meyakini",
         audioToSpeak = "相信",
         pictureOptions = listOf(
-                        PictureOption("u51_s4_p1_p1_1", "percaya / meyakini", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u51_s4_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u51_s4_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u51_s4_p1_p1_1", "percaya / meyakini", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab51Stage4Part1Exercises = listOf(
         correctAnswer = "aneh / janggal",
         audioToSpeak = "奇怪",
         pictureOptions = listOf(
-                        PictureOption("u51_s4_p1_p2_1", "aneh / janggal", "", R.drawable.art_log_question, true),
-            PictureOption("u51_s4_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u51_s4_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u51_s4_p1_p2_1", "aneh / janggal", "", R.drawable.art_emotion_surprise, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab51Stage4Part2Exercises = listOf(
         correctAnswer = "aneh / janggal",
         audioToSpeak = "奇怪",
         pictureOptions = listOf(
-                        PictureOption("u51_s4_p2_p1_1", "aneh / janggal", "", R.drawable.art_log_question, true),
-            PictureOption("u51_s4_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u51_s4_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u51_s4_p2_p1_1", "aneh / janggal", "", R.drawable.art_emotion_surprise, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab51Stage4Part2Exercises = listOf(
         correctAnswer = "berpendapat",
         audioToSpeak = "认为",
         pictureOptions = listOf(
-                        PictureOption("u51_s4_p2_p2_1", "berpendapat", "", R.drawable.art_edu_study, true),
-            PictureOption("u51_s4_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u51_s4_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u51_s4_p2_p2_1", "berpendapat", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(

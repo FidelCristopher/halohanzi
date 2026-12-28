@@ -19,9 +19,7 @@ val bab237Stage1Part1Exercises = listOf(
         correctAnswer = "grup perusahaan / korporasi",
         audioToSpeak = "集团",
         pictureOptions = listOf(
-                        PictureOption("u237_s1_p1_p1_1", "grup perusahaan / korporasi", "", R.drawable.art_work_office, true),
-            PictureOption("u237_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u237_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u237_s1_p1_p1_1", "grup perusahaan / korporasi", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab237Stage1Part1Exercises = listOf(
         correctAnswer = "menggabungkan / merger",
         audioToSpeak = "合并",
         pictureOptions = listOf(
-                        PictureOption("u237_s1_p1_p2_1", "menggabungkan / merger", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u237_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u237_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u237_s1_p1_p2_1", "menggabungkan / merger", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab237Stage1Part2Exercises = listOf(
         correctAnswer = "menggabungkan / merger",
         audioToSpeak = "合并",
         pictureOptions = listOf(
-                        PictureOption("u237_s1_p2_p1_1", "menggabungkan / merger", "", R.drawable.art_edu_study, true),
-            PictureOption("u237_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u237_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u237_s1_p2_p1_1", "menggabungkan / merger", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab237Stage1Part2Exercises = listOf(
         correctAnswer = "mengelola / menata",
         audioToSpeak = "治理",
         pictureOptions = listOf(
-                        PictureOption("u237_s1_p2_p2_1", "mengelola / menata", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u237_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u237_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u237_s1_p2_p2_1", "mengelola / menata", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

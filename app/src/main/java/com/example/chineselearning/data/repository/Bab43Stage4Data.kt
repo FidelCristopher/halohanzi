@@ -19,9 +19,7 @@ val bab43Stage4Part1Exercises = listOf(
         correctAnswer = "menyalakan gawai",
         audioToSpeak = "开机",
         pictureOptions = listOf(
-                        PictureOption("u43_s4_p1_p1_1", "menyalakan gawai", "", R.drawable.art_nature_flower, true),
-            PictureOption("u43_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u43_s4_p1_p1_1", "menyalakan gawai", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab43Stage4Part1Exercises = listOf(
         correctAnswer = "mematikan gawai",
         audioToSpeak = "关机",
         pictureOptions = listOf(
-                        PictureOption("u43_s4_p1_p2_1", "mematikan gawai", "", R.drawable.art_two_friends, true),
-            PictureOption("u43_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u43_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u43_s4_p1_p2_1", "mematikan gawai", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab43Stage4Part2Exercises = listOf(
         correctAnswer = "mematikan gawai",
         audioToSpeak = "关机",
         pictureOptions = listOf(
-                        PictureOption("u43_s4_p2_p1_1", "mematikan gawai", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u43_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u43_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u43_s4_p2_p1_1", "mematikan gawai", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab43Stage4Part2Exercises = listOf(
         correctAnswer = "nomor telepon",
         audioToSpeak = "号码",
         pictureOptions = listOf(
-                        PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true),
-            PictureOption("u43_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u43_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(

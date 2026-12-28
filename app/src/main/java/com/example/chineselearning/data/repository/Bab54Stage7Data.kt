@@ -19,9 +19,7 @@ val bab54Stage7Part1Exercises = listOf(
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "遍",
         pictureOptions = listOf(
-                        PictureOption("u54_s7_p1_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u54_s7_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u54_s7_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u54_s7_p1_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab54Stage7Part1Exercises = listOf(
         correctAnswer = "ke atas / lebih dari",
         audioToSpeak = "以上",
         pictureOptions = listOf(
-                        PictureOption("u54_s7_p1_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u54_s7_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u54_s7_p1_p2_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u54_s7_p1_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab54Stage7Part2Exercises = listOf(
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "遍",
         pictureOptions = listOf(
-                        PictureOption("u54_s7_p2_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_tour_travel, true),
-            PictureOption("u54_s7_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u54_s7_p2_p1_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u54_s7_p2_p1_1", "kali (tuntas dari awal-akhir)", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab54Stage7Part2Exercises = listOf(
         correctAnswer = "ke atas / lebih dari",
         audioToSpeak = "以上",
         pictureOptions = listOf(
-                        PictureOption("u54_s7_p2_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u54_s7_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u54_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u54_s7_p2_p2_1", "ke atas / lebih dari", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(

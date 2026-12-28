@@ -19,9 +19,7 @@ val bab244Stage7Part1Exercises = listOf(
         correctAnswer = "darah",
         audioToSpeak = "血液",
         pictureOptions = listOf(
-                        PictureOption("u244_s7_p1_p1_1", "darah", "", R.drawable.art_med_emergency, true),
-            PictureOption("u244_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u244_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u244_s7_p1_p1_1", "darah", "", R.drawable.art_med_emergency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab244Stage7Part1Exercises = listOf(
         correctAnswer = "tangkai / batang",
         audioToSpeak = "枝",
         pictureOptions = listOf(
-                        PictureOption("u244_s7_p1_p2_1", "tangkai / batang", "", R.drawable.art_edu_study, true),
-            PictureOption("u244_s7_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u244_s7_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u244_s7_p1_p2_1", "tangkai / batang", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab244Stage7Part2Exercises = listOf(
         correctAnswer = "darah",
         audioToSpeak = "血液",
         pictureOptions = listOf(
-                        PictureOption("u244_s7_p2_p1_1", "darah", "", R.drawable.art_med_emergency, true),
-            PictureOption("u244_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u244_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u244_s7_p2_p1_1", "darah", "", R.drawable.art_med_emergency, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab244Stage7Part2Exercises = listOf(
         correctAnswer = "tangkai / batang",
         audioToSpeak = "枝",
         pictureOptions = listOf(
-                        PictureOption("u244_s7_p2_p2_1", "tangkai / batang", "", R.drawable.art_two_friends, true),
-            PictureOption("u244_s7_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u244_s7_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u244_s7_p2_p2_1", "tangkai / batang", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

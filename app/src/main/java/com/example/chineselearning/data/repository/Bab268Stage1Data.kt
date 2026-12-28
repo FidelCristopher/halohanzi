@@ -19,9 +19,7 @@ val bab268Stage1Part1Exercises = listOf(
         correctAnswer = "sangat amat",
         audioToSpeak = "极为",
         pictureOptions = listOf(
-                        PictureOption("u268_s1_p1_p1_1", "sangat amat", "", R.drawable.art_edu_study, true),
-            PictureOption("u268_s1_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u268_s1_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u268_s1_p1_p1_1", "sangat amat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab268Stage1Part1Exercises = listOf(
         correctAnswer = "ekstrem",
         audioToSpeak = "极端",
         pictureOptions = listOf(
-                        PictureOption("u268_s1_p1_p2_1", "ekstrem", "", R.drawable.art_tour_travel, true),
-            PictureOption("u268_s1_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u268_s1_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u268_s1_p1_p2_1", "ekstrem", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab268Stage1Part2Exercises = listOf(
         correctAnswer = "ekstrem",
         audioToSpeak = "极端",
         pictureOptions = listOf(
-                        PictureOption("u268_s1_p2_p1_1", "ekstrem", "", R.drawable.art_two_friends, true),
-            PictureOption("u268_s1_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u268_s1_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u268_s1_p2_p1_1", "ekstrem", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab268Stage1Part2Exercises = listOf(
         correctAnswer = "hebat / intens / keras",
         audioToSpeak = "剧烈",
         pictureOptions = listOf(
-                        PictureOption("u268_s1_p2_p2_1", "hebat / intens / keras", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u268_s1_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u268_s1_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u268_s1_p2_p2_1", "hebat / intens / keras", "", R.drawable.art_expr_wow, true))))
         )
     ),
     Exercise(

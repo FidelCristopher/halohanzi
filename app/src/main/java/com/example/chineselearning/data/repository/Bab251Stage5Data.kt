@@ -19,9 +19,7 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "khas / tipikal",
         audioToSpeak = "典型",
         pictureOptions = listOf(
-                        PictureOption("u251_s5_p1_p1_1", "khas / tipikal", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u251_s5_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u251_s5_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u251_s5_p1_p1_1", "khas / tipikal", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-                        PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_edu_study, true),
-            PictureOption("u251_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u251_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-                        PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_tour_travel, true),
-            PictureOption("u251_s5_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u251_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "sama besar / setara",
         audioToSpeak = "相等",
         pictureOptions = listOf(
-                        PictureOption("u251_s5_p2_p2_1", "sama besar / setara", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u251_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u251_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u251_s5_p2_p2_1", "sama besar / setara", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(

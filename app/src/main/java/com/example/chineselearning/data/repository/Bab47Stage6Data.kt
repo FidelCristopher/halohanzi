@@ -19,9 +19,7 @@ val bab47Stage6Part1Exercises = listOf(
         correctAnswer = "cerdas / pintar",
         audioToSpeak = "聪明",
         pictureOptions = listOf(
-                        PictureOption("u47_s6_p1_p1_1", "cerdas / pintar", "", R.drawable.art_edu_study, true),
-            PictureOption("u47_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u47_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u47_s6_p1_p1_1", "cerdas / pintar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab47Stage6Part1Exercises = listOf(
         correctAnswer = "sungguh-sungguh / tekun",
         audioToSpeak = "认真",
         pictureOptions = listOf(
-                        PictureOption("u47_s6_p1_p2_1", "sungguh-sungguh / tekun", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u47_s6_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u47_s6_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u47_s6_p1_p2_1", "sungguh-sungguh / tekun", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab47Stage6Part2Exercises = listOf(
         correctAnswer = "sungguh-sungguh / tekun",
         audioToSpeak = "认真",
         pictureOptions = listOf(
-                        PictureOption("u47_s6_p2_p1_1", "sungguh-sungguh / tekun", "", R.drawable.art_edu_study, true),
-            PictureOption("u47_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u47_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u47_s6_p2_p1_1", "sungguh-sungguh / tekun", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab47Stage6Part2Exercises = listOf(
         correctAnswer = "ramah hangat",
         audioToSpeak = "热情",
         pictureOptions = listOf(
-                        PictureOption("u47_s6_p2_p2_1", "ramah hangat", "", R.drawable.art_rel_care, true),
-            PictureOption("u47_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u47_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u47_s6_p2_p2_1", "ramah hangat", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(

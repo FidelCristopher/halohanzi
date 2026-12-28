@@ -19,9 +19,7 @@ val bab238Stage3Part1Exercises = listOf(
         correctAnswer = "investasi / berinvestasi",
         audioToSpeak = "投资",
         pictureOptions = listOf(
-                        PictureOption("u238_s3_p1_p1_1", "investasi / berinvestasi", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u238_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u238_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u238_s3_p1_p1_1", "investasi / berinvestasi", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab238Stage3Part1Exercises = listOf(
         correctAnswer = "saham",
         audioToSpeak = "股票",
         pictureOptions = listOf(
-                        PictureOption("u238_s3_p1_p2_1", "saham", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u238_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u238_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u238_s3_p1_p2_1", "saham", "", R.drawable.art_tour_flight_ticket, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab238Stage3Part2Exercises = listOf(
         correctAnswer = "saham",
         audioToSpeak = "股票",
         pictureOptions = listOf(
-                        PictureOption("u238_s3_p2_p1_1", "saham", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u238_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u238_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u238_s3_p2_p1_1", "saham", "", R.drawable.art_tour_flight_ticket, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab238Stage3Part2Exercises = listOf(
         correctAnswer = "bermain saham",
         audioToSpeak = "炒股",
         pictureOptions = listOf(
-                        PictureOption("u238_s3_p2_p2_1", "bermain saham", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u238_s3_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u238_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u238_s3_p2_p2_1", "bermain saham", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(

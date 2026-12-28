@@ -19,9 +19,7 @@ val bab55Stage5Part1Exercises = listOf(
         correctAnswer = "baru / barulah",
         audioToSpeak = "才",
         pictureOptions = listOf(
-                        PictureOption("u55_s5_p1_p1_1", "baru / barulah", "", R.drawable.art_two_friends, true),
-            PictureOption("u55_s5_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u55_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u55_s5_p1_p1_1", "baru / barulah", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab55Stage5Part1Exercises = listOf(
         correctAnswer = "lagi (sudah terjadi)",
         audioToSpeak = "又",
         pictureOptions = listOf(
-                        PictureOption("u55_s5_p1_p2_1", "lagi (sudah terjadi)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u55_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u55_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u55_s5_p1_p2_1", "lagi (sudah terjadi)", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab55Stage5Part2Exercises = listOf(
         correctAnswer = "lagi (sudah terjadi)",
         audioToSpeak = "又",
         pictureOptions = listOf(
-                        PictureOption("u55_s5_p2_p1_1", "lagi (sudah terjadi)", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u55_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u55_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u55_s5_p2_p1_1", "lagi (sudah terjadi)", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab55Stage5Part2Exercises = listOf(
         correctAnswer = "terlebih dahulu",
         audioToSpeak = "先",
         pictureOptions = listOf(
-                        PictureOption("u55_s5_p2_p2_1", "terlebih dahulu", "", R.drawable.art_edu_study, true),
-            PictureOption("u55_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u55_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u55_s5_p2_p2_1", "terlebih dahulu", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

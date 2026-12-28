@@ -19,9 +19,7 @@ val bab25Stage1Part1Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-                        PictureOption("u25_s1_p1_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u25_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u25_s1_p1_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab25Stage1Part1Exercises = listOf(
         correctAnswer = "berlari",
         audioToSpeak = "跑",
         pictureOptions = listOf(
-                        PictureOption("u25_s1_p1_p2_1", "berlari", "", R.drawable.art_sport_running, true),
-            PictureOption("u25_s1_p1_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u25_s1_p1_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u25_s1_p1_p2_1", "berlari", "", R.drawable.art_sport_running, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab25Stage1Part2Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-                        PictureOption("u25_s1_p2_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s1_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u25_s1_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u25_s1_p2_p1_1", "olahraga", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab25Stage1Part2Exercises = listOf(
         correctAnswer = "berlari",
         audioToSpeak = "跑",
         pictureOptions = listOf(
-                        PictureOption("u25_s1_p2_p2_1", "berlari", "", R.drawable.art_sport_running, true),
-            PictureOption("u25_s1_p2_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u25_s1_p2_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u25_s1_p2_p2_1", "berlari", "", R.drawable.art_sport_running, true))))
         )
     ),
     Exercise(

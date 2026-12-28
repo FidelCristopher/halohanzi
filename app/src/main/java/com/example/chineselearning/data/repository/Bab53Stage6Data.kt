@@ -19,9 +19,7 @@ val bab53Stage6Part1Exercises = listOf(
         correctAnswer = "hingga / sampai",
         audioToSpeak = "直到",
         pictureOptions = listOf(
-                        PictureOption("u53_s6_p1_p1_1", "hingga / sampai", "", R.drawable.art_time_clock, true),
-            PictureOption("u53_s6_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u53_s6_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u53_s6_p1_p1_1", "hingga / sampai", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab53Stage6Part1Exercises = listOf(
         correctAnswer = "selain",
         audioToSpeak = "除了",
         pictureOptions = listOf(
-                        PictureOption("u53_s6_p1_p2_1", "selain", "", R.drawable.art_tour_travel, true),
-            PictureOption("u53_s6_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u53_s6_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u53_s6_p1_p2_1", "selain", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab53Stage6Part2Exercises = listOf(
         correctAnswer = "selain",
         audioToSpeak = "除了",
         pictureOptions = listOf(
-                        PictureOption("u53_s6_p2_p1_1", "selain", "", R.drawable.art_two_friends, true),
-            PictureOption("u53_s6_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u53_s6_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u53_s6_p2_p1_1", "selain", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab53Stage6Part2Exercises = listOf(
         correctAnswer = "mengira (keliru)",
         audioToSpeak = "以为",
         pictureOptions = listOf(
-                        PictureOption("u53_s6_p2_p2_1", "mengira (keliru)", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u53_s6_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u53_s6_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u53_s6_p2_p2_1", "mengira (keliru)", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

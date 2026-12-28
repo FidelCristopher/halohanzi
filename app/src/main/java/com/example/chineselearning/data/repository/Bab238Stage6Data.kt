@@ -19,9 +19,7 @@ val bab238Stage6Part1Exercises = listOf(
         correctAnswer = "bebas bea / bebas pajak",
         audioToSpeak = "免税",
         pictureOptions = listOf(
-                        PictureOption("u238_s6_p1_p1_1", "bebas bea / bebas pajak", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u238_s6_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u238_s6_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u238_s6_p1_p1_1", "bebas bea / bebas pajak", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab238Stage6Part1Exercises = listOf(
         correctAnswer = "pengembalian pajak",
         audioToSpeak = "退税",
         pictureOptions = listOf(
-                        PictureOption("u238_s6_p1_p2_1", "pengembalian pajak", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u238_s6_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u238_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u238_s6_p1_p2_1", "pengembalian pajak", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab238Stage6Part2Exercises = listOf(
         correctAnswer = "pengembalian pajak",
         audioToSpeak = "退税",
         pictureOptions = listOf(
-                        PictureOption("u238_s6_p2_p1_1", "pengembalian pajak", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u238_s6_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u238_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u238_s6_p2_p1_1", "pengembalian pajak", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab238Stage6Part2Exercises = listOf(
         correctAnswer = "memberikan suara / voting",
         audioToSpeak = "投票",
         pictureOptions = listOf(
-                        PictureOption("u238_s6_p2_p2_1", "memberikan suara / voting", "", R.drawable.art_body_mouth, true),
-            PictureOption("u238_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u238_s6_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u238_s6_p2_p2_1", "memberikan suara / voting", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(

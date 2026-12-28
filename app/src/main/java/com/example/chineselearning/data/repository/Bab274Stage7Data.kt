@@ -19,9 +19,7 @@ val bab274Stage7Part1Exercises = listOf(
         correctAnswer = "hangat",
         audioToSpeak = "暖",
         pictureOptions = listOf(
-                        PictureOption("u274_s7_p1_p1_1", "hangat", "", R.drawable.art_rel_care, true),
-            PictureOption("u274_s7_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u274_s7_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u274_s7_p1_p1_1", "hangat", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab274Stage7Part1Exercises = listOf(
         correctAnswer = "saus / selai",
         audioToSpeak = "酱",
         pictureOptions = listOf(
-                        PictureOption("u274_s7_p1_p2_1", "saus / selai", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u274_s7_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u274_s7_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u274_s7_p1_p2_1", "saus / selai", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab274Stage7Part2Exercises = listOf(
         correctAnswer = "hangat",
         audioToSpeak = "暖",
         pictureOptions = listOf(
-                        PictureOption("u274_s7_p2_p1_1", "hangat", "", R.drawable.art_rel_care, true),
-            PictureOption("u274_s7_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u274_s7_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u274_s7_p2_p1_1", "hangat", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab274Stage7Part2Exercises = listOf(
         correctAnswer = "saus / selai",
         audioToSpeak = "酱",
         pictureOptions = listOf(
-                        PictureOption("u274_s7_p2_p2_1", "saus / selai", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u274_s7_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u274_s7_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u274_s7_p2_p2_1", "saus / selai", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(

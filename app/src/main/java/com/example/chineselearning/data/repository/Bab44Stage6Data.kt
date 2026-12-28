@@ -19,9 +19,7 @@ val bab44Stage6Part1Exercises = listOf(
         correctAnswer = "pisang",
         audioToSpeak = "香蕉",
         pictureOptions = listOf(
-                        PictureOption("u44_s6_p1_p1_1", "pisang", "", R.drawable.art_food_tomato, true),
-            PictureOption("u44_s6_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u44_s6_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u44_s6_p1_p1_1", "pisang", "", R.drawable.art_food_tomato, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab44Stage6Part1Exercises = listOf(
         correctAnswer = "kambing / domba",
         audioToSpeak = "羊",
         pictureOptions = listOf(
-                        PictureOption("u44_s6_p1_p2_1", "kambing / domba", "", R.drawable.art_nature_bird, true),
-            PictureOption("u44_s6_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u44_s6_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u44_s6_p1_p2_1", "kambing / domba", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab44Stage6Part2Exercises = listOf(
         correctAnswer = "kambing / domba",
         audioToSpeak = "羊",
         pictureOptions = listOf(
-                        PictureOption("u44_s6_p2_p1_1", "kambing / domba", "", R.drawable.art_nature_bird, true),
-            PictureOption("u44_s6_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u44_s6_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u44_s6_p2_p1_1", "kambing / domba", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab44Stage6Part2Exercises = listOf(
         correctAnswer = "ayam",
         audioToSpeak = "鸡",
         pictureOptions = listOf(
-                        PictureOption("u44_s6_p2_p2_1", "ayam", "", R.drawable.art_nature_bird, true),
-            PictureOption("u44_s6_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u44_s6_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u44_s6_p2_p2_1", "ayam", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "这儿",
         pictureOptions = listOf(
-                        PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_edu_study, true),
-            PictureOption("u9_s5_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u9_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u9_s5_p1_p1_1", "di sini (lisan)", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di sini",
         audioToSpeak = "这里",
         pictureOptions = listOf(
-                        PictureOption("u9_s5_p1_p2_1", "di sini", "", R.drawable.art_pos_in, true),
-            PictureOption("u9_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u9_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u9_s5_p1_p2_1", "di sini", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "这儿",
         pictureOptions = listOf(
-                        PictureOption("u9_s5_p2_p1_1", "di sini (lisan)", "", R.drawable.art_two_friends, true),
-            PictureOption("u9_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u9_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u9_s5_p2_p1_1", "di sini (lisan)", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di sini",
         audioToSpeak = "这里",
         pictureOptions = listOf(
-                        PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_pos_in, true),
-            PictureOption("u9_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u9_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u9_s5_p2_p2_1", "di sini", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab52Stage5Part1Exercises = listOf(
         correctAnswer = "kemajuan / berkembang",
         audioToSpeak = "发展",
         pictureOptions = listOf(
-                        PictureOption("u52_s5_p1_p1_1", "kemajuan / berkembang", "", R.drawable.art_gram_future, true),
-            PictureOption("u52_s5_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u52_s5_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u52_s5_p1_p1_1", "kemajuan / berkembang", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab52Stage5Part1Exercises = listOf(
         correctAnswer = "metode / cara kerja",
         audioToSpeak = "方法",
         pictureOptions = listOf(
-                        PictureOption("u52_s5_p1_p2_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u52_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u52_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u52_s5_p1_p2_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab52Stage5Part2Exercises = listOf(
         correctAnswer = "metode / cara kerja",
         audioToSpeak = "方法",
         pictureOptions = listOf(
-                        PictureOption("u52_s5_p2_p1_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u52_s5_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u52_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u52_s5_p2_p1_1", "metode / cara kerja", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab52Stage5Part2Exercises = listOf(
         correctAnswer = "sederhana / ringkas",
         audioToSpeak = "简单",
         pictureOptions = listOf(
-                        PictureOption("u52_s5_p2_p2_1", "sederhana / ringkas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u52_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u52_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u52_s5_p2_p2_1", "sederhana / ringkas", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

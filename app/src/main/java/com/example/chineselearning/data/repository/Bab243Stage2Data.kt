@@ -19,9 +19,7 @@ val bab243Stage2Part1Exercises = listOf(
         correctAnswer = "mengunjungi (formal)",
         audioToSpeak = "拜访",
         pictureOptions = listOf(
-                        PictureOption("u243_s2_p1_p1_1", "mengunjungi (formal)", "", R.drawable.art_law_court, true),
-            PictureOption("u243_s2_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u243_s2_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u243_s2_p1_p1_1", "mengunjungi (formal)", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab243Stage2Part1Exercises = listOf(
         correctAnswer = "menambal / melengkapi",
         audioToSpeak = "补",
         pictureOptions = listOf(
-                        PictureOption("u243_s2_p1_p2_1", "menambal / melengkapi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u243_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u243_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u243_s2_p1_p2_1", "menambal / melengkapi", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab243Stage2Part2Exercises = listOf(
         correctAnswer = "menambal / melengkapi",
         audioToSpeak = "补",
         pictureOptions = listOf(
-                        PictureOption("u243_s2_p2_p1_1", "menambal / melengkapi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u243_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u243_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u243_s2_p2_p1_1", "menambal / melengkapi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab243Stage2Part2Exercises = listOf(
         correctAnswer = "menopang / membuka payung",
         audioToSpeak = "撑",
         pictureOptions = listOf(
-                        PictureOption("u243_s2_p2_p2_1", "menopang / membuka payung", "", R.drawable.art_cloth_umbrella, true),
-            PictureOption("u243_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u243_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u243_s2_p2_p2_1", "menopang / membuka payung", "", R.drawable.art_cloth_umbrella, true))))
         )
     ),
     Exercise(
