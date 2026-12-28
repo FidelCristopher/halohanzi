@@ -70,8 +70,8 @@ import com.example.chineselearning.ui.theme.*
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 
-private val ActivePurple = ForestBanner
-private val SoftPurpleBg = LeafSoftBg
+private val ActivePurple = OceanDeepNav
+private val SoftPurpleBg = OceanSoftBg
 
 data class HskLevelOption(
     val level: Int,

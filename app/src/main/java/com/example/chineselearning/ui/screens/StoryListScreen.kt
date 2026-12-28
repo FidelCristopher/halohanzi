@@ -336,7 +336,7 @@ fun StoryListScreen(
             },
             modifier = Modifier.size(46.dp),
             shape = CircleShape,
-            containerColor = ForestBanner,
+            containerColor = OceanDeepNav,
             contentColor = Color.White,
             elevation = FloatingActionButtonDefaults.elevation(
                 defaultElevation = 6.dp,
@@ -434,7 +434,7 @@ private fun HskLevelFilterChip(
     onSelect: () -> Unit
 ) {
     val backgroundColor by animateColorAsState(
-        targetValue = if (isSelected) ForestBanner else BotanicalSurface,
+        targetValue = if (isSelected) OceanDeepNav else BotanicalSurface,
         animationSpec = spring(),
         label = "chipBg"
     )
@@ -442,7 +442,7 @@ private fun HskLevelFilterChip(
         targetValue = if (isSelected) Color.White else DeepNavy,
         label = "chipContent"
     )
-    val borderColor = if (isSelected) ForestBanner else BotanicalBorder
+    val borderColor = if (isSelected) OceanDeepNav else OceanNavBorder
 
     Surface(
         onClick = onSelect,
@@ -529,7 +529,7 @@ private fun ModernStoryCard(
         onClick = onCardClick,
         shape = RoundedCornerShape(22.dp),
         colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, BotanicalBorder),
+        border = BorderStroke(1.dp, OceanNavBorder),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -571,9 +571,9 @@ private fun ModernStoryCard(
                             .background(
                                 Brush.horizontalGradient(
                                     colors = listOf(
-                                        ForestDeep,
-                                        ForestBanner,
-                                        ForestRich
+                                        Color(0xFF0A3854),
+                                        OceanDeepNav,
+                                        OceanAccent
                                     )
                                 )
                             )
@@ -816,8 +816,8 @@ private fun ModernStoryCard(
                     // "Baca Cerita" Action Pill Button
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = LeafSoftBg,
-                        border = BorderStroke(1.dp, LeafSoftBorder)
+                        color = OceanSoftBg,
+                        border = BorderStroke(1.dp, OceanSoftBorder)
                     ) {
                         Row(
                             modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
@@ -826,7 +826,7 @@ private fun ModernStoryCard(
                             Icon(
                                 painter = painterResource(R.drawable.ic_story_book_open),
                                 contentDescription = null,
-                                tint = ForestBanner,
+                                tint = OceanDeepNav,
                                 modifier = Modifier.size(13.dp)
                             )
                             Spacer(modifier = Modifier.width(6.dp))
@@ -835,13 +835,13 @@ private fun ModernStoryCard(
                                 fontFamily = AppFontFamily,
                                 fontSize = 12.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = ForestBanner
+                                color = OceanDeepNav
                             )
                             Spacer(modifier = Modifier.width(4.dp))
                             Icon(
                                 imageVector = Icons.AutoMirrored.Filled.ArrowForward,
                                 contentDescription = null,
-                                tint = ForestBanner,
+                                tint = OceanDeepNav,
                                 modifier = Modifier.size(12.dp)
                             )
                         }
