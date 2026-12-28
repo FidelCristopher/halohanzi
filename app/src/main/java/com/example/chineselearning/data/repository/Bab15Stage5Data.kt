@@ -117,7 +117,7 @@ val bab15Stage5Part1Exercises = listOf(
         targetPinyin = "Xièxie nǐ bāng wǒ máng",
         targetTranslation = "Terima kasih sudah membantu saya.",
         sentenceWithBlank = "Terima kasih sudah membantu saya. (arti 谢谢 = ________)",
-        options = listOf("terima kasih", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("ponsel", "telepon", "terima kasih", "halo (saat menelepon)"),
         correctAnswer = "terima kasih",
         audioToSpeak = "谢谢你帮我忙。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage5Part1Exercises = listOf(
         targetTranslation = "Terima kasih sudah membantu saya.",
         targetHanzi = "谢谢 你 帮 我 忙",
         targetPinyin = "Xièxie nǐ bāng wǒ máng",
-        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "帮:bāng", "我:wǒ", "忙:máng"),
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "我:wǒ", "忙:máng", "帮:bāng"),
         correctAnswer = "谢谢,你,帮,我,忙",
         illustrationRes = 0,
         audioToSpeak = "谢谢你帮我忙。"
@@ -140,7 +140,7 @@ val bab15Stage5Part1Exercises = listOf(
         targetTranslation = "Sama-sama, sudah semestinya.",
         targetHanzi = "不客气 这 是 应该 的",
         targetPinyin = "Búkèqi zhè shì yīnggāi de",
-        wordChips = listOf("不客气:Búkèqi", "这:zhè", "是:shì", "应该:yīnggāi", "的:de"),
+        wordChips = listOf("这:zhè", "的:de", "不客气:Búkèqi", "应该:yīnggāi", "是:shì"),
         correctAnswer = "不客气,这,是,应该,的",
         audioToSpeak = "不客气这是应该的。"
     )
@@ -255,7 +255,7 @@ val bab15Stage5Part2Exercises = listOf(
         targetPinyin = "Xièxie nǐjiāowǒ zhème duō shíyòng Zhōngwén",
         targetTranslation = "Terima kasih sudah mengajari saya banyak Mandarin praktis.",
         sentenceWithBlank = "Terima kasih sudah mengajari saya banyak Mandarin praktis. (arti 谢谢 = ________)",
-        options = listOf("terima kasih", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("halo (saat menelepon)", "ponsel", "telepon", "terima kasih"),
         correctAnswer = "terima kasih",
         audioToSpeak = "谢谢你教我这么多实用中文。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage5Part2Exercises = listOf(
         targetTranslation = "Terima kasih sudah mengajari saya banyak Mandarin praktis.",
         targetHanzi = "谢谢 你教我 这么 多 实用 中文",
         targetPinyin = "Xièxie nǐjiāowǒ zhème duō shíyòng Zhōngwén",
-        wordChips = listOf("谢谢:Xièxie", "你教我:nǐjiāowǒ", "这么:zhème", "多:duō", "实用:shíyòng", "中文:Zhōngwén"),
+        wordChips = listOf("中文:Zhōngwén", "实用:shíyòng", "多:duō", "这么:zhème", "你教我:nǐjiāowǒ", "谢谢:Xièxie"),
         correctAnswer = "谢谢,你教我,这么,多,实用,中文",
         illustrationRes = 0,
         audioToSpeak = "谢谢你教我这么多实用中文。"
@@ -278,7 +278,7 @@ val bab15Stage5Part2Exercises = listOf(
         targetTranslation = "Sama-sama, kalau butuh apa-apa kabari saya kapan saja.",
         targetHanzi = "不客气 有 需要 随时 告诉 我",
         targetPinyin = "Búkèqi yǒu xūyào suíshí gàosu wǒ",
-        wordChips = listOf("不客气:Búkèqi", "有:yǒu", "需要:xūyào", "随时:suíshí", "告诉:gàosu", "我:wǒ"),
+        wordChips = listOf("有:yǒu", "随时:suíshí", "告诉:gàosu", "不客气:Búkèqi", "我:wǒ", "需要:xūyào"),
         correctAnswer = "不客气,有,需要,随时,告诉,我",
         audioToSpeak = "不客气有需要随时告诉我。"
     )

@@ -117,7 +117,7 @@ val bab9Stage1Part1Exercises = listOf(
         targetPinyin = "Shū zài zhuōzi shàng",
         targetTranslation = "Buku ada di atas meja.",
         sentenceWithBlank = "Buku ada di atas meja. (arti 上 = ________)",
-        options = listOf("atas", "bawah", "dalam", "luar"),
+        options = listOf("atas", "dalam", "luar", "bawah"),
         correctAnswer = "atas",
         audioToSpeak = "书在桌子上。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage1Part1Exercises = listOf(
         targetTranslation = "Buku ada di atas meja.",
         targetHanzi = "书 在 桌子 上",
         targetPinyin = "Shū zài zhuōzi shàng",
-        wordChips = listOf("书:Shū", "在:zài", "桌子:zhuōzi", "上:shàng"),
+        wordChips = listOf("上:shàng", "桌子:zhuōzi", "书:Shū", "在:zài"),
         correctAnswer = "书,在,桌子,上",
         illustrationRes = 0,
         audioToSpeak = "书在桌子上。"
@@ -140,7 +140,7 @@ val bab9Stage1Part1Exercises = listOf(
         targetTranslation = "Kucing ada di bawah kursi.",
         targetHanzi = "猫 在 椅子 下",
         targetPinyin = "Māo zài yǐzi xià",
-        wordChips = listOf("猫:Māo", "在:zài", "椅子:yǐzi", "下:xià"),
+        wordChips = listOf("下:xià", "在:zài", "椅子:yǐzi", "猫:Māo"),
         correctAnswer = "猫,在,椅子,下",
         audioToSpeak = "猫在椅子下。"
     )
@@ -255,7 +255,7 @@ val bab9Stage1Part2Exercises = listOf(
         targetPinyin = "Qǐngbǎ shǒujī fàng zài zhuōzi shàng",
         targetTranslation = "Tolong letakkan ponsel di atas meja.",
         sentenceWithBlank = "Tolong letakkan ponsel di atas meja. (arti 上 = ________)",
-        options = listOf("atas", "bawah", "dalam", "luar"),
+        options = listOf("dalam", "luar", "bawah", "atas"),
         correctAnswer = "atas",
         audioToSpeak = "请把手机放在桌子上。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage1Part2Exercises = listOf(
         targetTranslation = "Tolong letakkan ponsel di atas meja.",
         targetHanzi = "请把 手机 放 在 桌子 上",
         targetPinyin = "Qǐngbǎ shǒujī fàng zài zhuōzi shàng",
-        wordChips = listOf("请把:Qǐngbǎ", "手机:shǒujī", "放:fàng", "在:zài", "桌子:zhuōzi", "上:shàng"),
+        wordChips = listOf("上:shàng", "请把:Qǐngbǎ", "在:zài", "放:fàng", "桌子:zhuōzi", "手机:shǒujī"),
         correctAnswer = "请把,手机,放,在,桌子,上",
         illustrationRes = 0,
         audioToSpeak = "请把手机放在桌子上。"
@@ -278,7 +278,7 @@ val bab9Stage1Part2Exercises = listOf(
         targetTranslation = "Semua orang berteduh dan mengobrol di bawah pohon besar.",
         targetHanzi = "大家 在 大树 下 乘凉 聊天",
         targetPinyin = "Dàjiā zài dàshù xià chéngliáng liáotiān",
-        wordChips = listOf("大家:Dàjiā", "在:zài", "大树:dàshù", "下:xià", "乘凉:chéngliáng", "聊天:liáotiān"),
+        wordChips = listOf("下:xià", "大家:Dàjiā", "聊天:liáotiān", "乘凉:chéngliáng", "大树:dàshù", "在:zài"),
         correctAnswer = "大家,在,大树,下,乘凉,聊天",
         audioToSpeak = "大家在大树下乘凉聊天。"
     )

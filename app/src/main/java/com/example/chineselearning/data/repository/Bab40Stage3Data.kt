@@ -117,7 +117,7 @@ val bab40Stage3Part1Exercises = listOf(
         targetPinyin = "Zhè piān kèwén hěn yǒuqù",
         targetTranslation = "Teks bacaan ini sangat menarik.",
         sentenceWithBlank = "Teks bacaan ini sangat menarik. (arti 课文 = ________)",
-        options = listOf("teks bacaan", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("tingkat kelas", "teks bacaan", "SMP", "rombongan belajar"),
         correctAnswer = "teks bacaan",
         audioToSpeak = "这篇课文很有趣。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage3Part1Exercises = listOf(
         targetTranslation = "Teks bacaan ini sangat menarik.",
         targetHanzi = "这 篇 课文 很 有趣",
         targetPinyin = "Zhè piān kèwén hěn yǒuqù",
-        wordChips = listOf("这:Zhè", "篇:piān", "课文:kèwén", "很:hěn", "有趣:yǒuqù"),
+        wordChips = listOf("篇:piān", "有趣:yǒuqù", "很:hěn", "课文:kèwén", "这:Zhè"),
         correctAnswer = "这,篇,课文,很,有趣",
         illustrationRes = 0,
         audioToSpeak = "这篇课文很有趣。"
@@ -140,7 +140,7 @@ val bab40Stage3Part1Exercises = listOf(
         targetTranslation = "Semester baru segera dimulai.",
         targetHanzi = "新 学期 马上 开始 了",
         targetPinyin = "Xīn xuéqī mǎshàng kāishǐ le",
-        wordChips = listOf("新:Xīn", "学期:xuéqī", "马上:mǎshàng", "开始:kāishǐ", "了:le"),
+        wordChips = listOf("开始:kāishǐ", "马上:mǎshàng", "学期:xuéqī", "新:Xīn", "了:le"),
         correctAnswer = "新,学期,马上,开始,了",
         audioToSpeak = "新学期马上开始了。"
     )
@@ -255,7 +255,7 @@ val bab40Stage3Part2Exercises = listOf(
         targetPinyin = "Qǐngxiānyùxí míngtiān yàojiǎngde kèwénbìng huàchū shēngcí",
         targetTranslation = "Harap pelajari dulu teks bacaan besok dan tandai kosakata baru.",
         sentenceWithBlank = "Harap pelajari dulu teks bacaan besok dan tandai kosakata baru. (arti 学期 = ________)",
-        options = listOf("semester", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("tingkat kelas", "rombongan belajar", "SMP", "semester"),
         correctAnswer = "semester",
         audioToSpeak = "请先预习明天要讲的课文并划出生词。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage3Part2Exercises = listOf(
         targetTranslation = "Harap pelajari dulu teks bacaan besok dan tandai kosakata baru.",
         targetHanzi = "请先预习 明天 要讲的 课文并 划出 生词",
         targetPinyin = "Qǐngxiānyùxí míngtiān yàojiǎngde kèwénbìng huàchū shēngcí",
-        wordChips = listOf("请先预习:Qǐngxiānyùxí", "明天:míngtiān", "要讲的:yàojiǎngde", "课文并:kèwénbìng", "划出:huàchū", "生词:shēngcí"),
+        wordChips = listOf("划出:huàchū", "要讲的:yàojiǎngde", "明天:míngtiān", "生词:shēngcí", "请先预习:Qǐngxiānyùxí", "课文并:kèwénbìng"),
         correctAnswer = "请先预习,明天,要讲的,课文并,划出,生词",
         illustrationRes = 0,
         audioToSpeak = "请先预习明天要讲的课文并划出生词。"
@@ -278,7 +278,7 @@ val bab40Stage3Part2Exercises = listOf(
         targetTranslation = "Saat mencetak dokumen usahakan pakai kertas bolak-balik demi hemat sumber daya.",
         targetHanzi = "打印 资料时 尽量双面 用纸节约 森林 资源",
         targetPinyin = "Dǎyìn zīliàoshí jǐnliàngshuāngmiàn yòngzhǐjiéyuē sēnlín zīyuán",
-        wordChips = listOf("打印:Dǎyìn", "资料时:zīliàoshí", "尽量双面:jǐnliàngshuāngmiàn", "用纸节约:yòngzhǐjiéyuē", "森林:sēnlín", "资源:zīyuán"),
+        wordChips = listOf("资料时:zīliàoshí", "用纸节约:yòngzhǐjiéyuē", "打印:Dǎyìn", "资源:zīyuán", "尽量双面:jǐnliàngshuāngmiàn", "森林:sēnlín"),
         correctAnswer = "打印,资料时,尽量双面,用纸节约,森林,资源",
         audioToSpeak = "打印资料时尽量双面用纸节约森林资源。"
     )

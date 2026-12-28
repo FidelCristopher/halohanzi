@@ -117,7 +117,7 @@ val bab22Stage6Part1Exercises = listOf(
         targetPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
         targetTranslation = "Bandara agak jauh dari pusat kota.",
         sentenceWithBlank = "Bandara agak jauh dari pusat kota. (arti 远 = ________)",
-        options = listOf("jauh", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("jauh", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "jauh",
         audioToSpeak = "机场离市中心有点儿远。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage6Part1Exercises = listOf(
         targetTranslation = "Bandara agak jauh dari pusat kota.",
         targetHanzi = "机场 离 市中心 有点儿 远",
         targetPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
-        wordChips = listOf("机场:Jīchǎng", "离:lí", "市中心:shìzhōngxīn", "有点儿:yǒudiǎnr", "远:yuǎn"),
+        wordChips = listOf("有点儿:yǒudiǎnr", "远:yuǎn", "机场:Jīchǎng", "市中心:shìzhōngxīn", "离:lí"),
         correctAnswer = "机场,离,市中心,有点儿,远",
         illustrationRes = 0,
         audioToSpeak = "机场离市中心有点儿远。"
@@ -140,7 +140,7 @@ val bab22Stage6Part1Exercises = listOf(
         targetTranslation = "Supermarket tepat di sekitar sini, sangat dekat.",
         targetHanzi = "超市 就在 附近 很 近",
         targetPinyin = "Chāoshì jiùzài fùjìn hěn jìn",
-        wordChips = listOf("超市:Chāoshì", "就在:jiùzài", "附近:fùjìn", "很:hěn", "近:jìn"),
+        wordChips = listOf("很:hěn", "超市:Chāoshì", "近:jìn", "就在:jiùzài", "附近:fùjìn"),
         correctAnswer = "超市,就在,附近,很,近",
         audioToSpeak = "超市就在附近很近。"
     )
@@ -255,7 +255,7 @@ val bab22Stage6Part2Exercises = listOf(
         targetPinyin = "Suīrán xīnjiā yǒudiǎnr yuǎndànshì jiāotōnghěn fāngbiàn",
         targetTranslation = "Meski rumah baru agak jauh, transportasinya sangat praktis.",
         sentenceWithBlank = "Meski rumah baru agak jauh, transportasinya sangat praktis. (arti 远 = ________)",
-        options = listOf("jauh", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("bus kota", "halte", "jauh", "kereta bawah tanah"),
         correctAnswer = "jauh",
         audioToSpeak = "虽然新家有点儿远但是交通很方便。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage6Part2Exercises = listOf(
         targetTranslation = "Meski rumah baru agak jauh, transportasinya sangat praktis.",
         targetHanzi = "虽然 新家 有点儿 远但是 交通很 方便",
         targetPinyin = "Suīrán xīnjiā yǒudiǎnr yuǎndànshì jiāotōnghěn fāngbiàn",
-        wordChips = listOf("虽然:Suīrán", "新家:xīnjiā", "有点儿:yǒudiǎnr", "远但是:yuǎndànshì", "交通很:jiāotōnghěn", "方便:fāngbiàn"),
+        wordChips = listOf("交通很:jiāotōnghěn", "有点儿:yǒudiǎnr", "虽然:Suīrán", "方便:fāngbiàn", "远但是:yuǎndànshì", "新家:xīnjiā"),
         correctAnswer = "虽然,新家,有点儿,远但是,交通很,方便",
         illustrationRes = 0,
         audioToSpeak = "虽然新家有点儿远但是交通很方便。"
@@ -278,7 +278,7 @@ val bab22Stage6Part2Exercises = listOf(
         targetTranslation = "Naik MRT terasa jauh lebih dekat daripada naik bus.",
         targetHanzi = "坐地铁 比坐 公交车 感觉 近多 了",
         targetPinyin = "Zuòdìtiě bǐzuò gōngjiāochē gǎnjué jìnduō le",
-        wordChips = listOf("坐地铁:Zuòdìtiě", "比坐:bǐzuò", "公交车:gōngjiāochē", "感觉:gǎnjué", "近多:jìnduō", "了:le"),
+        wordChips = listOf("比坐:bǐzuò", "近多:jìnduō", "公交车:gōngjiāochē", "坐地铁:Zuòdìtiě", "感觉:gǎnjué", "了:le"),
         correctAnswer = "坐地铁,比坐,公交车,感觉,近多,了",
         audioToSpeak = "坐地铁比坐公交车感觉近多了。"
     )

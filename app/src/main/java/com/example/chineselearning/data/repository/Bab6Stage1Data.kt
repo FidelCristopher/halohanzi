@@ -117,7 +117,7 @@ val bab6Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ bàba shì yīshēng",
         targetTranslation = "Ayah saya adalah dokter.",
         sentenceWithBlank = "Ayah saya adalah dokter. (arti 爸爸 = ________)",
-        options = listOf("ayah", "ibu", "kakak laki-laki", "kakak perempuan"),
+        options = listOf("ibu", "kakak laki-laki", "ayah", "kakak perempuan"),
         correctAnswer = "ayah",
         audioToSpeak = "我爸爸是医生。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage1Part1Exercises = listOf(
         targetTranslation = "Ayah saya adalah dokter.",
         targetHanzi = "我 爸爸 是 医生",
         targetPinyin = "Wǒ bàba shì yīshēng",
-        wordChips = listOf("我:Wǒ", "爸爸:bàba", "是:shì", "医生:yīshēng"),
+        wordChips = listOf("爸爸:bàba", "是:shì", "我:Wǒ", "医生:yīshēng"),
         correctAnswer = "我,爸爸,是,医生",
         illustrationRes = 0,
         audioToSpeak = "我爸爸是医生。"
@@ -140,7 +140,7 @@ val bab6Stage1Part1Exercises = listOf(
         targetTranslation = "Masakan ibu sangat enak.",
         targetHanzi = "妈妈 做饭 很 好吃",
         targetPinyin = "Māma zuòfàn hěn hǎochī",
-        wordChips = listOf("妈妈:Māma", "做饭:zuòfàn", "很:hěn", "好吃:hǎochī"),
+        wordChips = listOf("很:hěn", "做饭:zuòfàn", "好吃:hǎochī", "妈妈:Māma"),
         correctAnswer = "妈妈,做饭,很,好吃",
         audioToSpeak = "妈妈做饭很好吃。"
     )
@@ -255,7 +255,7 @@ val bab6Stage1Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒpéi bàba māma qù gōngyuán",
         targetTranslation = "Akhir pekan saya menemani ayah dan ibu ke taman.",
         sentenceWithBlank = "Akhir pekan saya menemani ayah dan ibu ke taman. (arti 爸爸 = ________)",
-        options = listOf("ayah", "ibu", "kakak laki-laki", "kakak perempuan"),
+        options = listOf("ibu", "kakak laki-laki", "kakak perempuan", "ayah"),
         correctAnswer = "ayah",
         audioToSpeak = "周末我陪爸爸妈妈去公园。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya menemani ayah dan ibu ke taman.",
         targetHanzi = "周末 我陪 爸爸 妈妈 去 公园",
         targetPinyin = "Zhōumò wǒpéi bàba māma qù gōngyuán",
-        wordChips = listOf("周末:Zhōumò", "我陪:wǒpéi", "爸爸:bàba", "妈妈:māma", "去:qù", "公园:gōngyuán"),
+        wordChips = listOf("公园:gōngyuán", "去:qù", "爸爸:bàba", "妈妈:māma", "周末:Zhōumò", "我陪:wǒpéi"),
         correctAnswer = "周末,我陪,爸爸,妈妈,去,公园",
         illustrationRes = 0,
         audioToSpeak = "周末我陪爸爸妈妈去公园。"
@@ -278,7 +278,7 @@ val bab6Stage1Part2Exercises = listOf(
         targetTranslation = "Ayah dan ibu setiap hari sangat peduli pada saya.",
         targetHanzi = "爸爸 妈妈 每天 都很 关心 我",
         targetPinyin = "Bàba māma měitiān dōuhěn guānxīn wǒ",
-        wordChips = listOf("爸爸:Bàba", "妈妈:māma", "每天:měitiān", "都很:dōuhěn", "关心:guānxīn", "我:wǒ"),
+        wordChips = listOf("都很:dōuhěn", "关心:guānxīn", "我:wǒ", "妈妈:māma", "每天:měitiān", "爸爸:Bàba"),
         correctAnswer = "爸爸,妈妈,每天,都很,关心,我",
         audioToSpeak = "爸爸妈妈每天都很关心我。"
     )

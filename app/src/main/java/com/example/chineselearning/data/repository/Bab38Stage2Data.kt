@@ -117,7 +117,7 @@ val bab38Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒmen zuò chuán qù duìàn",
         targetTranslation = "Kami naik perahu ke seberang.",
         sentenceWithBlank = "Kami naik perahu ke seberang. (arti 船 = ________)",
-        options = listOf("kapal", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("sepeda", "kereta cepat", "mobil", "kapal"),
         correctAnswer = "kapal",
         audioToSpeak = "我们坐船去对岸。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage2Part1Exercises = listOf(
         targetTranslation = "Kami naik perahu ke seberang.",
         targetHanzi = "我们 坐 船 去 对岸",
         targetPinyin = "Wǒmen zuò chuán qù duìàn",
-        wordChips = listOf("我们:Wǒmen", "坐:zuò", "船:chuán", "去:qù", "对岸:duìàn"),
+        wordChips = listOf("对岸:duìàn", "我们:Wǒmen", "去:qù", "船:chuán", "坐:zuò"),
         correctAnswer = "我们,坐,船,去,对岸",
         illustrationRes = 0,
         audioToSpeak = "我们坐船去对岸。"
@@ -140,7 +140,7 @@ val bab38Stage2Part1Exercises = listOf(
         targetTranslation = "Halte berikutnya adalah perpustakaan.",
         targetHanzi = "下一 站 是 图书馆",
         targetPinyin = "Xiàyí zhàn shì túshūguǎn",
-        wordChips = listOf("下一:Xiàyí", "站:zhàn", "是:shì", "图书馆:túshūguǎn"),
+        wordChips = listOf("站:zhàn", "图书馆:túshūguǎn", "下一:Xiàyí", "是:shì"),
         correctAnswer = "下一,站,是,图书馆",
         audioToSpeak = "下一站是图书馆。"
     )
@@ -255,7 +255,7 @@ val bab38Stage2Part2Exercises = listOf(
         targetPinyin = "Zhètàng gōngjiāochē jīngguòshì zhōngxīnhé huǒchē zhàn",
         targetTranslation = "Bus ini melewati pusat kota dan stasiun kereta api.",
         sentenceWithBlank = "Bus ini melewati pusat kota dan stasiun kereta api. (arti 站 = ________)",
-        options = listOf("stasiun", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("kereta cepat", "sepeda", "stasiun", "mobil"),
         correctAnswer = "stasiun",
         audioToSpeak = "这趟公交车经过市中心和火车站。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage2Part2Exercises = listOf(
         targetTranslation = "Bus ini melewati pusat kota dan stasiun kereta api.",
         targetHanzi = "这趟 公交车 经过市 中心和 火车 站",
         targetPinyin = "Zhètàng gōngjiāochē jīngguòshì zhōngxīnhé huǒchē zhàn",
-        wordChips = listOf("这趟:Zhètàng", "公交车:gōngjiāochē", "经过市:jīngguòshì", "中心和:zhōngxīnhé", "火车:huǒchē", "站:zhàn"),
+        wordChips = listOf("经过市:jīngguòshì", "这趟:Zhètàng", "中心和:zhōngxīnhé", "火车:huǒchē", "站:zhàn", "公交车:gōngjiāochē"),
         correctAnswer = "这趟,公交车,经过市,中心和,火车,站",
         illustrationRes = 0,
         audioToSpeak = "这趟公交车经过市中心和火车站。"
@@ -278,7 +278,7 @@ val bab38Stage2Part2Exercises = listOf(
         targetTranslation = "Sore hari naik kapal wisata menikmati lampu tepian sungguh menyenangkan.",
         targetHanzi = "傍晚 坐游船 欣赏两岸 灯光 真是种 享受",
         targetPinyin = "Bàngwǎn zuòyóuchuán xīnshǎngliǎngàn dēngguāng zhēnshìzhǒng xiǎngshòu",
-        wordChips = listOf("傍晚:Bàngwǎn", "坐游船:zuòyóuchuán", "欣赏两岸:xīnshǎngliǎngàn", "灯光:dēngguāng", "真是种:zhēnshìzhǒng", "享受:xiǎngshòu"),
+        wordChips = listOf("享受:xiǎngshòu", "灯光:dēngguāng", "欣赏两岸:xīnshǎngliǎngàn", "真是种:zhēnshìzhǒng", "傍晚:Bàngwǎn", "坐游船:zuòyóuchuán"),
         correctAnswer = "傍晚,坐游船,欣赏两岸,灯光,真是种,享受",
         audioToSpeak = "傍晚坐游船欣赏两岸灯光真是种享受。"
     )

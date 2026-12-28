@@ -117,7 +117,7 @@ val bab33Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
         targetTranslation = "Saya membeli sepasang sepatu baru.",
         sentenceWithBlank = "Saya membeli sepasang sepatu baru. (arti 双 = ________)",
-        options = listOf("pasang (sepatu", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("mantel panjang", "baju atasan", "pasang (sepatu", "kemeja"),
         correctAnswer = "pasang (sepatu",
         audioToSpeak = "我买了一双新鞋。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage4Part1Exercises = listOf(
         targetTranslation = "Saya membeli sepasang sepatu baru.",
         targetHanzi = "我 买了 一 双 新鞋",
         targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
-        wordChips = listOf("我:Wǒ", "买了:mǎile", "一:yì", "双:shuāng", "新鞋:xīnxié"),
+        wordChips = listOf("一:yì", "买了:mǎile", "双:shuāng", "新鞋:xīnxié", "我:Wǒ"),
         correctAnswer = "我,买了,一,双,新鞋",
         illustrationRes = 0,
         audioToSpeak = "我买了一双新鞋。"
@@ -140,7 +140,7 @@ val bab33Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong tukarkan saya dengan ukuran lebih besar.",
         targetHanzi = "请帮 我 换 个 大号",
         targetPinyin = "Qǐngbāng wǒ huàn gè dàhào",
-        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "换:huàn", "个:gè", "大号:dàhào"),
+        wordChips = listOf("个:gè", "请帮:Qǐngbāng", "换:huàn", "大号:dàhào", "我:wǒ"),
         correctAnswer = "请帮,我,换,个,大号",
         audioToSpeak = "请帮我换个大号。"
     )
@@ -255,7 +255,7 @@ val bab33Stage4Part2Exercises = listOf(
         targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
         targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
         sentenceWithBlank = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis. (arti 刷 = ________)",
-        options = listOf("menyikat", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("baju atasan", "menyikat", "mantel panjang", "kemeja"),
         correctAnswer = "menyikat",
         audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage4Part2Exercises = listOf(
         targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
         targetHanzi = "坐地铁 可以 直接刷 手机进站 非常 方便",
         targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
-        wordChips = listOf("坐地铁:Zuòdìtiě", "可以:kěyǐ", "直接刷:zhíjiēshuā", "手机进站:shǒujījìnzhàn", "非常:fēicháng", "方便:fāngbiàn"),
+        wordChips = listOf("非常:fēicháng", "可以:kěyǐ", "手机进站:shǒujījìnzhàn", "坐地铁:Zuòdìtiě", "方便:fāngbiàn", "直接刷:zhíjiēshuā"),
         correctAnswer = "坐地铁,可以,直接刷,手机进站,非常,方便",
         illustrationRes = 0,
         audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"
@@ -278,7 +278,7 @@ val bab33Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah kehujanan pulang ke rumah cepat ganti baju kering.",
         targetHanzi = "淋了雨 回家 赶紧 换一 身干 衣服",
         targetPinyin = "Línleyǔ huíjiā gǎnjǐn huànyì shēngān yīfu",
-        wordChips = listOf("淋了雨:Línleyǔ", "回家:huíjiā", "赶紧:gǎnjǐn", "换一:huànyì", "身干:shēngān", "衣服:yīfu"),
+        wordChips = listOf("身干:shēngān", "淋了雨:Línleyǔ", "赶紧:gǎnjǐn", "换一:huànyì", "回家:huíjiā", "衣服:yīfu"),
         correctAnswer = "淋了雨,回家,赶紧,换一,身干,衣服",
         audioToSpeak = "淋了雨回家赶紧换一身干衣服。"
     )

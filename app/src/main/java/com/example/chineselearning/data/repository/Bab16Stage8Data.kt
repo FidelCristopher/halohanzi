@@ -117,7 +117,7 @@ val bab16Stage8Part1Exercises = listOf(
         targetPinyin = "Wǒ yě xiǎng qù kàn",
         targetTranslation = "Saya juga ingin pergi melihat.",
         sentenceWithBlank = "Saya juga ingin pergi melihat. (arti 也 = ________)",
-        options = listOf("juga", "sakit", "berobat", "rumah sakit"),
+        options = listOf("juga", "berobat", "sakit", "rumah sakit"),
         correctAnswer = "juga",
         audioToSpeak = "我也想去看。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage8Part1Exercises = listOf(
         targetTranslation = "Saya juga ingin pergi melihat.",
         targetHanzi = "我 也 想 去 看",
         targetPinyin = "Wǒ yě xiǎng qù kàn",
-        wordChips = listOf("我:Wǒ", "也:yě", "想:xiǎng", "去:qù", "看:kàn"),
+        wordChips = listOf("也:yě", "想:xiǎng", "去:qù", "看:kàn", "我:Wǒ"),
         correctAnswer = "我,也,想,去,看",
         illustrationRes = 0,
         audioToSpeak = "我也想去看。"
@@ -140,7 +140,7 @@ val bab16Stage8Part1Exercises = listOf(
         targetTranslation = "Aksara Hanzi ini bagaimana cara menulisnya?",
         targetHanzi = "这个 汉字 怎么 写",
         targetPinyin = "Zhège Hànzì zěnme xiě",
-        wordChips = listOf("这个:Zhège", "汉字:Hànzì", "怎么:zěnme", "写:xiě"),
+        wordChips = listOf("这个:Zhège", "怎么:zěnme", "汉字:Hànzì", "写:xiě"),
         correctAnswer = "这个,汉字,怎么,写",
         audioToSpeak = "这个汉字怎么写。"
     )
@@ -255,7 +255,7 @@ val bab16Stage8Part2Exercises = listOf(
         targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
         targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
         sentenceWithBlank = "Kamu kenapa, wajahmu kelihatan agak lelah? (arti 怎么 = ________)",
-        options = listOf("bagaimana", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "bagaimana", "rumah sakit", "berobat"),
         correctAnswer = "bagaimana",
         audioToSpeak = "你怎么了脸色看起来有点儿累。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage8Part2Exercises = listOf(
         targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
         targetHanzi = "你怎么 了 脸色 看起来 有点儿 累",
         targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
-        wordChips = listOf("你怎么:Nǐzěnme", "了:le", "脸色:liǎnsè", "看起来:kànqǐlái", "有点儿:yǒudiǎnr", "累:lèi"),
+        wordChips = listOf("有点儿:yǒudiǎnr", "脸色:liǎnsè", "你怎么:Nǐzěnme", "看起来:kànqǐlái", "累:lèi", "了:le"),
         correctAnswer = "你怎么,了,脸色,看起来,有点儿,累",
         illustrationRes = 0,
         audioToSpeak = "你怎么了脸色看起来有点儿累。"
@@ -278,7 +278,7 @@ val bab16Stage8Part2Exercises = listOf(
         targetTranslation = "Selamat menuntaskan HSK 1, sampai jumpa di level berikutnya!",
         targetHanzi = "恭喜 完成 第一级 我们 下级 再见",
         targetPinyin = "Gōngxǐ wánchéng dìyījí wǒmen xiàjí zàijiàn",
-        wordChips = listOf("恭喜:Gōngxǐ", "完成:wánchéng", "第一级:dìyījí", "我们:wǒmen", "下级:xiàjí", "再见:zàijiàn"),
+        wordChips = listOf("再见:zàijiàn", "我们:wǒmen", "完成:wánchéng", "下级:xiàjí", "恭喜:Gōngxǐ", "第一级:dìyījí"),
         correctAnswer = "恭喜,完成,第一级,我们,下级,再见",
         audioToSpeak = "恭喜完成第一级我们下级再见。"
     )

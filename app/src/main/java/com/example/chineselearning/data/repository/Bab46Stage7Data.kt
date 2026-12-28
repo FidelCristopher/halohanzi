@@ -117,7 +117,7 @@ val bab46Stage7Part1Exercises = listOf(
         targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
         targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
         sentenceWithBlank = "Ia adalah seorang pelatih yang sangat terkenal. (arti 有名 = ________)",
-        options = listOf("terkenal", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "terkenal", "atlet", "pertandingan"),
         correctAnswer = "terkenal",
         audioToSpeak = "他是位很有名的教练。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage7Part1Exercises = listOf(
         targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
         targetHanzi = "他是 位很 有名 的 教练",
         targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
-        wordChips = listOf("他是:Tāshì", "位很:wèihěn", "有名:yǒumíng", "的:de", "教练:jiàoliàn"),
+        wordChips = listOf("教练:jiàoliàn", "的:de", "他是:Tāshì", "位很:wèihěn", "有名:yǒumíng"),
         correctAnswer = "他是,位很,有名,的,教练",
         illustrationRes = 0,
         audioToSpeak = "他是位很有名的教练。"
@@ -140,7 +140,7 @@ val bab46Stage7Part1Exercises = listOf(
         targetTranslation = "Di padang rumput beberapa ekor kuda sedang berlari.",
         targetHanzi = "草原 上几 匹马 正在 奔跑",
         targetPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
-        wordChips = listOf("草原:Cǎoyuán", "上几:shàngjǐ", "匹马:pǐmǎ", "正在:zhèngzài", "奔跑:bēnpǎo"),
+        wordChips = listOf("正在:zhèngzài", "奔跑:bēnpǎo", "匹马:pǐmǎ", "草原:Cǎoyuán", "上几:shàngjǐ"),
         correctAnswer = "草原,上几,匹马,正在,奔跑",
         audioToSpeak = "草原上几匹马正在奔跑。"
     )
@@ -255,7 +255,7 @@ val bab46Stage7Part2Exercises = listOf(
         targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
         targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
         sentenceWithBlank = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional. (arti 有名 = ________)",
-        options = listOf("terkenal", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pertandingan", "pekan olahraga", "atlet", "terkenal"),
         correctAnswer = "terkenal",
         audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage7Part2Exercises = listOf(
         targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
         targetHanzi = "这座城市 因为每年 举办国际 马拉松 比赛而 十分有名",
         targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
-        wordChips = listOf("这座城市:Zhèzuòchéngshì", "因为每年:yīnwèiměinián", "举办国际:jǔbànguójì", "马拉松:mǎlāsōng", "比赛而:bǐsàiér", "十分有名:shífēnyǒumíng"),
+        wordChips = listOf("举办国际:jǔbànguójì", "因为每年:yīnwèiměinián", "比赛而:bǐsàiér", "马拉松:mǎlāsōng", "十分有名:shífēnyǒumíng", "这座城市:Zhèzuòchéngshì"),
         correctAnswer = "这座城市,因为每年,举办国际,马拉松,比赛而,十分有名",
         illustrationRes = 0,
         audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"
@@ -278,7 +278,7 @@ val bab46Stage7Part2Exercises = listOf(
         targetTranslation = "Liburan musim panas lalu ke Mongolia Dalam saya pertama kali mencoba menunggang kuda.",
         targetHanzi = "去年暑假去 内蒙古 旅游时我 第一次 体验 了骑马",
         targetPinyin = "Qùniánshǔjiàqù Nèiměnggǔ lǚyóushíwǒ dìyīcì tǐyàn leqímǎ",
-        wordChips = listOf("去年暑假去:Qùniánshǔjiàqù", "内蒙古:Nèiměnggǔ", "旅游时我:lǚyóushíwǒ", "第一次:dìyīcì", "体验:tǐyàn", "了骑马:leqímǎ"),
+        wordChips = listOf("了骑马:leqímǎ", "第一次:dìyīcì", "旅游时我:lǚyóushíwǒ", "体验:tǐyàn", "去年暑假去:Qùniánshǔjiàqù", "内蒙古:Nèiměnggǔ"),
         correctAnswer = "去年暑假去,内蒙古,旅游时我,第一次,体验,了骑马",
         audioToSpeak = "去年暑假去内蒙古旅游时我第一次体验了骑马。"
     )

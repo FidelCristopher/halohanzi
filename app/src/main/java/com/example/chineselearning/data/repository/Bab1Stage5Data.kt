@@ -117,7 +117,7 @@ val bab1Stage5Part1Exercises = listOf(
         targetPinyin = "Tā shì wǒ jiějie",
         targetTranslation = "Dia adalah kakak perempuan saya.",
         sentenceWithBlank = "Dia adalah kakak perempuan saya. (arti 她 = ________)",
-        options = listOf("dia (perempuan)", "halo", "Indonesia", "pelajar"),
+        options = listOf("pelajar", "Indonesia", "halo", "dia (perempuan)"),
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她是我姐姐。"
     ),
@@ -128,7 +128,7 @@ val bab1Stage5Part1Exercises = listOf(
         targetTranslation = "Dia adalah kakak perempuan saya.",
         targetHanzi = "她 是 我 姐姐",
         targetPinyin = "Tā shì wǒ jiějie",
-        wordChips = listOf("她:Tā", "是:shì", "我:wǒ", "姐姐:jiějie"),
+        wordChips = listOf("是:shì", "她:Tā", "姐姐:jiějie", "我:wǒ"),
         correctAnswer = "她,是,我,姐姐",
         illustrationRes = 0,
         audioToSpeak = "她是我姐姐。"
@@ -140,7 +140,7 @@ val bab1Stage5Part1Exercises = listOf(
         targetTranslation = "Saya bukan guru.",
         targetHanzi = "我 不 是 老师",
         targetPinyin = "Wǒ bú shì lǎoshī",
-        wordChips = listOf("我:Wǒ", "不:bú", "是:shì", "老师:lǎoshī"),
+        wordChips = listOf("是:shì", "我:Wǒ", "不:bú", "老师:lǎoshī"),
         correctAnswer = "我,不,是,老师",
         audioToSpeak = "我不是老师。"
     )
@@ -255,7 +255,7 @@ val bab1Stage5Part2Exercises = listOf(
         targetPinyin = "Tābú shì xuéshēng tā shì lǎoshī",
         targetTranslation = "Dia bukan siswa, dia adalah guru.",
         sentenceWithBlank = "Dia bukan siswa, dia adalah guru. (arti 她 = ________)",
-        options = listOf("dia (perempuan)", "halo", "Indonesia", "pelajar"),
+        options = listOf("pelajar", "halo", "dia (perempuan)", "Indonesia"),
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她不是学生她是老师。"
     ),
@@ -266,7 +266,7 @@ val bab1Stage5Part2Exercises = listOf(
         targetTranslation = "Dia bukan siswa, dia adalah guru.",
         targetHanzi = "她不 是 学生 她 是 老师",
         targetPinyin = "Tābú shì xuéshēng tā shì lǎoshī",
-        wordChips = listOf("她不:Tābú", "是:shì", "学生:xuéshēng", "她:tā", "是:shì", "老师:lǎoshī"),
+        wordChips = listOf("老师:lǎoshī", "是:shì", "她不:Tābú", "她:tā", "学生:xuéshēng", "是:shì"),
         correctAnswer = "她不,是,学生,她,是,老师",
         illustrationRes = 0,
         audioToSpeak = "她不是学生她是老师。"
@@ -278,7 +278,7 @@ val bab1Stage5Part2Exercises = listOf(
         targetTranslation = "Dia bukan orang Tiongkok, melainkan orang Indonesia.",
         targetHanzi = "她不 是 中国 人 是 印尼人",
         targetPinyin = "Tābú shì Zhōngguó rén shì Yìnnírén",
-        wordChips = listOf("她不:Tābú", "是:shì", "中国:Zhōngguó", "人:rén", "是:shì", "印尼人:Yìnnírén"),
+        wordChips = listOf("印尼人:Yìnnírén", "是:shì", "她不:Tābú", "人:rén", "是:shì", "中国:Zhōngguó"),
         correctAnswer = "她不,是,中国,人,是,印尼人",
         audioToSpeak = "她不是中国人是印尼人。"
     )

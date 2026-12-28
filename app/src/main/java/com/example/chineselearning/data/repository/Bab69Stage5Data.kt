@@ -134,7 +134,7 @@ val bab69Stage5Part1Exercises = listOf(
         targetTranslation = "Dia mengajukan saran.",
         targetHanzi = "她 提出 了 建议。",
         targetPinyin = "Tā tíchū le jiànyì.",
-        wordChips = listOf("她:Tā", "提出:tíchū", "了:le", "建议。:jiànyì."),
+        wordChips = listOf("提出:tíchū", "建议。:jiànyì.", "她:Tā", "了:le"),
         correctAnswer = "她,提出,了,建议。",
         audioToSpeak = "她提出了建议。"
     )
@@ -255,7 +255,7 @@ val bab69Stage5Part2Exercises = listOf(
         targetTranslation = "Kita harus bekerja sesuai standar.",
         targetHanzi = "我们 必须 按照 标准 来 工作。",
         targetPinyin = "Wǒmen bìxū ànzhào biāozhǔn lái gōngzuò.",
-        wordChips = listOf("我们:Wǒmen", "必须:bìxū", "按照:ànzhào", "标准:biāozhǔn", "来:lái", "工作。:gōngzuò."),
+        wordChips = listOf("按照:ànzhào", "工作。:gōngzuò.", "标准:biāozhǔn", "必须:bìxū", "来:lái", "我们:Wǒmen"),
         correctAnswer = "我们,必须,按照,标准,来,工作。",
         illustrationRes = 0,
         audioToSpeak = "我们必须按照标准来工作。"
@@ -268,7 +268,7 @@ val bab69Stage5Part2Exercises = listOf(
         targetTranslation = "Jika ada masalah, silakan segera ajukan.",
         targetHanzi = "有 什么 问题 请 马上 提出。",
         targetPinyin = "Yǒu shénme wèntí qǐng mǎshàng tíchū.",
-        wordChips = listOf("有:Yǒu", "什么:shénme", "问题:wèntí", "请:qǐng", "马上:mǎshàng", "提出。:tíchū."),
+        wordChips = listOf("什么:shénme", "马上:mǎshàng", "有:Yǒu", "请:qǐng", "提出。:tíchū.", "问题:wèntí"),
         correctAnswer = "有,什么,问题,请,马上,提出。",
         audioToSpeak = "有什么问题请马上提出。"
     )

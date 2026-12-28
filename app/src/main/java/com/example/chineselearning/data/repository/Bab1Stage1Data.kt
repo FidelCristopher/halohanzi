@@ -117,7 +117,7 @@ val bab1Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐhǎo wǒ shì Líndá",
         targetTranslation = "Halo, saya Linda.",
         sentenceWithBlank = "Halo, saya Linda. (arti 你好 = ________)",
-        options = listOf("halo", "Indonesia", "pelajar", "guru"),
+        options = listOf("Indonesia", "halo", "guru", "pelajar"),
         correctAnswer = "halo",
         audioToSpeak = "你好我是琳达。"
     ),
@@ -128,7 +128,7 @@ val bab1Stage1Part1Exercises = listOf(
         targetTranslation = "Halo, saya Linda.",
         targetHanzi = "你好 我 是 琳达",
         targetPinyin = "Nǐhǎo wǒ shì Líndá",
-        wordChips = listOf("你好:Nǐhǎo", "我:wǒ", "是:shì", "琳达:Líndá"),
+        wordChips = listOf("你好:Nǐhǎo", "是:shì", "我:wǒ", "琳达:Líndá"),
         correctAnswer = "你好,我,是,琳达",
         illustrationRes = 0,
         audioToSpeak = "你好我是琳达。"
@@ -255,7 +255,7 @@ val bab1Stage1Part2Exercises = listOf(
         targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
         targetTranslation = "Halo, saya orang Indonesia.",
         sentenceWithBlank = "Halo, saya orang Indonesia. (arti 你好 = ________)",
-        options = listOf("halo", "Indonesia", "pelajar", "guru"),
+        options = listOf("guru", "pelajar", "halo", "Indonesia"),
         correctAnswer = "halo",
         audioToSpeak = "你好我是印度尼西亚人。"
     ),
@@ -266,7 +266,7 @@ val bab1Stage1Part2Exercises = listOf(
         targetTranslation = "Halo, saya orang Indonesia.",
         targetHanzi = "你好 我 是 印度尼西亚 人",
         targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
-        wordChips = listOf("你好:Nǐhǎo", "我:wǒ", "是:shì", "印度尼西亚:Yìndùníxīyà", "人:rén"),
+        wordChips = listOf("你好:Nǐhǎo", "印度尼西亚:Yìndùníxīyà", "是:shì", "我:wǒ", "人:rén"),
         correctAnswer = "你好,我,是,印度尼西亚,人",
         illustrationRes = 0,
         audioToSpeak = "你好我是印度尼西亚人。"
@@ -278,7 +278,7 @@ val bab1Stage1Part2Exercises = listOf(
         targetTranslation = "Halo, selamat datang di Indonesia.",
         targetHanzi = "你好 欢迎 你 来 印度尼西亚",
         targetPinyin = "Nǐhǎo huānyíng nǐ lái Yìndùníxīyà",
-        wordChips = listOf("你好:Nǐhǎo", "欢迎:huānyíng", "你:nǐ", "来:lái", "印度尼西亚:Yìndùníxīyà"),
+        wordChips = listOf("印度尼西亚:Yìndùníxīyà", "你好:Nǐhǎo", "来:lái", "你:nǐ", "欢迎:huānyíng"),
         correctAnswer = "你好,欢迎,你,来,印度尼西亚",
         audioToSpeak = "你好欢迎你来印度尼西亚。"
     )

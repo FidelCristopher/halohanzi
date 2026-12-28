@@ -117,7 +117,7 @@ val bab41Stage4Part1Exercises = listOf(
         targetPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
         targetTranslation = "Kabarnya kamu bisa berbicara bahasa Mandarin.",
         sentenceWithBlank = "Kabarnya kamu bisa berbicara bahasa Mandarin. (arti 听说 = ________)",
-        options = listOf("kabarnya", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("kalimat (satuan)", "kamus bahasa", "bahasa", "kabarnya"),
         correctAnswer = "kabarnya",
         audioToSpeak = "听说你会说中文。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage4Part1Exercises = listOf(
         targetTranslation = "Kabarnya kamu bisa berbicara bahasa Mandarin.",
         targetHanzi = "听说 你 会 说 中文",
         targetPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
-        wordChips = listOf("听说:Tīngshuō", "你:nǐ", "会:huì", "说:shuō", "中文:Zhōngwén"),
+        wordChips = listOf("你:nǐ", "中文:Zhōngwén", "听说:Tīngshuō", "说:shuō", "会:huì"),
         correctAnswer = "听说,你,会,说,中文",
         illustrationRes = 0,
         audioToSpeak = "听说你会说中文。"
@@ -140,7 +140,7 @@ val bab41Stage4Part1Exercises = listOf(
         targetTranslation = "Pelafalannya sangat standar dan jelas.",
         targetHanzi = "她 发音 非常 标准 清楚",
         targetPinyin = "Tā fāyīn fēicháng biāozhǔn qīngchu",
-        wordChips = listOf("她:Tā", "发音:fāyīn", "非常:fēicháng", "标准:biāozhǔn", "清楚:qīngchu"),
+        wordChips = listOf("非常:fēicháng", "标准:biāozhǔn", "她:Tā", "发音:fāyīn", "清楚:qīngchu"),
         correctAnswer = "她,发音,非常,标准,清楚",
         audioToSpeak = "她发音非常标准清楚。"
     )
@@ -255,7 +255,7 @@ val bab41Stage4Part2Exercises = listOf(
         targetPinyin = "Zhǎngdà hòuwǒcái zhēnzhèngdǒngde fùmǔ dāngniánde yípiànkǔxīn",
         targetTranslation = "Setelah dewasa barulah saya benar-benar memahami ketulusan orang tua dulu.",
         sentenceWithBlank = "Setelah dewasa barulah saya benar-benar memahami ketulusan orang tua dulu. (arti 清楚 = ________)",
-        options = listOf("jelas", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "jelas"),
         correctAnswer = "jelas",
         audioToSpeak = "长大后我才真正懂得父母当年的一片苦心。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah dewasa barulah saya benar-benar memahami ketulusan orang tua dulu.",
         targetHanzi = "长大 后我才 真正懂得 父母 当年的 一片苦心",
         targetPinyin = "Zhǎngdà hòuwǒcái zhēnzhèngdǒngde fùmǔ dāngniánde yípiànkǔxīn",
-        wordChips = listOf("长大:Zhǎngdà", "后我才:hòuwǒcái", "真正懂得:zhēnzhèngdǒngde", "父母:fùmǔ", "当年的:dāngniánde", "一片苦心:yípiànkǔxīn"),
+        wordChips = listOf("长大:Zhǎngdà", "后我才:hòuwǒcái", "当年的:dāngniánde", "一片苦心:yípiànkǔxīn", "父母:fùmǔ", "真正懂得:zhēnzhèngdǒngde"),
         correctAnswer = "长大,后我才,真正懂得,父母,当年的,一片苦心",
         illustrationRes = 0,
         audioToSpeak = "长大后我才真正懂得父母当年的一片苦心。"
@@ -278,7 +278,7 @@ val bab41Stage4Part2Exercises = listOf(
         targetTranslation = "Kalau kurang jelas mendengarnya tidak apa-apa, minta lawan bicara ulangi.",
         targetHanzi = "如果没听 清楚 没关系 可以请 对方再说 一遍",
         targetPinyin = "Rúguǒméitīng qīngchu méiguānxi kěyǐqǐng duìfāngzàishuō yíbiàn",
-        wordChips = listOf("如果没听:Rúguǒméitīng", "清楚:qīngchu", "没关系:méiguānxi", "可以请:kěyǐqǐng", "对方再说:duìfāngzàishuō", "一遍:yíbiàn"),
+        wordChips = listOf("如果没听:Rúguǒméitīng", "对方再说:duìfāngzàishuō", "一遍:yíbiàn", "清楚:qīngchu", "可以请:kěyǐqǐng", "没关系:méiguānxi"),
         correctAnswer = "如果没听,清楚,没关系,可以请,对方再说,一遍",
         audioToSpeak = "如果没听清楚没关系可以请对方再说一遍。"
     )

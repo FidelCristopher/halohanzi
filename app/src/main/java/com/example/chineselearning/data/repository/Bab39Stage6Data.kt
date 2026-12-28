@@ -117,7 +117,7 @@ val bab39Stage6Part1Exercises = listOf(
         targetPinyin = "Tāgāng cóng wàidì chūchāi huílái",
         targetTranslation = "Ia baru pulang dinas dari luar kota.",
         sentenceWithBlank = "Ia baru pulang dinas dari luar kota. (arti 外地 = ________)",
-        options = listOf("luar kota", "hotel", "paspor", "wisatawan"),
+        options = listOf("paspor", "hotel", "wisatawan", "luar kota"),
         correctAnswer = "luar kota",
         audioToSpeak = "他刚从外地出差回来。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage6Part1Exercises = listOf(
         targetTranslation = "Ia baru pulang dinas dari luar kota.",
         targetHanzi = "他刚 从 外地 出差 回来",
         targetPinyin = "Tāgāng cóng wàidì chūchāi huílái",
-        wordChips = listOf("他刚:Tāgāng", "从:cóng", "外地:wàidì", "出差:chūchāi", "回来:huílái"),
+        wordChips = listOf("他刚:Tāgāng", "从:cóng", "回来:huílái", "外地:wàidì", "出差:chūchāi"),
         correctAnswer = "他刚,从,外地,出差,回来",
         illustrationRes = 0,
         audioToSpeak = "他刚从外地出差回来。"
@@ -140,7 +140,7 @@ val bab39Stage6Part1Exercises = listOf(
         targetTranslation = "Sekolah resmi libur minggu depan.",
         targetHanzi = "学校 下周 正式 放假",
         targetPinyin = "Xuéxiào xiàzhōu zhèngshì fàngjià",
-        wordChips = listOf("学校:Xuéxiào", "下周:xiàzhōu", "正式:zhèngshì", "放假:fàngjià"),
+        wordChips = listOf("放假:fàngjià", "下周:xiàzhōu", "学校:Xuéxiào", "正式:zhèngshì"),
         correctAnswer = "学校,下周,正式,放假",
         audioToSpeak = "学校下周正式放假。"
     )
@@ -255,7 +255,7 @@ val bab39Stage6Part2Exercises = listOf(
         targetPinyin = "Zhège jiàqīnǐ dǎsuàndāizài jiālǐxiūxi háishìqù wàidìwán",
         targetTranslation = "Liburan ini kamu berencana istirahat di rumah atau jalan-jalan ke luar kota?",
         sentenceWithBlank = "Liburan ini kamu berencana istirahat di rumah atau jalan-jalan ke luar kota? (arti 假期 = ________)",
-        options = listOf("masa liburan", "hotel", "paspor", "wisatawan"),
+        options = listOf("hotel", "masa liburan", "wisatawan", "paspor"),
         correctAnswer = "masa liburan",
         audioToSpeak = "这个假期你打算待在家里休息还是去外地玩。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage6Part2Exercises = listOf(
         targetTranslation = "Liburan ini kamu berencana istirahat di rumah atau jalan-jalan ke luar kota?",
         targetHanzi = "这个 假期你 打算待在 家里休息 还是去 外地玩",
         targetPinyin = "Zhège jiàqīnǐ dǎsuàndāizài jiālǐxiūxi háishìqù wàidìwán",
-        wordChips = listOf("这个:Zhège", "假期你:jiàqīnǐ", "打算待在:dǎsuàndāizài", "家里休息:jiālǐxiūxi", "还是去:háishìqù", "外地玩:wàidìwán"),
+        wordChips = listOf("这个:Zhège", "假期你:jiàqīnǐ", "家里休息:jiālǐxiūxi", "还是去:háishìqù", "打算待在:dǎsuàndāizài", "外地玩:wàidìwán"),
         correctAnswer = "这个,假期你,打算待在,家里休息,还是去,外地玩",
         illustrationRes = 0,
         audioToSpeak = "这个假期你打算待在家里休息还是去外地玩。"

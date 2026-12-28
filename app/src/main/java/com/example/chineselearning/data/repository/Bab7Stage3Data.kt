@@ -117,7 +117,7 @@ val bab7Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ ài chī mǐfàn",
         targetTranslation = "Saya suka makan nasi.",
         sentenceWithBlank = "Saya suka makan nasi. (arti 米饭 = ________)",
-        options = listOf("nasi", "makan", "minum", "air"),
+        options = listOf("air", "minum", "makan", "nasi"),
         correctAnswer = "nasi",
         audioToSpeak = "我爱吃米饭。"
     ),
@@ -128,7 +128,7 @@ val bab7Stage3Part1Exercises = listOf(
         targetTranslation = "Saya suka makan nasi.",
         targetHanzi = "我 爱 吃 米饭",
         targetPinyin = "Wǒ ài chī mǐfàn",
-        wordChips = listOf("我:Wǒ", "爱:ài", "吃:chī", "米饭:mǐfàn"),
+        wordChips = listOf("我:Wǒ", "吃:chī", "爱:ài", "米饭:mǐfàn"),
         correctAnswer = "我,爱,吃,米饭",
         illustrationRes = 0,
         audioToSpeak = "我爱吃米饭。"
@@ -255,7 +255,7 @@ val bab7Stage3Part2Exercises = listOf(
         targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
         targetTranslation = "Bos, tolong beri saya semangkuk mi.",
         sentenceWithBlank = "Bos, tolong beri saya semangkuk mi. (arti 面条儿 = ________)",
-        options = listOf("mi", "makan", "minum", "air"),
+        options = listOf("mi", "minum", "air", "makan"),
         correctAnswer = "mi",
         audioToSpeak = "老板请给我来一碗面条儿。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage3Part2Exercises = listOf(
         targetTranslation = "Bos, tolong beri saya semangkuk mi.",
         targetHanzi = "老板 请给 我来 一 碗 面条儿",
         targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
-        wordChips = listOf("老板:Lǎobǎn", "请给:qǐnggěi", "我来:wǒlái", "一:yì", "碗:wǎn", "面条儿:miàntiáor"),
+        wordChips = listOf("碗:wǎn", "面条儿:miàntiáor", "一:yì", "老板:Lǎobǎn", "我来:wǒlái", "请给:qǐnggěi"),
         correctAnswer = "老板,请给,我来,一,碗,面条儿",
         illustrationRes = 0,
         audioToSpeak = "老板请给我来一碗面条儿。"
@@ -278,7 +278,7 @@ val bab7Stage3Part2Exercises = listOf(
         targetTranslation = "Roti yang baru dipanggang harum dan lembut.",
         targetHanzi = "刚烤 好的 面包 又香 又 软",
         targetPinyin = "Gāngkǎo hǎode miànbāo yòuxiāng yòu ruǎn",
-        wordChips = listOf("刚烤:Gāngkǎo", "好的:hǎode", "面包:miànbāo", "又香:yòuxiāng", "又:yòu", "软:ruǎn"),
+        wordChips = listOf("又:yòu", "好的:hǎode", "又香:yòuxiāng", "软:ruǎn", "刚烤:Gāngkǎo", "面包:miànbāo"),
         correctAnswer = "刚烤,好的,面包,又香,又,软",
         audioToSpeak = "刚烤好的面包又香又软。"
     )

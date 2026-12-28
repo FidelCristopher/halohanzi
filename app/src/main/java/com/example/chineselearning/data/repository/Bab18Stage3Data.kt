@@ -117,7 +117,7 @@ val bab18Stage3Part1Exercises = listOf(
         targetPinyin = "Chūntiān dàochù shì lǜsè",
         targetTranslation = "Musim semi di mana-mana berwarna hijau.",
         sentenceWithBlank = "Musim semi di mana-mana berwarna hijau. (arti 绿色 = ________)",
-        options = listOf("warna hijau", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "warna hijau", "warna", "warna putih"),
         correctAnswer = "warna hijau",
         audioToSpeak = "春天到处是绿色。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage3Part1Exercises = listOf(
         targetTranslation = "Musim semi di mana-mana berwarna hijau.",
         targetHanzi = "春天 到处 是 绿色",
         targetPinyin = "Chūntiān dàochù shì lǜsè",
-        wordChips = listOf("春天:Chūntiān", "到处:dàochù", "是:shì", "绿色:lǜsè"),
+        wordChips = listOf("春天:Chūntiān", "是:shì", "绿色:lǜsè", "到处:dàochù"),
         correctAnswer = "春天,到处,是,绿色",
         illustrationRes = 0,
         audioToSpeak = "春天到处是绿色。"
@@ -140,7 +140,7 @@ val bab18Stage3Part1Exercises = listOf(
         targetTranslation = "Celana ini sangat nyaman.",
         targetHanzi = "这 条 裤子 很 舒服",
         targetPinyin = "Zhè tiáo kùzi hěn shūfu",
-        wordChips = listOf("这:Zhè", "条:tiáo", "裤子:kùzi", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("很:hěn", "舒服:shūfu", "裤子:kùzi", "这:Zhè", "条:tiáo"),
         correctAnswer = "这,条,裤子,很,舒服",
         audioToSpeak = "这条裤子很舒服。"
     )
@@ -255,7 +255,7 @@ val bab18Stage3Part2Exercises = listOf(
         targetPinyin = "Duōkàn lǜsè zhíwù duì yǎnjing hěnhǎo",
         targetTranslation = "Sering melihat tanaman hijau sangat baik bagi mata.",
         sentenceWithBlank = "Sering melihat tanaman hijau sangat baik bagi mata. (arti 绿色 = ________)",
-        options = listOf("warna hijau", "warna", "warna merah", "warna putih"),
+        options = listOf("warna putih", "warna merah", "warna hijau", "warna"),
         correctAnswer = "warna hijau",
         audioToSpeak = "多看绿色植物对眼睛很好。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage3Part2Exercises = listOf(
         targetTranslation = "Sering melihat tanaman hijau sangat baik bagi mata.",
         targetHanzi = "多看 绿色 植物 对 眼睛 很好",
         targetPinyin = "Duōkàn lǜsè zhíwù duì yǎnjing hěnhǎo",
-        wordChips = listOf("多看:Duōkàn", "绿色:lǜsè", "植物:zhíwù", "对:duì", "眼睛:yǎnjing", "很好:hěnhǎo"),
+        wordChips = listOf("对:duì", "植物:zhíwù", "多看:Duōkàn", "很好:hěnhǎo", "眼睛:yǎnjing", "绿色:lǜsè"),
         correctAnswer = "多看,绿色,植物,对,眼睛,很好",
         illustrationRes = 0,
         audioToSpeak = "多看绿色植物对眼睛很好。"
@@ -278,7 +278,7 @@ val bab18Stage3Part2Exercises = listOf(
         targetTranslation = "Saya ingin membeli sepotong celana olahraga yang longgar.",
         targetHanzi = "我想 买一条 宽松 的 运动 裤子",
         targetPinyin = "Wǒxiǎng mǎiyìtiáo kuānsōng de yùndòng kùzi",
-        wordChips = listOf("我想:Wǒxiǎng", "买一条:mǎiyìtiáo", "宽松:kuānsōng", "的:de", "运动:yùndòng", "裤子:kùzi"),
+        wordChips = listOf("宽松:kuānsōng", "买一条:mǎiyìtiáo", "运动:yùndòng", "我想:Wǒxiǎng", "裤子:kùzi", "的:de"),
         correctAnswer = "我想,买一条,宽松,的,运动,裤子",
         audioToSpeak = "我想买一条宽松的运动裤子。"
     )

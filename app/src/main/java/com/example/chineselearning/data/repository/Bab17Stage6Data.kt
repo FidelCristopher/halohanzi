@@ -117,7 +117,7 @@ val bab17Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐngwèn nín guì xìng",
         targetTranslation = "Permisi, marga Anda apa?",
         sentenceWithBlank = "Permisi, marga Anda apa? (arti 姓 = ________)",
-        options = listOf("bermarga", "kakek", "nenek", "suami"),
+        options = listOf("nenek", "suami", "bermarga", "kakek"),
         correctAnswer = "bermarga",
         audioToSpeak = "请问您贵姓。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage6Part1Exercises = listOf(
         targetTranslation = "Permisi, marga Anda apa?",
         targetHanzi = "请问 您 贵 姓",
         targetPinyin = "Qǐngwèn nín guì xìng",
-        wordChips = listOf("请问:Qǐngwèn", "您:nín", "贵:guì", "姓:xìng"),
+        wordChips = listOf("贵:guì", "请问:Qǐngwèn", "姓:xìng", "您:nín"),
         correctAnswer = "请问,您,贵,姓",
         illustrationRes = 0,
         audioToSpeak = "请问您贵姓。"
@@ -140,7 +140,7 @@ val bab17Stage6Part1Exercises = listOf(
         targetTranslation = "Silakan tulis nama lengkap Anda.",
         targetHanzi = "请 写 您的 姓名",
         targetPinyin = "Qǐng xiě nínde xìngmíng",
-        wordChips = listOf("请:Qǐng", "写:xiě", "您的:nínde", "姓名:xìngmíng"),
+        wordChips = listOf("请:Qǐng", "您的:nínde", "写:xiě", "姓名:xìngmíng"),
         correctAnswer = "请,写,您的,姓名",
         audioToSpeak = "请写您的姓名。"
     )
@@ -255,7 +255,7 @@ val bab17Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒxìng Lín péngyou mendōu jiàowǒ Xiǎolín",
         targetTranslation = "Marga saya Lin, teman-teman memanggil saya Xiaolin.",
         sentenceWithBlank = "Marga saya Lin, teman-teman memanggil saya Xiaolin. (arti 姓 = ________)",
-        options = listOf("bermarga", "kakek", "nenek", "suami"),
+        options = listOf("suami", "nenek", "bermarga", "kakek"),
         correctAnswer = "bermarga",
         audioToSpeak = "我姓林朋友们都叫我小林。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage6Part2Exercises = listOf(
         targetTranslation = "Marga saya Lin, teman-teman memanggil saya Xiaolin.",
         targetHanzi = "我姓 林 朋友 们都 叫我 小林",
         targetPinyin = "Wǒxìng Lín péngyou mendōu jiàowǒ Xiǎolín",
-        wordChips = listOf("我姓:Wǒxìng", "林:Lín", "朋友:péngyou", "们都:mendōu", "叫我:jiàowǒ", "小林:Xiǎolín"),
+        wordChips = listOf("林:Lín", "叫我:jiàowǒ", "朋友:péngyou", "们都:mendōu", "小林:Xiǎolín", "我姓:Wǒxìng"),
         correctAnswer = "我姓,林,朋友,们都,叫我,小林",
         illustrationRes = 0,
         audioToSpeak = "我姓林朋友们都叫我小林。"
@@ -278,7 +278,7 @@ val bab17Stage6Part2Exercises = listOf(
         targetTranslation = "Silakan isi nama lengkap dan nomor telepon di formulir.",
         targetHanzi = "请在 表格上 填好 姓名 和 电话",
         targetPinyin = "Qǐngzài biǎogéshàng tiánhǎo xìngmíng hé diànhuà",
-        wordChips = listOf("请在:Qǐngzài", "表格上:biǎogéshàng", "填好:tiánhǎo", "姓名:xìngmíng", "和:hé", "电话:diànhuà"),
+        wordChips = listOf("请在:Qǐngzài", "电话:diànhuà", "姓名:xìngmíng", "和:hé", "填好:tiánhǎo", "表格上:biǎogéshàng"),
         correctAnswer = "请在,表格上,填好,姓名,和,电话",
         audioToSpeak = "请在表格上填好姓名和电话。"
     )

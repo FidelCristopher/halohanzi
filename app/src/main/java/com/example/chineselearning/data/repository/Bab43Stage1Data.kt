@@ -117,7 +117,7 @@ val bab43Stage1Part1Exercises = listOf(
         targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
         targetTranslation = "Materi di situs web ini sangat lengkap.",
         sentenceWithBlank = "Materi di situs web ini sangat lengkap. (arti 网站 = ________)",
-        options = listOf("situs web", "buku elektronik", "headphone", "koran cetak"),
+        options = listOf("koran cetak", "buku elektronik", "situs web", "headphone"),
         correctAnswer = "situs web",
         audioToSpeak = "这个网站资料很全。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage1Part1Exercises = listOf(
         targetTranslation = "Materi di situs web ini sangat lengkap.",
         targetHanzi = "这个 网站 资料 很 全",
         targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
-        wordChips = listOf("这个:Zhège", "网站:wǎngzhàn", "资料:zīliào", "很:hěn", "全:quán"),
+        wordChips = listOf("很:hěn", "资料:zīliào", "全:quán", "网站:wǎngzhàn", "这个:Zhège"),
         correctAnswer = "这个,网站,资料,很,全",
         illustrationRes = 0,
         audioToSpeak = "这个网站资料很全。"
@@ -140,7 +140,7 @@ val bab43Stage1Part1Exercises = listOf(
         targetTranslation = "Saat naik MRT pakai earphone mendengarkan lagu.",
         targetHanzi = "坐 地铁 时戴 耳机 听歌",
         targetPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
-        wordChips = listOf("坐:Zuò", "地铁:dìtiě", "时戴:shídài", "耳机:ěrjī", "听歌:tīnggē"),
+        wordChips = listOf("地铁:dìtiě", "时戴:shídài", "听歌:tīnggē", "耳机:ěrjī", "坐:Zuò"),
         correctAnswer = "坐,地铁,时戴,耳机,听歌",
         audioToSpeak = "坐地铁时戴耳机听歌。"
     )
@@ -255,7 +255,7 @@ val bab43Stage1Part2Exercises = listOf(
         targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
         targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
         sentenceWithBlank = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang. (arti 电子书 = ________)",
-        options = listOf("buku elektronik", "situs web", "headphone", "koran cetak"),
+        options = listOf("koran cetak", "buku elektronik", "headphone", "situs web"),
         correctAnswer = "buku elektronik",
         audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage1Part2Exercises = listOf(
         targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
         targetHanzi = "出差时在 平板上看 电子书 既轻便 又省 空间",
         targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
-        wordChips = listOf("出差时在:Chūchāishízài", "平板上看:píngbǎnshàngkàn", "电子书:diànzǐshū", "既轻便:jìqīngbiàn", "又省:yòushěng", "空间:kōngjiān"),
+        wordChips = listOf("平板上看:píngbǎnshàngkàn", "电子书:diànzǐshū", "又省:yòushěng", "出差时在:Chūchāishízài", "空间:kōngjiān", "既轻便:jìqīngbiàn"),
         correctAnswer = "出差时在,平板上看,电子书,既轻便,又省,空间",
         illustrationRes = 0,
         audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"
@@ -278,7 +278,7 @@ val bab43Stage1Part2Exercises = listOf(
         targetTranslation = "Situs belajar gratis ini setiap hari memperbarui audio percakapan praktis.",
         targetHanzi = "这个免费 学习网站 每天都 更新 实用的 口语音频",
         targetPinyin = "Zhègèmiǎnfèi xuéxíwǎngzhàn měitiāndōu gēngxīn shíyòngde kǒuyǔyīnpín",
-        wordChips = listOf("这个免费:Zhègèmiǎnfèi", "学习网站:xuéxíwǎngzhàn", "每天都:měitiāndōu", "更新:gēngxīn", "实用的:shíyòngde", "口语音频:kǒuyǔyīnpín"),
+        wordChips = listOf("这个免费:Zhègèmiǎnfèi", "更新:gēngxīn", "口语音频:kǒuyǔyīnpín", "学习网站:xuéxíwǎngzhàn", "每天都:měitiāndōu", "实用的:shíyòngde"),
         correctAnswer = "这个免费,学习网站,每天都,更新,实用的,口语音频",
         audioToSpeak = "这个免费学习网站每天都更新实用的口语音频。"
     )

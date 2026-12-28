@@ -117,7 +117,7 @@ val bab44Stage6Part1Exercises = listOf(
         targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
         targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
         sentenceWithBlank = "Setiap hari makan sepotong pisang menambah energi. (arti 香蕉 = ________)",
-        options = listOf("pisang", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("bank", "kartu kredit", "pisang", "kartu bank"),
         correctAnswer = "pisang",
         audioToSpeak = "每天吃根香蕉补充能量。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage6Part1Exercises = listOf(
         targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
         targetHanzi = "每天 吃根 香蕉 补充 能量",
         targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
-        wordChips = listOf("每天:Měitiān", "吃根:chīgēn", "香蕉:xiāngjiāo", "补充:bǔchōng", "能量:néngliàng"),
+        wordChips = listOf("香蕉:xiāngjiāo", "补充:bǔchōng", "每天:Měitiān", "吃根:chīgēn", "能量:néngliàng"),
         correctAnswer = "每天,吃根,香蕉,补充,能量",
         illustrationRes = 0,
         audioToSpeak = "每天吃根香蕉补充能量。"
@@ -140,7 +140,7 @@ val bab44Stage6Part1Exercises = listOf(
         targetTranslation = "Di padang rumput ada kawanan domba putih.",
         targetHanzi = "草原 上有 成群 的白 羊",
         targetPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
-        wordChips = listOf("草原:Cǎoyuán", "上有:shàngyǒu", "成群:chéngqún", "的白:debái", "羊:yáng"),
+        wordChips = listOf("的白:debái", "成群:chéngqún", "草原:Cǎoyuán", "上有:shàngyǒu", "羊:yáng"),
         correctAnswer = "草原,上有,成群,的白,羊",
         audioToSpeak = "草原上有成群的白羊。"
     )
@@ -255,7 +255,7 @@ val bab44Stage6Part2Exercises = listOf(
         targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
         targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
         sentenceWithBlank = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap. (arti 羊 = ________)",
-        options = listOf("kambing", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kambing", "bank", "kartu kredit", "kartu bank"),
         correctAnswer = "kambing",
         audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage6Part2Exercises = listOf(
         targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
         targetHanzi = "妈妈炖了 一锅 热腾腾 的鸡汤 屋里满是 香味",
         targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
-        wordChips = listOf("妈妈炖了:Māmadùnle", "一锅:yìguō", "热腾腾:rètēngtēng", "的鸡汤:dejītāng", "屋里满是:wūlǐmǎnshì", "香味:xiāngwèi"),
+        wordChips = listOf("热腾腾:rètēngtēng", "屋里满是:wūlǐmǎnshì", "的鸡汤:dejītāng", "妈妈炖了:Māmadùnle", "香味:xiāngwèi", "一锅:yìguō"),
         correctAnswer = "妈妈炖了,一锅,热腾腾,的鸡汤,屋里满是,香味",
         illustrationRes = 0,
         audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"
@@ -278,7 +278,7 @@ val bab44Stage6Part2Exercises = listOf(
         targetTranslation = "Setelah olahraga makan pisang dan minum air hangat cepat memulihkan tenaga.",
         targetHanzi = "运动后吃 一根香蕉 再喝点 温水能 快速恢复 体力",
         targetPinyin = "Yùndònghòuchī yìgēnxiāngjiāo zàihēdiǎn wēnshuǐnéng kuàisùhuīfù tǐlì",
-        wordChips = listOf("运动后吃:Yùndònghòuchī", "一根香蕉:yìgēnxiāngjiāo", "再喝点:zàihēdiǎn", "温水能:wēnshuǐnéng", "快速恢复:kuàisùhuīfù", "体力:tǐlì"),
+        wordChips = listOf("运动后吃:Yùndònghòuchī", "体力:tǐlì", "快速恢复:kuàisùhuīfù", "再喝点:zàihēdiǎn", "一根香蕉:yìgēnxiāngjiāo", "温水能:wēnshuǐnéng"),
         correctAnswer = "运动后吃,一根香蕉,再喝点,温水能,快速恢复,体力",
         audioToSpeak = "运动后吃一根香蕉再喝点温水能快速恢复体力。"
     )

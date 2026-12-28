@@ -117,7 +117,7 @@ val bab45Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
         targetTranslation = "Tenang saja, urusan ini serahkan pada saya.",
         sentenceWithBlank = "Tenang saja, urusan ini serahkan pada saya. (arti 放心 = ________)",
-        options = listOf("tenang", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("keluar RS (sembuh)", "tenang", "pasien", "rawat inap"),
         correctAnswer = "tenang",
         audioToSpeak = "请放心这件事交给我。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage6Part1Exercises = listOf(
         targetTranslation = "Tenang saja, urusan ini serahkan pada saya.",
         targetHanzi = "请放心 这 件事 交给 我",
         targetPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
-        wordChips = listOf("请放心:Qǐngfàngxīn", "这:zhè", "件事:jiànshì", "交给:jiāogěi", "我:wǒ"),
+        wordChips = listOf("请放心:Qǐngfàngxīn", "我:wǒ", "件事:jiànshì", "这:zhè", "交给:jiāogěi"),
         correctAnswer = "请放心,这,件事,交给,我",
         illustrationRes = 0,
         audioToSpeak = "请放心这件事交给我。"
@@ -140,7 +140,7 @@ val bab45Stage6Part1Exercises = listOf(
         targetTranslation = "Saat pergantian musim perhatikan untuk segera tambah pakaian hangat.",
         targetHanzi = "换季 时要 注意 及时 添衣",
         targetPinyin = "Huànjì shíyào zhùyì jíshí tiānyī",
-        wordChips = listOf("换季:Huànjì", "时要:shíyào", "注意:zhùyì", "及时:jíshí", "添衣:tiānyī"),
+        wordChips = listOf("换季:Huànjì", "及时:jíshí", "时要:shíyào", "注意:zhùyì", "添衣:tiānyī"),
         correctAnswer = "换季,时要,注意,及时,添衣",
         audioToSpeak = "换季时要注意及时添衣。"
     )
@@ -255,7 +255,7 @@ val bab45Stage6Part2Exercises = listOf(
         targetPinyin = "Tīngshuōjiǎnchá jiéguǒyíqiè zhèngchángquánjiārén xīnlǐzhōngyú tāshi fàngxīnle",
         targetTranslation = "Mendengar hasil pemeriksaan semuanya normal, seluruh keluarga akhirnya merasa lega.",
         sentenceWithBlank = "Mendengar hasil pemeriksaan semuanya normal, seluruh keluarga akhirnya merasa lega. (arti 注意 = ________)",
-        options = listOf("memperhatikan", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("memperhatikan", "keluar RS (sembuh)", "pasien", "rawat inap"),
         correctAnswer = "memperhatikan",
         audioToSpeak = "听说检查结果一切正常全家人心里终于踏实放心了。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage6Part2Exercises = listOf(
         targetTranslation = "Mendengar hasil pemeriksaan semuanya normal, seluruh keluarga akhirnya merasa lega.",
         targetHanzi = "听说检查 结果一切 正常全家人 心里终于 踏实 放心了",
         targetPinyin = "Tīngshuōjiǎnchá jiéguǒyíqiè zhèngchángquánjiārén xīnlǐzhōngyú tāshi fàngxīnle",
-        wordChips = listOf("听说检查:Tīngshuōjiǎnchá", "结果一切:jiéguǒyíqiè", "正常全家人:zhèngchángquánjiārén", "心里终于:xīnlǐzhōngyú", "踏实:tāshi", "放心了:fàngxīnle"),
+        wordChips = listOf("正常全家人:zhèngchángquánjiārén", "心里终于:xīnlǐzhōngyú", "踏实:tāshi", "放心了:fàngxīnle", "听说检查:Tīngshuōjiǎnchá", "结果一切:jiéguǒyíqiè"),
         correctAnswer = "听说检查,结果一切,正常全家人,心里终于,踏实,放心了",
         illustrationRes = 0,
         audioToSpeak = "听说检查结果一切正常全家人心里终于踏实放心了。"
@@ -278,7 +278,7 @@ val bab45Stage6Part2Exercises = listOf(
         targetTranslation = "Sesibuk apa pun bekerja tetap perhatikan kesehatan mata, lihat jauh tiap jam.",
         targetHanzi = "平时工作 再忙也要 注意保护 视力每 小时远眺 一会儿",
         targetPinyin = "Píngshígōngzuò zàimángyěyào zhùyìbǎohù shìlìměi xiǎoshíyuǎntiào yíhuìr",
-        wordChips = listOf("平时工作:Píngshígōngzuò", "再忙也要:zàimángyěyào", "注意保护:zhùyìbǎohù", "视力每:shìlìměi", "小时远眺:xiǎoshíyuǎntiào", "一会儿:yíhuìr"),
+        wordChips = listOf("一会儿:yíhuìr", "注意保护:zhùyìbǎohù", "平时工作:Píngshígōngzuò", "视力每:shìlìměi", "小时远眺:xiǎoshíyuǎntiào", "再忙也要:zàimángyěyào"),
         correctAnswer = "平时工作,再忙也要,注意保护,视力每,小时远眺,一会儿",
         audioToSpeak = "平时工作再忙也要注意保护视力每小时远眺一会儿。"
     )

@@ -117,7 +117,7 @@ val bab40Stage2Part1Exercises = listOf(
         targetPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
         targetTranslation = "Lingkungan sekolah di pagi hari sangat tenang.",
         sentenceWithBlank = "Lingkungan sekolah di pagi hari sangat tenang. (arti 校园 = ________)",
-        options = listOf("lingkungan sekolah", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("tingkat kelas", "SMP", "rombongan belajar", "lingkungan sekolah"),
         correctAnswer = "lingkungan sekolah",
         audioToSpeak = "清晨的校园很安静。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage2Part1Exercises = listOf(
         targetTranslation = "Lingkungan sekolah di pagi hari sangat tenang.",
         targetHanzi = "清晨 的 校园 很 安静",
         targetPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
-        wordChips = listOf("清晨:Qīngchén", "的:de", "校园:xiàoyuán", "很:hěn", "安静:ānjìng"),
+        wordChips = listOf("的:de", "清晨:Qīngchén", "校园:xiàoyuán", "很:hěn", "安静:ānjìng"),
         correctAnswer = "清晨,的,校园,很,安静",
         illustrationRes = 0,
         audioToSpeak = "清晨的校园很安静。"
@@ -140,7 +140,7 @@ val bab40Stage2Part1Exercises = listOf(
         targetTranslation = "Silakan buka buku pelajaran bahasa Mandarin.",
         targetHanzi = "请 打开 汉语 课本",
         targetPinyin = "Qǐng dǎkāi Hànyǔ kèběn",
-        wordChips = listOf("请:Qǐng", "打开:dǎkāi", "汉语:Hànyǔ", "课本:kèběn"),
+        wordChips = listOf("请:Qǐng", "打开:dǎkāi", "课本:kèběn", "汉语:Hànyǔ"),
         correctAnswer = "请,打开,汉语,课本",
         audioToSpeak = "请打开汉语课本。"
     )
@@ -255,7 +255,7 @@ val bab40Stage2Part2Exercises = listOf(
         targetPinyin = "Kāixué diǎnlǐshàng xiàozhǎnggǔlì tóngxuémen yǒnggǎnzhuīqiú mèngxiǎng",
         targetTranslation = "Pada upacara pembukaan sekolah, kepala sekolah menyemangati siswa mengejar mimpi.",
         sentenceWithBlank = "Pada upacara pembukaan sekolah, kepala sekolah menyemangati siswa mengejar mimpi. (arti 校长 = ________)",
-        options = listOf("kepala sekolah", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("rombongan belajar", "kepala sekolah", "tingkat kelas", "SMP"),
         correctAnswer = "kepala sekolah",
         audioToSpeak = "开学典礼上校长鼓励同学们勇敢追求梦想。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage2Part2Exercises = listOf(
         targetTranslation = "Pada upacara pembukaan sekolah, kepala sekolah menyemangati siswa mengejar mimpi.",
         targetHanzi = "开学 典礼上 校长鼓励 同学们 勇敢追求 梦想",
         targetPinyin = "Kāixué diǎnlǐshàng xiàozhǎnggǔlì tóngxuémen yǒnggǎnzhuīqiú mèngxiǎng",
-        wordChips = listOf("开学:Kāixué", "典礼上:diǎnlǐshàng", "校长鼓励:xiàozhǎnggǔlì", "同学们:tóngxuémen", "勇敢追求:yǒnggǎnzhuīqiú", "梦想:mèngxiǎng"),
+        wordChips = listOf("典礼上:diǎnlǐshàng", "校长鼓励:xiàozhǎnggǔlì", "同学们:tóngxuémen", "开学:Kāixué", "梦想:mèngxiǎng", "勇敢追求:yǒnggǎnzhuīqiú"),
         correctAnswer = "开学,典礼上,校长鼓励,同学们,勇敢追求,梦想",
         illustrationRes = 0,
         audioToSpeak = "开学典礼上校长鼓励同学们勇敢追求梦想。"
@@ -278,7 +278,7 @@ val bab40Stage2Part2Exercises = listOf(
         targetTranslation = "Di lingkungan sekolah musim semi pepohonan rindang, banyak siswa membaca.",
         targetHanzi = "春天的 校园里 绿树成荫 随处可见 读书的 学生",
         targetPinyin = "Chūntiānde xiàoyuánlǐ lǜshùchéngyīn suíchùkějiàn dúshūde xuésheng",
-        wordChips = listOf("春天的:Chūntiānde", "校园里:xiàoyuánlǐ", "绿树成荫:lǜshùchéngyīn", "随处可见:suíchùkějiàn", "读书的:dúshūde", "学生:xuésheng"),
+        wordChips = listOf("校园里:xiàoyuánlǐ", "读书的:dúshūde", "绿树成荫:lǜshùchéngyīn", "学生:xuésheng", "春天的:Chūntiānde", "随处可见:suíchùkějiàn"),
         correctAnswer = "春天的,校园里,绿树成荫,随处可见,读书的,学生",
         audioToSpeak = "春天的校园里绿树成荫随处可见读书的学生。"
     )

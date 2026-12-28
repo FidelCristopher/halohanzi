@@ -117,7 +117,7 @@ val bab16Stage6Part1Exercises = listOf(
         targetPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
         targetTranslation = "Buah-buahan ini semua sangat segar.",
         sentenceWithBlank = "Buah-buahan ini semua sangat segar. (arti 这些 = ________)",
-        options = listOf("ini semua", "sakit", "berobat", "rumah sakit"),
+        options = listOf("ini semua", "berobat", "rumah sakit", "sakit"),
         correctAnswer = "ini semua",
         audioToSpeak = "这些水果很新鲜。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage6Part1Exercises = listOf(
         targetTranslation = "Buah-buahan ini semua sangat segar.",
         targetHanzi = "这些 水果 很 新鲜",
         targetPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
-        wordChips = listOf("这些:Zhèxiē", "水果:shuǐguǒ", "很:hěn", "新鲜:xīnxiān"),
+        wordChips = listOf("很:hěn", "水果:shuǐguǒ", "这些:Zhèxiē", "新鲜:xīnxiān"),
         correctAnswer = "这些,水果,很,新鲜",
         illustrationRes = 0,
         audioToSpeak = "这些水果很新鲜。"
@@ -140,7 +140,7 @@ val bab16Stage6Part1Exercises = listOf(
         targetTranslation = "Buku-buku itu semua milik saya.",
         targetHanzi = "那些 书都 是 我 的",
         targetPinyin = "Nàxiē shūdōu shì wǒ de",
-        wordChips = listOf("那些:Nàxiē", "书都:shūdōu", "是:shì", "我:wǒ", "的:de"),
+        wordChips = listOf("那些:Nàxiē", "的:de", "我:wǒ", "书都:shūdōu", "是:shì"),
         correctAnswer = "那些,书都,是,我,的",
         audioToSpeak = "那些书都是我的。"
     )
@@ -255,7 +255,7 @@ val bab16Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèxiē zhàopiàn shìwǒqù lǚyóu shípāi de",
         targetTranslation = "Foto-foto ini saya ambil saat pergi berwisata.",
         sentenceWithBlank = "Foto-foto ini saya ambil saat pergi berwisata. (arti 这些 = ________)",
-        options = listOf("ini semua", "sakit", "berobat", "rumah sakit"),
+        options = listOf("rumah sakit", "berobat", "sakit", "ini semua"),
         correctAnswer = "ini semua",
         audioToSpeak = "这些照片是我去旅游时拍的。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage6Part2Exercises = listOf(
         targetTranslation = "Foto-foto ini saya ambil saat pergi berwisata.",
         targetHanzi = "这些 照片 是我去 旅游 时拍 的",
         targetPinyin = "Zhèxiē zhàopiàn shìwǒqù lǚyóu shípāi de",
-        wordChips = listOf("这些:Zhèxiē", "照片:zhàopiàn", "是我去:shìwǒqù", "旅游:lǚyóu", "时拍:shípāi", "的:de"),
+        wordChips = listOf("旅游:lǚyóu", "这些:Zhèxiē", "的:de", "照片:zhàopiàn", "是我去:shìwǒqù", "时拍:shípāi"),
         correctAnswer = "这些,照片,是我去,旅游,时拍,的",
         illustrationRes = 0,
         audioToSpeak = "这些照片是我去旅游时拍的。"
@@ -278,7 +278,7 @@ val bab16Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong pindahkan kursi-kursi itu ke dalam kelas.",
         targetHanzi = "请把 那些 椅子 搬到 教室 里",
         targetPinyin = "Qǐngbǎ nàxiē yǐzi bāndào jiàoshì lǐ",
-        wordChips = listOf("请把:Qǐngbǎ", "那些:nàxiē", "椅子:yǐzi", "搬到:bāndào", "教室:jiàoshì", "里:lǐ"),
+        wordChips = listOf("请把:Qǐngbǎ", "教室:jiàoshì", "椅子:yǐzi", "搬到:bāndào", "里:lǐ", "那些:nàxiē"),
         correctAnswer = "请把,那些,椅子,搬到,教室,里",
         audioToSpeak = "请把那些椅子搬到教室里。"
     )

@@ -117,7 +117,7 @@ val bab33Stage6Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānkōng fēicháng lán",
         targetTranslation = "Langit hari ini sangat biru.",
         sentenceWithBlank = "Langit hari ini sangat biru. (arti 蓝 = ________)",
-        options = listOf("biru", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("kemeja", "baju atasan", "biru", "mantel panjang"),
         correctAnswer = "biru",
         audioToSpeak = "今天天空非常蓝。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage6Part1Exercises = listOf(
         targetTranslation = "Langit hari ini sangat biru.",
         targetHanzi = "今天 天空 非常 蓝",
         targetPinyin = "Jīntiān tiānkōng fēicháng lán",
-        wordChips = listOf("今天:Jīntiān", "天空:tiānkōng", "非常:fēicháng", "蓝:lán"),
+        wordChips = listOf("非常:fēicháng", "蓝:lán", "天空:tiānkōng", "今天:Jīntiān"),
         correctAnswer = "今天,天空,非常,蓝",
         illustrationRes = 0,
         audioToSpeak = "今天天空非常蓝。"
@@ -140,7 +140,7 @@ val bab33Stage6Part1Exercises = listOf(
         targetTranslation = "Saya sudah selesai mengemas barang bawaan.",
         targetHanzi = "我已经 收拾 好 行李 了",
         targetPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
-        wordChips = listOf("我已经:Wǒyǐjīng", "收拾:shōushi", "好:hǎo", "行李:xíngli", "了:le"),
+        wordChips = listOf("好:hǎo", "行李:xíngli", "我已经:Wǒyǐjīng", "收拾:shōushi", "了:le"),
         correctAnswer = "我已经,收拾,好,行李,了",
         audioToSpeak = "我已经收拾好行李了。"
     )
@@ -255,7 +255,7 @@ val bab33Stage6Part2Exercises = listOf(
         targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
         targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
         sentenceWithBlank = "Koper dorong warna biru ini kualitasnya sangat kokoh. (arti 箱子 = ________)",
-        options = listOf("koper", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("kemeja", "baju atasan", "mantel panjang", "koper"),
         correctAnswer = "koper",
         audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage6Part2Exercises = listOf(
         targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
         targetHanzi = "这个 蓝色的 拉杆 箱子 质量很 结实",
         targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
-        wordChips = listOf("这个:Zhège", "蓝色的:lánsède", "拉杆:lāgǎn", "箱子:xiāngzi", "质量很:zhìliànghěn", "结实:jiēshi"),
+        wordChips = listOf("这个:Zhège", "拉杆:lāgǎn", "蓝色的:lánsède", "结实:jiēshi", "质量很:zhìliànghěn", "箱子:xiāngzi"),
         correctAnswer = "这个,蓝色的,拉杆,箱子,质量很,结实",
         illustrationRes = 0,
         audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"
@@ -278,7 +278,7 @@ val bab33Stage6Part2Exercises = listOf(
         targetTranslation = "Harap seluruh penumpang menjaga baik-baik barang bawaannya.",
         targetHanzi = "请各位 旅客 看管好 自己的 随身 行李",
         targetPinyin = "Qǐnggèwèi lǚkè kānguǎnhǎo zìjǐde suíshēn xíngli",
-        wordChips = listOf("请各位:Qǐnggèwèi", "旅客:lǚkè", "看管好:kānguǎnhǎo", "自己的:zìjǐde", "随身:suíshēn", "行李:xíngli"),
+        wordChips = listOf("请各位:Qǐnggèwèi", "自己的:zìjǐde", "看管好:kānguǎnhǎo", "旅客:lǚkè", "随身:suíshēn", "行李:xíngli"),
         correctAnswer = "请各位,旅客,看管好,自己的,随身,行李",
         audioToSpeak = "请各位旅客看管好自己的随身行李。"
     )

@@ -117,7 +117,7 @@ val bab33Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
         targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
         sentenceWithBlank = "Kemeja putih ini kelihatan sangat rapi. (arti 衬衫 = ________)",
-        options = listOf("kemeja", "mantel panjang", "baju atasan", "pendek (ukuran"),
+        options = listOf("pendek (ukuran", "baju atasan", "kemeja", "mantel panjang"),
         correctAnswer = "kemeja",
         audioToSpeak = "这件白衬衫很精神。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage1Part1Exercises = listOf(
         targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
         targetHanzi = "这件 白 衬衫 很 精神",
         targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
-        wordChips = listOf("这件:Zhèjiàn", "白:bái", "衬衫:chènshān", "很:hěn", "精神:jīngshen"),
+        wordChips = listOf("很:hěn", "精神:jīngshen", "白:bái", "这件:Zhèjiàn", "衬衫:chènshān"),
         correctAnswer = "这件,白,衬衫,很,精神",
         illustrationRes = 0,
         audioToSpeak = "这件白衬衫很精神。"
@@ -140,7 +140,7 @@ val bab33Stage1Part1Exercises = listOf(
         targetTranslation = "Musim dingin memakai mantel sangat hangat.",
         targetHanzi = "冬天 穿 大衣 很 暖和",
         targetPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
-        wordChips = listOf("冬天:Dōngtiān", "穿:chuān", "大衣:dàyī", "很:hěn", "暖和:nuǎnhuo"),
+        wordChips = listOf("冬天:Dōngtiān", "暖和:nuǎnhuo", "大衣:dàyī", "穿:chuān", "很:hěn"),
         correctAnswer = "冬天,穿,大衣,很,暖和",
         audioToSpeak = "冬天穿大衣很暖和。"
     )
@@ -255,7 +255,7 @@ val bab33Stage1Part2Exercises = listOf(
         targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
         targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
         sentenceWithBlank = "Saat wawancara memakai kemeja rapi terlihat sangat profesional. (arti 大衣 = ________)",
-        options = listOf("mantel panjang", "kemeja", "baju atasan", "pendek (ukuran"),
+        options = listOf("baju atasan", "kemeja", "pendek (ukuran", "mantel panjang"),
         correctAnswer = "mantel panjang",
         audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage1Part2Exercises = listOf(
         targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
         targetHanzi = "面试时穿 一件 整洁的 衬衫 显得很 专业",
         targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
-        wordChips = listOf("面试时穿:Miànshìshíchuān", "一件:yíjiàn", "整洁的:zhěngjiéde", "衬衫:chènshān", "显得很:xiǎndehěn", "专业:zhuānyè"),
+        wordChips = listOf("一件:yíjiàn", "显得很:xiǎndehěn", "专业:zhuānyè", "整洁的:zhěngjiéde", "面试时穿:Miànshìshíchuān", "衬衫:chènshān"),
         correctAnswer = "面试时穿,一件,整洁的,衬衫,显得很,专业",
         illustrationRes = 0,
         audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"
@@ -278,7 +278,7 @@ val bab33Stage1Part2Exercises = listOf(
         targetTranslation = "Atasan biru muda ini dipadukan celana putih tampak sangat segar.",
         targetHanzi = "这件 浅蓝色 上衣配白 裤子 非常 清爽",
         targetPinyin = "Zhèjiàn qiǎnlánsè shàngyīpèibái kùzi fēicháng qīngshuǎng",
-        wordChips = listOf("这件:Zhèjiàn", "浅蓝色:qiǎnlánsè", "上衣配白:shàngyīpèibái", "裤子:kùzi", "非常:fēicháng", "清爽:qīngshuǎng"),
+        wordChips = listOf("裤子:kùzi", "浅蓝色:qiǎnlánsè", "清爽:qīngshuǎng", "这件:Zhèjiàn", "上衣配白:shàngyīpèibái", "非常:fēicháng"),
         correctAnswer = "这件,浅蓝色,上衣配白,裤子,非常,清爽",
         audioToSpeak = "这件浅蓝色上衣配白裤子非常清爽。"
     )

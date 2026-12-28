@@ -117,7 +117,7 @@ val bab30Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
         targetTranslation = "Saya pernah ke Shanghai dua kali.",
         sentenceWithBlank = "Saya pernah ke Shanghai dua kali. (arti 次 = ________)",
-        options = listOf("kali (frekuensi)", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("kali (frekuensi)", "mal", "pekan", "sepuluh ribu"),
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "我去过上海两次。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage3Part1Exercises = listOf(
         targetTranslation = "Saya pernah ke Shanghai dua kali.",
         targetHanzi = "我 去过 上海 两 次",
         targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
-        wordChips = listOf("我:Wǒ", "去过:qùguò", "上海:Shànghǎi", "两:liǎng", "次:cì"),
+        wordChips = listOf("我:Wǒ", "上海:Shànghǎi", "次:cì", "两:liǎng", "去过:qùguò"),
         correctAnswer = "我,去过,上海,两,次",
         illustrationRes = 0,
         audioToSpeak = "我去过上海两次。"
@@ -140,7 +140,7 @@ val bab30Stage3Part1Exercises = listOf(
         targetTranslation = "Permisi, untuk berapa orang?",
         targetHanzi = "请问 您 几 位 用餐",
         targetPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
-        wordChips = listOf("请问:Qǐngwèn", "您:nín", "几:jǐ", "位:wèi", "用餐:yòngcān"),
+        wordChips = listOf("几:jǐ", "请问:Qǐngwèn", "位:wèi", "用餐:yòngcān", "您:nín"),
         correctAnswer = "请问,您,几,位,用餐",
         audioToSpeak = "请问您几位用餐。"
     )
@@ -255,7 +255,7 @@ val bab30Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
         targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
         sentenceWithBlank = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri. (arti 次 = ________)",
-        options = listOf("kali (frekuensi)", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("pekan", "mal", "kali (frekuensi)", "sepuluh ribu"),
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "这是我第一次自己做印尼炒饭。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage3Part2Exercises = listOf(
         targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
         targetHanzi = "这是我 第一次 自己 做 印尼 炒饭",
         targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
-        wordChips = listOf("这是我:Zhèshìwǒ", "第一次:dìyīcì", "自己:zìjǐ", "做:zuò", "印尼:Yìnní", "炒饭:chǎofàn"),
+        wordChips = listOf("炒饭:chǎofàn", "印尼:Yìnní", "这是我:Zhèshìwǒ", "做:zuò", "第一次:dìyīcì", "自己:zìjǐ"),
         correctAnswer = "这是我,第一次,自己,做,印尼,炒饭",
         illustrationRes = 0,
         audioToSpeak = "这是我第一次自己做印尼炒饭。"
@@ -278,7 +278,7 @@ val bab30Stage3Part2Exercises = listOf(
         targetTranslation = "Guru ini mengajarnya hidup, semua siswa sangat menyukainya.",
         targetHanzi = "这位老师 讲课 生动 大家 都很 喜欢",
         targetPinyin = "Zhèwèilǎoshī jiǎngkè shēngdòng dàjiā dōuhěn xǐhuan",
-        wordChips = listOf("这位老师:Zhèwèilǎoshī", "讲课:jiǎngkè", "生动:shēngdòng", "大家:dàjiā", "都很:dōuhěn", "喜欢:xǐhuan"),
+        wordChips = listOf("这位老师:Zhèwèilǎoshī", "大家:dàjiā", "生动:shēngdòng", "都很:dōuhěn", "讲课:jiǎngkè", "喜欢:xǐhuan"),
         correctAnswer = "这位老师,讲课,生动,大家,都很,喜欢",
         audioToSpeak = "这位老师讲课生动大家都很喜欢。"
     )

@@ -117,7 +117,7 @@ val bab52Stage7Part1Exercises = listOf(
         targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
         targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
         sentenceWithBlank = "Oke, diputuskan dengan gembira begitu ya. (arti 不行 = ________)",
-        options = listOf("tidak boleh", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "tidak boleh"),
         correctAnswer = "tidak boleh",
         audioToSpeak = "行就这么愉快决定了。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage7Part1Exercises = listOf(
         targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
         targetHanzi = "行就 这么 愉快 决定 了",
         targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
-        wordChips = listOf("行就:Xíngjiù", "这么:zhème", "愉快:yúkuài", "决定:juédìng", "了:le"),
+        wordChips = listOf("愉快:yúkuài", "决定:juédìng", "行就:Xíngjiù", "了:le", "这么:zhème"),
         correctAnswer = "行就,这么,愉快,决定,了",
         illustrationRes = 0,
         audioToSpeak = "行就这么愉快决定了。"
@@ -140,7 +140,7 @@ val bab52Stage7Part1Exercises = listOf(
         targetTranslation = "Begadang merusak tubuh, begini tidak boleh ya.",
         targetHanzi = "熬夜伤 身体 这样 可 不行",
         targetPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
-        wordChips = listOf("熬夜伤:Áoyèshāng", "身体:shēntǐ", "这样:zhèyàng", "可:kě", "不行:bùxíng"),
+        wordChips = listOf("身体:shēntǐ", "可:kě", "熬夜伤:Áoyèshāng", "这样:zhèyàng", "不行:bùxíng"),
         correctAnswer = "熬夜伤,身体,这样,可,不行",
         audioToSpeak = "熬夜伤身体这样可不行。"
     )
@@ -255,7 +255,7 @@ val bab52Stage7Part2Exercises = listOf(
         targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
         targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
         sentenceWithBlank = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya. (arti 不行 = ________)",
-        options = listOf("tidak boleh", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "tidak boleh"),
         correctAnswer = "tidak boleh",
         audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage7Part2Exercises = listOf(
         targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
         targetHanzi = "光有好 想法还 不行必须 付诸实际 行动才能 见效",
         targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
-        wordChips = listOf("光有好:Guāngyǒuhǎo", "想法还:xiǎngfǎhái", "不行必须:bùxíngbìxū", "付诸实际:fùzhūshíjì", "行动才能:xíngdòngcáinéng", "见效:jiànxiào"),
+        wordChips = listOf("光有好:Guāngyǒuhǎo", "想法还:xiǎngfǎhái", "不行必须:bùxíngbìxū", "行动才能:xíngdòngcáinéng", "见效:jiànxiào", "付诸实际:fùzhūshíjì"),
         correctAnswer = "光有好,想法还,不行必须,付诸实际,行动才能,见效",
         illustrationRes = 0,
         audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"
@@ -278,7 +278,7 @@ val bab52Stage7Part2Exercises = listOf(
         targetTranslation = "Besok pagi jam sepuluh bertemu di kafe membahas rencana, menurutmu oke tidak?",
         targetHanzi = "明天上午 十点在 咖啡馆 见面聊 方案你看 行不行",
         targetPinyin = "Míngtiānshàngwǔ shídiǎnzài kāfēiguǎn jiànmiànliáo fāngànnǐkàn xíngbùxíng",
-        wordChips = listOf("明天上午:Míngtiānshàngwǔ", "十点在:shídiǎnzài", "咖啡馆:kāfēiguǎn", "见面聊:jiànmiànliáo", "方案你看:fāngànnǐkàn", "行不行:xíngbùxíng"),
+        wordChips = listOf("咖啡馆:kāfēiguǎn", "方案你看:fāngànnǐkàn", "十点在:shídiǎnzài", "见面聊:jiànmiànliáo", "行不行:xíngbùxíng", "明天上午:Míngtiānshàngwǔ"),
         correctAnswer = "明天上午,十点在,咖啡馆,见面聊,方案你看,行不行",
         audioToSpeak = "明天上午十点在咖啡馆见面聊方案你看行不行。"
     )

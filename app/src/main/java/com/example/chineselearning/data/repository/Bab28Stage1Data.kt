@@ -117,7 +117,7 @@ val bab28Stage1Part1Exercises = listOf(
         targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
         targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
         sentenceWithBlank = "Hari ini lebih sejuk daripada kemarin. (arti 比 = ________)",
-        options = listOf("dibandingkan dengan", "paling", "partikel derajat", "partikel keterangan (-ly)"),
+        options = listOf("partikel keterangan (-ly)", "paling", "partikel derajat", "dibandingkan dengan"),
         correctAnswer = "dibandingkan dengan",
         audioToSpeak = "今天比昨天凉快。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage1Part1Exercises = listOf(
         targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
         targetHanzi = "今天 比 昨天 凉快",
         targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
-        wordChips = listOf("今天:Jīntiān", "比:bǐ", "昨天:zuótiān", "凉快:liángkuai"),
+        wordChips = listOf("今天:Jīntiān", "昨天:zuótiān", "凉快:liángkuai", "比:bǐ"),
         correctAnswer = "今天,比,昨天,凉快",
         illustrationRes = 0,
         audioToSpeak = "今天比昨天凉快。"
@@ -140,7 +140,7 @@ val bab28Stage1Part1Exercises = listOf(
         targetTranslation = "Saya paling suka makan mangga.",
         targetHanzi = "我 最 喜欢 吃 芒果",
         targetPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
-        wordChips = listOf("我:Wǒ", "最:zuì", "喜欢:xǐhuan", "吃:chī", "芒果:mángguǒ"),
+        wordChips = listOf("芒果:mángguǒ", "吃:chī", "喜欢:xǐhuan", "最:zuì", "我:Wǒ"),
         correctAnswer = "我,最,喜欢,吃,芒果",
         audioToSpeak = "我最喜欢吃芒果。"
     )
@@ -255,7 +255,7 @@ val bab28Stage1Part2Exercises = listOf(
         targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
         targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
         sentenceWithBlank = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil. (arti 比 = ________)",
-        options = listOf("dibandingkan dengan", "paling", "partikel derajat", "partikel keterangan (-ly)"),
+        options = listOf("partikel derajat", "paling", "partikel keterangan (-ly)", "dibandingkan dengan"),
         correctAnswer = "dibandingkan dengan",
         audioToSpeak = "坐高铁比坐汽车快了整整两小时。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage1Part2Exercises = listOf(
         targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
         targetHanzi = "坐高铁 比坐 汽车 快了 整整两 小时",
         targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
-        wordChips = listOf("坐高铁:Zuògāotiě", "比坐:bǐzuò", "汽车:qìchē", "快了:kuàile", "整整两:zhěngzhěngliǎng", "小时:xiǎoshí"),
+        wordChips = listOf("整整两:zhěngzhěngliǎng", "坐高铁:Zuògāotiě", "汽车:qìchē", "比坐:bǐzuò", "快了:kuàile", "小时:xiǎoshí"),
         correctAnswer = "坐高铁,比坐,汽车,快了,整整两,小时",
         illustrationRes = 0,
         audioToSpeak = "坐高铁比坐汽车快了整整两小时。"
@@ -278,7 +278,7 @@ val bab28Stage1Part2Exercises = listOf(
         targetTranslation = "Bali adalah salah satu pulau terindah yang pernah saya kunjungi.",
         targetHanzi = "巴厘岛 是我 去过 最美的 海岛 之一",
         targetPinyin = "Bālídǎo shìwǒ qùguò zuìměide hǎidǎo zhīyī",
-        wordChips = listOf("巴厘岛:Bālídǎo", "是我:shìwǒ", "去过:qùguò", "最美的:zuìměide", "海岛:hǎidǎo", "之一:zhīyī"),
+        wordChips = listOf("是我:shìwǒ", "海岛:hǎidǎo", "去过:qùguò", "巴厘岛:Bālídǎo", "最美的:zuìměide", "之一:zhīyī"),
         correctAnswer = "巴厘岛,是我,去过,最美的,海岛,之一",
         audioToSpeak = "巴厘岛是我去过最美的海岛之一。"
     )

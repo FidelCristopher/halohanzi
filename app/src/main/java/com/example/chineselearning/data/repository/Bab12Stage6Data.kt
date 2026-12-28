@@ -117,7 +117,7 @@ val bab12Stage6Part1Exercises = listOf(
         targetPinyin = "Nǐ zài zuò shénme",
         targetTranslation = "Kamu sedang mengerjakan apa?",
         sentenceWithBlank = "Kamu sedang mengerjakan apa? (arti 做 = ________)",
-        options = listOf("melakukan", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("melakukan", "bekerja", "berangkat kerja", "perusahaan"),
         correctAnswer = "melakukan",
         audioToSpeak = "你在做什么。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage6Part1Exercises = listOf(
         targetTranslation = "Kamu sedang mengerjakan apa?",
         targetHanzi = "你 在 做 什么",
         targetPinyin = "Nǐ zài zuò shénme",
-        wordChips = listOf("你:Nǐ", "在:zài", "做:zuò", "什么:shénme"),
+        wordChips = listOf("你:Nǐ", "什么:shénme", "在:zài", "做:zuò"),
         correctAnswer = "你,在,做,什么",
         illustrationRes = 0,
         audioToSpeak = "你在做什么。"
@@ -140,7 +140,7 @@ val bab12Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong beri saya segelas air.",
         targetHanzi = "请给 我 一 杯 水",
         targetPinyin = "Qǐnggěi wǒ yì bēi shuǐ",
-        wordChips = listOf("请给:Qǐnggěi", "我:wǒ", "一:yì", "杯:bēi", "水:shuǐ"),
+        wordChips = listOf("水:shuǐ", "我:wǒ", "一:yì", "请给:Qǐnggěi", "杯:bēi"),
         correctAnswer = "请给,我,一,杯,水",
         audioToSpeak = "请给我一杯水。"
     )
@@ -255,7 +255,7 @@ val bab12Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒyǐjīng zuòwán jīntiān de bàogào le",
         targetTranslation = "Saya sudah selesai mengerjakan laporan hari ini.",
         sentenceWithBlank = "Saya sudah selesai mengerjakan laporan hari ini. (arti 做 = ________)",
-        options = listOf("melakukan", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("bekerja", "perusahaan", "berangkat kerja", "melakukan"),
         correctAnswer = "melakukan",
         audioToSpeak = "我已经做完今天的报告了。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage6Part2Exercises = listOf(
         targetTranslation = "Saya sudah selesai mengerjakan laporan hari ini.",
         targetHanzi = "我已经 做完 今天 的 报告 了",
         targetPinyin = "Wǒyǐjīng zuòwán jīntiān de bàogào le",
-        wordChips = listOf("我已经:Wǒyǐjīng", "做完:zuòwán", "今天:jīntiān", "的:de", "报告:bàogào", "了:le"),
+        wordChips = listOf("今天:jīntiān", "的:de", "我已经:Wǒyǐjīng", "了:le", "做完:zuòwán", "报告:bàogào"),
         correctAnswer = "我已经,做完,今天,的,报告,了",
         illustrationRes = 0,
         audioToSpeak = "我已经做完今天的报告了。"
@@ -278,7 +278,7 @@ val bab12Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong serahkan dokumen ini kepada Manajer Wang.",
         targetHanzi = "请把 这份 文件 交给 王 经理",
         targetPinyin = "Qǐngbǎ zhèfèn wénjiàn jiāogěi Wáng jīnglǐ",
-        wordChips = listOf("请把:Qǐngbǎ", "这份:zhèfèn", "文件:wénjiàn", "交给:jiāogěi", "王:Wáng", "经理:jīnglǐ"),
+        wordChips = listOf("经理:jīnglǐ", "交给:jiāogěi", "王:Wáng", "这份:zhèfèn", "文件:wénjiàn", "请把:Qǐngbǎ"),
         correctAnswer = "请把,这份,文件,交给,王,经理",
         audioToSpeak = "请把这份文件交给王经理。"
     )

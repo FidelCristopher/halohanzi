@@ -117,7 +117,7 @@ val bab11Stage2Part1Exercises = listOf(
         targetPinyin = "Mèimei jīnnián shàng zhōngxué",
         targetTranslation = "Adik perempuan tahun ini masuk SMP.",
         sentenceWithBlank = "Adik perempuan tahun ini masuk SMP. (arti 中学 = ________)",
-        options = listOf("sekolah menengah", "sekolah", "sekolah dasar (SD)", "universitas"),
+        options = listOf("sekolah dasar (SD)", "universitas", "sekolah menengah", "sekolah"),
         correctAnswer = "sekolah menengah",
         audioToSpeak = "妹妹今年上中学。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage2Part1Exercises = listOf(
         targetTranslation = "Adik perempuan tahun ini masuk SMP.",
         targetHanzi = "妹妹 今年 上 中学",
         targetPinyin = "Mèimei jīnnián shàng zhōngxué",
-        wordChips = listOf("妹妹:Mèimei", "今年:jīnnián", "上:shàng", "中学:zhōngxué"),
+        wordChips = listOf("中学:zhōngxué", "上:shàng", "今年:jīnnián", "妹妹:Mèimei"),
         correctAnswer = "妹妹,今年,上,中学",
         illustrationRes = 0,
         audioToSpeak = "妹妹今年上中学。"
@@ -140,7 +140,7 @@ val bab11Stage2Part1Exercises = listOf(
         targetTranslation = "Saya kuliah di Beijing.",
         targetHanzi = "我 在 北京 上 大学",
         targetPinyin = "Wǒ zài Běijīng shàng dàxué",
-        wordChips = listOf("我:Wǒ", "在:zài", "北京:Běijīng", "上:shàng", "大学:dàxué"),
+        wordChips = listOf("我:Wǒ", "大学:dàxué", "在:zài", "上:shàng", "北京:Běijīng"),
         correctAnswer = "我,在,北京,上,大学",
         audioToSpeak = "我在北京上大学。"
     )
@@ -255,7 +255,7 @@ val bab11Stage2Part2Exercises = listOf(
         targetPinyin = "Tā zhōngxué shíhou jiùhěn xǐhuan Hànyǔ",
         targetTranslation = "Sejak SMP dia sudah sangat suka bahasa Mandarin.",
         sentenceWithBlank = "Sejak SMP dia sudah sangat suka bahasa Mandarin. (arti 中学 = ________)",
-        options = listOf("sekolah menengah", "sekolah", "sekolah dasar (SD)", "universitas"),
+        options = listOf("sekolah", "universitas", "sekolah dasar (SD)", "sekolah menengah"),
         correctAnswer = "sekolah menengah",
         audioToSpeak = "他中学时候就很喜欢汉语。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage2Part2Exercises = listOf(
         targetTranslation = "Sejak SMP dia sudah sangat suka bahasa Mandarin.",
         targetHanzi = "他 中学 时候 就很 喜欢 汉语",
         targetPinyin = "Tā zhōngxué shíhou jiùhěn xǐhuan Hànyǔ",
-        wordChips = listOf("他:Tā", "中学:zhōngxué", "时候:shíhou", "就很:jiùhěn", "喜欢:xǐhuan", "汉语:Hànyǔ"),
+        wordChips = listOf("汉语:Hànyǔ", "就很:jiùhěn", "喜欢:xǐhuan", "时候:shíhou", "他:Tā", "中学:zhōngxué"),
         correctAnswer = "他,中学,时候,就很,喜欢,汉语",
         illustrationRes = 0,
         audioToSpeak = "他中学时候就很喜欢汉语。"
@@ -278,7 +278,7 @@ val bab11Stage2Part2Exercises = listOf(
         targetTranslation = "Perpustakaan universitas ini sangat besar.",
         targetHanzi = "这所 大学 的 图书馆 非常 大",
         targetPinyin = "Zhèsuǒ dàxué de túshūguǎn fēicháng dà",
-        wordChips = listOf("这所:Zhèsuǒ", "大学:dàxué", "的:de", "图书馆:túshūguǎn", "非常:fēicháng", "大:dà"),
+        wordChips = listOf("的:de", "图书馆:túshūguǎn", "这所:Zhèsuǒ", "非常:fēicháng", "大学:dàxué", "大:dà"),
         correctAnswer = "这所,大学,的,图书馆,非常,大",
         audioToSpeak = "这所大学的图书馆非常大。"
     )

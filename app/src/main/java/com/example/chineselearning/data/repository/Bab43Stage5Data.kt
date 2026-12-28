@@ -117,7 +117,7 @@ val bab43Stage5Part1Exercises = listOf(
         targetPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
         targetTranslation = "Paket kurir sudah diterima pagi ini.",
         sentenceWithBlank = "Paket kurir sudah diterima pagi ini. (arti 收到 = ________)",
-        options = listOf("menerima kiriman", "situs web", "buku elektronik", "headphone"),
+        options = listOf("situs web", "headphone", "buku elektronik", "menerima kiriman"),
         correctAnswer = "menerima kiriman",
         audioToSpeak = "快递今天上午收到了。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage5Part1Exercises = listOf(
         targetTranslation = "Paket kurir sudah diterima pagi ini.",
         targetHanzi = "快递 今天 上午 收到 了",
         targetPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
-        wordChips = listOf("快递:Kuàidì", "今天:jīntiān", "上午:shàngwǔ", "收到:shōudào", "了:le"),
+        wordChips = listOf("今天:jīntiān", "收到:shōudào", "上午:shàngwǔ", "快递:Kuàidì", "了:le"),
         correctAnswer = "快递,今天,上午,收到,了",
         illustrationRes = 0,
         audioToSpeak = "快递今天上午收到了。"
@@ -140,7 +140,7 @@ val bab43Stage5Part1Exercises = listOf(
         targetTranslation = "Film ini mendapat sambutan hangat dari semua orang.",
         targetHanzi = "这部 电影 受到 大家 欢迎",
         targetPinyin = "Zhèbù diànyǐng shòudào dàjiā huānyíng",
-        wordChips = listOf("这部:Zhèbù", "电影:diànyǐng", "受到:shòudào", "大家:dàjiā", "欢迎:huānyíng"),
+        wordChips = listOf("这部:Zhèbù", "欢迎:huānyíng", "受到:shòudào", "大家:dàjiā", "电影:diànyǐng"),
         correctAnswer = "这部,电影,受到,大家,欢迎",
         audioToSpeak = "这部电影受到大家欢迎。"
     )
@@ -255,7 +255,7 @@ val bab43Stage5Part2Exercises = listOf(
         targetPinyin = "Tādegōngyì xiàngmù shòudàole shèhuì gèjiède yízhìhǎopíng",
         targetTranslation = "Proyek sosialnya mendapat pujian serempak dari berbagai kalangan masyarakat.",
         sentenceWithBlank = "Proyek sosialnya mendapat pujian serempak dari berbagai kalangan masyarakat. (arti 受到 = ________)",
-        options = listOf("mendapat sambutan", "situs web", "buku elektronik", "headphone"),
+        options = listOf("situs web", "headphone", "mendapat sambutan", "buku elektronik"),
         correctAnswer = "mendapat sambutan",
         audioToSpeak = "她的公益项目受到了社会各界的一致好评。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage5Part2Exercises = listOf(
         targetTranslation = "Proyek sosialnya mendapat pujian serempak dari berbagai kalangan masyarakat.",
         targetHanzi = "她的公益 项目 受到了 社会 各界的 一致好评",
         targetPinyin = "Tādegōngyì xiàngmù shòudàole shèhuì gèjiède yízhìhǎopíng",
-        wordChips = listOf("她的公益:Tādegōngyì", "项目:xiàngmù", "受到了:shòudàole", "社会:shèhuì", "各界的:gèjiède", "一致好评:yízhìhǎopíng"),
+        wordChips = listOf("各界的:gèjiède", "受到了:shòudàole", "她的公益:Tādegōngyì", "一致好评:yízhìhǎopíng", "社会:shèhuì", "项目:xiàngmù"),
         correctAnswer = "她的公益,项目,受到了,社会,各界的,一致好评",
         illustrationRes = 0,
         audioToSpeak = "她的公益项目受到了社会各界的一致好评。"
@@ -278,7 +278,7 @@ val bab43Stage5Part2Exercises = listOf(
         targetTranslation = "Oleh-oleh kampung yang kamu kirim baru saja saya terima, terima kasih banyak.",
         targetHanzi = "你寄来 的家乡 特产我 刚刚收到 谢谢你 这么客气",
         targetPinyin = "Nǐjìlái dejiāxiāng tèchǎnwǒ gānggāngshōudào xièxienǐ zhèmekèqi",
-        wordChips = listOf("你寄来:Nǐjìlái", "的家乡:dejiāxiāng", "特产我:tèchǎnwǒ", "刚刚收到:gānggāngshōudào", "谢谢你:xièxienǐ", "这么客气:zhèmekèqi"),
+        wordChips = listOf("刚刚收到:gānggāngshōudào", "这么客气:zhèmekèqi", "特产我:tèchǎnwǒ", "的家乡:dejiāxiāng", "谢谢你:xièxienǐ", "你寄来:Nǐjìlái"),
         correctAnswer = "你寄来,的家乡,特产我,刚刚收到,谢谢你,这么客气",
         audioToSpeak = "你寄来的家乡特产我刚刚收到谢谢你这么客气。"
     )

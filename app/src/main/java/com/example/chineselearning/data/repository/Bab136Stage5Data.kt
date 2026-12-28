@@ -134,7 +134,7 @@ val bab136Stage5Part1Exercises = listOf(
         targetTranslation = "Silakan pergi bertanya sebentar.",
         targetHanzi = "请 去 咨询 一下。",
         targetPinyin = "Qǐng qù zīxún yīxià.",
-        wordChips = listOf("请:Qǐng", "去:qù", "咨询:zīxún", "一下。:yīxià."),
+        wordChips = listOf("咨询:zīxún", "一下。:yīxià.", "请:Qǐng", "去:qù"),
         correctAnswer = "请,去,咨询,一下。",
         audioToSpeak = "请去咨询一下。"
     )
@@ -255,7 +255,7 @@ val bab136Stage5Part2Exercises = listOf(
         targetTranslation = "Kami sedang melewati bea cukai di bandara.",
         targetHanzi = "我们 正在 机场 过 海关。",
         targetPinyin = "Wǒmen zhèngzài jīchǎng guò hǎiguān.",
-        wordChips = listOf("我们:Wǒmen", "正在:zhèngzài", "机场:jīchǎng", "过:guò", "海关。:hǎiguān."),
+        wordChips = listOf("正在:zhèngzài", "我们:Wǒmen", "过:guò", "海关。:hǎiguān.", "机场:jīchǎng"),
         correctAnswer = "我们,正在,机场,过,海关。",
         illustrationRes = 0,
         audioToSpeak = "我们正在机场过海关。"
@@ -268,7 +268,7 @@ val bab136Stage5Part2Exercises = listOf(
         targetTranslation = "Kamu bisa berkonsultasi tentang masalah kepada guru.",
         targetHanzi = "你 可以 向 老师 咨询 问题。",
         targetPinyin = "Nǐ kěyǐ xiàng lǎoshī zīxún wèntí.",
-        wordChips = listOf("你:Nǐ", "可以:kěyǐ", "向:xiàng", "老师:lǎoshī", "咨询:zīxún", "问题。:wèntí."),
+        wordChips = listOf("老师:lǎoshī", "咨询:zīxún", "问题。:wèntí.", "你:Nǐ", "向:xiàng", "可以:kěyǐ"),
         correctAnswer = "你,可以,向,老师,咨询,问题。",
         audioToSpeak = "你可以向老师咨询问题。"
     )

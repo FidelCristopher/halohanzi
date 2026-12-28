@@ -117,7 +117,7 @@ val bab11Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐng gēn wǒ yìqǐ dú",
         targetTranslation = "Silakan baca bersama saya.",
         sentenceWithBlank = "Silakan baca bersama saya. (arti 读 = ________)",
-        options = listOf("membaca nyaring", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah", "sekolah menengah", "membaca nyaring", "sekolah dasar (SD)"),
         correctAnswer = "membaca nyaring",
         audioToSpeak = "请跟我一起读。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage6Part1Exercises = listOf(
         targetTranslation = "Silakan baca bersama saya.",
         targetHanzi = "请 跟 我 一起 读",
         targetPinyin = "Qǐng gēn wǒ yìqǐ dú",
-        wordChips = listOf("请:Qǐng", "跟:gēn", "我:wǒ", "一起:yìqǐ", "读:dú"),
+        wordChips = listOf("读:dú", "一起:yìqǐ", "请:Qǐng", "我:wǒ", "跟:gēn"),
         correctAnswer = "请,跟,我,一起,读",
         illustrationRes = 0,
         audioToSpeak = "请跟我一起读。"
@@ -140,7 +140,7 @@ val bab11Stage6Part1Exercises = listOf(
         targetTranslation = "Dia sangat suka membaca buku.",
         targetHanzi = "她 很 喜欢 读书",
         targetPinyin = "Tā hěn xǐhuan dúshū",
-        wordChips = listOf("她:Tā", "很:hěn", "喜欢:xǐhuan", "读书:dúshū"),
+        wordChips = listOf("喜欢:xǐhuan", "很:hěn", "读书:dúshū", "她:Tā"),
         correctAnswer = "她,很,喜欢,读书",
         audioToSpeak = "她很喜欢读书。"
     )
@@ -255,7 +255,7 @@ val bab11Stage6Part2Exercises = listOf(
         targetPinyin = "Zhège shēngcí qǐngnǐ zài dú yíbiàn",
         targetTranslation = "Kosakata baru ini tolong kamu baca sekali lagi.",
         sentenceWithBlank = "Kosakata baru ini tolong kamu baca sekali lagi. (arti 读 = ________)",
-        options = listOf("membaca nyaring", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah", "sekolah dasar (SD)", "membaca nyaring", "sekolah menengah"),
         correctAnswer = "membaca nyaring",
         audioToSpeak = "这个生词请你再读一遍。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage6Part2Exercises = listOf(
         targetTranslation = "Kosakata baru ini tolong kamu baca sekali lagi.",
         targetHanzi = "这个 生词 请你 再 读 一遍",
         targetPinyin = "Zhège shēngcí qǐngnǐ zài dú yíbiàn",
-        wordChips = listOf("这个:Zhège", "生词:shēngcí", "请你:qǐngnǐ", "再:zài", "读:dú", "一遍:yíbiàn"),
+        wordChips = listOf("生词:shēngcí", "请你:qǐngnǐ", "读:dú", "这个:Zhège", "一遍:yíbiàn", "再:zài"),
         correctAnswer = "这个,生词,请你,再,读,一遍",
         illustrationRes = 0,
         audioToSpeak = "这个生词请你再读一遍。"
@@ -278,7 +278,7 @@ val bab11Stage6Part2Exercises = listOf(
         targetTranslation = "Kakak saya dulu pernah kuliah di Shanghai.",
         targetHanzi = "我 哥哥 以前 在 上海 读书",
         targetPinyin = "Wǒ gēge yǐqián zài Shànghǎi dúshū",
-        wordChips = listOf("我:Wǒ", "哥哥:gēge", "以前:yǐqián", "在:zài", "上海:Shànghǎi", "读书:dúshū"),
+        wordChips = listOf("哥哥:gēge", "读书:dúshū", "上海:Shànghǎi", "在:zài", "以前:yǐqián", "我:Wǒ"),
         correctAnswer = "我,哥哥,以前,在,上海,读书",
         audioToSpeak = "我哥哥以前在上海读书。"
     )

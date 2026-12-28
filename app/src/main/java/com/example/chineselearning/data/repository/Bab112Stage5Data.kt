@@ -133,7 +133,7 @@ val bab112Stage5Part1Exercises = listOf(
         targetTranslation = "Aku sangat menantikan liburan.",
         targetHanzi = "我 很 期待 假期。",
         targetPinyin = "Wǒ hěn qīdài jiàqī.",
-        wordChips = listOf("我:Wǒ", "很:hěn", "期待:qīdài", "假期。:jiàqī."),
+        wordChips = listOf("很:hěn", "我:Wǒ", "假期。:jiàqī.", "期待:qīdài"),
         correctAnswer = "我,很,期待,假期。",
         audioToSpeak = "我很期待假期。"
     )
@@ -223,7 +223,7 @@ val bab112Stage5Part2Exercises = listOf(
         targetTranslation = "Semua orang menunggu kereta masuk di pintu.",
         targetHanzi = "大家 在 门口 等待 火车 进站。",
         targetPinyin = "Dàjiā zài ménkǒu děngdài huǒchē jìnzhàn.",
-        wordChips = listOf("大家:Dàjiā", "在:zài", "门口:ménkǒu", "等待:děngdài", "火车:huǒchē", "进站。:jìnzhàn."),
+        wordChips = listOf("门口:ménkǒu", "火车:huǒchē", "等待:děngdài", "大家:Dàjiā", "在:zài", "进站。:jìnzhàn."),
         correctAnswer = "大家,在,门口,等待,火车,进站。",
         illustrationRes = 0,
         audioToSpeak = "大家在门口等待火车进站。"
@@ -236,7 +236,7 @@ val bab112Stage5Part2Exercises = listOf(
         targetTranslation = "Kami sangat menantikan pertandingan besok.",
         targetHanzi = "我们 非常 期待 明天 的 比赛。",
         targetPinyin = "Wǒmen fēicháng qīdài míngtiān de bǐsài.",
-        wordChips = listOf("我们:Wǒmen", "非常:fēicháng", "期待:qīdài", "明天:míngtiān", "的:de", "比赛。:bǐsài."),
+        wordChips = listOf("的:de", "比赛。:bǐsài.", "非常:fēicháng", "期待:qīdài", "明天:míngtiān", "我们:Wǒmen"),
         correctAnswer = "我们,非常,期待,明天,的,比赛。",
         audioToSpeak = "我们非常期待明天的比赛。"
     )

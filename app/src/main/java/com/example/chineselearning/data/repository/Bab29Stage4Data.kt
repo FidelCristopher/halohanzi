@@ -117,7 +117,7 @@ val bab29Stage4Part1Exercises = listOf(
         targetPinyin = "Zhè shǒugē ràng rén fàngsōng",
         targetTranslation = "Lagu ini membuat orang rileks.",
         sentenceWithBlank = "Lagu ini membuat orang rileks. (arti 让 = ________)",
-        options = listOf("membuat", "karena", "maka", "mengapa"),
+        options = listOf("membuat", "maka", "karena", "mengapa"),
         correctAnswer = "membuat",
         audioToSpeak = "这首歌让人放松。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage4Part1Exercises = listOf(
         targetTranslation = "Lagu ini membuat orang rileks.",
         targetHanzi = "这 首歌 让 人 放松",
         targetPinyin = "Zhè shǒugē ràng rén fàngsōng",
-        wordChips = listOf("这:Zhè", "首歌:shǒugē", "让:ràng", "人:rén", "放松:fàngsōng"),
+        wordChips = listOf("这:Zhè", "放松:fàngsōng", "让:ràng", "人:rén", "首歌:shǒugē"),
         correctAnswer = "这,首歌,让,人,放松",
         illustrationRes = 0,
         audioToSpeak = "这首歌让人放松。"
@@ -140,7 +140,7 @@ val bab29Stage4Part1Exercises = listOf(
         targetTranslation = "Sore nanti mungkin turun hujan.",
         targetHanzi = "下午 可能 会 下雨",
         targetPinyin = "Xiàwǔ kěnéng huì xiàyǔ",
-        wordChips = listOf("下午:Xiàwǔ", "可能:kěnéng", "会:huì", "下雨:xiàyǔ"),
+        wordChips = listOf("下雨:xiàyǔ", "可能:kěnéng", "下午:Xiàwǔ", "会:huì"),
         correctAnswer = "下午,可能,会,下雨",
         audioToSpeak = "下午可能会下雨。"
     )
@@ -255,7 +255,7 @@ val bab29Stage4Part2Exercises = listOf(
         targetPinyin = "Māma ràngwǒ fàngxuéhòu shùnlù mǎidiǎn shuǐguǒ",
         targetTranslation = "Ibu meminta saya sekalian beli buah sepulang sekolah.",
         sentenceWithBlank = "Ibu meminta saya sekalian beli buah sepulang sekolah. (arti 让 = ________)",
-        options = listOf("membuat", "karena", "maka", "mengapa"),
+        options = listOf("karena", "membuat", "mengapa", "maka"),
         correctAnswer = "membuat",
         audioToSpeak = "妈妈让我放学后顺路买点水果。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage4Part2Exercises = listOf(
         targetTranslation = "Ibu meminta saya sekalian beli buah sepulang sekolah.",
         targetHanzi = "妈妈 让我 放学后 顺路 买点 水果",
         targetPinyin = "Māma ràngwǒ fàngxuéhòu shùnlù mǎidiǎn shuǐguǒ",
-        wordChips = listOf("妈妈:Māma", "让我:ràngwǒ", "放学后:fàngxuéhòu", "顺路:shùnlù", "买点:mǎidiǎn", "水果:shuǐguǒ"),
+        wordChips = listOf("顺路:shùnlù", "妈妈:Māma", "水果:shuǐguǒ", "让我:ràngwǒ", "放学后:fàngxuéhòu", "买点:mǎidiǎn"),
         correctAnswer = "妈妈,让我,放学后,顺路,买点,水果",
         illustrationRes = 0,
         audioToSpeak = "妈妈让我放学后顺路买点水果。"
@@ -278,7 +278,7 @@ val bab29Stage4Part2Exercises = listOf(
         targetTranslation = "Dia mungkin sedang rapat, kita telepon sebentar lagi saja.",
         targetHanzi = "他可能 在开会 咱们 过 一会儿 再打",
         targetPinyin = "Tākěnéng zàikāihuì zánmen guò yíhuìr zàidǎ",
-        wordChips = listOf("他可能:Tākěnéng", "在开会:zàikāihuì", "咱们:zánmen", "过:guò", "一会儿:yíhuìr", "再打:zàidǎ"),
+        wordChips = listOf("一会儿:yíhuìr", "在开会:zàikāihuì", "他可能:Tākěnéng", "再打:zàidǎ", "咱们:zánmen", "过:guò"),
         correctAnswer = "他可能,在开会,咱们,过,一会儿,再打",
         audioToSpeak = "他可能在开会咱们过一会儿再打。"
     )

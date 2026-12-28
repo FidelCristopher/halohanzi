@@ -117,7 +117,7 @@ val bab44Stage2Part1Exercises = listOf(
         targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
         targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
         sentenceWithBlank = "Masuk stasiun MRT harus tempel kartu transportasi. (arti 卡 = ________)",
-        options = listOf("kartu", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("bank", "kartu", "kartu kredit", "kartu bank"),
         correctAnswer = "kartu",
         audioToSpeak = "进地铁站要刷交通卡。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage2Part1Exercises = listOf(
         targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
         targetHanzi = "进地铁 站要 刷 交通 卡",
         targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
-        wordChips = listOf("进地铁:Jìndìtiě", "站要:zhànyào", "刷:shuā", "交通:jiāotōng", "卡:kǎ"),
+        wordChips = listOf("进地铁:Jìndìtiě", "站要:zhànyào", "交通:jiāotōng", "刷:shuā", "卡:kǎ"),
         correctAnswer = "进地铁,站要,刷,交通,卡",
         illustrationRes = 0,
         audioToSpeak = "进地铁站要刷交通卡。"
@@ -140,7 +140,7 @@ val bab44Stage2Part1Exercises = listOf(
         targetTranslation = "Pak, beli dua jin apel segar ya.",
         targetHanzi = "老板 来两 斤 新鲜 苹果",
         targetPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
-        wordChips = listOf("老板:Lǎobǎn", "来两:láiliǎng", "斤:jīn", "新鲜:xīnxiān", "苹果:píngguǒ"),
+        wordChips = listOf("老板:Lǎobǎn", "苹果:píngguǒ", "来两:láiliǎng", "斤:jīn", "新鲜:xīnxiān"),
         correctAnswer = "老板,来两,斤,新鲜,苹果",
         audioToSpeak = "老板来两斤新鲜苹果。"
     )
@@ -255,7 +255,7 @@ val bab44Stage2Part2Exercises = listOf(
         targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
         targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
         sentenceWithBlank = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur. (arti 斤 = ________)",
-        options = listOf("jin (500 gram)", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kartu bank", "jin (500 gram)", "bank", "kartu kredit"),
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage2Part2Exercises = listOf(
         targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
         targetHanzi = "一公斤 正好等于 两斤 买菜时 换算很 容易",
         targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
-        wordChips = listOf("一公斤:Yìgōngjīn", "正好等于:zhènghǎoděngyú", "两斤:liǎngjīn", "买菜时:mǎicàishí", "换算很:huànsuànhěn", "容易:róngyì"),
+        wordChips = listOf("正好等于:zhènghǎoděngyú", "两斤:liǎngjīn", "一公斤:Yìgōngjīn", "买菜时:mǎicàishí", "容易:róngyì", "换算很:huànsuànhěn"),
         correctAnswer = "一公斤,正好等于,两斤,买菜时,换算很,容易",
         illustrationRes = 0,
         audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"
@@ -278,7 +278,7 @@ val bab44Stage2Part2Exercises = listOf(
         targetTranslation = "Membuat kartu anggota supermarket bisa kumpulkan poin tukar hadiah kecil.",
         targetHanzi = "办理超市 会员卡 结账时 可以积分 换小 礼品",
         targetPinyin = "Bànlǐchāoshì huìyuánkǎ jiézhàngshí kěyǐjīfēn huànxiǎo lǐpǐn",
-        wordChips = listOf("办理超市:Bànlǐchāoshì", "会员卡:huìyuánkǎ", "结账时:jiézhàngshí", "可以积分:kěyǐjīfēn", "换小:huànxiǎo", "礼品:lǐpǐn"),
+        wordChips = listOf("可以积分:kěyǐjīfēn", "换小:huànxiǎo", "会员卡:huìyuánkǎ", "结账时:jiézhàngshí", "办理超市:Bànlǐchāoshì", "礼品:lǐpǐn"),
         correctAnswer = "办理超市,会员卡,结账时,可以积分,换小,礼品",
         audioToSpeak = "办理超市会员卡结账时可以积分换小礼品。"
     )

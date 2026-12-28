@@ -117,7 +117,7 @@ val bab30Stage5Part1Exercises = listOf(
         targetPinyin = "Ménkāi zhe ne qǐng jìn",
         targetTranslation = "Pintunya terbuka, silakan masuk.",
         sentenceWithBlank = "Pintunya terbuka, silakan masuk. (arti 时 = ________)",
-        options = listOf("saat", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("pekan", "mal", "saat", "sepuluh ribu"),
         correctAnswer = "saat",
         audioToSpeak = "门开着呢请进。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage5Part1Exercises = listOf(
         targetTranslation = "Pintunya terbuka, silakan masuk.",
         targetHanzi = "门开 着 呢 请 进",
         targetPinyin = "Ménkāi zhe ne qǐng jìn",
-        wordChips = listOf("门开:Ménkāi", "着:zhe", "呢:ne", "请:qǐng", "进:jìn"),
+        wordChips = listOf("门开:Ménkāi", "呢:ne", "进:jìn", "请:qǐng", "着:zhe"),
         correctAnswer = "门开,着,呢,请,进",
         illustrationRes = 0,
         audioToSpeak = "门开着呢请进。"
@@ -140,7 +140,7 @@ val bab30Stage5Part1Exercises = listOf(
         targetTranslation = "Saat hujan berjalanlah hati-hati licin.",
         targetHanzi = "下雨 时 走路 小心 滑",
         targetPinyin = "Xiàyǔ shí zǒulù xiǎoxīn huá",
-        wordChips = listOf("下雨:Xiàyǔ", "时:shí", "走路:zǒulù", "小心:xiǎoxīn", "滑:huá"),
+        wordChips = listOf("走路:zǒulù", "滑:huá", "小心:xiǎoxīn", "下雨:Xiàyǔ", "时:shí"),
         correctAnswer = "下雨,时,走路,小心,滑",
         audioToSpeak = "下雨时走路小心滑。"
     )
@@ -255,7 +255,7 @@ val bab30Stage5Part2Exercises = listOf(
         targetPinyin = "Wǎnshang kànshūshí jìde dǎkāi shūzhuō táidēng",
         targetTranslation = "Saat membaca malam ingat nyalakan lampu meja belajar.",
         sentenceWithBlank = "Saat membaca malam ingat nyalakan lampu meja belajar. (arti 时 = ________)",
-        options = listOf("saat", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("saat", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "saat",
         audioToSpeak = "晚上看书时记得打开书桌台灯。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage5Part2Exercises = listOf(
         targetTranslation = "Saat membaca malam ingat nyalakan lampu meja belajar.",
         targetHanzi = "晚上 看书时 记得 打开 书桌 台灯",
         targetPinyin = "Wǎnshang kànshūshí jìde dǎkāi shūzhuō táidēng",
-        wordChips = listOf("晚上:Wǎnshang", "看书时:kànshūshí", "记得:jìde", "打开:dǎkāi", "书桌:shūzhuō", "台灯:táidēng"),
+        wordChips = listOf("晚上:Wǎnshang", "记得:jìde", "书桌:shūzhuō", "打开:dǎkāi", "台灯:táidēng", "看书时:kànshūshí"),
         correctAnswer = "晚上,看书时,记得,打开,书桌,台灯",
         illustrationRes = 0,
         audioToSpeak = "晚上看书时记得打开书桌台灯。"
@@ -278,7 +278,7 @@ val bab30Stage5Part2Exercises = listOf(
         targetTranslation = "Ia tersenyum menyambut teman yang datang dari jauh.",
         targetHanzi = "她微笑 着欢迎 远道 而来 的 朋友",
         targetPinyin = "Tāwēixiào zhehuānyíng yuǎndào érlái de péngyou",
-        wordChips = listOf("她微笑:Tāwēixiào", "着欢迎:zhehuānyíng", "远道:yuǎndào", "而来:érlái", "的:de", "朋友:péngyou"),
+        wordChips = listOf("而来:érlái", "的:de", "她微笑:Tāwēixiào", "远道:yuǎndào", "着欢迎:zhehuānyíng", "朋友:péngyou"),
         correctAnswer = "她微笑,着欢迎,远道,而来,的,朋友",
         audioToSpeak = "她微笑着欢迎远道而来的朋友。"
     )

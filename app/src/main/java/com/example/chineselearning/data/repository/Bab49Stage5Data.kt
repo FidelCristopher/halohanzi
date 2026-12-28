@@ -117,7 +117,7 @@ val bab49Stage5Part1Exercises = listOf(
         targetPinyin = "Liǎng biān qìwēn chàbuduō",
         targetTranslation = "Suhu di kedua tempat hampir sama.",
         sentenceWithBlank = "Suhu di kedua tempat hampir sama. (arti 差不多 = ________)",
-        options = listOf("hampir sama", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("hampir sama", "angin", "sejuk", "bertiup kencang"),
         correctAnswer = "hampir sama",
         audioToSpeak = "两边气温差不多。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage5Part1Exercises = listOf(
         targetTranslation = "Suhu di kedua tempat hampir sama.",
         targetHanzi = "两 边 气温 差不多",
         targetPinyin = "Liǎng biān qìwēn chàbuduō",
-        wordChips = listOf("两:Liǎng", "边:biān", "气温:qìwēn", "差不多:chàbuduō"),
+        wordChips = listOf("边:biān", "差不多:chàbuduō", "两:Liǎng", "气温:qìwēn"),
         correctAnswer = "两,边,气温,差不多",
         illustrationRes = 0,
         audioToSpeak = "两边气温差不多。"
@@ -140,7 +140,7 @@ val bab49Stage5Part1Exercises = listOf(
         targetTranslation = "Perubahan cuaca sungguh cepat ya.",
         targetHanzi = "天气 变化 真 快 呀",
         targetPinyin = "Tiānqì biànhuà zhēn kuài ya",
-        wordChips = listOf("天气:Tiānqì", "变化:biànhuà", "真:zhēn", "快:kuài", "呀:ya"),
+        wordChips = listOf("变化:biànhuà", "呀:ya", "快:kuài", "真:zhēn", "天气:Tiānqì"),
         correctAnswer = "天气,变化,真,快,呀",
         audioToSpeak = "天气变化真快呀。"
     )
@@ -255,7 +255,7 @@ val bab49Stage5Part2Exercises = listOf(
         targetPinyin = "Chūntiānqìwēn biànhuàhěndà zǎowǎnwēnchā chángcháng chāoguò shídù",
         targetTranslation = "Suhu musim semi berubah drastis, selisih pagi dan malam sering melebihi sepuluh derajat.",
         sentenceWithBlank = "Suhu musim semi berubah drastis, selisih pagi dan malam sering melebihi sepuluh derajat. (arti 变化 = ________)",
-        options = listOf("perubahan", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("angin", "bertiup kencang", "perubahan", "sejuk"),
         correctAnswer = "perubahan",
         audioToSpeak = "春天气温变化很大早晚温差常常超过十度。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage5Part2Exercises = listOf(
         targetTranslation = "Suhu musim semi berubah drastis, selisih pagi dan malam sering melebihi sepuluh derajat.",
         targetHanzi = "春天气温 变化很大 早晚温差 常常 超过 十度",
         targetPinyin = "Chūntiānqìwēn biànhuàhěndà zǎowǎnwēnchā chángcháng chāoguò shídù",
-        wordChips = listOf("春天气温:Chūntiānqìwēn", "变化很大:biànhuàhěndà", "早晚温差:zǎowǎnwēnchā", "常常:chángcháng", "超过:chāoguò", "十度:shídù"),
+        wordChips = listOf("十度:shídù", "常常:chángcháng", "春天气温:Chūntiānqìwēn", "超过:chāoguò", "变化很大:biànhuàhěndà", "早晚温差:zǎowǎnwēnchā"),
         correctAnswer = "春天气温,变化很大,早晚温差,常常,超过,十度",
         illustrationRes = 0,
         audioToSpeak = "春天气温变化很大早晚温差常常超过十度。"
@@ -278,7 +278,7 @@ val bab49Stage5Part2Exercises = listOf(
         targetTranslation = "Setelah matahari terbenam langit perlahan gelap dan lampu jalan mulai menyala.",
         targetHanzi = "太阳下山 以后天空 渐渐变暗 路灯也 陆续亮了 起来",
         targetPinyin = "Tàiyángxiàshān yǐhòutiānkōng jiànjiànbiànàn lùdēngyě lùxùliàngle qǐlái",
-        wordChips = listOf("太阳下山:Tàiyángxiàshān", "以后天空:yǐhòutiānkōng", "渐渐变暗:jiànjiànbiànàn", "路灯也:lùdēngyě", "陆续亮了:lùxùliàngle", "起来:qǐlái"),
+        wordChips = listOf("太阳下山:Tàiyángxiàshān", "路灯也:lùdēngyě", "渐渐变暗:jiànjiànbiànàn", "陆续亮了:lùxùliàngle", "以后天空:yǐhòutiānkōng", "起来:qǐlái"),
         correctAnswer = "太阳下山,以后天空,渐渐变暗,路灯也,陆续亮了,起来",
         audioToSpeak = "太阳下山以后天空渐渐变暗路灯也陆续亮了起来。"
     )

@@ -1112,12 +1112,15 @@ fun LessonExerciseScreen(
 
                 Spacer(modifier = Modifier.height(100.dp))
 
-                // Options Chips with placeholder behavior
+                // Options Chips with deterministic anti-identity shuffle & placeholder behavior
+                val displayFillOptions = remember(exercise.id, exercise.options) {
+                    shuffleFillBlankOptions(exercise.options, exercise.id.hashCode())
+                }
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    exercise.options.forEach { opt ->
+                    displayFillOptions.forEach { opt ->
                         val isSelected = selectedOption == opt
                         if (isSelected) {
                             // Empty placeholder when selected
@@ -1839,8 +1842,17 @@ fun LessonExerciseScreen(
 
             // EXERCISE TYPE 4: APA YANG ANDA DENGAR / SENTENCE BUILDER
             if (exercise.type == ExerciseType.SENTENCE_BUILDER) {
+                val shuffledBuilderExercise = remember(exercise.id, exercise.wordChips, exercise.correctAnswer) {
+                    exercise.copy(
+                        wordChips = shuffleWordChipsNonIdentity(
+                            chips = exercise.wordChips,
+                            correctAnswer = exercise.correctAnswer,
+                            seed = exercise.id.hashCode()
+                        )
+                    )
+                }
                 SentenceBuilderContent(
-                    exercise = exercise,
+                    exercise = shuffledBuilderExercise,
                     selectedChips = selectedChips,
                     onChipAdded = { chip -> selectedChips = selectedChips + chip },
                     onChipRemovedAt = { idx -> selectedChips = selectedChips.toMutableList().also { it.removeAt(idx) } },
@@ -2286,4 +2298,40 @@ fun AlignedHanziPinyinText(
             }
         }
     }
+}
+
+/**
+ * Deterministically shuffles FILL_BLANK options while ensuring the displayed order
+ * differs from the raw source order when size > 1 and elements are distinct.
+ */
+private fun shuffleFillBlankOptions(options: List<String>, seed: Int): List<String> {
+    if (options.size <= 1 || options.distinct().size <= 1) return options
+    for (attempt in 0 until 8) {
+        val candidate = options.shuffled(kotlin.random.Random(seed + attempt * 31))
+        if (candidate != options) return candidate
+    }
+    return options.drop(1) + options.first()
+}
+
+/**
+ * Deterministically shuffles SENTENCE_BUILDER wordChips with an anti-identity guarantee:
+ * the displayed chip order must NEVER match the exact correctAnswer sequence when size > 1.
+ */
+private fun shuffleWordChipsNonIdentity(
+    chips: List<String>,
+    correctAnswer: String,
+    seed: Int
+): List<String> {
+    if (chips.size <= 1 || chips.distinct().size <= 1) return chips
+    val normAnswer = correctAnswer.replace(Regex("[\\s，。？！、,.?!]"), "").lowercase()
+    fun matchesAnswer(list: List<String>): Boolean {
+        val joined = list.joinToString("").replace(Regex("[\\s，。？！、,.?!]"), "").lowercase()
+        return joined == normAnswer
+    }
+    for (attempt in 0 until 12) {
+        val candidate = chips.shuffled(kotlin.random.Random(seed + attempt * 31))
+        if (!matchesAnswer(candidate)) return candidate
+    }
+    val reversed = chips.reversed()
+    return if (!matchesAnswer(reversed)) reversed else chips.drop(1) + chips.first()
 }

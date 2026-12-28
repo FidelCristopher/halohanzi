@@ -117,7 +117,7 @@ val bab4Stage6Part1Exercises = listOf(
         targetPinyin = "Qī diǎn bàn qǐchuáng",
         targetTranslation = "Bangun tidur pukul setengah delapan.",
         sentenceWithBlank = "Bangun tidur pukul setengah delapan. (arti 半 = ________)",
-        options = listOf("setengah", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "kemarin", "hari ini", "setengah"),
         correctAnswer = "setengah",
         audioToSpeak = "七点半起床。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage6Part1Exercises = listOf(
         targetTranslation = "Bangun tidur pukul setengah delapan.",
         targetHanzi = "七 点 半 起床",
         targetPinyin = "Qī diǎn bàn qǐchuáng",
-        wordChips = listOf("七:Qī", "点:diǎn", "半:bàn", "起床:qǐchuáng"),
+        wordChips = listOf("半:bàn", "起床:qǐchuáng", "点:diǎn", "七:Qī"),
         correctAnswer = "七,点,半,起床",
         illustrationRes = 0,
         audioToSpeak = "七点半起床。"
@@ -140,7 +140,7 @@ val bab4Stage6Part1Exercises = listOf(
         targetTranslation = "Naik mobil butuh dua jam.",
         targetHanzi = "坐车 要 两 小时",
         targetPinyin = "Zuòchē yào liǎng xiǎoshí",
-        wordChips = listOf("坐车:Zuòchē", "要:yào", "两:liǎng", "小时:xiǎoshí"),
+        wordChips = listOf("两:liǎng", "坐车:Zuòchē", "要:yào", "小时:xiǎoshí"),
         correctAnswer = "坐车,要,两,小时",
         audioToSpeak = "坐车要两小时。"
     )
@@ -255,7 +255,7 @@ val bab4Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒměitiān wǎnshang xuéxí yì xiǎoshí Zhōngwén",
         targetTranslation = "Saya setiap malam belajar bahasa Mandarin satu jam.",
         sentenceWithBlank = "Saya setiap malam belajar bahasa Mandarin satu jam. (arti 半 = ________)",
-        options = listOf("setengah", "hari ini", "besok", "kemarin"),
+        options = listOf("kemarin", "besok", "hari ini", "setengah"),
         correctAnswer = "setengah",
         audioToSpeak = "我每天晚上学习一小时中文。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage6Part2Exercises = listOf(
         targetTranslation = "Saya setiap malam belajar bahasa Mandarin satu jam.",
         targetHanzi = "我每天 晚上 学习 一 小时 中文",
         targetPinyin = "Wǒměitiān wǎnshang xuéxí yì xiǎoshí Zhōngwén",
-        wordChips = listOf("我每天:Wǒměitiān", "晚上:wǎnshang", "学习:xuéxí", "一:yì", "小时:xiǎoshí", "中文:Zhōngwén"),
+        wordChips = listOf("学习:xuéxí", "我每天:Wǒměitiān", "一:yì", "小时:xiǎoshí", "晚上:wǎnshang", "中文:Zhōngwén"),
         correctAnswer = "我每天,晚上,学习,一,小时,中文",
         illustrationRes = 0,
         audioToSpeak = "我每天晚上学习一小时中文。"
@@ -278,7 +278,7 @@ val bab4Stage6Part2Exercises = listOf(
         targetTranslation = "Filmnya mulai tepat pukul setengah sembilan.",
         targetHanzi = "电影 八 点 半 准时 开始",
         targetPinyin = "Diànyǐng bā diǎn bàn zhǔnshí kāishǐ",
-        wordChips = listOf("电影:Diànyǐng", "八:bā", "点:diǎn", "半:bàn", "准时:zhǔnshí", "开始:kāishǐ"),
+        wordChips = listOf("半:bàn", "点:diǎn", "电影:Diànyǐng", "准时:zhǔnshí", "开始:kāishǐ", "八:bā"),
         correctAnswer = "电影,八,点,半,准时,开始",
         audioToSpeak = "电影八点半准时开始。"
     )

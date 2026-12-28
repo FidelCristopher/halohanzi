@@ -117,7 +117,7 @@ val bab31Stage3Part1Exercises = listOf(
         targetPinyin = "Zuòchē yào zhàogù lǎorén",
         targetTranslation = "Saat naik kendaraan harus mendahulukan lansia.",
         sentenceWithBlank = "Saat naik kendaraan harus mendahulukan lansia. (arti 大人 = ________)",
-        options = listOf("orang dewasa", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("menikah", "suami istri", "pasangan hidup", "orang dewasa"),
         correctAnswer = "orang dewasa",
         audioToSpeak = "坐车要照顾老人。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage3Part1Exercises = listOf(
         targetTranslation = "Saat naik kendaraan harus mendahulukan lansia.",
         targetHanzi = "坐车 要 照顾 老人",
         targetPinyin = "Zuòchē yào zhàogù lǎorén",
-        wordChips = listOf("坐车:Zuòchē", "要:yào", "照顾:zhàogù", "老人:lǎorén"),
+        wordChips = listOf("老人:lǎorén", "要:yào", "坐车:Zuòchē", "照顾:zhàogù"),
         correctAnswer = "坐车,要,照顾,老人",
         illustrationRes = 0,
         audioToSpeak = "坐车要照顾老人。"
@@ -140,7 +140,7 @@ val bab31Stage3Part1Exercises = listOf(
         targetTranslation = "Orang dewasa maupun anak-anak semua suka.",
         targetHanzi = "大人 孩子 都 喜欢",
         targetPinyin = "Dàren háizi dōu xǐhuan",
-        wordChips = listOf("大人:Dàren", "孩子:háizi", "都:dōu", "喜欢:xǐhuan"),
+        wordChips = listOf("孩子:háizi", "喜欢:xǐhuan", "都:dōu", "大人:Dàren"),
         correctAnswer = "大人,孩子,都,喜欢",
         audioToSpeak = "大人孩子都喜欢。"
     )
@@ -255,7 +255,7 @@ val bab31Stage3Part2Exercises = listOf(
         targetPinyin = "Gōngjiāochē shàngkàndào lǎorén qǐng zhǔdòng ràngzuò",
         targetTranslation = "Di dalam bus jika melihat lansia harap sukarela memberi kursi.",
         sentenceWithBlank = "Di dalam bus jika melihat lansia harap sukarela memberi kursi. (arti 老人 = ________)",
-        options = listOf("orang lanjut usia", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("orang lanjut usia", "menikah", "pasangan hidup", "suami istri"),
         correctAnswer = "orang lanjut usia",
         audioToSpeak = "公交车上看到老人请主动让座。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage3Part2Exercises = listOf(
         targetTranslation = "Di dalam bus jika melihat lansia harap sukarela memberi kursi.",
         targetHanzi = "公交车 上看到 老人 请 主动 让座",
         targetPinyin = "Gōngjiāochē shàngkàndào lǎorén qǐng zhǔdòng ràngzuò",
-        wordChips = listOf("公交车:Gōngjiāochē", "上看到:shàngkàndào", "老人:lǎorén", "请:qǐng", "主动:zhǔdòng", "让座:ràngzuò"),
+        wordChips = listOf("上看到:shàngkàndào", "让座:ràngzuò", "请:qǐng", "公交车:Gōngjiāochē", "老人:lǎorén", "主动:zhǔdòng"),
         correctAnswer = "公交车,上看到,老人,请,主动,让座",
         illustrationRes = 0,
         audioToSpeak = "公交车上看到老人请主动让座。"
@@ -278,7 +278,7 @@ val bab31Stage3Part2Exercises = listOf(
         targetTranslation = "Pria ramah itu membantu tetangga memperbaiki sepedanya.",
         targetHanzi = "那位 热心的 男人帮 邻居 修好了 自行车",
         targetPinyin = "Nàwèi rèxīnde nánrénbāng línjū xiūhǎole zìxíngchē",
-        wordChips = listOf("那位:Nàwèi", "热心的:rèxīnde", "男人帮:nánrénbāng", "邻居:línjū", "修好了:xiūhǎole", "自行车:zìxíngchē"),
+        wordChips = listOf("那位:Nàwèi", "修好了:xiūhǎole", "自行车:zìxíngchē", "男人帮:nánrénbāng", "热心的:rèxīnde", "邻居:línjū"),
         correctAnswer = "那位,热心的,男人帮,邻居,修好了,自行车",
         audioToSpeak = "那位热心的男人帮邻居修好了自行车。"
     )

@@ -117,7 +117,7 @@ val bab5Stage1Part1Exercises = listOf(
         targetPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
         targetTranslation = "Selamat pagi, kelihatan segar sekali.",
         sentenceWithBlank = "Selamat pagi, kelihatan segar sekali. (arti 早上 = ________)",
-        options = listOf("pagi hari", "pagi", "pagi menjelang siang", "tengah hari"),
+        options = listOf("tengah hari", "pagi menjelang siang", "pagi", "pagi hari"),
         correctAnswer = "pagi hari",
         audioToSpeak = "早上好精神真好。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage1Part1Exercises = listOf(
         targetTranslation = "Selamat pagi, kelihatan segar sekali.",
         targetHanzi = "早上 好 精神 真 好",
         targetPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
-        wordChips = listOf("早上:Zǎoshang", "好:hǎo", "精神:jīngshen", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("真:zhēn", "早上:Zǎoshang", "精神:jīngshen", "好:hǎo", "好:hǎo"),
         correctAnswer = "早上,好,精神,真,好",
         illustrationRes = 0,
         audioToSpeak = "早上好精神真好。"
@@ -140,7 +140,7 @@ val bab5Stage1Part1Exercises = listOf(
         targetTranslation = "Hari ini kamu datang pagi sekali.",
         targetHanzi = "今天 你 来得 真 早",
         targetPinyin = "Jīntiān nǐ láide zhēn zǎo",
-        wordChips = listOf("今天:Jīntiān", "你:nǐ", "来得:láide", "真:zhēn", "早:zǎo"),
+        wordChips = listOf("你:nǐ", "真:zhēn", "来得:láide", "今天:Jīntiān", "早:zǎo"),
         correctAnswer = "今天,你,来得,真,早",
         audioToSpeak = "今天你来得真早。"
     )
@@ -255,7 +255,7 @@ val bab5Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒ měitiān zǎoshang dōuhē yìbēi shuǐ",
         targetTranslation = "Saya setiap pagi selalu minum segelas air.",
         sentenceWithBlank = "Saya setiap pagi selalu minum segelas air. (arti 早上 = ________)",
-        options = listOf("pagi hari", "pagi", "pagi menjelang siang", "tengah hari"),
+        options = listOf("pagi", "pagi hari", "pagi menjelang siang", "tengah hari"),
         correctAnswer = "pagi hari",
         audioToSpeak = "我每天早上都喝一杯水。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage1Part2Exercises = listOf(
         targetTranslation = "Saya setiap pagi selalu minum segelas air.",
         targetHanzi = "我 每天 早上 都喝 一杯 水",
         targetPinyin = "Wǒ měitiān zǎoshang dōuhē yìbēi shuǐ",
-        wordChips = listOf("我:Wǒ", "每天:měitiān", "早上:zǎoshang", "都喝:dōuhē", "一杯:yìbēi", "水:shuǐ"),
+        wordChips = listOf("一杯:yìbēi", "早上:zǎoshang", "都喝:dōuhē", "我:Wǒ", "每天:měitiān", "水:shuǐ"),
         correctAnswer = "我,每天,早上,都喝,一杯,水",
         illustrationRes = 0,
         audioToSpeak = "我每天早上都喝一杯水。"
@@ -278,7 +278,7 @@ val bab5Stage1Part2Exercises = listOf(
         targetTranslation = "Tidur awal dan bangun pagi sangat baik bagi tubuh.",
         targetHanzi = "早睡 早起 对 身体 很 好",
         targetPinyin = "Zǎoshuì zǎoqǐ duì shēntǐ hěn hǎo",
-        wordChips = listOf("早睡:Zǎoshuì", "早起:zǎoqǐ", "对:duì", "身体:shēntǐ", "很:hěn", "好:hǎo"),
+        wordChips = listOf("身体:shēntǐ", "对:duì", "好:hǎo", "早起:zǎoqǐ", "早睡:Zǎoshuì", "很:hěn"),
         correctAnswer = "早睡,早起,对,身体,很,好",
         audioToSpeak = "早睡早起对身体很好。"
     )

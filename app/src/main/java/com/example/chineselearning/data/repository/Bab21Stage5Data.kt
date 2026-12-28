@@ -117,7 +117,7 @@ val bab21Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒmen zuò diàntī shàngqù ba",
         targetTranslation = "Kita naik lift ke atas yuk.",
         sentenceWithBlank = "Kita naik lift ke atas yuk. (arti 上去 = ________)",
-        options = listOf("naik ke sana", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("masuk ke sana", "masuk", "masuk ke sini", "naik ke sana"),
         correctAnswer = "naik ke sana",
         audioToSpeak = "我们坐电梯上去吧。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage5Part1Exercises = listOf(
         targetTranslation = "Kita naik lift ke atas yuk.",
         targetHanzi = "我们 坐 电梯 上去 吧",
         targetPinyin = "Wǒmen zuò diàntī shàngqù ba",
-        wordChips = listOf("我们:Wǒmen", "坐:zuò", "电梯:diàntī", "上去:shàngqù", "吧:ba"),
+        wordChips = listOf("上去:shàngqù", "吧:ba", "坐:zuò", "我们:Wǒmen", "电梯:diàntī"),
         correctAnswer = "我们,坐,电梯,上去,吧",
         illustrationRes = 0,
         audioToSpeak = "我们坐电梯上去吧。"
@@ -140,7 +140,7 @@ val bab21Stage5Part1Exercises = listOf(
         targetTranslation = "Cepat turun ke sini sarapan.",
         targetHanzi = "快 下来 吃 早饭 了",
         targetPinyin = "Kuài xiàlái chī zǎofàn le",
-        wordChips = listOf("快:Kuài", "下来:xiàlái", "吃:chī", "早饭:zǎofàn", "了:le"),
+        wordChips = listOf("早饭:zǎofàn", "了:le", "吃:chī", "快:Kuài", "下来:xiàlái"),
         correctAnswer = "快,下来,吃,早饭,了",
         audioToSpeak = "快下来吃早饭了。"
     )
@@ -255,7 +255,7 @@ val bab21Stage5Part2Exercises = listOf(
         targetPinyin = "Shāndǐng fēngjǐng hěnměi zánmen yìqǐpá shàngqù",
         targetTranslation = "Pemandangan puncak sangat indah, yuk kita mendaki ke atas.",
         sentenceWithBlank = "Pemandangan puncak sangat indah, yuk kita mendaki ke atas. (arti 上去 = ________)",
-        options = listOf("naik ke sana", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("naik ke sana", "masuk", "masuk ke sana", "masuk ke sini"),
         correctAnswer = "naik ke sana",
         audioToSpeak = "山顶风景很美咱们一起爬上去。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage5Part2Exercises = listOf(
         targetTranslation = "Pemandangan puncak sangat indah, yuk kita mendaki ke atas.",
         targetHanzi = "山顶 风景 很美 咱们 一起爬 上去",
         targetPinyin = "Shāndǐng fēngjǐng hěnměi zánmen yìqǐpá shàngqù",
-        wordChips = listOf("山顶:Shāndǐng", "风景:fēngjǐng", "很美:hěnměi", "咱们:zánmen", "一起爬:yìqǐpá", "上去:shàngqù"),
+        wordChips = listOf("很美:hěnměi", "一起爬:yìqǐpá", "上去:shàngqù", "咱们:zánmen", "山顶:Shāndǐng", "风景:fēngjǐng"),
         correctAnswer = "山顶,风景,很美,咱们,一起爬,上去",
         illustrationRes = 0,
         audioToSpeak = "山顶风景很美咱们一起爬上去。"
@@ -278,7 +278,7 @@ val bab21Stage5Part2Exercises = listOf(
         targetTranslation = "Kucing kecil memanjat pohon lalu tak berani turun sendiri.",
         targetHanzi = "小猫 爬到 树上 不敢 自己 下来了",
         targetPinyin = "Xiǎomāo pádào shùshàng bùgǎn zìjǐ xiàláile",
-        wordChips = listOf("小猫:Xiǎomāo", "爬到:pádào", "树上:shùshàng", "不敢:bùgǎn", "自己:zìjǐ", "下来了:xiàláile"),
+        wordChips = listOf("爬到:pádào", "不敢:bùgǎn", "自己:zìjǐ", "小猫:Xiǎomāo", "树上:shùshàng", "下来了:xiàláile"),
         correctAnswer = "小猫,爬到,树上,不敢,自己,下来了",
         audioToSpeak = "小猫爬到树上不敢自己下来了。"
     )

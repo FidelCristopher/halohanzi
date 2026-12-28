@@ -117,7 +117,7 @@ val bab28Stage4Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì zhème hǎo",
         targetTranslation = "Cuaca hari ini secerah ini.",
         sentenceWithBlank = "Cuaca hari ini secerah ini. (arti 这么 = ________)",
-        options = listOf("sebegini", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("paling", "sebegini", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sebegini",
         audioToSpeak = "今天天气这么好。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage4Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini secerah ini.",
         targetHanzi = "今天 天气 这么 好",
         targetPinyin = "Jīntiān tiānqì zhème hǎo",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "这么:zhème", "好:hǎo"),
+        wordChips = listOf("今天:Jīntiān", "好:hǎo", "天气:tiānqì", "这么:zhème"),
         correctAnswer = "今天,天气,这么,好",
         illustrationRes = 0,
         audioToSpeak = "今天天气这么好。"
@@ -140,7 +140,7 @@ val bab28Stage4Part1Exercises = listOf(
         targetTranslation = "Menulis Hanzi seperti ini lebih rapi.",
         targetHanzi = "这样 写 汉字 更 整齐",
         targetPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
-        wordChips = listOf("这样:Zhèyàng", "写:xiě", "汉字:Hànzì", "更:gèng", "整齐:zhěngqí"),
+        wordChips = listOf("写:xiě", "这样:Zhèyàng", "更:gèng", "整齐:zhěngqí", "汉字:Hànzì"),
         correctAnswer = "这样,写,汉字,更,整齐",
         audioToSpeak = "这样写汉字更整齐。"
     )
@@ -255,7 +255,7 @@ val bab28Stage4Part2Exercises = listOf(
         targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
         targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
         sentenceWithBlank = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar. (arti 这么 = ________)",
-        options = listOf("sebegini", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("paling", "dibandingkan dengan", "partikel derajat", "sebegini"),
         correctAnswer = "sebegini",
         audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage4Part2Exercises = listOf(
         targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
         targetHanzi = "没想到 这碗 面条儿 这么 便宜又 大碗",
         targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
-        wordChips = listOf("没想到:Méixiǎngdào", "这碗:zhèwǎn", "面条儿:miàntiáor", "这么:zhème", "便宜又:piányiyòu", "大碗:dàwǎn"),
+        wordChips = listOf("这么:zhème", "大碗:dàwǎn", "便宜又:piányiyòu", "没想到:Méixiǎngdào", "这碗:zhèwǎn", "面条儿:miàntiáor"),
         correctAnswer = "没想到,这碗,面条儿,这么,便宜又,大碗",
         illustrationRes = 0,
         audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"
@@ -278,7 +278,7 @@ val bab28Stage4Part2Exercises = listOf(
         targetTranslation = "Rutin latihan percakapan tiap hari, cara ini paling cepat melancarkan lisan.",
         targetHanzi = "每天 坚持练 对话这样 口语 进步 最快",
         targetPinyin = "Měitiān jiānchíliàn duìhuàzhèyàng kǒuyǔ jìnbù zuìkuài",
-        wordChips = listOf("每天:Měitiān", "坚持练:jiānchíliàn", "对话这样:duìhuàzhèyàng", "口语:kǒuyǔ", "进步:jìnbù", "最快:zuìkuài"),
+        wordChips = listOf("坚持练:jiānchíliàn", "进步:jìnbù", "对话这样:duìhuàzhèyàng", "每天:Měitiān", "口语:kǒuyǔ", "最快:zuìkuài"),
         correctAnswer = "每天,坚持练,对话这样,口语,进步,最快",
         audioToSpeak = "每天坚持练对话这样口语进步最快。"
     )

@@ -117,7 +117,7 @@ val bab47Stage1Part1Exercises = listOf(
         targetPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
         targetTranslation = "Mendengarkan musik lembut bisa merilekskan pikiran.",
         sentenceWithBlank = "Mendengarkan musik lembut bisa merilekskan pikiran. (arti 音乐 = ________)",
-        options = listOf("musik", "pesta gala malam", "acara pertunjukan", "menampilkan"),
+        options = listOf("menampilkan", "musik", "pesta gala malam", "acara pertunjukan"),
         correctAnswer = "musik",
         audioToSpeak = "听轻音乐能放松心情。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage1Part1Exercises = listOf(
         targetTranslation = "Mendengarkan musik lembut bisa merilekskan pikiran.",
         targetHanzi = "听轻 音乐 能 放松 心情",
         targetPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
-        wordChips = listOf("听轻:Tīngqīng", "音乐:yīnyuè", "能:néng", "放松:fàngsōng", "心情:xīnqíng"),
+        wordChips = listOf("能:néng", "心情:xīnqíng", "放松:fàngsōng", "音乐:yīnyuè", "听轻:Tīngqīng"),
         correctAnswer = "听轻,音乐,能,放松,心情",
         illustrationRes = 0,
         audioToSpeak = "听轻音乐能放松心情。"
@@ -140,7 +140,7 @@ val bab47Stage1Part1Exercises = listOf(
         targetTranslation = "Acara pertunjukan pesta penyambutan malam ini sangat beragam.",
         targetHanzi = "今晚的 迎新 晚会 节目真 丰富",
         targetPinyin = "Jīnwǎnde yíngxīn wǎnhuì jiémùzhēn fēngfù",
-        wordChips = listOf("今晚的:Jīnwǎnde", "迎新:yíngxīn", "晚会:wǎnhuì", "节目真:jiémùzhēn", "丰富:fēngfù"),
+        wordChips = listOf("丰富:fēngfù", "迎新:yíngxīn", "晚会:wǎnhuì", "节目真:jiémùzhēn", "今晚的:Jīnwǎnde"),
         correctAnswer = "今晚的,迎新,晚会,节目真,丰富",
         audioToSpeak = "今晚的迎新晚会节目真丰富。"
     )
@@ -255,7 +255,7 @@ val bab47Stage1Part2Exercises = listOf(
         targetPinyin = "Wèilezhǔnbèi Yuándànwǎnhuì tóngxuémenpáiliànle wǔdǎohé héchàngděng jīngcǎijiémù",
         targetTranslation = "Untuk pesta malam Tahun Baru, siswa berlatih tari dan paduan suara yang memukau.",
         sentenceWithBlank = "Untuk pesta malam Tahun Baru, siswa berlatih tari dan paduan suara yang memukau. (arti 晚会 = ________)",
-        options = listOf("pesta gala malam", "musik", "acara pertunjukan", "menampilkan"),
+        options = listOf("pesta gala malam", "menampilkan", "musik", "acara pertunjukan"),
         correctAnswer = "pesta gala malam",
         audioToSpeak = "为了准备元旦晚会同学们排练了舞蹈和合唱等精彩节目。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage1Part2Exercises = listOf(
         targetTranslation = "Untuk pesta malam Tahun Baru, siswa berlatih tari dan paduan suara yang memukau.",
         targetHanzi = "为了准备 元旦晚会 同学们排练了 舞蹈和 合唱等 精彩节目",
         targetPinyin = "Wèilezhǔnbèi Yuándànwǎnhuì tóngxuémenpáiliànle wǔdǎohé héchàngděng jīngcǎijiémù",
-        wordChips = listOf("为了准备:Wèilezhǔnbèi", "元旦晚会:Yuándànwǎnhuì", "同学们排练了:tóngxuémenpáiliànle", "舞蹈和:wǔdǎohé", "合唱等:héchàngděng", "精彩节目:jīngcǎijiémù"),
+        wordChips = listOf("同学们排练了:tóngxuémenpáiliànle", "为了准备:Wèilezhǔnbèi", "舞蹈和:wǔdǎohé", "合唱等:héchàngděng", "元旦晚会:Yuándànwǎnhuì", "精彩节目:jīngcǎijiémù"),
         correctAnswer = "为了准备,元旦晚会,同学们排练了,舞蹈和,合唱等,精彩节目",
         illustrationRes = 0,
         audioToSpeak = "为了准备元旦晚会同学们排练了舞蹈和合唱等精彩节目。"
@@ -278,7 +278,7 @@ val bab47Stage1Part2Exercises = listOf(
         targetTranslation = "Memutar musik ceria saat memasak membuat seluruh dapur penuh suasana gembira.",
         targetHanzi = "做饭时放 一首轻快的 音乐整个 厨房都 充满了 快乐气氛",
         targetPinyin = "Zuòfànshífàng yìshǒuqīngkuàide yīnyuèzhěnggè chúfángdōu chōngmǎnle kuàilèqìfēn",
-        wordChips = listOf("做饭时放:Zuòfànshífàng", "一首轻快的:yìshǒuqīngkuàide", "音乐整个:yīnyuèzhěnggè", "厨房都:chúfángdōu", "充满了:chōngmǎnle", "快乐气氛:kuàilèqìfēn"),
+        wordChips = listOf("快乐气氛:kuàilèqìfēn", "做饭时放:Zuòfànshífàng", "厨房都:chúfángdōu", "充满了:chōngmǎnle", "音乐整个:yīnyuèzhěnggè", "一首轻快的:yìshǒuqīngkuàide"),
         correctAnswer = "做饭时放,一首轻快的,音乐整个,厨房都,充满了,快乐气氛",
         audioToSpeak = "做饭时放一首轻快的音乐整个厨房都充满了快乐气氛。"
     )

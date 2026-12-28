@@ -117,7 +117,7 @@ val bab50Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
         targetTranslation = "Saya baru saja sampai kantor dan duduk.",
         sentenceWithBlank = "Saya baru saja sampai kantor dan duduk. (arti 刚 = ________)",
-        options = listOf("baru saja", "dahulu", "setelah", "kemudian"),
+        options = listOf("baru saja", "kemudian", "setelah", "dahulu"),
         correctAnswer = "baru saja",
         audioToSpeak = "我刚到办公室坐下。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage6Part1Exercises = listOf(
         targetTranslation = "Saya baru saja sampai kantor dan duduk.",
         targetHanzi = "我 刚 到 办公室 坐下",
         targetPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
-        wordChips = listOf("我:Wǒ", "刚:gāng", "到:dào", "办公室:bàngōngshì", "坐下:zuòxià"),
+        wordChips = listOf("刚:gāng", "到:dào", "办公室:bàngōngshì", "坐下:zuòxià", "我:Wǒ"),
         correctAnswer = "我,刚,到,办公室,坐下",
         illustrationRes = 0,
         audioToSpeak = "我刚到办公室坐下。"
@@ -140,7 +140,7 @@ val bab50Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong tunggu sebentar, saya segera tiba.",
         targetHanzi = "请 稍等 我 马上 就到",
         targetPinyin = "Qǐng shāoděng wǒ mǎshàng jiùdào",
-        wordChips = listOf("请:Qǐng", "稍等:shāoděng", "我:wǒ", "马上:mǎshàng", "就到:jiùdào"),
+        wordChips = listOf("稍等:shāoděng", "请:Qǐng", "就到:jiùdào", "我:wǒ", "马上:mǎshàng"),
         correctAnswer = "请,稍等,我,马上,就到",
         audioToSpeak = "请稍等我马上就到。"
     )
@@ -255,7 +255,7 @@ val bab50Stage6Part2Exercises = listOf(
         targetPinyin = "Yǔgānggāng tíngdìmiàn háiyǒudiǎnshīqí zìxíngchē shíyàozhùyì ānquán",
         targetTranslation = "Hujan baru saja reda dan jalan masih agak basah, hati-hati saat bersepeda.",
         sentenceWithBlank = "Hujan baru saja reda dan jalan masih agak basah, hati-hati saat bersepeda. (arti 刚刚 = ________)",
-        options = listOf("baru saja", "dahulu", "setelah", "kemudian"),
+        options = listOf("setelah", "baru saja", "kemudian", "dahulu"),
         correctAnswer = "baru saja",
         audioToSpeak = "雨刚刚停地面还有点湿骑自行车时要注意安全。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage6Part2Exercises = listOf(
         targetTranslation = "Hujan baru saja reda dan jalan masih agak basah, hati-hati saat bersepeda.",
         targetHanzi = "雨刚刚 停地面 还有点湿骑 自行车 时要注意 安全",
         targetPinyin = "Yǔgānggāng tíngdìmiàn háiyǒudiǎnshīqí zìxíngchē shíyàozhùyì ānquán",
-        wordChips = listOf("雨刚刚:Yǔgānggāng", "停地面:tíngdìmiàn", "还有点湿骑:háiyǒudiǎnshīqí", "自行车:zìxíngchē", "时要注意:shíyàozhùyì", "安全:ānquán"),
+        wordChips = listOf("还有点湿骑:háiyǒudiǎnshīqí", "停地面:tíngdìmiàn", "安全:ānquán", "自行车:zìxíngchē", "雨刚刚:Yǔgānggāng", "时要注意:shíyàozhùyì"),
         correctAnswer = "雨刚刚,停地面,还有点湿骑,自行车,时要注意,安全",
         illustrationRes = 0,
         audioToSpeak = "雨刚刚停地面还有点湿骑自行车时要注意安全。"
@@ -278,7 +278,7 @@ val bab50Stage6Part2Exercises = listOf(
         targetTranslation = "Film sebentar lagi dimulai, yuk cepat antre di pintu pemeriksaan tiket.",
         targetHanzi = "电影马上 就要 开场了 咱们快去 检票口 排队吧",
         targetPinyin = "Diànyǐngmǎshàng jiùyào kāichǎngle zánmenkuàiqù jiǎnpiàokǒu páiduìba",
-        wordChips = listOf("电影马上:Diànyǐngmǎshàng", "就要:jiùyào", "开场了:kāichǎngle", "咱们快去:zánmenkuàiqù", "检票口:jiǎnpiàokǒu", "排队吧:páiduìba"),
+        wordChips = listOf("开场了:kāichǎngle", "电影马上:Diànyǐngmǎshàng", "检票口:jiǎnpiàokǒu", "咱们快去:zánmenkuàiqù", "排队吧:páiduìba", "就要:jiùyào"),
         correctAnswer = "电影马上,就要,开场了,咱们快去,检票口,排队吧",
         audioToSpeak = "电影马上就要开场了咱们快去检票口排队吧。"
     )

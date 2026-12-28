@@ -117,7 +117,7 @@ val bab42Stage1Part1Exercises = listOf(
         targetPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
         targetTranslation = "Para rekan kerja bergaul sangat akrab.",
         sentenceWithBlank = "Para rekan kerja bergaul sangat akrab. (arti 办公室 = ________)",
-        options = listOf("ruang kantor", "rekan kerja", "manajer", "hari kerja"),
+        options = listOf("manajer", "ruang kantor", "rekan kerja", "hari kerja"),
         correctAnswer = "ruang kantor",
         audioToSpeak = "同事们相处很融洽。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage1Part1Exercises = listOf(
         targetTranslation = "Para rekan kerja bergaul sangat akrab.",
         targetHanzi = "同事 们 相处 很 融洽",
         targetPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
-        wordChips = listOf("同事:Tóngshì", "们:men", "相处:xiāngchǔ", "很:hěn", "融洽:róngqià"),
+        wordChips = listOf("很:hěn", "们:men", "融洽:róngqià", "相处:xiāngchǔ", "同事:Tóngshì"),
         correctAnswer = "同事,们,相处,很,融洽",
         illustrationRes = 0,
         audioToSpeak = "同事们相处很融洽。"
@@ -140,7 +140,7 @@ val bab42Stage1Part1Exercises = listOf(
         targetTranslation = "Manajer Li sedang berada di dalam kantor.",
         targetHanzi = "李 经理 正在 办公室 里",
         targetPinyin = "Lǐ jīnglǐ zhèngzài bàngōngshì lǐ",
-        wordChips = listOf("李:Lǐ", "经理:jīnglǐ", "正在:zhèngzài", "办公室:bàngōngshì", "里:lǐ"),
+        wordChips = listOf("李:Lǐ", "里:lǐ", "正在:zhèngzài", "办公室:bàngōngshì", "经理:jīnglǐ"),
         correctAnswer = "李,经理,正在,办公室,里",
         audioToSpeak = "李经理正在办公室里。"
     )
@@ -255,7 +255,7 @@ val bab42Stage1Part2Exercises = listOf(
         targetPinyin = "Wǔxiūshíwǒ chánghétóngshì yìqǐqù lóuxià hēbēi kāfēi",
         targetTranslation = "Saat istirahat siang saya sering turun minum kopi bersama rekan kerja.",
         sentenceWithBlank = "Saat istirahat siang saya sering turun minum kopi bersama rekan kerja. (arti 同事 = ________)",
-        options = listOf("rekan kerja", "ruang kantor", "manajer", "hari kerja"),
+        options = listOf("ruang kantor", "manajer", "hari kerja", "rekan kerja"),
         correctAnswer = "rekan kerja",
         audioToSpeak = "午休时我常和同事一起去楼下喝杯咖啡。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage1Part2Exercises = listOf(
         targetTranslation = "Saat istirahat siang saya sering turun minum kopi bersama rekan kerja.",
         targetHanzi = "午休时我 常和同事 一起去 楼下 喝杯 咖啡",
         targetPinyin = "Wǔxiūshíwǒ chánghétóngshì yìqǐqù lóuxià hēbēi kāfēi",
-        wordChips = listOf("午休时我:Wǔxiūshíwǒ", "常和同事:chánghétóngshì", "一起去:yìqǐqù", "楼下:lóuxià", "喝杯:hēbēi", "咖啡:kāfēi"),
+        wordChips = listOf("一起去:yìqǐqù", "午休时我:Wǔxiūshíwǒ", "楼下:lóuxià", "喝杯:hēbēi", "咖啡:kāfēi", "常和同事:chánghétóngshì"),
         correctAnswer = "午休时我,常和同事,一起去,楼下,喝杯,咖啡",
         illustrationRes = 0,
         audioToSpeak = "午休时我常和同事一起去楼下喝杯咖啡。"
@@ -278,7 +278,7 @@ val bab42Stage1Part2Exercises = listOf(
         targetTranslation = "Kantor divisi kami pencahayaannya bagus dan penuh tanaman hijau.",
         targetHanzi = "我们部门 办公室 采光很好 摆满了 绿色 植物",
         targetPinyin = "Wǒmenbùmén bàngōngshì cǎiguānghěnhǎo bǎimǎnle lǜsè zhíwù",
-        wordChips = listOf("我们部门:Wǒmenbùmén", "办公室:bàngōngshì", "采光很好:cǎiguānghěnhǎo", "摆满了:bǎimǎnle", "绿色:lǜsè", "植物:zhíwù"),
+        wordChips = listOf("办公室:bàngōngshì", "我们部门:Wǒmenbùmén", "植物:zhíwù", "绿色:lǜsè", "摆满了:bǎimǎnle", "采光很好:cǎiguānghěnhǎo"),
         correctAnswer = "我们部门,办公室,采光很好,摆满了,绿色,植物",
         audioToSpeak = "我们部门办公室采光很好摆满了绿色植物。"
     )

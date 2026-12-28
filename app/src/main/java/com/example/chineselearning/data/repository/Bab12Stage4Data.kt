@@ -117,7 +117,7 @@ val bab12Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ yòng diànnǎo bàngōng",
         targetTranslation = "Saya bekerja menggunakan komputer.",
         sentenceWithBlank = "Saya bekerja menggunakan komputer. (arti 电脑 = ________)",
-        options = listOf("komputer", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("berangkat kerja", "komputer", "bekerja", "perusahaan"),
         correctAnswer = "komputer",
         audioToSpeak = "我用电脑办公。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage4Part1Exercises = listOf(
         targetTranslation = "Saya bekerja menggunakan komputer.",
         targetHanzi = "我 用 电脑 办公",
         targetPinyin = "Wǒ yòng diànnǎo bàngōng",
-        wordChips = listOf("我:Wǒ", "用:yòng", "电脑:diànnǎo", "办公:bàngōng"),
+        wordChips = listOf("我:Wǒ", "电脑:diànnǎo", "办公:bàngōng", "用:yòng"),
         correctAnswer = "我,用,电脑,办公",
         illustrationRes = 0,
         audioToSpeak = "我用电脑办公。"
@@ -140,7 +140,7 @@ val bab12Stage4Part1Exercises = listOf(
         targetTranslation = "Halo, Bapak Wang.",
         targetHanzi = "王 先生 您 好",
         targetPinyin = "Wáng xiānsheng nín hǎo",
-        wordChips = listOf("王:Wáng", "先生:xiānsheng", "您:nín", "好:hǎo"),
+        wordChips = listOf("王:Wáng", "您:nín", "先生:xiānsheng", "好:hǎo"),
         correctAnswer = "王,先生,您,好",
         audioToSpeak = "王先生您好。"
     )
@@ -255,7 +255,7 @@ val bab12Stage4Part2Exercises = listOf(
         targetPinyin = "Zhètáixīn diànnǎo yùnxíng de fēicháng kuài",
         targetTranslation = "Komputer baru ini berjalan sangat cepat.",
         sentenceWithBlank = "Komputer baru ini berjalan sangat cepat. (arti 电脑 = ________)",
-        options = listOf("komputer", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("perusahaan", "bekerja", "berangkat kerja", "komputer"),
         correctAnswer = "komputer",
         audioToSpeak = "这台新电脑运行得非常快。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage4Part2Exercises = listOf(
         targetTranslation = "Komputer baru ini berjalan sangat cepat.",
         targetHanzi = "这台新 电脑 运行 得 非常 快",
         targetPinyin = "Zhètáixīn diànnǎo yùnxíng de fēicháng kuài",
-        wordChips = listOf("这台新:Zhètáixīn", "电脑:diànnǎo", "运行:yùnxíng", "得:de", "非常:fēicháng", "快:kuài"),
+        wordChips = listOf("得:de", "这台新:Zhètáixīn", "运行:yùnxíng", "快:kuài", "非常:fēicháng", "电脑:diànnǎo"),
         correctAnswer = "这台新,电脑,运行,得,非常,快",
         illustrationRes = 0,
         audioToSpeak = "这台新电脑运行得非常快。"
@@ -278,7 +278,7 @@ val bab12Stage4Part2Exercises = listOf(
         targetTranslation = "Permisi, apakah Bapak Li sekarang ada di ruang kantor?",
         targetHanzi = "请问李 先生 现在 在 办公室 吗",
         targetPinyin = "QǐngwènLǐ xiānsheng xiànzài zài bàngōngshì ma",
-        wordChips = listOf("请问李:QǐngwènLǐ", "先生:xiānsheng", "现在:xiànzài", "在:zài", "办公室:bàngōngshì", "吗:ma"),
+        wordChips = listOf("办公室:bàngōngshì", "现在:xiànzài", "在:zài", "请问李:QǐngwènLǐ", "先生:xiānsheng", "吗:ma"),
         correctAnswer = "请问李,先生,现在,在,办公室,吗",
         audioToSpeak = "请问李先生现在在办公室吗。"
     )

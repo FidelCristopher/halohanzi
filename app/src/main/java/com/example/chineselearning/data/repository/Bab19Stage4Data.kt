@@ -117,7 +117,7 @@ val bab19Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐng lái yì bēi nǎichá",
         targetTranslation = "Tolong satu gelas teh susu.",
         sentenceWithBlank = "Tolong satu gelas teh susu. (arti 奶茶 = ________)",
-        options = listOf("teh susu", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("daging", "rumah makan", "teh susu", "memesan (makanan)"),
         correctAnswer = "teh susu",
         audioToSpeak = "请来一杯奶茶。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong satu gelas teh susu.",
         targetHanzi = "请 来 一 杯 奶茶",
         targetPinyin = "Qǐng lái yì bēi nǎichá",
-        wordChips = listOf("请:Qǐng", "来:lái", "一:yì", "杯:bēi", "奶茶:nǎichá"),
+        wordChips = listOf("来:lái", "奶茶:nǎichá", "请:Qǐng", "一:yì", "杯:bēi"),
         correctAnswer = "请,来,一,杯,奶茶",
         illustrationRes = 0,
         audioToSpeak = "请来一杯奶茶。"
@@ -140,7 +140,7 @@ val bab19Stage4Part1Exercises = listOf(
         targetTranslation = "Pagi hari minum secangkir kopi panas.",
         targetHanzi = "早上 喝 杯 热 咖啡",
         targetPinyin = "Zǎoshang hē bēi rè kāfēi",
-        wordChips = listOf("早上:Zǎoshang", "喝:hē", "杯:bēi", "热:rè", "咖啡:kāfēi"),
+        wordChips = listOf("热:rè", "喝:hē", "咖啡:kāfēi", "杯:bēi", "早上:Zǎoshang"),
         correctAnswer = "早上,喝,杯,热,咖啡",
         audioToSpeak = "早上喝杯热咖啡。"
     )
@@ -255,7 +255,7 @@ val bab19Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèbēi nǎichá qǐngbāng wǒzuò shǎotáng de",
         targetTranslation = "Teh susu ini tolong buatkan yang sedikit gula.",
         sentenceWithBlank = "Teh susu ini tolong buatkan yang sedikit gula. (arti 奶茶 = ________)",
-        options = listOf("teh susu", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("rumah makan", "teh susu", "memesan (makanan)", "daging"),
         correctAnswer = "teh susu",
         audioToSpeak = "这杯奶茶请帮我做少糖的。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage4Part2Exercises = listOf(
         targetTranslation = "Teh susu ini tolong buatkan yang sedikit gula.",
         targetHanzi = "这杯 奶茶 请帮 我做 少糖 的",
         targetPinyin = "Zhèbēi nǎichá qǐngbāng wǒzuò shǎotáng de",
-        wordChips = listOf("这杯:Zhèbēi", "奶茶:nǎichá", "请帮:qǐngbāng", "我做:wǒzuò", "少糖:shǎotáng", "的:de"),
+        wordChips = listOf("少糖:shǎotáng", "我做:wǒzuò", "的:de", "请帮:qǐngbāng", "奶茶:nǎichá", "这杯:Zhèbēi"),
         correctAnswer = "这杯,奶茶,请帮,我做,少糖,的",
         illustrationRes = 0,
         audioToSpeak = "这杯奶茶请帮我做少糖的。"
@@ -278,7 +278,7 @@ val bab19Stage4Part2Exercises = listOf(
         targetTranslation = "Kopi seduh manual Indonesia aromanya sangat harum.",
         targetHanzi = "印尼的 手冲 咖啡 香气 非常 浓郁",
         targetPinyin = "Yìnníde shǒuchōng kāfēi xiāngqì fēicháng nóngyù",
-        wordChips = listOf("印尼的:Yìnníde", "手冲:shǒuchōng", "咖啡:kāfēi", "香气:xiāngqì", "非常:fēicháng", "浓郁:nóngyù"),
+        wordChips = listOf("印尼的:Yìnníde", "非常:fēicháng", "咖啡:kāfēi", "浓郁:nóngyù", "手冲:shǒuchōng", "香气:xiāngqì"),
         correctAnswer = "印尼的,手冲,咖啡,香气,非常,浓郁",
         audioToSpeak = "印尼的手冲咖啡香气非常浓郁。"
     )

@@ -117,7 +117,7 @@ val bab4Stage7Part1Exercises = listOf(
         targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
         targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
         sentenceWithBlank = "Apakah kamu ada waktu akhir pekan ini? (arti 时间 = ________)",
-        options = listOf("waktu", "hari ini", "besok", "kemarin"),
+        options = listOf("kemarin", "waktu", "besok", "hari ini"),
         correctAnswer = "waktu",
         audioToSpeak = "你周末有时间吗。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage7Part1Exercises = listOf(
         targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
         targetHanzi = "你 周末 有 时间 吗",
         targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
-        wordChips = listOf("你:Nǐ", "周末:zhōumò", "有:yǒu", "时间:shíjiān", "吗:ma"),
+        wordChips = listOf("时间:shíjiān", "你:Nǐ", "有:yǒu", "吗:ma", "周末:zhōumò"),
         correctAnswer = "你,周末,有,时间,吗",
         illustrationRes = 0,
         audioToSpeak = "你周末有时间吗。"
@@ -140,7 +140,7 @@ val bab4Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong tunggu saya lima menit.",
         targetHanzi = "请 等 我 五 分钟",
         targetPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
-        wordChips = listOf("请:Qǐng", "等:děng", "我:wǒ", "五:wǔ", "分钟:fēnzhōng"),
+        wordChips = listOf("请:Qǐng", "分钟:fēnzhōng", "我:wǒ", "五:wǔ", "等:děng"),
         correctAnswer = "请,等,我,五,分钟",
         audioToSpeak = "请等我五分钟。"
     )
@@ -255,7 +255,7 @@ val bab4Stage7Part2Exercises = listOf(
         targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
         targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
         sentenceWithBlank = "Kapan kamu ada waktu luang makan bersama? (arti 时候 = ________)",
-        options = listOf("ketika", "hari ini", "besok", "kemarin"),
+        options = listOf("kemarin", "hari ini", "ketika", "besok"),
         correctAnswer = "ketika",
         audioToSpeak = "你什么时候有空一起吃饭。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage7Part2Exercises = listOf(
         targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
         targetHanzi = "你 什么 时候 有空 一起 吃饭",
         targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
-        wordChips = listOf("你:Nǐ", "什么:shénme", "时候:shíhou", "有空:yǒukòng", "一起:yìqǐ", "吃饭:chīfàn"),
+        wordChips = listOf("有空:yǒukòng", "吃饭:chīfàn", "一起:yìqǐ", "什么:shénme", "你:Nǐ", "时候:shíhou"),
         correctAnswer = "你,什么,时候,有空,一起,吃饭",
         illustrationRes = 0,
         audioToSpeak = "你什么时候有空一起吃饭。"
@@ -278,7 +278,7 @@ val bab4Stage7Part2Exercises = listOf(
         targetTranslation = "Jalan kaki ke stasiun MRT hanya butuh sepuluh menit.",
         targetHanzi = "走路 去 地铁站 只要 十 分钟",
         targetPinyin = "Zǒulù qù dìtiězhàn zhǐyào shí fēnzhōng",
-        wordChips = listOf("走路:Zǒulù", "去:qù", "地铁站:dìtiězhàn", "只要:zhǐyào", "十:shí", "分钟:fēnzhōng"),
+        wordChips = listOf("地铁站:dìtiězhàn", "只要:zhǐyào", "走路:Zǒulù", "去:qù", "十:shí", "分钟:fēnzhōng"),
         correctAnswer = "走路,去,地铁站,只要,十,分钟",
         audioToSpeak = "走路去地铁站只要十分钟。"
     )

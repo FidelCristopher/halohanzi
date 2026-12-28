@@ -117,7 +117,7 @@ val bab4Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
         targetTranslation = "Saya sudah di Tiongkok dua tahun.",
         sentenceWithBlank = "Saya sudah di Tiongkok dua tahun. (arti 年 = ________)",
-        options = listOf("tahun", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "tahun", "hari ini", "kemarin"),
         correctAnswer = "tahun",
         audioToSpeak = "我来中国两年。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sudah di Tiongkok dua tahun.",
         targetHanzi = "我 来 中国 两 年",
         targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
-        wordChips = listOf("我:Wǒ", "来:lái", "中国:Zhōngguó", "两:liǎng", "年:nián"),
+        wordChips = listOf("我:Wǒ", "年:nián", "来:lái", "两:liǎng", "中国:Zhōngguó"),
         correctAnswer = "我,来,中国,两,年",
         illustrationRes = 0,
         audioToSpeak = "我来中国两年。"
@@ -140,7 +140,7 @@ val bab4Stage3Part1Exercises = listOf(
         targetTranslation = "Tahun depan saya akan lulus.",
         targetHanzi = "明年 我 想 毕业",
         targetPinyin = "Míngnián wǒ xiǎng bìyè",
-        wordChips = listOf("明年:Míngnián", "我:wǒ", "想:xiǎng", "毕业:bìyè"),
+        wordChips = listOf("想:xiǎng", "我:wǒ", "明年:Míngnián", "毕业:bìyè"),
         correctAnswer = "明年,我,想,毕业",
         audioToSpeak = "明年我想毕业。"
     )
@@ -255,7 +255,7 @@ val bab4Stage3Part2Exercises = listOf(
         targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
         targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
         sentenceWithBlank = "Musim panas tahun ini sedikit lebih panas dari biasanya. (arti 今年 = ________)",
-        options = listOf("tahun ini", "hari ini", "besok", "kemarin"),
+        options = listOf("kemarin", "tahun ini", "hari ini", "besok"),
         correctAnswer = "tahun ini",
         audioToSpeak = "今年夏天比往年热一点。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage3Part2Exercises = listOf(
         targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
         targetHanzi = "今年 夏天 比 往年 热 一点",
         targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
-        wordChips = listOf("今年:Jīnnián", "夏天:xiàtiān", "比:bǐ", "往年:wǎngnián", "热:rè", "一点:yìdiǎn"),
+        wordChips = listOf("往年:wǎngnián", "热:rè", "今年:Jīnnián", "比:bǐ", "夏天:xiàtiān", "一点:yìdiǎn"),
         correctAnswer = "今年,夏天,比,往年,热,一点",
         illustrationRes = 0,
         audioToSpeak = "今年夏天比往年热一点。"
@@ -278,7 +278,7 @@ val bab4Stage3Part2Exercises = listOf(
         targetTranslation = "Musim semi tahun depan saya berencana wisata ke Beijing.",
         targetHanzi = "明年 春天我 打算 去 北京 旅游",
         targetPinyin = "Míngnián chūntiānwǒ dǎsuàn qù Běijīng lǚyóu",
-        wordChips = listOf("明年:Míngnián", "春天我:chūntiānwǒ", "打算:dǎsuàn", "去:qù", "北京:Běijīng", "旅游:lǚyóu"),
+        wordChips = listOf("北京:Běijīng", "春天我:chūntiānwǒ", "明年:Míngnián", "打算:dǎsuàn", "旅游:lǚyóu", "去:qù"),
         correctAnswer = "明年,春天我,打算,去,北京,旅游",
         audioToSpeak = "明年春天我打算去北京旅游。"
     )

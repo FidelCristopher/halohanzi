@@ -117,7 +117,7 @@ val bab2Stage3Part1Exercises = listOf(
         targetPinyin = "Tā shì wǒ nǚpéngyou",
         targetTranslation = "Dia adalah pacar perempuan saya.",
         sentenceWithBlank = "Dia adalah pacar perempuan saya. (arti 女朋友 = ________)",
-        options = listOf("pacar perempuan", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman sekelas", "pacar perempuan", "teman", "akhiran jamak"),
         correctAnswer = "pacar perempuan",
         audioToSpeak = "她是我女朋友。"
     ),
@@ -128,7 +128,7 @@ val bab2Stage3Part1Exercises = listOf(
         targetTranslation = "Dia adalah pacar perempuan saya.",
         targetHanzi = "她 是 我 女朋友",
         targetPinyin = "Tā shì wǒ nǚpéngyou",
-        wordChips = listOf("她:Tā", "是:shì", "我:wǒ", "女朋友:nǚpéngyou"),
+        wordChips = listOf("我:wǒ", "是:shì", "她:Tā", "女朋友:nǚpéngyou"),
         correctAnswer = "她,是,我,女朋友",
         illustrationRes = 0,
         audioToSpeak = "她是我女朋友。"
@@ -140,7 +140,7 @@ val bab2Stage3Part1Exercises = listOf(
         targetTranslation = "Kami adalah rekan sekantor.",
         targetHanzi = "我们 是 公司 同事",
         targetPinyin = "Wǒmen shì gōngsī tóngshì",
-        wordChips = listOf("我们:Wǒmen", "是:shì", "公司:gōngsī", "同事:tóngshì"),
+        wordChips = listOf("我们:Wǒmen", "公司:gōngsī", "是:shì", "同事:tóngshì"),
         correctAnswer = "我们,是,公司,同事",
         audioToSpeak = "我们是公司同事。"
     )
@@ -255,7 +255,7 @@ val bab2Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒ nǚpéngyou hěn xǐhuan hē nǎichá",
         targetTranslation = "Pacar saya sangat suka minum teh susu.",
         sentenceWithBlank = "Pacar saya sangat suka minum teh susu. (arti 女朋友 = ________)",
-        options = listOf("pacar perempuan", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("akhiran jamak", "teman", "pacar perempuan", "teman sekelas"),
         correctAnswer = "pacar perempuan",
         audioToSpeak = "我女朋友很喜欢喝奶茶。"
     ),
@@ -266,7 +266,7 @@ val bab2Stage3Part2Exercises = listOf(
         targetTranslation = "Pacar saya sangat suka minum teh susu.",
         targetHanzi = "我 女朋友 很 喜欢 喝 奶茶",
         targetPinyin = "Wǒ nǚpéngyou hěn xǐhuan hē nǎichá",
-        wordChips = listOf("我:Wǒ", "女朋友:nǚpéngyou", "很:hěn", "喜欢:xǐhuan", "喝:hē", "奶茶:nǎichá"),
+        wordChips = listOf("喝:hē", "女朋友:nǚpéngyou", "喜欢:xǐhuan", "很:hěn", "我:Wǒ", "奶茶:nǎichá"),
         correctAnswer = "我,女朋友,很,喜欢,喝,奶茶",
         illustrationRes = 0,
         audioToSpeak = "我女朋友很喜欢喝奶茶。"
@@ -278,7 +278,7 @@ val bab2Stage3Part2Exercises = listOf(
         targetTranslation = "Siang ini saya makan siang bersama rekan kerja.",
         targetHanzi = "中午 我和 同事 一起 吃 午饭",
         targetPinyin = "Zhōngwǔ wǒhé tóngshì yìqǐ chī wǔfàn",
-        wordChips = listOf("中午:Zhōngwǔ", "我和:wǒhé", "同事:tóngshì", "一起:yìqǐ", "吃:chī", "午饭:wǔfàn"),
+        wordChips = listOf("我和:wǒhé", "一起:yìqǐ", "中午:Zhōngwǔ", "同事:tóngshì", "午饭:wǔfàn", "吃:chī"),
         correctAnswer = "中午,我和,同事,一起,吃,午饭",
         audioToSpeak = "中午我和同事一起吃午饭。"
     )

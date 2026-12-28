@@ -117,7 +117,7 @@ val bab20Stage2Part1Exercises = listOf(
         targetPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
         targetTranslation = "Persimpangan berikutnya belok kanan.",
         sentenceWithBlank = "Persimpangan berikutnya belok kanan. (arti 右 = ________)",
-        options = listOf("kanan", "kiri", "sebelah kiri", "sebelah kanan"),
+        options = listOf("sebelah kiri", "kiri", "kanan", "sebelah kanan"),
         correctAnswer = "kanan",
         audioToSpeak = "下个路口往右拐。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage2Part1Exercises = listOf(
         targetTranslation = "Persimpangan berikutnya belok kanan.",
         targetHanzi = "下个 路口 往 右 拐",
         targetPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
-        wordChips = listOf("下个:Xiàgè", "路口:lùkǒu", "往:wǎng", "右:yòu", "拐:guǎi"),
+        wordChips = listOf("右:yòu", "拐:guǎi", "往:wǎng", "路口:lùkǒu", "下个:Xiàgè"),
         correctAnswer = "下个,路口,往,右,拐",
         illustrationRes = 0,
         audioToSpeak = "下个路口往右拐。"
@@ -140,7 +140,7 @@ val bab20Stage2Part1Exercises = listOf(
         targetTranslation = "Apotek ada di sebelah kanan supermarket.",
         targetHanzi = "药店 在 超市 右边",
         targetPinyin = "Yàodiàn zài chāoshì yòubian",
-        wordChips = listOf("药店:Yàodiàn", "在:zài", "超市:chāoshì", "右边:yòubian"),
+        wordChips = listOf("药店:Yàodiàn", "右边:yòubian", "超市:chāoshì", "在:zài"),
         correctAnswer = "药店,在,超市,右边",
         audioToSpeak = "药店在超市右边。"
     )
@@ -255,7 +255,7 @@ val bab20Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒ xíguàn yòngyòu shǒu xiě Hànzì",
         targetTranslation = "Saya terbiasa menulis aksara Hanzi dengan tangan kanan.",
         sentenceWithBlank = "Saya terbiasa menulis aksara Hanzi dengan tangan kanan. (arti 右 = ________)",
-        options = listOf("kanan", "kiri", "sebelah kiri", "sebelah kanan"),
+        options = listOf("sebelah kiri", "kanan", "kiri", "sebelah kanan"),
         correctAnswer = "kanan",
         audioToSpeak = "我习惯用右手写汉字。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage2Part2Exercises = listOf(
         targetTranslation = "Saya terbiasa menulis aksara Hanzi dengan tangan kanan.",
         targetHanzi = "我 习惯 用右 手 写 汉字",
         targetPinyin = "Wǒ xíguàn yòngyòu shǒu xiě Hànzì",
-        wordChips = listOf("我:Wǒ", "习惯:xíguàn", "用右:yòngyòu", "手:shǒu", "写:xiě", "汉字:Hànzì"),
+        wordChips = listOf("习惯:xíguàn", "汉字:Hànzì", "手:shǒu", "写:xiě", "用右:yòngyòu", "我:Wǒ"),
         correctAnswer = "我,习惯,用右,手,写,汉字",
         illustrationRes = 0,
         audioToSpeak = "我习惯用右手写汉字。"
@@ -278,7 +278,7 @@ val bab20Stage2Part2Exercises = listOf(
         targetTranslation = "Di sebelah kanan gerbang sekolah baru buka sebuah kafe.",
         targetHanzi = "校门口 右边 新开 了一 家 咖啡馆",
         targetPinyin = "Xiàoménkǒu yòubian xīnkāi leyì jiā kāfēiguǎn",
-        wordChips = listOf("校门口:Xiàoménkǒu", "右边:yòubian", "新开:xīnkāi", "了一:leyì", "家:jiā", "咖啡馆:kāfēiguǎn"),
+        wordChips = listOf("了一:leyì", "咖啡馆:kāfēiguǎn", "家:jiā", "右边:yòubian", "校门口:Xiàoménkǒu", "新开:xīnkāi"),
         correctAnswer = "校门口,右边,新开,了一,家,咖啡馆",
         audioToSpeak = "校门口右边新开了一家咖啡馆。"
     )

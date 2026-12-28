@@ -117,7 +117,7 @@ val bab42Stage3Part1Exercises = listOf(
         targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
         targetTranslation = "Semua orang setuju dengan rencana ini.",
         sentenceWithBlank = "Semua orang setuju dengan rencana ini. (arti 会 = ________)",
-        options = listOf("bisa", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("rekan kerja", "bisa", "ruang kantor", "manajer"),
         correctAnswer = "bisa",
         audioToSpeak = "大家都同意这个方案。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage3Part1Exercises = listOf(
         targetTranslation = "Semua orang setuju dengan rencana ini.",
         targetHanzi = "大家 都 同意 这个 方案",
         targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
-        wordChips = listOf("大家:Dàjiā", "都:dōu", "同意:tóngyì", "这个:zhègè", "方案:fāngàn"),
+        wordChips = listOf("都:dōu", "方案:fāngàn", "同意:tóngyì", "大家:Dàjiā", "这个:zhègè"),
         correctAnswer = "大家,都,同意,这个,方案",
         illustrationRes = 0,
         audioToSpeak = "大家都同意这个方案。"
@@ -140,7 +140,7 @@ val bab42Stage3Part1Exercises = listOf(
         targetTranslation = "Saya memutuskan menerima pekerjaan ini.",
         targetHanzi = "我 决定 接受 这份 工作",
         targetPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
-        wordChips = listOf("我:Wǒ", "决定:juédìng", "接受:jiēshòu", "这份:zhèfèn", "工作:gōngzuò"),
+        wordChips = listOf("接受:jiēshòu", "我:Wǒ", "工作:gōngzuò", "这份:zhèfèn", "决定:juédìng"),
         correctAnswer = "我,决定,接受,这份,工作",
         audioToSpeak = "我决定接受这份工作。"
     )
@@ -255,7 +255,7 @@ val bab42Stage3Part2Exercises = listOf(
         targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
         targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
         sentenceWithBlank = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan. (arti 同意 = ________)",
-        options = listOf("setuju", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("setuju", "manajer", "ruang kantor", "rekan kerja"),
         correctAnswer = "setuju",
         audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
         targetHanzi = "经过认真 讨论团队 最终决定 下周 启动新 项目",
         targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
-        wordChips = listOf("经过认真:Jīngguòrènzhēn", "讨论团队:tǎolùntuánduì", "最终决定:zuìzhōngjuédìng", "下周:xiàzhōu", "启动新:qǐdòngxīn", "项目:xiàngmù"),
+        wordChips = listOf("启动新:qǐdòngxīn", "项目:xiàngmù", "讨论团队:tǎolùntuánduì", "经过认真:Jīngguòrènzhēn", "最终决定:zuìzhōngjuédìng", "下周:xiàzhōu"),
         correctAnswer = "经过认真,讨论团队,最终决定,下周,启动新,项目",
         illustrationRes = 0,
         audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"
@@ -278,7 +278,7 @@ val bab42Stage3Part2Exercises = listOf(
         targetTranslation = "Percayalah asalkan kompak bekerja sama kita pasti akan mencapai target.",
         targetHanzi = "相信只要 齐心协力 我们 一定会 圆满实现 目标",
         targetPinyin = "Xiāngxìnzhǐyào qíxīnxiélì wǒmen yídìnghuì yuánmǎnshíxiàn mùbiāo",
-        wordChips = listOf("相信只要:Xiāngxìnzhǐyào", "齐心协力:qíxīnxiélì", "我们:wǒmen", "一定会:yídìnghuì", "圆满实现:yuánmǎnshíxiàn", "目标:mùbiāo"),
+        wordChips = listOf("目标:mùbiāo", "相信只要:Xiāngxìnzhǐyào", "圆满实现:yuánmǎnshíxiàn", "一定会:yídìnghuì", "齐心协力:qíxīnxiélì", "我们:wǒmen"),
         correctAnswer = "相信只要,齐心协力,我们,一定会,圆满实现,目标",
         audioToSpeak = "相信只要齐心协力我们一定会圆满实现目标。"
     )

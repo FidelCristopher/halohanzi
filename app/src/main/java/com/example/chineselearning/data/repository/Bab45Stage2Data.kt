@@ -117,7 +117,7 @@ val bab45Stage2Part1Exercises = listOf(
         targetPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
         targetTranslation = "Banyak minum air hangat untuk mencegah flu.",
         sentenceWithBlank = "Banyak minum air hangat untuk mencegah flu. (arti 健康 = ________)",
-        options = listOf("sehat", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("sehat", "keluar RS (sembuh)", "pasien", "rawat inap"),
         correctAnswer = "sehat",
         audioToSpeak = "多喝温水预防感冒。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage2Part1Exercises = listOf(
         targetTranslation = "Banyak minum air hangat untuk mencegah flu.",
         targetHanzi = "多 喝 温水 预防 感冒",
         targetPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
-        wordChips = listOf("多:Duō", "喝:hē", "温水:wēnshuǐ", "预防:yùfáng", "感冒:gǎnmào"),
+        wordChips = listOf("喝:hē", "预防:yùfáng", "多:Duō", "感冒:gǎnmào", "温水:wēnshuǐ"),
         correctAnswer = "多,喝,温水,预防,感冒",
         illustrationRes = 0,
         audioToSpeak = "多喝温水预防感冒。"
@@ -140,7 +140,7 @@ val bab45Stage2Part1Exercises = listOf(
         targetTranslation = "Kesehatan tubuh lebih penting daripada apa pun.",
         targetHanzi = "身体 健康比 什么 都 重要",
         targetPinyin = "Shēntǐ jiànkāngbǐ shénme dōu zhòngyào",
-        wordChips = listOf("身体:Shēntǐ", "健康比:jiànkāngbǐ", "什么:shénme", "都:dōu", "重要:zhòngyào"),
+        wordChips = listOf("什么:shénme", "都:dōu", "重要:zhòngyào", "健康比:jiànkāngbǐ", "身体:Shēntǐ"),
         correctAnswer = "身体,健康比,什么,都,重要",
         audioToSpeak = "身体健康比什么都重要。"
     )
@@ -255,7 +255,7 @@ val bab45Stage2Part2Exercises = listOf(
         targetPinyin = "Rúguǒgǎnmào bànsuíchíxù fāshāo yídìngyào jíshíqù yīyuànjiùzhěn",
         targetTranslation = "Jika flu disertai demam berkepanjangan wajib segera periksa ke rumah sakit.",
         sentenceWithBlank = "Jika flu disertai demam berkepanjangan wajib segera periksa ke rumah sakit. (arti 发烧 = ________)",
-        options = listOf("demam tinggi", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("rawat inap", "demam tinggi", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "demam tinggi",
         audioToSpeak = "如果感冒伴随持续发烧一定要及时去医院就诊。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage2Part2Exercises = listOf(
         targetTranslation = "Jika flu disertai demam berkepanjangan wajib segera periksa ke rumah sakit.",
         targetHanzi = "如果感冒 伴随持续 发烧 一定要 及时去 医院就诊",
         targetPinyin = "Rúguǒgǎnmào bànsuíchíxù fāshāo yídìngyào jíshíqù yīyuànjiùzhěn",
-        wordChips = listOf("如果感冒:Rúguǒgǎnmào", "伴随持续:bànsuíchíxù", "发烧:fāshāo", "一定要:yídìngyào", "及时去:jíshíqù", "医院就诊:yīyuànjiùzhěn"),
+        wordChips = listOf("如果感冒:Rúguǒgǎnmào", "伴随持续:bànsuíchíxù", "发烧:fāshāo", "一定要:yídìngyào", "医院就诊:yīyuànjiùzhěn", "及时去:jíshíqù"),
         correctAnswer = "如果感冒,伴随持续,发烧,一定要,及时去,医院就诊",
         illustrationRes = 0,
         audioToSpeak = "如果感冒伴随持续发烧一定要及时去医院就诊。"
@@ -278,7 +278,7 @@ val bab45Stage2Part2Exercises = listOf(
         targetTranslation = "Jadwal tidur teratur dan olahraga secukupnya adalah cara terbaik menjaga kesehatan.",
         targetHanzi = "规律作息和 适量 运动是 保持身体 健康的 最好方式",
         targetPinyin = "Guīlǜzuòxīhé shìliàng yùndòngshì bǎochíshēntǐ jiànkāngde zuìhǎofāngshì",
-        wordChips = listOf("规律作息和:Guīlǜzuòxīhé", "适量:shìliàng", "运动是:yùndòngshì", "保持身体:bǎochíshēntǐ", "健康的:jiànkāngde", "最好方式:zuìhǎofāngshì"),
+        wordChips = listOf("运动是:yùndòngshì", "适量:shìliàng", "保持身体:bǎochíshēntǐ", "规律作息和:Guīlǜzuòxīhé", "健康的:jiànkāngde", "最好方式:zuìhǎofāngshì"),
         correctAnswer = "规律作息和,适量,运动是,保持身体,健康的,最好方式",
         audioToSpeak = "规律作息和适量运动是保持身体健康的最好方式。"
     )

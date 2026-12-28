@@ -134,7 +134,7 @@ val bab110Stage1Part1Exercises = listOf(
         targetTranslation = "Ibu mencium bayi sebentar.",
         targetHanzi = "妈妈 亲 了 一下 宝宝。",
         targetPinyin = "Māma qīn le yīxià bǎobao.",
-        wordChips = listOf("妈妈:Māma", "亲:qīn", "了:le", "一下:yīxià", "宝宝。:bǎobao."),
+        wordChips = listOf("一下:yīxià", "妈妈:Māma", "了:le", "亲:qīn", "宝宝。:bǎobao."),
         correctAnswer = "妈妈,亲,了,一下,宝宝。",
         audioToSpeak = "妈妈亲了一下宝宝。"
     )
@@ -255,7 +255,7 @@ val bab110Stage1Part2Exercises = listOf(
         targetTranslation = "Saat Tahun Baru sanak saudara dan sahabat semua datang.",
         targetHanzi = "过年 时 亲朋好友 都 来 了。",
         targetPinyin = "Guònián shí qīnpénghǎoyǒu dōu lái le.",
-        wordChips = listOf("过年:Guònián", "时:shí", "亲朋好友:qīnpénghǎoyǒu", "都:dōu", "来:lái", "了。:le."),
+        wordChips = listOf("亲朋好友:qīnpénghǎoyǒu", "来:lái", "都:dōu", "过年:Guònián", "了。:le.", "时:shí"),
         correctAnswer = "过年,时,亲朋好友,都,来,了。",
         illustrationRes = 0,
         audioToSpeak = "过年时亲朋好友都来了。"
@@ -268,7 +268,7 @@ val bab110Stage1Part2Exercises = listOf(
         targetTranslation = "Keluarga di jauh mengirimi kami hadiah.",
         targetHanzi = "远方 亲人 给 我们 寄 礼物。",
         targetPinyin = "Yuǎnfāng qīnrén gěi wǒmen jì lǐwù.",
-        wordChips = listOf("远方:Yuǎnfāng", "亲人:qīnrén", "给:gěi", "我们:wǒmen", "寄:jì", "礼物。:lǐwù."),
+        wordChips = listOf("礼物。:lǐwù.", "寄:jì", "给:gěi", "亲人:qīnrén", "远方:Yuǎnfāng", "我们:wǒmen"),
         correctAnswer = "远方,亲人,给,我们,寄,礼物。",
         audioToSpeak = "远方亲人给我们寄礼物。"
     )

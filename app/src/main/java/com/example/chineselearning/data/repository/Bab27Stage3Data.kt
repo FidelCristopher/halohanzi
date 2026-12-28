@@ -117,7 +117,7 @@ val bab27Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
         targetTranslation = "Saya suka mencari materi di internet.",
         sentenceWithBlank = "Saya suka mencari materi di internet. (arti 上网 = ________)",
-        options = listOf("berselancar internet", "hobi", "melukis", "bunga"),
+        options = listOf("melukis", "hobi", "bunga", "berselancar internet"),
         correctAnswer = "berselancar internet",
         audioToSpeak = "我喜欢上网查资料。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage3Part1Exercises = listOf(
         targetTranslation = "Saya suka mencari materi di internet.",
         targetHanzi = "我 喜欢 上网 查 资料",
         targetPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "上网:shàngwǎng", "查:chá", "资料:zīliào"),
+        wordChips = listOf("喜欢:xǐhuan", "资料:zīliào", "查:chá", "上网:shàngwǎng", "我:Wǒ"),
         correctAnswer = "我,喜欢,上网,查,资料",
         illustrationRes = 0,
         audioToSpeak = "我喜欢上网查资料。"
@@ -140,7 +140,7 @@ val bab27Stage3Part1Exercises = listOf(
         targetTranslation = "Belanja online sangat praktis.",
         targetHanzi = "网上 买 东西 很 方便",
         targetPinyin = "Wǎngshang mǎi dōngxi hěn fāngbiàn",
-        wordChips = listOf("网上:Wǎngshang", "买:mǎi", "东西:dōngxi", "很:hěn", "方便:fāngbiàn"),
+        wordChips = listOf("方便:fāngbiàn", "买:mǎi", "东西:dōngxi", "网上:Wǎngshang", "很:hěn"),
         correctAnswer = "网上,买,东西,很,方便",
         audioToSpeak = "网上买东西很方便。"
     )
@@ -255,7 +255,7 @@ val bab27Stage3Part2Exercises = listOf(
         targetPinyin = "Wǎnshangshàngwǎng shíjiān biétàicháng zhùyì bǎohù shìlì",
         targetTranslation = "Malam hari jangan terlalu lama internetan, jaga kesehatan mata.",
         sentenceWithBlank = "Malam hari jangan terlalu lama internetan, jaga kesehatan mata. (arti 上网 = ________)",
-        options = listOf("berselancar internet", "hobi", "melukis", "bunga"),
+        options = listOf("bunga", "hobi", "melukis", "berselancar internet"),
         correctAnswer = "berselancar internet",
         audioToSpeak = "晚上上网时间别太长注意保护视力。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage3Part2Exercises = listOf(
         targetTranslation = "Malam hari jangan terlalu lama internetan, jaga kesehatan mata.",
         targetHanzi = "晚上上网 时间 别太长 注意 保护 视力",
         targetPinyin = "Wǎnshangshàngwǎng shíjiān biétàicháng zhùyì bǎohù shìlì",
-        wordChips = listOf("晚上上网:Wǎnshangshàngwǎng", "时间:shíjiān", "别太长:biétàicháng", "注意:zhùyì", "保护:bǎohù", "视力:shìlì"),
+        wordChips = listOf("注意:zhùyì", "别太长:biétàicháng", "晚上上网:Wǎnshangshàngwǎng", "视力:shìlì", "保护:bǎohù", "时间:shíjiān"),
         correctAnswer = "晚上上网,时间,别太长,注意,保护,视力",
         illustrationRes = 0,
         audioToSpeak = "晚上上网时间别太长注意保护视力。"
@@ -278,7 +278,7 @@ val bab27Stage3Part2Exercises = listOf(
         targetTranslation = "Saya memesan dua tiket bioskop akhir pekan secara online.",
         targetHanzi = "我在 网上 订了 两张 周末的 电影票",
         targetPinyin = "Wǒzài wǎngshang dìngle liǎngzhāng zhōumòde diànyǐngpiào",
-        wordChips = listOf("我在:Wǒzài", "网上:wǎngshang", "订了:dìngle", "两张:liǎngzhāng", "周末的:zhōumòde", "电影票:diànyǐngpiào"),
+        wordChips = listOf("网上:wǎngshang", "两张:liǎngzhāng", "订了:dìngle", "周末的:zhōumòde", "电影票:diànyǐngpiào", "我在:Wǒzài"),
         correctAnswer = "我在,网上,订了,两张,周末的,电影票",
         audioToSpeak = "我在网上订了两张周末的电影票。"
     )

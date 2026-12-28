@@ -117,7 +117,7 @@ val bab43Stage2Part1Exercises = listOf(
         targetPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
         targetTranslation = "Kakek pagi hari suka membaca koran.",
         sentenceWithBlank = "Kakek pagi hari suka membaca koran. (arti 报纸 = ________)",
-        options = listOf("koran cetak", "situs web", "buku elektronik", "headphone"),
+        options = listOf("buku elektronik", "situs web", "headphone", "koran cetak"),
         correctAnswer = "koran cetak",
         audioToSpeak = "爷爷早上爱看报纸。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage2Part1Exercises = listOf(
         targetTranslation = "Kakek pagi hari suka membaca koran.",
         targetHanzi = "爷爷 早上 爱 看 报纸",
         targetPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
-        wordChips = listOf("爷爷:Yéye", "早上:zǎoshang", "爱:ài", "看:kàn", "报纸:bàozhǐ"),
+        wordChips = listOf("报纸:bàozhǐ", "爷爷:Yéye", "早上:zǎoshang", "看:kàn", "爱:ài"),
         correctAnswer = "爷爷,早上,爱,看,报纸",
         illustrationRes = 0,
         audioToSpeak = "爷爷早上爱看报纸。"
@@ -140,7 +140,7 @@ val bab43Stage2Part1Exercises = listOf(
         targetTranslation = "Apakah kamu sudah lihat berita hari ini?",
         targetHanzi = "今天 的 新闻 你看 了吗",
         targetPinyin = "Jīntiān de xīnwén nǐkàn lema",
-        wordChips = listOf("今天:Jīntiān", "的:de", "新闻:xīnwén", "你看:nǐkàn", "了吗:lema"),
+        wordChips = listOf("你看:nǐkàn", "新闻:xīnwén", "今天:Jīntiān", "了吗:lema", "的:de"),
         correctAnswer = "今天,的,新闻,你看,了吗",
         audioToSpeak = "今天的新闻你看了吗。"
     )
@@ -255,7 +255,7 @@ val bab43Stage2Part2Exercises = listOf(
         targetPinyin = "Suīránxiànzài shǒujīkànxīnwén hěnkuàidàn bàbaháishì xǐhuandìng bàozhǐ",
         targetTranslation = "Meski baca berita di ponsel cepat, ayah tetap suka berlangganan koran.",
         sentenceWithBlank = "Meski baca berita di ponsel cepat, ayah tetap suka berlangganan koran. (arti 新闻 = ________)",
-        options = listOf("berita", "situs web", "buku elektronik", "headphone"),
+        options = listOf("situs web", "buku elektronik", "berita", "headphone"),
         correctAnswer = "berita",
         audioToSpeak = "虽然现在手机看新闻很快但爸爸还是喜欢订报纸。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage2Part2Exercises = listOf(
         targetTranslation = "Meski baca berita di ponsel cepat, ayah tetap suka berlangganan koran.",
         targetHanzi = "虽然现在 手机看新闻 很快但 爸爸还是 喜欢订 报纸",
         targetPinyin = "Suīránxiànzài shǒujīkànxīnwén hěnkuàidàn bàbaháishì xǐhuandìng bàozhǐ",
-        wordChips = listOf("虽然现在:Suīránxiànzài", "手机看新闻:shǒujīkànxīnwén", "很快但:hěnkuàidàn", "爸爸还是:bàbaháishì", "喜欢订:xǐhuandìng", "报纸:bàozhǐ"),
+        wordChips = listOf("报纸:bàozhǐ", "爸爸还是:bàbaháishì", "手机看新闻:shǒujīkànxīnwén", "虽然现在:Suīránxiànzài", "喜欢订:xǐhuandìng", "很快但:hěnkuàidàn"),
         correctAnswer = "虽然现在,手机看新闻,很快但,爸爸还是,喜欢订,报纸",
         illustrationRes = 0,
         audioToSpeak = "虽然现在手机看新闻很快但爸爸还是喜欢订报纸。"
@@ -278,7 +278,7 @@ val bab43Stage2Part2Exercises = listOf(
         targetTranslation = "Menerima sepucuk surat tulisan tangan teman lama membuat hati sangat hangat.",
         targetHanzi = "收到老 同学手写 的一 封信我 心里特别 温暖",
         targetPinyin = "Shōudàolǎo tóngxuéshǒuxiě deyì fēngxìnwǒ xīnlǐtèbié wēnnuǎn",
-        wordChips = listOf("收到老:Shōudàolǎo", "同学手写:tóngxuéshǒuxiě", "的一:deyì", "封信我:fēngxìnwǒ", "心里特别:xīnlǐtèbié", "温暖:wēnnuǎn"),
+        wordChips = listOf("温暖:wēnnuǎn", "同学手写:tóngxuéshǒuxiě", "的一:deyì", "封信我:fēngxìnwǒ", "收到老:Shōudàolǎo", "心里特别:xīnlǐtèbié"),
         correctAnswer = "收到老,同学手写,的一,封信我,心里特别,温暖",
         audioToSpeak = "收到老同学手写的一封信我心里特别温暖。"
     )

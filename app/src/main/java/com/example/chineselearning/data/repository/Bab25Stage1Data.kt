@@ -117,7 +117,7 @@ val bab25Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐ xǐhuan shénme yùndòng",
         targetTranslation = "Kamu suka olahraga apa?",
         sentenceWithBlank = "Kamu suka olahraga apa? (arti 运动 = ________)",
-        options = listOf("olahraga", "berlari", "lari pagi", "menendang"),
+        options = listOf("menendang", "lari pagi", "berlari", "olahraga"),
         correctAnswer = "olahraga",
         audioToSpeak = "你喜欢什么运动。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage1Part1Exercises = listOf(
         targetTranslation = "Kamu suka olahraga apa?",
         targetHanzi = "你 喜欢 什么 运动",
         targetPinyin = "Nǐ xǐhuan shénme yùndòng",
-        wordChips = listOf("你:Nǐ", "喜欢:xǐhuan", "什么:shénme", "运动:yùndòng"),
+        wordChips = listOf("喜欢:xǐhuan", "运动:yùndòng", "你:Nǐ", "什么:shénme"),
         correctAnswer = "你,喜欢,什么,运动",
         illustrationRes = 0,
         audioToSpeak = "你喜欢什么运动。"
@@ -140,7 +140,7 @@ val bab25Stage1Part1Exercises = listOf(
         targetTranslation = "Dia berlari sangat cepat.",
         targetHanzi = "他 跑得 非常 快",
         targetPinyin = "Tā pǎode fēicháng kuài",
-        wordChips = listOf("他:Tā", "跑得:pǎode", "非常:fēicháng", "快:kuài"),
+        wordChips = listOf("非常:fēicháng", "快:kuài", "跑得:pǎode", "他:Tā"),
         correctAnswer = "他,跑得,非常,快",
         audioToSpeak = "他跑得非常快。"
     )
@@ -255,7 +255,7 @@ val bab25Stage1Part2Exercises = listOf(
         targetPinyin = "Měitiān jiānchí yùndòngbàn xiǎoshí shēntǐgèng jiànkāng",
         targetTranslation = "Rutin olahraga setengah jam setiap hari membuat tubuh lebih sehat.",
         sentenceWithBlank = "Rutin olahraga setengah jam setiap hari membuat tubuh lebih sehat. (arti 运动 = ________)",
-        options = listOf("olahraga", "berlari", "lari pagi", "menendang"),
+        options = listOf("menendang", "olahraga", "lari pagi", "berlari"),
         correctAnswer = "olahraga",
         audioToSpeak = "每天坚持运动半小时身体更健康。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage1Part2Exercises = listOf(
         targetTranslation = "Rutin olahraga setengah jam setiap hari membuat tubuh lebih sehat.",
         targetHanzi = "每天 坚持 运动半 小时 身体更 健康",
         targetPinyin = "Měitiān jiānchí yùndòngbàn xiǎoshí shēntǐgèng jiànkāng",
-        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "运动半:yùndòngbàn", "小时:xiǎoshí", "身体更:shēntǐgèng", "健康:jiànkāng"),
+        wordChips = listOf("运动半:yùndòngbàn", "健康:jiànkāng", "身体更:shēntǐgèng", "小时:xiǎoshí", "每天:Měitiān", "坚持:jiānchí"),
         correctAnswer = "每天,坚持,运动半,小时,身体更,健康",
         illustrationRes = 0,
         audioToSpeak = "每天坚持运动半小时身体更健康。"
@@ -278,7 +278,7 @@ val bab25Stage1Part2Exercises = listOf(
         targetTranslation = "Sebentar lagi hujan, semua cepat berlari masuk ke dalam.",
         targetHanzi = "快下雨 了大家 赶紧 往 屋里 跑",
         targetPinyin = "Kuàixiàyǔ ledàjiā gǎnjǐn wǎng wūlǐ pǎo",
-        wordChips = listOf("快下雨:Kuàixiàyǔ", "了大家:ledàjiā", "赶紧:gǎnjǐn", "往:wǎng", "屋里:wūlǐ", "跑:pǎo"),
+        wordChips = listOf("屋里:wūlǐ", "快下雨:Kuàixiàyǔ", "往:wǎng", "了大家:ledàjiā", "赶紧:gǎnjǐn", "跑:pǎo"),
         correctAnswer = "快下雨,了大家,赶紧,往,屋里,跑",
         audioToSpeak = "快下雨了大家赶紧往屋里跑。"
     )

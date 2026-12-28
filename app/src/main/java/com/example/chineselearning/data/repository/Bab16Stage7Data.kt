@@ -117,7 +117,7 @@ val bab16Stage7Part1Exercises = listOf(
         targetPinyin = "Dàjiā wǎnshang hǎo ya",
         targetTranslation = "Selamat malam semuanya.",
         sentenceWithBlank = "Selamat malam semuanya. (arti 大家 = ________)",
-        options = listOf("semua orang", "sakit", "berobat", "rumah sakit"),
+        options = listOf("semua orang", "rumah sakit", "sakit", "berobat"),
         correctAnswer = "semua orang",
         audioToSpeak = "大家晚上好呀。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage7Part1Exercises = listOf(
         targetTranslation = "Selamat malam semuanya.",
         targetHanzi = "大家 晚上 好 呀",
         targetPinyin = "Dàjiā wǎnshang hǎo ya",
-        wordChips = listOf("大家:Dàjiā", "晚上:wǎnshang", "好:hǎo", "呀:ya"),
+        wordChips = listOf("晚上:wǎnshang", "大家:Dàjiā", "好:hǎo", "呀:ya"),
         correctAnswer = "大家,晚上,好,呀",
         illustrationRes = 0,
         audioToSpeak = "大家晚上好呀。"
@@ -140,7 +140,7 @@ val bab16Stage7Part1Exercises = listOf(
         targetTranslation = "Kami semua suka bahasa Mandarin.",
         targetHanzi = "我们 都 喜欢 中文",
         targetPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
-        wordChips = listOf("我们:Wǒmen", "都:dōu", "喜欢:xǐhuan", "中文:Zhōngwén"),
+        wordChips = listOf("中文:Zhōngwén", "喜欢:xǐhuan", "我们:Wǒmen", "都:dōu"),
         correctAnswer = "我们,都,喜欢,中文",
         audioToSpeak = "我们都喜欢中文。"
     )
@@ -255,7 +255,7 @@ val bab16Stage7Part2Exercises = listOf(
         targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
         targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
         sentenceWithBlank = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca. (arti 有的 = ________)",
-        options = listOf("sebagian", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "berobat", "sebagian", "rumah sakit"),
         correctAnswer = "sebagian",
         audioToSpeak = "下课后有的同学聊天有的看书。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
         targetHanzi = "下课后 有的 同学 聊天 有的 看书",
         targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
-        wordChips = listOf("下课后:Xiàkèhòu", "有的:yǒude", "同学:tóngxué", "聊天:liáotiān", "有的:yǒude", "看书:kànshū"),
+        wordChips = listOf("有的:yǒude", "看书:kànshū", "有的:yǒude", "同学:tóngxué", "聊天:liáotiān", "下课后:Xiàkèhòu"),
         correctAnswer = "下课后,有的,同学,聊天,有的,看书",
         illustrationRes = 0,
         audioToSpeak = "下课后有的同学聊天有的看书。"
@@ -278,7 +278,7 @@ val bab16Stage7Part2Exercises = listOf(
         targetTranslation = "Semua orang sudah lengkap, yuk kita mulai.",
         targetHanzi = "大家都 到齐 了 咱们 开始 吧",
         targetPinyin = "Dàjiādōu dàoqí le zánmen kāishǐ ba",
-        wordChips = listOf("大家都:Dàjiādōu", "到齐:dàoqí", "了:le", "咱们:zánmen", "开始:kāishǐ", "吧:ba"),
+        wordChips = listOf("咱们:zánmen", "了:le", "开始:kāishǐ", "吧:ba", "到齐:dàoqí", "大家都:Dàjiādōu"),
         correctAnswer = "大家都,到齐,了,咱们,开始,吧",
         audioToSpeak = "大家都到齐了咱们开始吧。"
     )

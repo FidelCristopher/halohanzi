@@ -117,7 +117,7 @@ val bab3Stage7Part1Exercises = listOf(
         targetPinyin = "Zhè bēi chá shí kuài",
         targetTranslation = "Secangkir teh ini sepuluh yuan.",
         sentenceWithBlank = "Secangkir teh ini sepuluh yuan. (arti 块 = ________)",
-        options = listOf("yuan (lisan)", "satu", "dua", "tiga"),
+        options = listOf("satu", "tiga", "dua", "yuan (lisan)"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "这杯茶十块。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage7Part1Exercises = listOf(
         targetTranslation = "Secangkir teh ini sepuluh yuan.",
         targetHanzi = "这 杯 茶 十 块",
         targetPinyin = "Zhè bēi chá shí kuài",
-        wordChips = listOf("这:Zhè", "杯:bēi", "茶:chá", "十:shí", "块:kuài"),
+        wordChips = listOf("杯:bēi", "这:Zhè", "茶:chá", "十:shí", "块:kuài"),
         correctAnswer = "这,杯,茶,十,块",
         illustrationRes = 0,
         audioToSpeak = "这杯茶十块。"
@@ -140,7 +140,7 @@ val bab3Stage7Part1Exercises = listOf(
         targetTranslation = "Tiket masuk lima puluh yuan per lembar.",
         targetHanzi = "门票 五十 元 一张",
         targetPinyin = "Ménpiào wǔshí yuán yìzhāng",
-        wordChips = listOf("门票:Ménpiào", "五十:wǔshí", "元:yuán", "一张:yìzhāng"),
+        wordChips = listOf("一张:yìzhāng", "门票:Ménpiào", "五十:wǔshí", "元:yuán"),
         correctAnswer = "门票,五十,元,一张",
         audioToSpeak = "门票五十元一张。"
     )
@@ -255,7 +255,7 @@ val bab3Stage7Part2Exercises = listOf(
         targetPinyin = "Zhèwǎn niúròumiàn yígòng èrshí kuài qián",
         targetTranslation = "Semangkuk mi daging sapi ini total dua puluh yuan.",
         sentenceWithBlank = "Semangkuk mi daging sapi ini total dua puluh yuan. (arti 块 = ________)",
-        options = listOf("yuan (lisan)", "satu", "dua", "tiga"),
+        options = listOf("yuan (lisan)", "satu", "tiga", "dua"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "这碗牛肉面一共二十块钱。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage7Part2Exercises = listOf(
         targetTranslation = "Semangkuk mi daging sapi ini total dua puluh yuan.",
         targetHanzi = "这碗 牛肉面 一共 二十 块 钱",
         targetPinyin = "Zhèwǎn niúròumiàn yígòng èrshí kuài qián",
-        wordChips = listOf("这碗:Zhèwǎn", "牛肉面:niúròumiàn", "一共:yígòng", "二十:èrshí", "块:kuài", "钱:qián"),
+        wordChips = listOf("牛肉面:niúròumiàn", "一共:yígòng", "这碗:Zhèwǎn", "钱:qián", "块:kuài", "二十:èrshí"),
         correctAnswer = "这碗,牛肉面,一共,二十,块,钱",
         illustrationRes = 0,
         audioToSpeak = "这碗牛肉面一共二十块钱。"
@@ -278,7 +278,7 @@ val bab3Stage7Part2Exercises = listOf(
         targetTranslation = "Silakan pindai kode untuk membayar tiga puluh lima yuan, terima kasih.",
         targetHanzi = "请 扫码 支付 三十五 元 谢谢",
         targetPinyin = "Qǐng sǎomǎ zhīfù sānshíwǔ yuán xièxie",
-        wordChips = listOf("请:Qǐng", "扫码:sǎomǎ", "支付:zhīfù", "三十五:sānshíwǔ", "元:yuán", "谢谢:xièxie"),
+        wordChips = listOf("谢谢:xièxie", "三十五:sānshíwǔ", "扫码:sǎomǎ", "支付:zhīfù", "请:Qǐng", "元:yuán"),
         correctAnswer = "请,扫码,支付,三十五,元,谢谢",
         audioToSpeak = "请扫码支付三十五元谢谢。"
     )

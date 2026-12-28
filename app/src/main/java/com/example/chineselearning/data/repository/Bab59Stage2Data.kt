@@ -134,7 +134,7 @@ val bab59Stage2Part1Exercises = listOf(
         targetTranslation = "Hari ini sungguh terlalu panas!",
         targetHanzi = "今天 实在 太 热 了！",
         targetPinyin = "Jīntiān shízài tài rè le!",
-        wordChips = listOf("今天:Jīntiān", "实在:shízài", "太:tài", "热:rè", "了！:le!"),
+        wordChips = listOf("热:rè", "今天:Jīntiān", "实在:shízài", "了！:le!", "太:tài"),
         correctAnswer = "今天,实在,太,热,了！",
         audioToSpeak = "今天实在太热了！"
     )
@@ -255,7 +255,7 @@ val bab59Stage2Part2Exercises = listOf(
         targetTranslation = "Para siswa semuanya sangat aktif di kelas.",
         targetHanzi = "学生 们 上课 都 非常 积极。",
         targetPinyin = "Xuésheng men shàngkè dōu fēicháng jījí.",
-        wordChips = listOf("学生:Xuésheng", "们:men", "上课:shàngkè", "都:dōu", "非常:fēicháng", "积极。:jījí."),
+        wordChips = listOf("们:men", "积极。:jījí.", "上课:shàngkè", "都:dōu", "非常:fēicháng", "学生:Xuésheng"),
         correctAnswer = "学生,们,上课,都,非常,积极。",
         illustrationRes = 0,
         audioToSpeak = "学生们上课都非常积极。"
@@ -268,7 +268,7 @@ val bab59Stage2Part2Exercises = listOf(
         targetTranslation = "Anak yang jujur disukai semua orang.",
         targetHanzi = "诚实 的 孩子 大家 都 喜欢。",
         targetPinyin = "Chéngshí de háizi dàjiā dōu xǐhuan.",
-        wordChips = listOf("诚实:Chéngshí", "的:de", "孩子:háizi", "大家:dàjiā", "都:dōu", "喜欢。:xǐhuan."),
+        wordChips = listOf("诚实:Chéngshí", "的:de", "大家:dàjiā", "孩子:háizi", "都:dōu", "喜欢。:xǐhuan."),
         correctAnswer = "诚实,的,孩子,大家,都,喜欢。",
         audioToSpeak = "诚实的孩子大家都喜欢。"
     )

@@ -117,7 +117,7 @@ val bab41Stage1Part1Exercises = listOf(
         targetPinyin = "Yǔyán shì gōutōng de qiáoliáng",
         targetTranslation = "Bahasa adalah jembatan komunikasi.",
         sentenceWithBlank = "Bahasa adalah jembatan komunikasi. (arti 语言 = ________)",
-        options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "kalimat"),
+        options = listOf("bahasa", "kalimat", "kamus bahasa", "kalimat (satuan)"),
         correctAnswer = "bahasa",
         audioToSpeak = "语言是沟通的桥梁。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage1Part1Exercises = listOf(
         targetTranslation = "Bahasa adalah jembatan komunikasi.",
         targetHanzi = "语言 是 沟通 的 桥梁",
         targetPinyin = "Yǔyán shì gōutōng de qiáoliáng",
-        wordChips = listOf("语言:Yǔyán", "是:shì", "沟通:gōutōng", "的:de", "桥梁:qiáoliáng"),
+        wordChips = listOf("的:de", "沟通:gōutōng", "是:shì", "语言:Yǔyán", "桥梁:qiáoliáng"),
         correctAnswer = "语言,是,沟通,的,桥梁",
         illustrationRes = 0,
         audioToSpeak = "语言是沟通的桥梁。"
@@ -140,7 +140,7 @@ val bab41Stage1Part1Exercises = listOf(
         targetTranslation = "Kalimat ini diucapkan dengan sangat tepat.",
         targetHanzi = "这句 话说 得 真 好",
         targetPinyin = "Zhèjù huàshuō de zhēn hǎo",
-        wordChips = listOf("这句:Zhèjù", "话说:huàshuō", "得:de", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("好:hǎo", "话说:huàshuō", "真:zhēn", "得:de", "这句:Zhèjù"),
         correctAnswer = "这句,话说,得,真,好",
         audioToSpeak = "这句话说得真好。"
     )
@@ -255,7 +255,7 @@ val bab41Stage1Part2Exercises = listOf(
         targetPinyin = "Shǒujīlǐzhuāng yìběndiànzǐ cídiǎnchá shēngcí fāngbiàn duōle",
         targetTranslation = "Memasang kamus digital di ponsel membuat cari kosakata jauh lebih praktis.",
         sentenceWithBlank = "Memasang kamus digital di ponsel membuat cari kosakata jauh lebih praktis. (arti 词典 = ________)",
-        options = listOf("kamus bahasa", "bahasa", "kalimat (satuan)", "kalimat"),
+        options = listOf("kalimat (satuan)", "bahasa", "kamus bahasa", "kalimat"),
         correctAnswer = "kamus bahasa",
         audioToSpeak = "手机里装一本电子词典查生词方便多了。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage1Part2Exercises = listOf(
         targetTranslation = "Memasang kamus digital di ponsel membuat cari kosakata jauh lebih praktis.",
         targetHanzi = "手机里装 一本电子 词典查 生词 方便 多了",
         targetPinyin = "Shǒujīlǐzhuāng yìběndiànzǐ cídiǎnchá shēngcí fāngbiàn duōle",
-        wordChips = listOf("手机里装:Shǒujīlǐzhuāng", "一本电子:yìběndiànzǐ", "词典查:cídiǎnchá", "生词:shēngcí", "方便:fāngbiàn", "多了:duōle"),
+        wordChips = listOf("手机里装:Shǒujīlǐzhuāng", "多了:duōle", "词典查:cídiǎnchá", "生词:shēngcí", "一本电子:yìběndiànzǐ", "方便:fāngbiàn"),
         correctAnswer = "手机里装,一本电子,词典查,生词,方便,多了",
         illustrationRes = 0,
         audioToSpeak = "手机里装一本电子词典查生词方便多了。"
@@ -278,7 +278,7 @@ val bab41Stage1Part2Exercises = listOf(
         targetTranslation = "Mempelajari satu bahasa tambahan membuat kita melihat dunia lebih luas.",
         targetHanzi = "多学一门 语言能让 我们 看见更 广阔的 世界",
         targetPinyin = "Duōxuéyìmén yǔyánnéngràng wǒmen kànjiàngèng guǎngkuòde shìjiè",
-        wordChips = listOf("多学一门:Duōxuéyìmén", "语言能让:yǔyánnéngràng", "我们:wǒmen", "看见更:kànjiàngèng", "广阔的:guǎngkuòde", "世界:shìjiè"),
+        wordChips = listOf("我们:wǒmen", "世界:shìjiè", "多学一门:Duōxuéyìmén", "看见更:kànjiàngèng", "广阔的:guǎngkuòde", "语言能让:yǔyánnéngràng"),
         correctAnswer = "多学一门,语言能让,我们,看见更,广阔的,世界",
         audioToSpeak = "多学一门语言能让我们看见更广阔的世界。"
     )

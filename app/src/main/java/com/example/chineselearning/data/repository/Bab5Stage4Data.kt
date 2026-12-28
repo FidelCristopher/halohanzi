@@ -117,7 +117,7 @@ val bab5Stage4Part1Exercises = listOf(
         targetPinyin = "Báitiān wǒ zài gōngsī shàngbān",
         targetTranslation = "Siang hari saya bekerja di kantor.",
         sentenceWithBlank = "Siang hari saya bekerja di kantor. (arti 白天 = ________)",
-        options = listOf("siang hari", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("pagi menjelang siang", "pagi", "pagi hari", "siang hari"),
         correctAnswer = "siang hari",
         audioToSpeak = "白天我在公司上班。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage4Part1Exercises = listOf(
         targetTranslation = "Siang hari saya bekerja di kantor.",
         targetHanzi = "白天 我 在 公司 上班",
         targetPinyin = "Báitiān wǒ zài gōngsī shàngbān",
-        wordChips = listOf("白天:Báitiān", "我:wǒ", "在:zài", "公司:gōngsī", "上班:shàngbān"),
+        wordChips = listOf("公司:gōngsī", "在:zài", "白天:Báitiān", "上班:shàngbān", "我:wǒ"),
         correctAnswer = "白天,我,在,公司,上班",
         illustrationRes = 0,
         audioToSpeak = "白天我在公司上班。"
@@ -140,7 +140,7 @@ val bab5Stage4Part1Exercises = listOf(
         targetTranslation = "Kamu bangun tidur pukul berapa?",
         targetHanzi = "你 几 点 起床",
         targetPinyin = "Nǐ jǐ diǎn qǐchuáng",
-        wordChips = listOf("你:Nǐ", "几:jǐ", "点:diǎn", "起床:qǐchuáng"),
+        wordChips = listOf("你:Nǐ", "点:diǎn", "起床:qǐchuáng", "几:jǐ"),
         correctAnswer = "你,几,点,起床",
         audioToSpeak = "你几点起床。"
     )
@@ -255,7 +255,7 @@ val bab5Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒ píngshí zǎoshang liùdiǎn bàn qǐchuáng",
         targetTranslation = "Saya biasanya bangun pukul setengah tujuh pagi.",
         sentenceWithBlank = "Saya biasanya bangun pukul setengah tujuh pagi. (arti 白天 = ________)",
-        options = listOf("siang hari", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("siang hari", "pagi hari", "pagi menjelang siang", "pagi"),
         correctAnswer = "siang hari",
         audioToSpeak = "我平时早上六点半起床。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage4Part2Exercises = listOf(
         targetTranslation = "Saya biasanya bangun pukul setengah tujuh pagi.",
         targetHanzi = "我 平时 早上 六点 半 起床",
         targetPinyin = "Wǒ píngshí zǎoshang liùdiǎn bàn qǐchuáng",
-        wordChips = listOf("我:Wǒ", "平时:píngshí", "早上:zǎoshang", "六点:liùdiǎn", "半:bàn", "起床:qǐchuáng"),
+        wordChips = listOf("平时:píngshí", "早上:zǎoshang", "起床:qǐchuáng", "我:Wǒ", "六点:liùdiǎn", "半:bàn"),
         correctAnswer = "我,平时,早上,六点,半,起床",
         illustrationRes = 0,
         audioToSpeak = "我平时早上六点半起床。"
@@ -278,7 +278,7 @@ val bab5Stage4Part2Exercises = listOf(
         targetTranslation = "Siang hari cukup hangat, malam hari agak dingin.",
         targetHanzi = "白天 很 暖和 晚上 有点儿 冷",
         targetPinyin = "Báitiān hěn nuǎnhuo wǎnshang yǒudiǎnr lěng",
-        wordChips = listOf("白天:Báitiān", "很:hěn", "暖和:nuǎnhuo", "晚上:wǎnshang", "有点儿:yǒudiǎnr", "冷:lěng"),
+        wordChips = listOf("暖和:nuǎnhuo", "有点儿:yǒudiǎnr", "冷:lěng", "白天:Báitiān", "晚上:wǎnshang", "很:hěn"),
         correctAnswer = "白天,很,暖和,晚上,有点儿,冷",
         audioToSpeak = "白天很暖和晚上有点儿冷。"
     )

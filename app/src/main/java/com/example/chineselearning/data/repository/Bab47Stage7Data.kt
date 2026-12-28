@@ -117,7 +117,7 @@ val bab47Stage7Part1Exercises = listOf(
         targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
         targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
         sentenceWithBlank = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan? (arti 好久 = ________)",
-        options = listOf("sudah lama", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "musik", "sudah lama", "pesta gala malam"),
         correctAnswer = "sudah lama",
         audioToSpeak = "好久不见你最近怎么样。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage7Part1Exercises = listOf(
         targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
         targetHanzi = "好久 不见 你 最近 怎么样",
         targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
-        wordChips = listOf("好久:Hǎojiǔ", "不见:bújiàn", "你:nǐ", "最近:zuìjìn", "怎么样:zěnmeyàng"),
+        wordChips = listOf("怎么样:zěnmeyàng", "你:nǐ", "不见:bújiàn", "最近:zuìjìn", "好久:Hǎojiǔ"),
         correctAnswer = "好久,不见,你,最近,怎么样",
         illustrationRes = 0,
         audioToSpeak = "好久不见你最近怎么样。"
@@ -140,7 +140,7 @@ val bab47Stage7Part1Exercises = listOf(
         targetTranslation = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
         targetHanzi = "这种 乐器在 民间 很 常见",
         targetPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
-        wordChips = listOf("这种:Zhèzhǒng", "乐器在:yuèqìzài", "民间:mínjiān", "很:hěn", "常见:chángjiàn"),
+        wordChips = listOf("这种:Zhèzhǒng", "民间:mínjiān", "常见:chángjiàn", "很:hěn", "乐器在:yuèqìzài"),
         correctAnswer = "这种,乐器在,民间,很,常见",
         audioToSpeak = "这种乐器在民间很常见。"
     )
@@ -255,7 +255,7 @@ val bab47Stage7Part2Exercises = listOf(
         targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
         targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
         sentenceWithBlank = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk? (arti 好久 = ________)",
-        options = listOf("sudah lama", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("musik", "sudah lama", "pesta gala malam", "acara pertunjukan"),
         correctAnswer = "sudah lama",
         audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage7Part2Exercises = listOf(
         targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
         targetHanzi = "咱们好久没 一起看 演出了这 周末去 剧场 怎么样",
         targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
-        wordChips = listOf("咱们好久没:Zánmenhǎojiǔméi", "一起看:yìqǐkàn", "演出了这:yǎnchūlezhè", "周末去:zhōumòqù", "剧场:jùchǎng", "怎么样:zěnmeyàng"),
+        wordChips = listOf("演出了这:yǎnchūlezhè", "一起看:yìqǐkàn", "周末去:zhōumòqù", "咱们好久没:Zánmenhǎojiǔméi", "怎么样:zěnmeyàng", "剧场:jùchǎng"),
         correctAnswer = "咱们好久没,一起看,演出了这,周末去,剧场,怎么样",
         illustrationRes = 0,
         audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"
@@ -278,7 +278,7 @@ val bab47Stage7Part2Exercises = listOf(
         targetTranslation = "Flu dan alergi adalah dua keluhan kesehatan paling umum saat pergantian musim.",
         targetHanzi = "感冒和 过敏是换季 期间最 常见 的两种 身体不适",
         targetPinyin = "Gǎnmàohé guòmǐnshìhuànjì qījiānzuì chángjiàn deliǎngzhǒng shēntǐbúshì",
-        wordChips = listOf("感冒和:Gǎnmàohé", "过敏是换季:guòmǐnshìhuànjì", "期间最:qījiānzuì", "常见:chángjiàn", "的两种:deliǎngzhǒng", "身体不适:shēntǐbúshì"),
+        wordChips = listOf("常见:chángjiàn", "期间最:qījiānzuì", "过敏是换季:guòmǐnshìhuànjì", "身体不适:shēntǐbúshì", "感冒和:Gǎnmàohé", "的两种:deliǎngzhǒng"),
         correctAnswer = "感冒和,过敏是换季,期间最,常见,的两种,身体不适",
         audioToSpeak = "感冒和过敏是换季期间最常见的两种身体不适。"
     )

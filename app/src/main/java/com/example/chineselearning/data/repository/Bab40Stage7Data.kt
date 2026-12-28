@@ -117,7 +117,7 @@ val bab40Stage7Part1Exercises = listOf(
         targetPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
         targetTranslation = "Nilai ujian kali ini mengalami kemajuan.",
         sentenceWithBlank = "Nilai ujian kali ini mengalami kemajuan. (arti 成绩 = ________)",
-        options = listOf("nilai prestasi", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("SMP", "rombongan belajar", "tingkat kelas", "nilai prestasi"),
         correctAnswer = "nilai prestasi",
         audioToSpeak = "这次考试成绩进步了。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage7Part1Exercises = listOf(
         targetTranslation = "Nilai ujian kali ini mengalami kemajuan.",
         targetHanzi = "这次 考试 成绩 进步 了",
         targetPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
-        wordChips = listOf("这次:Zhècì", "考试:kǎoshì", "成绩:chéngjì", "进步:jìnbù", "了:le"),
+        wordChips = listOf("这次:Zhècì", "进步:jìnbù", "了:le", "考试:kǎoshì", "成绩:chéngjì"),
         correctAnswer = "这次,考试,成绩,进步,了",
         illustrationRes = 0,
         audioToSpeak = "这次考试成绩进步了。"
@@ -140,7 +140,7 @@ val bab40Stage7Part1Exercises = listOf(
         targetTranslation = "Sore pukul setengah lima tepat pulang sekolah.",
         targetHanzi = "下午 四点半 准时 放学",
         targetPinyin = "Xiàwǔ sìdiǎnbàn zhǔnshí fàngxué",
-        wordChips = listOf("下午:Xiàwǔ", "四点半:sìdiǎnbàn", "准时:zhǔnshí", "放学:fàngxué"),
+        wordChips = listOf("下午:Xiàwǔ", "放学:fàngxué", "准时:zhǔnshí", "四点半:sìdiǎnbàn"),
         correctAnswer = "下午,四点半,准时,放学",
         audioToSpeak = "下午四点半准时放学。"
     )
@@ -255,7 +255,7 @@ val bab40Stage7Part2Exercises = listOf(
         targetPinyin = "Zhǐyàopíngshí tāshínǔlì qīmòchéngjì yídìngbúhuì ràngnǐ shīwàng",
         targetTranslation = "Asalkan sehari-hari tekun berusaha, nilai akhir semester pasti tidak mengecewakan.",
         sentenceWithBlank = "Asalkan sehari-hari tekun berusaha, nilai akhir semester pasti tidak mengecewakan. (arti 成绩 = ________)",
-        options = listOf("nilai prestasi", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("nilai prestasi", "tingkat kelas", "rombongan belajar", "SMP"),
         correctAnswer = "nilai prestasi",
         audioToSpeak = "只要平时踏实努力期末成绩一定不会让你失望。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage7Part2Exercises = listOf(
         targetTranslation = "Asalkan sehari-hari tekun berusaha, nilai akhir semester pasti tidak mengecewakan.",
         targetHanzi = "只要平时 踏实努力 期末成绩 一定不会 让你 失望",
         targetPinyin = "Zhǐyàopíngshí tāshínǔlì qīmòchéngjì yídìngbúhuì ràngnǐ shīwàng",
-        wordChips = listOf("只要平时:Zhǐyàopíngshí", "踏实努力:tāshínǔlì", "期末成绩:qīmòchéngjì", "一定不会:yídìngbúhuì", "让你:ràngnǐ", "失望:shīwàng"),
+        wordChips = listOf("失望:shīwàng", "只要平时:Zhǐyàopíngshí", "踏实努力:tāshínǔlì", "让你:ràngnǐ", "一定不会:yídìngbúhuì", "期末成绩:qīmòchéngjì"),
         correctAnswer = "只要平时,踏实努力,期末成绩,一定不会,让你,失望",
         illustrationRes = 0,
         audioToSpeak = "只要平时踏实努力期末成绩一定不会让你失望。"
@@ -278,7 +278,7 @@ val bab40Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah pulang sekolah banyak siswa tetap di lapangan main bola dan basket.",
         targetHanzi = "放学后 很多同学 留在操场 上踢 足球打 篮球",
         targetPinyin = "Fàngxuéhòu hěnduōtóngxué liúzàicāochǎng shàngtī zúqiúdǎ lánqiú",
-        wordChips = listOf("放学后:Fàngxuéhòu", "很多同学:hěnduōtóngxué", "留在操场:liúzàicāochǎng", "上踢:shàngtī", "足球打:zúqiúdǎ", "篮球:lánqiú"),
+        wordChips = listOf("篮球:lánqiú", "很多同学:hěnduōtóngxué", "留在操场:liúzàicāochǎng", "足球打:zúqiúdǎ", "上踢:shàngtī", "放学后:Fàngxuéhòu"),
         correctAnswer = "放学后,很多同学,留在操场,上踢,足球打,篮球",
         audioToSpeak = "放学后很多同学留在操场上踢足球打篮球。"
     )

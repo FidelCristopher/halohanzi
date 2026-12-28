@@ -117,7 +117,7 @@ val bab19Stage1Part1Exercises = listOf(
         targetPinyin = "Zhè jiā fànguǎn hěn gānjìng",
         targetTranslation = "Rumah makan ini sangat bersih.",
         sentenceWithBlank = "Rumah makan ini sangat bersih. (arti 饭馆 = ________)",
-        options = listOf("rumah makan", "memesan (makanan)", "daging", "ikan"),
+        options = listOf("ikan", "rumah makan", "daging", "memesan (makanan)"),
         correctAnswer = "rumah makan",
         audioToSpeak = "这家饭馆很干净。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage1Part1Exercises = listOf(
         targetTranslation = "Rumah makan ini sangat bersih.",
         targetHanzi = "这 家 饭馆 很 干净",
         targetPinyin = "Zhè jiā fànguǎn hěn gānjìng",
-        wordChips = listOf("这:Zhè", "家:jiā", "饭馆:fànguǎn", "很:hěn", "干净:gānjìng"),
+        wordChips = listOf("饭馆:fànguǎn", "这:Zhè", "家:jiā", "很:hěn", "干净:gānjìng"),
         correctAnswer = "这,家,饭馆,很,干净",
         illustrationRes = 0,
         audioToSpeak = "这家饭馆很干净。"
@@ -140,7 +140,7 @@ val bab19Stage1Part1Exercises = listOf(
         targetTranslation = "Permisi, Anda ingin memesan apa?",
         targetHanzi = "请问 您 想 点 什么",
         targetPinyin = "Qǐngwèn nín xiǎng diǎn shénme",
-        wordChips = listOf("请问:Qǐngwèn", "您:nín", "想:xiǎng", "点:diǎn", "什么:shénme"),
+        wordChips = listOf("什么:shénme", "点:diǎn", "请问:Qǐngwèn", "您:nín", "想:xiǎng"),
         correctAnswer = "请问,您,想,点,什么",
         audioToSpeak = "请问您想点什么。"
     )
@@ -255,7 +255,7 @@ val bab19Stage1Part2Exercises = listOf(
         targetPinyin = "Xuéxiào ménkǒu nàjiāxiǎo fànguǎn wèidào búcuò",
         targetTranslation = "Rumah makan kecil depan sekolah itu rasanya lumayan enak.",
         sentenceWithBlank = "Rumah makan kecil depan sekolah itu rasanya lumayan enak. (arti 饭馆 = ________)",
-        options = listOf("rumah makan", "memesan (makanan)", "daging", "ikan"),
+        options = listOf("rumah makan", "ikan", "memesan (makanan)", "daging"),
         correctAnswer = "rumah makan",
         audioToSpeak = "学校门口那家小饭馆味道不错。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage1Part2Exercises = listOf(
         targetTranslation = "Rumah makan kecil depan sekolah itu rasanya lumayan enak.",
         targetHanzi = "学校 门口 那家小 饭馆 味道 不错",
         targetPinyin = "Xuéxiào ménkǒu nàjiāxiǎo fànguǎn wèidào búcuò",
-        wordChips = listOf("学校:Xuéxiào", "门口:ménkǒu", "那家小:nàjiāxiǎo", "饭馆:fànguǎn", "味道:wèidào", "不错:búcuò"),
+        wordChips = listOf("不错:búcuò", "门口:ménkǒu", "味道:wèidào", "饭馆:fànguǎn", "那家小:nàjiāxiǎo", "学校:Xuéxiào"),
         correctAnswer = "学校,门口,那家小,饭馆,味道,不错",
         illustrationRes = 0,
         audioToSpeak = "学校门口那家小饭馆味道不错。"
@@ -278,7 +278,7 @@ val bab19Stage1Part2Exercises = listOf(
         targetTranslation = "Kita pesan dua lauk dan semangkuk sup saja ya.",
         targetHanzi = "我们 点两 个菜 一碗 汤 吧",
         targetPinyin = "Wǒmen diǎnliǎng gècài yìwǎn tāng ba",
-        wordChips = listOf("我们:Wǒmen", "点两:diǎnliǎng", "个菜:gècài", "一碗:yìwǎn", "汤:tāng", "吧:ba"),
+        wordChips = listOf("吧:ba", "一碗:yìwǎn", "点两:diǎnliǎng", "汤:tāng", "我们:Wǒmen", "个菜:gècài"),
         correctAnswer = "我们,点两,个菜,一碗,汤,吧",
         audioToSpeak = "我们点两个菜一碗汤吧。"
     )

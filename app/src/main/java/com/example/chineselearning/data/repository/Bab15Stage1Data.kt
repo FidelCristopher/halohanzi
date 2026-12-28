@@ -117,7 +117,7 @@ val bab15Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ gěi māma dǎ diànhuà",
         targetTranslation = "Saya menelepon ibu.",
         sentenceWithBlank = "Saya menelepon ibu. (arti 电话 = ________)",
-        options = listOf("telepon", "ponsel", "halo (saat menelepon)", "berbicara"),
+        options = listOf("halo (saat menelepon)", "ponsel", "berbicara", "telepon"),
         correctAnswer = "telepon",
         audioToSpeak = "我给妈妈打电话。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage1Part1Exercises = listOf(
         targetTranslation = "Saya menelepon ibu.",
         targetHanzi = "我 给 妈妈 打 电话",
         targetPinyin = "Wǒ gěi māma dǎ diànhuà",
-        wordChips = listOf("我:Wǒ", "给:gěi", "妈妈:māma", "打:dǎ", "电话:diànhuà"),
+        wordChips = listOf("我:Wǒ", "打:dǎ", "电话:diànhuà", "给:gěi", "妈妈:māma"),
         correctAnswer = "我,给,妈妈,打,电话",
         illustrationRes = 0,
         audioToSpeak = "我给妈妈打电话。"
@@ -140,7 +140,7 @@ val bab15Stage1Part1Exercises = listOf(
         targetTranslation = "Ponsel saya hampir habis baterai.",
         targetHanzi = "我 手机 快 没电 了",
         targetPinyin = "Wǒ shǒujī kuài méidiàn le",
-        wordChips = listOf("我:Wǒ", "手机:shǒujī", "快:kuài", "没电:méidiàn", "了:le"),
+        wordChips = listOf("我:Wǒ", "了:le", "手机:shǒujī", "没电:méidiàn", "快:kuài"),
         correctAnswer = "我,手机,快,没电,了",
         audioToSpeak = "我手机快没电了。"
     )
@@ -255,7 +255,7 @@ val bab15Stage1Part2Exercises = listOf(
         targetPinyin = "Dàojiā hòuqǐng gěiwǒ dǎ gè diànhuà",
         targetTranslation = "Setelah sampai rumah tolong telepon saya ya.",
         sentenceWithBlank = "Setelah sampai rumah tolong telepon saya ya. (arti 电话 = ________)",
-        options = listOf("telepon", "ponsel", "halo (saat menelepon)", "berbicara"),
+        options = listOf("berbicara", "telepon", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "telepon",
         audioToSpeak = "到家后请给我打个电话。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah sampai rumah tolong telepon saya ya.",
         targetHanzi = "到家 后请 给我 打 个 电话",
         targetPinyin = "Dàojiā hòuqǐng gěiwǒ dǎ gè diànhuà",
-        wordChips = listOf("到家:Dàojiā", "后请:hòuqǐng", "给我:gěiwǒ", "打:dǎ", "个:gè", "电话:diànhuà"),
+        wordChips = listOf("打:dǎ", "给我:gěiwǒ", "个:gè", "后请:hòuqǐng", "电话:diànhuà", "到家:Dàojiā"),
         correctAnswer = "到家,后请,给我,打,个,电话",
         illustrationRes = 0,
         audioToSpeak = "到家后请给我打个电话。"
@@ -278,7 +278,7 @@ val bab15Stage1Part2Exercises = listOf(
         targetTranslation = "Sekarang mengecek peta lewat ponsel sangat praktis.",
         targetHanzi = "现在用 手机 查 地图 非常 方便",
         targetPinyin = "Xiànzàiyòng shǒujī chá dìtú fēicháng fāngbiàn",
-        wordChips = listOf("现在用:Xiànzàiyòng", "手机:shǒujī", "查:chá", "地图:dìtú", "非常:fēicháng", "方便:fāngbiàn"),
+        wordChips = listOf("方便:fāngbiàn", "地图:dìtú", "现在用:Xiànzàiyòng", "非常:fēicháng", "手机:shǒujī", "查:chá"),
         correctAnswer = "现在用,手机,查,地图,非常,方便",
         audioToSpeak = "现在用手机查地图非常方便。"
     )

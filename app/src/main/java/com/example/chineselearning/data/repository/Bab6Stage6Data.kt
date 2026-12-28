@@ -117,7 +117,7 @@ val bab6Stage6Part1Exercises = listOf(
         targetPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
         targetTranslation = "Sepulang kerja saya langsung pulang ke rumah.",
         sentenceWithBlank = "Sepulang kerja saya langsung pulang ke rumah. (arti 家 = ________)",
-        options = listOf("rumah", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kakak laki-laki", "ibu", "rumah", "ayah"),
         correctAnswer = "rumah",
         audioToSpeak = "下班后我马上回家。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage6Part1Exercises = listOf(
         targetTranslation = "Sepulang kerja saya langsung pulang ke rumah.",
         targetHanzi = "下班 后 我 马上 回家",
         targetPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
-        wordChips = listOf("下班:Xiàbān", "后:hòu", "我:wǒ", "马上:mǎshàng", "回家:huíjiā"),
+        wordChips = listOf("马上:mǎshàng", "后:hòu", "我:wǒ", "下班:Xiàbān", "回家:huíjiā"),
         correctAnswer = "下班,后,我,马上,回家",
         illustrationRes = 0,
         audioToSpeak = "下班后我马上回家。"
@@ -140,7 +140,7 @@ val bab6Stage6Part1Exercises = listOf(
         targetTranslation = "Kamu tinggal di mana?",
         targetHanzi = "你 住 在 哪儿",
         targetPinyin = "Nǐ zhù zài nǎr",
-        wordChips = listOf("你:Nǐ", "住:zhù", "在:zài", "哪儿:nǎr"),
+        wordChips = listOf("在:zài", "住:zhù", "你:Nǐ", "哪儿:nǎr"),
         correctAnswer = "你,住,在,哪儿",
         audioToSpeak = "你住在哪儿。"
     )
@@ -255,7 +255,7 @@ val bab6Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumòwǒ xǐhuan hé jiārén yìqǐ chīfàn",
         targetTranslation = "Akhir pekan saya suka makan bersama keluarga.",
         sentenceWithBlank = "Akhir pekan saya suka makan bersama keluarga. (arti 家人 = ________)",
-        options = listOf("anggota keluarga", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("ayah", "anggota keluarga", "kakak laki-laki", "ibu"),
         correctAnswer = "anggota keluarga",
         audioToSpeak = "周末我喜欢和家人一起吃饭。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya suka makan bersama keluarga.",
         targetHanzi = "周末我 喜欢 和 家人 一起 吃饭",
         targetPinyin = "Zhōumòwǒ xǐhuan hé jiārén yìqǐ chīfàn",
-        wordChips = listOf("周末我:Zhōumòwǒ", "喜欢:xǐhuan", "和:hé", "家人:jiārén", "一起:yìqǐ", "吃饭:chīfàn"),
+        wordChips = listOf("周末我:Zhōumòwǒ", "吃饭:chīfàn", "家人:jiārén", "喜欢:xǐhuan", "和:hé", "一起:yìqǐ"),
         correctAnswer = "周末我,喜欢,和,家人,一起,吃饭",
         illustrationRes = 0,
         audioToSpeak = "周末我喜欢和家人一起吃饭。"
@@ -278,7 +278,7 @@ val bab6Stage6Part2Exercises = listOf(
         targetTranslation = "Kami tinggal di tempat yang sangat dekat dengan sekolah.",
         targetHanzi = "我们 住在离 学校 很近 的 地方",
         targetPinyin = "Wǒmen zhùzàilí xuéxiào hěnjìn de dìfang",
-        wordChips = listOf("我们:Wǒmen", "住在离:zhùzàilí", "学校:xuéxiào", "很近:hěnjìn", "的:de", "地方:dìfang"),
+        wordChips = listOf("地方:dìfang", "住在离:zhùzàilí", "我们:Wǒmen", "很近:hěnjìn", "学校:xuéxiào", "的:de"),
         correctAnswer = "我们,住在离,学校,很近,的,地方",
         audioToSpeak = "我们住在离学校很近的地方。"
     )

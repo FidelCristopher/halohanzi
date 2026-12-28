@@ -117,7 +117,7 @@ val bab14Stage2Part1Exercises = listOf(
         targetPinyin = "Zhōumò qù gōngyuán wán",
         targetTranslation = "Akhir pekan pergi main ke taman.",
         sentenceWithBlank = "Akhir pekan pergi main ke taman. (arti 玩 = ________)",
-        options = listOf("bermain", "suka", "cinta", "seru"),
+        options = listOf("seru", "cinta", "bermain", "suka"),
         correctAnswer = "bermain",
         audioToSpeak = "周末去公园玩。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage2Part1Exercises = listOf(
         targetTranslation = "Akhir pekan pergi main ke taman.",
         targetHanzi = "周末 去 公园 玩",
         targetPinyin = "Zhōumò qù gōngyuán wán",
-        wordChips = listOf("周末:Zhōumò", "去:qù", "公园:gōngyuán", "玩:wán"),
+        wordChips = listOf("周末:Zhōumò", "玩:wán", "去:qù", "公园:gōngyuán"),
         correctAnswer = "周末,去,公园,玩",
         illustrationRes = 0,
         audioToSpeak = "周末去公园玩。"
@@ -140,7 +140,7 @@ val bab14Stage2Part1Exercises = listOf(
         targetTranslation = "Permainan ini benar-benar seru.",
         targetHanzi = "这 个 游戏 真 好玩儿",
         targetPinyin = "Zhè gè yóuxì zhēn hǎowánr",
-        wordChips = listOf("这:Zhè", "个:gè", "游戏:yóuxì", "真:zhēn", "好玩儿:hǎowánr"),
+        wordChips = listOf("真:zhēn", "游戏:yóuxì", "这:Zhè", "个:gè", "好玩儿:hǎowánr"),
         correctAnswer = "这,个,游戏,真,好玩儿",
         audioToSpeak = "这个游戏真好玩儿。"
     )
@@ -255,7 +255,7 @@ val bab14Stage2Part2Exercises = listOf(
         targetPinyin = "Péngyoumen yìqǐqù hǎibiān wánde hěn kāixīn",
         targetTranslation = "Teman-teman bermain bersama di pantai dengan sangat gembira.",
         sentenceWithBlank = "Teman-teman bermain bersama di pantai dengan sangat gembira. (arti 玩 = ________)",
-        options = listOf("bermain", "suka", "cinta", "seru"),
+        options = listOf("bermain", "seru", "cinta", "suka"),
         correctAnswer = "bermain",
         audioToSpeak = "朋友们一起去海边玩得很开心。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage2Part2Exercises = listOf(
         targetTranslation = "Teman-teman bermain bersama di pantai dengan sangat gembira.",
         targetHanzi = "朋友们 一起去 海边 玩得 很 开心",
         targetPinyin = "Péngyoumen yìqǐqù hǎibiān wánde hěn kāixīn",
-        wordChips = listOf("朋友们:Péngyoumen", "一起去:yìqǐqù", "海边:hǎibiān", "玩得:wánde", "很:hěn", "开心:kāixīn"),
+        wordChips = listOf("玩得:wánde", "很:hěn", "一起去:yìqǐqù", "朋友们:Péngyoumen", "开心:kāixīn", "海边:hǎibiān"),
         correctAnswer = "朋友们,一起去,海边,玩得,很,开心",
         illustrationRes = 0,
         audioToSpeak = "朋友们一起去海边玩得很开心。"
@@ -278,7 +278,7 @@ val bab14Stage2Part2Exercises = listOf(
         targetTranslation = "Kabarnya taman hiburan itu sangat seru.",
         targetHanzi = "听说 那 座 游乐园 非常 好玩儿",
         targetPinyin = "Tīngshuō nà zuò yóulèyuán fēicháng hǎowánr",
-        wordChips = listOf("听说:Tīngshuō", "那:nà", "座:zuò", "游乐园:yóulèyuán", "非常:fēicháng", "好玩儿:hǎowánr"),
+        wordChips = listOf("好玩儿:hǎowánr", "非常:fēicháng", "游乐园:yóulèyuán", "座:zuò", "听说:Tīngshuō", "那:nà"),
         correctAnswer = "听说,那,座,游乐园,非常,好玩儿",
         audioToSpeak = "听说那座游乐园非常好玩儿。"
     )

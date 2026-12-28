@@ -117,7 +117,7 @@ val bab47Stage5Part1Exercises = listOf(
         targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
         targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
         sentenceWithBlank = "Sore hari masih ada dua sesi pelajaran musik. (arti 节 = ________)",
-        options = listOf("jam pelajaran", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("jam pelajaran", "acara pertunjukan", "pesta gala malam", "musik"),
         correctAnswer = "jam pelajaran",
         audioToSpeak = "下午还有两节音乐课。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage5Part1Exercises = listOf(
         targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
         targetHanzi = "下午 还有 两节 音乐 课",
         targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
-        wordChips = listOf("下午:Xiàwǔ", "还有:háiyǒu", "两节:liǎngjié", "音乐:yīnyuè", "课:kè"),
+        wordChips = listOf("课:kè", "音乐:yīnyuè", "还有:háiyǒu", "下午:Xiàwǔ", "两节:liǎngjié"),
         correctAnswer = "下午,还有,两节,音乐,课",
         illustrationRes = 0,
         audioToSpeak = "下午还有两节音乐课。"
@@ -140,7 +140,7 @@ val bab47Stage5Part1Exercises = listOf(
         targetTranslation = "Saya membeli dua lembar tiket konser musik.",
         targetHanzi = "我买 了两 张 音乐会 门票",
         targetPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
-        wordChips = listOf("我买:Wǒmǎi", "了两:leliǎng", "张:zhāng", "音乐会:yīnyuèhuì", "门票:ménpiào"),
+        wordChips = listOf("我买:Wǒmǎi", "张:zhāng", "门票:ménpiào", "了两:leliǎng", "音乐会:yīnyuèhuì"),
         correctAnswer = "我买,了两,张,音乐会,门票",
         audioToSpeak = "我买了两张音乐会门票。"
     )
@@ -255,7 +255,7 @@ val bab47Stage5Part2Exercises = listOf(
         targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
         targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
         sentenceWithBlank = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi. (arti 名人 = ________)",
-        options = listOf("tokoh ternama", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "tokoh ternama", "musik", "pesta gala malam"),
         correctAnswer = "tokoh ternama",
         audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage5Part2Exercises = listOf(
         targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
         targetHanzi = "读一读历史 名人的 传记 总能给 我们带来 不少启发",
         targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
-        wordChips = listOf("读一读历史:Dúyìdúlìshǐ", "名人的:míngrénde", "传记:zhuànjì", "总能给:zǒngnénggěi", "我们带来:wǒmendàilái", "不少启发:bùshǎoqǐfā"),
+        wordChips = listOf("名人的:míngrénde", "不少启发:bùshǎoqǐfā", "读一读历史:Dúyìdúlìshǐ", "总能给:zǒngnénggěi", "传记:zhuànjì", "我们带来:wǒmendàilái"),
         correctAnswer = "读一读历史,名人的,传记,总能给,我们带来,不少启发",
         illustrationRes = 0,
         audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"
@@ -278,7 +278,7 @@ val bab47Stage5Part2Exercises = listOf(
         targetTranslation = "Di sesi pelajaran seni hari ini semua melukis selembar pemandangan sekolah.",
         targetHanzi = "今天这节 美术课上 大家每人 画了一张 校园 风景画",
         targetPinyin = "Jīntiānzhèjié měishùkèshàng dàjiāměirén huàleyìzhāng xiàoyuán fēngjǐnghuà",
-        wordChips = listOf("今天这节:Jīntiānzhèjié", "美术课上:měishùkèshàng", "大家每人:dàjiāměirén", "画了一张:huàleyìzhāng", "校园:xiàoyuán", "风景画:fēngjǐnghuà"),
+        wordChips = listOf("画了一张:huàleyìzhāng", "今天这节:Jīntiānzhèjié", "校园:xiàoyuán", "大家每人:dàjiāměirén", "美术课上:měishùkèshàng", "风景画:fēngjǐnghuà"),
         correctAnswer = "今天这节,美术课上,大家每人,画了一张,校园,风景画",
         audioToSpeak = "今天这节美术课上大家每人画了一张校园风景画。"
     )

@@ -117,7 +117,7 @@ val bab15Stage2Part1Exercises = listOf(
         targetPinyin = "Wèi qǐngwèn nín shì nǎwèi",
         targetTranslation = "Halo, permisi ini dengan siapa?",
         sentenceWithBlank = "Halo, permisi ini dengan siapa? (arti 喂 = ________)",
-        options = listOf("halo (saat menelepon)", "telepon", "ponsel", "berbicara"),
+        options = listOf("telepon", "ponsel", "halo (saat menelepon)", "berbicara"),
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂请问您是哪位。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage2Part1Exercises = listOf(
         targetTranslation = "Halo, permisi ini dengan siapa?",
         targetHanzi = "喂 请问 您 是 哪位",
         targetPinyin = "Wèi qǐngwèn nín shì nǎwèi",
-        wordChips = listOf("喂:Wèi", "请问:qǐngwèn", "您:nín", "是:shì", "哪位:nǎwèi"),
+        wordChips = listOf("哪位:nǎwèi", "请问:qǐngwèn", "是:shì", "您:nín", "喂:Wèi"),
         correctAnswer = "喂,请问,您,是,哪位",
         illustrationRes = 0,
         audioToSpeak = "喂请问您是哪位。"
@@ -140,7 +140,7 @@ val bab15Stage2Part1Exercises = listOf(
         targetTranslation = "Cara bicaranya sangat lembut.",
         targetHanzi = "他 说话 很 温柔",
         targetPinyin = "Tā shuōhuà hěn wēnróu",
-        wordChips = listOf("他:Tā", "说话:shuōhuà", "很:hěn", "温柔:wēnróu"),
+        wordChips = listOf("他:Tā", "温柔:wēnróu", "很:hěn", "说话:shuōhuà"),
         correctAnswer = "他,说话,很,温柔",
         audioToSpeak = "他说话很温柔。"
     )
@@ -255,7 +255,7 @@ val bab15Stage2Part2Exercises = listOf(
         targetPinyin = "Wèinǐhǎo xiànzài fāngbiàn jiē diànhuà ma",
         targetTranslation = "Halo, apakah sekarang sedang sempat angkat telepon?",
         sentenceWithBlank = "Halo, apakah sekarang sedang sempat angkat telepon? (arti 喂 = ________)",
-        options = listOf("halo (saat menelepon)", "telepon", "ponsel", "berbicara"),
+        options = listOf("berbicara", "telepon", "halo (saat menelepon)", "ponsel"),
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂你好现在方便接电话吗。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage2Part2Exercises = listOf(
         targetTranslation = "Halo, apakah sekarang sedang sempat angkat telepon?",
         targetHanzi = "喂你好 现在 方便 接 电话 吗",
         targetPinyin = "Wèinǐhǎo xiànzài fāngbiàn jiē diànhuà ma",
-        wordChips = listOf("喂你好:Wèinǐhǎo", "现在:xiànzài", "方便:fāngbiàn", "接:jiē", "电话:diànhuà", "吗:ma"),
+        wordChips = listOf("电话:diànhuà", "吗:ma", "喂你好:Wèinǐhǎo", "现在:xiànzài", "接:jiē", "方便:fāngbiàn"),
         correctAnswer = "喂你好,现在,方便,接,电话,吗",
         illustrationRes = 0,
         audioToSpeak = "喂你好现在方便接电话吗。"
@@ -278,7 +278,7 @@ val bab15Stage2Part2Exercises = listOf(
         targetTranslation = "Di perpustakaan harap bicara pelan agar tidak mengganggu orang lain.",
         targetHanzi = "图书馆 里请 小声 说话别 吵着 别人",
         targetPinyin = "Túshūguǎn lǐqǐng xiǎoshēng shuōhuàbié chǎozhe biérén",
-        wordChips = listOf("图书馆:Túshūguǎn", "里请:lǐqǐng", "小声:xiǎoshēng", "说话别:shuōhuàbié", "吵着:chǎozhe", "别人:biérén"),
+        wordChips = listOf("吵着:chǎozhe", "说话别:shuōhuàbié", "小声:xiǎoshēng", "图书馆:Túshūguǎn", "别人:biérén", "里请:lǐqǐng"),
         correctAnswer = "图书馆,里请,小声,说话别,吵着,别人",
         audioToSpeak = "图书馆里请小声说话别吵着别人。"
     )

@@ -117,7 +117,7 @@ val bab23Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
         targetTranslation = "Hotel ini sangat bersih.",
         sentenceWithBlank = "Hotel ini sangat bersih. (arti 酒店 = ________)",
-        options = listOf("hotel", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("luar negeri", "hotel", "pergi ke luar negeri", "berwisata"),
         correctAnswer = "hotel",
         audioToSpeak = "这家酒店很干净。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage5Part1Exercises = listOf(
         targetTranslation = "Hotel ini sangat bersih.",
         targetHanzi = "这 家 酒店 很 干净",
         targetPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
-        wordChips = listOf("这:Zhè", "家:jiā", "酒店:jiǔdiàn", "很:hěn", "干净:gānjìng"),
+        wordChips = listOf("很:hěn", "酒店:jiǔdiàn", "家:jiā", "干净:gānjìng", "这:Zhè"),
         correctAnswer = "这,家,酒店,很,干净",
         illustrationRes = 0,
         audioToSpeak = "这家酒店很干净。"
@@ -140,7 +140,7 @@ val bab23Stage5Part1Exercises = listOf(
         targetTranslation = "Apakah kamu pernah pergi ke Tiongkok?",
         targetHanzi = "你 去 过 中国 吗",
         targetPinyin = "Nǐ qù guò Zhōngguó ma",
-        wordChips = listOf("你:Nǐ", "去:qù", "过:guò", "中国:Zhōngguó", "吗:ma"),
+        wordChips = listOf("中国:Zhōngguó", "你:Nǐ", "过:guò", "吗:ma", "去:qù"),
         correctAnswer = "你,去,过,中国,吗",
         audioToSpeak = "你去过中国吗。"
     )
@@ -255,7 +255,7 @@ val bab23Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒmendìngde hǎijǐng jiǔdiàn zǎocān fēicháng fēngfù",
         targetTranslation = "Hotel pemandangan laut yang kami pesan sarapannya sangat lengkap.",
         sentenceWithBlank = "Hotel pemandangan laut yang kami pesan sarapannya sangat lengkap. (arti 酒店 = ________)",
-        options = listOf("hotel", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("luar negeri", "pergi ke luar negeri", "berwisata", "hotel"),
         correctAnswer = "hotel",
         audioToSpeak = "我们订的海景酒店早餐非常丰富。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage5Part2Exercises = listOf(
         targetTranslation = "Hotel pemandangan laut yang kami pesan sarapannya sangat lengkap.",
         targetHanzi = "我们订的 海景 酒店 早餐 非常 丰富",
         targetPinyin = "Wǒmendìngde hǎijǐng jiǔdiàn zǎocān fēicháng fēngfù",
-        wordChips = listOf("我们订的:Wǒmendìngde", "海景:hǎijǐng", "酒店:jiǔdiàn", "早餐:zǎocān", "非常:fēicháng", "丰富:fēngfù"),
+        wordChips = listOf("我们订的:Wǒmendìngde", "丰富:fēngfù", "酒店:jiǔdiàn", "非常:fēicháng", "早餐:zǎocān", "海景:hǎijǐng"),
         correctAnswer = "我们订的,海景,酒店,早餐,非常,丰富",
         illustrationRes = 0,
         audioToSpeak = "我们订的海景酒店早餐非常丰富。"
@@ -278,7 +278,7 @@ val bab23Stage5Part2Exercises = listOf(
         targetTranslation = "Saya pernah makan bebek panggang Beijing, rasanya tak terlupakan.",
         targetHanzi = "我吃过 北京 烤鸭 味道 真 难忘",
         targetPinyin = "Wǒchīguò Běijīng kǎoyā wèidào zhēn nánwàng",
-        wordChips = listOf("我吃过:Wǒchīguò", "北京:Běijīng", "烤鸭:kǎoyā", "味道:wèidào", "真:zhēn", "难忘:nánwàng"),
+        wordChips = listOf("难忘:nánwàng", "味道:wèidào", "烤鸭:kǎoyā", "我吃过:Wǒchīguò", "真:zhēn", "北京:Běijīng"),
         correctAnswer = "我吃过,北京,烤鸭,味道,真,难忘",
         audioToSpeak = "我吃过北京烤鸭味道真难忘。"
     )

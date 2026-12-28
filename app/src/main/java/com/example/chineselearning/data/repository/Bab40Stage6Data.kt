@@ -117,7 +117,7 @@ val bab40Stage6Part1Exercises = listOf(
         targetPinyin = "Kǎoqián yào rènzhēn fùxí",
         targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
         sentenceWithBlank = "Sebelum ujian harus tekun mengulang pelajaran. (arti 复习 = ________)",
-        options = listOf("mengulang pelajaran", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("tingkat kelas", "rombongan belajar", "mengulang pelajaran", "SMP"),
         correctAnswer = "mengulang pelajaran",
         audioToSpeak = "考前要认真复习。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage6Part1Exercises = listOf(
         targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
         targetHanzi = "考前 要 认真 复习",
         targetPinyin = "Kǎoqián yào rènzhēn fùxí",
-        wordChips = listOf("考前:Kǎoqián", "要:yào", "认真:rènzhēn", "复习:fùxí"),
+        wordChips = listOf("考前:Kǎoqián", "复习:fùxí", "要:yào", "认真:rènzhēn"),
         correctAnswer = "考前,要,认真,复习",
         illustrationRes = 0,
         audioToSpeak = "考前要认真复习。"
@@ -140,7 +140,7 @@ val bab40Stage6Part1Exercises = listOf(
         targetTranslation = "Ia sangat mahir belajar matematika.",
         targetHanzi = "他 特别 擅长 学 数学",
         targetPinyin = "Tā tèbié shàncháng xué shùxué",
-        wordChips = listOf("他:Tā", "特别:tèbié", "擅长:shàncháng", "学:xué", "数学:shùxué"),
+        wordChips = listOf("擅长:shàncháng", "他:Tā", "数学:shùxué", "特别:tèbié", "学:xué"),
         correctAnswer = "他,特别,擅长,学,数学",
         audioToSpeak = "他特别擅长学数学。"
     )
@@ -255,7 +255,7 @@ val bab40Stage6Part2Exercises = listOf(
         targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
         targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
         sentenceWithBlank = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman. (arti 难题 = ________)",
-        options = listOf("soal sulit", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("SMP", "tingkat kelas", "soal sulit", "rombongan belajar"),
         correctAnswer = "soal sulit",
         audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage6Part2Exercises = listOf(
         targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
         targetHanzi = "遇到数学 难题别 急着放弃 多和同学 讨论 一下",
         targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
-        wordChips = listOf("遇到数学:Yùdàoshùxué", "难题别:nántíbié", "急着放弃:jízhefàngqì", "多和同学:duōhétóngxué", "讨论:tǎolùn", "一下:yíxià"),
+        wordChips = listOf("讨论:tǎolùn", "难题别:nántíbié", "一下:yíxià", "急着放弃:jízhefàngqì", "遇到数学:Yùdàoshùxué", "多和同学:duōhétóngxué"),
         correctAnswer = "遇到数学,难题别,急着放弃,多和同学,讨论,一下",
         illustrationRes = 0,
         audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"
@@ -278,7 +278,7 @@ val bab40Stage6Part2Exercises = listOf(
         targetTranslation = "Setiap malam sebelum tidur luangkan sepuluh menit mengulang kosakata baru.",
         targetHanzi = "每天睡前花 十分钟 复习当天 学过的 生词效果 很好",
         targetPinyin = "Měitiānshuìqiánhuā shífēnzhōng fùxídāngtiān xuéguòde shēngcíxiàoguǒ hěnhǎo",
-        wordChips = listOf("每天睡前花:Měitiānshuìqiánhuā", "十分钟:shífēnzhōng", "复习当天:fùxídāngtiān", "学过的:xuéguòde", "生词效果:shēngcíxiàoguǒ", "很好:hěnhǎo"),
+        wordChips = listOf("每天睡前花:Měitiānshuìqiánhuā", "十分钟:shífēnzhōng", "生词效果:shēngcíxiàoguǒ", "很好:hěnhǎo", "复习当天:fùxídāngtiān", "学过的:xuéguòde"),
         correctAnswer = "每天睡前花,十分钟,复习当天,学过的,生词效果,很好",
         audioToSpeak = "每天睡前花十分钟复习当天学过的生词效果很好。"
     )

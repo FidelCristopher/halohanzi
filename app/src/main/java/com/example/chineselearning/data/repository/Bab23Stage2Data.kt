@@ -117,7 +117,7 @@ val bab23Stage2Part1Exercises = listOf(
         targetPinyin = "Jiějie míngtiān chūguó liúxué",
         targetTranslation = "Kakak tahun depan kuliah ke luar negeri.",
         sentenceWithBlank = "Kakak tahun depan kuliah ke luar negeri. (arti 出国 = ________)",
-        options = listOf("pergi ke luar negeri", "berwisata", "luar negeri", "bandara"),
+        options = listOf("berwisata", "luar negeri", "bandara", "pergi ke luar negeri"),
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "姐姐明年出国留学。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage2Part1Exercises = listOf(
         targetTranslation = "Kakak tahun depan kuliah ke luar negeri.",
         targetHanzi = "姐姐 明年 出国 留学",
         targetPinyin = "Jiějie míngtiān chūguó liúxué",
-        wordChips = listOf("姐姐:Jiějie", "明年:míngtiān", "出国:chūguó", "留学:liúxué"),
+        wordChips = listOf("明年:míngtiān", "姐姐:Jiějie", "留学:liúxué", "出国:chūguó"),
         correctAnswer = "姐姐,明年,出国,留学",
         illustrationRes = 0,
         audioToSpeak = "姐姐明年出国留学。"
@@ -140,7 +140,7 @@ val bab23Stage2Part1Exercises = listOf(
         targetTranslation = "Kami pergi ke bandara menjemput ayah.",
         targetHanzi = "我们 去 机场 接 爸爸",
         targetPinyin = "Wǒmen qù jīchǎng jiē bàba",
-        wordChips = listOf("我们:Wǒmen", "去:qù", "机场:jīchǎng", "接:jiē", "爸爸:bàba"),
+        wordChips = listOf("我们:Wǒmen", "机场:jīchǎng", "去:qù", "接:jiē", "爸爸:bàba"),
         correctAnswer = "我们,去,机场,接,爸爸",
         audioToSpeak = "我们去机场接爸爸。"
     )
@@ -255,7 +255,7 @@ val bab23Stage2Part2Exercises = listOf(
         targetPinyin = "Chūguóqián jìde jiǎnchá hùzhào hé qiānzhèng",
         targetTranslation = "Sebelum ke luar negeri ingat periksa paspor dan visa.",
         sentenceWithBlank = "Sebelum ke luar negeri ingat periksa paspor dan visa. (arti 出国 = ________)",
-        options = listOf("pergi ke luar negeri", "berwisata", "luar negeri", "bandara"),
+        options = listOf("bandara", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国前记得检查护照和签证。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage2Part2Exercises = listOf(
         targetTranslation = "Sebelum ke luar negeri ingat periksa paspor dan visa.",
         targetHanzi = "出国前 记得 检查 护照 和 签证",
         targetPinyin = "Chūguóqián jìde jiǎnchá hùzhào hé qiānzhèng",
-        wordChips = listOf("出国前:Chūguóqián", "记得:jìde", "检查:jiǎnchá", "护照:hùzhào", "和:hé", "签证:qiānzhèng"),
+        wordChips = listOf("签证:qiānzhèng", "检查:jiǎnchá", "记得:jìde", "护照:hùzhào", "出国前:Chūguóqián", "和:hé"),
         correctAnswer = "出国前,记得,检查,护照,和,签证",
         illustrationRes = 0,
         audioToSpeak = "出国前记得检查护照和签证。"
@@ -278,7 +278,7 @@ val bab23Stage2Part2Exercises = listOf(
         targetTranslation = "Naik kereta ekspres bandara empat puluh menit langsung sampai.",
         targetHanzi = "坐机场 快线 四十 分钟 就到 了",
         targetPinyin = "Zuòjīchǎng kuàixiàn sìshí fēnzhōng jiùdào le",
-        wordChips = listOf("坐机场:Zuòjīchǎng", "快线:kuàixiàn", "四十:sìshí", "分钟:fēnzhōng", "就到:jiùdào", "了:le"),
+        wordChips = listOf("四十:sìshí", "分钟:fēnzhōng", "了:le", "快线:kuàixiàn", "坐机场:Zuòjīchǎng", "就到:jiùdào"),
         correctAnswer = "坐机场,快线,四十,分钟,就到,了",
         audioToSpeak = "坐机场快线四十分钟就到了。"
     )

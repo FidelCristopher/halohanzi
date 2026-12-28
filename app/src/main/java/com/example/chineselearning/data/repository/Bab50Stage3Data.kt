@@ -117,7 +117,7 @@ val bab50Stage3Part1Exercises = listOf(
         targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
         targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
         sentenceWithBlank = "Selamat Tahun Baru, semoga segala urusan lancar. (arti 新年 = ________)",
-        options = listOf("tahun baru", "dahulu", "setelah", "kemudian"),
+        options = listOf("setelah", "dahulu", "kemudian", "tahun baru"),
         correctAnswer = "tahun baru",
         audioToSpeak = "祝你新年快乐万事如意。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage3Part1Exercises = listOf(
         targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
         targetHanzi = "祝 你 新年 快乐 万事如意",
         targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
-        wordChips = listOf("祝:Zhù", "你:nǐ", "新年:xīnnián", "快乐:kuàilè", "万事如意:wànshìrúyì"),
+        wordChips = listOf("祝:Zhù", "你:nǐ", "快乐:kuàilè", "万事如意:wànshìrúyì", "新年:xīnnián"),
         correctAnswer = "祝,你,新年,快乐,万事如意",
         illustrationRes = 0,
         audioToSpeak = "祝你新年快乐万事如意。"
@@ -140,7 +140,7 @@ val bab50Stage3Part1Exercises = listOf(
         targetTranslation = "Sekarang sudah pukul delapan lewat seperempat.",
         targetHanzi = "现在 已经 八点 一刻 了",
         targetPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
-        wordChips = listOf("现在:Xiànzài", "已经:yǐjīng", "八点:bādiǎn", "一刻:yíkè", "了:le"),
+        wordChips = listOf("一刻:yíkè", "了:le", "已经:yǐjīng", "现在:Xiànzài", "八点:bādiǎn"),
         correctAnswer = "现在,已经,八点,一刻,了",
         audioToSpeak = "现在已经八点一刻了。"
     )
@@ -255,7 +255,7 @@ val bab50Stage3Part2Exercises = listOf(
         targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
         targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
         sentenceWithBlank = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi. (arti 周末 = ________)",
-        options = listOf("akhir pekan", "dahulu", "setelah", "kemudian"),
+        options = listOf("kemudian", "akhir pekan", "setelah", "dahulu"),
         correctAnswer = "akhir pekan",
         audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage3Part2Exercises = listOf(
         targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
         targetHanzi = "每逢新年 前夕 家家户户 都会认真 打扫卫生贴 春联",
         targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
-        wordChips = listOf("每逢新年:Měiféngxīnnián", "前夕:qiánxī", "家家户户:jiājiāhùhù", "都会认真:dōuhuìrènzhēn", "打扫卫生贴:dǎsǎowèishēngtiē", "春联:chūnlián"),
+        wordChips = listOf("春联:chūnlián", "家家户户:jiājiāhùhù", "都会认真:dōuhuìrènzhēn", "前夕:qiánxī", "每逢新年:Měiféngxīnnián", "打扫卫生贴:dǎsǎowèishēngtiē"),
         correctAnswer = "每逢新年,前夕,家家户户,都会认真,打扫卫生贴,春联",
         illustrationRes = 0,
         audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"
@@ -278,7 +278,7 @@ val bab50Stage3Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya biasanya bangun santai lalu janjian brunch dengan teman di taman.",
         targetHanzi = "周末我 通常睡到 自然醒然后约 朋友去 公园吃 早午餐",
         targetPinyin = "Zhōumòwǒ tōngchángshuìdào zìránxǐngránhòuyuē péngyouqù gōngyuánchī zǎowǔcān",
-        wordChips = listOf("周末我:Zhōumòwǒ", "通常睡到:tōngchángshuìdào", "自然醒然后约:zìránxǐngránhòuyuē", "朋友去:péngyouqù", "公园吃:gōngyuánchī", "早午餐:zǎowǔcān"),
+        wordChips = listOf("公园吃:gōngyuánchī", "朋友去:péngyouqù", "通常睡到:tōngchángshuìdào", "周末我:Zhōumòwǒ", "自然醒然后约:zìránxǐngránhòuyuē", "早午餐:zǎowǔcān"),
         correctAnswer = "周末我,通常睡到,自然醒然后约,朋友去,公园吃,早午餐",
         audioToSpeak = "周末我通常睡到自然醒然后约朋友去公园吃早午餐。"
     )

@@ -117,7 +117,7 @@ val bab51Stage1Part1Exercises = listOf(
         targetPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
         targetTranslation = "Hari ini bertemu teman lama sungguh gembira.",
         sentenceWithBlank = "Hari ini bertemu teman lama sungguh gembira. (arti 开心 = ________)",
-        options = listOf("gembira", "sedih", "marah", "cemas tergesa"),
+        options = listOf("cemas tergesa", "marah", "sedih", "gembira"),
         correctAnswer = "gembira",
         audioToSpeak = "今天见到老朋友真开心。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage1Part1Exercises = listOf(
         targetTranslation = "Hari ini bertemu teman lama sungguh gembira.",
         targetHanzi = "今天 见到老 朋友 真 开心",
         targetPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
-        wordChips = listOf("今天:Jīntiān", "见到老:jiàndàolǎo", "朋友:péngyou", "真:zhēn", "开心:kāixīn"),
+        wordChips = listOf("今天:Jīntiān", "见到老:jiàndàolǎo", "真:zhēn", "朋友:péngyou", "开心:kāixīn"),
         correctAnswer = "今天,见到老,朋友,真,开心",
         illustrationRes = 0,
         audioToSpeak = "今天见到老朋友真开心。"
@@ -140,7 +140,7 @@ val bab51Stage1Part1Exercises = listOf(
         targetTranslation = "Jangan marah, ada masalah bicarakan baik-baik.",
         targetHanzi = "别 生气 有话 好好 说",
         targetPinyin = "Bié shēngqì yǒuhuà hǎohāo shuō",
-        wordChips = listOf("别:Bié", "生气:shēngqì", "有话:yǒuhuà", "好好:hǎohāo", "说:shuō"),
+        wordChips = listOf("说:shuō", "好好:hǎohāo", "别:Bié", "生气:shēngqì", "有话:yǒuhuà"),
         correctAnswer = "别,生气,有话,好好,说",
         audioToSpeak = "别生气有话好好说。"
     )
@@ -255,7 +255,7 @@ val bab51Stage1Part2Exercises = listOf(
         targetPinyin = "Kǎoshìméi kǎohǎoxīnlǐ nánguòhěnzhèngcháng tiáozhěnghǎoxīntài xiàcìzài jiāyóu",
         targetTranslation = "Sedih saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti.",
         sentenceWithBlank = "Sedih saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti. (arti 难过 = ________)",
-        options = listOf("sedih", "gembira", "marah", "cemas tergesa"),
+        options = listOf("gembira", "cemas tergesa", "sedih", "marah"),
         correctAnswer = "sedih",
         audioToSpeak = "考试没考好心里难过很正常调整好心态下次再加油。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage1Part2Exercises = listOf(
         targetTranslation = "Sedih saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti.",
         targetHanzi = "考试没 考好心里 难过很正常 调整好心态 下次再 加油",
         targetPinyin = "Kǎoshìméi kǎohǎoxīnlǐ nánguòhěnzhèngcháng tiáozhěnghǎoxīntài xiàcìzài jiāyóu",
-        wordChips = listOf("考试没:Kǎoshìméi", "考好心里:kǎohǎoxīnlǐ", "难过很正常:nánguòhěnzhèngcháng", "调整好心态:tiáozhěnghǎoxīntài", "下次再:xiàcìzài", "加油:jiāyóu"),
+        wordChips = listOf("考好心里:kǎohǎoxīnlǐ", "下次再:xiàcìzài", "难过很正常:nánguòhěnzhèngcháng", "考试没:Kǎoshìméi", "加油:jiāyóu", "调整好心态:tiáozhěnghǎoxīntài"),
         correctAnswer = "考试没,考好心里,难过很正常,调整好心态,下次再,加油",
         illustrationRes = 0,
         audioToSpeak = "考试没考好心里难过很正常调整好心态下次再加油。"
@@ -278,7 +278,7 @@ val bab51Stage1Part2Exercises = listOf(
         targetTranslation = "Menghadapi hal menjengkelkan tarik napas dulu, jangan cepat marah agar mudah diatasi.",
         targetHanzi = "遇到烦心事先 深呼吸 别冲动 生气冷静 下来才好 解决",
         targetPinyin = "Yùdàofánxīnshìxiān shēnhūxī biéchōngdòng shēngqìlěngjìng xiàláicáihǎo jiějué",
-        wordChips = listOf("遇到烦心事先:Yùdàofánxīnshìxiān", "深呼吸:shēnhūxī", "别冲动:biéchōngdòng", "生气冷静:shēngqìlěngjìng", "下来才好:xiàláicáihǎo", "解决:jiějué"),
+        wordChips = listOf("遇到烦心事先:Yùdàofánxīnshìxiān", "深呼吸:shēnhūxī", "解决:jiějué", "生气冷静:shēngqìlěngjìng", "别冲动:biéchōngdòng", "下来才好:xiàláicáihǎo"),
         correctAnswer = "遇到烦心事先,深呼吸,别冲动,生气冷静,下来才好,解决",
         audioToSpeak = "遇到烦心事先深呼吸别冲动生气冷静下来才好解决。"
     )

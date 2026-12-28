@@ -117,7 +117,7 @@ val bab24Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐng ná chū nǐde běnzi",
         targetTranslation = "Silakan keluarkan buku catatanmu.",
         sentenceWithBlank = "Silakan keluarkan buku catatanmu. (arti 本子 = ________)",
-        options = listOf("buku tulis", "SMA", "kelas", "ruang kelas"),
+        options = listOf("buku tulis", "ruang kelas", "SMA", "kelas"),
         correctAnswer = "buku tulis",
         audioToSpeak = "请拿出你的本子。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan keluarkan buku catatanmu.",
         targetHanzi = "请 拿 出 你的 本子",
         targetPinyin = "Qǐng ná chū nǐde běnzi",
-        wordChips = listOf("请:Qǐng", "拿:ná", "出:chū", "你的:nǐde", "本子:běnzi"),
+        wordChips = listOf("拿:ná", "本子:běnzi", "出:chū", "你的:nǐde", "请:Qǐng"),
         correctAnswer = "请,拿,出,你的,本子",
         illustrationRes = 0,
         audioToSpeak = "请拿出你的本子。"
@@ -140,7 +140,7 @@ val bab24Stage3Part1Exercises = listOf(
         targetTranslation = "Di dalam tas sekolah saya ada pena.",
         targetHanzi = "我 书包 里 有 笔",
         targetPinyin = "Wǒ shūbāo lǐ yǒu bǐ",
-        wordChips = listOf("我:Wǒ", "书包:shūbāo", "里:lǐ", "有:yǒu", "笔:bǐ"),
+        wordChips = listOf("我:Wǒ", "里:lǐ", "笔:bǐ", "书包:shūbāo", "有:yǒu"),
         correctAnswer = "我,书包,里,有,笔",
         audioToSpeak = "我书包里有笔。"
     )
@@ -255,7 +255,7 @@ val bab24Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒbǎxīn xuéde shēngcí dōujìzài běnzi shàng",
         targetTranslation = "Semua kosakata baru saya catat di buku catatan.",
         sentenceWithBlank = "Semua kosakata baru saya catat di buku catatan. (arti 笔 = ________)",
-        options = listOf("pena", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "SMA", "ruang kelas", "pena"),
         correctAnswer = "pena",
         audioToSpeak = "我把新学的生词都记在本子上。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage3Part2Exercises = listOf(
         targetTranslation = "Semua kosakata baru saya catat di buku catatan.",
         targetHanzi = "我把新 学的 生词 都记在 本子 上",
         targetPinyin = "Wǒbǎxīn xuéde shēngcí dōujìzài běnzi shàng",
-        wordChips = listOf("我把新:Wǒbǎxīn", "学的:xuéde", "生词:shēngcí", "都记在:dōujìzài", "本子:běnzi", "上:shàng"),
+        wordChips = listOf("都记在:dōujìzài", "生词:shēngcí", "学的:xuéde", "上:shàng", "本子:běnzi", "我把新:Wǒbǎxīn"),
         correctAnswer = "我把新,学的,生词,都记在,本子,上",
         illustrationRes = 0,
         audioToSpeak = "我把新学的生词都记在本子上。"
@@ -278,7 +278,7 @@ val bab24Stage3Part2Exercises = listOf(
         targetTranslation = "Sebelum berangkat sekolah cek apakah pena dan buku sudah di tas.",
         targetHanzi = "出门 上学前 检查笔和 课本放进 书包 了吗",
         targetPinyin = "Chūmén shàngxuéqián jiǎnchábǐhé kèběnfàngjìn shūbāo lema",
-        wordChips = listOf("出门:Chūmén", "上学前:shàngxuéqián", "检查笔和:jiǎnchábǐhé", "课本放进:kèběnfàngjìn", "书包:shūbāo", "了吗:lema"),
+        wordChips = listOf("出门:Chūmén", "书包:shūbāo", "上学前:shàngxuéqián", "检查笔和:jiǎnchábǐhé", "了吗:lema", "课本放进:kèběnfàngjìn"),
         correctAnswer = "出门,上学前,检查笔和,课本放进,书包,了吗",
         audioToSpeak = "出门上学前检查笔和课本放进书包了吗。"
     )

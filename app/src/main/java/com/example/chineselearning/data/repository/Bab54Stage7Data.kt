@@ -117,7 +117,7 @@ val bab54Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
         targetTranslation = "Buku bagus ini sudah saya baca dua kali tuntas.",
         sentenceWithBlank = "Buku bagus ini sudah saya baca dua kali tuntas. (arti 遍 = ________)",
-        options = listOf("kali (tuntas dari awal-akhir)", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("sepatutnya", "kali (tuntas dari awal-akhir)", "harus", "seharusnya"),
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "这本好书我读了两遍。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage7Part1Exercises = listOf(
         targetTranslation = "Buku bagus ini sudah saya baca dua kali tuntas.",
         targetHanzi = "这本 好书 我读 了两 遍",
         targetPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
-        wordChips = listOf("这本:Zhèběn", "好书:hǎoshū", "我读:wǒdú", "了两:leliǎng", "遍:biàn"),
+        wordChips = listOf("我读:wǒdú", "这本:Zhèběn", "遍:biàn", "了两:leliǎng", "好书:hǎoshū"),
         correctAnswer = "这本,好书,我读,了两,遍",
         illustrationRes = 0,
         audioToSpeak = "这本好书我读了两遍。"
@@ -140,7 +140,7 @@ val bab54Stage7Part1Exercises = listOf(
         targetTranslation = "Lansia usia enam puluh tahun ke atas gratis masuk berkunjung.",
         targetHanzi = "六十岁 以上 老人 免票 参观",
         targetPinyin = "Liùshísuì yǐshàng lǎorén miǎnpiào cānguān",
-        wordChips = listOf("六十岁:Liùshísuì", "以上:yǐshàng", "老人:lǎorén", "免票:miǎnpiào", "参观:cānguān"),
+        wordChips = listOf("参观:cānguān", "以上:yǐshàng", "免票:miǎnpiào", "老人:lǎorén", "六十岁:Liùshísuì"),
         correctAnswer = "六十岁,以上,老人,免票,参观",
         audioToSpeak = "六十岁以上老人免票参观。"
     )
@@ -255,7 +255,7 @@ val bab54Stage7Part2Exercises = listOf(
         targetPinyin = "Tíjiāobàogào zhīqiánqǐng cóngtóudàowěi zǐxìjiǎnchá yíbiànbìmiǎn cuòbiézì",
         targetTranslation = "Sebelum menyerahkan laporan harap periksa teliti sekali lagi agar tidak ada salah ketik.",
         sentenceWithBlank = "Sebelum menyerahkan laporan harap periksa teliti sekali lagi agar tidak ada salah ketik. (arti 遍 = ________)",
-        options = listOf("kali (tuntas dari awal-akhir)", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("sepatutnya", "harus", "seharusnya", "kali (tuntas dari awal-akhir)"),
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "提交报告之前请从头到尾仔细检查一遍避免错别字。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum menyerahkan laporan harap periksa teliti sekali lagi agar tidak ada salah ketik.",
         targetHanzi = "提交报告 之前请 从头到尾 仔细检查 一遍避免 错别字",
         targetPinyin = "Tíjiāobàogào zhīqiánqǐng cóngtóudàowěi zǐxìjiǎnchá yíbiànbìmiǎn cuòbiézì",
-        wordChips = listOf("提交报告:Tíjiāobàogào", "之前请:zhīqiánqǐng", "从头到尾:cóngtóudàowěi", "仔细检查:zǐxìjiǎnchá", "一遍避免:yíbiànbìmiǎn", "错别字:cuòbiézì"),
+        wordChips = listOf("从头到尾:cóngtóudàowěi", "一遍避免:yíbiànbìmiǎn", "提交报告:Tíjiāobàogào", "之前请:zhīqiánqǐng", "错别字:cuòbiézì", "仔细检查:zǐxìjiǎnchá"),
         correctAnswer = "提交报告,之前请,从头到尾,仔细检查,一遍避免,错别字",
         illustrationRes = 0,
         audioToSpeak = "提交报告之前请从头到尾仔细检查一遍避免错别字。"
@@ -278,7 +278,7 @@ val bab54Stage7Part2Exercises = listOf(
         targetTranslation = "Acara ini mensyaratkan peserta berusia delapan belas tahun ke atas dan daftar daring.",
         targetHanzi = "本次活动 要求参加 人员年满 十八岁以上并 提前在线 登记",
         targetPinyin = "Běncìhuódòng yāoqiúcānjiā rényuánniánmǎn shíbāsuìyǐshàngbìng tíqiánzàixiàn dēngjì",
-        wordChips = listOf("本次活动:Běncìhuódòng", "要求参加:yāoqiúcānjiā", "人员年满:rényuánniánmǎn", "十八岁以上并:shíbāsuìyǐshàngbìng", "提前在线:tíqiánzàixiàn", "登记:dēngjì"),
+        wordChips = listOf("本次活动:Běncìhuódòng", "人员年满:rényuánniánmǎn", "提前在线:tíqiánzàixiàn", "要求参加:yāoqiúcānjiā", "登记:dēngjì", "十八岁以上并:shíbāsuìyǐshàngbìng"),
         correctAnswer = "本次活动,要求参加,人员年满,十八岁以上并,提前在线,登记",
         audioToSpeak = "本次活动要求参加人员年满十八岁以上并提前在线登记。"
     )

@@ -134,7 +134,7 @@ val bab83Stage3Part1Exercises = listOf(
         targetTranslation = "Di sini ada banyak objek wisata.",
         targetHanzi = "这里 有 很多 景点。",
         targetPinyin = "Zhèlǐ yǒu hěnduō jǐngdiǎn.",
-        wordChips = listOf("这里:Zhèlǐ", "有:yǒu", "很多:hěnduō", "景点。:jǐngdiǎn."),
+        wordChips = listOf("有:yǒu", "这里:Zhèlǐ", "景点。:jǐngdiǎn.", "很多:hěnduō"),
         correctAnswer = "这里,有,很多,景点。",
         audioToSpeak = "这里有很多景点。"
     )
@@ -255,7 +255,7 @@ val bab83Stage3Part2Exercises = listOf(
         targetTranslation = "Di kawasan wisata saat hari libur orangnya sangat ramai.",
         targetHanzi = "假日 的 景区 里 人 很多。",
         targetPinyin = "Jiàrì de jǐngqū lǐ rén hěnduō.",
-        wordChips = listOf("假日:Jiàrì", "的:de", "景区:jǐngqū", "里:lǐ", "人:rén", "很多。:hěnduō."),
+        wordChips = listOf("人:rén", "很多。:hěnduō.", "里:lǐ", "景区:jǐngqū", "的:de", "假日:Jiàrì"),
         correctAnswer = "假日,的,景区,里,人,很多。",
         illustrationRes = 0,
         audioToSpeak = "假日的景区里人很多。"
@@ -268,7 +268,7 @@ val bab83Stage3Part2Exercises = listOf(
         targetTranslation = "Beijing memiliki banyak objek wisata yang terkenal.",
         targetHanzi = "北京 有 很多 著名 旅游 景点。",
         targetPinyin = "Běijīng yǒu hěnduō zhùmíng lǚyóu jǐngdiǎn.",
-        wordChips = listOf("北京:Běijīng", "有:yǒu", "很多:hěnduō", "著名:zhùmíng", "旅游:lǚyóu", "景点。:jǐngdiǎn."),
+        wordChips = listOf("旅游:lǚyóu", "北京:Běijīng", "很多:hěnduō", "著名:zhùmíng", "景点。:jǐngdiǎn.", "有:yǒu"),
         correctAnswer = "北京,有,很多,著名,旅游,景点。",
         audioToSpeak = "北京有很多著名旅游景点。"
     )

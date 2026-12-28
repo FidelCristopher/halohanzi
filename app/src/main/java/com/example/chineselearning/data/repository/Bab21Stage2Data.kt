@@ -117,7 +117,7 @@ val bab21Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒmen yìqǐ jìnqù kànkan",
         targetTranslation = "Yuk kita masuk ke sana melihat-lihat.",
         sentenceWithBlank = "Yuk kita masuk ke sana melihat-lihat. (arti 进去 = ________)",
-        options = listOf("masuk ke sana", "masuk", "masuk ke sini", "keluar"),
+        options = listOf("masuk ke sana", "masuk ke sini", "masuk", "keluar"),
         correctAnswer = "masuk ke sana",
         audioToSpeak = "我们一起进去看看。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage2Part1Exercises = listOf(
         targetTranslation = "Yuk kita masuk ke sana melihat-lihat.",
         targetHanzi = "我们 一起 进去 看看",
         targetPinyin = "Wǒmen yìqǐ jìnqù kànkan",
-        wordChips = listOf("我们:Wǒmen", "一起:yìqǐ", "进去:jìnqù", "看看:kànkan"),
+        wordChips = listOf("看看:kànkan", "我们:Wǒmen", "进去:jìnqù", "一起:yìqǐ"),
         correctAnswer = "我们,一起,进去,看看",
         illustrationRes = 0,
         audioToSpeak = "我们一起进去看看。"
@@ -140,7 +140,7 @@ val bab21Stage2Part1Exercises = listOf(
         targetTranslation = "Matahari terbit dari sebelah timur.",
         targetHanzi = "太阳 从 东边 出 来",
         targetPinyin = "Tàiyáng cóng dōngbiān chū lái",
-        wordChips = listOf("太阳:Tàiyáng", "从:cóng", "东边:dōngbiān", "出:chū", "来:lái"),
+        wordChips = listOf("太阳:Tàiyáng", "东边:dōngbiān", "出:chū", "从:cóng", "来:lái"),
         correctAnswer = "太阳,从,东边,出,来",
         audioToSpeak = "太阳从东边出来。"
     )
@@ -255,7 +255,7 @@ val bab21Stage2Part2Exercises = listOf(
         targetPinyin = "Lǐmiàn zhèngzài kāihuì xiànzài bùfāngbiàn jìnqù",
         targetTranslation = "Di dalam sedang rapat, sekarang kurang tepat masuk ke sana.",
         sentenceWithBlank = "Di dalam sedang rapat, sekarang kurang tepat masuk ke sana. (arti 进去 = ________)",
-        options = listOf("masuk ke sana", "masuk", "masuk ke sini", "keluar"),
+        options = listOf("masuk ke sana", "masuk ke sini", "keluar", "masuk"),
         correctAnswer = "masuk ke sana",
         audioToSpeak = "里面正在开会现在不方便进去。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage2Part2Exercises = listOf(
         targetTranslation = "Di dalam sedang rapat, sekarang kurang tepat masuk ke sana.",
         targetHanzi = "里面 正在 开会 现在 不方便 进去",
         targetPinyin = "Lǐmiàn zhèngzài kāihuì xiànzài bùfāngbiàn jìnqù",
-        wordChips = listOf("里面:Lǐmiàn", "正在:zhèngzài", "开会:kāihuì", "现在:xiànzài", "不方便:bùfāngbiàn", "进去:jìnqù"),
+        wordChips = listOf("里面:Lǐmiàn", "开会:kāihuì", "不方便:bùfāngbiàn", "进去:jìnqù", "正在:zhèngzài", "现在:xiànzài"),
         correctAnswer = "里面,正在,开会,现在,不方便,进去",
         illustrationRes = 0,
         audioToSpeak = "里面正在开会现在不方便进去。"
@@ -278,7 +278,7 @@ val bab21Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah keluar stasiun MRT belok kanan langsung sampai.",
         targetHanzi = "出 地铁站 后往 右走 就到 了",
         targetPinyin = "Chū dìtiězhàn hòuwǎng yòuzǒu jiùdào le",
-        wordChips = listOf("出:Chū", "地铁站:dìtiězhàn", "后往:hòuwǎng", "右走:yòuzǒu", "就到:jiùdào", "了:le"),
+        wordChips = listOf("就到:jiùdào", "出:Chū", "地铁站:dìtiězhàn", "后往:hòuwǎng", "右走:yòuzǒu", "了:le"),
         correctAnswer = "出,地铁站,后往,右走,就到,了",
         audioToSpeak = "出地铁站后往右走就到了。"
     )

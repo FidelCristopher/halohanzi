@@ -117,7 +117,7 @@ val bab38Stage5Part1Exercises = listOf(
         targetPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
         targetTranslation = "Transportasi di sini sangat praktis.",
         sentenceWithBlank = "Transportasi di sini sangat praktis. (arti 方便 = ________)",
-        options = listOf("praktis", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("kereta cepat", "mobil", "sepeda", "praktis"),
         correctAnswer = "praktis",
         audioToSpeak = "这里交通非常方便。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage5Part1Exercises = listOf(
         targetTranslation = "Transportasi di sini sangat praktis.",
         targetHanzi = "这里 交通 非常 方便",
         targetPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
-        wordChips = listOf("这里:Zhèlǐ", "交通:jiāotōng", "非常:fēicháng", "方便:fāngbiàn"),
+        wordChips = listOf("方便:fāngbiàn", "交通:jiāotōng", "这里:Zhèlǐ", "非常:fēicháng"),
         correctAnswer = "这里,交通,非常,方便",
         illustrationRes = 0,
         audioToSpeak = "这里交通非常方便。"
@@ -140,7 +140,7 @@ val bab38Stage5Part1Exercises = listOf(
         targetTranslation = "Supir itu menyetir dengan sangat tenang.",
         targetHanzi = "那位 司机 开车 很 稳",
         targetPinyin = "Nàwèi sījī kāichē hěn wěn",
-        wordChips = listOf("那位:Nàwèi", "司机:sījī", "开车:kāichē", "很:hěn", "稳:wěn"),
+        wordChips = listOf("司机:sījī", "那位:Nàwèi", "开车:kāichē", "很:hěn", "稳:wěn"),
         correctAnswer = "那位,司机,开车,很,稳",
         audioToSpeak = "那位司机开车很稳。"
     )
@@ -255,7 +255,7 @@ val bab38Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒjiāménkǒu xīntíng leyíliàng gòngxiǎng zìxíngchē hěnfāngbiàn",
         targetTranslation = "Di depan rumah baru terparkir satu unit sepeda sewa, sangat praktis.",
         sentenceWithBlank = "Di depan rumah baru terparkir satu unit sepeda sewa, sangat praktis. (arti 辆 = ________)",
-        options = listOf("unit (kendaraan)", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("mobil", "kereta cepat", "unit (kendaraan)", "sepeda"),
         correctAnswer = "unit (kendaraan)",
         audioToSpeak = "我家门口新停了一辆共享自行车很方便。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage5Part2Exercises = listOf(
         targetTranslation = "Di depan rumah baru terparkir satu unit sepeda sewa, sangat praktis.",
         targetHanzi = "我家门口 新停 了一辆 共享 自行车 很方便",
         targetPinyin = "Wǒjiāménkǒu xīntíng leyíliàng gòngxiǎng zìxíngchē hěnfāngbiàn",
-        wordChips = listOf("我家门口:Wǒjiāménkǒu", "新停:xīntíng", "了一辆:leyíliàng", "共享:gòngxiǎng", "自行车:zìxíngchē", "很方便:hěnfāngbiàn"),
+        wordChips = listOf("自行车:zìxíngchē", "我家门口:Wǒjiāménkǒu", "了一辆:leyíliàng", "很方便:hěnfāngbiàn", "共享:gòngxiǎng", "新停:xīntíng"),
         correctAnswer = "我家门口,新停,了一辆,共享,自行车,很方便",
         illustrationRes = 0,
         audioToSpeak = "我家门口新停了一辆共享自行车很方便。"
@@ -278,7 +278,7 @@ val bab38Stage5Part2Exercises = listOf(
         targetTranslation = "Pak supir taksi sangat ramah, sepanjang jalan merekomendasikan kuliner enak.",
         targetHanzi = "出租车 司机师傅 非常热情 一路帮 我们推荐 美食",
         targetPinyin = "Chūzūchē sījīshīfu fēichángrèqíng yílùbāng wǒmentuījiàn měishí",
-        wordChips = listOf("出租车:Chūzūchē", "司机师傅:sījīshīfu", "非常热情:fēichángrèqíng", "一路帮:yílùbāng", "我们推荐:wǒmentuījiàn", "美食:měishí"),
+        wordChips = listOf("非常热情:fēichángrèqíng", "我们推荐:wǒmentuījiàn", "一路帮:yílùbāng", "美食:měishí", "出租车:Chūzūchē", "司机师傅:sījīshīfu"),
         correctAnswer = "出租车,司机师傅,非常热情,一路帮,我们推荐,美食",
         audioToSpeak = "出租车司机师傅非常热情一路帮我们推荐美食。"
     )

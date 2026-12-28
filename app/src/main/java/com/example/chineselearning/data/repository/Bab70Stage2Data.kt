@@ -134,7 +134,7 @@ val bab70Stage2Part1Exercises = listOf(
         targetTranslation = "Kakak laki-lakinya seorang pengacara.",
         targetHanzi = "他 哥哥 是 律师。",
         targetPinyin = "Tā gēge shì lǜshī.",
-        wordChips = listOf("他:Tā", "哥哥:gēge", "是:shì", "律师。:lǜshī."),
+        wordChips = listOf("他:Tā", "是:shì", "律师。:lǜshī.", "哥哥:gēge"),
         correctAnswer = "他,哥哥,是,律师。",
         audioToSpeak = "他哥哥是律师。"
     )
@@ -255,7 +255,7 @@ val bab70Stage2Part2Exercises = listOf(
         targetTranslation = "Besok saya pergi ke kedutaan mengurus visa.",
         targetHanzi = "明天 我 去 使馆 办 签证。",
         targetPinyin = "Míngtiān wǒ qù shǐguǎn bàn qiānzhèng.",
-        wordChips = listOf("明天:Míngtiān", "我:wǒ", "去:qù", "使馆:shǐguǎn", "办:bàn", "签证。:qiānzhèng."),
+        wordChips = listOf("明天:Míngtiān", "去:qù", "使馆:shǐguǎn", "签证。:qiānzhèng.", "办:bàn", "我:wǒ"),
         correctAnswer = "明天,我,去,使馆,办,签证。",
         illustrationRes = 0,
         audioToSpeak = "明天我去使馆办签证。"
@@ -268,7 +268,7 @@ val bab70Stage2Part2Exercises = listOf(
         targetTranslation = "Pengacara itu telah membantu banyak orang.",
         targetHanzi = "那位 律师 帮助 了 很多 人。",
         targetPinyin = "Nàwèi lǜshī bāngzhù le hěnduō rén.",
-        wordChips = listOf("那位:Nàwèi", "律师:lǜshī", "帮助:bāngzhù", "了:le", "很多:hěnduō", "人。:rén."),
+        wordChips = listOf("律师:lǜshī", "帮助:bāngzhù", "那位:Nàwèi", "人。:rén.", "了:le", "很多:hěnduō"),
         correctAnswer = "那位,律师,帮助,了,很多,人。",
         audioToSpeak = "那位律师帮助了很多人。"
     )

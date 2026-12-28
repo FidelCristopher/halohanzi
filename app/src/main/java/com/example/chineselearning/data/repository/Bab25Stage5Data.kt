@@ -117,7 +117,7 @@ val bab25Stage5Part1Exercises = listOf(
         targetPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
         targetTranslation = "Musim panas berenang sebentar sangat segar.",
         sentenceWithBlank = "Musim panas berenang sebentar sangat segar. (arti 游 = ________)",
-        options = listOf("berenang (singkat)", "olahraga", "berlari", "lari pagi"),
+        options = listOf("berlari", "lari pagi", "berenang (singkat)", "olahraga"),
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "夏天游一会儿很凉快。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage5Part1Exercises = listOf(
         targetTranslation = "Musim panas berenang sebentar sangat segar.",
         targetHanzi = "夏天 游 一会儿 很 凉快",
         targetPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
-        wordChips = listOf("夏天:Xiàtiān", "游:yóu", "一会儿:yíhuìr", "很:hěn", "凉快:liángkuai"),
+        wordChips = listOf("一会儿:yíhuìr", "凉快:liángkuai", "游:yóu", "夏天:Xiàtiān", "很:hěn"),
         correctAnswer = "夏天,游,一会儿,很,凉快",
         illustrationRes = 0,
         audioToSpeak = "夏天游一会儿很凉快。"
@@ -140,7 +140,7 @@ val bab25Stage5Part1Exercises = listOf(
         targetTranslation = "Saya berenang dua kali setiap minggu.",
         targetHanzi = "我 每周 去 游泳 两次",
         targetPinyin = "Wǒ měizhōu qù yóuyǒng liǎngcì",
-        wordChips = listOf("我:Wǒ", "每周:měizhōu", "去:qù", "游泳:yóuyǒng", "两次:liǎngcì"),
+        wordChips = listOf("两次:liǎngcì", "去:qù", "每周:měizhōu", "我:Wǒ", "游泳:yóuyǒng"),
         correctAnswer = "我,每周,去,游泳,两次",
         audioToSpeak = "我每周去游泳两次。"
     )
@@ -255,7 +255,7 @@ val bab25Stage5Part2Exercises = listOf(
         targetPinyin = "Xiǎoyúzài qīngchède chíshuǐlǐ zìyóu deyóu zhe",
         targetTranslation = "Ikan kecil berenang bebas di air kolam yang jernih.",
         sentenceWithBlank = "Ikan kecil berenang bebas di air kolam yang jernih. (arti 游 = ________)",
-        options = listOf("berenang (singkat)", "olahraga", "berlari", "lari pagi"),
+        options = listOf("lari pagi", "olahraga", "berenang (singkat)", "berlari"),
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "小鱼在清澈的池水里自由地游着。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage5Part2Exercises = listOf(
         targetTranslation = "Ikan kecil berenang bebas di air kolam yang jernih.",
         targetHanzi = "小鱼在 清澈的 池水里 自由 地游 着",
         targetPinyin = "Xiǎoyúzài qīngchède chíshuǐlǐ zìyóu deyóu zhe",
-        wordChips = listOf("小鱼在:Xiǎoyúzài", "清澈的:qīngchède", "池水里:chíshuǐlǐ", "自由:zìyóu", "地游:deyóu", "着:zhe"),
+        wordChips = listOf("着:zhe", "自由:zìyóu", "池水里:chíshuǐlǐ", "小鱼在:Xiǎoyúzài", "清澈的:qīngchède", "地游:deyóu"),
         correctAnswer = "小鱼在,清澈的,池水里,自由,地游,着",
         illustrationRes = 0,
         audioToSpeak = "小鱼在清澈的池水里自由地游着。"
@@ -278,7 +278,7 @@ val bab25Stage5Part2Exercises = listOf(
         targetTranslation = "Sejak kecil saya sudah bisa berenang dan sangat suka air.",
         targetHanzi = "我从小 就学会 游泳了 特别 喜欢 玩水",
         targetPinyin = "Wǒcóngxiǎo jiùxuéhuì yóuyǒngle tèbié xǐhuan wánshuǐ",
-        wordChips = listOf("我从小:Wǒcóngxiǎo", "就学会:jiùxuéhuì", "游泳了:yóuyǒngle", "特别:tèbié", "喜欢:xǐhuan", "玩水:wánshuǐ"),
+        wordChips = listOf("喜欢:xǐhuan", "特别:tèbié", "游泳了:yóuyǒngle", "我从小:Wǒcóngxiǎo", "就学会:jiùxuéhuì", "玩水:wánshuǐ"),
         correctAnswer = "我从小,就学会,游泳了,特别,喜欢,玩水",
         audioToSpeak = "我从小就学会游泳了特别喜欢玩水。"
     )

@@ -117,7 +117,7 @@ val bab55Stage4Part1Exercises = listOf(
         targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
         targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
         sentenceWithBlank = "Hari-hari biasa saya suka memasak makan malam sendiri. (arti 平时 = ________)",
-        options = listOf("hari-hari biasa", "utama", "umumnya", "terus-menerus"),
+        options = listOf("hari-hari biasa", "umumnya", "terus-menerus", "utama"),
         correctAnswer = "hari-hari biasa",
         audioToSpeak = "平时我喜欢自己做晚饭。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage4Part1Exercises = listOf(
         targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
         targetHanzi = "平时我 喜欢 自己 做 晚饭",
         targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
-        wordChips = listOf("平时我:Píngshíwǒ", "喜欢:xǐhuan", "自己:zìjǐ", "做:zuò", "晚饭:wǎnfàn"),
+        wordChips = listOf("喜欢:xǐhuan", "晚饭:wǎnfàn", "平时我:Píngshíwǒ", "自己:zìjǐ", "做:zuò"),
         correctAnswer = "平时我,喜欢,自己,做,晚饭",
         illustrationRes = 0,
         audioToSpeak = "平时我喜欢自己做晚饭。"
@@ -140,7 +140,7 @@ val bab55Stage4Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
         targetHanzi = "周末我 常常 去 图书馆 看书",
         targetPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
-        wordChips = listOf("周末我:Zhōumòwǒ", "常常:chángcháng", "去:qù", "图书馆:túshūguǎn", "看书:kànshū"),
+        wordChips = listOf("常常:chángcháng", "看书:kànshū", "图书馆:túshūguǎn", "去:qù", "周末我:Zhōumòwǒ"),
         correctAnswer = "周末我,常常,去,图书馆,看书",
         audioToSpeak = "周末我常常去图书馆看书。"
     )
@@ -255,7 +255,7 @@ val bab55Stage4Part2Exercises = listOf(
         targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
         targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
         sentenceWithBlank = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar. (arti 常常 = ________)",
-        options = listOf("sering kali", "utama", "umumnya", "terus-menerus"),
+        options = listOf("sering kali", "utama", "terus-menerus", "umumnya"),
         correctAnswer = "sering kali",
         audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage4Part2Exercises = listOf(
         targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
         targetHanzi = "平时多 积累日常 表达真正 与人交流 时就会 自然流利",
         targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
-        wordChips = listOf("平时多:Píngshíduō", "积累日常:jīlěirìcháng", "表达真正:biǎodázhēnzhèng", "与人交流:yǔrénjiāoliú", "时就会:shíjiùhuì", "自然流利:zìránliúlì"),
+        wordChips = listOf("时就会:shíjiùhuì", "表达真正:biǎodázhēnzhèng", "积累日常:jīlěirìcháng", "与人交流:yǔrénjiāoliú", "平时多:Píngshíduō", "自然流利:zìránliúlì"),
         correctAnswer = "平时多,积累日常,表达真正,与人交流,时就会,自然流利",
         illustrationRes = 0,
         audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"
@@ -278,7 +278,7 @@ val bab55Stage4Part2Exercises = listOf(
         targetTranslation = "Kedua keluarga itu tinggal berdekatan, saat hari libur sering berkumpul memasak bersama.",
         targetHanzi = "他们两家 住得很近 节假日 常聚在 一起做 美食",
         targetPinyin = "Tāmenliǎngjiā zhùdehěnjìn jiéjiàrì chángjùzài yìqǐzuò měishí",
-        wordChips = listOf("他们两家:Tāmenliǎngjiā", "住得很近:zhùdehěnjìn", "节假日:jiéjiàrì", "常聚在:chángjùzài", "一起做:yìqǐzuò", "美食:měishí"),
+        wordChips = listOf("他们两家:Tāmenliǎngjiā", "住得很近:zhùdehěnjìn", "一起做:yìqǐzuò", "节假日:jiéjiàrì", "常聚在:chángjùzài", "美食:měishí"),
         correctAnswer = "他们两家,住得很近,节假日,常聚在,一起做,美食",
         audioToSpeak = "他们两家住得很近节假日常聚在一起做美食。"
     )

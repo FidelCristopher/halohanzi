@@ -117,7 +117,7 @@ val bab8Stage3Part1Exercises = listOf(
         targetPinyin = "Zhè gè duōshao qián",
         targetTranslation = "Ini harganya berapa?",
         sentenceWithBlank = "Ini harganya berapa? (arti 钱 = ________)",
-        options = listOf("uang", "membeli", "menjual", "barang"),
+        options = listOf("membeli", "menjual", "uang", "barang"),
         correctAnswer = "uang",
         audioToSpeak = "这个多少钱。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage3Part1Exercises = listOf(
         targetTranslation = "Ini harganya berapa?",
         targetHanzi = "这 个 多少 钱",
         targetPinyin = "Zhè gè duōshao qián",
-        wordChips = listOf("这:Zhè", "个:gè", "多少:duōshao", "钱:qián"),
+        wordChips = listOf("个:gè", "这:Zhè", "钱:qián", "多少:duōshao"),
         correctAnswer = "这,个,多少,钱",
         illustrationRes = 0,
         audioToSpeak = "这个多少钱。"
@@ -140,7 +140,7 @@ val bab8Stage3Part1Exercises = listOf(
         targetTranslation = "Sebotol air tiga yuan.",
         targetHanzi = "一 瓶 水 三 块",
         targetPinyin = "Yì píng shuǐ sān kuài",
-        wordChips = listOf("一:Yì", "瓶:píng", "水:shuǐ", "三:sān", "块:kuài"),
+        wordChips = listOf("块:kuài", "瓶:píng", "三:sān", "一:Yì", "水:shuǐ"),
         correctAnswer = "一,瓶,水,三,块",
         audioToSpeak = "一瓶水三块。"
     )
@@ -255,7 +255,7 @@ val bab8Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
         targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
         sentenceWithBlank = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel? (arti 块 = ________)",
-        options = listOf("yuan (lisan)", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "membeli", "barang", "yuan (lisan)"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "我忘带钱了可以手机支付吗。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage3Part2Exercises = listOf(
         targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
         targetHanzi = "我忘 带钱了 可以 手机 支付 吗",
         targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
-        wordChips = listOf("我忘:Wǒwàng", "带钱了:dàiqiánle", "可以:kěyǐ", "手机:shǒujī", "支付:zhīfù", "吗:ma"),
+        wordChips = listOf("可以:kěyǐ", "支付:zhīfù", "我忘:Wǒwàng", "手机:shǒujī", "带钱了:dàiqiánle", "吗:ma"),
         correctAnswer = "我忘,带钱了,可以,手机,支付,吗",
         illustrationRes = 0,
         audioToSpeak = "我忘带钱了可以手机支付吗。"
@@ -278,7 +278,7 @@ val bab8Stage3Part2Exercises = listOf(
         targetTranslation = "Kamus ini tertera harga empat puluh lima yuan.",
         targetHanzi = "这 本 词典 标价 四十五 元",
         targetPinyin = "Zhè běn cídiǎn biāojià sìshíwǔ yuán",
-        wordChips = listOf("这:Zhè", "本:běn", "词典:cídiǎn", "标价:biāojià", "四十五:sìshíwǔ", "元:yuán"),
+        wordChips = listOf("这:Zhè", "元:yuán", "四十五:sìshíwǔ", "词典:cídiǎn", "标价:biāojià", "本:běn"),
         correctAnswer = "这,本,词典,标价,四十五,元",
         audioToSpeak = "这本词典标价四十五元。"
     )

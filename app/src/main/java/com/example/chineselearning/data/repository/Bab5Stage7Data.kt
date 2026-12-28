@@ -117,7 +117,7 @@ val bab5Stage7Part1Exercises = listOf(
         targetPinyin = "Tā zhèngzài kàn shū ne",
         targetTranslation = "Dia sedang membaca buku.",
         sentenceWithBlank = "Dia sedang membaca buku. (arti 正在 = ________)",
-        options = listOf("sedang", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("sedang", "pagi", "pagi hari", "pagi menjelang siang"),
         correctAnswer = "sedang",
         audioToSpeak = "他正在看书呢。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage7Part1Exercises = listOf(
         targetTranslation = "Dia sedang membaca buku.",
         targetHanzi = "他 正在 看 书 呢",
         targetPinyin = "Tā zhèngzài kàn shū ne",
-        wordChips = listOf("他:Tā", "正在:zhèngzài", "看:kàn", "书:shū", "呢:ne"),
+        wordChips = listOf("正在:zhèngzài", "书:shū", "他:Tā", "呢:ne", "看:kàn"),
         correctAnswer = "他,正在,看,书,呢",
         illustrationRes = 0,
         audioToSpeak = "他正在看书呢。"
@@ -140,7 +140,7 @@ val bab5Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong tunggu sebentar.",
         targetHanzi = "请 稍微 等 一下",
         targetPinyin = "Qǐng shāowēi děng yíxià",
-        wordChips = listOf("请:Qǐng", "稍微:shāowēi", "等:děng", "一下:yíxià"),
+        wordChips = listOf("稍微:shāowēi", "等:děng", "请:Qǐng", "一下:yíxià"),
         correctAnswer = "请,稍微,等,一下",
         audioToSpeak = "请稍微等一下。"
     )
@@ -255,7 +255,7 @@ val bab5Stage7Part2Exercises = listOf(
         targetPinyin = "Māma zhèngzài chúfáng lǐzuò wǎnfàn ne",
         targetTranslation = "Ibu sedang memasak makan malam di dapur.",
         sentenceWithBlank = "Ibu sedang memasak makan malam di dapur. (arti 在 = ________)",
-        options = listOf("sedang", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("pagi menjelang siang", "pagi", "sedang", "pagi hari"),
         correctAnswer = "sedang",
         audioToSpeak = "妈妈正在厨房里做晚饭呢。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage7Part2Exercises = listOf(
         targetTranslation = "Ibu sedang memasak makan malam di dapur.",
         targetHanzi = "妈妈 正在 厨房 里做 晚饭 呢",
         targetPinyin = "Māma zhèngzài chúfáng lǐzuò wǎnfàn ne",
-        wordChips = listOf("妈妈:Māma", "正在:zhèngzài", "厨房:chúfáng", "里做:lǐzuò", "晚饭:wǎnfàn", "呢:ne"),
+        wordChips = listOf("晚饭:wǎnfàn", "厨房:chúfáng", "正在:zhèngzài", "呢:ne", "里做:lǐzuò", "妈妈:Māma"),
         correctAnswer = "妈妈,正在,厨房,里做,晚饭,呢",
         illustrationRes = 0,
         audioToSpeak = "妈妈正在厨房里做晚饭呢。"
@@ -278,7 +278,7 @@ val bab5Stage7Part2Exercises = listOf(
         targetTranslation = "Saya sedang dengar musik, silakan duduk sebentar.",
         targetHanzi = "我在 听 音乐 你先 坐 一下",
         targetPinyin = "Wǒzài tīng yīnyuè nǐxiān zuò yíxià",
-        wordChips = listOf("我在:Wǒzài", "听:tīng", "音乐:yīnyuè", "你先:nǐxiān", "坐:zuò", "一下:yíxià"),
+        wordChips = listOf("一下:yíxià", "坐:zuò", "音乐:yīnyuè", "我在:Wǒzài", "听:tīng", "你先:nǐxiān"),
         correctAnswer = "我在,听,音乐,你先,坐,一下",
         audioToSpeak = "我在听音乐你先坐一下。"
     )

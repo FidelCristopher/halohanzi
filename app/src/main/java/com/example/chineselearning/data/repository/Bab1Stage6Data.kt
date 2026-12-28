@@ -117,7 +117,7 @@ val bab1Stage6Part1Exercises = listOf(
         targetPinyin = "Tā shì yìmíng yīshēng",
         targetTranslation = "Dia adalah seorang dokter.",
         sentenceWithBlank = "Dia adalah seorang dokter. (arti 医生 = ________)",
-        options = listOf("dokter", "halo", "Indonesia", "pelajar"),
+        options = listOf("pelajar", "halo", "Indonesia", "dokter"),
         correctAnswer = "dokter",
         audioToSpeak = "他是一名医生。"
     ),
@@ -128,7 +128,7 @@ val bab1Stage6Part1Exercises = listOf(
         targetTranslation = "Dia adalah seorang dokter.",
         targetHanzi = "他 是 一名 医生",
         targetPinyin = "Tā shì yìmíng yīshēng",
-        wordChips = listOf("他:Tā", "是:shì", "一名:yìmíng", "医生:yīshēng"),
+        wordChips = listOf("他:Tā", "一名:yìmíng", "医生:yīshēng", "是:shì"),
         correctAnswer = "他,是,一名,医生",
         illustrationRes = 0,
         audioToSpeak = "他是一名医生。"
@@ -255,7 +255,7 @@ val bab1Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒ māma búshì lǎoshī shì yīshēng",
         targetTranslation = "Ibu saya bukan guru, melainkan dokter.",
         sentenceWithBlank = "Ibu saya bukan guru, melainkan dokter. (arti 医生 = ________)",
-        options = listOf("dokter", "halo", "Indonesia", "pelajar"),
+        options = listOf("dokter", "Indonesia", "pelajar", "halo"),
         correctAnswer = "dokter",
         audioToSpeak = "我妈妈不是老师是医生。"
     ),
@@ -266,7 +266,7 @@ val bab1Stage6Part2Exercises = listOf(
         targetTranslation = "Ibu saya bukan guru, melainkan dokter.",
         targetHanzi = "我 妈妈 不是 老师 是 医生",
         targetPinyin = "Wǒ māma búshì lǎoshī shì yīshēng",
-        wordChips = listOf("我:Wǒ", "妈妈:māma", "不是:búshì", "老师:lǎoshī", "是:shì", "医生:yīshēng"),
+        wordChips = listOf("妈妈:māma", "不是:búshì", "医生:yīshēng", "我:Wǒ", "老师:lǎoshī", "是:shì"),
         correctAnswer = "我,妈妈,不是,老师,是,医生",
         illustrationRes = 0,
         audioToSpeak = "我妈妈不是老师是医生。"
@@ -278,7 +278,7 @@ val bab1Stage6Part2Exercises = listOf(
         targetTranslation = "Terima kasih Dokter atas kerja keras hari ini, sampai jumpa.",
         targetHanzi = "谢谢 医生 今天 辛苦 了 再见",
         targetPinyin = "Xièxie yīshēng jīntiān xīnkǔ le zàijiàn",
-        wordChips = listOf("谢谢:Xièxie", "医生:yīshēng", "今天:jīntiān", "辛苦:xīnkǔ", "了:le", "再见:zàijiàn"),
+        wordChips = listOf("谢谢:Xièxie", "再见:zàijiàn", "了:le", "今天:jīntiān", "医生:yīshēng", "辛苦:xīnkǔ"),
         correctAnswer = "谢谢,医生,今天,辛苦,了,再见",
         audioToSpeak = "谢谢医生今天辛苦了再见。"
     )

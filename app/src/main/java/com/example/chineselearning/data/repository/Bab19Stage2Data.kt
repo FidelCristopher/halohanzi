@@ -117,7 +117,7 @@ val bab19Stage2Part1Exercises = listOf(
         targetPinyin = "Zhè dào ròu hěn xiāng",
         targetTranslation = "Hidangan daging ini sangat harum.",
         sentenceWithBlank = "Hidangan daging ini sangat harum. (arti 肉 = ________)",
-        options = listOf("daging", "rumah makan", "memesan (makanan)", "ikan"),
+        options = listOf("ikan", "daging", "rumah makan", "memesan (makanan)"),
         correctAnswer = "daging",
         audioToSpeak = "这道肉很香。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage2Part1Exercises = listOf(
         targetTranslation = "Hidangan daging ini sangat harum.",
         targetHanzi = "这 道 肉 很 香",
         targetPinyin = "Zhè dào ròu hěn xiāng",
-        wordChips = listOf("这:Zhè", "道:dào", "肉:ròu", "很:hěn", "香:xiāng"),
+        wordChips = listOf("香:xiāng", "肉:ròu", "道:dào", "这:Zhè", "很:hěn"),
         correctAnswer = "这,道,肉,很,香",
         illustrationRes = 0,
         audioToSpeak = "这道肉很香。"
@@ -140,7 +140,7 @@ val bab19Stage2Part1Exercises = listOf(
         targetTranslation = "Ikan kukus sangat segar dan lembut.",
         targetHanzi = "清蒸 鱼 非常 鲜嫩",
         targetPinyin = "Qīngzhēng yú fēicháng xiānnèn",
-        wordChips = listOf("清蒸:Qīngzhēng", "鱼:yú", "非常:fēicháng", "鲜嫩:xiānnèn"),
+        wordChips = listOf("非常:fēicháng", "鲜嫩:xiānnèn", "清蒸:Qīngzhēng", "鱼:yú"),
         correctAnswer = "清蒸,鱼,非常,鲜嫩",
         audioToSpeak = "清蒸鱼非常鲜嫩。"
     )
@@ -255,7 +255,7 @@ val bab19Stage2Part2Exercises = listOf(
         targetPinyin = "Māma zuòde hóngshāo ròu tèbié hǎochī",
         targetTranslation = "Daging semur buatan ibu luar biasa enak.",
         sentenceWithBlank = "Daging semur buatan ibu luar biasa enak. (arti 肉 = ________)",
-        options = listOf("daging", "rumah makan", "memesan (makanan)", "ikan"),
+        options = listOf("ikan", "memesan (makanan)", "rumah makan", "daging"),
         correctAnswer = "daging",
         audioToSpeak = "妈妈做的红烧肉特别好吃。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage2Part2Exercises = listOf(
         targetTranslation = "Daging semur buatan ibu luar biasa enak.",
         targetHanzi = "妈妈 做的 红烧 肉 特别 好吃",
         targetPinyin = "Māma zuòde hóngshāo ròu tèbié hǎochī",
-        wordChips = listOf("妈妈:Māma", "做的:zuòde", "红烧:hóngshāo", "肉:ròu", "特别:tèbié", "好吃:hǎochī"),
+        wordChips = listOf("肉:ròu", "做的:zuòde", "红烧:hóngshāo", "好吃:hǎochī", "特别:tèbié", "妈妈:Māma"),
         correctAnswer = "妈妈,做的,红烧,肉,特别,好吃",
         illustrationRes = 0,
         audioToSpeak = "妈妈做的红烧肉特别好吃。"
@@ -278,7 +278,7 @@ val bab19Stage2Part2Exercises = listOf(
         targetTranslation = "Ikan bakar di rumah makan tepi pantai segar dan murah.",
         targetHanzi = "海边 饭馆 的烤 鱼又 新鲜又 便宜",
         targetPinyin = "Hǎibiān fànguǎn dekǎo yúyòu xīnxiānyòu piányi",
-        wordChips = listOf("海边:Hǎibiān", "饭馆:fànguǎn", "的烤:dekǎo", "鱼又:yúyòu", "新鲜又:xīnxiānyòu", "便宜:piányi"),
+        wordChips = listOf("便宜:piányi", "饭馆:fànguǎn", "的烤:dekǎo", "海边:Hǎibiān", "新鲜又:xīnxiānyòu", "鱼又:yúyòu"),
         correctAnswer = "海边,饭馆,的烤,鱼又,新鲜又,便宜",
         audioToSpeak = "海边饭馆的烤鱼又新鲜又便宜。"
     )

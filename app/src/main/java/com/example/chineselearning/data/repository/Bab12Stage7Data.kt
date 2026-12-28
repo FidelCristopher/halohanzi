@@ -117,7 +117,7 @@ val bab12Stage7Part1Exercises = listOf(
         targetPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
         targetTranslation = "Tidak apa-apa, lain kali hati-hati saja.",
         sentenceWithBlank = "Tidak apa-apa, lain kali hati-hati saja. (arti 没关系 = ________)",
-        options = listOf("tidak apa-apa", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("berangkat kerja", "perusahaan", "bekerja", "tidak apa-apa"),
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系下次注意就好。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage7Part1Exercises = listOf(
         targetTranslation = "Tidak apa-apa, lain kali hati-hati saja.",
         targetHanzi = "没关系 下次 注意 就 好",
         targetPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
-        wordChips = listOf("没关系:Méiguānxi", "下次:xiàcì", "注意:zhùyì", "就:jiù", "好:hǎo"),
+        wordChips = listOf("没关系:Méiguānxi", "就:jiù", "注意:zhùyì", "好:hǎo", "下次:xiàcì"),
         correctAnswer = "没关系,下次,注意,就,好",
         illustrationRes = 0,
         audioToSpeak = "没关系下次注意就好。"
@@ -140,7 +140,7 @@ val bab12Stage7Part1Exercises = listOf(
         targetTranslation = "Tidak masalah, jangan sungkan ya.",
         targetHanzi = "没事 别 客气 呀",
         targetPinyin = "Méishì bié kèqi ya",
-        wordChips = listOf("没事:Méishì", "别:bié", "客气:kèqi", "呀:ya"),
+        wordChips = listOf("没事:Méishì", "客气:kèqi", "呀:ya", "别:bié"),
         correctAnswer = "没事,别,客气,呀",
         audioToSpeak = "没事别客气呀。"
     )
@@ -255,7 +255,7 @@ val bab12Stage7Part2Exercises = listOf(
         targetPinyin = "Duìbuqǐ láiwǎn le méiguānxi qǐngzuò ba",
         targetTranslation = "Maaf datang terlambat. Tidak apa-apa, silakan duduk.",
         sentenceWithBlank = "Maaf datang terlambat. Tidak apa-apa, silakan duduk. (arti 没关系 = ________)",
-        options = listOf("tidak apa-apa", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("tidak apa-apa", "berangkat kerja", "bekerja", "perusahaan"),
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "对不起来晚了没关系请坐吧。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage7Part2Exercises = listOf(
         targetTranslation = "Maaf datang terlambat. Tidak apa-apa, silakan duduk.",
         targetHanzi = "对不起 来晚 了 没关系 请坐 吧",
         targetPinyin = "Duìbuqǐ láiwǎn le méiguānxi qǐngzuò ba",
-        wordChips = listOf("对不起:Duìbuqǐ", "来晚:láiwǎn", "了:le", "没关系:méiguānxi", "请坐:qǐngzuò", "吧:ba"),
+        wordChips = listOf("没关系:méiguānxi", "对不起:Duìbuqǐ", "请坐:qǐngzuò", "了:le", "吧:ba", "来晚:láiwǎn"),
         correctAnswer = "对不起,来晚,了,没关系,请坐,吧",
         illustrationRes = 0,
         audioToSpeak = "对不起来晚了没关系请坐吧。"
@@ -278,7 +278,7 @@ val bab12Stage7Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya senggang, bisa bantu kamu pindahan.",
         targetHanzi = "周末 我 没事 可以 帮你 搬家",
         targetPinyin = "Zhōumò wǒ méishì kěyǐ bāngnǐ bānjiā",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "没事:méishì", "可以:kěyǐ", "帮你:bāngnǐ", "搬家:bānjiā"),
+        wordChips = listOf("没事:méishì", "搬家:bānjiā", "可以:kěyǐ", "帮你:bāngnǐ", "周末:Zhōumò", "我:wǒ"),
         correctAnswer = "周末,我,没事,可以,帮你,搬家",
         audioToSpeak = "周末我没事可以帮你搬家。"
     )

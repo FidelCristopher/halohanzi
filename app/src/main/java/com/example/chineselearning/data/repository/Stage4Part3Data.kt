@@ -26,7 +26,7 @@ val stage4Part3Exercises = listOf<Exercise>(
         targetTranslation = "Apakah itu temanmu?",
         targetHanzi = "那 是 你 的 朋友 吗？",
         targetPinyin = "Nà shì nǐ de péngyou ma?",
-        wordChips = listOf("你:nǐ", "朋友:péngyou", "不:bù", "是:shì", "同学:tóngxué", "那:nà", "的:de", "吗:ma", "这:zhè"),
+        wordChips = listOf("吗:ma", "同学:tóngxué", "朋友:péngyou", "是:shì", "你:nǐ", "不:bù", "那:nà", "的:de", "这:zhè"),
         correctAnswer = "那,是,你,的,朋友,吗",
         audioToSpeak = "那是你的朋友吗？"
     ),
@@ -98,7 +98,7 @@ val stage4Part3Exercises = listOf<Exercise>(
         staticTrailingText = "是 王飞",
         hasTrailingLine2 = true,
         trailingLine2Text = "吗？",
-        wordChips = listOf("的:de", "不:bù", "同学:tóngxué", "朋友:péngyou", "这:zhè", "那:nà", "们:men"),
+        wordChips = listOf("们:men", "同学:tóngxué", "的:de", "那:nà", "这:zhè", "不:bù", "朋友:péngyou"),
         correctAnswer = "那,的,同学",
         audioToSpeak = "那是王飞的同学吗？"
     )

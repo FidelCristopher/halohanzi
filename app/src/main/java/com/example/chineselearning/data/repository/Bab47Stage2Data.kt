@@ -117,7 +117,7 @@ val bab47Stage2Part1Exercises = listOf(
         targetPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
         targetTranslation = "Penampilan panggung mereka sangat memukau.",
         sentenceWithBlank = "Penampilan panggung mereka sangat memukau. (arti 表演 = ________)",
-        options = listOf("menampilkan", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "musik", "menampilkan", "pesta gala malam"),
         correctAnswer = "menampilkan",
         audioToSpeak = "他们的舞台表演很精彩。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage2Part1Exercises = listOf(
         targetTranslation = "Penampilan panggung mereka sangat memukau.",
         targetHanzi = "他们的 舞台 表演 很 精彩",
         targetPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
-        wordChips = listOf("他们的:Tāmende", "舞台:wǔtái", "表演:biǎoyǎn", "很:hěn", "精彩:jīngcǎi"),
+        wordChips = listOf("舞台:wǔtái", "表演:biǎoyǎn", "他们的:Tāmende", "很:hěn", "精彩:jīngcǎi"),
         correctAnswer = "他们的,舞台,表演,很,精彩",
         illustrationRes = 0,
         audioToSpeak = "他们的舞台表演很精彩。"
@@ -140,7 +140,7 @@ val bab47Stage2Part1Exercises = listOf(
         targetTranslation = "Nenek sebelum tidur sering bercerita kepada anak-anak.",
         targetHanzi = "奶奶 睡前 常给 孩子讲 故事",
         targetPinyin = "Nǎinai shuìqián chánggěi háizijiǎng gùshi",
-        wordChips = listOf("奶奶:Nǎinai", "睡前:shuìqián", "常给:chánggěi", "孩子讲:háizijiǎng", "故事:gùshi"),
+        wordChips = listOf("睡前:shuìqián", "故事:gùshi", "常给:chánggěi", "孩子讲:háizijiǎng", "奶奶:Nǎinai"),
         correctAnswer = "奶奶,睡前,常给,孩子讲,故事",
         audioToSpeak = "奶奶睡前常给孩子讲故事。"
     )
@@ -255,7 +255,7 @@ val bab47Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèwèizhùmíng huàjiāde shānshuǐhuà zhǎnxīyǐn lexǔduōyìshù àihàozhě",
         targetTranslation = "Pameran lukisan pemandangan pelukis terkenal ini menarik banyak pecinta seni.",
         sentenceWithBlank = "Pameran lukisan pemandangan pelukis terkenal ini menarik banyak pecinta seni. (arti 画家 = ________)",
-        options = listOf("pelukis", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("pesta gala malam", "pelukis", "musik", "acara pertunjukan"),
         correctAnswer = "pelukis",
         audioToSpeak = "这位著名画家的山水画展吸引了许多艺术爱好者。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage2Part2Exercises = listOf(
         targetTranslation = "Pameran lukisan pemandangan pelukis terkenal ini menarik banyak pecinta seni.",
         targetHanzi = "这位著名 画家的 山水画 展吸引 了许多艺术 爱好者",
         targetPinyin = "Zhèwèizhùmíng huàjiāde shānshuǐhuà zhǎnxīyǐn lexǔduōyìshù àihàozhě",
-        wordChips = listOf("这位著名:Zhèwèizhùmíng", "画家的:huàjiāde", "山水画:shānshuǐhuà", "展吸引:zhǎnxīyǐn", "了许多艺术:lexǔduōyìshù", "爱好者:àihàozhě"),
+        wordChips = listOf("了许多艺术:lexǔduōyìshù", "这位著名:Zhèwèizhùmíng", "画家的:huàjiāde", "展吸引:zhǎnxīyǐn", "山水画:shānshuǐhuà", "爱好者:àihàozhě"),
         correctAnswer = "这位著名,画家的,山水画,展吸引,了许多艺术,爱好者",
         illustrationRes = 0,
         audioToSpeak = "这位著名画家的山水画展吸引了许多艺术爱好者。"
@@ -278,7 +278,7 @@ val bab47Stage2Part2Exercises = listOf(
         targetTranslation = "Film animasi ini menceritakan kisah hangat tentang keluarga dan impian.",
         targetHanzi = "这部动画片 用温暖 动人的故事 讲述了 亲情与 梦想",
         targetPinyin = "Zhèbùdònghuàpiàn yòngwēnnuǎn dòngréndegùshi jiǎngshùle qīnqíngyǔ mèngxiǎng",
-        wordChips = listOf("这部动画片:Zhèbùdònghuàpiàn", "用温暖:yòngwēnnuǎn", "动人的故事:dòngréndegùshi", "讲述了:jiǎngshùle", "亲情与:qīnqíngyǔ", "梦想:mèngxiǎng"),
+        wordChips = listOf("这部动画片:Zhèbùdònghuàpiàn", "动人的故事:dòngréndegùshi", "讲述了:jiǎngshùle", "用温暖:yòngwēnnuǎn", "梦想:mèngxiǎng", "亲情与:qīnqíngyǔ"),
         correctAnswer = "这部动画片,用温暖,动人的故事,讲述了,亲情与,梦想",
         audioToSpeak = "这部动画片用温暖动人的故事讲述了亲情与梦想。"
     )

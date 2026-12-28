@@ -117,7 +117,7 @@ val bab9Stage6Part1Exercises = listOf(
         targetPinyin = "Chēzhàn jiù zài nàr",
         targetTranslation = "Haltenya tepat di sana.",
         sentenceWithBlank = "Haltenya tepat di sana. (arti 那儿 = ________)",
-        options = listOf("di sana", "atas", "bawah", "dalam"),
+        options = listOf("dalam", "atas", "di sana", "bawah"),
         correctAnswer = "di sana",
         audioToSpeak = "车站就在那儿。"
     ),
@@ -140,7 +140,7 @@ val bab9Stage6Part1Exercises = listOf(
         targetTranslation = "Permisi, toilet ada di mana?",
         targetHanzi = "请问 洗手间 在 哪儿",
         targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎr",
-        wordChips = listOf("请问:Qǐngwèn", "洗手间:xǐshǒujiān", "在:zài", "哪儿:nǎr"),
+        wordChips = listOf("请问:Qǐngwèn", "哪儿:nǎr", "在:zài", "洗手间:xǐshǒujiān"),
         correctAnswer = "请问,洗手间,在,哪儿",
         audioToSpeak = "请问洗手间在哪儿。"
     )
@@ -255,7 +255,7 @@ val bab9Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒmen míngtiānqù nàr hē kāfēi ba",
         targetTranslation = "Besok kita pergi minum kopi di sana yuk.",
         sentenceWithBlank = "Besok kita pergi minum kopi di sana yuk. (arti 那儿 = ________)",
-        options = listOf("di sana", "atas", "bawah", "dalam"),
+        options = listOf("atas", "bawah", "di sana", "dalam"),
         correctAnswer = "di sana",
         audioToSpeak = "我们明天去那儿喝咖啡吧。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage6Part2Exercises = listOf(
         targetTranslation = "Besok kita pergi minum kopi di sana yuk.",
         targetHanzi = "我们 明天去 那儿 喝 咖啡 吧",
         targetPinyin = "Wǒmen míngtiānqù nàr hē kāfēi ba",
-        wordChips = listOf("我们:Wǒmen", "明天去:míngtiānqù", "那儿:nàr", "喝:hē", "咖啡:kāfēi", "吧:ba"),
+        wordChips = listOf("我们:Wǒmen", "喝:hē", "咖啡:kāfēi", "那儿:nàr", "明天去:míngtiānqù", "吧:ba"),
         correctAnswer = "我们,明天去,那儿,喝,咖啡,吧",
         illustrationRes = 0,
         audioToSpeak = "我们明天去那儿喝咖啡吧。"
@@ -278,7 +278,7 @@ val bab9Stage6Part2Exercises = listOf(
         targetTranslation = "Permisi, di sekitar sini mana ada restoran enak?",
         targetHanzi = "请问 附近 哪儿有 好吃 的 饭店",
         targetPinyin = "Qǐngwèn fùjìn nǎryǒu hǎochī de fàndiàn",
-        wordChips = listOf("请问:Qǐngwèn", "附近:fùjìn", "哪儿有:nǎryǒu", "好吃:hǎochī", "的:de", "饭店:fàndiàn"),
+        wordChips = listOf("附近:fùjìn", "哪儿有:nǎryǒu", "请问:Qǐngwèn", "好吃:hǎochī", "的:de", "饭店:fàndiàn"),
         correctAnswer = "请问,附近,哪儿有,好吃,的,饭店",
         audioToSpeak = "请问附近哪儿有好吃的饭店。"
     )

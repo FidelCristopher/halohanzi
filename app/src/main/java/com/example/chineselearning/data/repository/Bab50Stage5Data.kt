@@ -117,7 +117,7 @@ val bab50Stage5Part1Exercises = listOf(
         targetPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
         targetTranslation = "Lusa pagi ada ujian bahasa Mandarin.",
         sentenceWithBlank = "Lusa pagi ada ujian bahasa Mandarin. (arti 后天 = ________)",
-        options = listOf("lusa mendatang", "dahulu", "setelah", "kemudian"),
+        options = listOf("kemudian", "setelah", "lusa mendatang", "dahulu"),
         correctAnswer = "lusa mendatang",
         audioToSpeak = "后天上午有汉语考试。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage5Part1Exercises = listOf(
         targetTranslation = "Lusa pagi ada ujian bahasa Mandarin.",
         targetHanzi = "后天 上午 有 汉语 考试",
         targetPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
-        wordChips = listOf("后天:Hòutiān", "上午:shàngwǔ", "有:yǒu", "汉语:Hànyǔ", "考试:kǎoshì"),
+        wordChips = listOf("上午:shàngwǔ", "有:yǒu", "汉语:Hànyǔ", "后天:Hòutiān", "考试:kǎoshì"),
         correctAnswer = "后天,上午,有,汉语,考试",
         illustrationRes = 0,
         audioToSpeak = "后天上午有汉语考试。"
@@ -140,7 +140,7 @@ val bab50Stage5Part1Exercises = listOf(
         targetTranslation = "Tadi ada seseorang menelepon kamu.",
         targetHanzi = "刚才 有人 给 你 打电话",
         targetPinyin = "Gāngcái yǒurén gěi nǐ dǎdiànhuà",
-        wordChips = listOf("刚才:Gāngcái", "有人:yǒurén", "给:gěi", "你:nǐ", "打电话:dǎdiànhuà"),
+        wordChips = listOf("有人:yǒurén", "给:gěi", "你:nǐ", "刚才:Gāngcái", "打电话:dǎdiànhuà"),
         correctAnswer = "刚才,有人,给,你,打电话",
         audioToSpeak = "刚才有人给你打电话。"
     )
@@ -255,7 +255,7 @@ val bab50Stage5Part2Exercises = listOf(
         targetPinyin = "Jiějiejìhuà hòunián yánjiūshēng bìyèhòuhuí jiāxiāngchuàngyè fāzhǎn",
         targetTranslation = "Kakak berencana dua tahun lagi setelah lulus S2 pulang kampung membangun usaha.",
         sentenceWithBlank = "Kakak berencana dua tahun lagi setelah lulus S2 pulang kampung membangun usaha. (arti 后年 = ________)",
-        options = listOf("dua tahun lagi", "dahulu", "setelah", "kemudian"),
+        options = listOf("kemudian", "dahulu", "dua tahun lagi", "setelah"),
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "姐姐计划后年研究生毕业后回家乡创业发展。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage5Part2Exercises = listOf(
         targetTranslation = "Kakak berencana dua tahun lagi setelah lulus S2 pulang kampung membangun usaha.",
         targetHanzi = "姐姐计划 后年 研究生 毕业后回 家乡创业 发展",
         targetPinyin = "Jiějiejìhuà hòunián yánjiūshēng bìyèhòuhuí jiāxiāngchuàngyè fāzhǎn",
-        wordChips = listOf("姐姐计划:Jiějiejìhuà", "后年:hòunián", "研究生:yánjiūshēng", "毕业后回:bìyèhòuhuí", "家乡创业:jiāxiāngchuàngyè", "发展:fāzhǎn"),
+        wordChips = listOf("研究生:yánjiūshēng", "发展:fāzhǎn", "毕业后回:bìyèhòuhuí", "后年:hòunián", "家乡创业:jiāxiāngchuàngyè", "姐姐计划:Jiějiejìhuà"),
         correctAnswer = "姐姐计划,后年,研究生,毕业后回,家乡创业,发展",
         illustrationRes = 0,
         audioToSpeak = "姐姐计划后年研究生毕业后回家乡创业发展。"
@@ -278,7 +278,7 @@ val bab50Stage5Part2Exercises = listOf(
         targetTranslation = "PR yang tadi diberikan guru sudah kamu catat? Boleh saya lihat sebentar?",
         targetHanzi = "刚才老师 布置的 作业你 记下来了吗 能借我 看看吗",
         targetPinyin = "Gāngcáilǎoshī bùzhìde zuòyènǐ jìxiàláilema néngjièwǒ kànkanma",
-        wordChips = listOf("刚才老师:Gāngcáilǎoshī", "布置的:bùzhìde", "作业你:zuòyènǐ", "记下来了吗:jìxiàláilema", "能借我:néngjièwǒ", "看看吗:kànkanma"),
+        wordChips = listOf("布置的:bùzhìde", "看看吗:kànkanma", "能借我:néngjièwǒ", "记下来了吗:jìxiàláilema", "刚才老师:Gāngcáilǎoshī", "作业你:zuòyènǐ"),
         correctAnswer = "刚才老师,布置的,作业你,记下来了吗,能借我,看看吗",
         audioToSpeak = "刚才老师布置的作业你记下来了吗能借我看看吗。"
     )

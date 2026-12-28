@@ -117,7 +117,7 @@ val bab14Stage6Part1Exercises = listOf(
         targetPinyin = "Shāngchǎng lóushàng yǒu diànyǐngyuàn",
         targetTranslation = "Di lantai atas mal ada bioskop.",
         sentenceWithBlank = "Di lantai atas mal ada bioskop. (arti 电影院 = ________)",
-        options = listOf("bioskop", "suka", "cinta", "bermain"),
+        options = listOf("suka", "bermain", "cinta", "bioskop"),
         correctAnswer = "bioskop",
         audioToSpeak = "商场楼上有电影院。"
     ),
@@ -140,7 +140,7 @@ val bab14Stage6Part1Exercises = listOf(
         targetTranslation = "Film ini sangat bagus.",
         targetHanzi = "这 部 电影 很 好看",
         targetPinyin = "Zhè bù diànyǐng hěn hǎokàn",
-        wordChips = listOf("这:Zhè", "部:bù", "电影:diànyǐng", "很:hěn", "好看:hǎokàn"),
+        wordChips = listOf("电影:diànyǐng", "部:bù", "很:hěn", "这:Zhè", "好看:hǎokàn"),
         correctAnswer = "这,部,电影,很,好看",
         audioToSpeak = "这部电影很好看。"
     )
@@ -255,7 +255,7 @@ val bab14Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒhé péngyouqù diànyǐngyuàn kàn diànyǐng",
         targetTranslation = "Akhir pekan saya dan teman pergi ke bioskop menonton film.",
         sentenceWithBlank = "Akhir pekan saya dan teman pergi ke bioskop menonton film. (arti 电影院 = ________)",
-        options = listOf("bioskop", "suka", "cinta", "bermain"),
+        options = listOf("cinta", "bermain", "suka", "bioskop"),
         correctAnswer = "bioskop",
         audioToSpeak = "周末我和朋友去电影院看电影。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya dan teman pergi ke bioskop menonton film.",
         targetHanzi = "周末 我和 朋友去 电影院 看 电影",
         targetPinyin = "Zhōumò wǒhé péngyouqù diànyǐngyuàn kàn diànyǐng",
-        wordChips = listOf("周末:Zhōumò", "我和:wǒhé", "朋友去:péngyouqù", "电影院:diànyǐngyuàn", "看:kàn", "电影:diànyǐng"),
+        wordChips = listOf("看:kàn", "电影院:diànyǐngyuàn", "周末:Zhōumò", "我和:wǒhé", "朋友去:péngyouqù", "电影:diànyǐng"),
         correctAnswer = "周末,我和,朋友去,电影院,看,电影",
         illustrationRes = 0,
         audioToSpeak = "周末我和朋友去电影院看电影。"
@@ -278,7 +278,7 @@ val bab14Stage6Part2Exercises = listOf(
         targetTranslation = "Baju yang kamu pakai hari ini bagus sekali.",
         targetHanzi = "你今天 穿的 这件 衣服 真 好看",
         targetPinyin = "Nǐjīntiān chuānde zhèjiàn yīfu zhēn hǎokàn",
-        wordChips = listOf("你今天:Nǐjīntiān", "穿的:chuānde", "这件:zhèjiàn", "衣服:yīfu", "真:zhēn", "好看:hǎokàn"),
+        wordChips = listOf("真:zhēn", "这件:zhèjiàn", "好看:hǎokàn", "衣服:yīfu", "你今天:Nǐjīntiān", "穿的:chuānde"),
         correctAnswer = "你今天,穿的,这件,衣服,真,好看",
         audioToSpeak = "你今天穿的这件衣服真好看。"
     )

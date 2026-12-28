@@ -117,7 +117,7 @@ val bab52Stage4Part1Exercises = listOf(
         targetPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
         targetTranslation = "Kamus ini sangat berguna.",
         sentenceWithBlank = "Kamus ini sangat berguna. (arti 用 = ________)",
-        options = listOf("menggunakan", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("oleh (penanda pasif)", "menggunakan", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "menggunakan",
         audioToSpeak = "这本词典非常有用。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage4Part1Exercises = listOf(
         targetTranslation = "Kamus ini sangat berguna.",
         targetHanzi = "这 本 词典 非常 有用",
         targetPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
-        wordChips = listOf("这:Zhè", "本:běn", "词典:cídiǎn", "非常:fēicháng", "有用:yǒuyòng"),
+        wordChips = listOf("非常:fēicháng", "这:Zhè", "本:běn", "词典:cídiǎn", "有用:yǒuyòng"),
         correctAnswer = "这,本,词典,非常,有用",
         illustrationRes = 0,
         audioToSpeak = "这本词典非常有用。"
@@ -140,7 +140,7 @@ val bab52Stage4Part1Exercises = listOf(
         targetTranslation = "Terima kasih selalu ramah membantu saya.",
         targetHanzi = "谢谢你 一直 热情 帮助 我",
         targetPinyin = "Xièxienǐ yìzhí rèqíng bāngzhù wǒ",
-        wordChips = listOf("谢谢你:Xièxienǐ", "一直:yìzhí", "热情:rèqíng", "帮助:bāngzhù", "我:wǒ"),
+        wordChips = listOf("帮助:bāngzhù", "一直:yìzhí", "谢谢你:Xièxienǐ", "我:wǒ", "热情:rèqíng"),
         correctAnswer = "谢谢你,一直,热情,帮助,我",
         audioToSpeak = "谢谢你一直热情帮助我。"
     )
@@ -255,7 +255,7 @@ val bab52Stage4Part2Exercises = listOf(
         targetPinyin = "Nǐfēnxiǎng denàjǐgè xuéxíjìqiǎo duìwǒzhǔnbèi kǎoshìtèbié yǒuyòng",
         targetTranslation = "Beberapa tips belajar yang kamu bagikan sangat berguna untuk persiapan ujian saya.",
         sentenceWithBlank = "Beberapa tips belajar yang kamu bagikan sangat berguna untuk persiapan ujian saya. (arti 有用 = ________)",
-        options = listOf("berguna", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("berubah menjadi", "berguna", "partikel disposisi bǎ", "oleh (penanda pasif)"),
         correctAnswer = "berguna",
         audioToSpeak = "你分享的那几个学习技巧对我准备考试特别有用。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage4Part2Exercises = listOf(
         targetTranslation = "Beberapa tips belajar yang kamu bagikan sangat berguna untuk persiapan ujian saya.",
         targetHanzi = "你分享 的那几个 学习技巧 对我准备 考试特别 有用",
         targetPinyin = "Nǐfēnxiǎng denàjǐgè xuéxíjìqiǎo duìwǒzhǔnbèi kǎoshìtèbié yǒuyòng",
-        wordChips = listOf("你分享:Nǐfēnxiǎng", "的那几个:denàjǐgè", "学习技巧:xuéxíjìqiǎo", "对我准备:duìwǒzhǔnbèi", "考试特别:kǎoshìtèbié", "有用:yǒuyòng"),
+        wordChips = listOf("你分享:Nǐfēnxiǎng", "考试特别:kǎoshìtèbié", "有用:yǒuyòng", "的那几个:denàjǐgè", "对我准备:duìwǒzhǔnbèi", "学习技巧:xuéxíjìqiǎo"),
         correctAnswer = "你分享,的那几个,学习技巧,对我准备,考试特别,有用",
         illustrationRes = 0,
         audioToSpeak = "你分享的那几个学习技巧对我准备考试特别有用。"
@@ -278,7 +278,7 @@ val bab52Stage4Part2Exercises = listOf(
         targetTranslation = "Berkat bantuan ramah teman-teman, kami cepat membereskan rumah baru.",
         targetHanzi = "在朋友 们的热心 帮助下我们 很快把 新家整理 好了",
         targetPinyin = "Zàipéngyou menderèxīn bāngzhùxiàwǒmen hěnkuàibǎ xīnjiāzhěnglǐ hǎole",
-        wordChips = listOf("在朋友:Zàipéngyou", "们的热心:menderèxīn", "帮助下我们:bāngzhùxiàwǒmen", "很快把:hěnkuàibǎ", "新家整理:xīnjiāzhěnglǐ", "好了:hǎole"),
+        wordChips = listOf("帮助下我们:bāngzhùxiàwǒmen", "很快把:hěnkuàibǎ", "新家整理:xīnjiāzhěnglǐ", "在朋友:Zàipéngyou", "们的热心:menderèxīn", "好了:hǎole"),
         correctAnswer = "在朋友,们的热心,帮助下我们,很快把,新家整理,好了",
         audioToSpeak = "在朋友们的热心帮助下我们很快把新家整理好了。"
     )

@@ -117,7 +117,7 @@ val bab8Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
         targetTranslation = "Saya ingin membeli sedikit buah.",
         sentenceWithBlank = "Saya ingin membeli sedikit buah. (arti 买 = ________)",
-        options = listOf("membeli", "menjual", "barang", "toko"),
+        options = listOf("toko", "barang", "menjual", "membeli"),
         correctAnswer = "membeli",
         audioToSpeak = "我想买些水果。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage1Part1Exercises = listOf(
         targetTranslation = "Saya ingin membeli sedikit buah.",
         targetHanzi = "我 想 买 些 水果",
         targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
-        wordChips = listOf("我:Wǒ", "想:xiǎng", "买:mǎi", "些:xiē", "水果:shuǐguǒ"),
+        wordChips = listOf("买:mǎi", "水果:shuǐguǒ", "想:xiǎng", "我:Wǒ", "些:xiē"),
         correctAnswer = "我,想,买,些,水果",
         illustrationRes = 0,
         audioToSpeak = "我想买些水果。"
@@ -140,7 +140,7 @@ val bab8Stage1Part1Exercises = listOf(
         targetTranslation = "Toko ini menjual apa?",
         targetHanzi = "这 家 店 卖 什么",
         targetPinyin = "Zhè jiā diàn mài shénme",
-        wordChips = listOf("这:Zhè", "家:jiā", "店:diàn", "卖:mài", "什么:shénme"),
+        wordChips = listOf("家:jiā", "店:diàn", "卖:mài", "这:Zhè", "什么:shénme"),
         correctAnswer = "这,家,店,卖,什么",
         audioToSpeak = "这家店卖什么。"
     )
@@ -255,7 +255,7 @@ val bab8Stage1Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
         targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
         sentenceWithBlank = "Akhir pekan saya dan teman pergi belanja ke mal. (arti 卖 = ________)",
-        options = listOf("menjual", "membeli", "barang", "toko"),
+        options = listOf("barang", "menjual", "membeli", "toko"),
         correctAnswer = "menjual",
         audioToSpeak = "周末我和朋友去商场买东西。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
         targetHanzi = "周末 我和 朋友去 商场 买 东西",
         targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
-        wordChips = listOf("周末:Zhōumò", "我和:wǒhé", "朋友去:péngyouqù", "商场:shāngchǎng", "买:mǎi", "东西:dōngxi"),
+        wordChips = listOf("商场:shāngchǎng", "买:mǎi", "东西:dōngxi", "朋友去:péngyouqù", "周末:Zhōumò", "我和:wǒhé"),
         correctAnswer = "周末,我和,朋友去,商场,买,东西",
         illustrationRes = 0,
         audioToSpeak = "周末我和朋友去商场买东西。"
@@ -278,7 +278,7 @@ val bab8Stage1Part2Exercises = listOf(
         targetTranslation = "Barang yang dijual toko kecil itu bagus sekaligus murah.",
         targetHanzi = "那家 小店 卖的 东西 又好又 便宜",
         targetPinyin = "Nàjiā xiǎodiàn màide dōngxi yòuhǎoyòu piányi",
-        wordChips = listOf("那家:Nàjiā", "小店:xiǎodiàn", "卖的:màide", "东西:dōngxi", "又好又:yòuhǎoyòu", "便宜:piányi"),
+        wordChips = listOf("小店:xiǎodiàn", "东西:dōngxi", "便宜:piányi", "那家:Nàjiā", "又好又:yòuhǎoyòu", "卖的:màide"),
         correctAnswer = "那家,小店,卖的,东西,又好又,便宜",
         audioToSpeak = "那家小店卖的东西又好又便宜。"
     )

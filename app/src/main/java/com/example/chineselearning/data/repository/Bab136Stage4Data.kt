@@ -255,7 +255,7 @@ val bab136Stage4Part2Exercises = listOf(
         targetTranslation = "Kisah ini telah tersebar sangat lama.",
         targetHanzi = "这个 故事 流传 了 很 久。",
         targetPinyin = "Zhège gùshi liúchuán le hěn jiǔ.",
-        wordChips = listOf("这个:Zhège", "故事:gùshi", "流传:liúchuán", "了:le", "很:hěn", "久。:jiǔ."),
+        wordChips = listOf("故事:gùshi", "久。:jiǔ.", "这个:Zhège", "了:le", "很:hěn", "流传:liúchuán"),
         correctAnswer = "这个,故事,流传,了,很,久。",
         illustrationRes = 0,
         audioToSpeak = "这个故事流传了很久。"
@@ -268,7 +268,7 @@ val bab136Stage4Part2Exercises = listOf(
         targetTranslation = "Semua orang menyukai keajaiban yang agung.",
         targetHanzi = "人们 都 喜欢 伟大 的 奇迹。",
         targetPinyin = "Rénmen dōu xǐhuan wěidà de qíjì.",
-        wordChips = listOf("人们:Rénmen", "都:dōu", "喜欢:xǐhuan", "伟大:wěidà", "的:de", "奇迹。:qíjì."),
+        wordChips = listOf("喜欢:xǐhuan", "的:de", "人们:Rénmen", "都:dōu", "伟大:wěidà", "奇迹。:qíjì."),
         correctAnswer = "人们,都,喜欢,伟大,的,奇迹。",
         audioToSpeak = "人们都喜欢伟大的奇迹。"
     )

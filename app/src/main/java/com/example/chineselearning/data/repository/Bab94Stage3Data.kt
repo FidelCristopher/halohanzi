@@ -121,7 +121,7 @@ val bab94Stage3Part1Exercises = listOf(
         targetTranslation = "Iklim di sini sangat bagus.",
         targetHanzi = "这里 的 气候 很 好。",
         targetPinyin = "Zhèlǐ de qìhòu hěn hǎo.",
-        wordChips = listOf("这里:Zhèlǐ", "的:de", "气候:qìhòu", "很:hěn", "好。:hǎo."),
+        wordChips = listOf("气候:qìhòu", "这里:Zhèlǐ", "好。:hǎo.", "的:de", "很:hěn"),
         correctAnswer = "这里,的,气候,很,好。",
         illustrationRes = 0,
         audioToSpeak = "这里的气候很好。"
@@ -134,7 +134,7 @@ val bab94Stage3Part1Exercises = listOf(
         targetTranslation = "Tehnya sudah dingin.",
         targetHanzi = "茶 已经 凉 了。",
         targetPinyin = "Chá yǐjīng liáng le.",
-        wordChips = listOf("茶:Chá", "已经:yǐjīng", "凉:liáng", "了。:le."),
+        wordChips = listOf("凉:liáng", "了。:le.", "茶:Chá", "已经:yǐjīng"),
         correctAnswer = "茶,已经,凉,了。",
         audioToSpeak = "茶已经凉了。"
     )
@@ -268,7 +268,7 @@ val bab94Stage3Part2Exercises = listOf(
         targetTranslation = "Angin malam hari agak sejuk.",
         targetHanzi = "晚上 的 风 有点儿 凉。",
         targetPinyin = "Wǎnshang de fēng yǒudiǎnr liáng.",
-        wordChips = listOf("晚上:Wǎnshang", "的:de", "风:fēng", "有点儿:yǒudiǎnr", "凉。:liáng."),
+        wordChips = listOf("的:de", "风:fēng", "有点儿:yǒudiǎnr", "晚上:Wǎnshang", "凉。:liáng."),
         correctAnswer = "晚上,的,风,有点儿,凉。",
         audioToSpeak = "晚上的风有点儿凉。"
     )

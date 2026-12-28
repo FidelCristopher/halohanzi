@@ -117,7 +117,7 @@ val bab4Stage8Part1Exercises = listOf(
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
         targetTranslation = "Sampai jumpa pukul tiga sore.",
         sentenceWithBlank = "Sampai jumpa pukul tiga sore. (arti 见 = ________)",
-        options = listOf("bertemu", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "hari ini", "kemarin", "bertemu"),
         correctAnswer = "bertemu",
         audioToSpeak = "下午三点见。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage8Part1Exercises = listOf(
         targetTranslation = "Sampai jumpa pukul tiga sore.",
         targetHanzi = "下午 三 点 见",
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
-        wordChips = listOf("下午:Xiàwǔ", "三:sān", "点:diǎn", "见:jiàn"),
+        wordChips = listOf("见:jiàn", "点:diǎn", "下午:Xiàwǔ", "三:sān"),
         correctAnswer = "下午,三,点,见",
         illustrationRes = 0,
         audioToSpeak = "下午三点见。"
@@ -140,7 +140,7 @@ val bab4Stage8Part1Exercises = listOf(
         targetTranslation = "Teman-teman, sampai jumpa besok.",
         targetHanzi = "朋友 们 明天 再见",
         targetPinyin = "Péngyou men míngtiān zàijiàn",
-        wordChips = listOf("朋友:Péngyou", "们:men", "明天:míngtiān", "再见:zàijiàn"),
+        wordChips = listOf("再见:zàijiàn", "们:men", "明天:míngtiān", "朋友:Péngyou"),
         correctAnswer = "朋友,们,明天,再见",
         audioToSpeak = "朋友们明天再见。"
     )
@@ -255,7 +255,7 @@ val bab4Stage8Part2Exercises = listOf(
         targetPinyin = "Wǒmen míngtiān zǎoshang zài xiàoménkǒu jiàn",
         targetTranslation = "Besok pagi kita bertemu di depan gerbang sekolah.",
         sentenceWithBlank = "Besok pagi kita bertemu di depan gerbang sekolah. (arti 见 = ________)",
-        options = listOf("bertemu", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "bertemu", "kemarin", "hari ini"),
         correctAnswer = "bertemu",
         audioToSpeak = "我们明天早上在校门口见。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage8Part2Exercises = listOf(
         targetTranslation = "Besok pagi kita bertemu di depan gerbang sekolah.",
         targetHanzi = "我们 明天 早上 在 校门口 见",
         targetPinyin = "Wǒmen míngtiān zǎoshang zài xiàoménkǒu jiàn",
-        wordChips = listOf("我们:Wǒmen", "明天:míngtiān", "早上:zǎoshang", "在:zài", "校门口:xiàoménkǒu", "见:jiàn"),
+        wordChips = listOf("早上:zǎoshang", "明天:míngtiān", "校门口:xiàoménkǒu", "我们:Wǒmen", "见:jiàn", "在:zài"),
         correctAnswer = "我们,明天,早上,在,校门口,见",
         illustrationRes = 0,
         audioToSpeak = "我们明天早上在校门口见。"
@@ -278,7 +278,7 @@ val bab4Stage8Part2Exercises = listOf(
         targetTranslation = "Hari sudah larut, sampai jumpa besok ya.",
         targetHanzi = "时间 不早 了 咱们 明天 再见",
         targetPinyin = "Shíjiān bùzǎo le zánmen míngtiān zàijiàn",
-        wordChips = listOf("时间:Shíjiān", "不早:bùzǎo", "了:le", "咱们:zánmen", "明天:míngtiān", "再见:zàijiàn"),
+        wordChips = listOf("咱们:zánmen", "了:le", "明天:míngtiān", "时间:Shíjiān", "再见:zàijiàn", "不早:bùzǎo"),
         correctAnswer = "时间,不早,了,咱们,明天,再见",
         audioToSpeak = "时间不早了咱们明天再见。"
     )

@@ -134,7 +134,7 @@ val bab82Stage2Part1Exercises = listOf(
         targetTranslation = "Pagi hari di jalan sering macet.",
         targetHanzi = "早上 路上 经常 堵车。",
         targetPinyin = "Zǎoshang lùshang jīngcháng dǔchē.",
-        wordChips = listOf("早上:Zǎoshang", "路上:lùshang", "经常:jīngcháng", "堵车。:dǔchē."),
+        wordChips = listOf("早上:Zǎoshang", "经常:jīngcháng", "堵车。:dǔchē.", "路上:lùshang"),
         correctAnswer = "早上,路上,经常,堵车。",
         audioToSpeak = "早上路上经常堵车。"
     )
@@ -255,7 +255,7 @@ val bab82Stage2Part2Exercises = listOf(
         targetTranslation = "Jalan kota ini sangat bersih dan indah.",
         targetHanzi = "这条 街道 非常 干净 漂亮。",
         targetPinyin = "Zhètiáo jiēdào fēicháng gānjìng piàoliang.",
-        wordChips = listOf("这条:Zhètiáo", "街道:jiēdào", "非常:fēicháng", "干净:gānjìng", "漂亮。:piàoliang."),
+        wordChips = listOf("非常:fēicháng", "这条:Zhètiáo", "干净:gānjìng", "漂亮。:piàoliang.", "街道:jiēdào"),
         correctAnswer = "这条,街道,非常,干净,漂亮。",
         illustrationRes = 0,
         audioToSpeak = "这条街道非常干净漂亮。"
@@ -268,7 +268,7 @@ val bab82Stage2Part2Exercises = listOf(
         targetTranslation = "Karena macet, hari ini saya terlambat.",
         targetHanzi = "因为 堵车， 我 今天 迟到 了。",
         targetPinyin = "Yīnwèi dǔchē, wǒ jīntiān chídào le.",
-        wordChips = listOf("因为:Yīnwèi", "堵车，:dǔchē,", "我:wǒ", "今天:jīntiān", "迟到:chídào", "了。:le."),
+        wordChips = listOf("堵车，:dǔchē,", "了。:le.", "迟到:chídào", "因为:Yīnwèi", "我:wǒ", "今天:jīntiān"),
         correctAnswer = "因为,堵车，,我,今天,迟到,了。",
         audioToSpeak = "因为堵车，我今天迟到了。"
     )

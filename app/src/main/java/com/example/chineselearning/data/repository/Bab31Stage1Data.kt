@@ -117,7 +117,7 @@ val bab31Stage1Part1Exercises = listOf(
         targetPinyin = "Tā shì wǒ àiren",
         targetTranslation = "Dia adalah pasangan hidup saya.",
         sentenceWithBlank = "Dia adalah pasangan hidup saya. (arti 爱人 = ________)",
-        options = listOf("pasangan hidup", "suami istri", "menikah", "saudara perempuan"),
+        options = listOf("menikah", "saudara perempuan", "pasangan hidup", "suami istri"),
         correctAnswer = "pasangan hidup",
         audioToSpeak = "他是我爱人。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage1Part1Exercises = listOf(
         targetTranslation = "Dia adalah pasangan hidup saya.",
         targetHanzi = "他 是 我 爱人",
         targetPinyin = "Tā shì wǒ àiren",
-        wordChips = listOf("他:Tā", "是:shì", "我:wǒ", "爱人:àiren"),
+        wordChips = listOf("我:wǒ", "爱人:àiren", "是:shì", "他:Tā"),
         correctAnswer = "他,是,我,爱人",
         illustrationRes = 0,
         audioToSpeak = "他是我爱人。"
@@ -140,7 +140,7 @@ val bab31Stage1Part1Exercises = listOf(
         targetTranslation = "Mereka menikah tahun lalu.",
         targetHanzi = "他们 去年 结婚 了",
         targetPinyin = "Tāmen qùnián jiéhūn le",
-        wordChips = listOf("他们:Tāmen", "去年:qùnián", "结婚:jiéhūn", "了:le"),
+        wordChips = listOf("去年:qùnián", "了:le", "他们:Tāmen", "结婚:jiéhūn"),
         correctAnswer = "他们,去年,结婚,了",
         audioToSpeak = "他们去年结婚了。"
     )
@@ -255,7 +255,7 @@ val bab31Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèduìfūqī píngshízǒngshì hùxiāng zhàogù fēicháng ēnài",
         targetTranslation = "Pasangan suami istri ini selalu saling menjaga dan sangat harmonis.",
         sentenceWithBlank = "Pasangan suami istri ini selalu saling menjaga dan sangat harmonis. (arti 夫妻 = ________)",
-        options = listOf("suami istri", "pasangan hidup", "menikah", "saudara perempuan"),
+        options = listOf("pasangan hidup", "menikah", "saudara perempuan", "suami istri"),
         correctAnswer = "suami istri",
         audioToSpeak = "这对夫妻平时总是互相照顾非常恩爱。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage1Part2Exercises = listOf(
         targetTranslation = "Pasangan suami istri ini selalu saling menjaga dan sangat harmonis.",
         targetHanzi = "这对夫妻 平时总是 互相 照顾 非常 恩爱",
         targetPinyin = "Zhèduìfūqī píngshízǒngshì hùxiāng zhàogù fēicháng ēnài",
-        wordChips = listOf("这对夫妻:Zhèduìfūqī", "平时总是:píngshízǒngshì", "互相:hùxiāng", "照顾:zhàogù", "非常:fēicháng", "恩爱:ēnài"),
+        wordChips = listOf("互相:hùxiāng", "照顾:zhàogù", "这对夫妻:Zhèduìfūqī", "非常:fēicháng", "平时总是:píngshízǒngshì", "恩爱:ēnài"),
         correctAnswer = "这对夫妻,平时总是,互相,照顾,非常,恩爱",
         illustrationRes = 0,
         audioToSpeak = "这对夫妻平时总是互相照顾非常恩爱。"
@@ -278,7 +278,7 @@ val bab31Stage1Part2Exercises = listOf(
         targetTranslation = "Kabarnya kakak akan menikah bulan depan, semua sangat gembira.",
         targetHanzi = "听说哥哥 下个月 要结婚 了大家 都很 开心",
         targetPinyin = "Tīngshuōgēge xiàgèyuè yàojiéhūn ledàjiā dōuhěn kāixīn",
-        wordChips = listOf("听说哥哥:Tīngshuōgēge", "下个月:xiàgèyuè", "要结婚:yàojiéhūn", "了大家:ledàjiā", "都很:dōuhěn", "开心:kāixīn"),
+        wordChips = listOf("听说哥哥:Tīngshuōgēge", "开心:kāixīn", "下个月:xiàgèyuè", "了大家:ledàjiā", "要结婚:yàojiéhūn", "都很:dōuhěn"),
         correctAnswer = "听说哥哥,下个月,要结婚,了大家,都很,开心",
         audioToSpeak = "听说哥哥下个月要结婚了大家都很开心。"
     )

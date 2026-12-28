@@ -117,7 +117,7 @@ val bab6Stage4Part1Exercises = listOf(
         targetPinyin = "Tā érzi hěn cōngming",
         targetTranslation = "Putranya sangat pintar.",
         sentenceWithBlank = "Putranya sangat pintar. (arti 儿子 = ________)",
-        options = listOf("anak laki-laki", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("anak laki-laki", "kakak laki-laki", "ayah", "ibu"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "她儿子很聪明。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage4Part1Exercises = listOf(
         targetTranslation = "Putranya sangat pintar.",
         targetHanzi = "她 儿子 很 聪明",
         targetPinyin = "Tā érzi hěn cōngming",
-        wordChips = listOf("她:Tā", "儿子:érzi", "很:hěn", "聪明:cōngming"),
+        wordChips = listOf("很:hěn", "儿子:érzi", "她:Tā", "聪明:cōngming"),
         correctAnswer = "她,儿子,很,聪明",
         illustrationRes = 0,
         audioToSpeak = "她儿子很聪明。"
@@ -140,7 +140,7 @@ val bab6Stage4Part1Exercises = listOf(
         targetTranslation = "Guru Wang punya seorang putri.",
         targetHanzi = "王 老师 有 个 女儿",
         targetPinyin = "Wáng lǎoshī yǒu gè nǚ'ér",
-        wordChips = listOf("王:Wáng", "老师:lǎoshī", "有:yǒu", "个:gè", "女儿:nǚ'ér"),
+        wordChips = listOf("有:yǒu", "个:gè", "老师:lǎoshī", "王:Wáng", "女儿:nǚ'ér"),
         correctAnswer = "王,老师,有,个,女儿",
         audioToSpeak = "王老师有个女儿。"
     )
@@ -255,7 +255,7 @@ val bab6Stage4Part2Exercises = listOf(
         targetPinyin = "Tā érzi jīnnián gāngshàng dàxué yīniánjí",
         targetTranslation = "Putranya tahun ini baru masuk kuliah tingkat satu.",
         sentenceWithBlank = "Putranya tahun ini baru masuk kuliah tingkat satu. (arti 儿子 = ________)",
-        options = listOf("anak laki-laki", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("ayah", "kakak laki-laki", "anak laki-laki", "ibu"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "他儿子今年刚上大学一年级。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage4Part2Exercises = listOf(
         targetTranslation = "Putranya tahun ini baru masuk kuliah tingkat satu.",
         targetHanzi = "他 儿子 今年 刚上 大学 一年级",
         targetPinyin = "Tā érzi jīnnián gāngshàng dàxué yīniánjí",
-        wordChips = listOf("他:Tā", "儿子:érzi", "今年:jīnnián", "刚上:gāngshàng", "大学:dàxué", "一年级:yīniánjí"),
+        wordChips = listOf("一年级:yīniánjí", "儿子:érzi", "刚上:gāngshàng", "他:Tā", "今年:jīnnián", "大学:dàxué"),
         correctAnswer = "他,儿子,今年,刚上,大学,一年级",
         illustrationRes = 0,
         audioToSpeak = "他儿子今年刚上大学一年级。"
@@ -278,7 +278,7 @@ val bab6Stage4Part2Exercises = listOf(
         targetTranslation = "Putri Bibi Li sangat suka melukis.",
         targetHanzi = "李阿姨 的 女儿 非常 喜欢 画画",
         targetPinyin = "Lǐāyí de nǚ'ér fēicháng xǐhuan huàhuà",
-        wordChips = listOf("李阿姨:Lǐāyí", "的:de", "女儿:nǚ'ér", "非常:fēicháng", "喜欢:xǐhuan", "画画:huàhuà"),
+        wordChips = listOf("的:de", "女儿:nǚ'ér", "李阿姨:Lǐāyí", "画画:huàhuà", "喜欢:xǐhuan", "非常:fēicháng"),
         correctAnswer = "李阿姨,的,女儿,非常,喜欢,画画",
         audioToSpeak = "李阿姨的女儿非常喜欢画画。"
     )

@@ -117,7 +117,7 @@ val bab48Stage6Part1Exercises = listOf(
         targetPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
         targetTranslation = "Saat piknik ke luar kota ingat bawa botol air.",
         sentenceWithBlank = "Saat piknik ke luar kota ingat bawa botol air. (arti 带 = ________)",
-        options = listOf("membawa", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("panda raksasa", "membawa", "hewan", "kebun binatang"),
         correctAnswer = "membawa",
         audioToSpeak = "出门郊游记得带水壶。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage6Part1Exercises = listOf(
         targetTranslation = "Saat piknik ke luar kota ingat bawa botol air.",
         targetHanzi = "出门 郊游 记得 带 水壶",
         targetPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
-        wordChips = listOf("出门:Chūmén", "郊游:jiāoyóu", "记得:jìde", "带:dài", "水壶:shuǐhú"),
+        wordChips = listOf("记得:jìde", "带:dài", "水壶:shuǐhú", "出门:Chūmén", "郊游:jiāoyóu"),
         correctAnswer = "出门,郊游,记得,带,水壶",
         illustrationRes = 0,
         audioToSpeak = "出门郊游记得带水壶。"
@@ -140,7 +140,7 @@ val bab48Stage6Part1Exercises = listOf(
         targetTranslation = "Daun teh ini berasal dari pegunungan Fujian.",
         targetHanzi = "这些 茶叶 来自 福建 山区",
         targetPinyin = "Zhèxiē cháyè láizì Fújiàn shānqū",
-        wordChips = listOf("这些:Zhèxiē", "茶叶:cháyè", "来自:láizì", "福建:Fújiàn", "山区:shānqū"),
+        wordChips = listOf("来自:láizì", "茶叶:cháyè", "福建:Fújiàn", "山区:shānqū", "这些:Zhèxiē"),
         correctAnswer = "这些,茶叶,来自,福建,山区",
         audioToSpeak = "这些茶叶来自福建山区。"
     )
@@ -255,7 +255,7 @@ val bab48Stage6Part2Exercises = listOf(
         targetPinyin = "Zhànzàizhuànglìde pùbùmiànqián dàjiādōubèi dàzìrán delìliàng zhènhànle",
         targetTranslation = "Berdiri di hadapan air terjun yang megah semua terpesona oleh kekuatan alam.",
         sentenceWithBlank = "Berdiri di hadapan air terjun yang megah semua terpesona oleh kekuatan alam. (arti 面前 = ________)",
-        options = listOf("di hadapan", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("hewan", "panda raksasa", "kebun binatang", "di hadapan"),
         correctAnswer = "di hadapan",
         audioToSpeak = "站在壮丽的瀑布面前大家都被大自然的力量震撼了。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage6Part2Exercises = listOf(
         targetTranslation = "Berdiri di hadapan air terjun yang megah semua terpesona oleh kekuatan alam.",
         targetHanzi = "站在壮丽的 瀑布面前 大家都被 大自然 的力量 震撼了",
         targetPinyin = "Zhànzàizhuànglìde pùbùmiànqián dàjiādōubèi dàzìrán delìliàng zhènhànle",
-        wordChips = listOf("站在壮丽的:Zhànzàizhuànglìde", "瀑布面前:pùbùmiànqián", "大家都被:dàjiādōubèi", "大自然:dàzìrán", "的力量:delìliàng", "震撼了:zhènhànle"),
+        wordChips = listOf("震撼了:zhènhànle", "站在壮丽的:Zhànzàizhuànglìde", "瀑布面前:pùbùmiànqián", "的力量:delìliàng", "大家都被:dàjiādōubèi", "大自然:dàzìrán"),
         correctAnswer = "站在壮丽的,瀑布面前,大家都被,大自然,的力量,震撼了",
         illustrationRes = 0,
         audioToSpeak = "站在壮丽的瀑布面前大家都被大自然的力量震撼了。"
@@ -278,7 +278,7 @@ val bab48Stage6Part2Exercises = listOf(
         targetTranslation = "Pemandu menuntun wisatawan dari seluruh dunia mengunjungi cagar alam.",
         targetHanzi = "导游带着 来自 世界各地 的游客 参观了自然 保护区",
         targetPinyin = "Dǎoyóudàizhe láizì shìjiègèdì deyóukè cānguānlezìrán bǎohùqū",
-        wordChips = listOf("导游带着:Dǎoyóudàizhe", "来自:láizì", "世界各地:shìjiègèdì", "的游客:deyóukè", "参观了自然:cānguānlezìrán", "保护区:bǎohùqū"),
+        wordChips = listOf("来自:láizì", "参观了自然:cānguānlezìrán", "导游带着:Dǎoyóudàizhe", "保护区:bǎohùqū", "世界各地:shìjiègèdì", "的游客:deyóukè"),
         correctAnswer = "导游带着,来自,世界各地,的游客,参观了自然,保护区",
         audioToSpeak = "导游带着来自世界各地的游客参观了自然保护区。"
     )

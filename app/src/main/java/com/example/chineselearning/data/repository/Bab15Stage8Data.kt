@@ -117,7 +117,7 @@ val bab15Stage8Part1Exercises = listOf(
         targetPinyin = "Wǒ zhīdào nàge dìfang",
         targetTranslation = "Saya tahu tempat itu.",
         sentenceWithBlank = "Saya tahu tempat itu. (arti 知道 = ________)",
-        options = listOf("tahu", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("halo (saat menelepon)", "ponsel", "telepon", "tahu"),
         correctAnswer = "tahu",
         audioToSpeak = "我知道那个地方。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage8Part1Exercises = listOf(
         targetTranslation = "Saya tahu tempat itu.",
         targetHanzi = "我 知道 那个 地方",
         targetPinyin = "Wǒ zhīdào nàge dìfang",
-        wordChips = listOf("我:Wǒ", "知道:zhīdào", "那个:nàge", "地方:dìfang"),
+        wordChips = listOf("地方:dìfang", "我:Wǒ", "知道:zhīdào", "那个:nàge"),
         correctAnswer = "我,知道,那个,地方",
         illustrationRes = 0,
         audioToSpeak = "我知道那个地方。"
@@ -140,7 +140,7 @@ val bab15Stage8Part1Exercises = listOf(
         targetTranslation = "Saya rasa sangat enak didengar.",
         targetHanzi = "我 觉得 很 好听",
         targetPinyin = "Wǒ juéde hěn hǎotīng",
-        wordChips = listOf("我:Wǒ", "觉得:juéde", "很:hěn", "好听:hǎotīng"),
+        wordChips = listOf("好听:hǎotīng", "我:Wǒ", "很:hěn", "觉得:juéde"),
         correctAnswer = "我,觉得,很,好听",
         audioToSpeak = "我觉得很好听。"
     )
@@ -255,7 +255,7 @@ val bab15Stage8Part2Exercises = listOf(
         targetPinyin = "Nǐzhīdào fùjìn nǎr yǒu shūdiàn ma",
         targetTranslation = "Apakah kamu tahu di dekat sini mana ada toko buku?",
         sentenceWithBlank = "Apakah kamu tahu di dekat sini mana ada toko buku? (arti 知道 = ________)",
-        options = listOf("tahu", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("ponsel", "tahu", "halo (saat menelepon)", "telepon"),
         correctAnswer = "tahu",
         audioToSpeak = "你知道附近哪儿有书店吗。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage8Part2Exercises = listOf(
         targetTranslation = "Apakah kamu tahu di dekat sini mana ada toko buku?",
         targetHanzi = "你知道 附近 哪儿 有 书店 吗",
         targetPinyin = "Nǐzhīdào fùjìn nǎr yǒu shūdiàn ma",
-        wordChips = listOf("你知道:Nǐzhīdào", "附近:fùjìn", "哪儿:nǎr", "有:yǒu", "书店:shūdiàn", "吗:ma"),
+        wordChips = listOf("附近:fùjìn", "书店:shūdiàn", "有:yǒu", "你知道:Nǐzhīdào", "吗:ma", "哪儿:nǎr"),
         correctAnswer = "你知道,附近,哪儿,有,书店,吗",
         illustrationRes = 0,
         audioToSpeak = "你知道附近哪儿有书店吗。"
@@ -278,7 +278,7 @@ val bab15Stage8Part2Exercises = listOf(
         targetTranslation = "Menurut saya berlatih percakapan setiap hari sangat berguna.",
         targetHanzi = "我觉得 每天 练 对话 非常 有用",
         targetPinyin = "Wǒjuéde měitiān liàn duìhuà fēicháng yǒuyòng",
-        wordChips = listOf("我觉得:Wǒjuéde", "每天:měitiān", "练:liàn", "对话:duìhuà", "非常:fēicháng", "有用:yǒuyòng"),
+        wordChips = listOf("非常:fēicháng", "我觉得:Wǒjuéde", "练:liàn", "对话:duìhuà", "有用:yǒuyòng", "每天:měitiān"),
         correctAnswer = "我觉得,每天,练,对话,非常,有用",
         audioToSpeak = "我觉得每天练对话非常有用。"
     )

@@ -117,7 +117,7 @@ val bab42Stage2Part1Exercises = listOf(
         targetPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
         targetTranslation = "Pagi pukul sepuluh tepat rapat dimulai.",
         sentenceWithBlank = "Pagi pukul sepuluh tepat rapat dimulai. (arti 工作日 = ________)",
-        options = listOf("hari kerja", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("hari kerja", "manajer", "rekan kerja", "ruang kantor"),
         correctAnswer = "hari kerja",
         audioToSpeak = "上午十点准时开会。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage2Part1Exercises = listOf(
         targetTranslation = "Pagi pukul sepuluh tepat rapat dimulai.",
         targetHanzi = "上午 十点 准时 开会",
         targetPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
-        wordChips = listOf("上午:Shàngwǔ", "十点:shídiǎn", "准时:zhǔnshí", "开会:kāihuì"),
+        wordChips = listOf("准时:zhǔnshí", "上午:Shàngwǔ", "十点:shídiǎn", "开会:kāihuì"),
         correctAnswer = "上午,十点,准时,开会",
         illustrationRes = 0,
         audioToSpeak = "上午十点准时开会。"
@@ -140,7 +140,7 @@ val bab42Stage2Part1Exercises = listOf(
         targetTranslation = "Bank beroperasi normal pada hari kerja.",
         targetHanzi = "银行 工作日 正常 营业",
         targetPinyin = "Yínháng gōngzuòrì zhèngcháng yíngyè",
-        wordChips = listOf("银行:Yínháng", "工作日:gōngzuòrì", "正常:zhèngcháng", "营业:yíngyè"),
+        wordChips = listOf("营业:yíngyè", "银行:Yínháng", "工作日:gōngzuòrì", "正常:zhèngcháng"),
         correctAnswer = "银行,工作日,正常,营业",
         audioToSpeak = "银行工作日正常营业。"
     )
@@ -255,7 +255,7 @@ val bab42Stage2Part2Exercises = listOf(
         targetPinyin = "Qǐngdàjiā tíqiánbǎ huìyìzīliào fādào tuánduì yóuxiānglǐ",
         targetTranslation = "Harap semuanya kirim materi rapat lebih awal ke email tim.",
         sentenceWithBlank = "Harap semuanya kirim materi rapat lebih awal ke email tim. (arti 会议 = ________)",
-        options = listOf("rapat dinas", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("manajer", "rapat dinas", "rekan kerja", "ruang kantor"),
         correctAnswer = "rapat dinas",
         audioToSpeak = "请大家提前把会议资料发到团队邮箱里。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage2Part2Exercises = listOf(
         targetTranslation = "Harap semuanya kirim materi rapat lebih awal ke email tim.",
         targetHanzi = "请大家 提前把 会议资料 发到 团队 邮箱里",
         targetPinyin = "Qǐngdàjiā tíqiánbǎ huìyìzīliào fādào tuánduì yóuxiānglǐ",
-        wordChips = listOf("请大家:Qǐngdàjiā", "提前把:tíqiánbǎ", "会议资料:huìyìzīliào", "发到:fādào", "团队:tuánduì", "邮箱里:yóuxiānglǐ"),
+        wordChips = listOf("请大家:Qǐngdàjiā", "发到:fādào", "提前把:tíqiánbǎ", "邮箱里:yóuxiānglǐ", "团队:tuánduì", "会议资料:huìyìzīliào"),
         correctAnswer = "请大家,提前把,会议资料,发到,团队,邮箱里",
         illustrationRes = 0,
         audioToSpeak = "请大家提前把会议资料发到团队邮箱里。"
@@ -278,7 +278,7 @@ val bab42Stage2Part2Exercises = listOf(
         targetTranslation = "Aula layanan publik ini hanya buka pada hari kerja jam sembilan sampai lima.",
         targetHanzi = "这个政务 大厅只在 工作日上午 九点到 下午五点 开放",
         targetPinyin = "Zhègèzhèngwù dàtīngzhǐzài gōngzuòrìshàngwǔ jiǔdiǎndào xiàwǔwǔdiǎn kāifàng",
-        wordChips = listOf("这个政务:Zhègèzhèngwù", "大厅只在:dàtīngzhǐzài", "工作日上午:gōngzuòrìshàngwǔ", "九点到:jiǔdiǎndào", "下午五点:xiàwǔwǔdiǎn", "开放:kāifàng"),
+        wordChips = listOf("开放:kāifàng", "大厅只在:dàtīngzhǐzài", "这个政务:Zhègèzhèngwù", "九点到:jiǔdiǎndào", "工作日上午:gōngzuòrìshàngwǔ", "下午五点:xiàwǔwǔdiǎn"),
         correctAnswer = "这个政务,大厅只在,工作日上午,九点到,下午五点,开放",
         audioToSpeak = "这个政务大厅只在工作日上午九点到下午五点开放。"
     )

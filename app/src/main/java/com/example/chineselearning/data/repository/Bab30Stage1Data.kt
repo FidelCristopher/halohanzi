@@ -117,7 +117,7 @@ val bab30Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèliàng chē shí wàn kuài",
         targetTranslation = "Mobil ini seratus ribu yuan.",
         sentenceWithBlank = "Mobil ini seratus ribu yuan. (arti 万 = ________)",
-        options = listOf("sepuluh ribu", "mal", "pekan", "cerah"),
+        options = listOf("mal", "sepuluh ribu", "cerah", "pekan"),
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "这辆车十万块。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage1Part1Exercises = listOf(
         targetTranslation = "Mobil ini seratus ribu yuan.",
         targetHanzi = "这辆 车 十 万 块",
         targetPinyin = "Zhèliàng chē shí wàn kuài",
-        wordChips = listOf("这辆:Zhèliàng", "车:chē", "十:shí", "万:wàn", "块:kuài"),
+        wordChips = listOf("车:chē", "万:wàn", "这辆:Zhèliàng", "块:kuài", "十:shí"),
         correctAnswer = "这辆,车,十,万,块",
         illustrationRes = 0,
         audioToSpeak = "这辆车十万块。"
@@ -140,7 +140,7 @@ val bab30Stage1Part1Exercises = listOf(
         targetTranslation = "Akhir pekan di mal sangat ramai.",
         targetHanzi = "周末 商场 里 很 热闹",
         targetPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
-        wordChips = listOf("周末:Zhōumò", "商场:shāngchǎng", "里:lǐ", "很:hěn", "热闹:rènao"),
+        wordChips = listOf("周末:Zhōumò", "商场:shāngchǎng", "很:hěn", "热闹:rènao", "里:lǐ"),
         correctAnswer = "周末,商场,里,很,热闹",
         audioToSpeak = "周末商场里很热闹。"
     )
@@ -255,7 +255,7 @@ val bab30Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
         targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
         sentenceWithBlank = "Stadion ini mampu menampung tiga puluh ribu penonton. (arti 万 = ________)",
-        options = listOf("sepuluh ribu", "mal", "pekan", "cerah"),
+        options = listOf("cerah", "sepuluh ribu", "mal", "pekan"),
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "这座体育馆能容纳三万名观众。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage1Part2Exercises = listOf(
         targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
         targetHanzi = "这座 体育馆 能容纳 三万 名 观众",
         targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
-        wordChips = listOf("这座:Zhèzuò", "体育馆:tǐyùguǎn", "能容纳:néngróngnà", "三万:sānwàn", "名:míng", "观众:guānzhòng"),
+        wordChips = listOf("观众:guānzhòng", "体育馆:tǐyùguǎn", "能容纳:néngróngnà", "名:míng", "这座:Zhèzuò", "三万:sānwàn"),
         correctAnswer = "这座,体育馆,能容纳,三万,名,观众",
         illustrationRes = 0,
         audioToSpeak = "这座体育馆能容纳三万名观众。"
@@ -278,7 +278,7 @@ val bab30Stage1Part2Exercises = listOf(
         targetTranslation = "Di mal yang baru buka ada restoran dan bioskop.",
         targetHanzi = "新开的 商场 里有 餐厅 和 电影院",
         targetPinyin = "Xīnkāide shāngchǎng lǐyǒu cāntīng hé diànyǐngyuàn",
-        wordChips = listOf("新开的:Xīnkāide", "商场:shāngchǎng", "里有:lǐyǒu", "餐厅:cāntīng", "和:hé", "电影院:diànyǐngyuàn"),
+        wordChips = listOf("新开的:Xīnkāide", "里有:lǐyǒu", "商场:shāngchǎng", "餐厅:cāntīng", "和:hé", "电影院:diànyǐngyuàn"),
         correctAnswer = "新开的,商场,里有,餐厅,和,电影院",
         audioToSpeak = "新开的商场里有餐厅和电影院。"
     )

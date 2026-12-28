@@ -117,7 +117,7 @@ val bab23Stage6Part1Exercises = listOf(
         targetPinyin = "Guònián quánjiā yìqǐ tuányuán",
         targetTranslation = "Saat Imlek seluruh keluarga berkumpul bersama.",
         sentenceWithBlank = "Saat Imlek seluruh keluarga berkumpul bersama. (arti 过年 = ________)",
-        options = listOf("merayakan Tahun Baru Imlek", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("berwisata", "luar negeri", "pergi ke luar negeri", "merayakan Tahun Baru Imlek"),
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "过年全家一起团圆。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage6Part1Exercises = listOf(
         targetTranslation = "Saat Imlek seluruh keluarga berkumpul bersama.",
         targetHanzi = "过年 全家 一起 团圆",
         targetPinyin = "Guònián quánjiā yìqǐ tuányuán",
-        wordChips = listOf("过年:Guònián", "全家:quánjiā", "一起:yìqǐ", "团圆:tuányuán"),
+        wordChips = listOf("团圆:tuányuán", "过年:Guònián", "全家:quánjiā", "一起:yìqǐ"),
         correctAnswer = "过年,全家,一起,团圆",
         illustrationRes = 0,
         audioToSpeak = "过年全家一起团圆。"
@@ -140,7 +140,7 @@ val bab23Stage6Part1Exercises = listOf(
         targetTranslation = "Saya sudah siap.",
         targetHanzi = "我 已经 准备 好 了",
         targetPinyin = "Wǒ yǐjīng zhǔnbèi hǎo le",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "准备:zhǔnbèi", "好:hǎo", "了:le"),
+        wordChips = listOf("准备:zhǔnbèi", "了:le", "已经:yǐjīng", "我:Wǒ", "好:hǎo"),
         correctAnswer = "我,已经,准备,好,了",
         audioToSpeak = "我已经准备好了。"
     )
@@ -255,7 +255,7 @@ val bab23Stage6Part2Exercises = listOf(
         targetPinyin = "Kuàiguònián le jiēshàng dàochù guàzhe hóngdēnglong",
         targetTranslation = "Sebentar lagi Imlek, di jalanan terpasang banyak lampion merah.",
         sentenceWithBlank = "Sebentar lagi Imlek, di jalanan terpasang banyak lampion merah. (arti 过年 = ________)",
-        options = listOf("merayakan Tahun Baru Imlek", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("pergi ke luar negeri", "merayakan Tahun Baru Imlek", "berwisata", "luar negeri"),
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "快过年了街上到处挂着红灯笼。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage6Part2Exercises = listOf(
         targetTranslation = "Sebentar lagi Imlek, di jalanan terpasang banyak lampion merah.",
         targetHanzi = "快过年 了 街上 到处 挂着 红灯笼",
         targetPinyin = "Kuàiguònián le jiēshàng dàochù guàzhe hóngdēnglong",
-        wordChips = listOf("快过年:Kuàiguònián", "了:le", "街上:jiēshàng", "到处:dàochù", "挂着:guàzhe", "红灯笼:hóngdēnglong"),
+        wordChips = listOf("到处:dàochù", "了:le", "街上:jiēshàng", "红灯笼:hóngdēnglong", "挂着:guàzhe", "快过年:Kuàiguònián"),
         correctAnswer = "快过年,了,街上,到处,挂着,红灯笼",
         illustrationRes = 0,
         audioToSpeak = "快过年了街上到处挂着红灯笼。"
@@ -278,7 +278,7 @@ val bab23Stage6Part2Exercises = listOf(
         targetTranslation = "Sebelum berangkat harap siapkan payung dan powerbank.",
         targetHanzi = "出发 前请 准备好 雨伞 和 充电宝",
         targetPinyin = "Chūfā qiánqǐng zhǔnbèihǎo yǔsǎn hé chōngdiànbǎo",
-        wordChips = listOf("出发:Chūfā", "前请:qiánqǐng", "准备好:zhǔnbèihǎo", "雨伞:yǔsǎn", "和:hé", "充电宝:chōngdiànbǎo"),
+        wordChips = listOf("充电宝:chōngdiànbǎo", "雨伞:yǔsǎn", "出发:Chūfā", "前请:qiánqǐng", "准备好:zhǔnbèihǎo", "和:hé"),
         correctAnswer = "出发,前请,准备好,雨伞,和,充电宝",
         audioToSpeak = "出发前请准备好雨伞和充电宝。"
     )

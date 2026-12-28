@@ -134,7 +134,7 @@ val bab84Stage4Part1Exercises = listOf(
         targetTranslation = "Silakan masuk ke dalam dari sini.",
         targetHanzi = "请 从 这里 入 内。",
         targetPinyin = "Qǐng cóng zhèlǐ rù nèi.",
-        wordChips = listOf("请:Qǐng", "从:cóng", "这里:zhèlǐ", "入:rù", "内。:nèi."),
+        wordChips = listOf("入:rù", "内。:nèi.", "从:cóng", "这里:zhèlǐ", "请:Qǐng"),
         correctAnswer = "请,从,这里,入,内。",
         audioToSpeak = "请从这里入内。"
     )
@@ -255,7 +255,7 @@ val bab84Stage4Part2Exercises = listOf(
         targetTranslation = "Toko ini bisa datang ke rumah untuk memperbaiki komputer.",
         targetHanzi = "这家 店 可以 上门 修理 电脑。",
         targetPinyin = "Zhèjiā diàn kěyǐ shàngmén xiūlǐ diànnǎo.",
-        wordChips = listOf("这家:Zhèjiā", "店:diàn", "可以:kěyǐ", "上门:shàngmén", "修理:xiūlǐ", "电脑。:diànnǎo."),
+        wordChips = listOf("上门:shàngmén", "电脑。:diànnǎo.", "这家:Zhèjiā", "可以:kěyǐ", "店:diàn", "修理:xiūlǐ"),
         correctAnswer = "这家,店,可以,上门,修理,电脑。",
         illustrationRes = 0,
         audioToSpeak = "这家店可以上门修理电脑。"
@@ -268,7 +268,7 @@ val bab84Stage4Part2Exercises = listOf(
         targetTranslation = "Kita bertemu di bagian pintu masuk bioskop.",
         targetHanzi = "我们 在 电影院 入口 处 见面。",
         targetPinyin = "Wǒmen zài diànyǐngyuàn rùkǒu chù jiànmiàn.",
-        wordChips = listOf("我们:Wǒmen", "在:zài", "电影院:diànyǐngyuàn", "入口:rùkǒu", "处:chù", "见面。:jiànmiàn."),
+        wordChips = listOf("在:zài", "入口:rùkǒu", "见面。:jiànmiàn.", "处:chù", "电影院:diànyǐngyuàn", "我们:Wǒmen"),
         correctAnswer = "我们,在,电影院,入口,处,见面。",
         audioToSpeak = "我们在电影院入口处见面。"
     )

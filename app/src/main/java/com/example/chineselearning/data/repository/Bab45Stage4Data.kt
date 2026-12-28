@@ -117,7 +117,7 @@ val bab45Stage4Part1Exercises = listOf(
         targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
         targetTranslation = "Semangat nenek tetap sangat muda.",
         sentenceWithBlank = "Semangat nenek tetap sangat muda. (arti 老 = ________)",
-        options = listOf("tua", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("tua", "rawat inap", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "tua",
         audioToSpeak = "奶奶心态依然很年轻。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage4Part1Exercises = listOf(
         targetTranslation = "Semangat nenek tetap sangat muda.",
         targetHanzi = "奶奶 心态 依然 很 年轻",
         targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
-        wordChips = listOf("奶奶:Nǎinai", "心态:xīntài", "依然:yīrán", "很:hěn", "年轻:niánqīng"),
+        wordChips = listOf("奶奶:Nǎinai", "年轻:niánqīng", "很:hěn", "依然:yīrán", "心态:xīntài"),
         correctAnswer = "奶奶,心态,依然,很,年轻",
         illustrationRes = 0,
         audioToSpeak = "奶奶心态依然很年轻。"
@@ -140,7 +140,7 @@ val bab45Stage4Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini sangat sejuk dan nyaman.",
         targetHanzi = "今天 天气 特别 凉爽 舒服",
         targetPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "特别:tèbié", "凉爽:liángshuǎng", "舒服:shūfu"),
+        wordChips = listOf("天气:tiānqì", "今天:Jīntiān", "特别:tèbié", "舒服:shūfu", "凉爽:liángshuǎng"),
         correctAnswer = "今天,天气,特别,凉爽,舒服",
         audioToSpeak = "今天天气特别凉爽舒服。"
     )
@@ -255,7 +255,7 @@ val bab45Stage4Part2Exercises = listOf(
         targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
         targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
         sentenceWithBlank = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari. (arti 年轻 = ________)",
-        options = listOf("muda", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("pasien", "keluar RS (sembuh)", "rawat inap", "muda"),
         correctAnswer = "muda",
         audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage4Part2Exercises = listOf(
         targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
         targetHanzi = "无论年轻 还是 年老都 应该养成 每天散步 的好习惯",
         targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
-        wordChips = listOf("无论年轻:Wúlùnniánqīng", "还是:háishì", "年老都:niánlǎodōu", "应该养成:yīnggāiyǎngchéng", "每天散步:měitiānsànbù", "的好习惯:dehǎoxíguàn"),
+        wordChips = listOf("还是:háishì", "每天散步:měitiānsànbù", "无论年轻:Wúlùnniánqīng", "的好习惯:dehǎoxíguàn", "应该养成:yīnggāiyǎngchéng", "年老都:niánlǎodōu"),
         correctAnswer = "无论年轻,还是,年老都,应该养成,每天散步,的好习惯",
         illustrationRes = 0,
         audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"
@@ -278,7 +278,7 @@ val bab45Stage4Part2Exercises = listOf(
         targetTranslation = "Sup ayam herbal ini rasanya sangat lezat, cocok memulihkan tubuh pasca operasi.",
         targetHanzi = "这道药膳 鸡汤味道 特别鲜美很 适合 术后补 身体",
         targetPinyin = "Zhèdàoyàoshàn jītāngwèidào tèbiéxiānměihěn shìhé shùhòubǔ shēntǐ",
-        wordChips = listOf("这道药膳:Zhèdàoyàoshàn", "鸡汤味道:jītāngwèidào", "特别鲜美很:tèbiéxiānměihěn", "适合:shìhé", "术后补:shùhòubǔ", "身体:shēntǐ"),
+        wordChips = listOf("身体:shēntǐ", "适合:shìhé", "特别鲜美很:tèbiéxiānměihěn", "这道药膳:Zhèdàoyàoshàn", "术后补:shùhòubǔ", "鸡汤味道:jītāngwèidào"),
         correctAnswer = "这道药膳,鸡汤味道,特别鲜美很,适合,术后补,身体",
         audioToSpeak = "这道药膳鸡汤味道特别鲜美很适合术后补身体。"
     )

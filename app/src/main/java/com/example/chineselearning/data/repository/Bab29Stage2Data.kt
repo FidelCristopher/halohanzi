@@ -117,7 +117,7 @@ val bab29Stage2Part1Exercises = listOf(
         targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
         targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
         sentenceWithBlank = "Mengapa kamu suka bahasa Mandarin? (arti 为什么 = ________)",
-        options = listOf("mengapa", "karena", "maka", "meskipun"),
+        options = listOf("maka", "mengapa", "karena", "meskipun"),
         correctAnswer = "mengapa",
         audioToSpeak = "你为什么喜欢中文。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage2Part1Exercises = listOf(
         targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
         targetHanzi = "你 为什么 喜欢 中文",
         targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
-        wordChips = listOf("你:Nǐ", "为什么:wèishénme", "喜欢:xǐhuan", "中文:Zhōngwén"),
+        wordChips = listOf("你:Nǐ", "为什么:wèishénme", "中文:Zhōngwén", "喜欢:xǐhuan"),
         correctAnswer = "你,为什么,喜欢,中文",
         illustrationRes = 0,
         audioToSpeak = "你为什么喜欢中文。"
@@ -140,7 +140,7 @@ val bab29Stage2Part1Exercises = listOf(
         targetTranslation = "Meskipun lelah tetapi senang.",
         targetHanzi = "虽然 很 累 但是 开心",
         targetPinyin = "Suīrán hěn lèi dànshì kāixīn",
-        wordChips = listOf("虽然:Suīrán", "很:hěn", "累:lèi", "但是:dànshì", "开心:kāixīn"),
+        wordChips = listOf("虽然:Suīrán", "但是:dànshì", "累:lèi", "很:hěn", "开心:kāixīn"),
         correctAnswer = "虽然,很,累,但是,开心",
         audioToSpeak = "虽然很累但是开心。"
     )
@@ -255,7 +255,7 @@ val bab29Stage2Part2Exercises = listOf(
         targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
         targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
         sentenceWithBlank = "Permisi, kenapa hari ini jalanan macet sekali? (arti 为什么 = ________)",
-        options = listOf("mengapa", "karena", "maka", "meskipun"),
+        options = listOf("mengapa", "meskipun", "maka", "karena"),
         correctAnswer = "mengapa",
         audioToSpeak = "请问今天路上为什么这么堵车。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage2Part2Exercises = listOf(
         targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
         targetHanzi = "请问 今天 路上 为什么 这么 堵车",
         targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
-        wordChips = listOf("请问:Qǐngwèn", "今天:jīntiān", "路上:lùshàng", "为什么:wèishénme", "这么:zhème", "堵车:dǔchē"),
+        wordChips = listOf("路上:lùshàng", "这么:zhème", "堵车:dǔchē", "今天:jīntiān", "为什么:wèishénme", "请问:Qǐngwèn"),
         correctAnswer = "请问,今天,路上,为什么,这么,堵车",
         illustrationRes = 0,
         audioToSpeak = "请问今天路上为什么这么堵车。"
@@ -278,7 +278,7 @@ val bab29Stage2Part2Exercises = listOf(
         targetTranslation = "Meskipun cuaca agak panas, di dalam taman cukup sejuk.",
         targetHanzi = "虽然 天气 有点儿 热但 公园里 很凉快",
         targetPinyin = "Suīrán tiānqì yǒudiǎnr rèdàn gōngyuánlǐ hěnliángkuai",
-        wordChips = listOf("虽然:Suīrán", "天气:tiānqì", "有点儿:yǒudiǎnr", "热但:rèdàn", "公园里:gōngyuánlǐ", "很凉快:hěnliángkuai"),
+        wordChips = listOf("虽然:Suīrán", "有点儿:yǒudiǎnr", "很凉快:hěnliángkuai", "公园里:gōngyuánlǐ", "热但:rèdàn", "天气:tiānqì"),
         correctAnswer = "虽然,天气,有点儿,热但,公园里,很凉快",
         audioToSpeak = "虽然天气有点儿热但公园里很凉快。"
     )

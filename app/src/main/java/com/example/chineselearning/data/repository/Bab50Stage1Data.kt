@@ -117,7 +117,7 @@ val bab50Stage1Part1Exercises = listOf(
         targetPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
         targetTranslation = "Dahulu di sini adalah hamparan sawah.",
         sentenceWithBlank = "Dahulu di sini adalah hamparan sawah. (arti 以前 = ________)",
-        options = listOf("dahulu", "setelah", "kemudian", "masa lalu"),
+        options = listOf("setelah", "masa lalu", "dahulu", "kemudian"),
         correctAnswer = "dahulu",
         audioToSpeak = "以前这里是一片农田。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage1Part1Exercises = listOf(
         targetTranslation = "Dahulu di sini adalah hamparan sawah.",
         targetHanzi = "以前 这里 是一 片 农田",
         targetPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
-        wordChips = listOf("以前:Yǐqián", "这里:zhèlǐ", "是一:shìyí", "片:piàn", "农田:nóngtián"),
+        wordChips = listOf("片:piàn", "以前:Yǐqián", "这里:zhèlǐ", "是一:shìyí", "农田:nóngtián"),
         correctAnswer = "以前,这里,是一,片,农田",
         illustrationRes = 0,
         audioToSpeak = "以前这里是一片农田。"
@@ -140,7 +140,7 @@ val bab50Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah lulus saya ingin menjadi guru.",
         targetHanzi = "毕业 以后 我想 当 老师",
         targetPinyin = "Bìyè yǐhòu wǒxiǎng dāng lǎoshī",
-        wordChips = listOf("毕业:Bìyè", "以后:yǐhòu", "我想:wǒxiǎng", "当:dāng", "老师:lǎoshī"),
+        wordChips = listOf("以后:yǐhòu", "我想:wǒxiǎng", "毕业:Bìyè", "当:dāng", "老师:lǎoshī"),
         correctAnswer = "毕业,以后,我想,当,老师",
         audioToSpeak = "毕业以后我想当老师。"
     )
@@ -255,7 +255,7 @@ val bab50Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒyǐqián bútàihuì zuòfànhòulái gēnzhemāma mànmànxuéhuìle hěnduōnáshǒucài",
         targetTranslation = "Dulu saya kurang bisa memasak, belakangan belajar dari ibu sampai mahir banyak menu.",
         sentenceWithBlank = "Dulu saya kurang bisa memasak, belakangan belajar dari ibu sampai mahir banyak menu. (arti 以后 = ________)",
-        options = listOf("setelah", "dahulu", "kemudian", "masa lalu"),
+        options = listOf("setelah", "masa lalu", "dahulu", "kemudian"),
         correctAnswer = "setelah",
         audioToSpeak = "我以前不太会做饭后来跟着妈妈慢慢学会了很多拿手菜。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage1Part2Exercises = listOf(
         targetTranslation = "Dulu saya kurang bisa memasak, belakangan belajar dari ibu sampai mahir banyak menu.",
         targetHanzi = "我以前 不太会 做饭后来 跟着妈妈 慢慢学会了 很多拿手菜",
         targetPinyin = "Wǒyǐqián bútàihuì zuòfànhòulái gēnzhemāma mànmànxuéhuìle hěnduōnáshǒucài",
-        wordChips = listOf("我以前:Wǒyǐqián", "不太会:bútàihuì", "做饭后来:zuòfànhòulái", "跟着妈妈:gēnzhemāma", "慢慢学会了:mànmànxuéhuìle", "很多拿手菜:hěnduōnáshǒucài"),
+        wordChips = listOf("很多拿手菜:hěnduōnáshǒucài", "不太会:bútàihuì", "慢慢学会了:mànmànxuéhuìle", "做饭后来:zuòfànhòulái", "我以前:Wǒyǐqián", "跟着妈妈:gēnzhemāma"),
         correctAnswer = "我以前,不太会,做饭后来,跟着妈妈,慢慢学会了,很多拿手菜",
         illustrationRes = 0,
         audioToSpeak = "我以前不太会做饭后来跟着妈妈慢慢学会了很多拿手菜。"
@@ -278,7 +278,7 @@ val bab50Stage1Part2Exercises = listOf(
         targetTranslation = "Kelak ke mana pun melangkah, kita harus tetap menjaga kontak dan sering berkumpul.",
         targetHanzi = "以后无论 走到哪里 我们都要 保持 联系常 聚聚",
         targetPinyin = "Yǐhòuwúlùn zǒudàonǎlǐ wǒmendōuyào bǎochí liánxìcháng jùju",
-        wordChips = listOf("以后无论:Yǐhòuwúlùn", "走到哪里:zǒudàonǎlǐ", "我们都要:wǒmendōuyào", "保持:bǎochí", "联系常:liánxìcháng", "聚聚:jùju"),
+        wordChips = listOf("走到哪里:zǒudàonǎlǐ", "以后无论:Yǐhòuwúlùn", "联系常:liánxìcháng", "保持:bǎochí", "聚聚:jùju", "我们都要:wǒmendōuyào"),
         correctAnswer = "以后无论,走到哪里,我们都要,保持,联系常,聚聚",
         audioToSpeak = "以后无论走到哪里我们都要保持联系常聚聚。"
     )

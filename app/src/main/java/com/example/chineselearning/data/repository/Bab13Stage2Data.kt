@@ -117,7 +117,7 @@ val bab13Stage2Part1Exercises = listOf(
         targetPinyin = "Míngtiān tiānqì zěnmeyàng",
         targetTranslation = "Besok cuacanya bagaimana?",
         sentenceWithBlank = "Besok cuacanya bagaimana? (arti 怎么样 = ________)",
-        options = listOf("bagaimana", "cuaca", "hari", "panas"),
+        options = listOf("cuaca", "panas", "bagaimana", "hari"),
         correctAnswer = "bagaimana",
         audioToSpeak = "明天天气怎么样。"
     ),
@@ -128,7 +128,7 @@ val bab13Stage2Part1Exercises = listOf(
         targetTranslation = "Besok cuacanya bagaimana?",
         targetHanzi = "明天 天气 怎么样",
         targetPinyin = "Míngtiān tiānqì zěnmeyàng",
-        wordChips = listOf("明天:Míngtiān", "天气:tiānqì", "怎么样:zěnmeyàng"),
+        wordChips = listOf("明天:Míngtiān", "怎么样:zěnmeyàng", "天气:tiānqì"),
         correctAnswer = "明天,天气,怎么样",
         illustrationRes = 0,
         audioToSpeak = "明天天气怎么样。"
@@ -140,7 +140,7 @@ val bab13Stage2Part1Exercises = listOf(
         targetTranslation = "Siang hari ini panas sekali.",
         targetHanzi = "今天 中午 真 热",
         targetPinyin = "Jīntiān zhōngwǔ zhēn rè",
-        wordChips = listOf("今天:Jīntiān", "中午:zhōngwǔ", "真:zhēn", "热:rè"),
+        wordChips = listOf("真:zhēn", "热:rè", "中午:zhōngwǔ", "今天:Jīntiān"),
         correctAnswer = "今天,中午,真,热",
         audioToSpeak = "今天中午真热。"
     )
@@ -255,7 +255,7 @@ val bab13Stage2Part2Exercises = listOf(
         targetPinyin = "Yǎjiādá detiānqì zěnmeyàng chángnián wēnnuǎn ma",
         targetTranslation = "Cuaca di Jakarta bagaimana, apakah hangat sepanjang tahun?",
         sentenceWithBlank = "Cuaca di Jakarta bagaimana, apakah hangat sepanjang tahun? (arti 怎么样 = ________)",
-        options = listOf("bagaimana", "cuaca", "hari", "panas"),
+        options = listOf("bagaimana", "hari", "cuaca", "panas"),
         correctAnswer = "bagaimana",
         audioToSpeak = "雅加达的天气怎么样常年温暖吗。"
     ),
@@ -266,7 +266,7 @@ val bab13Stage2Part2Exercises = listOf(
         targetTranslation = "Cuaca di Jakarta bagaimana, apakah hangat sepanjang tahun?",
         targetHanzi = "雅加达 的天气 怎么样 常年 温暖 吗",
         targetPinyin = "Yǎjiādá detiānqì zěnmeyàng chángnián wēnnuǎn ma",
-        wordChips = listOf("雅加达:Yǎjiādá", "的天气:detiānqì", "怎么样:zěnmeyàng", "常年:chángnián", "温暖:wēnnuǎn", "吗:ma"),
+        wordChips = listOf("吗:ma", "雅加达:Yǎjiādá", "怎么样:zěnmeyàng", "温暖:wēnnuǎn", "常年:chángnián", "的天气:detiānqì"),
         correctAnswer = "雅加达,的天气,怎么样,常年,温暖,吗",
         illustrationRes = 0,
         audioToSpeak = "雅加达的天气怎么样常年温暖吗。"
@@ -278,7 +278,7 @@ val bab13Stage2Part2Exercises = listOf(
         targetTranslation = "Musim panas terlalu terik, saya mau minum air dingin.",
         targetHanzi = "夏天 太热 了我 想 喝 冰水",
         targetPinyin = "Xiàtiān tàirè lewǒ xiǎng hē bīngshuǐ",
-        wordChips = listOf("夏天:Xiàtiān", "太热:tàirè", "了我:lewǒ", "想:xiǎng", "喝:hē", "冰水:bīngshuǐ"),
+        wordChips = listOf("了我:lewǒ", "太热:tàirè", "喝:hē", "想:xiǎng", "冰水:bīngshuǐ", "夏天:Xiàtiān"),
         correctAnswer = "夏天,太热,了我,想,喝,冰水",
         audioToSpeak = "夏天太热了我想喝冰水。"
     )

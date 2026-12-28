@@ -117,7 +117,7 @@ val bab46Stage1Part1Exercises = listOf(
         targetPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
         targetTranslation = "Besok sekolah mengadakan pekan olahraga musim gugur.",
         sentenceWithBlank = "Besok sekolah mengadakan pekan olahraga musim gugur. (arti 比赛 = ________)",
-        options = listOf("pertandingan", "pekan olahraga", "atlet", "lapangan bola"),
+        options = listOf("atlet", "pekan olahraga", "lapangan bola", "pertandingan"),
         correctAnswer = "pertandingan",
         audioToSpeak = "明天学校举办秋季运动会。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage1Part1Exercises = listOf(
         targetTranslation = "Besok sekolah mengadakan pekan olahraga musim gugur.",
         targetHanzi = "明天 学校 举办 秋季 运动会",
         targetPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
-        wordChips = listOf("明天:Míngtiān", "学校:xuéxiào", "举办:jǔbàn", "秋季:qiūjì", "运动会:yùndònghuì"),
+        wordChips = listOf("运动会:yùndònghuì", "明天:Míngtiān", "举办:jǔbàn", "秋季:qiūjì", "学校:xuéxiào"),
         correctAnswer = "明天,学校,举办,秋季,运动会",
         illustrationRes = 0,
         audioToSpeak = "明天学校举办秋季运动会。"
@@ -140,7 +140,7 @@ val bab46Stage1Part1Exercises = listOf(
         targetTranslation = "Para atlet berjuang sekuat tenaga di arena.",
         targetHanzi = "运动员 们在 赛场上 奋力 拼搏",
         targetPinyin = "Yùndòngyuán menzài sàichǎngshàng fènlì pīnbó",
-        wordChips = listOf("运动员:Yùndòngyuán", "们在:menzài", "赛场上:sàichǎngshàng", "奋力:fènlì", "拼搏:pīnbó"),
+        wordChips = listOf("赛场上:sàichǎngshàng", "拼搏:pīnbó", "奋力:fènlì", "们在:menzài", "运动员:Yùndòngyuán"),
         correctAnswer = "运动员,们在,赛场上,奋力,拼搏",
         audioToSpeak = "运动员们在赛场上奋力拼搏。"
     )
@@ -255,7 +255,7 @@ val bab46Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèchǎnglánqiú bǐsàifēicháng jīngcǎiquánchǎng guānzhòngbúduàn gǔzhǎng huānhū",
         targetTranslation = "Pertandingan basket ini sangat seru, seluruh penonton terus bertepuk tangan bersorak.",
         sentenceWithBlank = "Pertandingan basket ini sangat seru, seluruh penonton terus bertepuk tangan bersorak. (arti 运动会 = ________)",
-        options = listOf("pekan olahraga", "pertandingan", "atlet", "lapangan bola"),
+        options = listOf("pertandingan", "pekan olahraga", "atlet", "lapangan bola"),
         correctAnswer = "pekan olahraga",
         audioToSpeak = "这场篮球比赛非常精彩全场观众不断鼓掌欢呼。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage1Part2Exercises = listOf(
         targetTranslation = "Pertandingan basket ini sangat seru, seluruh penonton terus bertepuk tangan bersorak.",
         targetHanzi = "这场篮球 比赛非常 精彩全场 观众不断 鼓掌 欢呼",
         targetPinyin = "Zhèchǎnglánqiú bǐsàifēicháng jīngcǎiquánchǎng guānzhòngbúduàn gǔzhǎng huānhū",
-        wordChips = listOf("这场篮球:Zhèchǎnglánqiú", "比赛非常:bǐsàifēicháng", "精彩全场:jīngcǎiquánchǎng", "观众不断:guānzhòngbúduàn", "鼓掌:gǔzhǎng", "欢呼:huānhū"),
+        wordChips = listOf("这场篮球:Zhèchǎnglánqiú", "欢呼:huānhū", "观众不断:guānzhòngbúduàn", "鼓掌:gǔzhǎng", "比赛非常:bǐsàifēicháng", "精彩全场:jīngcǎiquánchǎng"),
         correctAnswer = "这场篮球,比赛非常,精彩全场,观众不断,鼓掌,欢呼",
         illustrationRes = 0,
         audioToSpeak = "这场篮球比赛非常精彩全场观众不断鼓掌欢呼。"
@@ -278,7 +278,7 @@ val bab46Stage1Part2Exercises = listOf(
         targetTranslation = "Di pekan olahraga kampus setiap atlet menunjukkan semangat sportivitas tangguh.",
         targetHanzi = "校园运动会 上每位 运动员 都展现 出顽强 的体育精神",
         targetPinyin = "Xiàoyuányùndònghuì shàngměiwèi yùndòngyuán dōuzhǎnxiàn chūwánqiáng detǐyùjīngshén",
-        wordChips = listOf("校园运动会:Xiàoyuányùndònghuì", "上每位:shàngměiwèi", "运动员:yùndòngyuán", "都展现:dōuzhǎnxiàn", "出顽强:chūwánqiáng", "的体育精神:detǐyùjīngshén"),
+        wordChips = listOf("都展现:dōuzhǎnxiàn", "上每位:shàngměiwèi", "校园运动会:Xiàoyuányùndònghuì", "出顽强:chūwánqiáng", "的体育精神:detǐyùjīngshén", "运动员:yùndòngyuán"),
         correctAnswer = "校园运动会,上每位,运动员,都展现,出顽强,的体育精神",
         audioToSpeak = "校园运动会上每位运动员都展现出顽强的体育精神。"
     )

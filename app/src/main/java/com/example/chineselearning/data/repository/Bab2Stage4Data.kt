@@ -117,7 +117,7 @@ val bab2Stage4Part1Exercises = listOf(
         targetPinyin = "Lǎobǎn mǎidān xièxie nín",
         targetTranslation = "Bos, minta bonnya, terima kasih.",
         sentenceWithBlank = "Bos, minta bonnya, terima kasih. (arti 老板 = ________)",
-        options = listOf("bos", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman sekelas", "teman", "bos", "akhiran jamak"),
         correctAnswer = "bos",
         audioToSpeak = "老板买单谢谢您。"
     ),
@@ -128,7 +128,7 @@ val bab2Stage4Part1Exercises = listOf(
         targetTranslation = "Bos, minta bonnya, terima kasih.",
         targetHanzi = "老板 买单 谢谢 您",
         targetPinyin = "Lǎobǎn mǎidān xièxie nín",
-        wordChips = listOf("老板:Lǎobǎn", "买单:mǎidān", "谢谢:xièxie", "您:nín"),
+        wordChips = listOf("谢谢:xièxie", "老板:Lǎobǎn", "您:nín", "买单:mǎidān"),
         correctAnswer = "老板,买单,谢谢,您",
         illustrationRes = 0,
         audioToSpeak = "老板买单谢谢您。"
@@ -140,7 +140,7 @@ val bab2Stage4Part1Exercises = listOf(
         targetTranslation = "Ini adalah ponsel saya.",
         targetHanzi = "这 是 我 手机",
         targetPinyin = "Zhè shì wǒ shǒujī",
-        wordChips = listOf("这:Zhè", "是:shì", "我:wǒ", "手机:shǒujī"),
+        wordChips = listOf("这:Zhè", "手机:shǒujī", "我:wǒ", "是:shì"),
         correctAnswer = "这,是,我,手机",
         audioToSpeak = "这是我手机。"
     )
@@ -255,7 +255,7 @@ val bab2Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèwèi shì wǒmen gōngsī de lǎobǎn",
         targetTranslation = "Beliau ini adalah bos perusahaan kami.",
         sentenceWithBlank = "Beliau ini adalah bos perusahaan kami. (arti 老板 = ________)",
-        options = listOf("bos", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman sekelas", "akhiran jamak", "bos", "teman"),
         correctAnswer = "bos",
         audioToSpeak = "这位是我们公司的老板。"
     ),
@@ -266,7 +266,7 @@ val bab2Stage4Part2Exercises = listOf(
         targetTranslation = "Beliau ini adalah bos perusahaan kami.",
         targetHanzi = "这位 是 我们 公司 的 老板",
         targetPinyin = "Zhèwèi shì wǒmen gōngsī de lǎobǎn",
-        wordChips = listOf("这位:Zhèwèi", "是:shì", "我们:wǒmen", "公司:gōngsī", "的:de", "老板:lǎobǎn"),
+        wordChips = listOf("这位:Zhèwèi", "老板:lǎobǎn", "公司:gōngsī", "的:de", "我们:wǒmen", "是:shì"),
         correctAnswer = "这位,是,我们,公司,的,老板",
         illustrationRes = 0,
         audioToSpeak = "这位是我们公司的老板。"
@@ -278,7 +278,7 @@ val bab2Stage4Part2Exercises = listOf(
         targetTranslation = "Bos, semangkuk mi ini rasanya enak sekali.",
         targetHanzi = "老板 这碗 面条儿 味道 真 好",
         targetPinyin = "Lǎobǎn zhèwǎn miàntiáor wèidào zhēn hǎo",
-        wordChips = listOf("老板:Lǎobǎn", "这碗:zhèwǎn", "面条儿:miàntiáor", "味道:wèidào", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("面条儿:miàntiáor", "好:hǎo", "这碗:zhèwǎn", "老板:Lǎobǎn", "味道:wèidào", "真:zhēn"),
         correctAnswer = "老板,这碗,面条儿,味道,真,好",
         audioToSpeak = "老板这碗面条儿味道真好。"
     )

@@ -117,7 +117,7 @@ val bab11Stage4Part1Exercises = listOf(
         targetPinyin = "Bā diǎn zhǔnshí shàngkè",
         targetTranslation = "Masuk kelas tepat pukul delapan.",
         sentenceWithBlank = "Masuk kelas tepat pukul delapan. (arti 上课 = ________)",
-        options = listOf("masuk kelas", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah dasar (SD)", "sekolah", "masuk kelas", "sekolah menengah"),
         correctAnswer = "masuk kelas",
         audioToSpeak = "八点准时上课。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage4Part1Exercises = listOf(
         targetTranslation = "Masuk kelas tepat pukul delapan.",
         targetHanzi = "八 点 准时 上课",
         targetPinyin = "Bā diǎn zhǔnshí shàngkè",
-        wordChips = listOf("八:Bā", "点:diǎn", "准时:zhǔnshí", "上课:shàngkè"),
+        wordChips = listOf("点:diǎn", "八:Bā", "上课:shàngkè", "准时:zhǔnshí"),
         correctAnswer = "八,点,准时,上课",
         illustrationRes = 0,
         audioToSpeak = "八点准时上课。"
@@ -140,7 +140,7 @@ val bab11Stage4Part1Exercises = listOf(
         targetTranslation = "Setelah kelas selesai pergi minum teh.",
         targetHanzi = "下课 后 去 喝茶",
         targetPinyin = "Xiàkè hòu qù hēchá",
-        wordChips = listOf("下课:Xiàkè", "后:hòu", "去:qù", "喝茶:hēchá"),
+        wordChips = listOf("后:hòu", "去:qù", "下课:Xiàkè", "喝茶:hēchá"),
         correctAnswer = "下课,后,去,喝茶",
         audioToSpeak = "下课后去喝茶。"
     )
@@ -255,7 +255,7 @@ val bab11Stage4Part2Exercises = listOf(
         targetPinyin = "Shàngkède shíhouqǐng rènzhēn tīng lǎoshī jiǎng",
         targetTranslation = "Saat di kelas harap dengarkan penjelasan guru dengan saksama.",
         sentenceWithBlank = "Saat di kelas harap dengarkan penjelasan guru dengan saksama. (arti 上课 = ________)",
-        options = listOf("masuk kelas", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah", "sekolah dasar (SD)", "masuk kelas", "sekolah menengah"),
         correctAnswer = "masuk kelas",
         audioToSpeak = "上课的时候请认真听老师讲。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage4Part2Exercises = listOf(
         targetTranslation = "Saat di kelas harap dengarkan penjelasan guru dengan saksama.",
         targetHanzi = "上课的 时候请 认真 听 老师 讲",
         targetPinyin = "Shàngkède shíhouqǐng rènzhēn tīng lǎoshī jiǎng",
-        wordChips = listOf("上课的:Shàngkède", "时候请:shíhouqǐng", "认真:rènzhēn", "听:tīng", "老师:lǎoshī", "讲:jiǎng"),
+        wordChips = listOf("时候请:shíhouqǐng", "听:tīng", "上课的:Shàngkède", "讲:jiǎng", "老师:lǎoshī", "认真:rènzhēn"),
         correctAnswer = "上课的,时候请,认真,听,老师,讲",
         illustrationRes = 0,
         audioToSpeak = "上课的时候请认真听老师讲。"
@@ -278,7 +278,7 @@ val bab11Stage4Part2Exercises = listOf(
         targetTranslation = "Sepulang kelas yuk kita makan siang bareng di kantin.",
         targetHanzi = "下课后 咱们 一起去 食堂 吃 午饭",
         targetPinyin = "Xiàkèhòu zánmen yìqǐqù shítáng chī wǔfàn",
-        wordChips = listOf("下课后:Xiàkèhòu", "咱们:zánmen", "一起去:yìqǐqù", "食堂:shítáng", "吃:chī", "午饭:wǔfàn"),
+        wordChips = listOf("吃:chī", "下课后:Xiàkèhòu", "咱们:zánmen", "午饭:wǔfàn", "食堂:shítáng", "一起去:yìqǐqù"),
         correctAnswer = "下课后,咱们,一起去,食堂,吃,午饭",
         audioToSpeak = "下课后咱们一起去食堂吃午饭。"
     )

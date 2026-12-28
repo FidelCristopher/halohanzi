@@ -117,7 +117,7 @@ val bab35Stage1Part1Exercises = listOf(
         targetPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
         targetTranslation = "Rumah ini pencahayaannya sangat baik.",
         sentenceWithBlank = "Rumah ini pencahayaannya sangat baik. (arti 房子 = ________)",
-        options = listOf("rumah", "ruangan", "kamar mandi", "ruang (kantor"),
+        options = listOf("kamar mandi", "ruang (kantor", "rumah", "ruangan"),
         correctAnswer = "rumah",
         audioToSpeak = "这套房子采光很好。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage1Part1Exercises = listOf(
         targetTranslation = "Rumah ini pencahayaannya sangat baik.",
         targetHanzi = "这 套 房子 采光 很好",
         targetPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
-        wordChips = listOf("这:Zhè", "套:tào", "房子:fángzi", "采光:cǎiguāng", "很好:hěnhǎo"),
+        wordChips = listOf("很好:hěnhǎo", "套:tào", "房子:fángzi", "这:Zhè", "采光:cǎiguāng"),
         correctAnswer = "这,套,房子,采光,很好",
         illustrationRes = 0,
         audioToSpeak = "这套房子采光很好。"
@@ -140,7 +140,7 @@ val bab35Stage1Part1Exercises = listOf(
         targetTranslation = "Kamar mandi ada di ujung koridor.",
         targetHanzi = "卫生间 在 走廊 尽头",
         targetPinyin = "Wèishēngjiān zài zǒuláng jìntóu",
-        wordChips = listOf("卫生间:Wèishēngjiān", "在:zài", "走廊:zǒuláng", "尽头:jìntóu"),
+        wordChips = listOf("走廊:zǒuláng", "在:zài", "卫生间:Wèishēngjiān", "尽头:jìntóu"),
         correctAnswer = "卫生间,在,走廊,尽头",
         audioToSpeak = "卫生间在走廊尽头。"
     )
@@ -255,7 +255,7 @@ val bab35Stage1Part2Exercises = listOf(
         targetPinyin = "Wūzilǐ zhěnglǐde jǐngjǐngyǒutiáo kànzhe fēicháng shūxīn",
         targetTranslation = "Di dalam ruangan tertata sangat rapi, dilihatnya sangat nyaman.",
         sentenceWithBlank = "Di dalam ruangan tertata sangat rapi, dilihatnya sangat nyaman. (arti 屋子 = ________)",
-        options = listOf("ruangan", "rumah", "kamar mandi", "ruang (kantor"),
+        options = listOf("ruangan", "kamar mandi", "rumah", "ruang (kantor"),
         correctAnswer = "ruangan",
         audioToSpeak = "屋子里整理得井井有条看着非常舒心。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage1Part2Exercises = listOf(
         targetTranslation = "Di dalam ruangan tertata sangat rapi, dilihatnya sangat nyaman.",
         targetHanzi = "屋子里 整理得 井井有条 看着 非常 舒心",
         targetPinyin = "Wūzilǐ zhěnglǐde jǐngjǐngyǒutiáo kànzhe fēicháng shūxīn",
-        wordChips = listOf("屋子里:Wūzilǐ", "整理得:zhěnglǐde", "井井有条:jǐngjǐngyǒutiáo", "看着:kànzhe", "非常:fēicháng", "舒心:shūxīn"),
+        wordChips = listOf("看着:kànzhe", "舒心:shūxīn", "整理得:zhěnglǐde", "屋子里:Wūzilǐ", "井井有条:jǐngjǐngyǒutiáo", "非常:fēicháng"),
         correctAnswer = "屋子里,整理得,井井有条,看着,非常,舒心",
         illustrationRes = 0,
         audioToSpeak = "屋子里整理得井井有条看着非常舒心。"
@@ -278,7 +278,7 @@ val bab35Stage1Part2Exercises = listOf(
         targetTranslation = "Mereka menyewa sebuah rumah yang hangat di dekat taman.",
         targetHanzi = "他们在 公园附近 租了 一套 温馨的 房子",
         targetPinyin = "Tāmenzài gōngyuánfùjìn zūle yítào wēnxīnde fángzi",
-        wordChips = listOf("他们在:Tāmenzài", "公园附近:gōngyuánfùjìn", "租了:zūle", "一套:yítào", "温馨的:wēnxīnde", "房子:fángzi"),
+        wordChips = listOf("租了:zūle", "他们在:Tāmenzài", "房子:fángzi", "公园附近:gōngyuánfùjìn", "一套:yítào", "温馨的:wēnxīnde"),
         correctAnswer = "他们在,公园附近,租了,一套,温馨的,房子",
         audioToSpeak = "他们在公园附近租了一套温馨的房子。"
     )

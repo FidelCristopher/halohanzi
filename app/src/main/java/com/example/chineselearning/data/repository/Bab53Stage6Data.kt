@@ -117,7 +117,7 @@ val bab53Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
         targetTranslation = "Saya mengira hari ini hari Jumat lho.",
         sentenceWithBlank = "Saya mengira hari ini hari Jumat lho. (arti 直到 = ________)",
-        options = listOf("hingga", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("bahkan", "tidak hanya", "makin bertambah", "hingga"),
         correctAnswer = "hingga",
         audioToSpeak = "我以为今天是星期五呢。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage6Part1Exercises = listOf(
         targetTranslation = "Saya mengira hari ini hari Jumat lho.",
         targetHanzi = "我以为 今天 是 星期五 呢",
         targetPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
-        wordChips = listOf("我以为:Wǒyǐwéi", "今天:jīntiān", "是:shì", "星期五:xīngqīwǔ", "呢:ne"),
+        wordChips = listOf("我以为:Wǒyǐwéi", "星期五:xīngqīwǔ", "是:shì", "呢:ne", "今天:jīntiān"),
         correctAnswer = "我以为,今天,是,星期五,呢",
         illustrationRes = 0,
         audioToSpeak = "我以为今天是星期五呢。"
@@ -140,7 +140,7 @@ val bab53Stage6Part1Exercises = listOf(
         targetTranslation = "Selain saat hujan saya lari setiap hari.",
         targetHanzi = "除了 下雨我 每天 都 跑步",
         targetPinyin = "Chúle xiàyǔwǒ měitiān dōu pǎobù",
-        wordChips = listOf("除了:Chúle", "下雨我:xiàyǔwǒ", "每天:měitiān", "都:dōu", "跑步:pǎobù"),
+        wordChips = listOf("下雨我:xiàyǔwǒ", "除了:Chúle", "每天:měitiān", "跑步:pǎobù", "都:dōu"),
         correctAnswer = "除了,下雨我,每天,都,跑步",
         audioToSpeak = "除了下雨我每天都跑步。"
     )
@@ -255,7 +255,7 @@ val bab53Stage6Part2Exercises = listOf(
         targetPinyin = "Zuówǎntā yìzhímángdào shēnyèzhídàobǎ yǎnjiǎnggǎo xiūgǎimǎnyì cáiqùshuìjiào",
         targetTranslation = "Semalam ia terus sibuk sampai larut hingga naskah pidatonya rampung baru tidur.",
         sentenceWithBlank = "Semalam ia terus sibuk sampai larut hingga naskah pidatonya rampung baru tidur. (arti 除了 = ________)",
-        options = listOf("selain", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("makin bertambah", "selain", "bahkan", "tidak hanya"),
         correctAnswer = "selain",
         audioToSpeak = "昨晚她一直忙到深夜直到把演讲稿修改满意才去睡觉。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage6Part2Exercises = listOf(
         targetTranslation = "Semalam ia terus sibuk sampai larut hingga naskah pidatonya rampung baru tidur.",
         targetHanzi = "昨晚她 一直忙到 深夜直到把 演讲稿 修改满意 才去睡觉",
         targetPinyin = "Zuówǎntā yìzhímángdào shēnyèzhídàobǎ yǎnjiǎnggǎo xiūgǎimǎnyì cáiqùshuìjiào",
-        wordChips = listOf("昨晚她:Zuówǎntā", "一直忙到:yìzhímángdào", "深夜直到把:shēnyèzhídàobǎ", "演讲稿:yǎnjiǎnggǎo", "修改满意:xiūgǎimǎnyì", "才去睡觉:cáiqùshuìjiào"),
+        wordChips = listOf("修改满意:xiūgǎimǎnyì", "演讲稿:yǎnjiǎnggǎo", "才去睡觉:cáiqùshuìjiào", "一直忙到:yìzhímángdào", "深夜直到把:shēnyèzhídàobǎ", "昨晚她:Zuówǎntā"),
         correctAnswer = "昨晚她,一直忙到,深夜直到把,演讲稿,修改满意,才去睡觉",
         illustrationRes = 0,
         audioToSpeak = "昨晚她一直忙到深夜直到把演讲稿修改满意才去睡觉。"
@@ -278,7 +278,7 @@ val bab53Stage6Part2Exercises = listOf(
         targetTranslation = "Selain pekerjaan utama, akhir pekan ia sering menjadi relawan lingkungan di warga.",
         targetHanzi = "除了本职 工作之外他 周末还 经常去 社区当环保 志愿者",
         targetPinyin = "Chúleběnzhí gōngzuòzhīwàitā zhōumòhái jīngchángqù shèqūdānghuánbǎo zhìyuànzhě",
-        wordChips = listOf("除了本职:Chúleběnzhí", "工作之外他:gōngzuòzhīwàitā", "周末还:zhōumòhái", "经常去:jīngchángqù", "社区当环保:shèqūdānghuánbǎo", "志愿者:zhìyuànzhě"),
+        wordChips = listOf("工作之外他:gōngzuòzhīwàitā", "周末还:zhōumòhái", "经常去:jīngchángqù", "志愿者:zhìyuànzhě", "社区当环保:shèqūdānghuánbǎo", "除了本职:Chúleběnzhí"),
         correctAnswer = "除了本职,工作之外他,周末还,经常去,社区当环保,志愿者",
         audioToSpeak = "除了本职工作之外他周末还经常去社区当环保志愿者。"
     )

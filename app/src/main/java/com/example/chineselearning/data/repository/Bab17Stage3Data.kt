@@ -117,7 +117,7 @@ val bab17Stage3Part1Exercises = listOf(
         targetPinyin = "Nàge nánháiér hěn huópō",
         targetTranslation = "Anak laki-laki itu sangat aktif.",
         sentenceWithBlank = "Anak laki-laki itu sangat aktif. (arti 男孩儿 = ________)",
-        options = listOf("anak laki-laki", "kakek", "nenek", "suami"),
+        options = listOf("kakek", "suami", "nenek", "anak laki-laki"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "那个男孩儿很活泼。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage3Part1Exercises = listOf(
         targetTranslation = "Anak laki-laki itu sangat aktif.",
         targetHanzi = "那个 男孩儿 很 活泼",
         targetPinyin = "Nàge nánháiér hěn huópō",
-        wordChips = listOf("那个:Nàge", "男孩儿:nánháiér", "很:hěn", "活泼:huópō"),
+        wordChips = listOf("活泼:huópō", "很:hěn", "男孩儿:nánháiér", "那个:Nàge"),
         correctAnswer = "那个,男孩儿,很,活泼",
         illustrationRes = 0,
         audioToSpeak = "那个男孩儿很活泼。"
@@ -140,7 +140,7 @@ val bab17Stage3Part1Exercises = listOf(
         targetTranslation = "Anak perempuan ini suka melukis.",
         targetHanzi = "这个 女孩儿 爱 画画",
         targetPinyin = "Zhège nǚháiér ài huàhuà",
-        wordChips = listOf("这个:Zhège", "女孩儿:nǚháiér", "爱:ài", "画画:huàhuà"),
+        wordChips = listOf("画画:huàhuà", "女孩儿:nǚháiér", "这个:Zhège", "爱:ài"),
         correctAnswer = "这个,女孩儿,爱,画画",
         audioToSpeak = "这个女孩儿爱画画。"
     )
@@ -255,7 +255,7 @@ val bab17Stage3Part2Exercises = listOf(
         targetPinyin = "Cāochǎngshàng tīqiú de nánháiér shìwǒ dìdi",
         targetTranslation = "Anak laki-laki yang main bola di lapangan itu adik saya.",
         sentenceWithBlank = "Anak laki-laki yang main bola di lapangan itu adik saya. (arti 男孩儿 = ________)",
-        options = listOf("anak laki-laki", "kakek", "nenek", "suami"),
+        options = listOf("nenek", "kakek", "anak laki-laki", "suami"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "操场上踢球的男孩儿是我弟弟。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage3Part2Exercises = listOf(
         targetTranslation = "Anak laki-laki yang main bola di lapangan itu adik saya.",
         targetHanzi = "操场上 踢球 的 男孩儿 是我 弟弟",
         targetPinyin = "Cāochǎngshàng tīqiú de nánháiér shìwǒ dìdi",
-        wordChips = listOf("操场上:Cāochǎngshàng", "踢球:tīqiú", "的:de", "男孩儿:nánháiér", "是我:shìwǒ", "弟弟:dìdi"),
+        wordChips = listOf("的:de", "操场上:Cāochǎngshàng", "男孩儿:nánháiér", "弟弟:dìdi", "是我:shìwǒ", "踢球:tīqiú"),
         correctAnswer = "操场上,踢球,的,男孩儿,是我,弟弟",
         illustrationRes = 0,
         audioToSpeak = "操场上踢球的男孩儿是我弟弟。"
@@ -278,7 +278,7 @@ val bab17Stage3Part2Exercises = listOf(
         targetTranslation = "Anak perempuan bergaun merah itu sangat manis.",
         targetHanzi = "那个穿 红裙子 的 女孩儿 很 可爱",
         targetPinyin = "Nàgechuān hóngqúnzi de nǚháiér hěn kěài",
-        wordChips = listOf("那个穿:Nàgechuān", "红裙子:hóngqúnzi", "的:de", "女孩儿:nǚháiér", "很:hěn", "可爱:kěài"),
+        wordChips = listOf("红裙子:hóngqúnzi", "的:de", "女孩儿:nǚháiér", "很:hěn", "可爱:kěài", "那个穿:Nàgechuān"),
         correctAnswer = "那个穿,红裙子,的,女孩儿,很,可爱",
         audioToSpeak = "那个穿红裙子的女孩儿很可爱。"
     )

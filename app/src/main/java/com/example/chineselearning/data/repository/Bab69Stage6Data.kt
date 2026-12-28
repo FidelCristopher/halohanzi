@@ -134,7 +134,7 @@ val bab69Stage6Part1Exercises = listOf(
         targetTranslation = "Jangan lewatkan kesempatan baik.",
         targetHanzi = "别 错过 好 机会。",
         targetPinyin = "Bié cuòguò hǎo jīhuì.",
-        wordChips = listOf("别:Bié", "错过:cuòguò", "好:hǎo", "机会。:jīhuì."),
+        wordChips = listOf("机会。:jīhuì.", "错过:cuòguò", "好:hǎo", "别:Bié"),
         correctAnswer = "别,错过,好,机会。",
         audioToSpeak = "别错过好机会。"
     )
@@ -255,7 +255,7 @@ val bab69Stage6Part2Exercises = listOf(
         targetTranslation = "Saya suka minum jus buah segar.",
         targetHanzi = "我 喜欢 喝 新鲜 的 果汁。",
         targetPinyin = "Wǒ xǐhuan hē xīnxiān de guǒzhī.",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "喝:hē", "新鲜:xīnxiān", "的:de", "果汁。:guǒzhī."),
+        wordChips = listOf("喜欢:xǐhuan", "的:de", "喝:hē", "果汁。:guǒzhī.", "我:Wǒ", "新鲜:xīnxiān"),
         correctAnswer = "我,喜欢,喝,新鲜,的,果汁。",
         illustrationRes = 0,
         audioToSpeak = "我喜欢喝新鲜的果汁。"
@@ -268,7 +268,7 @@ val bab69Stage6Part2Exercises = listOf(
         targetTranslation = "Sudah hujan, ayo kita cepat-cepat pulang.",
         targetHanzi = "下雨 了， 我们 赶紧 回家 吧。",
         targetPinyin = "Xiàyǔ le, wǒmen gǎnjǐn huíjiā ba.",
-        wordChips = listOf("下雨:Xiàyǔ", "了，:le,", "我们:wǒmen", "赶紧:gǎnjǐn", "回家:huíjiā", "吧。:ba."),
+        wordChips = listOf("了，:le,", "我们:wǒmen", "赶紧:gǎnjǐn", "吧。:ba.", "回家:huíjiā", "下雨:Xiàyǔ"),
         correctAnswer = "下雨,了，,我们,赶紧,回家,吧。",
         audioToSpeak = "下雨了，我们赶紧回家吧。"
     )

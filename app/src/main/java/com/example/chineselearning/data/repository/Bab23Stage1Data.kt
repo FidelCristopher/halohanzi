@@ -117,7 +117,7 @@ val bab23Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
         targetTranslation = "Saya sangat suka berwisata.",
         sentenceWithBlank = "Saya sangat suka berwisata. (arti 旅游 = ________)",
-        options = listOf("berwisata", "luar negeri", "pergi ke luar negeri", "bandara"),
+        options = listOf("luar negeri", "pergi ke luar negeri", "berwisata", "bandara"),
         correctAnswer = "berwisata",
         audioToSpeak = "我非常喜欢旅游。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage1Part1Exercises = listOf(
         targetTranslation = "Saya sangat suka berwisata.",
         targetHanzi = "我 非常 喜欢 旅游",
         targetPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
-        wordChips = listOf("我:Wǒ", "非常:fēicháng", "喜欢:xǐhuan", "旅游:lǚyóu"),
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "非常:fēicháng", "旅游:lǚyóu"),
         correctAnswer = "我,非常,喜欢,旅游",
         illustrationRes = 0,
         audioToSpeak = "我非常喜欢旅游。"
@@ -140,7 +140,7 @@ val bab23Stage1Part1Exercises = listOf(
         targetTranslation = "Dia punya banyak teman luar negeri.",
         targetHanzi = "他 有 很多 外国 朋友",
         targetPinyin = "Tā yǒu hěnduō wàiguó péngyou",
-        wordChips = listOf("他:Tā", "有:yǒu", "很多:hěnduō", "外国:wàiguó", "朋友:péngyou"),
+        wordChips = listOf("外国:wàiguó", "有:yǒu", "朋友:péngyou", "很多:hěnduō", "他:Tā"),
         correctAnswer = "他,有,很多,外国,朋友",
         audioToSpeak = "他有很多外国朋友。"
     )
@@ -255,7 +255,7 @@ val bab23Stage1Part2Exercises = listOf(
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuàn qù Bālídǎo lǚyóu",
         targetTranslation = "Liburan musim panas tahun ini saya berencana wisata ke Bali.",
         sentenceWithBlank = "Liburan musim panas tahun ini saya berencana wisata ke Bali. (arti 旅游 = ________)",
-        options = listOf("berwisata", "luar negeri", "pergi ke luar negeri", "bandara"),
+        options = listOf("luar negeri", "berwisata", "bandara", "pergi ke luar negeri"),
         correctAnswer = "berwisata",
         audioToSpeak = "今年暑假我打算去巴厘岛旅游。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage1Part2Exercises = listOf(
         targetTranslation = "Liburan musim panas tahun ini saya berencana wisata ke Bali.",
         targetHanzi = "今年 暑假我 打算 去 巴厘岛 旅游",
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuàn qù Bālídǎo lǚyóu",
-        wordChips = listOf("今年:Jīnnián", "暑假我:shǔjiàwǒ", "打算:dǎsuàn", "去:qù", "巴厘岛:Bālídǎo", "旅游:lǚyóu"),
+        wordChips = listOf("打算:dǎsuàn", "暑假我:shǔjiàwǒ", "今年:Jīnnián", "旅游:lǚyóu", "巴厘岛:Bālídǎo", "去:qù"),
         correctAnswer = "今年,暑假我,打算,去,巴厘岛,旅游",
         illustrationRes = 0,
         audioToSpeak = "今年暑假我打算去巴厘岛旅游。"
@@ -278,7 +278,7 @@ val bab23Stage1Part2Exercises = listOf(
         targetTranslation = "Banyak turis asing suka mencicipi kuliner Indonesia.",
         targetHanzi = "很多外国 游客 喜欢 品尝 印尼 美食",
         targetPinyin = "Hěnduōwàiguó yóukè xǐhuan pǐncháng Yìnní měishí",
-        wordChips = listOf("很多外国:Hěnduōwàiguó", "游客:yóukè", "喜欢:xǐhuan", "品尝:pǐncháng", "印尼:Yìnní", "美食:měishí"),
+        wordChips = listOf("品尝:pǐncháng", "美食:měishí", "喜欢:xǐhuan", "游客:yóukè", "印尼:Yìnní", "很多外国:Hěnduōwàiguó"),
         correctAnswer = "很多外国,游客,喜欢,品尝,印尼,美食",
         audioToSpeak = "很多外国游客喜欢品尝印尼美食。"
     )

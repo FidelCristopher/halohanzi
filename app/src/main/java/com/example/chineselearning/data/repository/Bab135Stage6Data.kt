@@ -255,7 +255,7 @@ val bab135Stage6Part2Exercises = listOf(
         targetTranslation = "Anak-anak sangat suka mendengar cerita mitos kuno.",
         targetHanzi = "小朋友 都很 喜欢听 古代 神话 故事。",
         targetPinyin = "Xiǎopéngyou dōuhěn xǐhuantīng gǔdài shénhuà gùshi.",
-        wordChips = listOf("小朋友:Xiǎopéngyou", "都很:dōuhěn", "喜欢听:xǐhuantīng", "古代:gǔdài", "神话:shénhuà", "故事。:gùshi."),
+        wordChips = listOf("喜欢听:xǐhuantīng", "都很:dōuhěn", "小朋友:Xiǎopéngyou", "故事。:gùshi.", "古代:gǔdài", "神话:shénhuà"),
         correctAnswer = "小朋友,都很,喜欢听,古代,神话,故事。",
         illustrationRes = 0,
         audioToSpeak = "小朋友都很喜欢听古代神话故事。"
@@ -268,7 +268,7 @@ val bab135Stage6Part2Exercises = listOf(
         targetTranslation = "Dia tersenyum memberiku sebuah hadiah misterius.",
         targetHanzi = "她笑着 给了我 一个 神秘 的 礼物。",
         targetPinyin = "Tāxiàozhe gěilewǒ yígè shénmì de lǐwù.",
-        wordChips = listOf("她笑着:Tāxiàozhe", "给了我:gěilewǒ", "一个:yígè", "神秘:shénmì", "的:de", "礼物。:lǐwù."),
+        wordChips = listOf("给了我:gěilewǒ", "礼物。:lǐwù.", "她笑着:Tāxiàozhe", "的:de", "神秘:shénmì", "一个:yígè"),
         correctAnswer = "她笑着,给了我,一个,神秘,的,礼物。",
         audioToSpeak = "她笑着给了我一个神秘的礼物。"
     )

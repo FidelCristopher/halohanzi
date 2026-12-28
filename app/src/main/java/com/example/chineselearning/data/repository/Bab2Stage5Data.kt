@@ -117,7 +117,7 @@ val bab2Stage5Part1Exercises = listOf(
         targetPinyin = "Nà shì wǒ lǎoshī",
         targetTranslation = "Itu adalah guru saya.",
         sentenceWithBlank = "Itu adalah guru saya. (arti 那 = ________)",
-        options = listOf("itu", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman", "teman sekelas", "akhiran jamak", "itu"),
         correctAnswer = "itu",
         audioToSpeak = "那是我老师。"
     ),
@@ -128,7 +128,7 @@ val bab2Stage5Part1Exercises = listOf(
         targetTranslation = "Itu adalah guru saya.",
         targetHanzi = "那 是 我 老师",
         targetPinyin = "Nà shì wǒ lǎoshī",
-        wordChips = listOf("那:Nà", "是:shì", "我:wǒ", "老师:lǎoshī"),
+        wordChips = listOf("我:wǒ", "那:Nà", "是:shì", "老师:lǎoshī"),
         correctAnswer = "那,是,我,老师",
         illustrationRes = 0,
         audioToSpeak = "那是我老师。"
@@ -140,7 +140,7 @@ val bab2Stage5Part1Exercises = listOf(
         targetTranslation = "Siapakah orang itu?",
         targetHanzi = "那 位 是 谁",
         targetPinyin = "Nà wèi shì shéi",
-        wordChips = listOf("那:Nà", "位:wèi", "是:shì", "谁:shéi"),
+        wordChips = listOf("谁:shéi", "位:wèi", "是:shì", "那:Nà"),
         correctAnswer = "那,位,是,谁",
         audioToSpeak = "那位是谁。"
     )
@@ -255,7 +255,7 @@ val bab2Stage5Part2Exercises = listOf(
         targetPinyin = "Ménkǒu zhànzhe denà gèrén shì shéi",
         targetTranslation = "Siapa orang yang berdiri di depan pintu itu?",
         sentenceWithBlank = "Siapa orang yang berdiri di depan pintu itu? (arti 那 = ________)",
-        options = listOf("itu", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman", "teman sekelas", "akhiran jamak", "itu"),
         correctAnswer = "itu",
         audioToSpeak = "门口站着的那个人是谁。"
     ),
@@ -266,7 +266,7 @@ val bab2Stage5Part2Exercises = listOf(
         targetTranslation = "Siapa orang yang berdiri di depan pintu itu?",
         targetHanzi = "门口 站着 的那 个人 是 谁",
         targetPinyin = "Ménkǒu zhànzhe denà gèrén shì shéi",
-        wordChips = listOf("门口:Ménkǒu", "站着:zhànzhe", "的那:denà", "个人:gèrén", "是:shì", "谁:shéi"),
+        wordChips = listOf("的那:denà", "个人:gèrén", "谁:shéi", "是:shì", "门口:Ménkǒu", "站着:zhànzhe"),
         correctAnswer = "门口,站着,的那,个人,是,谁",
         illustrationRes = 0,
         audioToSpeak = "门口站着的那个人是谁。"
@@ -278,7 +278,7 @@ val bab2Stage5Part2Exercises = listOf(
         targetTranslation = "Buku bahasa Mandarin itu milik siapa?",
         targetHanzi = "那本 汉语 书 是 谁 的",
         targetPinyin = "Nàběn Hànyǔ shū shì shéi de",
-        wordChips = listOf("那本:Nàběn", "汉语:Hànyǔ", "书:shū", "是:shì", "谁:shéi", "的:de"),
+        wordChips = listOf("是:shì", "的:de", "那本:Nàběn", "书:shū", "汉语:Hànyǔ", "谁:shéi"),
         correctAnswer = "那本,汉语,书,是,谁,的",
         audioToSpeak = "那本汉语书是谁的。"
     )

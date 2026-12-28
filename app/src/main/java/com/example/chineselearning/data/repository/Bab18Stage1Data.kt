@@ -117,7 +117,7 @@ val bab18Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐ xǐhuan shénme yánsè",
         targetTranslation = "Kamu suka warna apa?",
         sentenceWithBlank = "Kamu suka warna apa? (arti 颜色 = ________)",
-        options = listOf("warna", "warna merah", "warna putih", "warna hitam"),
+        options = listOf("warna", "warna putih", "warna hitam", "warna merah"),
         correctAnswer = "warna",
         audioToSpeak = "你喜欢什么颜色。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage1Part1Exercises = listOf(
         targetTranslation = "Kamu suka warna apa?",
         targetHanzi = "你 喜欢 什么 颜色",
         targetPinyin = "Nǐ xǐhuan shénme yánsè",
-        wordChips = listOf("你:Nǐ", "喜欢:xǐhuan", "什么:shénme", "颜色:yánsè"),
+        wordChips = listOf("什么:shénme", "颜色:yánsè", "你:Nǐ", "喜欢:xǐhuan"),
         correctAnswer = "你,喜欢,什么,颜色",
         illustrationRes = 0,
         audioToSpeak = "你喜欢什么颜色。"
@@ -140,7 +140,7 @@ val bab18Stage1Part1Exercises = listOf(
         targetTranslation = "Warna merah terlihat sangat meriah.",
         targetHanzi = "红色 显得 很 喜庆",
         targetPinyin = "Hóngsè xiǎnde hěn xǐqìng",
-        wordChips = listOf("红色:Hóngsè", "显得:xiǎnde", "很:hěn", "喜庆:xǐqìng"),
+        wordChips = listOf("很:hěn", "红色:Hóngsè", "显得:xiǎnde", "喜庆:xǐqìng"),
         correctAnswer = "红色,显得,很,喜庆",
         audioToSpeak = "红色显得很喜庆。"
     )
@@ -255,7 +255,7 @@ val bab18Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
         targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
         sentenceWithBlank = "Jaket ini tersedia dalam tiga warna berbeda. (arti 颜色 = ________)",
-        options = listOf("warna", "warna merah", "warna putih", "warna hitam"),
+        options = listOf("warna merah", "warna putih", "warna hitam", "warna"),
         correctAnswer = "warna",
         audioToSpeak = "这件外套有三种不同颜色。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage1Part2Exercises = listOf(
         targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
         targetHanzi = "这件 外套 有三 种 不同 颜色",
         targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
-        wordChips = listOf("这件:Zhèjiàn", "外套:wàitào", "有三:yǒusān", "种:zhǒng", "不同:bùtóng", "颜色:yánsè"),
+        wordChips = listOf("这件:Zhèjiàn", "有三:yǒusān", "颜色:yánsè", "种:zhǒng", "外套:wàitào", "不同:bùtóng"),
         correctAnswer = "这件,外套,有三,种,不同,颜色",
         illustrationRes = 0,
         audioToSpeak = "这件外套有三种不同颜色。"
@@ -278,7 +278,7 @@ val bab18Stage1Part2Exercises = listOf(
         targetTranslation = "Saat Imlek orang-orang suka memakai baju warna merah.",
         targetHanzi = "春节时 大家 喜欢 穿 红色 衣服",
         targetPinyin = "Chūnjiéshí dàjiā xǐhuan chuān hóngsè yīfu",
-        wordChips = listOf("春节时:Chūnjiéshí", "大家:dàjiā", "喜欢:xǐhuan", "穿:chuān", "红色:hóngsè", "衣服:yīfu"),
+        wordChips = listOf("衣服:yīfu", "春节时:Chūnjiéshí", "穿:chuān", "大家:dàjiā", "喜欢:xǐhuan", "红色:hóngsè"),
         correctAnswer = "春节时,大家,喜欢,穿,红色,衣服",
         audioToSpeak = "春节时大家喜欢穿红色衣服。"
     )

@@ -134,7 +134,7 @@ val bab76Stage4Part1Exercises = listOf(
         targetTranslation = "Saya sedang menonton video.",
         targetHanzi = "我 在 看 视频。",
         targetPinyin = "Wǒ zài kàn shìpín.",
-        wordChips = listOf("我:Wǒ", "在:zài", "看:kàn", "视频。:shìpín."),
+        wordChips = listOf("在:zài", "视频。:shìpín.", "我:Wǒ", "看:kàn"),
         correctAnswer = "我,在,看,视频。",
         audioToSpeak = "我在看视频。"
     )
@@ -255,7 +255,7 @@ val bab76Stage4Part2Exercises = listOf(
         targetTranslation = "Guru memberi kami banyak bahan belajar.",
         targetHanzi = "老师 给 我们 很多 学习 资料。",
         targetPinyin = "Lǎoshī gěi wǒmen hěnduō xuéxí zīliào.",
-        wordChips = listOf("老师:Lǎoshī", "给:gěi", "我们:wǒmen", "很多:hěnduō", "学习:xuéxí", "资料。:zīliào."),
+        wordChips = listOf("我们:wǒmen", "资料。:zīliào.", "给:gěi", "老师:Lǎoshī", "学习:xuéxí", "很多:hěnduō"),
         correctAnswer = "老师,给,我们,很多,学习,资料。",
         illustrationRes = 0,
         audioToSpeak = "老师给我们很多学习资料。"
@@ -268,7 +268,7 @@ val bab76Stage4Part2Exercises = listOf(
         targetTranslation = "Sinyal ponsel di tempat ini kurang bagus.",
         targetHanzi = "这个 地方 的 手机 信号 不好。",
         targetPinyin = "Zhège dìfang de shǒujī xìnhào bùhǎo.",
-        wordChips = listOf("这个:Zhège", "地方:dìfang", "的:de", "手机:shǒujī", "信号:xìnhào", "不好。:bùhǎo."),
+        wordChips = listOf("的:de", "地方:dìfang", "这个:Zhège", "手机:shǒujī", "信号:xìnhào", "不好。:bùhǎo."),
         correctAnswer = "这个,地方,的,手机,信号,不好。",
         audioToSpeak = "这个地方的手机信号不好。"
     )

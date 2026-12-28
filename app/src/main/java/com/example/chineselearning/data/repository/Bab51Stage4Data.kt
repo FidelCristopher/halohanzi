@@ -117,7 +117,7 @@ val bab51Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
         targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
         sentenceWithBlank = "Saya percaya kamu pasti bisa berhasil. (arti 相信 = ________)",
-        options = listOf("percaya", "gembira", "sedih", "marah"),
+        options = listOf("sedih", "marah", "gembira", "percaya"),
         correctAnswer = "percaya",
         audioToSpeak = "我相信你一定能成功。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage4Part1Exercises = listOf(
         targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
         targetHanzi = "我相信 你 一定 能 成功",
         targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
-        wordChips = listOf("我相信:Wǒxiāngxìn", "你:nǐ", "一定:yídìng", "能:néng", "成功:chénggōng"),
+        wordChips = listOf("能:néng", "成功:chénggōng", "一定:yídìng", "我相信:Wǒxiāngxìn", "你:nǐ"),
         correctAnswer = "我相信,你,一定,能,成功",
         illustrationRes = 0,
         audioToSpeak = "我相信你一定能成功。"
@@ -140,7 +140,7 @@ val bab51Stage4Part1Exercises = listOf(
         targetTranslation = "Sungguh aneh, kenapa kuncinya hilang?",
         targetHanzi = "真奇怪 钥匙 怎么 不见 了",
         targetPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
-        wordChips = listOf("真奇怪:Zhēnqíguài", "钥匙:yàoshi", "怎么:zěnme", "不见:bújiàn", "了:le"),
+        wordChips = listOf("真奇怪:Zhēnqíguài", "钥匙:yàoshi", "不见:bújiàn", "怎么:zěnme", "了:le"),
         correctAnswer = "真奇怪,钥匙,怎么,不见,了",
         audioToSpeak = "真奇怪钥匙怎么不见了。"
     )
@@ -255,7 +255,7 @@ val bab51Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
         targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
         sentenceWithBlank = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik. (arti 奇怪 = ________)",
-        options = listOf("aneh", "gembira", "sedih", "marah"),
+        options = listOf("gembira", "aneh", "marah", "sedih"),
         correctAnswer = "aneh",
         audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage4Part2Exercises = listOf(
         targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
         targetHanzi = "我认为 每天坚持 阅读半 小时是最 值得的 自我投资",
         targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
-        wordChips = listOf("我认为:Wǒrènwéi", "每天坚持:měitiānjiānchí", "阅读半:yuèdúbàn", "小时是最:xiǎoshíshìzuì", "值得的:zhídede", "自我投资:zìwǒtóuzī"),
+        wordChips = listOf("阅读半:yuèdúbàn", "自我投资:zìwǒtóuzī", "我认为:Wǒrènwéi", "小时是最:xiǎoshíshìzuì", "值得的:zhídede", "每天坚持:měitiānjiānchí"),
         correctAnswer = "我认为,每天坚持,阅读半,小时是最,值得的,自我投资",
         illustrationRes = 0,
         audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"
@@ -278,7 +278,7 @@ val bab51Stage4Part2Exercises = listOf(
         targetTranslation = "Saling percaya adalah fondasi penting menjaga hubungan kerja sama yang baik.",
         targetHanzi = "彼此信任 互相相信是 维系良好 合作 关系的 重要基础",
         targetPinyin = "Bǐcǐxìnrèn hùxiāngxiāngxìnshì wéixìliánghǎo hézuò guānxide zhòngyàojīchǔ",
-        wordChips = listOf("彼此信任:Bǐcǐxìnrèn", "互相相信是:hùxiāngxiāngxìnshì", "维系良好:wéixìliánghǎo", "合作:hézuò", "关系的:guānxide", "重要基础:zhòngyàojīchǔ"),
+        wordChips = listOf("彼此信任:Bǐcǐxìnrèn", "关系的:guānxide", "合作:hézuò", "重要基础:zhòngyàojīchǔ", "互相相信是:hùxiāngxiāngxìnshì", "维系良好:wéixìliánghǎo"),
         correctAnswer = "彼此信任,互相相信是,维系良好,合作,关系的,重要基础",
         audioToSpeak = "彼此信任互相相信是维系良好合作关系的重要基础。"
     )

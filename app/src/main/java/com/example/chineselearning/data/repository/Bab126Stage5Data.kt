@@ -134,7 +134,7 @@ val bab126Stage5Part1Exercises = listOf(
         targetTranslation = "Ini adalah lembaga penelitian.",
         targetHanzi = "这是 研究 机构。",
         targetPinyin = "Zhèshì yánjiū jīgòu.",
-        wordChips = listOf("这是:Zhèshì", "研究:yánjiū", "机构。:jīgòu."),
+        wordChips = listOf("研究:yánjiū", "这是:Zhèshì", "机构。:jīgòu."),
         correctAnswer = "这是,研究,机构。",
         audioToSpeak = "这是研究机构。"
     )
@@ -255,7 +255,7 @@ val bab126Stage5Part2Exercises = listOf(
         targetTranslation = "Teknologi membawa banyak kemudahan bagi manusia.",
         targetHanzi = "科技 给 人类 带来 很多 方便。",
         targetPinyin = "Kējì gěi rénlèi dàilái hěnduō fāngbiàn.",
-        wordChips = listOf("科技:Kējì", "给:gěi", "人类:rénlèi", "带来:dàilái", "很多:hěnduō", "方便。:fāngbiàn."),
+        wordChips = listOf("人类:rénlèi", "方便。:fāngbiàn.", "给:gěi", "很多:hěnduō", "带来:dàilái", "科技:Kējì"),
         correctAnswer = "科技,给,人类,带来,很多,方便。",
         illustrationRes = 0,
         audioToSpeak = "科技给人类带来很多方便。"
@@ -268,7 +268,7 @@ val bab126Stage5Part2Exercises = listOf(
         targetTranslation = "Lembaga itu sedang mengembangkan robot baru.",
         targetHanzi = "那家 机构 正在 开发 新 机器人。",
         targetPinyin = "Nàjiā jīgòu zhèngzài kāifā xīn jīqìrén.",
-        wordChips = listOf("那家:Nàjiā", "机构:jīgòu", "正在:zhèngzài", "开发:kāifā", "新:xīn", "机器人。:jīqìrén."),
+        wordChips = listOf("开发:kāifā", "机构:jīgòu", "机器人。:jīqìrén.", "那家:Nàjiā", "新:xīn", "正在:zhèngzài"),
         correctAnswer = "那家,机构,正在,开发,新,机器人。",
         audioToSpeak = "那家机构正在开发新机器人。"
     )

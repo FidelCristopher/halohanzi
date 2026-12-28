@@ -117,7 +117,7 @@ val bab52Stage5Part1Exercises = listOf(
         targetPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
         targetTranslation = "Menemukan metode yang tepat membuat hasil berlipat ganda.",
         sentenceWithBlank = "Menemukan metode yang tepat membuat hasil berlipat ganda. (arti 发展 = ________)",
-        options = listOf("kemajuan", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("oleh (penanda pasif)", "kemajuan", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "kemajuan",
         audioToSpeak = "找到合适方法事半功倍。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage5Part1Exercises = listOf(
         targetTranslation = "Menemukan metode yang tepat membuat hasil berlipat ganda.",
         targetHanzi = "找到 合适 方法 事半功倍",
         targetPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
-        wordChips = listOf("找到:Zhǎodào", "合适:héshì", "方法:fāngfǎ", "事半功倍:shìbàngōngbèi"),
+        wordChips = listOf("事半功倍:shìbàngōngbèi", "合适:héshì", "找到:Zhǎodào", "方法:fāngfǎ"),
         correctAnswer = "找到,合适,方法,事半功倍",
         illustrationRes = 0,
         audioToSpeak = "找到合适方法事半功倍。"
@@ -140,7 +140,7 @@ val bab52Stage5Part1Exercises = listOf(
         targetTranslation = "Cara membuat masakan rumahan ini sangat sederhana.",
         targetHanzi = "这道 家常菜 做法 很 简单",
         targetPinyin = "Zhèdào jiāchángcài zuòfǎ hěn jiǎndān",
-        wordChips = listOf("这道:Zhèdào", "家常菜:jiāchángcài", "做法:zuòfǎ", "很:hěn", "简单:jiǎndān"),
+        wordChips = listOf("简单:jiǎndān", "做法:zuòfǎ", "很:hěn", "这道:Zhèdào", "家常菜:jiāchángcài"),
         correctAnswer = "这道,家常菜,做法,很,简单",
         audioToSpeak = "这道家常菜做法很简单。"
     )
@@ -255,7 +255,7 @@ val bab52Stage5Part2Exercises = listOf(
         targetPinyin = "Suízhekējì kuàisùfāzhǎn rénmende rìchángchūxíng biàndeyuèláiyuè biànjié",
         targetTranslation = "Seiring perkembangan pesat teknologi, mobilitas harian makin praktis.",
         sentenceWithBlank = "Seiring perkembangan pesat teknologi, mobilitas harian makin praktis. (arti 方法 = ________)",
-        options = listOf("metode", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("oleh (penanda pasif)", "metode", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "metode",
         audioToSpeak = "随着科技快速发展人们的日常出行变得越来越便捷。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage5Part2Exercises = listOf(
         targetTranslation = "Seiring perkembangan pesat teknologi, mobilitas harian makin praktis.",
         targetHanzi = "随着科技 快速发展 人们的 日常出行 变得越来越 便捷",
         targetPinyin = "Suízhekējì kuàisùfāzhǎn rénmende rìchángchūxíng biàndeyuèláiyuè biànjié",
-        wordChips = listOf("随着科技:Suízhekējì", "快速发展:kuàisùfāzhǎn", "人们的:rénmende", "日常出行:rìchángchūxíng", "变得越来越:biàndeyuèláiyuè", "便捷:biànjié"),
+        wordChips = listOf("变得越来越:biàndeyuèláiyuè", "日常出行:rìchángchūxíng", "随着科技:Suízhekējì", "便捷:biànjié", "人们的:rénmende", "快速发展:kuàisùfāzhǎn"),
         correctAnswer = "随着科技,快速发展,人们的,日常出行,变得越来越,便捷",
         illustrationRes = 0,
         audioToSpeak = "随着科技快速发展人们的日常出行变得越来越便捷。"
@@ -278,7 +278,7 @@ val bab52Stage5Part2Exercises = listOf(
         targetTranslation = "Memecah tugas rumit menjadi beberapa langkah sederhana membuatnya jauh lebih ringan.",
         targetHanzi = "把复杂 的任务拆解 成几个简单 步骤做 起来就 轻松多了",
         targetPinyin = "Bǎfùzá derènwuchāijiě chéngjǐgèjiǎndān bùzhòuzuò qǐláijiù qīngsōngduōle",
-        wordChips = listOf("把复杂:Bǎfùzá", "的任务拆解:derènwuchāijiě", "成几个简单:chéngjǐgèjiǎndān", "步骤做:bùzhòuzuò", "起来就:qǐláijiù", "轻松多了:qīngsōngduōle"),
+        wordChips = listOf("起来就:qǐláijiù", "成几个简单:chéngjǐgèjiǎndān", "轻松多了:qīngsōngduōle", "的任务拆解:derènwuchāijiě", "把复杂:Bǎfùzá", "步骤做:bùzhòuzuò"),
         correctAnswer = "把复杂,的任务拆解,成几个简单,步骤做,起来就,轻松多了",
         audioToSpeak = "把复杂的任务拆解成几个简单步骤做起来就轻松多了。"
     )

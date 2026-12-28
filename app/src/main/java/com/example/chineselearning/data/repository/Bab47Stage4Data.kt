@@ -117,7 +117,7 @@ val bab47Stage4Part1Exercises = listOf(
         targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
         targetTranslation = "Lagu ini sangat digemari anak muda.",
         sentenceWithBlank = "Lagu ini sangat digemari anak muda. (arti 喜爱 = ________)",
-        options = listOf("menggemari", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("pesta gala malam", "menggemari", "musik", "acara pertunjukan"),
         correctAnswer = "menggemari",
         audioToSpeak = "这首歌深受年轻人喜爱。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage4Part1Exercises = listOf(
         targetTranslation = "Lagu ini sangat digemari anak muda.",
         targetHanzi = "这 首歌 深受 年轻人 喜爱",
         targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
-        wordChips = listOf("这:Zhè", "首歌:shǒugē", "深受:shēnshòu", "年轻人:niánqīngrén", "喜爱:xǐài"),
+        wordChips = listOf("深受:shēnshòu", "年轻人:niánqīngrén", "喜爱:xǐài", "首歌:shǒugē", "这:Zhè"),
         correctAnswer = "这,首歌,深受,年轻人,喜爱",
         illustrationRes = 0,
         audioToSpeak = "这首歌深受年轻人喜爱。"
@@ -140,7 +140,7 @@ val bab47Stage4Part1Exercises = listOf(
         targetTranslation = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
         targetHanzi = "老朋友 见面 一起 喝茶 聊天儿",
         targetPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
-        wordChips = listOf("老朋友:Lǎopéngyou", "见面:jiànmiàn", "一起:yìqǐ", "喝茶:hēchá", "聊天儿:liáotiānr"),
+        wordChips = listOf("喝茶:hēchá", "一起:yìqǐ", "老朋友:Lǎopéngyou", "见面:jiànmiàn", "聊天儿:liáotiānr"),
         correctAnswer = "老朋友,见面,一起,喝茶,聊天儿",
         audioToSpeak = "老朋友见面一起喝茶聊天儿。"
     )
@@ -255,7 +255,7 @@ val bab47Stage4Part2Exercises = listOf(
         targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
         targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
         sentenceWithBlank = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian. (arti 聊 = ________)",
-        options = listOf("mengobrol", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "mengobrol", "pesta gala malam", "musik"),
         correctAnswer = "mengobrol",
         audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage4Part2Exercises = listOf(
         targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
         targetHanzi = "晚饭后全家 人坐在 客厅里聊 聊天儿分享 一天的 见闻",
         targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
-        wordChips = listOf("晚饭后全家:Wǎnfànhòuquánjiā", "人坐在:rénzuòzài", "客厅里聊:kètīnglǐliáo", "聊天儿分享:liáotiānrfēnxiǎng", "一天的:yìtiānde", "见闻:jiànwén"),
+        wordChips = listOf("见闻:jiànwén", "人坐在:rénzuòzài", "聊天儿分享:liáotiānrfēnxiǎng", "客厅里聊:kètīnglǐliáo", "一天的:yìtiānde", "晚饭后全家:Wǎnfànhòuquánjiā"),
         correctAnswer = "晚饭后全家,人坐在,客厅里聊,聊天儿分享,一天的,见闻",
         illustrationRes = 0,
         audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"
@@ -278,7 +278,7 @@ val bab47Stage4Part2Exercises = listOf(
         targetTranslation = "Kami mengobrol tentang kenangan pentas klub saat kuliah dan tertawa gembira.",
         targetHanzi = "我们聊起 大学时代 一起参加 社团演出的 往事笑得很 开心",
         targetPinyin = "Wǒmenliáoqǐ dàxuéshídài yìqǐcānjiā shètuányǎnchūde wǎngshìxiàodehěn kāixīn",
-        wordChips = listOf("我们聊起:Wǒmenliáoqǐ", "大学时代:dàxuéshídài", "一起参加:yìqǐcānjiā", "社团演出的:shètuányǎnchūde", "往事笑得很:wǎngshìxiàodehěn", "开心:kāixīn"),
+        wordChips = listOf("社团演出的:shètuányǎnchūde", "往事笑得很:wǎngshìxiàodehěn", "我们聊起:Wǒmenliáoqǐ", "大学时代:dàxuéshídài", "一起参加:yìqǐcānjiā", "开心:kāixīn"),
         correctAnswer = "我们聊起,大学时代,一起参加,社团演出的,往事笑得很,开心",
         audioToSpeak = "我们聊起大学时代一起参加社团演出的往事笑得很开心。"
     )

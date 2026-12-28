@@ -117,7 +117,7 @@ val bab28Stage3Part1Exercises = listOf(
         targetPinyin = "Wàimiàn fēng nàme dà",
         targetTranslation = "Angin di luar sebegitu kencang.",
         sentenceWithBlank = "Angin di luar sebegitu kencang. (arti 那么 = ________)",
-        options = listOf("sebegitu", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("sebegitu", "partikel derajat", "paling", "dibandingkan dengan"),
         correctAnswer = "sebegitu",
         audioToSpeak = "外面风那么大。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage3Part1Exercises = listOf(
         targetTranslation = "Angin di luar sebegitu kencang.",
         targetHanzi = "外面 风 那么 大",
         targetPinyin = "Wàimiàn fēng nàme dà",
-        wordChips = listOf("外面:Wàimiàn", "风:fēng", "那么:nàme", "大:dà"),
+        wordChips = listOf("外面:Wàimiàn", "大:dà", "风:fēng", "那么:nàme"),
         correctAnswer = "外面,风,那么,大",
         illustrationRes = 0,
         audioToSpeak = "外面风那么大。"
@@ -140,7 +140,7 @@ val bab28Stage3Part1Exercises = listOf(
         targetTranslation = "Lakukan seperti itu sudah benar.",
         targetHanzi = "像 那样 做 就 对了",
         targetPinyin = "Xiàng nàyàng zuò jiù duìle",
-        wordChips = listOf("像:Xiàng", "那样:nàyàng", "做:zuò", "就:jiù", "对了:duìle"),
+        wordChips = listOf("对了:duìle", "像:Xiàng", "那样:nàyàng", "做:zuò", "就:jiù"),
         correctAnswer = "像,那样,做,就,对了",
         audioToSpeak = "像那样做就对了。"
     )
@@ -255,7 +255,7 @@ val bab28Stage3Part2Exercises = listOf(
         targetPinyin = "Jìrán nǐlèile nàme zánmen míngtiān zàiliáoba",
         targetTranslation = "Kalau kamu sudah lelah, kita lanjut ngobrol besok saja ya.",
         sentenceWithBlank = "Kalau kamu sudah lelah, kita lanjut ngobrol besok saja ya. (arti 那么 = ________)",
-        options = listOf("sebegitu", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("dibandingkan dengan", "paling", "sebegitu", "partikel derajat"),
         correctAnswer = "sebegitu",
         audioToSpeak = "既然你累了那么咱们明天再聊吧。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage3Part2Exercises = listOf(
         targetTranslation = "Kalau kamu sudah lelah, kita lanjut ngobrol besok saja ya.",
         targetHanzi = "既然 你累了 那么 咱们 明天 再聊吧",
         targetPinyin = "Jìrán nǐlèile nàme zánmen míngtiān zàiliáoba",
-        wordChips = listOf("既然:Jìrán", "你累了:nǐlèile", "那么:nàme", "咱们:zánmen", "明天:míngtiān", "再聊吧:zàiliáoba"),
+        wordChips = listOf("再聊吧:zàiliáoba", "明天:míngtiān", "你累了:nǐlèile", "那么:nàme", "咱们:zánmen", "既然:Jìrán"),
         correctAnswer = "既然,你累了,那么,咱们,明天,再聊吧",
         illustrationRes = 0,
         audioToSpeak = "既然你累了那么咱们明天再聊吧。"
@@ -278,7 +278,7 @@ val bab28Stage3Part2Exercises = listOf(
         targetTranslation = "Saya berharap kelak bisa berilmu dan sabar seperti guru.",
         targetHanzi = "我希望 将来能像 老师 那样 博学 耐心",
         targetPinyin = "Wǒxīwàng jiāngláinéngxiàng lǎoshī nàyàng bóxué nàixīn",
-        wordChips = listOf("我希望:Wǒxīwàng", "将来能像:jiāngláinéngxiàng", "老师:lǎoshī", "那样:nàyàng", "博学:bóxué", "耐心:nàixīn"),
+        wordChips = listOf("老师:lǎoshī", "将来能像:jiāngláinéngxiàng", "耐心:nàixīn", "我希望:Wǒxīwàng", "那样:nàyàng", "博学:bóxué"),
         correctAnswer = "我希望,将来能像,老师,那样,博学,耐心",
         audioToSpeak = "我希望将来能像老师那样博学耐心。"
     )

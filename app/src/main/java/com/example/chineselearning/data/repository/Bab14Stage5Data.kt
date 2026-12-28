@@ -117,7 +117,7 @@ val bab14Stage5Part1Exercises = listOf(
         targetPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
         targetTranslation = "Setelah makan malam menonton TV sebentar.",
         sentenceWithBlank = "Setelah makan malam menonton TV sebentar. (arti 电视 = ________)",
-        options = listOf("televisi", "suka", "cinta", "bermain"),
+        options = listOf("televisi", "cinta", "bermain", "suka"),
         correctAnswer = "televisi",
         audioToSpeak = "晚饭后看一会儿电视。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage5Part1Exercises = listOf(
         targetTranslation = "Setelah makan malam menonton TV sebentar.",
         targetHanzi = "晚饭 后 看 一会儿 电视",
         targetPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
-        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "看:kàn", "一会儿:yíhuìr", "电视:diànshì"),
+        wordChips = listOf("电视:diànshì", "后:hòu", "晚饭:Wǎnfàn", "看:kàn", "一会儿:yíhuìr"),
         correctAnswer = "晚饭,后,看,一会儿,电视",
         illustrationRes = 0,
         audioToSpeak = "晚饭后看一会儿电视。"
@@ -140,7 +140,7 @@ val bab14Stage5Part1Exercises = listOf(
         targetTranslation = "Malam ini yuk kita nonton film.",
         targetHanzi = "今晚 我们 看 电影 吧",
         targetPinyin = "Jīnwǎn wǒmen kàn diànyǐng ba",
-        wordChips = listOf("今晚:Jīnwǎn", "我们:wǒmen", "看:kàn", "电影:diànyǐng", "吧:ba"),
+        wordChips = listOf("吧:ba", "电影:diànyǐng", "看:kàn", "今晚:Jīnwǎn", "我们:wǒmen"),
         correctAnswer = "今晚,我们,看,电影,吧",
         audioToSpeak = "今晚我们看电影吧。"
     )
@@ -255,7 +255,7 @@ val bab14Stage5Part2Exercises = listOf(
         targetPinyin = "Bàba wǎnshang xǐhuanzài kètīngkàn tǐyù diànshì",
         targetTranslation = "Ayah malam hari suka menonton acara olahraga di TV ruang tamu.",
         sentenceWithBlank = "Ayah malam hari suka menonton acara olahraga di TV ruang tamu. (arti 电视 = ________)",
-        options = listOf("televisi", "suka", "cinta", "bermain"),
+        options = listOf("bermain", "suka", "televisi", "cinta"),
         correctAnswer = "televisi",
         audioToSpeak = "爸爸晚上喜欢在客厅看体育电视。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage5Part2Exercises = listOf(
         targetTranslation = "Ayah malam hari suka menonton acara olahraga di TV ruang tamu.",
         targetHanzi = "爸爸 晚上 喜欢在 客厅看 体育 电视",
         targetPinyin = "Bàba wǎnshang xǐhuanzài kètīngkàn tǐyù diànshì",
-        wordChips = listOf("爸爸:Bàba", "晚上:wǎnshang", "喜欢在:xǐhuanzài", "客厅看:kètīngkàn", "体育:tǐyù", "电视:diànshì"),
+        wordChips = listOf("喜欢在:xǐhuanzài", "晚上:wǎnshang", "客厅看:kètīngkàn", "电视:diànshì", "体育:tǐyù", "爸爸:Bàba"),
         correctAnswer = "爸爸,晚上,喜欢在,客厅看,体育,电视",
         illustrationRes = 0,
         audioToSpeak = "爸爸晚上喜欢在客厅看体育电视。"
@@ -278,7 +278,7 @@ val bab14Stage5Part2Exercises = listOf(
         targetTranslation = "Cerita film baru ini sangat menyentuh hati.",
         targetHanzi = "这部新 电影 的 故事 非常 感人",
         targetPinyin = "Zhèbùxīn diànyǐng de gùshi fēicháng gǎnrén",
-        wordChips = listOf("这部新:Zhèbùxīn", "电影:diànyǐng", "的:de", "故事:gùshi", "非常:fēicháng", "感人:gǎnrén"),
+        wordChips = listOf("故事:gùshi", "的:de", "感人:gǎnrén", "电影:diànyǐng", "非常:fēicháng", "这部新:Zhèbùxīn"),
         correctAnswer = "这部新,电影,的,故事,非常,感人",
         audioToSpeak = "这部新电影的故事非常感人。"
     )

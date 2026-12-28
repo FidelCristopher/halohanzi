@@ -117,7 +117,7 @@ val bab12Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒ jiǔ diǎn shàngbān",
         targetTranslation = "Saya masuk kerja pukul sembilan.",
         sentenceWithBlank = "Saya masuk kerja pukul sembilan. (arti 上班 = ________)",
-        options = listOf("berangkat kerja", "bekerja", "perusahaan", "pulang kerja"),
+        options = listOf("berangkat kerja", "pulang kerja", "perusahaan", "bekerja"),
         correctAnswer = "berangkat kerja",
         audioToSpeak = "我九点上班。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage2Part1Exercises = listOf(
         targetTranslation = "Saya masuk kerja pukul sembilan.",
         targetHanzi = "我 九 点 上班",
         targetPinyin = "Wǒ jiǔ diǎn shàngbān",
-        wordChips = listOf("我:Wǒ", "九:jiǔ", "点:diǎn", "上班:shàngbān"),
+        wordChips = listOf("点:diǎn", "上班:shàngbān", "我:Wǒ", "九:jiǔ"),
         correctAnswer = "我,九,点,上班",
         illustrationRes = 0,
         audioToSpeak = "我九点上班。"
@@ -140,7 +140,7 @@ val bab12Stage2Part1Exercises = listOf(
         targetTranslation = "Sepulang kerja makan bersama yuk.",
         targetHanzi = "下班 后 一起 吃饭",
         targetPinyin = "Xiàbān hòu yìqǐ chīfàn",
-        wordChips = listOf("下班:Xiàbān", "后:hòu", "一起:yìqǐ", "吃饭:chīfàn"),
+        wordChips = listOf("下班:Xiàbān", "吃饭:chīfàn", "一起:yìqǐ", "后:hòu"),
         correctAnswer = "下班,后,一起,吃饭",
         audioToSpeak = "下班后一起吃饭。"
     )
@@ -255,7 +255,7 @@ val bab12Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒměitiān zuò dìtiě qù gōngsī shàngbān",
         targetTranslation = "Saya setiap hari naik MRT pergi kerja ke kantor.",
         sentenceWithBlank = "Saya setiap hari naik MRT pergi kerja ke kantor. (arti 上班 = ________)",
-        options = listOf("berangkat kerja", "bekerja", "perusahaan", "pulang kerja"),
+        options = listOf("berangkat kerja", "perusahaan", "pulang kerja", "bekerja"),
         correctAnswer = "berangkat kerja",
         audioToSpeak = "我每天坐地铁去公司上班。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage2Part2Exercises = listOf(
         targetTranslation = "Saya setiap hari naik MRT pergi kerja ke kantor.",
         targetHanzi = "我每天 坐 地铁 去 公司 上班",
         targetPinyin = "Wǒměitiān zuò dìtiě qù gōngsī shàngbān",
-        wordChips = listOf("我每天:Wǒměitiān", "坐:zuò", "地铁:dìtiě", "去:qù", "公司:gōngsī", "上班:shàngbān"),
+        wordChips = listOf("去:qù", "公司:gōngsī", "地铁:dìtiě", "上班:shàngbān", "坐:zuò", "我每天:Wǒměitiān"),
         correctAnswer = "我每天,坐,地铁,去,公司,上班",
         illustrationRes = 0,
         audioToSpeak = "我每天坐地铁去公司上班。"
@@ -278,7 +278,7 @@ val bab12Stage2Part2Exercises = listOf(
         targetTranslation = "Hari ini pulang kerja awal, yuk kita ke supermarket.",
         targetHanzi = "今天 下班早 我们 去逛 超市 吧",
         targetPinyin = "Jīntiān xiàbānzǎo wǒmen qùguàng chāoshì ba",
-        wordChips = listOf("今天:Jīntiān", "下班早:xiàbānzǎo", "我们:wǒmen", "去逛:qùguàng", "超市:chāoshì", "吧:ba"),
+        wordChips = listOf("超市:chāoshì", "吧:ba", "今天:Jīntiān", "去逛:qùguàng", "我们:wǒmen", "下班早:xiàbānzǎo"),
         correctAnswer = "今天,下班早,我们,去逛,超市,吧",
         audioToSpeak = "今天下班早我们去逛超市吧。"
     )

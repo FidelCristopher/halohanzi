@@ -117,7 +117,7 @@ val bab27Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
         targetTranslation = "Tolong buka jendela agar udara segar masuk.",
         sentenceWithBlank = "Tolong buka jendela agar udara segar masuk. (arti 打开 = ________)",
-        options = listOf("membuka", "hobi", "melukis", "bunga"),
+        options = listOf("bunga", "melukis", "membuka", "hobi"),
         correctAnswer = "membuka",
         audioToSpeak = "请打开窗户透透气。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong buka jendela agar udara segar masuk.",
         targetHanzi = "请 打开 窗户 透透气",
         targetPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
-        wordChips = listOf("请:Qǐng", "打开:dǎkāi", "窗户:chuānghu", "透透气:tòutòuqì"),
+        wordChips = listOf("透透气:tòutòuqì", "打开:dǎkāi", "窗户:chuānghu", "请:Qǐng"),
         correctAnswer = "请,打开,窗户,透透气",
         illustrationRes = 0,
         audioToSpeak = "请打开窗户透透气。"
@@ -140,7 +140,7 @@ val bab27Stage4Part1Exercises = listOf(
         targetTranslation = "Senyumnya sangat manis.",
         targetHanzi = "她 笑 起来 很 甜",
         targetPinyin = "Tā xiào qǐlái hěn tián",
-        wordChips = listOf("她:Tā", "笑:xiào", "起来:qǐlái", "很:hěn", "甜:tián"),
+        wordChips = listOf("起来:qǐlái", "甜:tián", "她:Tā", "笑:xiào", "很:hěn"),
         correctAnswer = "她,笑,起来,很,甜",
         audioToSpeak = "她笑起来很甜。"
     )
@@ -255,7 +255,7 @@ val bab27Stage4Part2Exercises = listOf(
         targetPinyin = "Zǎoqǐdìyī jiànshì jiùshì dǎkāi chuāngliánshài tàiyáng",
         targetTranslation = "Hal pertama saat bangun pagi adalah membuka tirai menyambut matahari.",
         sentenceWithBlank = "Hal pertama saat bangun pagi adalah membuka tirai menyambut matahari. (arti 打开 = ________)",
-        options = listOf("membuka", "hobi", "melukis", "bunga"),
+        options = listOf("membuka", "hobi", "bunga", "melukis"),
         correctAnswer = "membuka",
         audioToSpeak = "早起第一件事就是打开窗帘晒太阳。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage4Part2Exercises = listOf(
         targetTranslation = "Hal pertama saat bangun pagi adalah membuka tirai menyambut matahari.",
         targetHanzi = "早起第一 件事 就是 打开 窗帘晒 太阳",
         targetPinyin = "Zǎoqǐdìyī jiànshì jiùshì dǎkāi chuāngliánshài tàiyáng",
-        wordChips = listOf("早起第一:Zǎoqǐdìyī", "件事:jiànshì", "就是:jiùshì", "打开:dǎkāi", "窗帘晒:chuāngliánshài", "太阳:tàiyáng"),
+        wordChips = listOf("太阳:tàiyáng", "打开:dǎkāi", "就是:jiùshì", "件事:jiànshì", "窗帘晒:chuāngliánshài", "早起第一:Zǎoqǐdìyī"),
         correctAnswer = "早起第一,件事,就是,打开,窗帘晒,太阳",
         illustrationRes = 0,
         audioToSpeak = "早起第一件事就是打开窗帘晒太阳。"
@@ -278,7 +278,7 @@ val bab27Stage4Part2Exercises = listOf(
         targetTranslation = "Saat ada kabar gembira semua tertawa bersama dengan ceria.",
         targetHanzi = "遇到开心 的事 大家 一起 笑得真 灿烂",
         targetPinyin = "Yùdàokāixīn deshì dàjiā yìqǐ xiàodezhēn cànlàn",
-        wordChips = listOf("遇到开心:Yùdàokāixīn", "的事:deshì", "大家:dàjiā", "一起:yìqǐ", "笑得真:xiàodezhēn", "灿烂:cànlàn"),
+        wordChips = listOf("笑得真:xiàodezhēn", "的事:deshì", "遇到开心:Yùdàokāixīn", "灿烂:cànlàn", "一起:yìqǐ", "大家:dàjiā"),
         correctAnswer = "遇到开心,的事,大家,一起,笑得真,灿烂",
         audioToSpeak = "遇到开心的事大家一起笑得真灿烂。"
     )

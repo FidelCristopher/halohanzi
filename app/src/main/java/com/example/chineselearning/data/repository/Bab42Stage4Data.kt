@@ -117,7 +117,7 @@ val bab42Stage4Part1Exercises = listOf(
         targetPinyin = "Rènwu yǐjīng tíqián wánchéng le",
         targetTranslation = "Tugas sudah diselesaikan lebih awal.",
         sentenceWithBlank = "Tugas sudah diselesaikan lebih awal. (arti 完成 = ________)",
-        options = listOf("menyelesaikan", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("rekan kerja", "menyelesaikan", "ruang kantor", "manajer"),
         correctAnswer = "menyelesaikan",
         audioToSpeak = "任务已经提前完成了。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage4Part1Exercises = listOf(
         targetTranslation = "Tugas sudah diselesaikan lebih awal.",
         targetHanzi = "任务 已经 提前 完成 了",
         targetPinyin = "Rènwu yǐjīng tíqián wánchéng le",
-        wordChips = listOf("任务:Rènwu", "已经:yǐjīng", "提前:tíqián", "完成:wánchéng", "了:le"),
+        wordChips = listOf("了:le", "完成:wánchéng", "已经:yǐjīng", "提前:tíqián", "任务:Rènwu"),
         correctAnswer = "任务,已经,提前,完成,了",
         illustrationRes = 0,
         audioToSpeak = "任务已经提前完成了。"
@@ -140,7 +140,7 @@ val bab42Stage4Part1Exercises = listOf(
         targetTranslation = "Mari kita sama-sama berusaha keras semangat!",
         targetHanzi = "我们 一起 努力 加油 吧",
         targetPinyin = "Wǒmen yìqǐ nǔlì jiāyóu ba",
-        wordChips = listOf("我们:Wǒmen", "一起:yìqǐ", "努力:nǔlì", "加油:jiāyóu", "吧:ba"),
+        wordChips = listOf("努力:nǔlì", "一起:yìqǐ", "加油:jiāyóu", "吧:ba", "我们:Wǒmen"),
         correctAnswer = "我们,一起,努力,加油,吧",
         audioToSpeak = "我们一起努力加油吧。"
     )
@@ -255,7 +255,7 @@ val bab42Stage4Part2Exercises = listOf(
         targetPinyin = "Kèhù duìzhècì shèjìde xìjiéyāoqiú fēicháng yángé",
         targetTranslation = "Klien memiliki tuntutan yang sangat ketat terhadap detail desain kali ini.",
         sentenceWithBlank = "Klien memiliki tuntutan yang sangat ketat terhadap detail desain kali ini. (arti 要求 = ________)",
-        options = listOf("syarat", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("ruang kantor", "syarat", "rekan kerja", "manajer"),
         correctAnswer = "syarat",
         audioToSpeak = "客户对这次设计的细节要求非常严格。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage4Part2Exercises = listOf(
         targetTranslation = "Klien memiliki tuntutan yang sangat ketat terhadap detail desain kali ini.",
         targetHanzi = "客户 对这次 设计的 细节要求 非常 严格",
         targetPinyin = "Kèhù duìzhècì shèjìde xìjiéyāoqiú fēicháng yángé",
-        wordChips = listOf("客户:Kèhù", "对这次:duìzhècì", "设计的:shèjìde", "细节要求:xìjiéyāoqiú", "非常:fēicháng", "严格:yángé"),
+        wordChips = listOf("对这次:duìzhècì", "客户:Kèhù", "设计的:shèjìde", "严格:yángé", "细节要求:xìjiéyāoqiú", "非常:fēicháng"),
         correctAnswer = "客户,对这次,设计的,细节要求,非常,严格",
         illustrationRes = 0,
         audioToSpeak = "客户对这次设计的细节要求非常严格。"
@@ -278,7 +278,7 @@ val bab42Stage4Part2Exercises = listOf(
         targetTranslation = "Berkat usaha bersama, laporan kuartal selesai tepat waktu dengan kualitas tinggi.",
         targetHanzi = "在大家共同 努力下 季度报告 按时 高质量 完成了",
         targetPinyin = "Zàidàjiāgòngtóng nǔlìxià jìdùbàogào ànshí gāozhìliàng wánchéngle",
-        wordChips = listOf("在大家共同:Zàidàjiāgòngtóng", "努力下:nǔlìxià", "季度报告:jìdùbàogào", "按时:ànshí", "高质量:gāozhìliàng", "完成了:wánchéngle"),
+        wordChips = listOf("在大家共同:Zàidàjiāgòngtóng", "按时:ànshí", "努力下:nǔlìxià", "季度报告:jìdùbàogào", "完成了:wánchéngle", "高质量:gāozhìliàng"),
         correctAnswer = "在大家共同,努力下,季度报告,按时,高质量,完成了",
         audioToSpeak = "在大家共同努力下季度报告按时高质量完成了。"
     )

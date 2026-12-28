@@ -117,7 +117,7 @@ val bab5Stage6Part1Exercises = listOf(
         targetPinyin = "Nǐ chī zǎofàn le ma",
         targetTranslation = "Kamu sudah sarapan?",
         sentenceWithBlank = "Kamu sudah sarapan? (arti 早饭 = ________)",
-        options = listOf("sarapan", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("pagi hari", "sarapan", "pagi menjelang siang", "pagi"),
         correctAnswer = "sarapan",
         audioToSpeak = "你吃早饭了吗。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage6Part1Exercises = listOf(
         targetTranslation = "Kamu sudah sarapan?",
         targetHanzi = "你 吃 早饭 了 吗",
         targetPinyin = "Nǐ chī zǎofàn le ma",
-        wordChips = listOf("你:Nǐ", "吃:chī", "早饭:zǎofàn", "了:le", "吗:ma"),
+        wordChips = listOf("你:Nǐ", "吗:ma", "早饭:zǎofàn", "吃:chī", "了:le"),
         correctAnswer = "你,吃,早饭,了,吗",
         illustrationRes = 0,
         audioToSpeak = "你吃早饭了吗。"
@@ -140,7 +140,7 @@ val bab5Stage6Part1Exercises = listOf(
         targetTranslation = "Makan malam saya makan di rumah.",
         targetHanzi = "晚饭 我 在 家 吃",
         targetPinyin = "Wǎnfàn wǒ zài jiā chī",
-        wordChips = listOf("晚饭:Wǎnfàn", "我:wǒ", "在:zài", "家:jiā", "吃:chī"),
+        wordChips = listOf("吃:chī", "我:wǒ", "在:zài", "晚饭:Wǎnfàn", "家:jiā"),
         correctAnswer = "晚饭,我,在,家,吃",
         audioToSpeak = "晚饭我在家吃。"
     )
@@ -255,7 +255,7 @@ val bab5Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
         targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
         sentenceWithBlank = "Siang ini saya makan siang bersama teman sekelas. (arti 午饭 = ________)",
-        options = listOf("makan siang", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("pagi hari", "makan siang", "pagi", "pagi menjelang siang"),
         correctAnswer = "makan siang",
         audioToSpeak = "中午我和同学一起吃午饭。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage6Part2Exercises = listOf(
         targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
         targetHanzi = "中午 我和 同学 一起 吃 午饭",
         targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
-        wordChips = listOf("中午:Zhōngwǔ", "我和:wǒhé", "同学:tóngxué", "一起:yìqǐ", "吃:chī", "午饭:wǔfàn"),
+        wordChips = listOf("中午:Zhōngwǔ", "同学:tóngxué", "吃:chī", "午饭:wǔfàn", "我和:wǒhé", "一起:yìqǐ"),
         correctAnswer = "中午,我和,同学,一起,吃,午饭",
         illustrationRes = 0,
         audioToSpeak = "中午我和同学一起吃午饭。"
@@ -278,7 +278,7 @@ val bab5Stage6Part2Exercises = listOf(
         targetTranslation = "Sarapan makan roti dan minum susu sangat praktis.",
         targetHanzi = "早饭吃 面包 喝 牛奶 很 方便",
         targetPinyin = "Zǎofànchī miànbāo hē niúnǎi hěn fāngbiàn",
-        wordChips = listOf("早饭吃:Zǎofànchī", "面包:miànbāo", "喝:hē", "牛奶:niúnǎi", "很:hěn", "方便:fāngbiàn"),
+        wordChips = listOf("喝:hē", "很:hěn", "早饭吃:Zǎofànchī", "方便:fāngbiàn", "牛奶:niúnǎi", "面包:miànbāo"),
         correctAnswer = "早饭吃,面包,喝,牛奶,很,方便",
         audioToSpeak = "早饭吃面包喝牛奶很方便。"
     )

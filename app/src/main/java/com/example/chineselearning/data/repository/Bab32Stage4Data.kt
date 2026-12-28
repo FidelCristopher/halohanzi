@@ -117,7 +117,7 @@ val bab32Stage4Part1Exercises = listOf(
         targetPinyin = "Zǒu lèi le xiēxie jiǎo",
         targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
         sentenceWithBlank = "Capek berjalan, istirahatkan kaki sebentar. (arti 脚 = ________)",
-        options = listOf("telapak kaki", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("gemuk", "kurus", "telapak kaki", "pendek (tinggi)"),
         correctAnswer = "telapak kaki",
         audioToSpeak = "走累了歇歇脚。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage4Part1Exercises = listOf(
         targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
         targetHanzi = "走 累 了 歇歇 脚",
         targetPinyin = "Zǒu lèi le xiēxie jiǎo",
-        wordChips = listOf("走:Zǒu", "累:lèi", "了:le", "歇歇:xiēxie", "脚:jiǎo"),
+        wordChips = listOf("累:lèi", "脚:jiǎo", "走:Zǒu", "歇歇:xiēxie", "了:le"),
         correctAnswer = "走,累,了,歇歇,脚",
         illustrationRes = 0,
         audioToSpeak = "走累了歇歇脚。"
@@ -140,7 +140,7 @@ val bab32Stage4Part1Exercises = listOf(
         targetTranslation = "Sepatu ini ukurannya pas.",
         targetHanzi = "这 双 鞋 大小 合适",
         targetPinyin = "Zhè shuāng xié dàxiǎo héshì",
-        wordChips = listOf("这:Zhè", "双:shuāng", "鞋:xié", "大小:dàxiǎo", "合适:héshì"),
+        wordChips = listOf("这:Zhè", "大小:dàxiǎo", "合适:héshì", "双:shuāng", "鞋:xié"),
         correctAnswer = "这,双,鞋,大小,合适",
         audioToSpeak = "这双鞋大小合适。"
     )
@@ -255,7 +255,7 @@ val bab32Stage4Part2Exercises = listOf(
         targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
         targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
         sentenceWithBlank = "Selesai lari lakukan peregangan agar kaki tidak pegal. (arti 腿 = ________)",
-        options = listOf("kaki", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("kaki", "gemuk", "kurus", "pendek (tinggi)"),
         correctAnswer = "kaki",
         audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage4Part2Exercises = listOf(
         targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
         targetHanzi = "跑完 步做做 拉伸 腿就 不会 酸痛了",
         targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
-        wordChips = listOf("跑完:Pǎowán", "步做做:bùzuòzuò", "拉伸:lāshēn", "腿就:tuǐjiù", "不会:búhuì", "酸痛了:suāntòngle"),
+        wordChips = listOf("酸痛了:suāntòngle", "不会:búhuì", "步做做:bùzuòzuò", "拉伸:lāshēn", "腿就:tuǐjiù", "跑完:Pǎowán"),
         correctAnswer = "跑完,步做做,拉伸,腿就,不会,酸痛了",
         illustrationRes = 0,
         audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"
@@ -278,7 +278,7 @@ val bab32Stage4Part2Exercises = listOf(
         targetTranslation = "Saat membeli baju periksa dulu ukuran dan sizenya dengan teliti.",
         targetHanzi = "买衣服 时要 先看 清楚 尺码和 大小",
         targetPinyin = "Mǎiyīfu shíyào xiānkàn qīngchu chǐmǎhé dàxiǎo",
-        wordChips = listOf("买衣服:Mǎiyīfu", "时要:shíyào", "先看:xiānkàn", "清楚:qīngchu", "尺码和:chǐmǎhé", "大小:dàxiǎo"),
+        wordChips = listOf("买衣服:Mǎiyīfu", "先看:xiānkàn", "清楚:qīngchu", "大小:dàxiǎo", "尺码和:chǐmǎhé", "时要:shíyào"),
         correctAnswer = "买衣服,时要,先看,清楚,尺码和,大小",
         audioToSpeak = "买衣服时要先看清楚尺码和大小。"
     )

@@ -117,7 +117,7 @@ val bab17Stage5Part1Exercises = listOf(
         targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
         targetTranslation = "Sejak kecil dia suka menyanyi.",
         sentenceWithBlank = "Sejak kecil dia suka menyanyi. (arti 从小 = ________)",
-        options = listOf("sejak kecil", "kakek", "nenek", "suami"),
+        options = listOf("kakek", "sejak kecil", "nenek", "suami"),
         correctAnswer = "sejak kecil",
         audioToSpeak = "她从小喜欢唱歌。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage5Part1Exercises = listOf(
         targetTranslation = "Sejak kecil dia suka menyanyi.",
         targetHanzi = "她 从小 喜欢 唱歌",
         targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
-        wordChips = listOf("她:Tā", "从小:cóngxiǎo", "喜欢:xǐhuan", "唱歌:chànggē"),
+        wordChips = listOf("喜欢:xǐhuan", "她:Tā", "从小:cóngxiǎo", "唱歌:chànggē"),
         correctAnswer = "她,从小,喜欢,唱歌",
         illustrationRes = 0,
         audioToSpeak = "她从小喜欢唱歌。"
@@ -140,7 +140,7 @@ val bab17Stage5Part1Exercises = listOf(
         targetTranslation = "Selamat ulang tahun untukmu.",
         targetHanzi = "祝 你 生日 快乐",
         targetPinyin = "Zhù nǐ shēngrì kuàilè",
-        wordChips = listOf("祝:Zhù", "你:nǐ", "生日:shēngrì", "快乐:kuàilè"),
+        wordChips = listOf("祝:Zhù", "快乐:kuàilè", "生日:shēngrì", "你:nǐ"),
         correctAnswer = "祝,你,生日,快乐",
         audioToSpeak = "祝你生日快乐。"
     )
@@ -255,7 +255,7 @@ val bab17Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
         targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
         sentenceWithBlank = "Sejak kecil saya belajar berenang bersama kakak. (arti 从小 = ________)",
-        options = listOf("sejak kecil", "kakek", "nenek", "suami"),
+        options = listOf("suami", "nenek", "sejak kecil", "kakek"),
         correctAnswer = "sejak kecil",
         audioToSpeak = "我从小就和哥哥一起学游泳。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage5Part2Exercises = listOf(
         targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
         targetHanzi = "我从小 就和 哥哥 一起 学 游泳",
         targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
-        wordChips = listOf("我从小:Wǒcóngxiǎo", "就和:jiùhé", "哥哥:gēge", "一起:yìqǐ", "学:xué", "游泳:yóuyǒng"),
+        wordChips = listOf("哥哥:gēge", "我从小:Wǒcóngxiǎo", "一起:yìqǐ", "就和:jiùhé", "学:xué", "游泳:yóuyǒng"),
         correctAnswer = "我从小,就和,哥哥,一起,学,游泳",
         illustrationRes = 0,
         audioToSpeak = "我从小就和哥哥一起学游泳。"
@@ -278,7 +278,7 @@ val bab17Stage5Part2Exercises = listOf(
         targetTranslation = "Besok ulang tahun ibu, saya sudah membeli kue.",
         targetHanzi = "明天是 妈妈的 生日 我 买了 蛋糕",
         targetPinyin = "Míngtiānshì māmade shēngrì wǒ mǎile dàngāo",
-        wordChips = listOf("明天是:Míngtiānshì", "妈妈的:māmade", "生日:shēngrì", "我:wǒ", "买了:mǎile", "蛋糕:dàngāo"),
+        wordChips = listOf("妈妈的:māmade", "明天是:Míngtiānshì", "我:wǒ", "买了:mǎile", "生日:shēngrì", "蛋糕:dàngāo"),
         correctAnswer = "明天是,妈妈的,生日,我,买了,蛋糕",
         audioToSpeak = "明天是妈妈的生日我买了蛋糕。"
     )

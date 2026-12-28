@@ -117,7 +117,7 @@ val bab55Stage5Part1Exercises = listOf(
         targetPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
         targetTranslation = "Silakan duduk dulu minum seteguk teh hangat.",
         sentenceWithBlank = "Silakan duduk dulu minum seteguk teh hangat. (arti 才 = ________)",
-        options = listOf("baru", "utama", "umumnya", "terus-menerus"),
+        options = listOf("utama", "baru", "umumnya", "terus-menerus"),
         correctAnswer = "baru",
         audioToSpeak = "请先坐下喝口热茶吧。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage5Part1Exercises = listOf(
         targetTranslation = "Silakan duduk dulu minum seteguk teh hangat.",
         targetHanzi = "请先 坐下 喝口 热茶 吧",
         targetPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
-        wordChips = listOf("请先:Qǐngxiān", "坐下:zuòxià", "喝口:hēkǒu", "热茶:rèchá", "吧:ba"),
+        wordChips = listOf("请先:Qǐngxiān", "坐下:zuòxià", "热茶:rèchá", "吧:ba", "喝口:hēkǒu"),
         correctAnswer = "请先,坐下,喝口,热茶,吧",
         illustrationRes = 0,
         audioToSpeak = "请先坐下喝口热茶吧。"
@@ -140,7 +140,7 @@ val bab55Stage5Part1Exercises = listOf(
         targetTranslation = "Hujan reda, matahari muncul lagi.",
         targetHanzi = "雨停了 太阳 又 出来 了",
         targetPinyin = "Yǔtíngle tàiyáng yòu chūlái le",
-        wordChips = listOf("雨停了:Yǔtíngle", "太阳:tàiyáng", "又:yòu", "出来:chūlái", "了:le"),
+        wordChips = listOf("雨停了:Yǔtíngle", "又:yòu", "了:le", "太阳:tàiyáng", "出来:chūlái"),
         correctAnswer = "雨停了,太阳,又,出来,了",
         audioToSpeak = "雨停了太阳又出来了。"
     )
@@ -255,7 +255,7 @@ val bab55Stage5Part2Exercises = listOf(
         targetPinyin = "Zhègènántíwǒ zuómole bàntiāncái zhōngyúxiǎngdào jiějuédehǎo bànfǎ",
         targetTranslation = "Masalah sulit ini saya pikirkan cukup lama barulah menemukan solusi yang tepat.",
         sentenceWithBlank = "Masalah sulit ini saya pikirkan cukup lama barulah menemukan solusi yang tepat. (arti 又 = ________)",
-        options = listOf("lagi (sudah terjadi)", "utama", "umumnya", "terus-menerus"),
+        options = listOf("utama", "terus-menerus", "lagi (sudah terjadi)", "umumnya"),
         correctAnswer = "lagi (sudah terjadi)",
         audioToSpeak = "这个难题我琢磨了半天才终于想到解决的好办法。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage5Part2Exercises = listOf(
         targetTranslation = "Masalah sulit ini saya pikirkan cukup lama barulah menemukan solusi yang tepat.",
         targetHanzi = "这个难题我 琢磨了 半天才 终于想到 解决的好 办法",
         targetPinyin = "Zhègènántíwǒ zuómole bàntiāncái zhōngyúxiǎngdào jiějuédehǎo bànfǎ",
-        wordChips = listOf("这个难题我:Zhègènántíwǒ", "琢磨了:zuómole", "半天才:bàntiāncái", "终于想到:zhōngyúxiǎngdào", "解决的好:jiějuédehǎo", "办法:bànfǎ"),
+        wordChips = listOf("这个难题我:Zhègènántíwǒ", "解决的好:jiějuédehǎo", "琢磨了:zuómole", "办法:bànfǎ", "终于想到:zhōngyúxiǎngdào", "半天才:bàntiāncái"),
         correctAnswer = "这个难题我,琢磨了,半天才,终于想到,解决的好,办法",
         illustrationRes = 0,
         audioToSpeak = "这个难题我琢磨了半天才终于想到解决的好办法。"
@@ -278,7 +278,7 @@ val bab55Stage5Part2Exercises = listOf(
         targetTranslation = "Harap pastikan dulu jam penerbangan di tiket baru lakukan check-in daring.",
         targetHanzi = "请先确认 行程单上的 航班 时间再 办理在线 值机手续",
         targetPinyin = "Qǐngxiānquèrèn xíngchéngdānshàngde hángbān shíjiānzài bànlǐzàixiàn zhíjīshǒuxù",
-        wordChips = listOf("请先确认:Qǐngxiānquèrèn", "行程单上的:xíngchéngdānshàngde", "航班:hángbān", "时间再:shíjiānzài", "办理在线:bànlǐzàixiàn", "值机手续:zhíjīshǒuxù"),
+        wordChips = listOf("航班:hángbān", "值机手续:zhíjīshǒuxù", "请先确认:Qǐngxiānquèrèn", "行程单上的:xíngchéngdānshàngde", "时间再:shíjiānzài", "办理在线:bànlǐzàixiàn"),
         correctAnswer = "请先确认,行程单上的,航班,时间再,办理在线,值机手续",
         audioToSpeak = "请先确认行程单上的航班时间再办理在线值机手续。"
     )

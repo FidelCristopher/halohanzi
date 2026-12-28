@@ -117,7 +117,7 @@ val bab24Stage2Part1Exercises = listOf(
         targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
         targetTranslation = "Di dalam ruang kelas sangat terang.",
         sentenceWithBlank = "Di dalam ruang kelas sangat terang. (arti 教室 = ________)",
-        options = listOf("ruang kelas", "SMA", "kelas", "masuk sekolah"),
+        options = listOf("kelas", "SMA", "ruang kelas", "masuk sekolah"),
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室里非常明亮。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage2Part1Exercises = listOf(
         targetTranslation = "Di dalam ruang kelas sangat terang.",
         targetHanzi = "教室 里 非常 明亮",
         targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
-        wordChips = listOf("教室:Jiàoshì", "里:lǐ", "非常:fēicháng", "明亮:míngliàng"),
+        wordChips = listOf("非常:fēicháng", "明亮:míngliàng", "教室:Jiàoshì", "里:lǐ"),
         correctAnswer = "教室,里,非常,明亮",
         illustrationRes = 0,
         audioToSpeak = "教室里非常明亮。"
@@ -140,7 +140,7 @@ val bab24Stage2Part1Exercises = listOf(
         targetTranslation = "Tanggal satu September masuk sekolah.",
         targetHanzi = "九 月 一 号 开学",
         targetPinyin = "Jiǔ yuè yī hào kāixué",
-        wordChips = listOf("九:Jiǔ", "月:yuè", "一:yī", "号:hào", "开学:kāixué"),
+        wordChips = listOf("九:Jiǔ", "号:hào", "月:yuè", "一:yī", "开学:kāixué"),
         correctAnswer = "九,月,一,号,开学",
         audioToSpeak = "九月一号开学。"
     )
@@ -255,7 +255,7 @@ val bab24Stage2Part2Exercises = listOf(
         targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
         targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
         sentenceWithBlank = "Setelah kelas selesai harap matikan lampu ruang kelas. (arti 教室 = ________)",
-        options = listOf("ruang kelas", "SMA", "kelas", "masuk sekolah"),
+        options = listOf("SMA", "ruang kelas", "masuk sekolah", "kelas"),
         correctAnswer = "ruang kelas",
         audioToSpeak = "下课后请把教室的灯关掉。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
         targetHanzi = "下课 后请 把 教室 的灯 关掉",
         targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
-        wordChips = listOf("下课:Xiàkè", "后请:hòuqǐng", "把:bǎ", "教室:jiàoshì", "的灯:dedēng", "关掉:guāndiào"),
+        wordChips = listOf("关掉:guāndiào", "后请:hòuqǐng", "的灯:dedēng", "下课:Xiàkè", "教室:jiàoshì", "把:bǎ"),
         correctAnswer = "下课,后请,把,教室,的灯,关掉",
         illustrationRes = 0,
         audioToSpeak = "下课后请把教室的灯关掉。"
@@ -278,7 +278,7 @@ val bab24Stage2Part2Exercises = listOf(
         targetTranslation = "Sebentar lagi masuk sekolah, saya beli beberapa buku catatan baru.",
         targetHanzi = "快开学 了我 买了 几本 新 笔记本",
         targetPinyin = "Kuàikāixué lewǒ mǎile jǐběn xīn bǐjìběn",
-        wordChips = listOf("快开学:Kuàikāixué", "了我:lewǒ", "买了:mǎile", "几本:jǐběn", "新:xīn", "笔记本:bǐjìběn"),
+        wordChips = listOf("笔记本:bǐjìběn", "几本:jǐběn", "了我:lewǒ", "买了:mǎile", "新:xīn", "快开学:Kuàikāixué"),
         correctAnswer = "快开学,了我,买了,几本,新,笔记本",
         audioToSpeak = "快开学了我买了几本新笔记本。"
     )

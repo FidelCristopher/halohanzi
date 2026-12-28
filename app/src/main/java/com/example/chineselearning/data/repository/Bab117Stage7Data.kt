@@ -133,7 +133,7 @@ val bab117Stage7Part1Exercises = listOf(
         targetTranslation = "Dalam budaya Tiongkok ada naga.",
         targetHanzi = "中国 文化 里 有 龙。",
         targetPinyin = "Zhōngguó wénhuà lǐ yǒu lóng.",
-        wordChips = listOf("中国:Zhōngguó", "文化:wénhuà", "里:lǐ", "有:yǒu", "龙。:lóng."),
+        wordChips = listOf("里:lǐ", "中国:Zhōngguó", "有:yǒu", "文化:wénhuà", "龙。:lóng."),
         correctAnswer = "中国,文化,里,有,龙。",
         audioToSpeak = "中国文化里有龙。"
     )
@@ -223,7 +223,7 @@ val bab117Stage7Part2Exercises = listOf(
         targetTranslation = "Buku ini sangat cocok untuk dibaca anak-anak.",
         targetHanzi = "这本 书 很 适用 孩子 阅读。",
         targetPinyin = "Zhèběn shū hěn shìyòng háizi yuèdú.",
-        wordChips = listOf("这本:Zhèběn", "书:shū", "很:hěn", "适用:shìyòng", "孩子:háizi", "阅读。:yuèdú."),
+        wordChips = listOf("阅读。:yuèdú.", "孩子:háizi", "适用:shìyòng", "这本:Zhèběn", "很:hěn", "书:shū"),
         correctAnswer = "这本,书,很,适用,孩子,阅读。",
         illustrationRes = 0,
         audioToSpeak = "这本书很适用孩子阅读。"
@@ -236,7 +236,7 @@ val bab117Stage7Part2Exercises = listOf(
         targetTranslation = "Adik laki-laki menggambar seekor naga yang indah.",
         targetHanzi = "弟弟 画 了 一条 漂亮的 龙。",
         targetPinyin = "Dìdi huà le yìtiáo piàoliangde lóng.",
-        wordChips = listOf("弟弟:Dìdi", "画:huà", "了:le", "一条:yìtiáo", "漂亮的:piàoliangde", "龙。:lóng."),
+        wordChips = listOf("漂亮的:piàoliangde", "画:huà", "了:le", "一条:yìtiáo", "龙。:lóng.", "弟弟:Dìdi"),
         correctAnswer = "弟弟,画,了,一条,漂亮的,龙。",
         audioToSpeak = "弟弟画了一条漂亮的龙。"
     )

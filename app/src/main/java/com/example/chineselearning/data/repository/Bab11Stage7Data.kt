@@ -117,7 +117,7 @@ val bab11Stage7Part1Exercises = listOf(
         targetPinyin = "Qǐng xiě nǐ de míngzi",
         targetTranslation = "Silakan tulis namamu.",
         sentenceWithBlank = "Silakan tulis namamu. (arti 写 = ________)",
-        options = listOf("menulis", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah dasar (SD)", "sekolah", "menulis", "sekolah menengah"),
         correctAnswer = "menulis",
         audioToSpeak = "请写你的名字。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage7Part1Exercises = listOf(
         targetTranslation = "Silakan tulis namamu.",
         targetHanzi = "请 写 你 的 名字",
         targetPinyin = "Qǐng xiě nǐ de míngzi",
-        wordChips = listOf("请:Qǐng", "写:xiě", "你:nǐ", "的:de", "名字:míngzi"),
+        wordChips = listOf("写:xiě", "的:de", "名字:míngzi", "请:Qǐng", "你:nǐ"),
         correctAnswer = "请,写,你,的,名字",
         illustrationRes = 0,
         audioToSpeak = "请写你的名字。"
@@ -140,7 +140,7 @@ val bab11Stage7Part1Exercises = listOf(
         targetTranslation = "Saya setiap hari berlatih menulis Hanzi.",
         targetHanzi = "我 每天 练 写 汉字",
         targetPinyin = "Wǒ měitiān liàn xiě Hànzì",
-        wordChips = listOf("我:Wǒ", "每天:měitiān", "练:liàn", "写:xiě", "汉字:Hànzì"),
+        wordChips = listOf("每天:měitiān", "写:xiě", "练:liàn", "我:Wǒ", "汉字:Hànzì"),
         correctAnswer = "我,每天,练,写,汉字",
         audioToSpeak = "我每天练写汉字。"
     )
@@ -255,7 +255,7 @@ val bab11Stage7Part2Exercises = listOf(
         targetPinyin = "Tāxiěde Hànzì yòu zhěngqí yòu piàoliang",
         targetTranslation = "Aksara Hanzi yang ditulisnya rapi sekaligus indah.",
         sentenceWithBlank = "Aksara Hanzi yang ditulisnya rapi sekaligus indah. (arti 写 = ________)",
-        options = listOf("menulis", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("menulis", "sekolah", "sekolah menengah", "sekolah dasar (SD)"),
         correctAnswer = "menulis",
         audioToSpeak = "她写的汉字又整齐又漂亮。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage7Part2Exercises = listOf(
         targetTranslation = "Aksara Hanzi yang ditulisnya rapi sekaligus indah.",
         targetHanzi = "她写的 汉字 又 整齐 又 漂亮",
         targetPinyin = "Tāxiěde Hànzì yòu zhěngqí yòu piàoliang",
-        wordChips = listOf("她写的:Tāxiěde", "汉字:Hànzì", "又:yòu", "整齐:zhěngqí", "又:yòu", "漂亮:piàoliang"),
+        wordChips = listOf("整齐:zhěngqí", "又:yòu", "汉字:Hànzì", "她写的:Tāxiěde", "漂亮:piàoliang", "又:yòu"),
         correctAnswer = "她写的,汉字,又,整齐,又,漂亮",
         illustrationRes = 0,
         audioToSpeak = "她写的汉字又整齐又漂亮。"
@@ -278,7 +278,7 @@ val bab11Stage7Part2Exercises = listOf(
         targetTranslation = "Tulis beberapa kali lagi, Hanzi-nya pasti langsung hafal.",
         targetHanzi = "多写 几遍 汉字 就记 住 了",
         targetPinyin = "Duōxiě jǐbiàn Hànzì jiùjì zhù le",
-        wordChips = listOf("多写:Duōxiě", "几遍:jǐbiàn", "汉字:Hànzì", "就记:jiùjì", "住:zhù", "了:le"),
+        wordChips = listOf("多写:Duōxiě", "了:le", "几遍:jǐbiàn", "住:zhù", "汉字:Hànzì", "就记:jiùjì"),
         correctAnswer = "多写,几遍,汉字,就记,住,了",
         audioToSpeak = "多写几遍汉字就记住了。"
     )

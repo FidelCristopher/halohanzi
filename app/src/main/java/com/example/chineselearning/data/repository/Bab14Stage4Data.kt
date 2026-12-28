@@ -117,7 +117,7 @@ val bab14Stage4Part1Exercises = listOf(
         targetPinyin = "Tā chàng de zhēn hǎo",
         targetTranslation = "Dia menyanyi dengan sangat bagus.",
         sentenceWithBlank = "Dia menyanyi dengan sangat bagus. (arti 唱 = ________)",
-        options = listOf("menyanyi", "suka", "cinta", "bermain"),
+        options = listOf("menyanyi", "suka", "bermain", "cinta"),
         correctAnswer = "menyanyi",
         audioToSpeak = "她唱得真好。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage4Part1Exercises = listOf(
         targetTranslation = "Dia menyanyi dengan sangat bagus.",
         targetHanzi = "她 唱 得 真 好",
         targetPinyin = "Tā chàng de zhēn hǎo",
-        wordChips = listOf("她:Tā", "唱:chàng", "得:de", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("得:de", "真:zhēn", "唱:chàng", "她:Tā", "好:hǎo"),
         correctAnswer = "她,唱,得,真,好",
         illustrationRes = 0,
         audioToSpeak = "她唱得真好。"
@@ -140,7 +140,7 @@ val bab14Stage4Part1Exercises = listOf(
         targetTranslation = "Lagu ini benar-benar enak didengar.",
         targetHanzi = "这 首 歌 真 好听",
         targetPinyin = "Zhè shǒu gē zhēn hǎotīng",
-        wordChips = listOf("这:Zhè", "首:shǒu", "歌:gē", "真:zhēn", "好听:hǎotīng"),
+        wordChips = listOf("首:shǒu", "好听:hǎotīng", "这:Zhè", "真:zhēn", "歌:gē"),
         correctAnswer = "这,首,歌,真,好听",
         audioToSpeak = "这首歌真好听。"
     )
@@ -255,7 +255,7 @@ val bab14Stage4Part2Exercises = listOf(
         targetPinyin = "Jiějie bùjǐn huìtán gāngqín háihěn huìchànggē",
         targetTranslation = "Kakak tidak hanya bisa main piano, juga pandai menyanyi.",
         sentenceWithBlank = "Kakak tidak hanya bisa main piano, juga pandai menyanyi. (arti 唱 = ________)",
-        options = listOf("menyanyi", "suka", "cinta", "bermain"),
+        options = listOf("bermain", "menyanyi", "cinta", "suka"),
         correctAnswer = "menyanyi",
         audioToSpeak = "姐姐不仅会弹钢琴还很会唱歌。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage4Part2Exercises = listOf(
         targetTranslation = "Kakak tidak hanya bisa main piano, juga pandai menyanyi.",
         targetHanzi = "姐姐 不仅 会弹 钢琴 还很 会唱歌",
         targetPinyin = "Jiějie bùjǐn huìtán gāngqín háihěn huìchànggē",
-        wordChips = listOf("姐姐:Jiějie", "不仅:bùjǐn", "会弹:huìtán", "钢琴:gāngqín", "还很:háihěn", "会唱歌:huìchànggē"),
+        wordChips = listOf("会唱歌:huìchànggē", "会弹:huìtán", "姐姐:Jiějie", "还很:háihěn", "钢琴:gāngqín", "不仅:bùjǐn"),
         correctAnswer = "姐姐,不仅,会弹,钢琴,还很,会唱歌",
         illustrationRes = 0,
         audioToSpeak = "姐姐不仅会弹钢琴还很会唱歌。"
@@ -278,7 +278,7 @@ val bab14Stage4Part2Exercises = listOf(
         targetTranslation = "Kicau burung di luar jendela sangat nyaring dan merdu.",
         targetHanzi = "窗外 小鸟的 叫声 非常 清脆 好听",
         targetPinyin = "Chuāngwài xiǎoniǎode jiàoshēng fēicháng qīngcuì hǎotīng",
-        wordChips = listOf("窗外:Chuāngwài", "小鸟的:xiǎoniǎode", "叫声:jiàoshēng", "非常:fēicháng", "清脆:qīngcuì", "好听:hǎotīng"),
+        wordChips = listOf("清脆:qīngcuì", "小鸟的:xiǎoniǎode", "非常:fēicháng", "叫声:jiàoshēng", "好听:hǎotīng", "窗外:Chuāngwài"),
         correctAnswer = "窗外,小鸟的,叫声,非常,清脆,好听",
         audioToSpeak = "窗外小鸟的叫声非常清脆好听。"
     )

@@ -117,7 +117,7 @@ val bab37Stage6Part1Exercises = listOf(
         targetPinyin = "Zhōumò qù shāngyè jiē guàngguang",
         targetTranslation = "Akhir pekan jalan-jalan ke jalan pertokoan.",
         sentenceWithBlank = "Akhir pekan jalan-jalan ke jalan pertokoan. (arti 市 = ________)",
-        options = listOf("kota administratif", "timur", "arah timur", "barat"),
+        options = listOf("kota administratif", "barat", "timur", "arah timur"),
         correctAnswer = "kota administratif",
         audioToSpeak = "周末去商业街逛逛。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage6Part1Exercises = listOf(
         targetTranslation = "Akhir pekan jalan-jalan ke jalan pertokoan.",
         targetHanzi = "周末 去 商业 街 逛逛",
         targetPinyin = "Zhōumò qù shāngyè jiē guàngguang",
-        wordChips = listOf("周末:Zhōumò", "去:qù", "商业:shāngyè", "街:jiē", "逛逛:guàngguang"),
+        wordChips = listOf("去:qù", "逛逛:guàngguang", "周末:Zhōumò", "街:jiē", "商业:shāngyè"),
         correctAnswer = "周末,去,商业,街,逛逛",
         illustrationRes = 0,
         audioToSpeak = "周末去商业街逛逛。"
@@ -140,7 +140,7 @@ val bab37Stage6Part1Exercises = listOf(
         targetTranslation = "Menyeberang jalan raya harus lihat lampu lalu lintas.",
         targetHanzi = "过 马路 要 看 红绿灯",
         targetPinyin = "Guò mǎlù yào kàn hónglǜdēng",
-        wordChips = listOf("过:Guò", "马路:mǎlù", "要:yào", "看:kàn", "红绿灯:hónglǜdēng"),
+        wordChips = listOf("要:yào", "马路:mǎlù", "过:Guò", "看:kàn", "红绿灯:hónglǜdēng"),
         correctAnswer = "过,马路,要,看,红绿灯",
         audioToSpeak = "过马路要看红绿灯。"
     )
@@ -255,7 +255,7 @@ val bab37Stage6Part2Exercises = listOf(
         targetPinyin = "Shìzhōngxīn xīnkāi leyìjiā hěnyǒu tèsède shūdiàn",
         targetTranslation = "Di pusat kota baru buka sebuah toko buku yang sangat unik.",
         sentenceWithBlank = "Di pusat kota baru buka sebuah toko buku yang sangat unik. (arti 街 = ________)",
-        options = listOf("jalan kota", "timur", "arah timur", "barat"),
+        options = listOf("barat", "jalan kota", "arah timur", "timur"),
         correctAnswer = "jalan kota",
         audioToSpeak = "市中心新开了一家很有特色的书店。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage6Part2Exercises = listOf(
         targetTranslation = "Di pusat kota baru buka sebuah toko buku yang sangat unik.",
         targetHanzi = "市中心 新开 了一家 很有 特色的 书店",
         targetPinyin = "Shìzhōngxīn xīnkāi leyìjiā hěnyǒu tèsède shūdiàn",
-        wordChips = listOf("市中心:Shìzhōngxīn", "新开:xīnkāi", "了一家:leyìjiā", "很有:hěnyǒu", "特色的:tèsède", "书店:shūdiàn"),
+        wordChips = listOf("新开:xīnkāi", "很有:hěnyǒu", "了一家:leyìjiā", "市中心:Shìzhōngxīn", "特色的:tèsède", "书店:shūdiàn"),
         correctAnswer = "市中心,新开,了一家,很有,特色的,书店",
         illustrationRes = 0,
         audioToSpeak = "市中心新开了一家很有特色的书店。"
@@ -278,7 +278,7 @@ val bab37Stage6Part2Exercises = listOf(
         targetTranslation = "Menjelang senja jalan tua ini dipenuhi aroma jajanan lezat.",
         targetHanzi = "傍晚时分 这条老街 上飘 满了 小吃的 香味",
         targetPinyin = "Bàngwǎnshífēn zhètiáolǎojiē shàngpiāo mǎnle xiǎochīde xiāngwèi",
-        wordChips = listOf("傍晚时分:Bàngwǎnshífēn", "这条老街:zhètiáolǎojiē", "上飘:shàngpiāo", "满了:mǎnle", "小吃的:xiǎochīde", "香味:xiāngwèi"),
+        wordChips = listOf("这条老街:zhètiáolǎojiē", "小吃的:xiǎochīde", "香味:xiāngwèi", "傍晚时分:Bàngwǎnshífēn", "满了:mǎnle", "上飘:shàngpiāo"),
         correctAnswer = "傍晚时分,这条老街,上飘,满了,小吃的,香味",
         audioToSpeak = "傍晚时分这条老街上飘满了小吃的香味。"
     )

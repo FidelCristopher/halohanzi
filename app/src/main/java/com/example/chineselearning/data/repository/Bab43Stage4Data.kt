@@ -117,7 +117,7 @@ val bab43Stage4Part1Exercises = listOf(
         targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
         targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
         sentenceWithBlank = "Sebelum pesawat lepas landas harap matikan ponsel. (arti 开机 = ________)",
-        options = listOf("menyalakan gawai", "situs web", "buku elektronik", "headphone"),
+        options = listOf("headphone", "buku elektronik", "situs web", "menyalakan gawai"),
         correctAnswer = "menyalakan gawai",
         audioToSpeak = "飞机起飞前请关机。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage4Part1Exercises = listOf(
         targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
         targetHanzi = "飞机 起飞 前 请 关机",
         targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
-        wordChips = listOf("飞机:Fēijī", "起飞:qǐfēi", "前:qián", "请:qǐng", "关机:guānjī"),
+        wordChips = listOf("飞机:Fēijī", "请:qǐng", "起飞:qǐfēi", "关机:guānjī", "前:qián"),
         correctAnswer = "飞机,起飞,前,请,关机",
         illustrationRes = 0,
         audioToSpeak = "飞机起飞前请关机。"
@@ -140,7 +140,7 @@ val bab43Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong tinggalkan nomor ponsel kamu ya.",
         targetHanzi = "请留 一下 你的 手机 号码",
         targetPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
-        wordChips = listOf("请留:Qǐngliú", "一下:yíxià", "你的:nǐde", "手机:shǒujī", "号码:hàomǎ"),
+        wordChips = listOf("号码:hàomǎ", "你的:nǐde", "手机:shǒujī", "请留:Qǐngliú", "一下:yíxià"),
         correctAnswer = "请留,一下,你的,手机,号码",
         audioToSpeak = "请留一下你的手机号码。"
     )
@@ -255,7 +255,7 @@ val bab43Stage4Part2Exercises = listOf(
         targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
         targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
         sentenceWithBlank = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat. (arti 关机 = ________)",
-        options = listOf("mematikan gawai", "situs web", "buku elektronik", "headphone"),
+        options = listOf("mematikan gawai", "headphone", "situs web", "buku elektronik"),
         correctAnswer = "mematikan gawai",
         audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
         targetHanzi = "电脑 开机后 稍微等 一会儿 等系统 加载完成",
         targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
-        wordChips = listOf("电脑:Diànnǎo", "开机后:kāijīhòu", "稍微等:shāowēiděng", "一会儿:yíhuìr", "等系统:děngxìtǒng", "加载完成:jiāzàiwánchéng"),
+        wordChips = listOf("一会儿:yíhuìr", "稍微等:shāowēiděng", "开机后:kāijīhòu", "等系统:děngxìtǒng", "电脑:Diànnǎo", "加载完成:jiāzàiwánchéng"),
         correctAnswer = "电脑,开机后,稍微等,一会儿,等系统,加载完成",
         illustrationRes = 0,
         audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"
@@ -278,7 +278,7 @@ val bab43Stage4Part2Exercises = listOf(
         targetTranslation = "Saat menonton film harap ubah ponsel ke mode senyap atau matikan langsung.",
         targetHanzi = "看电影 时请把 手机调成 静音或者 直接 关机",
         targetPinyin = "Kàndiànyǐng shíqǐngbǎ shǒujītiáochéng jìngyīnhuòzhě zhíjiē guānjī",
-        wordChips = listOf("看电影:Kàndiànyǐng", "时请把:shíqǐngbǎ", "手机调成:shǒujītiáochéng", "静音或者:jìngyīnhuòzhě", "直接:zhíjiē", "关机:guānjī"),
+        wordChips = listOf("看电影:Kàndiànyǐng", "手机调成:shǒujītiáochéng", "静音或者:jìngyīnhuòzhě", "直接:zhíjiē", "关机:guānjī", "时请把:shíqǐngbǎ"),
         correctAnswer = "看电影,时请把,手机调成,静音或者,直接,关机",
         audioToSpeak = "看电影时请把手机调成静音或者直接关机。"
     )

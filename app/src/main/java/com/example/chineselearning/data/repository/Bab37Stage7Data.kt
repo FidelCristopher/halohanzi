@@ -117,7 +117,7 @@ val bab37Stage7Part1Exercises = listOf(
         targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
         targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
         sentenceWithBlank = "Di tepi jalan terparkir beberapa mobil. (arti 路边 = ________)",
-        options = listOf("tepi jalan", "timur", "arah timur", "barat"),
+        options = listOf("barat", "arah timur", "timur", "tepi jalan"),
         correctAnswer = "tepi jalan",
         audioToSpeak = "路边停着几辆车。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage7Part1Exercises = listOf(
         targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
         targetHanzi = "路边 停着 几 辆 车",
         targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
-        wordChips = listOf("路边:Lùbiān", "停着:tíngzhe", "几:jǐ", "辆:liàng", "车:chē"),
+        wordChips = listOf("几:jǐ", "路边:Lùbiān", "车:chē", "辆:liàng", "停着:tíngzhe"),
         correctAnswer = "路边,停着,几,辆,车",
         illustrationRes = 0,
         audioToSpeak = "路边停着几辆车。"
@@ -140,7 +140,7 @@ val bab37Stage7Part1Exercises = listOf(
         targetTranslation = "Di persimpangan depan belok ke kanan.",
         targetHanzi = "前面 路口 往 右 拐",
         targetPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
-        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "往:wǎng", "右:yòu", "拐:guǎi"),
+        wordChips = listOf("右:yòu", "前面:Qiánmiàn", "拐:guǎi", "往:wǎng", "路口:lùkǒu"),
         correctAnswer = "前面,路口,往,右,拐",
         audioToSpeak = "前面路口往右拐。"
     )
@@ -255,7 +255,7 @@ val bab37Stage7Part2Exercises = listOf(
         targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
         targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
         sentenceWithBlank = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah. (arti 路边 = ________)",
-        options = listOf("tepi jalan", "timur", "arah timur", "barat"),
+        options = listOf("timur", "arah timur", "tepi jalan", "barat"),
         correctAnswer = "tepi jalan",
         audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage7Part2Exercises = listOf(
         targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
         targetHanzi = "秋天路边 落满了 金黄色的 银杏叶 非常 好看",
         targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
-        wordChips = listOf("秋天路边:Qiūtiānlùbiān", "落满了:luòmǎnle", "金黄色的:jīnhuángsède", "银杏叶:yínxìngyè", "非常:fēicháng", "好看:hǎokàn"),
+        wordChips = listOf("金黄色的:jīnhuángsède", "银杏叶:yínxìngyè", "好看:hǎokàn", "非常:fēicháng", "秋天路边:Qiūtiānlùbiān", "落满了:luòmǎnle"),
         correctAnswer = "秋天路边,落满了,金黄色的,银杏叶,非常,好看",
         illustrationRes = 0,
         audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"
@@ -278,7 +278,7 @@ val bab37Stage7Part2Exercises = listOf(
         targetTranslation = "Di persimpangan berikutnya belok kiri langsung terlihat rumah sakit.",
         targetHanzi = "在下一个 十字路口 左转 就能 看到 医院",
         targetPinyin = "Zàixiàyígè shízìlùkǒu zuǒzhuǎn jiùnéng kàndào yīyuàn",
-        wordChips = listOf("在下一个:Zàixiàyígè", "十字路口:shízìlùkǒu", "左转:zuǒzhuǎn", "就能:jiùnéng", "看到:kàndào", "医院:yīyuàn"),
+        wordChips = listOf("十字路口:shízìlùkǒu", "左转:zuǒzhuǎn", "医院:yīyuàn", "看到:kàndào", "就能:jiùnéng", "在下一个:Zàixiàyígè"),
         correctAnswer = "在下一个,十字路口,左转,就能,看到,医院",
         audioToSpeak = "在下一个十字路口左转就能看到医院。"
     )

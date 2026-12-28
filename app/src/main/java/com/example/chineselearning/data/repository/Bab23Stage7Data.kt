@@ -117,7 +117,7 @@ val bab23Stage7Part1Exercises = listOf(
         targetPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
         targetTranslation = "Besok saya mengantarmu ke bandara.",
         sentenceWithBlank = "Besok saya mengantarmu ke bandara. (arti 送 = ________)",
-        options = listOf("mengantar", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("berwisata", "luar negeri", "mengantar", "pergi ke luar negeri"),
         correctAnswer = "mengantar",
         audioToSpeak = "明天我去机场送你。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage7Part1Exercises = listOf(
         targetTranslation = "Besok saya mengantarmu ke bandara.",
         targetHanzi = "明天 我去 机场 送 你",
         targetPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
-        wordChips = listOf("明天:Míngtiān", "我去:wǒqù", "机场:jīchǎng", "送:sòng", "你:nǐ"),
+        wordChips = listOf("送:sòng", "机场:jīchǎng", "你:nǐ", "明天:Míngtiān", "我去:wǒqù"),
         correctAnswer = "明天,我去,机场,送,你",
         illustrationRes = 0,
         audioToSpeak = "明天我去机场送你。"
@@ -140,7 +140,7 @@ val bab23Stage7Part1Exercises = listOf(
         targetTranslation = "Harap pegang baik-baik barang bawaan Anda.",
         targetHanzi = "请 拿 好 随身 行李",
         targetPinyin = "Qǐng ná hǎo suíshēn xíngli",
-        wordChips = listOf("请:Qǐng", "拿:ná", "好:hǎo", "随身:suíshēn", "行李:xíngli"),
+        wordChips = listOf("请:Qǐng", "随身:suíshēn", "好:hǎo", "行李:xíngli", "拿:ná"),
         correctAnswer = "请,拿,好,随身,行李",
         audioToSpeak = "请拿好随身行李。"
     )
@@ -255,7 +255,7 @@ val bab23Stage7Part2Exercises = listOf(
         targetPinyin = "Péngyou shēngrì shíwǒ sòngle tāyì běnshū",
         targetTranslation = "Saat teman ulang tahun saya memberinya sebuah buku.",
         sentenceWithBlank = "Saat teman ulang tahun saya memberinya sebuah buku. (arti 送 = ________)",
-        options = listOf("mengantar", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("pergi ke luar negeri", "mengantar", "luar negeri", "berwisata"),
         correctAnswer = "mengantar",
         audioToSpeak = "朋友生日时我送了她一本书。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage7Part2Exercises = listOf(
         targetTranslation = "Saat teman ulang tahun saya memberinya sebuah buku.",
         targetHanzi = "朋友 生日 时我 送了 她一 本书",
         targetPinyin = "Péngyou shēngrì shíwǒ sòngle tāyì běnshū",
-        wordChips = listOf("朋友:Péngyou", "生日:shēngrì", "时我:shíwǒ", "送了:sòngle", "她一:tāyì", "本书:běnshū"),
+        wordChips = listOf("朋友:Péngyou", "她一:tāyì", "生日:shēngrì", "时我:shíwǒ", "本书:běnshū", "送了:sòngle"),
         correctAnswer = "朋友,生日,时我,送了,她一,本书",
         illustrationRes = 0,
         audioToSpeak = "朋友生日时我送了她一本书。"
@@ -278,7 +278,7 @@ val bab23Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong ambilkan paspor yang ada di atas meja sebentar.",
         targetHanzi = "请帮 我拿 一下 桌子上 的 护照",
         targetPinyin = "Qǐngbāng wǒná yíxià zhuōzishàng de hùzhào",
-        wordChips = listOf("请帮:Qǐngbāng", "我拿:wǒná", "一下:yíxià", "桌子上:zhuōzishàng", "的:de", "护照:hùzhào"),
+        wordChips = listOf("一下:yíxià", "请帮:Qǐngbāng", "我拿:wǒná", "桌子上:zhuōzishàng", "的:de", "护照:hùzhào"),
         correctAnswer = "请帮,我拿,一下,桌子上,的,护照",
         audioToSpeak = "请帮我拿一下桌子上的护照。"
     )

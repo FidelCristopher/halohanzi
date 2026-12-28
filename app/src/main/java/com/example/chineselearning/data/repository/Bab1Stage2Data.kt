@@ -117,7 +117,7 @@ val bab1Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒ shì dàxué xuéshēng",
         targetTranslation = "Saya adalah mahasiswa.",
         sentenceWithBlank = "Saya adalah mahasiswa. (arti 学生 = ________)",
-        options = listOf("pelajar", "halo", "Indonesia", "guru"),
+        options = listOf("guru", "pelajar", "Indonesia", "halo"),
         correctAnswer = "pelajar",
         audioToSpeak = "我是大学学生。"
     ),
@@ -128,7 +128,7 @@ val bab1Stage2Part1Exercises = listOf(
         targetTranslation = "Saya adalah mahasiswa.",
         targetHanzi = "我 是 大学 学生",
         targetPinyin = "Wǒ shì dàxué xuéshēng",
-        wordChips = listOf("我:Wǒ", "是:shì", "大学:dàxué", "学生:xuéshēng"),
+        wordChips = listOf("大学:dàxué", "学生:xuéshēng", "是:shì", "我:Wǒ"),
         correctAnswer = "我,是,大学,学生",
         illustrationRes = 0,
         audioToSpeak = "我是大学学生。"
@@ -140,7 +140,7 @@ val bab1Stage2Part1Exercises = listOf(
         targetTranslation = "Selamat pagi, Guru Wang.",
         targetHanzi = "王 老师 早上 好",
         targetPinyin = "Wáng lǎoshī zǎoshang hǎo",
-        wordChips = listOf("王:Wáng", "老师:lǎoshī", "早上:zǎoshang", "好:hǎo"),
+        wordChips = listOf("老师:lǎoshī", "王:Wáng", "好:hǎo", "早上:zǎoshang"),
         correctAnswer = "王,老师,早上,好",
         audioToSpeak = "王老师早上好。"
     )
@@ -255,7 +255,7 @@ val bab1Stage2Part2Exercises = listOf(
         targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
         targetTranslation = "Halo Guru, saya siswa baru.",
         sentenceWithBlank = "Halo Guru, saya siswa baru. (arti 学生 = ________)",
-        options = listOf("pelajar", "halo", "Indonesia", "guru"),
+        options = listOf("pelajar", "Indonesia", "halo", "guru"),
         correctAnswer = "pelajar",
         audioToSpeak = "老师好我是新学生。"
     ),
@@ -266,7 +266,7 @@ val bab1Stage2Part2Exercises = listOf(
         targetTranslation = "Halo Guru, saya siswa baru.",
         targetHanzi = "老师 好 我 是 新 学生",
         targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
-        wordChips = listOf("老师:Lǎoshī", "好:hǎo", "我:wǒ", "是:shì", "新:xīn", "学生:xuéshēng"),
+        wordChips = listOf("我:wǒ", "学生:xuéshēng", "是:shì", "新:xīn", "好:hǎo", "老师:Lǎoshī"),
         correctAnswer = "老师,好,我,是,新,学生",
         illustrationRes = 0,
         audioToSpeak = "老师好我是新学生。"
@@ -278,7 +278,7 @@ val bab1Stage2Part2Exercises = listOf(
         targetTranslation = "Guru Wang adalah guru bahasa Mandarin saya.",
         targetHanzi = "王 老师 是我 的 汉语 老师",
         targetPinyin = "Wáng lǎoshī shìwǒ de Hànyǔ lǎoshī",
-        wordChips = listOf("王:Wáng", "老师:lǎoshī", "是我:shìwǒ", "的:de", "汉语:Hànyǔ", "老师:lǎoshī"),
+        wordChips = listOf("王:Wáng", "是我:shìwǒ", "老师:lǎoshī", "老师:lǎoshī", "的:de", "汉语:Hànyǔ"),
         correctAnswer = "王,老师,是我,的,汉语,老师",
         audioToSpeak = "王老师是我的汉语老师。"
     )

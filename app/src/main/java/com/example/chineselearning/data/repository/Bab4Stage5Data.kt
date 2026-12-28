@@ -117,7 +117,7 @@ val bab4Stage5Part1Exercises = listOf(
         targetPinyin = "Xiànzài jǐ diǎn le",
         targetTranslation = "Sekarang pukul berapa?",
         sentenceWithBlank = "Sekarang pukul berapa? (arti 现在 = ________)",
-        options = listOf("sekarang", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "sekarang", "hari ini", "kemarin"),
         correctAnswer = "sekarang",
         audioToSpeak = "现在几点了。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage5Part1Exercises = listOf(
         targetTranslation = "Sekarang pukul berapa?",
         targetHanzi = "现在 几 点 了",
         targetPinyin = "Xiànzài jǐ diǎn le",
-        wordChips = listOf("现在:Xiànzài", "几:jǐ", "点:diǎn", "了:le"),
+        wordChips = listOf("了:le", "点:diǎn", "几:jǐ", "现在:Xiànzài"),
         correctAnswer = "现在,几,点,了",
         illustrationRes = 0,
         audioToSpeak = "现在几点了。"
@@ -140,7 +140,7 @@ val bab4Stage5Part1Exercises = listOf(
         targetTranslation = "Sekarang pukul delapan lewat sepuluh.",
         targetHanzi = "现在 八 点 十 分",
         targetPinyin = "Xiànzài bā diǎn shí fēn",
-        wordChips = listOf("现在:Xiànzài", "八:bā", "点:diǎn", "十:shí", "分:fēn"),
+        wordChips = listOf("点:diǎn", "十:shí", "分:fēn", "八:bā", "现在:Xiànzài"),
         correctAnswer = "现在,八,点,十,分",
         audioToSpeak = "现在八点十分。"
     )
@@ -255,7 +255,7 @@ val bab4Stage5Part2Exercises = listOf(
         targetPinyin = "Xiànzài jiǔdiǎn le wǒmen chūfā ba",
         targetTranslation = "Sekarang sudah pukul sembilan, yuk kita berangkat.",
         sentenceWithBlank = "Sekarang sudah pukul sembilan, yuk kita berangkat. (arti 点 = ________)",
-        options = listOf("jam", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "kemarin", "jam", "hari ini"),
         correctAnswer = "jam",
         audioToSpeak = "现在九点了我们出发吧。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage5Part2Exercises = listOf(
         targetTranslation = "Sekarang sudah pukul sembilan, yuk kita berangkat.",
         targetHanzi = "现在 九点 了 我们 出发 吧",
         targetPinyin = "Xiànzài jiǔdiǎn le wǒmen chūfā ba",
-        wordChips = listOf("现在:Xiànzài", "九点:jiǔdiǎn", "了:le", "我们:wǒmen", "出发:chūfā", "吧:ba"),
+        wordChips = listOf("九点:jiǔdiǎn", "了:le", "我们:wǒmen", "吧:ba", "出发:chūfā", "现在:Xiànzài"),
         correctAnswer = "现在,九点,了,我们,出发,吧",
         illustrationRes = 0,
         audioToSpeak = "现在九点了我们出发吧。"
@@ -278,7 +278,7 @@ val bab4Stage5Part2Exercises = listOf(
         targetTranslation = "Kereta api berangkat pukul sepuluh lewat dua puluh.",
         targetHanzi = "火车 十 点 二十 分 开车",
         targetPinyin = "Huǒchē shí diǎn èrshí fēn kāichē",
-        wordChips = listOf("火车:Huǒchē", "十:shí", "点:diǎn", "二十:èrshí", "分:fēn", "开车:kāichē"),
+        wordChips = listOf("分:fēn", "火车:Huǒchē", "点:diǎn", "二十:èrshí", "开车:kāichē", "十:shí"),
         correctAnswer = "火车,十,点,二十,分,开车",
         audioToSpeak = "火车十点二十分开车。"
     )

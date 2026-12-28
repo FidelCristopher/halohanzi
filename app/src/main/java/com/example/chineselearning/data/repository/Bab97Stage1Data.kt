@@ -255,7 +255,7 @@ val bab97Stage1Part2Exercises = listOf(
         targetTranslation = "Perubahan masyarakat sekarang sungguh cepat.",
         targetHanzi = "现在 社会 变化 真 快。",
         targetPinyin = "Xiànzài shèhuì biànhuà zhēn kuài.",
-        wordChips = listOf("现在:Xiànzài", "社会:shèhuì", "变化:biànhuà", "真:zhēn", "快。:kuài."),
+        wordChips = listOf("社会:shèhuì", "真:zhēn", "快。:kuài.", "现在:Xiànzài", "变化:biànhuà"),
         correctAnswer = "现在,社会,变化,真,快。",
         illustrationRes = 0,
         audioToSpeak = "现在社会变化真快。"
@@ -268,7 +268,7 @@ val bab97Stage1Part2Exercises = listOf(
         targetTranslation = "Di sekitar sekolah kami ada banyak toko.",
         targetHanzi = "我们 学校 周围 有 很多 店。",
         targetPinyin = "Wǒmen xuéxiào zhōuwéi yǒu hěnduō diàn.",
-        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "周围:zhōuwéi", "有:yǒu", "很多:hěnduō", "店。:diàn."),
+        wordChips = listOf("学校:xuéxiào", "店。:diàn.", "周围:zhōuwéi", "我们:Wǒmen", "有:yǒu", "很多:hěnduō"),
         correctAnswer = "我们,学校,周围,有,很多,店。",
         audioToSpeak = "我们学校周围有很多店。"
     )

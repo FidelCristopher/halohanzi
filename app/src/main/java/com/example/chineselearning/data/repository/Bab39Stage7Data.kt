@@ -117,7 +117,7 @@ val bab39Stage7Part1Exercises = listOf(
         targetPinyin = "Zhù dàjiā jiérì kuàilè",
         targetTranslation = "Selamat hari raya untuk semuanya.",
         sentenceWithBlank = "Selamat hari raya untuk semuanya. (arti 过节 = ________)",
-        options = listOf("merayakan festival", "hotel", "paspor", "wisatawan"),
+        options = listOf("merayakan festival", "paspor", "wisatawan", "hotel"),
         correctAnswer = "merayakan festival",
         audioToSpeak = "祝大家节日快乐。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage7Part1Exercises = listOf(
         targetTranslation = "Selamat hari raya untuk semuanya.",
         targetHanzi = "祝 大家 节日 快乐",
         targetPinyin = "Zhù dàjiā jiérì kuàilè",
-        wordChips = listOf("祝:Zhù", "大家:dàjiā", "节日:jiérì", "快乐:kuàilè"),
+        wordChips = listOf("节日:jiérì", "祝:Zhù", "大家:dàjiā", "快乐:kuàilè"),
         correctAnswer = "祝,大家,节日,快乐",
         illustrationRes = 0,
         audioToSpeak = "祝大家节日快乐。"
@@ -140,7 +140,7 @@ val bab39Stage7Part1Exercises = listOf(
         targetTranslation = "Saat hari raya berkumpul sekeluarga paling membahagiakan.",
         targetHanzi = "过节时 全家 团聚 最 开心",
         targetPinyin = "Guòjiéshí quánjiā tuánjù zuì kāixīn",
-        wordChips = listOf("过节时:Guòjiéshí", "全家:quánjiā", "团聚:tuánjù", "最:zuì", "开心:kāixīn"),
+        wordChips = listOf("全家:quánjiā", "团聚:tuánjù", "最:zuì", "过节时:Guòjiéshí", "开心:kāixīn"),
         correctAnswer = "过节时,全家,团聚,最,开心",
         audioToSpeak = "过节时全家团聚最开心。"
     )
@@ -255,7 +255,7 @@ val bab39Stage7Part2Exercises = listOf(
         targetPinyin = "Měiféngchuántǒng jiérì jiētóuxiàngwěi dōuguàmǎnle xǐqìngdehóng dēnglong",
         targetTranslation = "Setiap hari raya tradisional sepanjang jalan dihiasi lampion merah meriah.",
         sentenceWithBlank = "Setiap hari raya tradisional sepanjang jalan dihiasi lampion merah meriah. (arti 过节 = ________)",
-        options = listOf("merayakan festival", "hotel", "paspor", "wisatawan"),
+        options = listOf("hotel", "paspor", "merayakan festival", "wisatawan"),
         correctAnswer = "merayakan festival",
         audioToSpeak = "每逢传统节日街头巷尾都挂满了喜庆的红灯笼。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage7Part2Exercises = listOf(
         targetTranslation = "Setiap hari raya tradisional sepanjang jalan dihiasi lampion merah meriah.",
         targetHanzi = "每逢传统 节日 街头巷尾 都挂满了 喜庆的红 灯笼",
         targetPinyin = "Měiféngchuántǒng jiérì jiētóuxiàngwěi dōuguàmǎnle xǐqìngdehóng dēnglong",
-        wordChips = listOf("每逢传统:Měiféngchuántǒng", "节日:jiérì", "街头巷尾:jiētóuxiàngwěi", "都挂满了:dōuguàmǎnle", "喜庆的红:xǐqìngdehóng", "灯笼:dēnglong"),
+        wordChips = listOf("喜庆的红:xǐqìngdehóng", "灯笼:dēnglong", "每逢传统:Měiféngchuántǒng", "节日:jiérì", "街头巷尾:jiētóuxiàngwěi", "都挂满了:dōuguàmǎnle"),
         correctAnswer = "每逢传统,节日,街头巷尾,都挂满了,喜庆的红,灯笼",
         illustrationRes = 0,
         audioToSpeak = "每逢传统节日街头巷尾都挂满了喜庆的红灯笼。"
@@ -278,7 +278,7 @@ val bab39Stage7Part2Exercises = listOf(
         targetTranslation = "Sesibuk apa pun bekerja, saat hari raya tetap sempatkan waktu menemani orang tua.",
         targetHanzi = "无论工作 多忙过节 总要抽出 时间 陪陪 父母",
         targetPinyin = "Wúlùngōngzuò duōmángguòjié zǒngyàochōuchū shíjiān péipei fùmǔ",
-        wordChips = listOf("无论工作:Wúlùngōngzuò", "多忙过节:duōmángguòjié", "总要抽出:zǒngyàochōuchū", "时间:shíjiān", "陪陪:péipei", "父母:fùmǔ"),
+        wordChips = listOf("时间:shíjiān", "无论工作:Wúlùngōngzuò", "父母:fùmǔ", "总要抽出:zǒngyàochōuchū", "多忙过节:duōmángguòjié", "陪陪:péipei"),
         correctAnswer = "无论工作,多忙过节,总要抽出,时间,陪陪,父母",
         audioToSpeak = "无论工作多忙过节总要抽出时间陪陪父母。"
     )

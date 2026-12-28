@@ -134,7 +134,7 @@ val bab85Stage4Part1Exercises = listOf(
         targetTranslation = "Di dalam hutan ada banyak pohon.",
         targetHanzi = "森林 里 有 很多 树。",
         targetPinyin = "Sēnlín lǐ yǒu hěnduō shù.",
-        wordChips = listOf("森林:Sēnlín", "里:lǐ", "有:yǒu", "很多:hěnduō", "树。:shù."),
+        wordChips = listOf("有:yǒu", "森林:Sēnlín", "树。:shù.", "里:lǐ", "很多:hěnduō"),
         correctAnswer = "森林,里,有,很多,树。",
         audioToSpeak = "森林里有很多树。"
     )
@@ -255,7 +255,7 @@ val bab85Stage4Part2Exercises = listOf(
         targetTranslation = "Air sungai besar ini sangat jernih.",
         targetHanzi = "这条 江 的 水 非常 清澈。",
         targetPinyin = "Zhètiáo jiāng de shuǐ fēicháng qīngchè.",
-        wordChips = listOf("这条:Zhètiáo", "江:jiāng", "的:de", "水:shuǐ", "非常:fēicháng", "清澈。:qīngchè."),
+        wordChips = listOf("这条:Zhètiáo", "江:jiāng", "水:shuǐ", "的:de", "非常:fēicháng", "清澈。:qīngchè."),
         correctAnswer = "这条,江,的,水,非常,清澈。",
         illustrationRes = 0,
         audioToSpeak = "这条江的水非常清澈。"
@@ -268,7 +268,7 @@ val bab85Stage4Part2Exercises = listOf(
         targetTranslation = "Kita harus melindungi lautan dan hutan.",
         targetHanzi = "我们 要 保护 海洋 和 森林。",
         targetPinyin = "Wǒmen yào bǎohù hǎiyáng hé sēnlín.",
-        wordChips = listOf("我们:Wǒmen", "要:yào", "保护:bǎohù", "海洋:hǎiyáng", "和:hé", "森林。:sēnlín."),
+        wordChips = listOf("要:yào", "海洋:hǎiyáng", "我们:Wǒmen", "保护:bǎohù", "和:hé", "森林。:sēnlín."),
         correctAnswer = "我们,要,保护,海洋,和,森林。",
         audioToSpeak = "我们要保护海洋和森林。"
     )

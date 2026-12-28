@@ -134,7 +134,7 @@ val bab62Stage4Part1Exercises = listOf(
         targetTranslation = "Fakta membuktikan dia benar.",
         targetHanzi = "事实 证明 他 对 了。",
         targetPinyin = "Shìshí zhèngmíng tā duì le.",
-        wordChips = listOf("事实:Shìshí", "证明:zhèngmíng", "他:tā", "对:duì", "了。:le."),
+        wordChips = listOf("证明:zhèngmíng", "对:duì", "事实:Shìshí", "他:tā", "了。:le."),
         correctAnswer = "事实,证明,他,对,了。",
         audioToSpeak = "事实证明他对了。"
     )
@@ -255,7 +255,7 @@ val bab62Stage4Part2Exercises = listOf(
         targetTranslation = "Dia akhirnya mencapai targetnya sendiri.",
         targetHanzi = "他 终于 达到 自己 的 目标。",
         targetPinyin = "Tā zhōngyú dádào zìjǐ de mùbiāo.",
-        wordChips = listOf("他:Tā", "终于:zhōngyú", "达到:dádào", "自己:zìjǐ", "的:de", "目标。:mùbiāo."),
+        wordChips = listOf("自己:zìjǐ", "终于:zhōngyú", "他:Tā", "达到:dádào", "目标。:mùbiāo.", "的:de"),
         correctAnswer = "他,终于,达到,自己,的,目标。",
         illustrationRes = 0,
         audioToSpeak = "他终于达到自己的目标。"
@@ -268,7 +268,7 @@ val bab62Stage4Part2Exercises = listOf(
         targetTranslation = "Saya perlu membuat surat keterangan belajar.",
         targetHanzi = "我 需要 开 一份 学习 证明。",
         targetPinyin = "Wǒ xūyào kāi yífèn xuéxí zhèngmíng.",
-        wordChips = listOf("我:Wǒ", "需要:xūyào", "开:kāi", "一份:yífèn", "学习:xuéxí", "证明。:zhèngmíng."),
+        wordChips = listOf("一份:yífèn", "学习:xuéxí", "需要:xūyào", "我:Wǒ", "证明。:zhèngmíng.", "开:kāi"),
         correctAnswer = "我,需要,开,一份,学习,证明。",
         audioToSpeak = "我需要开一份学习证明。"
     )

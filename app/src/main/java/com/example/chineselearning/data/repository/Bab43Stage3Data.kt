@@ -117,7 +117,7 @@ val bab43Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
         targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
         sentenceWithBlank = "Saya sudah mengirimkan sepucuk email kepadamu. (arti 封 = ________)",
-        options = listOf("pucuk (surat", "situs web", "buku elektronik", "headphone"),
+        options = listOf("buku elektronik", "pucuk (surat", "situs web", "headphone"),
         correctAnswer = "pucuk (surat",
         audioToSpeak = "我给你发了封邮件。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
         targetHanzi = "我给 你发 了 封 邮件",
         targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
-        wordChips = listOf("我给:Wǒgěi", "你发:nǐfā", "了:le", "封:fēng", "邮件:yóujiàn"),
+        wordChips = listOf("你发:nǐfā", "邮件:yóujiàn", "了:le", "我给:Wǒgěi", "封:fēng"),
         correctAnswer = "我给,你发,了,封,邮件",
         illustrationRes = 0,
         audioToSpeak = "我给你发了封邮件。"
@@ -140,7 +140,7 @@ val bab43Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan periksa kotak masuk email kerjamu.",
         targetHanzi = "请 查收 你的 工作 邮箱",
         targetPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
-        wordChips = listOf("请:Qǐng", "查收:cháshōu", "你的:nǐde", "工作:gōngzuò", "邮箱:yóuxiāng"),
+        wordChips = listOf("请:Qǐng", "邮箱:yóuxiāng", "工作:gōngzuò", "你的:nǐde", "查收:cháshōu"),
         correctAnswer = "请,查收,你的,工作,邮箱",
         audioToSpeak = "请查收你的工作邮箱。"
     )
@@ -255,7 +255,7 @@ val bab43Stage3Part2Exercises = listOf(
         targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
         targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
         sentenceWithBlank = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda. (arti 邮件 = ________)",
-        options = listOf("email", "situs web", "buku elektronik", "headphone"),
+        options = listOf("headphone", "situs web", "email", "buku elektronik"),
         correctAnswer = "email",
         audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage3Part2Exercises = listOf(
         targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
         targetHanzi = "合同附件 已经通过 邮件发到 您的 邮箱 里了",
         targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
-        wordChips = listOf("合同附件:Hétongfùjiàn", "已经通过:yǐjīngtōngguò", "邮件发到:yóujiànfādào", "您的:nínde", "邮箱:yóuxiāng", "里了:lǐle"),
+        wordChips = listOf("里了:lǐle", "合同附件:Hétongfùjiàn", "已经通过:yǐjīngtōngguò", "邮件发到:yóujiànfādào", "您的:nínde", "邮箱:yóuxiāng"),
         correctAnswer = "合同附件,已经通过,邮件发到,您的,邮箱,里了",
         illustrationRes = 0,
         audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"
@@ -278,7 +278,7 @@ val bab43Stage3Part2Exercises = listOf(
         targetTranslation = "Setiap pagi sampai kantor hal pertama adalah merapikan inbox dan membalas email.",
         targetHanzi = "每天 早上到 公司第一 件事就是 整理邮箱 回复邮件",
         targetPinyin = "Měitiān zǎoshangdào gōngsīdìyī jiànshìjiùshì zhěnglǐyóuxiāng huífùyóujiàn",
-        wordChips = listOf("每天:Měitiān", "早上到:zǎoshangdào", "公司第一:gōngsīdìyī", "件事就是:jiànshìjiùshì", "整理邮箱:zhěnglǐyóuxiāng", "回复邮件:huífùyóujiàn"),
+        wordChips = listOf("整理邮箱:zhěnglǐyóuxiāng", "回复邮件:huífùyóujiàn", "每天:Měitiān", "件事就是:jiànshìjiùshì", "公司第一:gōngsīdìyī", "早上到:zǎoshangdào"),
         correctAnswer = "每天,早上到,公司第一,件事就是,整理邮箱,回复邮件",
         audioToSpeak = "每天早上到公司第一件事就是整理邮箱回复邮件。"
     )

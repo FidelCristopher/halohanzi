@@ -117,7 +117,7 @@ val bab2Stage1Part1Exercises = listOf(
         targetPinyin = "Tā shì wǒ tóngxué",
         targetTranslation = "Dia adalah teman sekelas saya.",
         sentenceWithBlank = "Dia adalah teman sekelas saya. (arti 同学 = ________)",
-        options = listOf("teman sekelas", "teman", "akhiran jamak", "pacar laki-laki"),
+        options = listOf("teman", "teman sekelas", "akhiran jamak", "pacar laki-laki"),
         correctAnswer = "teman sekelas",
         audioToSpeak = "他是我同学。"
     ),
@@ -128,7 +128,7 @@ val bab2Stage1Part1Exercises = listOf(
         targetTranslation = "Dia adalah teman sekelas saya.",
         targetHanzi = "他 是 我 同学",
         targetPinyin = "Tā shì wǒ tóngxué",
-        wordChips = listOf("他:Tā", "是:shì", "我:wǒ", "同学:tóngxué"),
+        wordChips = listOf("他:Tā", "同学:tóngxué", "我:wǒ", "是:shì"),
         correctAnswer = "他,是,我,同学",
         illustrationRes = 0,
         audioToSpeak = "他是我同学。"
@@ -140,7 +140,7 @@ val bab2Stage1Part1Exercises = listOf(
         targetTranslation = "Kami adalah sahabat baik.",
         targetHanzi = "我们 是 好 朋友",
         targetPinyin = "Wǒmen shì hǎo péngyou",
-        wordChips = listOf("我们:Wǒmen", "是:shì", "好:hǎo", "朋友:péngyou"),
+        wordChips = listOf("好:hǎo", "是:shì", "我们:Wǒmen", "朋友:péngyou"),
         correctAnswer = "我们,是,好,朋友",
         audioToSpeak = "我们是好朋友。"
     )
@@ -255,7 +255,7 @@ val bab2Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèwèi shì wǒ de dàxué tóngxué",
         targetTranslation = "Ini adalah teman sekampus saya.",
         sentenceWithBlank = "Ini adalah teman sekampus saya. (arti 同学 = ________)",
-        options = listOf("teman sekelas", "teman", "akhiran jamak", "pacar laki-laki"),
+        options = listOf("akhiran jamak", "teman", "pacar laki-laki", "teman sekelas"),
         correctAnswer = "teman sekelas",
         audioToSpeak = "这位是我的大学同学。"
     ),
@@ -266,7 +266,7 @@ val bab2Stage1Part2Exercises = listOf(
         targetTranslation = "Ini adalah teman sekampus saya.",
         targetHanzi = "这位 是 我 的 大学 同学",
         targetPinyin = "Zhèwèi shì wǒ de dàxué tóngxué",
-        wordChips = listOf("这位:Zhèwèi", "是:shì", "我:wǒ", "的:de", "大学:dàxué", "同学:tóngxué"),
+        wordChips = listOf("的:de", "大学:dàxué", "这位:Zhèwèi", "同学:tóngxué", "是:shì", "我:wǒ"),
         correctAnswer = "这位,是,我,的,大学,同学",
         illustrationRes = 0,
         audioToSpeak = "这位是我的大学同学。"
@@ -278,7 +278,7 @@ val bab2Stage1Part2Exercises = listOf(
         targetTranslation = "Dia teman sekelas sekaligus sahabat baik saya.",
         targetHanzi = "他既是 我 同学 也是 好 朋友",
         targetPinyin = "Tājìshì wǒ tóngxué yěshì hǎo péngyou",
-        wordChips = listOf("他既是:Tājìshì", "我:wǒ", "同学:tóngxué", "也是:yěshì", "好:hǎo", "朋友:péngyou"),
+        wordChips = listOf("也是:yěshì", "我:wǒ", "同学:tóngxué", "他既是:Tājìshì", "好:hǎo", "朋友:péngyou"),
         correctAnswer = "他既是,我,同学,也是,好,朋友",
         audioToSpeak = "他既是我同学也是好朋友。"
     )

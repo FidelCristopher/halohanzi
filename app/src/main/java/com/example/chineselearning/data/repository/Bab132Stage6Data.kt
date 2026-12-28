@@ -134,7 +134,7 @@ val bab132Stage6Part1Exercises = listOf(
         targetTranslation = "Anak-anak suka menonton kartun.",
         targetHanzi = "孩子 喜欢 看 动画。",
         targetPinyin = "Háizi xǐhuan kàn dònghuà.",
-        wordChips = listOf("孩子:Háizi", "喜欢:xǐhuan", "看:kàn", "动画。:dònghuà."),
+        wordChips = listOf("孩子:Háizi", "看:kàn", "喜欢:xǐhuan", "动画。:dònghuà."),
         correctAnswer = "孩子,喜欢,看,动画。",
         audioToSpeak = "孩子喜欢看动画。"
     )
@@ -268,7 +268,7 @@ val bab132Stage6Part2Exercises = listOf(
         targetTranslation = "Jika ada yang tidak paham bisa bertanya pada guru.",
         targetHanzi = "有不懂 的 问题 可以 请教 老师。",
         targetPinyin = "Yǒubùdǒng de wèntí kěyǐ qǐngjiào lǎoshī.",
-        wordChips = listOf("有不懂:Yǒubùdǒng", "的:de", "问题:wèntí", "可以:kěyǐ", "请教:qǐngjiào", "老师。:lǎoshī."),
+        wordChips = listOf("问题:wèntí", "请教:qǐngjiào", "的:de", "可以:kěyǐ", "有不懂:Yǒubùdǒng", "老师。:lǎoshī."),
         correctAnswer = "有不懂,的,问题,可以,请教,老师。",
         audioToSpeak = "有不懂的问题可以请教老师。"
     )

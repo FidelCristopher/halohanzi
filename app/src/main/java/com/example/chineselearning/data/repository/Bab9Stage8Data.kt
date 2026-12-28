@@ -117,7 +117,7 @@ val bab9Stage8Part1Exercises = listOf(
         targetPinyin = "Nǐ xǐhuan nǎge yánsè",
         targetTranslation = "Kamu suka warna yang mana?",
         sentenceWithBlank = "Kamu suka warna yang mana? (arti 哪个 = ________)",
-        options = listOf("yang mana", "atas", "bawah", "dalam"),
+        options = listOf("dalam", "atas", "bawah", "yang mana"),
         correctAnswer = "yang mana",
         audioToSpeak = "你喜欢哪个颜色。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage8Part1Exercises = listOf(
         targetTranslation = "Kamu suka warna yang mana?",
         targetHanzi = "你 喜欢 哪个 颜色",
         targetPinyin = "Nǐ xǐhuan nǎge yánsè",
-        wordChips = listOf("你:Nǐ", "喜欢:xǐhuan", "哪个:nǎge", "颜色:yánsè"),
+        wordChips = listOf("你:Nǐ", "颜色:yánsè", "哪个:nǎge", "喜欢:xǐhuan"),
         correctAnswer = "你,喜欢,哪个,颜色",
         illustrationRes = 0,
         audioToSpeak = "你喜欢哪个颜色。"
@@ -140,7 +140,7 @@ val bab9Stage8Part1Exercises = listOf(
         targetTranslation = "Saya sudah sampai di rumah.",
         targetHanzi = "我 已经 到 家 了",
         targetPinyin = "Wǒ yǐjīng dào jiā le",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "到:dào", "家:jiā", "了:le"),
+        wordChips = listOf("到:dào", "我:Wǒ", "家:jiā", "已经:yǐjīng", "了:le"),
         correctAnswer = "我,已经,到,家,了",
         audioToSpeak = "我已经到家了。"
     )
@@ -255,7 +255,7 @@ val bab9Stage8Part2Exercises = listOf(
         targetPinyin = "Zhèliǎng gèbāo nǐ juéde nǎge hǎokàn",
         targetTranslation = "Dari kedua tas ini menurutmu mana yang bagus?",
         sentenceWithBlank = "Dari kedua tas ini menurutmu mana yang bagus? (arti 哪个 = ________)",
-        options = listOf("yang mana", "atas", "bawah", "dalam"),
+        options = listOf("atas", "bawah", "dalam", "yang mana"),
         correctAnswer = "yang mana",
         audioToSpeak = "这两个包你觉得哪个好看。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage8Part2Exercises = listOf(
         targetTranslation = "Dari kedua tas ini menurutmu mana yang bagus?",
         targetHanzi = "这两 个包 你 觉得 哪个 好看",
         targetPinyin = "Zhèliǎng gèbāo nǐ juéde nǎge hǎokàn",
-        wordChips = listOf("这两:Zhèliǎng", "个包:gèbāo", "你:nǐ", "觉得:juéde", "哪个:nǎge", "好看:hǎokàn"),
+        wordChips = listOf("你:nǐ", "个包:gèbāo", "觉得:juéde", "这两:Zhèliǎng", "哪个:nǎge", "好看:hǎokàn"),
         correctAnswer = "这两,个包,你,觉得,哪个,好看",
         illustrationRes = 0,
         audioToSpeak = "这两个包你觉得哪个好看。"
@@ -278,7 +278,7 @@ val bab9Stage8Part2Exercises = listOf(
         targetTranslation = "Naik MRT setengah jam langsung sampai di kantor.",
         targetHanzi = "坐地铁 半 小时 就到 公司 了",
         targetPinyin = "Zuòdìtiě bàn xiǎoshí jiùdào gōngsī le",
-        wordChips = listOf("坐地铁:Zuòdìtiě", "半:bàn", "小时:xiǎoshí", "就到:jiùdào", "公司:gōngsī", "了:le"),
+        wordChips = listOf("坐地铁:Zuòdìtiě", "公司:gōngsī", "小时:xiǎoshí", "就到:jiùdào", "半:bàn", "了:le"),
         correctAnswer = "坐地铁,半,小时,就到,公司,了",
         audioToSpeak = "坐地铁半小时就到公司了。"
     )

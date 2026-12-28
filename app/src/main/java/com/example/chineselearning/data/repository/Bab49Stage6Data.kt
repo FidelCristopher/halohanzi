@@ -117,7 +117,7 @@ val bab49Stage6Part1Exercises = listOf(
         targetPinyin = "Jīntiān de wǎnxiá měijí le",
         targetTranslation = "Awan senja hari ini amat sangat indah.",
         sentenceWithBlank = "Awan senja hari ini amat sangat indah. (arti 极 = ________)",
-        options = listOf("amat sangat", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("angin", "sejuk", "amat sangat", "bertiup kencang"),
         correctAnswer = "amat sangat",
         audioToSpeak = "今天的晚霞美极了。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage6Part1Exercises = listOf(
         targetTranslation = "Awan senja hari ini amat sangat indah.",
         targetHanzi = "今天 的 晚霞 美极 了",
         targetPinyin = "Jīntiān de wǎnxiá měijí le",
-        wordChips = listOf("今天:Jīntiān", "的:de", "晚霞:wǎnxiá", "美极:měijí", "了:le"),
+        wordChips = listOf("美极:měijí", "今天:Jīntiān", "的:de", "了:le", "晚霞:wǎnxiá"),
         correctAnswer = "今天,的,晚霞,美极,了",
         illustrationRes = 0,
         audioToSpeak = "今天的晚霞美极了。"
@@ -140,7 +140,7 @@ val bab49Stage6Part1Exercises = listOf(
         targetTranslation = "Jaket ini dipakai terasa cukup hangat.",
         targetHanzi = "这件 外套穿 起来 挺 暖和",
         targetPinyin = "Zhèjiàn wàitàochuān qǐlái tǐng nuǎnhuo",
-        wordChips = listOf("这件:Zhèjiàn", "外套穿:wàitàochuān", "起来:qǐlái", "挺:tǐng", "暖和:nuǎnhuo"),
+        wordChips = listOf("暖和:nuǎnhuo", "挺:tǐng", "这件:Zhèjiàn", "起来:qǐlái", "外套穿:wàitàochuān"),
         correctAnswer = "这件,外套穿,起来,挺,暖和",
         audioToSpeak = "这件外套穿起来挺暖和。"
     )
@@ -255,7 +255,7 @@ val bab49Stage6Part2Exercises = listOf(
         targetPinyin = "Yǔhòudekōngqì biàndegèng qīngxīnle yuǎnchùde shānfēngqīngxī jíle",
         targetTranslation = "Udara seusai hujan menjadi makin segar, puncak gunung di kejauhan sangat jelas.",
         sentenceWithBlank = "Udara seusai hujan menjadi makin segar, puncak gunung di kejauhan sangat jelas. (arti 挺 = ________)",
-        options = listOf("cukup", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("angin", "sejuk", "bertiup kencang", "cukup"),
         correctAnswer = "cukup",
         audioToSpeak = "雨后的空气变得更清新了远处的山峰清晰极了。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage6Part2Exercises = listOf(
         targetTranslation = "Udara seusai hujan menjadi makin segar, puncak gunung di kejauhan sangat jelas.",
         targetHanzi = "雨后的空气 变得更 清新了 远处的 山峰清晰 极了",
         targetPinyin = "Yǔhòudekōngqì biàndegèng qīngxīnle yuǎnchùde shānfēngqīngxī jíle",
-        wordChips = listOf("雨后的空气:Yǔhòudekōngqì", "变得更:biàndegèng", "清新了:qīngxīnle", "远处的:yuǎnchùde", "山峰清晰:shānfēngqīngxī", "极了:jíle"),
+        wordChips = listOf("山峰清晰:shānfēngqīngxī", "清新了:qīngxīnle", "极了:jíle", "雨后的空气:Yǔhòudekōngqì", "变得更:biàndegèng", "远处的:yuǎnchùde"),
         correctAnswer = "雨后的空气,变得更,清新了,远处的,山峰清晰,极了",
         illustrationRes = 0,
         audioToSpeak = "雨后的空气变得更清新了远处的山峰清晰极了。"
@@ -278,7 +278,7 @@ val bab49Stage6Part2Exercises = listOf(
         targetTranslation = "Meskipun hari ini cukup dingin, di dalam rumah ada pemanas jadi tetap nyaman.",
         targetHanzi = "虽然今天 挺冷但 屋里开了 暖气待着 还是很 舒服的",
         targetPinyin = "Suīránjīntiān tǐnglěngdàn wūlǐkāile nuǎnqìdāizhe háishìhěn shūfude",
-        wordChips = listOf("虽然今天:Suīránjīntiān", "挺冷但:tǐnglěngdàn", "屋里开了:wūlǐkāile", "暖气待着:nuǎnqìdāizhe", "还是很:háishìhěn", "舒服的:shūfude"),
+        wordChips = listOf("舒服的:shūfude", "暖气待着:nuǎnqìdāizhe", "屋里开了:wūlǐkāile", "挺冷但:tǐnglěngdàn", "虽然今天:Suīránjīntiān", "还是很:háishìhěn"),
         correctAnswer = "虽然今天,挺冷但,屋里开了,暖气待着,还是很,舒服的",
         audioToSpeak = "虽然今天挺冷但屋里开了暖气待着还是很舒服的。"
     )

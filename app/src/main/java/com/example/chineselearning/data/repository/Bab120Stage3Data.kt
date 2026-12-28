@@ -133,7 +133,7 @@ val bab120Stage3Part1Exercises = listOf(
         targetTranslation = "Adik laki-laki memecahkan gelas.",
         targetHanzi = "弟弟 打破 了 杯子。",
         targetPinyin = "Dìdi dǎpò le bēizi.",
-        wordChips = listOf("弟弟:Dìdi", "打破:dǎpò", "了:le", "杯子。:bēizi."),
+        wordChips = listOf("打破:dǎpò", "弟弟:Dìdi", "杯子。:bēizi.", "了:le"),
         correctAnswer = "弟弟,打破,了,杯子。",
         audioToSpeak = "弟弟打破了杯子。"
     )
@@ -223,7 +223,7 @@ val bab120Stage3Part2Exercises = listOf(
         targetTranslation = "Dia memecahkan rekor lari sekolah.",
         targetHanzi = "他 打破 了 学校的 跑步 记录。",
         targetPinyin = "Tā dǎpò le xuéxiàode pǎobù jìlù.",
-        wordChips = listOf("他:Tā", "打破:dǎpò", "了:le", "学校的:xuéxiàode", "跑步:pǎobù", "记录。:jìlù."),
+        wordChips = listOf("学校的:xuéxiàode", "记录。:jìlù.", "了:le", "他:Tā", "打破:dǎpò", "跑步:pǎobù"),
         correctAnswer = "他,打破,了,学校的,跑步,记录。",
         illustrationRes = 0,
         audioToSpeak = "他打破了学校的跑步记录。"
@@ -236,7 +236,7 @@ val bab120Stage3Part2Exercises = listOf(
         targetTranslation = "Suara dering telepon tiba-tiba menyela obrolan kami.",
         targetHanzi = "电话 铃声 突然 打断了 我们的 谈话。",
         targetPinyin = "Diànhuà língshēng tūrán dǎduànle wǒmende tánhuà.",
-        wordChips = listOf("电话:Diànhuà", "铃声:língshēng", "突然:tūrán", "打断了:dǎduànle", "我们的:wǒmende", "谈话。:tánhuà."),
+        wordChips = listOf("我们的:wǒmende", "电话:Diànhuà", "突然:tūrán", "打断了:dǎduànle", "谈话。:tánhuà.", "铃声:língshēng"),
         correctAnswer = "电话,铃声,突然,打断了,我们的,谈话。",
         audioToSpeak = "电话铃声突然打断了我们的谈话。"
     )

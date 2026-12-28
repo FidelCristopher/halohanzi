@@ -117,7 +117,7 @@ val bab25Stage3Part1Exercises = listOf(
         targetPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
         targetTranslation = "Pertandingan sepak bola semalam sungguh seru.",
         sentenceWithBlank = "Pertandingan sepak bola semalam sungguh seru. (arti 足球 = ________)",
-        options = listOf("sepak bola", "olahraga", "berlari", "lari pagi"),
+        options = listOf("olahraga", "sepak bola", "berlari", "lari pagi"),
         correctAnswer = "sepak bola",
         audioToSpeak = "昨晚的足球赛真精彩。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage3Part1Exercises = listOf(
         targetTranslation = "Pertandingan sepak bola semalam sungguh seru.",
         targetHanzi = "昨晚 的 足球赛 真 精彩",
         targetPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
-        wordChips = listOf("昨晚:Zuówǎn", "的:de", "足球赛:zúqiúsài", "真:zhēn", "精彩:jīngcǎi"),
+        wordChips = listOf("精彩:jīngcǎi", "昨晚:Zuówǎn", "足球赛:zúqiúsài", "真:zhēn", "的:de"),
         correctAnswer = "昨晚,的,足球赛,真,精彩",
         illustrationRes = 0,
         audioToSpeak = "昨晚的足球赛真精彩。"
@@ -140,7 +140,7 @@ val bab25Stage3Part1Exercises = listOf(
         targetTranslation = "Kakak sangat pandai main basket.",
         targetHanzi = "哥哥 很 会 打 篮球",
         targetPinyin = "Gēge hěn huì dǎ lánqiú",
-        wordChips = listOf("哥哥:Gēge", "很:hěn", "会:huì", "打:dǎ", "篮球:lánqiú"),
+        wordChips = listOf("哥哥:Gēge", "很:hěn", "篮球:lánqiú", "打:dǎ", "会:huì"),
         correctAnswer = "哥哥,很,会,打,篮球",
         audioToSpeak = "哥哥很会打篮球。"
     )
@@ -255,7 +255,7 @@ val bab25Stage3Part2Exercises = listOf(
         targetPinyin = "Zúqiúshì quánshìjiè zuìshòu huānyíngde yùndòng zhīyī",
         targetTranslation = "Sepak bola adalah salah satu olahraga paling populer di dunia.",
         sentenceWithBlank = "Sepak bola adalah salah satu olahraga paling populer di dunia. (arti 足球 = ________)",
-        options = listOf("sepak bola", "olahraga", "berlari", "lari pagi"),
+        options = listOf("lari pagi", "sepak bola", "olahraga", "berlari"),
         correctAnswer = "sepak bola",
         audioToSpeak = "足球是全世界最受欢迎的运动之一。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage3Part2Exercises = listOf(
         targetTranslation = "Sepak bola adalah salah satu olahraga paling populer di dunia.",
         targetHanzi = "足球是 全世界 最受 欢迎的 运动 之一",
         targetPinyin = "Zúqiúshì quánshìjiè zuìshòu huānyíngde yùndòng zhīyī",
-        wordChips = listOf("足球是:Zúqiúshì", "全世界:quánshìjiè", "最受:zuìshòu", "欢迎的:huānyíngde", "运动:yùndòng", "之一:zhīyī"),
+        wordChips = listOf("最受:zuìshòu", "运动:yùndòng", "之一:zhīyī", "欢迎的:huānyíngde", "全世界:quánshìjiè", "足球是:Zúqiúshì"),
         correctAnswer = "足球是,全世界,最受,欢迎的,运动,之一",
         illustrationRes = 0,
         audioToSpeak = "足球是全世界最受欢迎的运动之一。"
@@ -278,7 +278,7 @@ val bab25Stage3Part2Exercises = listOf(
         targetTranslation = "Sepulang sekolah kami sering ke lapangan main basket.",
         targetHanzi = "放学后 我们 经常去 球场 打 篮球",
         targetPinyin = "Fàngxuéhòu wǒmen jīngchángqù qiúchǎng dǎ lánqiú",
-        wordChips = listOf("放学后:Fàngxuéhòu", "我们:wǒmen", "经常去:jīngchángqù", "球场:qiúchǎng", "打:dǎ", "篮球:lánqiú"),
+        wordChips = listOf("打:dǎ", "我们:wǒmen", "放学后:Fàngxuéhòu", "经常去:jīngchángqù", "球场:qiúchǎng", "篮球:lánqiú"),
         correctAnswer = "放学后,我们,经常去,球场,打,篮球",
         audioToSpeak = "放学后我们经常去球场打篮球。"
     )

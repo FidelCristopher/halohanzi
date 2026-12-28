@@ -117,7 +117,7 @@ val bab41Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
         targetTranslation = "Silakan dengarkan dialog berikut ini.",
         sentenceWithBlank = "Silakan dengarkan dialog berikut ini. (arti 对话 = ________)",
-        options = listOf("dialog percakapan", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "dialog percakapan"),
         correctAnswer = "dialog percakapan",
         audioToSpeak = "请听下面这段对话。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan dengarkan dialog berikut ini.",
         targetHanzi = "请听 下面 这 段 对话",
         targetPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
-        wordChips = listOf("请听:Qǐngtīng", "下面:xiàmiàn", "这:zhè", "段:duàn", "对话:duìhuà"),
+        wordChips = listOf("段:duàn", "对话:duìhuà", "请听:Qǐngtīng", "下面:xiàmiàn", "这:zhè"),
         correctAnswer = "请听,下面,这,段,对话",
         illustrationRes = 0,
         audioToSpeak = "请听下面这段对话。"
@@ -140,7 +140,7 @@ val bab41Stage3Part1Exercises = listOf(
         targetTranslation = "Ia aktif mengangkat tangan menjawab pertanyaan.",
         targetHanzi = "她 积极 举手 回答 问题",
         targetPinyin = "Tā jījí jǔshǒu huídá wèntí",
-        wordChips = listOf("她:Tā", "积极:jījí", "举手:jǔshǒu", "回答:huídá", "问题:wèntí"),
+        wordChips = listOf("问题:wèntí", "举手:jǔshǒu", "她:Tā", "积极:jījí", "回答:huídá"),
         correctAnswer = "她,积极,举手,回答,问题",
         audioToSpeak = "她积极举手回答问题。"
     )
@@ -255,7 +255,7 @@ val bab41Stage3Part2Exercises = listOf(
         targetPinyin = "Lǎoshījiǎngde fēicháng shēngdòng tóngxué mentīngde jīnjīnyǒuwèi",
         targetTranslation = "Guru menjelaskan dengan sangat hidup sehingga siswa menyimak antusias.",
         sentenceWithBlank = "Guru menjelaskan dengan sangat hidup sehingga siswa menyimak antusias. (arti 讲 = ________)",
-        options = listOf("berbicara", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "berbicara"),
         correctAnswer = "berbicara",
         audioToSpeak = "老师讲得非常生动同学们听得津津有味。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage3Part2Exercises = listOf(
         targetTranslation = "Guru menjelaskan dengan sangat hidup sehingga siswa menyimak antusias.",
         targetHanzi = "老师讲得 非常 生动 同学 们听得 津津有味",
         targetPinyin = "Lǎoshījiǎngde fēicháng shēngdòng tóngxué mentīngde jīnjīnyǒuwèi",
-        wordChips = listOf("老师讲得:Lǎoshījiǎngde", "非常:fēicháng", "生动:shēngdòng", "同学:tóngxué", "们听得:mentīngde", "津津有味:jīnjīnyǒuwèi"),
+        wordChips = listOf("非常:fēicháng", "津津有味:jīnjīnyǒuwèi", "生动:shēngdòng", "们听得:mentīngde", "同学:tóngxué", "老师讲得:Lǎoshījiǎngde"),
         correctAnswer = "老师讲得,非常,生动,同学,们听得,津津有味",
         illustrationRes = 0,
         audioToSpeak = "老师讲得非常生动同学们听得津津有味。"
@@ -278,7 +278,7 @@ val bab41Stage3Part2Exercises = listOf(
         targetTranslation = "Berlatih dialog harian bersama teman bahasa membuat berbicara cepat maju.",
         targetHanzi = "和语伴 每天练习 日常对话 口语 进步 特别快",
         targetPinyin = "Héyǔbàn měitiānliànxí rìchángduìhuà kǒuyǔ jìnbù tèbiékuài",
-        wordChips = listOf("和语伴:Héyǔbàn", "每天练习:měitiānliànxí", "日常对话:rìchángduìhuà", "口语:kǒuyǔ", "进步:jìnbù", "特别快:tèbiékuài"),
+        wordChips = listOf("口语:kǒuyǔ", "每天练习:měitiānliànxí", "进步:jìnbù", "和语伴:Héyǔbàn", "特别快:tèbiékuài", "日常对话:rìchángduìhuà"),
         correctAnswer = "和语伴,每天练习,日常对话,口语,进步,特别快",
         audioToSpeak = "和语伴每天练习日常对话口语进步特别快。"
     )

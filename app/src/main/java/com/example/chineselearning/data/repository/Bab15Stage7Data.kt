@@ -117,7 +117,7 @@ val bab15Stage7Part1Exercises = listOf(
         targetPinyin = "Hěn gāoxìng rènshi nǐ",
         targetTranslation = "Senang sekali berkenalan denganmu.",
         sentenceWithBlank = "Senang sekali berkenalan denganmu. (arti 认识 = ________)",
-        options = listOf("mengenal", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("telepon", "mengenal", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "mengenal",
         audioToSpeak = "很高兴认识你。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage7Part1Exercises = listOf(
         targetTranslation = "Senang sekali berkenalan denganmu.",
         targetHanzi = "很 高兴 认识 你",
         targetPinyin = "Hěn gāoxìng rènshi nǐ",
-        wordChips = listOf("很:Hěn", "高兴:gāoxìng", "认识:rènshi", "你:nǐ"),
+        wordChips = listOf("你:nǐ", "很:Hěn", "高兴:gāoxìng", "认识:rènshi"),
         correctAnswer = "很,高兴,认识,你",
         illustrationRes = 0,
         audioToSpeak = "很高兴认识你。"
@@ -140,7 +140,7 @@ val bab15Stage7Part1Exercises = listOf(
         targetTranslation = "Hari ini saya sangat senang.",
         targetHanzi = "今天 我 非常 高兴",
         targetPinyin = "Jīntiān wǒ fēicháng gāoxìng",
-        wordChips = listOf("今天:Jīntiān", "我:wǒ", "非常:fēicháng", "高兴:gāoxìng"),
+        wordChips = listOf("我:wǒ", "非常:fēicháng", "高兴:gāoxìng", "今天:Jīntiān"),
         correctAnswer = "今天,我,非常,高兴",
         audioToSpeak = "今天我非常高兴。"
     )
@@ -255,7 +255,7 @@ val bab15Stage7Part2Exercises = listOf(
         targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
         targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
         sentenceWithBlank = "Saya mengenal teman Tiongkok yang ramah ini. (arti 认识 = ________)",
-        options = listOf("mengenal", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("telepon", "halo (saat menelepon)", "ponsel", "mengenal"),
         correctAnswer = "mengenal",
         audioToSpeak = "我认识这位友善的中国朋友。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage7Part2Exercises = listOf(
         targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
         targetHanzi = "我认识 这位 友善 的 中国 朋友",
         targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
-        wordChips = listOf("我认识:Wǒrènshi", "这位:zhèwèi", "友善:yǒushàn", "的:de", "中国:Zhōngguó", "朋友:péngyou"),
+        wordChips = listOf("这位:zhèwèi", "我认识:Wǒrènshi", "的:de", "中国:Zhōngguó", "朋友:péngyou", "友善:yǒushàn"),
         correctAnswer = "我认识,这位,友善,的,中国,朋友",
         illustrationRes = 0,
         audioToSpeak = "我认识这位友善的中国朋友。"
@@ -278,7 +278,7 @@ val bab15Stage7Part2Exercises = listOf(
         targetTranslation = "Menerima hadiah dari teman, ia senang sekali.",
         targetHanzi = "收到 朋友 的 礼物 她 高兴极了",
         targetPinyin = "Shōudào péngyou de lǐwù tā gāoxìngjíle",
-        wordChips = listOf("收到:Shōudào", "朋友:péngyou", "的:de", "礼物:lǐwù", "她:tā", "高兴极了:gāoxìngjíle"),
+        wordChips = listOf("礼物:lǐwù", "她:tā", "收到:Shōudào", "高兴极了:gāoxìngjíle", "的:de", "朋友:péngyou"),
         correctAnswer = "收到,朋友,的,礼物,她,高兴极了",
         audioToSpeak = "收到朋友的礼物她高兴极了。"
     )

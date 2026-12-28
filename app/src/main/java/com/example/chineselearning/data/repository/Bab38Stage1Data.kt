@@ -117,7 +117,7 @@ val bab38Stage1Part1Exercises = listOf(
         targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
         targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
         sentenceWithBlank = "Naik kereta cepat selain cepat juga stabil. (arti 汽车 = ________)",
-        options = listOf("mobil", "sepeda", "kereta cepat", "kapal"),
+        options = listOf("mobil", "kapal", "kereta cepat", "sepeda"),
         correctAnswer = "mobil",
         audioToSpeak = "坐高铁既快又稳。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage1Part1Exercises = listOf(
         targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
         targetHanzi = "坐 高铁 既快 又 稳",
         targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
-        wordChips = listOf("坐:Zuò", "高铁:gāotiě", "既快:jìkuài", "又:yòu", "稳:wěn"),
+        wordChips = listOf("既快:jìkuài", "稳:wěn", "高铁:gāotiě", "坐:Zuò", "又:yòu"),
         correctAnswer = "坐,高铁,既快,又,稳",
         illustrationRes = 0,
         audioToSpeak = "坐高铁既快又稳。"
@@ -140,7 +140,7 @@ val bab38Stage1Part1Exercises = listOf(
         targetTranslation = "Saya setiap hari naik sepeda ke kantor.",
         targetHanzi = "我 每天 骑 自行车 上班",
         targetPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
-        wordChips = listOf("我:Wǒ", "每天:měitiān", "骑:qí", "自行车:zìxíngchē", "上班:shàngbān"),
+        wordChips = listOf("每天:měitiān", "自行车:zìxíngchē", "骑:qí", "我:Wǒ", "上班:shàngbān"),
         correctAnswer = "我,每天,骑,自行车,上班",
         audioToSpeak = "我每天骑自行车上班。"
     )
@@ -255,7 +255,7 @@ val bab38Stage1Part2Exercises = listOf(
         targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
         targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
         sentenceWithBlank = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan. (arti 自行车 = ________)",
-        options = listOf("sepeda", "mobil", "kereta cepat", "kapal"),
+        options = listOf("kapal", "kereta cepat", "mobil", "sepeda"),
         correctAnswer = "sepeda",
         audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage1Part2Exercises = listOf(
         targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
         targetHanzi = "现在 越来越 多家庭 选择购买 环保电动 汽车",
         targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
-        wordChips = listOf("现在:Xiànzài", "越来越:yuèláiyuè", "多家庭:duōjiātíng", "选择购买:xuǎnzégòumǎi", "环保电动:huánbǎodiàndòng", "汽车:qìchē"),
+        wordChips = listOf("现在:Xiànzài", "汽车:qìchē", "越来越:yuèláiyuè", "选择购买:xuǎnzégòumǎi", "环保电动:huánbǎodiàndòng", "多家庭:duōjiātíng"),
         correctAnswer = "现在,越来越,多家庭,选择购买,环保电动,汽车",
         illustrationRes = 0,
         audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"
@@ -278,7 +278,7 @@ val bab38Stage1Part2Exercises = listOf(
         targetTranslation = "Naik kereta cepat wisata ke kota tetangga kurang dari satu jam sudah sampai.",
         targetHanzi = "坐高铁 去邻近 城市旅游 不到一 小时 就到了",
         targetPinyin = "Zuògāotiě qùlínjìn chéngshìlǚyóu búdàoyì xiǎoshí jiùdàole",
-        wordChips = listOf("坐高铁:Zuògāotiě", "去邻近:qùlínjìn", "城市旅游:chéngshìlǚyóu", "不到一:búdàoyì", "小时:xiǎoshí", "就到了:jiùdàole"),
+        wordChips = listOf("就到了:jiùdàole", "去邻近:qùlínjìn", "小时:xiǎoshí", "不到一:búdàoyì", "城市旅游:chéngshìlǚyóu", "坐高铁:Zuògāotiě"),
         correctAnswer = "坐高铁,去邻近,城市旅游,不到一,小时,就到了",
         audioToSpeak = "坐高铁去邻近城市旅游不到一小时就到了。"
     )

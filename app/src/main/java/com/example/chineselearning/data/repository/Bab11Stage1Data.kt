@@ -117,7 +117,7 @@ val bab11Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
         targetTranslation = "Sekolah kami sangat indah.",
         sentenceWithBlank = "Sekolah kami sangat indah. (arti 学校 = ________)",
-        options = listOf("sekolah", "sekolah dasar (SD)", "sekolah menengah", "universitas"),
+        options = listOf("sekolah dasar (SD)", "sekolah menengah", "universitas", "sekolah"),
         correctAnswer = "sekolah",
         audioToSpeak = "我们学校很漂亮。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage1Part1Exercises = listOf(
         targetTranslation = "Sekolah kami sangat indah.",
         targetHanzi = "我们 学校 很 漂亮",
         targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
-        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "很:hěn", "漂亮:piàoliang"),
+        wordChips = listOf("很:hěn", "学校:xuéxiào", "漂亮:piàoliang", "我们:Wǒmen"),
         correctAnswer = "我们,学校,很,漂亮",
         illustrationRes = 0,
         audioToSpeak = "我们学校很漂亮。"
@@ -140,7 +140,7 @@ val bab11Stage1Part1Exercises = listOf(
         targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
         targetHanzi = "弟弟 正在 上 小学",
         targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
-        wordChips = listOf("弟弟:Dìdi", "正在:zhèngzài", "上:shàng", "小学:xiǎoxué"),
+        wordChips = listOf("弟弟:Dìdi", "正在:zhèngzài", "小学:xiǎoxué", "上:shàng"),
         correctAnswer = "弟弟,正在,上,小学",
         audioToSpeak = "弟弟正在上小学。"
     )
@@ -255,7 +255,7 @@ val bab11Stage1Part2Exercises = listOf(
         targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
         targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
         sentenceWithBlank = "Di lapangan sekolah ada banyak siswa berlari. (arti 学校 = ________)",
-        options = listOf("sekolah", "sekolah dasar (SD)", "sekolah menengah", "universitas"),
+        options = listOf("sekolah dasar (SD)", "universitas", "sekolah menengah", "sekolah"),
         correctAnswer = "sekolah",
         audioToSpeak = "学校操场上有很多学生跑步。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage1Part2Exercises = listOf(
         targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
         targetHanzi = "学校 操场 上有 很多 学生 跑步",
         targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
-        wordChips = listOf("学校:Xuéxiào", "操场:cāochǎng", "上有:shàngyǒu", "很多:hěnduō", "学生:xuéshēng", "跑步:pǎobù"),
+        wordChips = listOf("上有:shàngyǒu", "操场:cāochǎng", "学校:Xuéxiào", "跑步:pǎobù", "很多:hěnduō", "学生:xuéshēng"),
         correctAnswer = "学校,操场,上有,很多,学生,跑步",
         illustrationRes = 0,
         audioToSpeak = "学校操场上有很多学生跑步。"
@@ -278,7 +278,7 @@ val bab11Stage1Part2Exercises = listOf(
         targetTranslation = "SD ini sangat dekat dari rumah saya.",
         targetHanzi = "这所 小学 离 我家 很 近",
         targetPinyin = "Zhèsuǒ xiǎoxué lí wǒjiā hěn jìn",
-        wordChips = listOf("这所:Zhèsuǒ", "小学:xiǎoxué", "离:lí", "我家:wǒjiā", "很:hěn", "近:jìn"),
+        wordChips = listOf("很:hěn", "小学:xiǎoxué", "这所:Zhèsuǒ", "近:jìn", "离:lí", "我家:wǒjiā"),
         correctAnswer = "这所,小学,离,我家,很,近",
         audioToSpeak = "这所小学离我家很近。"
     )

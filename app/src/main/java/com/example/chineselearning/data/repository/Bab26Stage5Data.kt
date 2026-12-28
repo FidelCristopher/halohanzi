@@ -117,7 +117,7 @@ val bab26Stage5Part1Exercises = listOf(
         targetPinyin = "Qǐng shāowēi děng wǒ yíxià",
         targetTranslation = "Tolong tunggu saya sebentar.",
         sentenceWithBlank = "Tolong tunggu saya sebentar. (arti 等 = ________)",
-        options = listOf("menunggu", "kepala", "sakit", "nyaman"),
+        options = listOf("nyaman", "sakit", "kepala", "menunggu"),
         correctAnswer = "menunggu",
         audioToSpeak = "请稍微等我一下。"
     ),
@@ -128,7 +128,7 @@ val bab26Stage5Part1Exercises = listOf(
         targetTranslation = "Tolong tunggu saya sebentar.",
         targetHanzi = "请 稍微 等 我 一下",
         targetPinyin = "Qǐng shāowēi děng wǒ yíxià",
-        wordChips = listOf("请:Qǐng", "稍微:shāowēi", "等:děng", "我:wǒ", "一下:yíxià"),
+        wordChips = listOf("我:wǒ", "一下:yíxià", "等:děng", "请:Qǐng", "稍微:shāowēi"),
         correctAnswer = "请,稍微,等,我,一下",
         illustrationRes = 0,
         audioToSpeak = "请稍微等我一下。"
@@ -140,7 +140,7 @@ val bab26Stage5Part1Exercises = listOf(
         targetTranslation = "Semoga kamu lekas sembuh.",
         targetHanzi = "希望 你 早日 康复",
         targetPinyin = "Xīwàng nǐ zǎorì kāngfù",
-        wordChips = listOf("希望:Xīwàng", "你:nǐ", "早日:zǎorì", "康复:kāngfù"),
+        wordChips = listOf("早日:zǎorì", "你:nǐ", "康复:kāngfù", "希望:Xīwàng"),
         correctAnswer = "希望,你,早日,康复",
         audioToSpeak = "希望你早日康复。"
     )
@@ -255,7 +255,7 @@ val bab26Stage5Part2Exercises = listOf(
         targetPinyin = "Shēntǐ bùshūfu yídìngyào mǎshàng gàosu jiārén",
         targetTranslation = "Kalau badan tidak enak wajib segera beritahu keluarga.",
         sentenceWithBlank = "Kalau badan tidak enak wajib segera beritahu keluarga. (arti 告诉 = ________)",
-        options = listOf("memberitahu", "kepala", "sakit", "nyaman"),
+        options = listOf("sakit", "memberitahu", "kepala", "nyaman"),
         correctAnswer = "memberitahu",
         audioToSpeak = "身体不舒服一定要马上告诉家人。"
     ),
@@ -266,7 +266,7 @@ val bab26Stage5Part2Exercises = listOf(
         targetTranslation = "Kalau badan tidak enak wajib segera beritahu keluarga.",
         targetHanzi = "身体 不舒服 一定要 马上 告诉 家人",
         targetPinyin = "Shēntǐ bùshūfu yídìngyào mǎshàng gàosu jiārén",
-        wordChips = listOf("身体:Shēntǐ", "不舒服:bùshūfu", "一定要:yídìngyào", "马上:mǎshàng", "告诉:gàosu", "家人:jiārén"),
+        wordChips = listOf("告诉:gàosu", "身体:Shēntǐ", "不舒服:bùshūfu", "马上:mǎshàng", "一定要:yídìngyào", "家人:jiārén"),
         correctAnswer = "身体,不舒服,一定要,马上,告诉,家人",
         illustrationRes = 0,
         audioToSpeak = "身体不舒服一定要马上告诉家人。"
@@ -278,7 +278,7 @@ val bab26Stage5Part2Exercises = listOf(
         targetTranslation = "Saya berharap sekeluarga setiap hari selalu sehat dan selamat.",
         targetHanzi = "我希望 全家 每天 都 平平安安 健健康康",
         targetPinyin = "Wǒxīwàng quánjiā měitiān dōu píngpíngānān jiànjiànkāngkāng",
-        wordChips = listOf("我希望:Wǒxīwàng", "全家:quánjiā", "每天:měitiān", "都:dōu", "平平安安:píngpíngānān", "健健康康:jiànjiànkāngkāng"),
+        wordChips = listOf("全家:quánjiā", "都:dōu", "健健康康:jiànjiànkāngkāng", "平平安安:píngpíngānān", "我希望:Wǒxīwàng", "每天:měitiān"),
         correctAnswer = "我希望,全家,每天,都,平平安安,健健康康",
         audioToSpeak = "我希望全家每天都平平安安健健康康。"
     )

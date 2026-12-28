@@ -117,7 +117,7 @@ val bab20Stage5Part1Exercises = listOf(
         targetPinyin = "Hézi lǐmiàn shì shénme",
         targetTranslation = "Di dalam kotak ada apa?",
         sentenceWithBlank = "Di dalam kotak ada apa? (arti 里面 = ________)",
-        options = listOf("di dalam", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("kiri", "di dalam", "kanan", "sebelah kiri"),
         correctAnswer = "di dalam",
         audioToSpeak = "盒子里面是什么。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage5Part1Exercises = listOf(
         targetTranslation = "Di dalam kotak ada apa?",
         targetHanzi = "盒子 里面 是 什么",
         targetPinyin = "Hézi lǐmiàn shì shénme",
-        wordChips = listOf("盒子:Hézi", "里面:lǐmiàn", "是:shì", "什么:shénme"),
+        wordChips = listOf("是:shì", "里面:lǐmiàn", "什么:shénme", "盒子:Hézi"),
         correctAnswer = "盒子,里面,是,什么",
         illustrationRes = 0,
         audioToSpeak = "盒子里面是什么。"
@@ -140,7 +140,7 @@ val bab20Stage5Part1Exercises = listOf(
         targetTranslation = "Di luar sinar matahari sangat hangat.",
         targetHanzi = "外面 太阳 很 暖和",
         targetPinyin = "Wàimiàn tàiyáng hěn nuǎnhuo",
-        wordChips = listOf("外面:Wàimiàn", "太阳:tàiyáng", "很:hěn", "暖和:nuǎnhuo"),
+        wordChips = listOf("很:hěn", "暖和:nuǎnhuo", "外面:Wàimiàn", "太阳:tàiyáng"),
         correctAnswer = "外面,太阳,很,暖和",
         audioToSpeak = "外面太阳很暖和。"
     )
@@ -255,7 +255,7 @@ val bab20Stage5Part2Exercises = listOf(
         targetPinyin = "Wūzi lǐmiàn kāizhe kōngtiáo fēicháng liángkuai",
         targetTranslation = "Di dalam ruangan AC menyala, sangat sejuk.",
         sentenceWithBlank = "Di dalam ruangan AC menyala, sangat sejuk. (arti 里面 = ________)",
-        options = listOf("di dalam", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("sebelah kiri", "kiri", "di dalam", "kanan"),
         correctAnswer = "di dalam",
         audioToSpeak = "屋子里面开着空调非常凉快。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage5Part2Exercises = listOf(
         targetTranslation = "Di dalam ruangan AC menyala, sangat sejuk.",
         targetHanzi = "屋子 里面 开着 空调 非常 凉快",
         targetPinyin = "Wūzi lǐmiàn kāizhe kōngtiáo fēicháng liángkuai",
-        wordChips = listOf("屋子:Wūzi", "里面:lǐmiàn", "开着:kāizhe", "空调:kōngtiáo", "非常:fēicháng", "凉快:liángkuai"),
+        wordChips = listOf("凉快:liángkuai", "开着:kāizhe", "空调:kōngtiáo", "非常:fēicháng", "屋子:Wūzi", "里面:lǐmiàn"),
         correctAnswer = "屋子,里面,开着,空调,非常,凉快",
         illustrationRes = 0,
         audioToSpeak = "屋子里面开着空调非常凉快。"
@@ -278,7 +278,7 @@ val bab20Stage5Part2Exercises = listOf(
         targetTranslation = "Di luar turun hujan gerimis, ingat bawa payung saat keluar.",
         targetHanzi = "外面 下着 小雨 出门 记得带 雨伞",
         targetPinyin = "Wàimiàn xiàzhe xiǎoyǔ chūmén jìdedài yǔsǎn",
-        wordChips = listOf("外面:Wàimiàn", "下着:xiàzhe", "小雨:xiǎoyǔ", "出门:chūmén", "记得带:jìdedài", "雨伞:yǔsǎn"),
+        wordChips = listOf("下着:xiàzhe", "小雨:xiǎoyǔ", "出门:chūmén", "记得带:jìdedài", "外面:Wàimiàn", "雨伞:yǔsǎn"),
         correctAnswer = "外面,下着,小雨,出门,记得带,雨伞",
         audioToSpeak = "外面下着小雨出门记得带雨伞。"
     )

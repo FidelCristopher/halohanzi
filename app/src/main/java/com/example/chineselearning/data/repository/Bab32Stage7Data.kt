@@ -117,7 +117,7 @@ val bab32Stage7Part1Exercises = listOf(
         targetPinyin = "Háizi zhǎng de zhēn kuài",
         targetTranslation = "Anak-anak tumbuhnya cepat sekali.",
         sentenceWithBlank = "Anak-anak tumbuhnya cepat sekali. (arti 长 = ________)",
-        options = listOf("tumbuh", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("pendek (tinggi)", "gemuk", "kurus", "tumbuh"),
         correctAnswer = "tumbuh",
         audioToSpeak = "孩子长得真快。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage7Part1Exercises = listOf(
         targetTranslation = "Anak-anak tumbuhnya cepat sekali.",
         targetHanzi = "孩子 长 得 真 快",
         targetPinyin = "Háizi zhǎng de zhēn kuài",
-        wordChips = listOf("孩子:Háizi", "长:zhǎng", "得:de", "真:zhēn", "快:kuài"),
+        wordChips = listOf("真:zhēn", "得:de", "长:zhǎng", "孩子:Háizi", "快:kuài"),
         correctAnswer = "孩子,长,得,真,快",
         illustrationRes = 0,
         audioToSpeak = "孩子长得真快。"
@@ -140,7 +140,7 @@ val bab32Stage7Part1Exercises = listOf(
         targetTranslation = "Wajahmu sangat mirip dengan ibu.",
         targetHanzi = "你 长得 很 像 妈妈",
         targetPinyin = "Nǐ zhǎngde hěn xiàng māma",
-        wordChips = listOf("你:Nǐ", "长得:zhǎngde", "很:hěn", "像:xiàng", "妈妈:māma"),
+        wordChips = listOf("很:hěn", "妈妈:māma", "你:Nǐ", "像:xiàng", "长得:zhǎngde"),
         correctAnswer = "你,长得,很,像,妈妈",
         audioToSpeak = "你长得很像妈妈。"
     )
@@ -255,7 +255,7 @@ val bab32Stage7Part2Exercises = listOf(
         targetPinyin = "Chūnyǔguòhòu yuànzi lǐde xiǎocǎo zhǎngdehěn màoshèng",
         targetTranslation = "Setelah hujan musim semi rumput di halaman tumbuh sangat subur.",
         sentenceWithBlank = "Setelah hujan musim semi rumput di halaman tumbuh sangat subur. (arti 长 = ________)",
-        options = listOf("tumbuh", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("pendek (tinggi)", "gemuk", "tumbuh", "kurus"),
         correctAnswer = "tumbuh",
         audioToSpeak = "春雨过后院子里的小草长得很茂盛。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah hujan musim semi rumput di halaman tumbuh sangat subur.",
         targetHanzi = "春雨过后 院子 里的 小草 长得很 茂盛",
         targetPinyin = "Chūnyǔguòhòu yuànzi lǐde xiǎocǎo zhǎngdehěn màoshèng",
-        wordChips = listOf("春雨过后:Chūnyǔguòhòu", "院子:yuànzi", "里的:lǐde", "小草:xiǎocǎo", "长得很:zhǎngdehěn", "茂盛:màoshèng"),
+        wordChips = listOf("春雨过后:Chūnyǔguòhòu", "院子:yuànzi", "小草:xiǎocǎo", "长得很:zhǎngdehěn", "里的:lǐde", "茂盛:màoshèng"),
         correctAnswer = "春雨过后,院子,里的,小草,长得很,茂盛",
         illustrationRes = 0,
         audioToSpeak = "春雨过后院子里的小草长得很茂盛。"
@@ -278,7 +278,7 @@ val bab32Stage7Part2Exercises = listOf(
         targetTranslation = "Bentuk awan putih ini mirip seekor domba kecil yang lucu.",
         targetHanzi = "这朵 白云的 形状 像一只 可爱的 小羊",
         targetPinyin = "Zhèduǒ báiyúnde xíngzhuàng xiàngyìzhī kěàide xiǎoyáng",
-        wordChips = listOf("这朵:Zhèduǒ", "白云的:báiyúnde", "形状:xíngzhuàng", "像一只:xiàngyìzhī", "可爱的:kěàide", "小羊:xiǎoyáng"),
+        wordChips = listOf("小羊:xiǎoyáng", "形状:xíngzhuàng", "像一只:xiàngyìzhī", "可爱的:kěàide", "白云的:báiyúnde", "这朵:Zhèduǒ"),
         correctAnswer = "这朵,白云的,形状,像一只,可爱的,小羊",
         audioToSpeak = "这朵白云的形状像一只可爱的小羊。"
     )

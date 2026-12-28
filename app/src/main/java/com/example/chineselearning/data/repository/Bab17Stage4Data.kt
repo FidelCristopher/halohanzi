@@ -117,7 +117,7 @@ val bab17Stage4Part1Exercises = listOf(
         targetPinyin = "Xiǎoháiér ài chī bīngqílín",
         targetTranslation = "Anak kecil suka makan es krim.",
         sentenceWithBlank = "Anak kecil suka makan es krim. (arti 小孩儿 = ________)",
-        options = listOf("anak kecil", "kakek", "nenek", "suami"),
+        options = listOf("suami", "kakek", "anak kecil", "nenek"),
         correctAnswer = "anak kecil",
         audioToSpeak = "小孩儿爱吃冰淇淋。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage4Part1Exercises = listOf(
         targetTranslation = "Anak kecil suka makan es krim.",
         targetHanzi = "小孩儿 爱 吃 冰淇淋",
         targetPinyin = "Xiǎoháiér ài chī bīngqílín",
-        wordChips = listOf("小孩儿:Xiǎoháiér", "爱:ài", "吃:chī", "冰淇淋:bīngqílín"),
+        wordChips = listOf("冰淇淋:bīngqílín", "爱:ài", "吃:chī", "小孩儿:Xiǎoháiér"),
         correctAnswer = "小孩儿,爱,吃,冰淇淋",
         illustrationRes = 0,
         audioToSpeak = "小孩儿爱吃冰淇淋。"
@@ -140,7 +140,7 @@ val bab17Stage4Part1Exercises = listOf(
         targetTranslation = "Waktu kecil saya tinggal di desa.",
         targetHanzi = "小时候 我 住 乡下",
         targetPinyin = "Xiǎoshíhou wǒ zhù xiāngxià",
-        wordChips = listOf("小时候:Xiǎoshíhou", "我:wǒ", "住:zhù", "乡下:xiāngxià"),
+        wordChips = listOf("乡下:xiāngxià", "我:wǒ", "住:zhù", "小时候:Xiǎoshíhou"),
         correctAnswer = "小时候,我,住,乡下",
         audioToSpeak = "小时候我住乡下。"
     )
@@ -255,7 +255,7 @@ val bab17Stage4Part2Exercises = listOf(
         targetPinyin = "Gōngyuánlǐ yǒu hěnduō xiǎoháiér zàiwán yóuxì",
         targetTranslation = "Di taman ada banyak anak kecil sedang bermain.",
         sentenceWithBlank = "Di taman ada banyak anak kecil sedang bermain. (arti 小孩儿 = ________)",
-        options = listOf("anak kecil", "kakek", "nenek", "suami"),
+        options = listOf("suami", "anak kecil", "nenek", "kakek"),
         correctAnswer = "anak kecil",
         audioToSpeak = "公园里有很多小孩儿在玩游戏。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage4Part2Exercises = listOf(
         targetTranslation = "Di taman ada banyak anak kecil sedang bermain.",
         targetHanzi = "公园里 有 很多 小孩儿 在玩 游戏",
         targetPinyin = "Gōngyuánlǐ yǒu hěnduō xiǎoháiér zàiwán yóuxì",
-        wordChips = listOf("公园里:Gōngyuánlǐ", "有:yǒu", "很多:hěnduō", "小孩儿:xiǎoháiér", "在玩:zàiwán", "游戏:yóuxì"),
+        wordChips = listOf("在玩:zàiwán", "公园里:Gōngyuánlǐ", "有:yǒu", "游戏:yóuxì", "小孩儿:xiǎoháiér", "很多:hěnduō"),
         correctAnswer = "公园里,有,很多,小孩儿,在玩,游戏",
         illustrationRes = 0,
         audioToSpeak = "公园里有很多小孩儿在玩游戏。"
@@ -278,7 +278,7 @@ val bab17Stage4Part2Exercises = listOf(
         targetTranslation = "Waktu kecil kakek sering bercerita kepada saya.",
         targetHanzi = "小时候 爷爷 经常 给我 讲 故事",
         targetPinyin = "Xiǎoshíhou yéye jīngcháng gěiwǒ jiǎng gùshi",
-        wordChips = listOf("小时候:Xiǎoshíhou", "爷爷:yéye", "经常:jīngcháng", "给我:gěiwǒ", "讲:jiǎng", "故事:gùshi"),
+        wordChips = listOf("故事:gùshi", "讲:jiǎng", "给我:gěiwǒ", "小时候:Xiǎoshíhou", "经常:jīngcháng", "爷爷:yéye"),
         correctAnswer = "小时候,爷爷,经常,给我,讲,故事",
         audioToSpeak = "小时候爷爷经常给我讲故事。"
     )

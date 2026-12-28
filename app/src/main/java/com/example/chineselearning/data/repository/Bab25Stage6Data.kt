@@ -117,7 +117,7 @@ val bab25Stage6Part1Exercises = listOf(
         targetPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
         targetTranslation = "Kakak perempuan sangat suka menari.",
         sentenceWithBlank = "Kakak perempuan sangat suka menari. (arti 跳舞 = ________)",
-        options = listOf("menari", "olahraga", "berlari", "lari pagi"),
+        options = listOf("lari pagi", "olahraga", "menari", "berlari"),
         correctAnswer = "menari",
         audioToSpeak = "姐姐非常喜欢跳舞。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage6Part1Exercises = listOf(
         targetTranslation = "Kakak perempuan sangat suka menari.",
         targetHanzi = "姐姐 非常 喜欢 跳舞",
         targetPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
-        wordChips = listOf("姐姐:Jiějie", "非常:fēicháng", "喜欢:xǐhuan", "跳舞:tiàowǔ"),
+        wordChips = listOf("喜欢:xǐhuan", "跳舞:tiàowǔ", "姐姐:Jiějie", "非常:fēicháng"),
         correctAnswer = "姐姐,非常,喜欢,跳舞",
         illustrationRes = 0,
         audioToSpeak = "姐姐非常喜欢跳舞。"
@@ -140,7 +140,7 @@ val bab25Stage6Part1Exercises = listOf(
         targetTranslation = "Hari sudah terang, cepat bangun ya.",
         targetHanzi = "天亮 了 快 起来 吧",
         targetPinyin = "Tiānliàng le kuài qǐlái ba",
-        wordChips = listOf("天亮:Tiānliàng", "了:le", "快:kuài", "起来:qǐlái", "吧:ba"),
+        wordChips = listOf("吧:ba", "起来:qǐlái", "天亮:Tiānliàng", "了:le", "快:kuài"),
         correctAnswer = "天亮,了,快,起来,吧",
         audioToSpeak = "天亮了快起来吧。"
     )
@@ -255,7 +255,7 @@ val bab25Stage6Part2Exercises = listOf(
         targetPinyin = "Bàngwǎnguǎngchǎng shàngyǒuhěnduō shìmín yìqǐ tiàowǔ duànliàn",
         targetTranslation = "Sore hari di alun-alun banyak warga menari bersama berolahraga.",
         sentenceWithBlank = "Sore hari di alun-alun banyak warga menari bersama berolahraga. (arti 跳舞 = ________)",
-        options = listOf("menari", "olahraga", "berlari", "lari pagi"),
+        options = listOf("olahraga", "lari pagi", "menari", "berlari"),
         correctAnswer = "menari",
         audioToSpeak = "傍晚广场上有很多市民一起跳舞锻炼。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage6Part2Exercises = listOf(
         targetTranslation = "Sore hari di alun-alun banyak warga menari bersama berolahraga.",
         targetHanzi = "傍晚广场 上有很多 市民 一起 跳舞 锻炼",
         targetPinyin = "Bàngwǎnguǎngchǎng shàngyǒuhěnduō shìmín yìqǐ tiàowǔ duànliàn",
-        wordChips = listOf("傍晚广场:Bàngwǎnguǎngchǎng", "上有很多:shàngyǒuhěnduō", "市民:shìmín", "一起:yìqǐ", "跳舞:tiàowǔ", "锻炼:duànliàn"),
+        wordChips = listOf("一起:yìqǐ", "跳舞:tiàowǔ", "傍晚广场:Bàngwǎnguǎngchǎng", "上有很多:shàngyǒuhěnduō", "锻炼:duànliàn", "市民:shìmín"),
         correctAnswer = "傍晚广场,上有很多,市民,一起,跳舞,锻炼",
         illustrationRes = 0,
         audioToSpeak = "傍晚广场上有很多市民一起跳舞锻炼。"
@@ -278,7 +278,7 @@ val bab25Stage6Part2Exercises = listOf(
         targetTranslation = "Usai mendengar lelucon itu semua langsung tertawa gembira.",
         targetHanzi = "听完这个 笑话 大家都 开心 地笑了 起来",
         targetPinyin = "Tīngwánzhège xiàohua dàjiādōu kāixīn dexiàole qǐlái",
-        wordChips = listOf("听完这个:Tīngwánzhège", "笑话:xiàohua", "大家都:dàjiādōu", "开心:kāixīn", "地笑了:dexiàole", "起来:qǐlái"),
+        wordChips = listOf("听完这个:Tīngwánzhège", "起来:qǐlái", "笑话:xiàohua", "开心:kāixīn", "大家都:dàjiādōu", "地笑了:dexiàole"),
         correctAnswer = "听完这个,笑话,大家都,开心,地笑了,起来",
         audioToSpeak = "听完这个笑话大家都开心地笑了起来。"
     )

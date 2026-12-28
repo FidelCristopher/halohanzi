@@ -134,7 +134,7 @@ val bab75Stage2Part1Exercises = listOf(
         targetTranslation = "Ini adalah penerbangan internasional.",
         targetHanzi = "这是 国际 航班。",
         targetPinyin = "Zhèshì guójì hángbān.",
-        wordChips = listOf("这是:Zhèshì", "国际:guójì", "航班。:hángbān."),
+        wordChips = listOf("航班。:hángbān.", "国际:guójì", "这是:Zhèshì"),
         correctAnswer = "这是,国际,航班。",
         audioToSpeak = "这是国际航班。"
     )
@@ -255,7 +255,7 @@ val bab75Stage2Part2Exercises = listOf(
         targetTranslation = "Produk perusahaan ini dijual ke seluruh dunia.",
         targetHanzi = "这家 企业 的 产品 卖到 全球。",
         targetPinyin = "Zhèjiā qǐyè de chǎnpǐn màidào quánqiú.",
-        wordChips = listOf("这家:Zhèjiā", "企业:qǐyè", "的:de", "产品:chǎnpǐn", "卖到:màidào", "全球。:quánqiú."),
+        wordChips = listOf("卖到:màidào", "产品:chǎnpǐn", "的:de", "全球。:quánqiú.", "这家:Zhèjiā", "企业:qǐyè"),
         correctAnswer = "这家,企业,的,产品,卖到,全球。",
         illustrationRes = 0,
         audioToSpeak = "这家企业的产品卖到全球。"
@@ -268,7 +268,7 @@ val bab75Stage2Part2Exercises = listOf(
         targetTranslation = "Dia bergabung dengan perusahaan internasional tahun lalu.",
         targetHanzi = "她 去年 加入 了 国际 公司。",
         targetPinyin = "Tā qùnián jiārù le guójì gōngsī.",
-        wordChips = listOf("她:Tā", "去年:qùnián", "加入:jiārù", "了:le", "国际:guójì", "公司。:gōngsī."),
+        wordChips = listOf("了:le", "加入:jiārù", "公司。:gōngsī.", "她:Tā", "去年:qùnián", "国际:guójì"),
         correctAnswer = "她,去年,加入,了,国际,公司。",
         audioToSpeak = "她去年加入了国际公司。"
     )

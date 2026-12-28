@@ -117,7 +117,7 @@ val bab7Stage4Part1Exercises = listOf(
         targetPinyin = "Bàba hěn huì zuòfàn",
         targetTranslation = "Ayah sangat pandai memasak.",
         sentenceWithBlank = "Ayah sangat pandai memasak. (arti 做饭 = ________)",
-        options = listOf("memasak", "makan", "minum", "air"),
+        options = listOf("memasak", "minum", "makan", "air"),
         correctAnswer = "memasak",
         audioToSpeak = "爸爸很会做饭。"
     ),
@@ -128,7 +128,7 @@ val bab7Stage4Part1Exercises = listOf(
         targetTranslation = "Ayah sangat pandai memasak.",
         targetHanzi = "爸爸 很 会 做饭",
         targetPinyin = "Bàba hěn huì zuòfàn",
-        wordChips = listOf("爸爸:Bàba", "很:hěn", "会:huì", "做饭:zuòfàn"),
+        wordChips = listOf("很:hěn", "会:huì", "爸爸:Bàba", "做饭:zuòfàn"),
         correctAnswer = "爸爸,很,会,做饭",
         illustrationRes = 0,
         audioToSpeak = "爸爸很会做饭。"
@@ -140,7 +140,7 @@ val bab7Stage4Part1Exercises = listOf(
         targetTranslation = "Sarapan makan dua buah bakpao.",
         targetHanzi = "早饭 吃 两 个 包子",
         targetPinyin = "Zǎofàn chī liǎng gè bāozi",
-        wordChips = listOf("早饭:Zǎofàn", "吃:chī", "两:liǎng", "个:gè", "包子:bāozi"),
+        wordChips = listOf("早饭:Zǎofàn", "吃:chī", "包子:bāozi", "两:liǎng", "个:gè"),
         correctAnswer = "早饭,吃,两,个,包子",
         audioToSpeak = "早饭吃两个包子。"
     )
@@ -255,7 +255,7 @@ val bab7Stage4Part2Exercises = listOf(
         targetPinyin = "Guòniánshí quánjiā yìqǐbāo jiǎozi hěn rènao",
         targetTranslation = "Saat Imlek seluruh keluarga membuat pangsit bersama sangat meriah.",
         sentenceWithBlank = "Saat Imlek seluruh keluarga membuat pangsit bersama sangat meriah. (arti 包子 = ________)",
-        options = listOf("bakpao", "makan", "minum", "air"),
+        options = listOf("minum", "makan", "air", "bakpao"),
         correctAnswer = "bakpao",
         audioToSpeak = "过年时全家一起包饺子很热闹。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage4Part2Exercises = listOf(
         targetTranslation = "Saat Imlek seluruh keluarga membuat pangsit bersama sangat meriah.",
         targetHanzi = "过年时 全家 一起包 饺子 很 热闹",
         targetPinyin = "Guòniánshí quánjiā yìqǐbāo jiǎozi hěn rènao",
-        wordChips = listOf("过年时:Guòniánshí", "全家:quánjiā", "一起包:yìqǐbāo", "饺子:jiǎozi", "很:hěn", "热闹:rènao"),
+        wordChips = listOf("全家:quánjiā", "很:hěn", "饺子:jiǎozi", "过年时:Guòniánshí", "热闹:rènao", "一起包:yìqǐbāo"),
         correctAnswer = "过年时,全家,一起包,饺子,很,热闹",
         illustrationRes = 0,
         audioToSpeak = "过年时全家一起包饺子很热闹。"
@@ -278,7 +278,7 @@ val bab7Stage4Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya memasak sendiri di rumah.",
         targetHanzi = "周末 我 自己 在家 做饭 吃",
         targetPinyin = "Zhōumò wǒ zìjǐ zàijiā zuòfàn chī",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "自己:zìjǐ", "在家:zàijiā", "做饭:zuòfàn", "吃:chī"),
+        wordChips = listOf("做饭:zuòfàn", "吃:chī", "周末:Zhōumò", "我:wǒ", "在家:zàijiā", "自己:zìjǐ"),
         correctAnswer = "周末,我,自己,在家,做饭,吃",
         audioToSpeak = "周末我自己在家做饭吃。"
     )

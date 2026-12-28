@@ -117,7 +117,7 @@ val bab32Stage2Part1Exercises = listOf(
         targetPinyin = "Tā shēngāo yìmǐ bā",
         targetTranslation = "Tinggi badannya satu meter delapan puluh.",
         sentenceWithBlank = "Tinggi badannya satu meter delapan puluh. (arti 身高 = ________)",
-        options = listOf("tinggi badan", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("kurus", "tinggi badan", "pendek (tinggi)", "gemuk"),
         correctAnswer = "tinggi badan",
         audioToSpeak = "他身高一米八。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage2Part1Exercises = listOf(
         targetTranslation = "Tinggi badannya satu meter delapan puluh.",
         targetHanzi = "他 身高 一米 八",
         targetPinyin = "Tā shēngāo yìmǐ bā",
-        wordChips = listOf("他:Tā", "身高:shēngāo", "一米:yìmǐ", "八:bā"),
+        wordChips = listOf("八:bā", "一米:yìmǐ", "身高:shēngāo", "他:Tā"),
         correctAnswer = "他,身高,一米,八",
         illustrationRes = 0,
         audioToSpeak = "他身高一米八。"
@@ -140,7 +140,7 @@ val bab32Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah cuci muka terasa sangat segar.",
         targetHanzi = "洗 完 脸 很 清爽",
         targetPinyin = "Xǐ wán liǎn hěn qīngshuǎng",
-        wordChips = listOf("洗:Xǐ", "完:wán", "脸:liǎn", "很:hěn", "清爽:qīngshuǎng"),
+        wordChips = listOf("清爽:qīngshuǎng", "脸:liǎn", "完:wán", "洗:Xǐ", "很:hěn"),
         correctAnswer = "洗,完,脸,很,清爽",
         audioToSpeak = "洗完脸很清爽。"
     )
@@ -255,7 +255,7 @@ val bab32Stage2Part2Exercises = listOf(
         targetPinyin = "Jiějiedecháng tóufa yòuhēi yòuliàng fēicháng piàoliang",
         targetTranslation = "Rambut panjang kakak hitam berkilau dan sangat indah.",
         sentenceWithBlank = "Rambut panjang kakak hitam berkilau dan sangat indah. (arti 头发 = ________)",
-        options = listOf("rambut", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("gemuk", "pendek (tinggi)", "kurus", "rambut"),
         correctAnswer = "rambut",
         audioToSpeak = "姐姐的长头发又黑又亮非常漂亮。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage2Part2Exercises = listOf(
         targetTranslation = "Rambut panjang kakak hitam berkilau dan sangat indah.",
         targetHanzi = "姐姐的长 头发 又黑 又亮 非常 漂亮",
         targetPinyin = "Jiějiedecháng tóufa yòuhēi yòuliàng fēicháng piàoliang",
-        wordChips = listOf("姐姐的长:Jiějiedecháng", "头发:tóufa", "又黑:yòuhēi", "又亮:yòuliàng", "非常:fēicháng", "漂亮:piàoliang"),
+        wordChips = listOf("头发:tóufa", "姐姐的长:Jiějiedecháng", "漂亮:piàoliang", "又黑:yòuhēi", "非常:fēicháng", "又亮:yòuliàng"),
         correctAnswer = "姐姐的长,头发,又黑,又亮,非常,漂亮",
         illustrationRes = 0,
         audioToSpeak = "姐姐的长头发又黑又亮非常漂亮。"
@@ -278,7 +278,7 @@ val bab32Stage2Part2Exercises = listOf(
         targetTranslation = "Bangun pagi cuci muka dengan air hangat langsung terasa segar.",
         targetHanzi = "早上 起来用 温水洗脸 精神 马上 就好了",
         targetPinyin = "Zǎoshang qǐláiyòng wēnshuǐxǐliǎn jīngshen mǎshàng jiùhǎole",
-        wordChips = listOf("早上:Zǎoshang", "起来用:qǐláiyòng", "温水洗脸:wēnshuǐxǐliǎn", "精神:jīngshen", "马上:mǎshàng", "就好了:jiùhǎole"),
+        wordChips = listOf("精神:jīngshen", "温水洗脸:wēnshuǐxǐliǎn", "早上:Zǎoshang", "就好了:jiùhǎole", "马上:mǎshàng", "起来用:qǐláiyòng"),
         correctAnswer = "早上,起来用,温水洗脸,精神,马上,就好了",
         audioToSpeak = "早上起来用温水洗脸精神马上就好了。"
     )

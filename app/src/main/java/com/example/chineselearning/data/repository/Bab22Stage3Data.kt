@@ -117,7 +117,7 @@ val bab22Stage3Part1Exercises = listOf(
         targetPinyin = "Xíngli duō zánmen dǎchē ba",
         targetTranslation = "Barang bawaan banyak, kita naik taksi saja ya.",
         sentenceWithBlank = "Barang bawaan banyak, kita naik taksi saja ya. (arti 打车 = ________)",
-        options = listOf("naik taksi", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("bus kota", "kereta bawah tanah", "halte", "naik taksi"),
         correctAnswer = "naik taksi",
         audioToSpeak = "行李多咱们打车吧。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage3Part1Exercises = listOf(
         targetTranslation = "Barang bawaan banyak, kita naik taksi saja ya.",
         targetHanzi = "行李 多 咱们 打车 吧",
         targetPinyin = "Xíngli duō zánmen dǎchē ba",
-        wordChips = listOf("行李:Xíngli", "多:duō", "咱们:zánmen", "打车:dǎchē", "吧:ba"),
+        wordChips = listOf("吧:ba", "行李:Xíngli", "多:duō", "打车:dǎchē", "咱们:zánmen"),
         correctAnswer = "行李,多,咱们,打车,吧",
         illustrationRes = 0,
         audioToSpeak = "行李多咱们打车吧。"
@@ -140,7 +140,7 @@ val bab22Stage3Part1Exercises = listOf(
         targetTranslation = "Jalan terus menyusuri jalan ini.",
         targetHanzi = "沿着 这 条 路 走",
         targetPinyin = "Yánzhe zhè tiáo lù zǒu",
-        wordChips = listOf("沿着:Yánzhe", "这:zhè", "条:tiáo", "路:lù", "走:zǒu"),
+        wordChips = listOf("走:zǒu", "这:zhè", "沿着:Yánzhe", "条:tiáo", "路:lù"),
         correctAnswer = "沿着,这,条,路,走",
         audioToSpeak = "沿着这条路走。"
     )
@@ -255,7 +255,7 @@ val bab22Stage3Part2Exercises = listOf(
         targetPinyin = "Yòngshǒujī ruǎnjiàn dǎchēqù jīchǎng hěn fāngbiàn",
         targetTranslation = "Pesan taksi lewat aplikasi ponsel ke bandara sangat praktis.",
         sentenceWithBlank = "Pesan taksi lewat aplikasi ponsel ke bandara sangat praktis. (arti 打车 = ________)",
-        options = listOf("naik taksi", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("kereta bawah tanah", "halte", "naik taksi", "bus kota"),
         correctAnswer = "naik taksi",
         audioToSpeak = "用手机软件打车去机场很方便。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage3Part2Exercises = listOf(
         targetTranslation = "Pesan taksi lewat aplikasi ponsel ke bandara sangat praktis.",
         targetHanzi = "用手机 软件 打车去 机场 很 方便",
         targetPinyin = "Yòngshǒujī ruǎnjiàn dǎchēqù jīchǎng hěn fāngbiàn",
-        wordChips = listOf("用手机:Yòngshǒujī", "软件:ruǎnjiàn", "打车去:dǎchēqù", "机场:jīchǎng", "很:hěn", "方便:fāngbiàn"),
+        wordChips = listOf("很:hěn", "用手机:Yòngshǒujī", "软件:ruǎnjiàn", "机场:jīchǎng", "方便:fāngbiàn", "打车去:dǎchēqù"),
         correctAnswer = "用手机,软件,打车去,机场,很,方便",
         illustrationRes = 0,
         audioToSpeak = "用手机软件打车去机场很方便。"
@@ -278,7 +278,7 @@ val bab22Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah makan keluar jalan-jalan baik untuk pencernaan.",
         targetHanzi = "饭后 出去 走一 走对 消化 很好",
         targetPinyin = "Fànhòu chūqù zǒuyì zǒuduì xiāohuà hěnhǎo",
-        wordChips = listOf("饭后:Fànhòu", "出去:chūqù", "走一:zǒuyì", "走对:zǒuduì", "消化:xiāohuà", "很好:hěnhǎo"),
+        wordChips = listOf("消化:xiāohuà", "走对:zǒuduì", "出去:chūqù", "走一:zǒuyì", "很好:hěnhǎo", "饭后:Fànhòu"),
         correctAnswer = "饭后,出去,走一,走对,消化,很好",
         audioToSpeak = "饭后出去走一走对消化很好。"
     )

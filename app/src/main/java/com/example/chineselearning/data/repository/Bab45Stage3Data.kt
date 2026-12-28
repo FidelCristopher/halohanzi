@@ -117,7 +117,7 @@ val bab45Stage3Part1Exercises = listOf(
         targetPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
         targetTranslation = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali.",
         sentenceWithBlank = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali. (arti 检查 = ________)",
-        options = listOf("memeriksa", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("keluar RS (sembuh)", "memeriksa", "rawat inap", "pasien"),
         correctAnswer = "memeriksa",
         audioToSpeak = "每年最好做一次体检检查。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage3Part1Exercises = listOf(
         targetTranslation = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali.",
         targetHanzi = "每年 最好做 一次 体检 检查",
         targetPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
-        wordChips = listOf("每年:Měinián", "最好做:zuìhǎozuò", "一次:yícì", "体检:tǐjiǎn", "检查:jiǎnchá"),
+        wordChips = listOf("体检:tǐjiǎn", "检查:jiǎnchá", "每年:Měinián", "最好做:zuìhǎozuò", "一次:yícì"),
         correctAnswer = "每年,最好做,一次,体检,检查",
         illustrationRes = 0,
         audioToSpeak = "每年最好做一次体检检查。"
@@ -140,7 +140,7 @@ val bab45Stage3Part1Exercises = listOf(
         targetTranslation = "Mendengar kabar baik itu saya merasa sangat gembira.",
         targetHanzi = "听完 好消息 我感到 很 开心",
         targetPinyin = "Tīngwán hǎoxiāoxi wǒgǎndào hěn kāixīn",
-        wordChips = listOf("听完:Tīngwán", "好消息:hǎoxiāoxi", "我感到:wǒgǎndào", "很:hěn", "开心:kāixīn"),
+        wordChips = listOf("很:hěn", "开心:kāixīn", "听完:Tīngwán", "好消息:hǎoxiāoxi", "我感到:wǒgǎndào"),
         correctAnswer = "听完,好消息,我感到,很,开心",
         audioToSpeak = "听完好消息我感到很开心。"
     )
@@ -255,7 +255,7 @@ val bab45Stage3Part2Exercises = listOf(
         targetPinyin = "Zhègèkěàide xiǎobǎobao shìqùnián chūntiānzài Běijīng chūshēngde",
         targetTranslation = "Bayi mungil lucu ini lahir musim semi tahun lalu di Beijing.",
         sentenceWithBlank = "Bayi mungil lucu ini lahir musim semi tahun lalu di Beijing. (arti 感到 = ________)",
-        options = listOf("merasa", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("keluar RS (sembuh)", "pasien", "rawat inap", "merasa"),
         correctAnswer = "merasa",
         audioToSpeak = "这个可爱的小宝宝是去年春天在北京出生的。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage3Part2Exercises = listOf(
         targetTranslation = "Bayi mungil lucu ini lahir musim semi tahun lalu di Beijing.",
         targetHanzi = "这个可爱的 小宝宝 是去年 春天在 北京 出生的",
         targetPinyin = "Zhègèkěàide xiǎobǎobao shìqùnián chūntiānzài Běijīng chūshēngde",
-        wordChips = listOf("这个可爱的:Zhègèkěàide", "小宝宝:xiǎobǎobao", "是去年:shìqùnián", "春天在:chūntiānzài", "北京:Běijīng", "出生的:chūshēngde"),
+        wordChips = listOf("是去年:shìqùnián", "小宝宝:xiǎobǎobao", "春天在:chūntiānzài", "这个可爱的:Zhègèkěàide", "出生的:chūshēngde", "北京:Běijīng"),
         correctAnswer = "这个可爱的,小宝宝,是去年,春天在,北京,出生的",
         illustrationRes = 0,
         audioToSpeak = "这个可爱的小宝宝是去年春天在北京出生的。"
@@ -278,7 +278,7 @@ val bab45Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah dokter memeriksa teliti, katanya hanya masuk angin ringan, istirahat dua hari sembuh.",
         targetHanzi = "医生仔细 检查后说 只是轻微 受凉休息 两天 就好了",
         targetPinyin = "Yīshēngzǐxì jiǎncháhòushuō zhǐshìqīngwēi shòuliángxiūxi liǎngtiān jiùhǎole",
-        wordChips = listOf("医生仔细:Yīshēngzǐxì", "检查后说:jiǎncháhòushuō", "只是轻微:zhǐshìqīngwēi", "受凉休息:shòuliángxiūxi", "两天:liǎngtiān", "就好了:jiùhǎole"),
+        wordChips = listOf("医生仔细:Yīshēngzǐxì", "检查后说:jiǎncháhòushuō", "就好了:jiùhǎole", "两天:liǎngtiān", "只是轻微:zhǐshìqīngwēi", "受凉休息:shòuliángxiūxi"),
         correctAnswer = "医生仔细,检查后说,只是轻微,受凉休息,两天,就好了",
         audioToSpeak = "医生仔细检查后说只是轻微受凉休息两天就好了。"
     )

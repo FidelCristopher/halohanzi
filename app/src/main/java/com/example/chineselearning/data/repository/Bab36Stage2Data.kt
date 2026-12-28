@@ -117,7 +117,7 @@ val bab36Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒmen zuò diàntī shàngshí céng",
         targetTranslation = "Kita naik lift ke lantai sepuluh.",
         sentenceWithBlank = "Kita naik lift ke lantai sepuluh. (arti 电梯 = ________)",
-        options = listOf("lift", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("tangga", "di sekitar", "lift", "kompleks perumahan"),
         correctAnswer = "lift",
         audioToSpeak = "我们坐电梯上十层。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage2Part1Exercises = listOf(
         targetTranslation = "Kita naik lift ke lantai sepuluh.",
         targetHanzi = "我们 坐 电梯 上十 层",
         targetPinyin = "Wǒmen zuò diàntī shàngshí céng",
-        wordChips = listOf("我们:Wǒmen", "坐:zuò", "电梯:diàntī", "上十:shàngshí", "层:céng"),
+        wordChips = listOf("坐:zuò", "电梯:diàntī", "上十:shàngshí", "层:céng", "我们:Wǒmen"),
         correctAnswer = "我们,坐,电梯,上十,层",
         illustrationRes = 0,
         audioToSpeak = "我们坐电梯上十层。"
@@ -140,7 +140,7 @@ val bab36Stage2Part1Exercises = listOf(
         targetTranslation = "Saat bepergian di luar perhatikan keselamatan.",
         targetHanzi = "出门 在外 注意 安全",
         targetPinyin = "Chūmén zàiwài zhùyì ānquán",
-        wordChips = listOf("出门:Chūmén", "在外:zàiwài", "注意:zhùyì", "安全:ānquán"),
+        wordChips = listOf("安全:ānquán", "注意:zhùyì", "出门:Chūmén", "在外:zàiwài"),
         correctAnswer = "出门,在外,注意,安全",
         audioToSpeak = "出门在外注意安全。"
     )
@@ -255,7 +255,7 @@ val bab36Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèdòngdàlóu yígòng èrshícéng diàntīyùnxíng fēicháng píngwěn",
         targetTranslation = "Gedung ini total dua puluh lantai, liftnya berjalan sangat halus.",
         sentenceWithBlank = "Gedung ini total dua puluh lantai, liftnya berjalan sangat halus. (arti 层 = ________)",
-        options = listOf("lantai", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("di sekitar", "kompleks perumahan", "lantai", "tangga"),
         correctAnswer = "lantai",
         audioToSpeak = "这栋大楼一共二十层电梯运行非常平稳。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage2Part2Exercises = listOf(
         targetTranslation = "Gedung ini total dua puluh lantai, liftnya berjalan sangat halus.",
         targetHanzi = "这栋大楼 一共 二十层 电梯运行 非常 平稳",
         targetPinyin = "Zhèdòngdàlóu yígòng èrshícéng diàntīyùnxíng fēicháng píngwěn",
-        wordChips = listOf("这栋大楼:Zhèdòngdàlóu", "一共:yígòng", "二十层:èrshícéng", "电梯运行:diàntīyùnxíng", "非常:fēicháng", "平稳:píngwěn"),
+        wordChips = listOf("平稳:píngwěn", "非常:fēicháng", "一共:yígòng", "二十层:èrshícéng", "这栋大楼:Zhèdòngdàlóu", "电梯运行:diàntīyùnxíng"),
         correctAnswer = "这栋大楼,一共,二十层,电梯运行,非常,平稳",
         illustrationRes = 0,
         audioToSpeak = "这栋大楼一共二十层电梯运行非常平稳。"
@@ -278,7 +278,7 @@ val bab36Stage2Part2Exercises = listOf(
         targetTranslation = "Malam hari lampu kompleks terang dan keamanannya sangat terjaga.",
         targetHanzi = "小区晚上 路灯 明亮 治安 非常 安全",
         targetPinyin = "Xiǎoqūwǎnshang lùdēng míngliàng zhìān fēicháng ānquán",
-        wordChips = listOf("小区晚上:Xiǎoqūwǎnshang", "路灯:lùdēng", "明亮:míngliàng", "治安:zhìān", "非常:fēicháng", "安全:ānquán"),
+        wordChips = listOf("安全:ānquán", "小区晚上:Xiǎoqūwǎnshang", "明亮:míngliàng", "非常:fēicháng", "治安:zhìān", "路灯:lùdēng"),
         correctAnswer = "小区晚上,路灯,明亮,治安,非常,安全",
         audioToSpeak = "小区晚上路灯明亮治安非常安全。"
     )

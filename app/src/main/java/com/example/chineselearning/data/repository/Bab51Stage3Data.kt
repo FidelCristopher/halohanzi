@@ -117,7 +117,7 @@ val bab51Stage3Part1Exercises = listOf(
         targetPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
         targetTranslation = "Klien sangat puas dengan rencana tersebut.",
         sentenceWithBlank = "Klien sangat puas dengan rencana tersebut. (arti 急 = ________)",
-        options = listOf("mendesak", "gembira", "sedih", "marah"),
+        options = listOf("gembira", "mendesak", "marah", "sedih"),
         correctAnswer = "mendesak",
         audioToSpeak = "客户对方案非常满意。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage3Part1Exercises = listOf(
         targetTranslation = "Klien sangat puas dengan rencana tersebut.",
         targetHanzi = "客户 对 方案 非常 满意",
         targetPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
-        wordChips = listOf("客户:Kèhù", "对:duì", "方案:fāngàn", "非常:fēicháng", "满意:mǎnyì"),
+        wordChips = listOf("对:duì", "方案:fāngàn", "客户:Kèhù", "满意:mǎnyì", "非常:fēicháng"),
         correctAnswer = "客户,对,方案,非常,满意",
         illustrationRes = 0,
         audioToSpeak = "客户对方案非常满意。"
@@ -140,7 +140,7 @@ val bab51Stage3Part1Exercises = listOf(
         targetTranslation = "Film yang mengharukan membuatnya menangis.",
         targetHanzi = "感人的 电影 看得 她哭 了",
         targetPinyin = "Gǎnrénde diànyǐng kànde tākū le",
-        wordChips = listOf("感人的:Gǎnrénde", "电影:diànyǐng", "看得:kànde", "她哭:tākū", "了:le"),
+        wordChips = listOf("看得:kànde", "电影:diànyǐng", "感人的:Gǎnrénde", "她哭:tākū", "了:le"),
         correctAnswer = "感人的,电影,看得,她哭,了",
         audioToSpeak = "感人的电影看得她哭了。"
     )
@@ -255,7 +255,7 @@ val bab51Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèjiànshìbù jínǐ kěyǐxiān xiūxiyíxià míngtiānzài mànmànchǔlǐ",
         targetTranslation = "Urusan ini tidak mendesak, kamu bisa istirahat dulu dan kerjakan santai besok.",
         sentenceWithBlank = "Urusan ini tidak mendesak, kamu bisa istirahat dulu dan kerjakan santai besok. (arti 哭 = ________)",
-        options = listOf("menangis", "gembira", "sedih", "marah"),
+        options = listOf("marah", "sedih", "menangis", "gembira"),
         correctAnswer = "menangis",
         audioToSpeak = "这件事不急你可以先休息一下明天再慢慢处理。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage3Part2Exercises = listOf(
         targetTranslation = "Urusan ini tidak mendesak, kamu bisa istirahat dulu dan kerjakan santai besok.",
         targetHanzi = "这件事不 急你 可以先 休息一下 明天再 慢慢处理",
         targetPinyin = "Zhèjiànshìbù jínǐ kěyǐxiān xiūxiyíxià míngtiānzài mànmànchǔlǐ",
-        wordChips = listOf("这件事不:Zhèjiànshìbù", "急你:jínǐ", "可以先:kěyǐxiān", "休息一下:xiūxiyíxià", "明天再:míngtiānzài", "慢慢处理:mànmànchǔlǐ"),
+        wordChips = listOf("急你:jínǐ", "这件事不:Zhèjiànshìbù", "明天再:míngtiānzài", "可以先:kěyǐxiān", "休息一下:xiūxiyíxià", "慢慢处理:mànmànchǔlǐ"),
         correctAnswer = "这件事不,急你,可以先,休息一下,明天再,慢慢处理",
         illustrationRes = 0,
         audioToSpeak = "这件事不急你可以先休息一下明天再慢慢处理。"
@@ -278,7 +278,7 @@ val bab51Stage3Part2Exercises = listOf(
         targetTranslation = "Rumah baru yang selesai direnovasi luas dan terang, seluruh keluarga sangat puas.",
         targetHanzi = "装修完的 新家宽敞 明亮全家 人都感到 非常 满意",
         targetPinyin = "Zhuāngxiūwánde xīnjiākuānchang míngliàngquánjiā réndōugǎndào fēicháng mǎnyì",
-        wordChips = listOf("装修完的:Zhuāngxiūwánde", "新家宽敞:xīnjiākuānchang", "明亮全家:míngliàngquánjiā", "人都感到:réndōugǎndào", "非常:fēicháng", "满意:mǎnyì"),
+        wordChips = listOf("满意:mǎnyì", "装修完的:Zhuāngxiūwánde", "人都感到:réndōugǎndào", "非常:fēicháng", "新家宽敞:xīnjiākuānchang", "明亮全家:míngliàngquánjiā"),
         correctAnswer = "装修完的,新家宽敞,明亮全家,人都感到,非常,满意",
         audioToSpeak = "装修完的新家宽敞明亮全家人都感到非常满意。"
     )

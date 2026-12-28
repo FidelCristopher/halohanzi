@@ -117,7 +117,7 @@ val bab37Stage3Part1Exercises = listOf(
         targetPinyin = "Dàmén cháo běi kāizhe",
         targetTranslation = "Pintu gerbang utama menghadap ke utara.",
         sentenceWithBlank = "Pintu gerbang utama menghadap ke utara. (arti 北 = ________)",
-        options = listOf("utara", "timur", "arah timur", "barat"),
+        options = listOf("arah timur", "barat", "utara", "timur"),
         correctAnswer = "utara",
         audioToSpeak = "大门朝北开着。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage3Part1Exercises = listOf(
         targetTranslation = "Pintu gerbang utama menghadap ke utara.",
         targetHanzi = "大门 朝 北 开着",
         targetPinyin = "Dàmén cháo běi kāizhe",
-        wordChips = listOf("大门:Dàmén", "朝:cháo", "北:běi", "开着:kāizhe"),
+        wordChips = listOf("北:běi", "大门:Dàmén", "朝:cháo", "开着:kāizhe"),
         correctAnswer = "大门,朝,北,开着",
         illustrationRes = 0,
         audioToSpeak = "大门朝北开着。"
@@ -140,7 +140,7 @@ val bab37Stage3Part1Exercises = listOf(
         targetTranslation = "Musim dingin di utara sering turun salju.",
         targetHanzi = "北方 冬天 经常 下雪",
         targetPinyin = "Běifāng dōngtiān jīngcháng xiàxuě",
-        wordChips = listOf("北方:Běifāng", "冬天:dōngtiān", "经常:jīngcháng", "下雪:xiàxuě"),
+        wordChips = listOf("经常:jīngcháng", "冬天:dōngtiān", "下雪:xiàxuě", "北方:Běifāng"),
         correctAnswer = "北方,冬天,经常,下雪",
         audioToSpeak = "北方冬天经常下雪。"
     )
@@ -255,7 +255,7 @@ val bab37Stage3Part2Exercises = listOf(
         targetPinyin = "Tīngshuōdōngběi dōngtiānde bīngxuě shìjiè fēicháng zhuàngguān",
         targetTranslation = "Kabarnya dunia es dan salju musim dingin di timur laut sangat megah.",
         sentenceWithBlank = "Kabarnya dunia es dan salju musim dingin di timur laut sangat megah. (arti 北方 = ________)",
-        options = listOf("daerah utara", "timur", "arah timur", "barat"),
+        options = listOf("barat", "timur", "arah timur", "daerah utara"),
         correctAnswer = "daerah utara",
         audioToSpeak = "听说东北冬天的冰雪世界非常壮观。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage3Part2Exercises = listOf(
         targetTranslation = "Kabarnya dunia es dan salju musim dingin di timur laut sangat megah.",
         targetHanzi = "听说东北 冬天的 冰雪 世界 非常 壮观",
         targetPinyin = "Tīngshuōdōngběi dōngtiānde bīngxuě shìjiè fēicháng zhuàngguān",
-        wordChips = listOf("听说东北:Tīngshuōdōngběi", "冬天的:dōngtiānde", "冰雪:bīngxuě", "世界:shìjiè", "非常:fēicháng", "壮观:zhuàngguān"),
+        wordChips = listOf("冰雪:bīngxuě", "非常:fēicháng", "冬天的:dōngtiānde", "壮观:zhuàngguān", "听说东北:Tīngshuōdōngběi", "世界:shìjiè"),
         correctAnswer = "听说东北,冬天的,冰雪,世界,非常,壮观",
         illustrationRes = 0,
         audioToSpeak = "听说东北冬天的冰雪世界非常壮观。"
@@ -278,7 +278,7 @@ val bab37Stage3Part2Exercises = listOf(
         targetTranslation = "Orang daerah utara saat Tahun Baru terbiasa membuat pangsit bersama keluarga.",
         targetHanzi = "北方人 过年时 习惯 全家 一起包 饺子",
         targetPinyin = "Běifāngrén guòniánshí xíguàn quánjiā yìqǐbāo jiǎozi",
-        wordChips = listOf("北方人:Běifāngrén", "过年时:guòniánshí", "习惯:xíguàn", "全家:quánjiā", "一起包:yìqǐbāo", "饺子:jiǎozi"),
+        wordChips = listOf("全家:quánjiā", "饺子:jiǎozi", "过年时:guòniánshí", "北方人:Běifāngrén", "一起包:yìqǐbāo", "习惯:xíguàn"),
         correctAnswer = "北方人,过年时,习惯,全家,一起包,饺子",
         audioToSpeak = "北方人过年时习惯全家一起包饺子。"
     )

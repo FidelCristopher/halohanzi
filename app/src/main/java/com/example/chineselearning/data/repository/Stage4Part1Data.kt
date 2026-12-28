@@ -15,7 +15,7 @@ val stage4Part1Exercises = listOf<Exercise>(
         staticLeadingText = "我们 是",
         staticLeadingPinyin = "Wǒ men shì",
         staticTrailingText = "。",
-        wordChips = listOf("同事:tóngshì", "老师:lǎoshī", "老板:lǎobǎn", "男朋友:nánpéngyou", "同学:tóngxué"),
+        wordChips = listOf("男朋友:nánpéngyou", "老板:lǎobǎn", "同学:tóngxué", "同事:tóngshì", "老师:lǎoshī"),
         correctAnswer = "同事",
         audioToSpeak = "我们是同事。"
     ),
@@ -49,7 +49,7 @@ val stage4Part1Exercises = listOf<Exercise>(
         hasTrailingLine2 = true,
         trailingLine2Text = "吗？",
         trailingLine2Pinyin = "ma",
-        wordChips = listOf("那:nà", "老板:lǎobǎn", "是:shì", "这:zhè", "学生:xuéshēng", "同事:tóngshì", "你:nǐ"),
+        wordChips = listOf("那:nà", "老板:lǎobǎn", "这:zhè", "你:nǐ", "学生:xuéshēng", "是:shì", "同事:tóngshì"),
         correctAnswer = "那,是,老板",
         audioToSpeak = "那是老板的女朋友吗？"
     ),
@@ -64,7 +64,7 @@ val stage4Part1Exercises = listOf<Exercise>(
         targetHanzi = "那 是 我们 的 同事 吗？",
         targetPinyin = "Nà shì wǒmen de tóngshì ma?",
         targetTranslation = "Apakah itu rekan kerja kita?",
-        wordChips = listOf("那:nà", "是:shì", "我:wǒ", "们:men", "的:de", "同事:tóngshì", "吗:ma", "男朋友:nánpéngyou", "同学:tóngxué", "老板:lǎobǎn"),
+        wordChips = listOf("们:men", "老板:lǎobǎn", "同事:tóngshì", "那:nà", "是:shì", "的:de", "同学:tóngxué", "吗:ma", "我:wǒ", "男朋友:nánpéngyou"),
         correctAnswer = "那,是,我,们,的,同事,吗",
         audioToSpeak = "那是我们的同事吗？"
     ),
@@ -110,7 +110,7 @@ val stage4Part1Exercises = listOf<Exercise>(
         staticTrailingText = "不",
         hasTrailingLine2 = true,
         trailingLine2Text = "的",
-        wordChips = listOf("这:zhè", "老师:lǎoshī", "同事:tóngshì", "同学:tóngxué", "们:men", "老板:lǎobǎn", "是:shì", "那:nà"),
+        wordChips = listOf("那:nà", "老板:lǎobǎn", "同学:tóngxué", "是:shì", "同事:tóngshì", "老师:lǎoshī", "们:men", "这:zhè"),
         correctAnswer = "这,是,们,同事",
         audioToSpeak = "这不是我们的同事。"
     ),
@@ -152,7 +152,7 @@ val stage4Part1Exercises = listOf<Exercise>(
         targetTranslation = "Itu adalah rekan kerja saya.",
         targetHanzi = "那 是 我 的 同事。",
         targetPinyin = "Nà shì wǒ de tóngshì.",
-        wordChips = listOf("老板:lǎobǎn", "的:de", "这:zhè", "老师:lǎoshī", "是:shì", "那:nà", "我:wǒ", "同事:tóngshì"),
+        wordChips = listOf("的:de", "我:wǒ", "老板:lǎobǎn", "这:zhè", "同事:tóngshì", "那:nà", "是:shì", "老师:lǎoshī"),
         correctAnswer = "那,是,我,的,同事",
         audioToSpeak = "那是我的同事。"
     )

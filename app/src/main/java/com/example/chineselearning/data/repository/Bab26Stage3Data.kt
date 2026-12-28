@@ -117,7 +117,7 @@ val bab26Stage3Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
         targetTranslation = "Di persimpangan depan ada apotek.",
         sentenceWithBlank = "Di persimpangan depan ada apotek. (arti 药店 = ________)",
-        options = listOf("apotek", "kepala", "sakit", "nyaman"),
+        options = listOf("apotek", "sakit", "nyaman", "kepala"),
         correctAnswer = "apotek",
         audioToSpeak = "前面路口有家药店。"
     ),
@@ -128,7 +128,7 @@ val bab26Stage3Part1Exercises = listOf(
         targetTranslation = "Di persimpangan depan ada apotek.",
         targetHanzi = "前面 路口 有 家 药店",
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
-        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "有:yǒu", "家:jiā", "药店:yàodiàn"),
+        wordChips = listOf("路口:lùkǒu", "有:yǒu", "药店:yàodiàn", "前面:Qiánmiàn", "家:jiā"),
         correctAnswer = "前面,路口,有,家,药店",
         illustrationRes = 0,
         audioToSpeak = "前面路口有家药店。"
@@ -140,7 +140,7 @@ val bab26Stage3Part1Exercises = listOf(
         targetTranslation = "Saat sakit perbanyak berbaring di tempat tidur.",
         targetHanzi = "生病 时多 躺在 床 上",
         targetPinyin = "Shēngbìng shíduō tǎngzài chuáng shàng",
-        wordChips = listOf("生病:Shēngbìng", "时多:shíduō", "躺在:tǎngzài", "床:chuáng", "上:shàng"),
+        wordChips = listOf("生病:Shēngbìng", "上:shàng", "躺在:tǎngzài", "床:chuáng", "时多:shíduō"),
         correctAnswer = "生病,时多,躺在,床,上",
         audioToSpeak = "生病时多躺在床上。"
     )
@@ -255,7 +255,7 @@ val bab26Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒqù lóuxià yàodiàngěi māma mǎihé chuāngkětiē",
         targetTranslation = "Saya ke apotek bawah membelikan ibu sekotak plester luka.",
         sentenceWithBlank = "Saya ke apotek bawah membelikan ibu sekotak plester luka. (arti 药店 = ________)",
-        options = listOf("apotek", "kepala", "sakit", "nyaman"),
+        options = listOf("sakit", "kepala", "apotek", "nyaman"),
         correctAnswer = "apotek",
         audioToSpeak = "我去楼下药店给妈妈买盒创可贴。"
     ),
@@ -266,7 +266,7 @@ val bab26Stage3Part2Exercises = listOf(
         targetTranslation = "Saya ke apotek bawah membelikan ibu sekotak plester luka.",
         targetHanzi = "我去 楼下 药店给 妈妈 买盒 创可贴",
         targetPinyin = "Wǒqù lóuxià yàodiàngěi māma mǎihé chuāngkětiē",
-        wordChips = listOf("我去:Wǒqù", "楼下:lóuxià", "药店给:yàodiàngěi", "妈妈:māma", "买盒:mǎihé", "创可贴:chuāngkětiē"),
+        wordChips = listOf("创可贴:chuāngkětiē", "药店给:yàodiàngěi", "妈妈:māma", "我去:Wǒqù", "楼下:lóuxià", "买盒:mǎihé"),
         correctAnswer = "我去,楼下,药店给,妈妈,买盒,创可贴",
         illustrationRes = 0,
         audioToSpeak = "我去楼下药店给妈妈买盒创可贴。"
@@ -278,7 +278,7 @@ val bab26Stage3Part2Exercises = listOf(
         targetTranslation = "Ranjang baru ini empuknya pas, sangat nyaman ditiduri.",
         targetHanzi = "这张 新床 软硬 适中 睡着很 舒服",
         targetPinyin = "Zhèzhāng xīnchuáng ruǎnyìng shìzhōng shuìzhehěn shūfu",
-        wordChips = listOf("这张:Zhèzhāng", "新床:xīnchuáng", "软硬:ruǎnyìng", "适中:shìzhōng", "睡着很:shuìzhehěn", "舒服:shūfu"),
+        wordChips = listOf("睡着很:shuìzhehěn", "舒服:shūfu", "适中:shìzhōng", "软硬:ruǎnyìng", "新床:xīnchuáng", "这张:Zhèzhāng"),
         correctAnswer = "这张,新床,软硬,适中,睡着很,舒服",
         audioToSpeak = "这张新床软硬适中睡着很舒服。"
     )

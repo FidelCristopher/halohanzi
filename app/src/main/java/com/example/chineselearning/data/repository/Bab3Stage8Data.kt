@@ -117,7 +117,7 @@ val bab3Stage8Part1Exercises = listOf(
         targetPinyin = "Mèimei jīnnián bā suì",
         targetTranslation = "Adik perempuan tahun ini delapan tahun.",
         sentenceWithBlank = "Adik perempuan tahun ini delapan tahun. (arti 岁 = ________)",
-        options = listOf("tahun (usia)", "satu", "dua", "tiga"),
+        options = listOf("tahun (usia)", "dua", "tiga", "satu"),
         correctAnswer = "tahun (usia)",
         audioToSpeak = "妹妹今年八岁。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage8Part1Exercises = listOf(
         targetTranslation = "Adik perempuan tahun ini delapan tahun.",
         targetHanzi = "妹妹 今年 八 岁",
         targetPinyin = "Mèimei jīnnián bā suì",
-        wordChips = listOf("妹妹:Mèimei", "今年:jīnnián", "八:bā", "岁:suì"),
+        wordChips = listOf("今年:jīnnián", "妹妹:Mèimei", "岁:suì", "八:bā"),
         correctAnswer = "妹妹,今年,八,岁",
         illustrationRes = 0,
         audioToSpeak = "妹妹今年八岁。"
@@ -140,7 +140,7 @@ val bab3Stage8Part1Exercises = listOf(
         targetTranslation = "Tahun ini saya berumur dua puluh tahun.",
         targetHanzi = "今年 我 二十 岁",
         targetPinyin = "Jīnnián wǒ èrshí suì",
-        wordChips = listOf("今年:Jīnnián", "我:wǒ", "二十:èrshí", "岁:suì"),
+        wordChips = listOf("岁:suì", "二十:èrshí", "今年:Jīnnián", "我:wǒ"),
         correctAnswer = "今年,我,二十,岁",
         audioToSpeak = "今年我二十岁。"
     )
@@ -255,7 +255,7 @@ val bab3Stage8Part2Exercises = listOf(
         targetPinyin = "Qǐngwèn nǐ érzi jīnnián jǐsuì le",
         targetTranslation = "Permisi, anak laki-lakimu tahun ini umur berapa?",
         sentenceWithBlank = "Permisi, anak laki-lakimu tahun ini umur berapa? (arti 岁 = ________)",
-        options = listOf("tahun (usia)", "satu", "dua", "tiga"),
+        options = listOf("tiga", "tahun (usia)", "satu", "dua"),
         correctAnswer = "tahun (usia)",
         audioToSpeak = "请问你儿子今年几岁了。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage8Part2Exercises = listOf(
         targetTranslation = "Permisi, anak laki-lakimu tahun ini umur berapa?",
         targetHanzi = "请问 你 儿子 今年 几岁 了",
         targetPinyin = "Qǐngwèn nǐ érzi jīnnián jǐsuì le",
-        wordChips = listOf("请问:Qǐngwèn", "你:nǐ", "儿子:érzi", "今年:jīnnián", "几岁:jǐsuì", "了:le"),
+        wordChips = listOf("儿子:érzi", "几岁:jǐsuì", "请问:Qǐngwèn", "你:nǐ", "了:le", "今年:jīnnián"),
         correctAnswer = "请问,你,儿子,今年,几岁,了",
         illustrationRes = 0,
         audioToSpeak = "请问你儿子今年几岁了。"
@@ -278,7 +278,7 @@ val bab3Stage8Part2Exercises = listOf(
         targetTranslation = "Nenek tahun ini tujuh puluh tahun dan tubuhnya sangat sehat.",
         targetHanzi = "奶奶 今年 七十 岁 身体 很好",
         targetPinyin = "Nǎinai jīnnián qīshí suì shēntǐ hěnhǎo",
-        wordChips = listOf("奶奶:Nǎinai", "今年:jīnnián", "七十:qīshí", "岁:suì", "身体:shēntǐ", "很好:hěnhǎo"),
+        wordChips = listOf("身体:shēntǐ", "很好:hěnhǎo", "七十:qīshí", "今年:jīnnián", "奶奶:Nǎinai", "岁:suì"),
         correctAnswer = "奶奶,今年,七十,岁,身体,很好",
         audioToSpeak = "奶奶今年七十岁身体很好。"
     )

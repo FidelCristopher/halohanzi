@@ -117,7 +117,7 @@ val bab13Stage4Part1Exercises = listOf(
         targetPinyin = "Wàimiàn kāishǐ xiàyǔ le",
         targetTranslation = "Di luar mulai turun hujan.",
         sentenceWithBlank = "Di luar mulai turun hujan. (arti 下雨 = ________)",
-        options = listOf("turun hujan", "cuaca", "hari", "bagaimana"),
+        options = listOf("turun hujan", "hari", "cuaca", "bagaimana"),
         correctAnswer = "turun hujan",
         audioToSpeak = "外面开始下雨了。"
     ),
@@ -140,7 +140,7 @@ val bab13Stage4Part1Exercises = listOf(
         targetTranslation = "Salju di gunung sangat putih.",
         targetHanzi = "山上 的 雪 很 白",
         targetPinyin = "Shānshàng de xuě hěn bái",
-        wordChips = listOf("山上:Shānshàng", "的:de", "雪:xuě", "很:hěn", "白:bái"),
+        wordChips = listOf("白:bái", "的:de", "很:hěn", "雪:xuě", "山上:Shānshàng"),
         correctAnswer = "山上,的,雪,很,白",
         audioToSpeak = "山上的雪很白。"
     )
@@ -255,7 +255,7 @@ val bab13Stage4Part2Exercises = listOf(
         targetPinyin = "Xiàwǔ kěnénghuì xiàyǔ jìde dàibǎ yǔsǎn",
         targetTranslation = "Sore mungkin turun hujan, ingat bawa payung.",
         sentenceWithBlank = "Sore mungkin turun hujan, ingat bawa payung. (arti 下雨 = ________)",
-        options = listOf("turun hujan", "cuaca", "hari", "bagaimana"),
+        options = listOf("cuaca", "bagaimana", "turun hujan", "hari"),
         correctAnswer = "turun hujan",
         audioToSpeak = "下午可能会下雨记得带把雨伞。"
     ),
@@ -266,7 +266,7 @@ val bab13Stage4Part2Exercises = listOf(
         targetTranslation = "Sore mungkin turun hujan, ingat bawa payung.",
         targetHanzi = "下午 可能会 下雨 记得 带把 雨伞",
         targetPinyin = "Xiàwǔ kěnénghuì xiàyǔ jìde dàibǎ yǔsǎn",
-        wordChips = listOf("下午:Xiàwǔ", "可能会:kěnénghuì", "下雨:xiàyǔ", "记得:jìde", "带把:dàibǎ", "雨伞:yǔsǎn"),
+        wordChips = listOf("下午:Xiàwǔ", "可能会:kěnénghuì", "下雨:xiàyǔ", "雨伞:yǔsǎn", "记得:jìde", "带把:dàibǎ"),
         correctAnswer = "下午,可能会,下雨,记得,带把,雨伞",
         illustrationRes = 0,
         audioToSpeak = "下午可能会下雨记得带把雨伞。"
@@ -278,7 +278,7 @@ val bab13Stage4Part2Exercises = listOf(
         targetTranslation = "Saya belum pernah melihat salju putih setebal ini.",
         targetHanzi = "我 从没 见过 这么 厚的 白雪",
         targetPinyin = "Wǒ cóngméi jiànguò zhème hòude báixuě",
-        wordChips = listOf("我:Wǒ", "从没:cóngméi", "见过:jiànguò", "这么:zhème", "厚的:hòude", "白雪:báixuě"),
+        wordChips = listOf("白雪:báixuě", "厚的:hòude", "我:Wǒ", "从没:cóngméi", "见过:jiànguò", "这么:zhème"),
         correctAnswer = "我,从没,见过,这么,厚的,白雪",
         audioToSpeak = "我从没见过这么厚的白雪。"
     )

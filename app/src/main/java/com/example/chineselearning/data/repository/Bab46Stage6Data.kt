@@ -117,7 +117,7 @@ val bab46Stage6Part1Exercises = listOf(
         targetPinyin = "Zhècì bǐsàishì nándé de jīhuì",
         targetTranslation = "Pertandingan ini adalah kesempatan yang langka.",
         sentenceWithBlank = "Pertandingan ini adalah kesempatan yang langka. (arti 机会 = ________)",
-        options = listOf("peluang", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "peluang", "atlet", "pertandingan"),
         correctAnswer = "peluang",
         audioToSpeak = "这次比赛是难得的机会。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage6Part1Exercises = listOf(
         targetTranslation = "Pertandingan ini adalah kesempatan yang langka.",
         targetHanzi = "这次 比赛是 难得 的 机会",
         targetPinyin = "Zhècì bǐsàishì nándé de jīhuì",
-        wordChips = listOf("这次:Zhècì", "比赛是:bǐsàishì", "难得:nándé", "的:de", "机会:jīhuì"),
+        wordChips = listOf("难得:nándé", "机会:jīhuì", "这次:Zhècì", "比赛是:bǐsàishì", "的:de"),
         correctAnswer = "这次,比赛是,难得,的,机会",
         illustrationRes = 0,
         audioToSpeak = "这次比赛是难得的机会。"
@@ -140,7 +140,7 @@ val bab46Stage6Part1Exercises = listOf(
         targetTranslation = "Ia meraih gelar juara berkat kemampuannya.",
         targetHanzi = "她凭借 实力 得到 了 冠军",
         targetPinyin = "Tāpíngjiè shílì dédào le guànjūn",
-        wordChips = listOf("她凭借:Tāpíngjiè", "实力:shílì", "得到:dédào", "了:le", "冠军:guànjūn"),
+        wordChips = listOf("了:le", "冠军:guànjūn", "实力:shílì", "得到:dédào", "她凭借:Tāpíngjiè"),
         correctAnswer = "她凭借,实力,得到,了,冠军",
         audioToSpeak = "她凭借实力得到了冠军。"
     )
@@ -255,7 +255,7 @@ val bab46Stage6Part2Exercises = listOf(
         targetPinyin = "Píngshírènzhēn zhǔnbèijīhuì láilín shícáinéng wěnwěn zhuāzhù",
         targetTranslation = "Persiapkan diri dengan tekun sehari-hari agar bisa menangkap peluang saat datang.",
         sentenceWithBlank = "Persiapkan diri dengan tekun sehari-hari agar bisa menangkap peluang saat datang. (arti 得到 = ________)",
-        options = listOf("mendapatkan", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pertandingan", "atlet", "pekan olahraga", "mendapatkan"),
         correctAnswer = "mendapatkan",
         audioToSpeak = "平时认真准备机会来临时才能稳稳抓住。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage6Part2Exercises = listOf(
         targetTranslation = "Persiapkan diri dengan tekun sehari-hari agar bisa menangkap peluang saat datang.",
         targetHanzi = "平时认真 准备机会 来临 时才能 稳稳 抓住",
         targetPinyin = "Píngshírènzhēn zhǔnbèijīhuì láilín shícáinéng wěnwěn zhuāzhù",
-        wordChips = listOf("平时认真:Píngshírènzhēn", "准备机会:zhǔnbèijīhuì", "来临:láilín", "时才能:shícáinéng", "稳稳:wěnwěn", "抓住:zhuāzhù"),
+        wordChips = listOf("稳稳:wěnwěn", "来临:láilín", "平时认真:Píngshírènzhēn", "准备机会:zhǔnbèijīhuì", "抓住:zhuāzhù", "时才能:shícáinéng"),
         correctAnswer = "平时认真,准备机会,来临,时才能,稳稳,抓住",
         illustrationRes = 0,
         audioToSpeak = "平时认真准备机会来临时才能稳稳抓住。"
@@ -278,7 +278,7 @@ val bab46Stage6Part2Exercises = listOf(
         targetTranslation = "Lewat kerja tim kita bukan hanya memperoleh medali, tapi juga persahabatan berharga.",
         targetHanzi = "通过团队 协作我们 不仅得了 奖牌还 收获了 珍贵友谊",
         targetPinyin = "Tōngguòtuánduì xiézuòwǒmen bùjǐndéle jiǎngpáihái shōuhuòle zhēnguìyǒuyì",
-        wordChips = listOf("通过团队:Tōngguòtuánduì", "协作我们:xiézuòwǒmen", "不仅得了:bùjǐndéle", "奖牌还:jiǎngpáihái", "收获了:shōuhuòle", "珍贵友谊:zhēnguìyǒuyì"),
+        wordChips = listOf("不仅得了:bùjǐndéle", "协作我们:xiézuòwǒmen", "收获了:shōuhuòle", "珍贵友谊:zhēnguìyǒuyì", "通过团队:Tōngguòtuánduì", "奖牌还:jiǎngpáihái"),
         correctAnswer = "通过团队,协作我们,不仅得了,奖牌还,收获了,珍贵友谊",
         audioToSpeak = "通过团队协作我们不仅得了奖牌还收获了珍贵友谊。"
     )

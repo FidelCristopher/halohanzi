@@ -117,7 +117,7 @@ val bab54Stage4Part1Exercises = listOf(
         targetPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
         targetTranslation = "Terakhir, semoga perjalanan semuanya menyenangkan.",
         sentenceWithBlank = "Terakhir, semoga perjalanan semuanya menyenangkan. (arti 最后 = ________)",
-        options = listOf("terakhir", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("harus", "sepatutnya", "seharusnya", "terakhir"),
         correctAnswer = "terakhir",
         audioToSpeak = "最后祝大家旅途愉快。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage4Part1Exercises = listOf(
         targetTranslation = "Terakhir, semoga perjalanan semuanya menyenangkan.",
         targetHanzi = "最后 祝 大家 旅途 愉快",
         targetPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
-        wordChips = listOf("最后:Zuìhòu", "祝:zhù", "大家:dàjiā", "旅途:lǚtú", "愉快:yúkuài"),
+        wordChips = listOf("祝:zhù", "愉快:yúkuài", "最后:Zuìhòu", "大家:dàjiā", "旅途:lǚtú"),
         correctAnswer = "最后,祝,大家,旅途,愉快",
         illustrationRes = 0,
         audioToSpeak = "最后祝大家旅途愉快。"
@@ -140,7 +140,7 @@ val bab54Stage4Part1Exercises = listOf(
         targetTranslation = "Tidak perlu sungkan, kita semua teman lama.",
         targetHanzi = "不用 客气 咱们 都是 老朋友",
         targetPinyin = "Búyòng kèqi zánmen dōushì lǎopéngyou",
-        wordChips = listOf("不用:Búyòng", "客气:kèqi", "咱们:zánmen", "都是:dōushì", "老朋友:lǎopéngyou"),
+        wordChips = listOf("都是:dōushì", "老朋友:lǎopéngyou", "咱们:zánmen", "客气:kèqi", "不用:Búyòng"),
         correctAnswer = "不用,客气,咱们,都是,老朋友",
         audioToSpeak = "不用客气咱们都是老朋友。"
     )
@@ -255,7 +255,7 @@ val bab54Stage4Part2Exercises = listOf(
         targetPinyin = "Rúguǒzhùsù qījiānxūyào rènhébāngzhùqǐng suíshíbōdǎ qiántáifúwù diànhuà",
         targetTranslation = "Jika selama menginap membutuhkan bantuan apa pun, hubungi resepsionis kapan saja.",
         sentenceWithBlank = "Jika selama menginap membutuhkan bantuan apa pun, hubungi resepsionis kapan saja. (arti 需要 = ________)",
-        options = listOf("membutuhkan", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("seharusnya", "sepatutnya", "membutuhkan", "harus"),
         correctAnswer = "membutuhkan",
         audioToSpeak = "如果住宿期间需要任何帮助请随时拨打前台服务电话。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage4Part2Exercises = listOf(
         targetTranslation = "Jika selama menginap membutuhkan bantuan apa pun, hubungi resepsionis kapan saja.",
         targetHanzi = "如果住宿 期间需要 任何帮助请 随时拨打 前台服务 电话",
         targetPinyin = "Rúguǒzhùsù qījiānxūyào rènhébāngzhùqǐng suíshíbōdǎ qiántáifúwù diànhuà",
-        wordChips = listOf("如果住宿:Rúguǒzhùsù", "期间需要:qījiānxūyào", "任何帮助请:rènhébāngzhùqǐng", "随时拨打:suíshíbōdǎ", "前台服务:qiántáifúwù", "电话:diànhuà"),
+        wordChips = listOf("电话:diànhuà", "如果住宿:Rúguǒzhùsù", "随时拨打:suíshíbōdǎ", "前台服务:qiántáifúwù", "任何帮助请:rènhébāngzhùqǐng", "期间需要:qījiānxūyào"),
         correctAnswer = "如果住宿,期间需要,任何帮助请,随时拨打,前台服务,电话",
         illustrationRes = 0,
         audioToSpeak = "如果住宿期间需要任何帮助请随时拨打前台服务电话。"
@@ -278,7 +278,7 @@ val bab54Stage4Part2Exercises = listOf(
         targetTranslation = "File spreadsheet ini sudah tersimpan otomatis, kamu tidak perlu khawatir data hilang.",
         targetHanzi = "这份电子 表格已经 自动保存 了你不用 担心数据 丢失",
         targetPinyin = "Zhèfèndiànzǐ biǎogéyǐjīng zìdòngbǎocún lenǐbúyòng dānxīnshùjù diūshī",
-        wordChips = listOf("这份电子:Zhèfèndiànzǐ", "表格已经:biǎogéyǐjīng", "自动保存:zìdòngbǎocún", "了你不用:lenǐbúyòng", "担心数据:dānxīnshùjù", "丢失:diūshī"),
+        wordChips = listOf("丢失:diūshī", "这份电子:Zhèfèndiànzǐ", "了你不用:lenǐbúyòng", "自动保存:zìdòngbǎocún", "担心数据:dānxīnshùjù", "表格已经:biǎogéyǐjīng"),
         correctAnswer = "这份电子,表格已经,自动保存,了你不用,担心数据,丢失",
         audioToSpeak = "这份电子表格已经自动保存了你不用担心数据丢失。"
     )

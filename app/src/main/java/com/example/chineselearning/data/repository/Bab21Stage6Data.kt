@@ -117,7 +117,7 @@ val bab21Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ xiàqù ná gè kuàidì",
         targetTranslation = "Saya turun sebentar mengambil paket.",
         sentenceWithBlank = "Saya turun sebentar mengambil paket. (arti 下去 = ________)",
-        options = listOf("turun ke sana", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("turun ke sana", "masuk ke sana", "masuk ke sini", "masuk"),
         correctAnswer = "turun ke sana",
         audioToSpeak = "我下去拿个快递。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage6Part1Exercises = listOf(
         targetTranslation = "Saya turun sebentar mengambil paket.",
         targetHanzi = "我 下去 拿 个 快递",
         targetPinyin = "Wǒ xiàqù ná gè kuàidì",
-        wordChips = listOf("我:Wǒ", "下去:xiàqù", "拿:ná", "个:gè", "快递:kuàidì"),
+        wordChips = listOf("快递:kuàidì", "拿:ná", "我:Wǒ", "个:gè", "下去:xiàqù"),
         correctAnswer = "我,下去,拿,个,快递",
         illustrationRes = 0,
         audioToSpeak = "我下去拿个快递。"
@@ -140,7 +140,7 @@ val bab21Stage6Part1Exercises = listOf(
         targetTranslation = "Silakan kemari duduk ngobrol di sini.",
         targetHanzi = "请 过来 坐 这儿 聊",
         targetPinyin = "Qǐng guòlái zuò zhèr liáo",
-        wordChips = listOf("请:Qǐng", "过来:guòlái", "坐:zuò", "这儿:zhèr", "聊:liáo"),
+        wordChips = listOf("过来:guòlái", "聊:liáo", "坐:zuò", "请:Qǐng", "这儿:zhèr"),
         correctAnswer = "请,过来,坐,这儿,聊",
         audioToSpeak = "请过来坐这儿聊。"
     )
@@ -255,7 +255,7 @@ val bab21Stage6Part2Exercises = listOf(
         targetPinyin = "Lóutī yǒudiǎnr huáxiàqù shí fúhǎo fúshǒu",
         targetTranslation = "Tangga agak licin, saat turun pegang pegangannya.",
         sentenceWithBlank = "Tangga agak licin, saat turun pegang pegangannya. (arti 下去 = ________)",
-        options = listOf("turun ke sana", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("turun ke sana", "masuk ke sana", "masuk", "masuk ke sini"),
         correctAnswer = "turun ke sana",
         audioToSpeak = "楼梯有点儿滑下去时扶好扶手。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage6Part2Exercises = listOf(
         targetTranslation = "Tangga agak licin, saat turun pegang pegangannya.",
         targetHanzi = "楼梯 有点儿 滑下去 时 扶好 扶手",
         targetPinyin = "Lóutī yǒudiǎnr huáxiàqù shí fúhǎo fúshǒu",
-        wordChips = listOf("楼梯:Lóutī", "有点儿:yǒudiǎnr", "滑下去:huáxiàqù", "时:shí", "扶好:fúhǎo", "扶手:fúshǒu"),
+        wordChips = listOf("楼梯:Lóutī", "滑下去:huáxiàqù", "时:shí", "扶好:fúhǎo", "扶手:fúshǒu", "有点儿:yǒudiǎnr"),
         correctAnswer = "楼梯,有点儿,滑下去,时,扶好,扶手",
         illustrationRes = 0,
         audioToSpeak = "楼梯有点儿滑下去时扶好扶手。"
@@ -278,7 +278,7 @@ val bab21Stage6Part2Exercises = listOf(
         targetTranslation = "Teman-teman mendengar kabar langsung berlari kemari memberi selamat.",
         targetHanzi = "朋友们 听到 消息 立刻跑 过来 祝贺",
         targetPinyin = "Péngyoumen tīngdào xiāoxi lìkèpǎo guòlái zhùhè",
-        wordChips = listOf("朋友们:Péngyoumen", "听到:tīngdào", "消息:xiāoxi", "立刻跑:lìkèpǎo", "过来:guòlái", "祝贺:zhùhè"),
+        wordChips = listOf("过来:guòlái", "朋友们:Péngyoumen", "听到:tīngdào", "立刻跑:lìkèpǎo", "祝贺:zhùhè", "消息:xiāoxi"),
         correctAnswer = "朋友们,听到,消息,立刻跑,过来,祝贺",
         audioToSpeak = "朋友们听到消息立刻跑过来祝贺。"
     )

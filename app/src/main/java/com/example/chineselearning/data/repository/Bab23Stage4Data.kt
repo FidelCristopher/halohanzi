@@ -117,7 +117,7 @@ val bab23Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
         targetTranslation = "Harap siapkan tiket terlebih dahulu.",
         sentenceWithBlank = "Harap siapkan tiket terlebih dahulu. (arti 票 = ________)",
-        options = listOf("tiket", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("berwisata", "tiket", "luar negeri", "pergi ke luar negeri"),
         correctAnswer = "tiket",
         audioToSpeak = "请提前准备好票。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage4Part1Exercises = listOf(
         targetTranslation = "Harap siapkan tiket terlebih dahulu.",
         targetHanzi = "请 提前 准备 好 票",
         targetPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
-        wordChips = listOf("请:Qǐng", "提前:tíqián", "准备:zhǔnbèi", "好:hǎo", "票:piào"),
+        wordChips = listOf("好:hǎo", "提前:tíqián", "票:piào", "请:Qǐng", "准备:zhǔnbèi"),
         correctAnswer = "请,提前,准备,好,票",
         illustrationRes = 0,
         audioToSpeak = "请提前准备好票。"
@@ -140,7 +140,7 @@ val bab23Stage4Part1Exercises = listOf(
         targetTranslation = "Tiket masuk museum gratis dengan reservasi.",
         targetHanzi = "博物馆 门票 免费 预约",
         targetPinyin = "Bówùguǎn ménpiào miǎnfèi yùyuē",
-        wordChips = listOf("博物馆:Bówùguǎn", "门票:ménpiào", "免费:miǎnfèi", "预约:yùyuē"),
+        wordChips = listOf("门票:ménpiào", "免费:miǎnfèi", "博物馆:Bówùguǎn", "预约:yùyuē"),
         correctAnswer = "博物馆,门票,免费,预约",
         audioToSpeak = "博物馆门票免费预约。"
     )
@@ -255,7 +255,7 @@ val bab23Stage4Part2Exercises = listOf(
         targetPinyin = "Zhōumòdiànyǐng piàohěn jǐnzhāng zuìhǎo wǎngshàng xiānmǎi",
         targetTranslation = "Tiket bioskop akhir pekan cepat habis, sebaiknya beli online dulu.",
         sentenceWithBlank = "Tiket bioskop akhir pekan cepat habis, sebaiknya beli online dulu. (arti 票 = ________)",
-        options = listOf("tiket", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("tiket", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "tiket",
         audioToSpeak = "周末电影票很紧张最好网上先买。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage4Part2Exercises = listOf(
         targetTranslation = "Tiket bioskop akhir pekan cepat habis, sebaiknya beli online dulu.",
         targetHanzi = "周末电影 票很 紧张 最好 网上 先买",
         targetPinyin = "Zhōumòdiànyǐng piàohěn jǐnzhāng zuìhǎo wǎngshàng xiānmǎi",
-        wordChips = listOf("周末电影:Zhōumòdiànyǐng", "票很:piàohěn", "紧张:jǐnzhāng", "最好:zuìhǎo", "网上:wǎngshàng", "先买:xiānmǎi"),
+        wordChips = listOf("紧张:jǐnzhāng", "票很:piàohěn", "周末电影:Zhōumòdiànyǐng", "网上:wǎngshàng", "先买:xiānmǎi", "最好:zuìhǎo"),
         correctAnswer = "周末电影,票很,紧张,最好,网上,先买",
         illustrationRes = 0,
         audioToSpeak = "周末电影票很紧张最好网上先买。"
@@ -278,7 +278,7 @@ val bab23Stage4Part2Exercises = listOf(
         targetTranslation = "Permisi, tiket masuk pelajar taman ini berapa harganya?",
         targetHanzi = "请问 这座 公园的 学生 门票 多少钱",
         targetPinyin = "Qǐngwèn zhèzuò gōngyuánde xuéshēng ménpiào duōshaoqián",
-        wordChips = listOf("请问:Qǐngwèn", "这座:zhèzuò", "公园的:gōngyuánde", "学生:xuéshēng", "门票:ménpiào", "多少钱:duōshaoqián"),
+        wordChips = listOf("多少钱:duōshaoqián", "请问:Qǐngwèn", "公园的:gōngyuánde", "学生:xuéshēng", "门票:ménpiào", "这座:zhèzuò"),
         correctAnswer = "请问,这座,公园的,学生,门票,多少钱",
         audioToSpeak = "请问这座公园的学生门票多少钱。"
     )

@@ -117,7 +117,7 @@ val bab21Stage3Part1Exercises = listOf(
         targetPinyin = "Yǔtíng le tàiyáng chūlái le",
         targetTranslation = "Hujan berhenti, matahari sudah keluar.",
         sentenceWithBlank = "Hujan berhenti, matahari sudah keluar. (arti 出来 = ________)",
-        options = listOf("keluar ke sini", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("masuk ke sini", "masuk", "masuk ke sana", "keluar ke sini"),
         correctAnswer = "keluar ke sini",
         audioToSpeak = "雨停了太阳出来了。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage3Part1Exercises = listOf(
         targetTranslation = "Hujan berhenti, matahari sudah keluar.",
         targetHanzi = "雨停 了 太阳 出来 了",
         targetPinyin = "Yǔtíng le tàiyáng chūlái le",
-        wordChips = listOf("雨停:Yǔtíng", "了:le", "太阳:tàiyáng", "出来:chūlái", "了:le"),
+        wordChips = listOf("了:le", "太阳:tàiyáng", "了:le", "出来:chūlái", "雨停:Yǔtíng"),
         correctAnswer = "雨停,了,太阳,出来,了",
         illustrationRes = 0,
         audioToSpeak = "雨停了太阳出来了。"
@@ -140,7 +140,7 @@ val bab21Stage3Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya ingin keluar jalan santai.",
         targetHanzi = "周末 我 想 出去 散步",
         targetPinyin = "Zhōumò wǒ xiǎng chūqù sànbù",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "想:xiǎng", "出去:chūqù", "散步:sànbù"),
+        wordChips = listOf("想:xiǎng", "散步:sànbù", "出去:chūqù", "我:wǒ", "周末:Zhōumò"),
         correctAnswer = "周末,我,想,出去,散步",
         audioToSpeak = "周末我想出去散步。"
     )
@@ -255,7 +255,7 @@ val bab21Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒzài lóuxià děngnǐ nǐkuài chūlái ba",
         targetTranslation = "Saya menunggu di bawah, kamu cepat keluar ya.",
         sentenceWithBlank = "Saya menunggu di bawah, kamu cepat keluar ya. (arti 出来 = ________)",
-        options = listOf("keluar ke sini", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("masuk", "keluar ke sini", "masuk ke sini", "masuk ke sana"),
         correctAnswer = "keluar ke sini",
         audioToSpeak = "我在楼下等你你快出来吧。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage3Part2Exercises = listOf(
         targetTranslation = "Saya menunggu di bawah, kamu cepat keluar ya.",
         targetHanzi = "我在 楼下 等你 你快 出来 吧",
         targetPinyin = "Wǒzài lóuxià děngnǐ nǐkuài chūlái ba",
-        wordChips = listOf("我在:Wǒzài", "楼下:lóuxià", "等你:děngnǐ", "你快:nǐkuài", "出来:chūlái", "吧:ba"),
+        wordChips = listOf("出来:chūlái", "楼下:lóuxià", "你快:nǐkuài", "我在:Wǒzài", "等你:děngnǐ", "吧:ba"),
         correctAnswer = "我在,楼下,等你,你快,出来,吧",
         illustrationRes = 0,
         audioToSpeak = "我在楼下等你你快出来吧。"
@@ -278,7 +278,7 @@ val bab21Stage3Part2Exercises = listOf(
         targetTranslation = "Cuaca secerah ini jangan terus di kamar, keluarlah jalan-jalan.",
         targetHanzi = "天气这么 好别 老待在 屋里 出去 走走",
         targetPinyin = "Tiānqìzhème hǎobié lǎodāizài wūlǐ chūqù zǒuzou",
-        wordChips = listOf("天气这么:Tiānqìzhème", "好别:hǎobié", "老待在:lǎodāizài", "屋里:wūlǐ", "出去:chūqù", "走走:zǒuzou"),
+        wordChips = listOf("出去:chūqù", "屋里:wūlǐ", "走走:zǒuzou", "天气这么:Tiānqìzhème", "老待在:lǎodāizài", "好别:hǎobié"),
         correctAnswer = "天气这么,好别,老待在,屋里,出去,走走",
         audioToSpeak = "天气这么好别老待在屋里出去走走。"
     )

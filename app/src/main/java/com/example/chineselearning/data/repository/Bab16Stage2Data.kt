@@ -117,7 +117,7 @@ val bab16Stage2Part1Exercises = listOf(
         targetPinyin = "Zhè jiā yīyuàn hěn dà",
         targetTranslation = "Rumah sakit ini sangat besar.",
         sentenceWithBlank = "Rumah sakit ini sangat besar. (arti 医院 = ________)",
-        options = listOf("rumah sakit", "sakit", "berobat", "penyakit"),
+        options = listOf("berobat", "rumah sakit", "penyakit", "sakit"),
         correctAnswer = "rumah sakit",
         audioToSpeak = "这家医院很大。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage2Part1Exercises = listOf(
         targetTranslation = "Rumah sakit ini sangat besar.",
         targetHanzi = "这 家 医院 很 大",
         targetPinyin = "Zhè jiā yīyuàn hěn dà",
-        wordChips = listOf("这:Zhè", "家:jiā", "医院:yīyuàn", "很:hěn", "大:dà"),
+        wordChips = listOf("医院:yīyuàn", "家:jiā", "大:dà", "这:Zhè", "很:hěn"),
         correctAnswer = "这,家,医院,很,大",
         illustrationRes = 0,
         audioToSpeak = "这家医院很大。"
@@ -140,7 +140,7 @@ val bab16Stage2Part1Exercises = listOf(
         targetTranslation = "Penyakitnya sudah sembuh.",
         targetHanzi = "他的 病 已经 好 了",
         targetPinyin = "Tāde bìng yǐjīng hǎo le",
-        wordChips = listOf("他的:Tāde", "病:bìng", "已经:yǐjīng", "好:hǎo", "了:le"),
+        wordChips = listOf("病:bìng", "好:hǎo", "了:le", "已经:yǐjīng", "他的:Tāde"),
         correctAnswer = "他的,病,已经,好,了",
         audioToSpeak = "他的病已经好了。"
     )
@@ -255,7 +255,7 @@ val bab16Stage2Part2Exercises = listOf(
         targetPinyin = "Qǐngwènlí zhèlǐ zuìjìnde yīyuàn zài nǎr",
         targetTranslation = "Permisi, rumah sakit terdekat dari sini ada di mana?",
         sentenceWithBlank = "Permisi, rumah sakit terdekat dari sini ada di mana? (arti 医院 = ________)",
-        options = listOf("rumah sakit", "sakit", "berobat", "penyakit"),
+        options = listOf("penyakit", "rumah sakit", "sakit", "berobat"),
         correctAnswer = "rumah sakit",
         audioToSpeak = "请问离这里最近的医院在哪儿。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage2Part2Exercises = listOf(
         targetTranslation = "Permisi, rumah sakit terdekat dari sini ada di mana?",
         targetHanzi = "请问离 这里 最近的 医院 在 哪儿",
         targetPinyin = "Qǐngwènlí zhèlǐ zuìjìnde yīyuàn zài nǎr",
-        wordChips = listOf("请问离:Qǐngwènlí", "这里:zhèlǐ", "最近的:zuìjìnde", "医院:yīyuàn", "在:zài", "哪儿:nǎr"),
+        wordChips = listOf("哪儿:nǎr", "医院:yīyuàn", "在:zài", "这里:zhèlǐ", "最近的:zuìjìnde", "请问离:Qǐngwènlí"),
         correctAnswer = "请问离,这里,最近的,医院,在,哪儿",
         illustrationRes = 0,
         audioToSpeak = "请问离这里最近的医院在哪儿。"
@@ -278,7 +278,7 @@ val bab16Stage2Part2Exercises = listOf(
         targetTranslation = "Istirahat yang cukup beberapa hari, sakitnya cepat sembuh.",
         targetHanzi = "好好 休息 几天 病 很快 就好",
         targetPinyin = "Hǎohāo xiūxi jǐtiān bìng hěnkuài jiùhǎo",
-        wordChips = listOf("好好:Hǎohāo", "休息:xiūxi", "几天:jǐtiān", "病:bìng", "很快:hěnkuài", "就好:jiùhǎo"),
+        wordChips = listOf("病:bìng", "好好:Hǎohāo", "几天:jǐtiān", "就好:jiùhǎo", "很快:hěnkuài", "休息:xiūxi"),
         correctAnswer = "好好,休息,几天,病,很快,就好",
         audioToSpeak = "好好休息几天病很快就好。"
     )

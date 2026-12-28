@@ -117,7 +117,7 @@ val bab53Stage5Part1Exercises = listOf(
         targetPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
         targetTranslation = "Minum kopi atau minum teh sama-sama boleh.",
         sentenceWithBlank = "Minum kopi atau minum teh sama-sama boleh. (arti 或 = ________)",
-        options = listOf("atau", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tidak hanya", "makin bertambah", "atau", "bahkan"),
         correctAnswer = "atau",
         audioToSpeak = "喝咖啡或者喝茶都可以。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage5Part1Exercises = listOf(
         targetTranslation = "Minum kopi atau minum teh sama-sama boleh.",
         targetHanzi = "喝咖啡 或者 喝茶 都 可以",
         targetPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
-        wordChips = listOf("喝咖啡:Hēkāfēi", "或者:huòzhě", "喝茶:hēchá", "都:dōu", "可以:kěyǐ"),
+        wordChips = listOf("可以:kěyǐ", "都:dōu", "喝茶:hēchá", "或者:huòzhě", "喝咖啡:Hēkāfēi"),
         correctAnswer = "喝咖啡,或者,喝茶,都,可以",
         illustrationRes = 0,
         audioToSpeak = "喝咖啡或者喝茶都可以。"
@@ -140,7 +140,7 @@ val bab53Stage5Part1Exercises = listOf(
         targetTranslation = "Sarapan dulu kemudian berangkat kerja.",
         targetHanzi = "先吃 早饭 然后 去 上班",
         targetPinyin = "Xiānchī zǎofàn ránhòu qù shàngbān",
-        wordChips = listOf("先吃:Xiānchī", "早饭:zǎofàn", "然后:ránhòu", "去:qù", "上班:shàngbān"),
+        wordChips = listOf("早饭:zǎofàn", "然后:ránhòu", "去:qù", "先吃:Xiānchī", "上班:shàngbān"),
         correctAnswer = "先吃,早饭,然后,去,上班",
         audioToSpeak = "先吃早饭然后去上班。"
     )
@@ -255,7 +255,7 @@ val bab53Stage5Part2Exercises = listOf(
         targetPinyin = "Zhōumòfàngsōng shíwǒxǐhuanqù gōngyuánpǎobù huòzhězàijiā kànyíbùhǎo diànyǐng",
         targetTranslation = "Saat bersantai akhir pekan saya suka lari di taman atau menonton film bagus di rumah.",
         sentenceWithBlank = "Saat bersantai akhir pekan saya suka lari di taman atau menonton film bagus di rumah. (arti 或者 = ________)",
-        options = listOf("atau (alternatif)", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tidak hanya", "atau (alternatif)", "makin bertambah", "bahkan"),
         correctAnswer = "atau (alternatif)",
         audioToSpeak = "周末放松时我喜欢去公园跑步或者在家看一部好电影。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage5Part2Exercises = listOf(
         targetTranslation = "Saat bersantai akhir pekan saya suka lari di taman atau menonton film bagus di rumah.",
         targetHanzi = "周末放松 时我喜欢去 公园跑步 或者在家 看一部好 电影",
         targetPinyin = "Zhōumòfàngsōng shíwǒxǐhuanqù gōngyuánpǎobù huòzhězàijiā kànyíbùhǎo diànyǐng",
-        wordChips = listOf("周末放松:Zhōumòfàngsōng", "时我喜欢去:shíwǒxǐhuanqù", "公园跑步:gōngyuánpǎobù", "或者在家:huòzhězàijiā", "看一部好:kànyíbùhǎo", "电影:diànyǐng"),
+        wordChips = listOf("电影:diànyǐng", "公园跑步:gōngyuánpǎobù", "或者在家:huòzhězàijiā", "周末放松:Zhōumòfàngsōng", "时我喜欢去:shíwǒxǐhuanqù", "看一部好:kànyíbùhǎo"),
         correctAnswer = "周末放松,时我喜欢去,公园跑步,或者在家,看一部好,电影",
         illustrationRes = 0,
         audioToSpeak = "周末放松时我喜欢去公园跑步或者在家看一部好电影。"
@@ -278,7 +278,7 @@ val bab53Stage5Part2Exercises = listOf(
         targetTranslation = "Harap baca panduan dengan teliti dulu, kemudian selesaikan pendaftaran daring bertahap.",
         targetHanzi = "请先认真 阅读说明 然后按照 步骤依次 完成网上 报名",
         targetPinyin = "Qǐngxiānrènzhēn yuèdúshuōmíng ránhòuànzhào bùzhòuyīcì wánchéngwǎngshàng bàomíng",
-        wordChips = listOf("请先认真:Qǐngxiānrènzhēn", "阅读说明:yuèdúshuōmíng", "然后按照:ránhòuànzhào", "步骤依次:bùzhòuyīcì", "完成网上:wánchéngwǎngshàng", "报名:bàomíng"),
+        wordChips = listOf("报名:bàomíng", "然后按照:ránhòuànzhào", "完成网上:wánchéngwǎngshàng", "步骤依次:bùzhòuyīcì", "阅读说明:yuèdúshuōmíng", "请先认真:Qǐngxiānrènzhēn"),
         correctAnswer = "请先认真,阅读说明,然后按照,步骤依次,完成网上,报名",
         audioToSpeak = "请先认真阅读说明然后按照步骤依次完成网上报名。"
     )

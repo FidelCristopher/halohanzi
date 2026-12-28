@@ -121,7 +121,7 @@ val bab104Stage2Part1Exercises = listOf(
         targetTranslation = "Besok mungkin akan turun hujan.",
         targetHanzi = "明天 也许 会 下雨。",
         targetPinyin = "Míngtiān yěxǔ huì xiàyǔ.",
-        wordChips = listOf("明天:Míngtiān", "也许:yěxǔ", "会:huì", "下雨。:xiàyǔ."),
+        wordChips = listOf("也许:yěxǔ", "明天:Míngtiān", "会:huì", "下雨。:xiàyǔ."),
         correctAnswer = "明天,也许,会,下雨。",
         illustrationRes = 0,
         audioToSpeak = "明天也许会下雨。"
@@ -134,7 +134,7 @@ val bab104Stage2Part1Exercises = listOf(
         targetTranslation = "Aku hampir saja terlambat!",
         targetHanzi = "我 差点儿 迟到 了！",
         targetPinyin = "Wǒ chàdiǎnr chídào le!",
-        wordChips = listOf("我:Wǒ", "差点儿:chàdiǎnr", "迟到:chídào", "了！:le!"),
+        wordChips = listOf("迟到:chídào", "我:Wǒ", "差点儿:chàdiǎnr", "了！:le!"),
         correctAnswer = "我,差点儿,迟到,了！",
         audioToSpeak = "我差点儿迟到了！"
     )
@@ -268,7 +268,7 @@ val bab104Stage2Part2Exercises = listOf(
         targetTranslation = "Jalan sangat licin, aku hampir saja terjatuh.",
         targetHanzi = "路 很 滑， 我 差点儿 摔倒。",
         targetPinyin = "Lù hěn huá, wǒ chàdiǎnr shuāidǎo.",
-        wordChips = listOf("路:Lù", "很:hěn", "滑，:huá,", "我:wǒ", "差点儿:chàdiǎnr", "摔倒。:shuāidǎo."),
+        wordChips = listOf("差点儿:chàdiǎnr", "滑，:huá,", "很:hěn", "摔倒。:shuāidǎo.", "我:wǒ", "路:Lù"),
         correctAnswer = "路,很,滑，,我,差点儿,摔倒。",
         audioToSpeak = "路很滑，我差点儿摔倒。"
     )

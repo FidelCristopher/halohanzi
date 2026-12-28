@@ -134,7 +134,7 @@ val bab68Stage1Part1Exercises = listOf(
         targetTranslation = "Kita satu kelompok.",
         targetHanzi = "我们 是 一 组。",
         targetPinyin = "Wǒmen shì yī zǔ.",
-        wordChips = listOf("我们:Wǒmen", "是:shì", "一:yī", "组。:zǔ."),
+        wordChips = listOf("一:yī", "我们:Wǒmen", "组。:zǔ.", "是:shì"),
         correctAnswer = "我们,是,一,组。",
         audioToSpeak = "我们是一组。"
     )
@@ -255,7 +255,7 @@ val bab68Stage1Part2Exercises = listOf(
         targetTranslation = "Tempat kerja saya sangat dekat dari rumah.",
         targetHanzi = "我的 工作 单位 离家 很 近。",
         targetPinyin = "Wǒde gōngzuò dānwèi líjiā hěn jìn.",
-        wordChips = listOf("我的:Wǒde", "工作:gōngzuò", "单位:dānwèi", "离家:líjiā", "很:hěn", "近。:jìn."),
+        wordChips = listOf("离家:líjiā", "很:hěn", "单位:dānwèi", "近。:jìn.", "工作:gōngzuò", "我的:Wǒde"),
         correctAnswer = "我的,工作,单位,离家,很,近。",
         illustrationRes = 0,
         audioToSpeak = "我的工作单位离家很近。"
@@ -268,7 +268,7 @@ val bab68Stage1Part2Exercises = listOf(
         targetTranslation = "Setiap departemen memiliki tugas masing-masing.",
         targetHanzi = "每个 部门 都 有 自己的 任务。",
         targetPinyin = "Měigè bùmén dōu yǒu zìjǐde rènwu.",
-        wordChips = listOf("每个:Měigè", "部门:bùmén", "都:dōu", "有:yǒu", "自己的:zìjǐde", "任务。:rènwu."),
+        wordChips = listOf("任务。:rènwu.", "每个:Měigè", "自己的:zìjǐde", "都:dōu", "有:yǒu", "部门:bùmén"),
         correctAnswer = "每个,部门,都,有,自己的,任务。",
         audioToSpeak = "每个部门都有自己的任务。"
     )

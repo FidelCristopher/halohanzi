@@ -117,7 +117,7 @@ val bab20Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒmen zhù zài wǔ lóu",
         targetTranslation = "Kami tinggal di lantai lima.",
         sentenceWithBlank = "Kami tinggal di lantai lima. (arti 楼 = ________)",
-        options = listOf("gedung", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("gedung", "kiri", "kanan", "sebelah kiri"),
         correctAnswer = "gedung",
         audioToSpeak = "我们住在五楼。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage7Part1Exercises = listOf(
         targetTranslation = "Kami tinggal di lantai lima.",
         targetHanzi = "我们 住 在 五 楼",
         targetPinyin = "Wǒmen zhù zài wǔ lóu",
-        wordChips = listOf("我们:Wǒmen", "住:zhù", "在:zài", "五:wǔ", "楼:lóu"),
+        wordChips = listOf("在:zài", "五:wǔ", "我们:Wǒmen", "住:zhù", "楼:lóu"),
         correctAnswer = "我们,住,在,五,楼",
         illustrationRes = 0,
         audioToSpeak = "我们住在五楼。"
@@ -140,7 +140,7 @@ val bab20Stage7Part1Exercises = listOf(
         targetTranslation = "Ruang kelas ini sangat terang.",
         targetHanzi = "这 间 教室 很 亮堂",
         targetPinyin = "Zhè jiān jiàoshì hěn liàngtang",
-        wordChips = listOf("这:Zhè", "间:jiān", "教室:jiàoshì", "很:hěn", "亮堂:liàngtang"),
+        wordChips = listOf("很:hěn", "这:Zhè", "间:jiān", "亮堂:liàngtang", "教室:jiàoshì"),
         correctAnswer = "这,间,教室,很,亮堂",
         audioToSpeak = "这间教室很亮堂。"
     )
@@ -255,7 +255,7 @@ val bab20Stage7Part2Exercises = listOf(
         targetPinyin = "Túshūguǎn nàdòng xīn lóu fēicháng qìpài",
         targetTranslation = "Gedung perpustakaan baru itu sangat megah.",
         sentenceWithBlank = "Gedung perpustakaan baru itu sangat megah. (arti 楼 = ________)",
-        options = listOf("gedung", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("kiri", "gedung", "kanan", "sebelah kiri"),
         correctAnswer = "gedung",
         audioToSpeak = "图书馆那栋新楼非常气派。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage7Part2Exercises = listOf(
         targetTranslation = "Gedung perpustakaan baru itu sangat megah.",
         targetHanzi = "图书馆 那栋 新 楼 非常 气派",
         targetPinyin = "Túshūguǎn nàdòng xīn lóu fēicháng qìpài",
-        wordChips = listOf("图书馆:Túshūguǎn", "那栋:nàdòng", "新:xīn", "楼:lóu", "非常:fēicháng", "气派:qìpài"),
+        wordChips = listOf("新:xīn", "图书馆:Túshūguǎn", "气派:qìpài", "非常:fēicháng", "楼:lóu", "那栋:nàdòng"),
         correctAnswer = "图书馆,那栋,新,楼,非常,气派",
         illustrationRes = 0,
         audioToSpeak = "图书馆那栋新楼非常气派。"
@@ -278,7 +278,7 @@ val bab20Stage7Part2Exercises = listOf(
         targetTranslation = "Saya menyewa sebuah kamar kecil menghadap selatan.",
         targetHanzi = "我租 了一 间 朝南 的小 房间",
         targetPinyin = "Wǒzū leyì jiān cháonán dexiǎo fángjiān",
-        wordChips = listOf("我租:Wǒzū", "了一:leyì", "间:jiān", "朝南:cháonán", "的小:dexiǎo", "房间:fángjiān"),
+        wordChips = listOf("的小:dexiǎo", "朝南:cháonán", "了一:leyì", "间:jiān", "我租:Wǒzū", "房间:fángjiān"),
         correctAnswer = "我租,了一,间,朝南,的小,房间",
         audioToSpeak = "我租了一间朝南的小房间。"
     )

@@ -117,7 +117,7 @@ val bab28Stage2Part1Exercises = listOf(
         targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
         targetTranslation = "Bahasa Mandarinmu fasih sekali.",
         sentenceWithBlank = "Bahasa Mandarinmu fasih sekali. (arti 得 = ________)",
-        options = listOf("partikel derajat", "dibandingkan dengan", "paling", "partikel keterangan (-ly)"),
+        options = listOf("paling", "partikel keterangan (-ly)", "partikel derajat", "dibandingkan dengan"),
         correctAnswer = "partikel derajat",
         audioToSpeak = "你中文说得真好。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage2Part1Exercises = listOf(
         targetTranslation = "Bahasa Mandarinmu fasih sekali.",
         targetHanzi = "你 中文 说得 真 好",
         targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
-        wordChips = listOf("你:Nǐ", "中文:Zhōngwén", "说得:shuōde", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("说得:shuōde", "你:Nǐ", "好:hǎo", "真:zhēn", "中文:Zhōngwén"),
         correctAnswer = "你,中文,说得,真,好",
         illustrationRes = 0,
         audioToSpeak = "你中文说得真好。"
@@ -140,7 +140,7 @@ val bab28Stage2Part1Exercises = listOf(
         targetTranslation = "Dia mencatat dengan tekun.",
         targetHanzi = "他 认真 地 记 笔记",
         targetPinyin = "Tā rènzhēn de jì bǐjì",
-        wordChips = listOf("他:Tā", "认真:rènzhēn", "地:de", "记:jì", "笔记:bǐjì"),
+        wordChips = listOf("认真:rènzhēn", "记:jì", "笔记:bǐjì", "他:Tā", "地:de"),
         correctAnswer = "他,认真,地,记,笔记",
         audioToSpeak = "他认真地记笔记。"
     )
@@ -255,7 +255,7 @@ val bab28Stage2Part2Exercises = listOf(
         targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
         targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
         sentenceWithBlank = "Nasi goreng telur buatan ibu harumnya bikin lapar. (arti 得 = ________)",
-        options = listOf("partikel derajat", "dibandingkan dengan", "paling", "partikel keterangan (-ly)"),
+        options = listOf("partikel derajat", "partikel keterangan (-ly)", "paling", "dibandingkan dengan"),
         correctAnswer = "partikel derajat",
         audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage2Part2Exercises = listOf(
         targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
         targetHanzi = "妈妈炒的 鸡蛋 炒饭 香得 让人 流口水",
         targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
-        wordChips = listOf("妈妈炒的:Māmachǎode", "鸡蛋:jīdàn", "炒饭:chǎofàn", "香得:xiāngde", "让人:ràngrén", "流口水:liúkǒushuǐ"),
+        wordChips = listOf("香得:xiāngde", "让人:ràngrén", "炒饭:chǎofàn", "流口水:liúkǒushuǐ", "鸡蛋:jīdàn", "妈妈炒的:Māmachǎode"),
         correctAnswer = "妈妈炒的,鸡蛋,炒饭,香得,让人,流口水",
         illustrationRes = 0,
         audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"
@@ -278,7 +278,7 @@ val bab28Stage2Part2Exercises = listOf(
         targetTranslation = "Anak-anak melangkah masuk ke sekolah dengan gembira.",
         targetHanzi = "孩子们 高高兴兴 地 走进 了 校园",
         targetPinyin = "Háizimen gāogāoxìngxìng de zǒujìn le xiàoyuán",
-        wordChips = listOf("孩子们:Háizimen", "高高兴兴:gāogāoxìngxìng", "地:de", "走进:zǒujìn", "了:le", "校园:xiàoyuán"),
+        wordChips = listOf("走进:zǒujìn", "高高兴兴:gāogāoxìngxìng", "校园:xiàoyuán", "了:le", "地:de", "孩子们:Háizimen"),
         correctAnswer = "孩子们,高高兴兴,地,走进,了,校园",
         audioToSpeak = "孩子们高高兴兴地走进了校园。"
     )

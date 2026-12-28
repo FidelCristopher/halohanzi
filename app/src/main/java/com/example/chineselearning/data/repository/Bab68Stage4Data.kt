@@ -134,7 +134,7 @@ val bab68Stage4Part1Exercises = listOf(
         targetTranslation = "Baca buku petunjuknya dulu ya.",
         targetHanzi = "先 看 说明书 吧。",
         targetPinyin = "Xiān kàn shuōmíngshū ba.",
-        wordChips = listOf("先:Xiān", "看:kàn", "说明书:shuōmíngshū", "吧。:ba."),
+        wordChips = listOf("吧。:ba.", "说明书:shuōmíngshū", "看:kàn", "先:Xiān"),
         correctAnswer = "先,看,说明书,吧。",
         audioToSpeak = "先看说明书吧。"
     )
@@ -255,7 +255,7 @@ val bab68Stage4Part2Exercises = listOf(
         targetTranslation = "Saya sedang mencari data di komputer.",
         targetHanzi = "我 正在 电脑 上 查找 资料。",
         targetPinyin = "Wǒ zhèngzài diànnǎo shàng cházhǎo zīliào.",
-        wordChips = listOf("我:Wǒ", "正在:zhèngzài", "电脑:diànnǎo", "上:shàng", "查找:cházhǎo", "资料。:zīliào."),
+        wordChips = listOf("资料。:zīliào.", "查找:cházhǎo", "电脑:diànnǎo", "上:shàng", "我:Wǒ", "正在:zhèngzài"),
         correctAnswer = "我,正在,电脑,上,查找,资料。",
         illustrationRes = 0,
         audioToSpeak = "我正在电脑上查找资料。"
@@ -268,7 +268,7 @@ val bab68Stage4Part2Exercises = listOf(
         targetTranslation = "Tolong periksa isi kontrak dengan teliti.",
         targetHanzi = "请 仔细 查看 合同 的 内容。",
         targetPinyin = "Qǐng zǐxì chákàn hétong de nèiróng.",
-        wordChips = listOf("请:Qǐng", "仔细:zǐxì", "查看:chákàn", "合同:hétong", "的:de", "内容。:nèiróng."),
+        wordChips = listOf("合同:hétong", "内容。:nèiróng.", "仔细:zǐxì", "查看:chákàn", "请:Qǐng", "的:de"),
         correctAnswer = "请,仔细,查看,合同,的,内容。",
         audioToSpeak = "请仔细查看合同的内容。"
     )

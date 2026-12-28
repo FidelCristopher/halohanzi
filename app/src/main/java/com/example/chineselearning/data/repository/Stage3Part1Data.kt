@@ -48,7 +48,7 @@ val stage3Part1Exercises = listOf<Exercise>(
         targetHanzi = "这 是 我 的 朋友。",
         targetPinyin = "Zhè shì wǒ de péngyou",
         sentenceWithBlank = "________ adalah teman saya.",
-        options = listOf("Ini", "Mereka", "Dia", "Itu"),
+        options = listOf("Dia", "Mereka", "Ini", "Itu"),
         correctAnswer = "Ini",
         audioToSpeak = "这是我的朋友。"
     ),
@@ -96,7 +96,7 @@ val stage3Part1Exercises = listOf<Exercise>(
         targetHanzi = "那 是 我 的 同事。",
         targetPinyin = "Nà shì wǒ de tóngshì.",
         targetTranslation = "Itu adalah rekan kerja saya.",
-        wordChips = listOf("那:nà", "是我的:shì wǒ de", "同事:tóngshì", "男朋友:nánpéngyou", "同学:tóngxué", "这:zhè", "老师:lǎoshī"),
+        wordChips = listOf("那:nà", "老师:lǎoshī", "同事:tóngshì", "这:zhè", "是我的:shì wǒ de", "男朋友:nánpéngyou", "同学:tóngxué"),
         correctAnswer = "那,是我的,同事",
         audioToSpeak = "那是我的同事。"
     ),
@@ -141,7 +141,7 @@ val stage3Part1Exercises = listOf<Exercise>(
         targetHanzi = "这 是 老板 的 朋友。",
         targetPinyin = "Zhè shì lǎobǎn de péngyou.",
         targetTranslation = "Ini adalah teman bos.",
-        wordChips = listOf("这:zhè", "是:shì", "老板:lǎobǎn", "的:de", "朋友:péngyou", "同事:tóngshì", "我:wǒ", "女朋友:nǚpéngyou", "那:nà"),
+        wordChips = listOf("的:de", "这:zhè", "那:nà", "老板:lǎobǎn", "同事:tóngshì", "朋友:péngyou", "我:wǒ", "是:shì", "女朋友:nǚpéngyou"),
         correctAnswer = "这,是,老板,的,朋友",
         audioToSpeak = "这是老板的朋友。"
     ),
@@ -158,7 +158,7 @@ val stage3Part1Exercises = listOf<Exercise>(
  staticTrailingText = "是 我们 的",
  hasTrailingLine2 = true,
  trailingLine2Text = "吗？",
- wordChips = listOf("那:nà", "这:zhè", "同事:tóngshì", "你:nǐ", "同学:tóngxué", "老师:lǎoshī"),
+ wordChips = listOf("那:nà", "同事:tóngshì", "这:zhè", "同学:tóngxué", "你:nǐ", "老师:lǎoshī"),
  correctAnswer = "那,同事",
  audioToSpeak = "那是我们的同事吗？"
     )

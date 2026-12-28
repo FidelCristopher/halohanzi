@@ -117,7 +117,7 @@ val bab4Stage2Part1Exercises = listOf(
         targetPinyin = "Jīntiān xīngqī jǐ ya",
         targetTranslation = "Hari ini hari apa ya?",
         sentenceWithBlank = "Hari ini hari apa ya? (arti 星期 = ________)",
-        options = listOf("pekan", "hari ini", "besok", "kemarin"),
+        options = listOf("besok", "pekan", "kemarin", "hari ini"),
         correctAnswer = "pekan",
         audioToSpeak = "今天星期几呀。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage2Part1Exercises = listOf(
         targetTranslation = "Hari ini hari apa ya?",
         targetHanzi = "今天 星期 几 呀",
         targetPinyin = "Jīntiān xīngqī jǐ ya",
-        wordChips = listOf("今天:Jīntiān", "星期:xīngqī", "几:jǐ", "呀:ya"),
+        wordChips = listOf("呀:ya", "星期:xīngqī", "几:jǐ", "今天:Jīntiān"),
         correctAnswer = "今天,星期,几,呀",
         illustrationRes = 0,
         audioToSpeak = "今天星期几呀。"
@@ -140,7 +140,7 @@ val bab4Stage2Part1Exercises = listOf(
         targetTranslation = "Hari Minggu saya istirahat seharian.",
         targetHanzi = "星期天 我 休息 一天",
         targetPinyin = "Xīngqītiān wǒ xiūxi yìtiān",
-        wordChips = listOf("星期天:Xīngqītiān", "我:wǒ", "休息:xiūxi", "一天:yìtiān"),
+        wordChips = listOf("我:wǒ", "星期天:Xīngqītiān", "休息:xiūxi", "一天:yìtiān"),
         correctAnswer = "星期天,我,休息,一天",
         audioToSpeak = "星期天我休息一天。"
     )
@@ -255,7 +255,7 @@ val bab4Stage2Part2Exercises = listOf(
         targetPinyin = "Xiàgè xīngqī sān wǒmen yǒu kǎoshì",
         targetTranslation = "Hari Rabu pekan depan kami ada ujian.",
         sentenceWithBlank = "Hari Rabu pekan depan kami ada ujian. (arti 星期 = ________)",
-        options = listOf("pekan", "hari ini", "besok", "kemarin"),
+        options = listOf("kemarin", "besok", "hari ini", "pekan"),
         correctAnswer = "pekan",
         audioToSpeak = "下个星期三我们有考试。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage2Part2Exercises = listOf(
         targetTranslation = "Hari Rabu pekan depan kami ada ujian.",
         targetHanzi = "下个 星期 三 我们 有 考试",
         targetPinyin = "Xiàgè xīngqī sān wǒmen yǒu kǎoshì",
-        wordChips = listOf("下个:Xiàgè", "星期:xīngqī", "三:sān", "我们:wǒmen", "有:yǒu", "考试:kǎoshì"),
+        wordChips = listOf("考试:kǎoshì", "三:sān", "下个:Xiàgè", "我们:wǒmen", "星期:xīngqī", "有:yǒu"),
         correctAnswer = "下个,星期,三,我们,有,考试",
         illustrationRes = 0,
         audioToSpeak = "下个星期三我们有考试。"
@@ -278,7 +278,7 @@ val bab4Stage2Part2Exercises = listOf(
         targetTranslation = "Hari Minggu saya ingin jalan santai di taman.",
         targetHanzi = "星期天 我 想 去 公园 散步",
         targetPinyin = "Xīngqītiān wǒ xiǎng qù gōngyuán sànbù",
-        wordChips = listOf("星期天:Xīngqītiān", "我:wǒ", "想:xiǎng", "去:qù", "公园:gōngyuán", "散步:sànbù"),
+        wordChips = listOf("我:wǒ", "公园:gōngyuán", "散步:sànbù", "星期天:Xīngqītiān", "去:qù", "想:xiǎng"),
         correctAnswer = "星期天,我,想,去,公园,散步",
         audioToSpeak = "星期天我想去公园散步。"
     )

@@ -117,7 +117,7 @@ val bab43Stage6Part1Exercises = listOf(
         targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
         targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
         sentenceWithBlank = "Semua orang sangat memperhatikan isu lingkungan. (arti 关注 = ________)",
-        options = listOf("menaruh perhatian", "situs web", "buku elektronik", "headphone"),
+        options = listOf("situs web", "menaruh perhatian", "headphone", "buku elektronik"),
         correctAnswer = "menaruh perhatian",
         audioToSpeak = "大家很关注环保问题。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage6Part1Exercises = listOf(
         targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
         targetHanzi = "大家 很 关注 环保 问题",
         targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
-        wordChips = listOf("大家:Dàjiā", "很:hěn", "关注:guānzhù", "环保:huánbǎo", "问题:wèntí"),
+        wordChips = listOf("很:hěn", "问题:wèntí", "关注:guānzhù", "环保:huánbǎo", "大家:Dàjiā"),
         correctAnswer = "大家,很,关注,环保,问题",
         illustrationRes = 0,
         audioToSpeak = "大家很关注环保问题。"
@@ -140,7 +140,7 @@ val bab43Stage6Part1Exercises = listOf(
         targetTranslation = "Buku ini adalah tentang sejarah.",
         targetHanzi = "这本 书是 关于 历史 的",
         targetPinyin = "Zhèběn shūshì guānyú lìshǐ de",
-        wordChips = listOf("这本:Zhèběn", "书是:shūshì", "关于:guānyú", "历史:lìshǐ", "的:de"),
+        wordChips = listOf("关于:guānyú", "历史:lìshǐ", "的:de", "书是:shūshì", "这本:Zhèběn"),
         correctAnswer = "这本,书是,关于,历史,的",
         audioToSpeak = "这本书是关于历史的。"
     )
@@ -255,7 +255,7 @@ val bab43Stage6Part2Exercises = listOf(
         targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
         targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
         sentenceWithBlank = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup. (arti 关于 = ________)",
-        options = listOf("tentang", "situs web", "buku elektronik", "headphone"),
+        options = listOf("tentang", "headphone", "situs web", "buku elektronik"),
         correctAnswer = "tentang",
         audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage6Part2Exercises = listOf(
         targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
         targetHanzi = "关于明早的 行程 安排请 关注 群里的 最新通知",
         targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
-        wordChips = listOf("关于明早的:Guānyúmíngzǎode", "行程:xíngchéng", "安排请:ānpáiqǐng", "关注:guānzhù", "群里的:qúnlǐde", "最新通知:zuìxīntōngzhī"),
+        wordChips = listOf("群里的:qúnlǐde", "最新通知:zuìxīntōngzhī", "行程:xíngchéng", "关于明早的:Guānyúmíngzǎode", "安排请:ānpáiqǐng", "关注:guānzhù"),
         correctAnswer = "关于明早的,行程,安排请,关注,群里的,最新通知",
         illustrationRes = 0,
         audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"
@@ -278,7 +278,7 @@ val bab43Stage6Part2Exercises = listOf(
         targetTranslation = "Laporan ini mengulas rinci perkembangan terbaru yang berkaitan dengan AI.",
         targetHanzi = "这篇报道 详细介绍 了与 人工智能 有关的 最新进展",
         targetPinyin = "Zhèpiānbàodào xiángxìjièshào leyǔ réngōngzhìnéng yǒuguānde zuìxīnjìnzhǎn",
-        wordChips = listOf("这篇报道:Zhèpiānbàodào", "详细介绍:xiángxìjièshào", "了与:leyǔ", "人工智能:réngōngzhìnéng", "有关的:yǒuguānde", "最新进展:zuìxīnjìnzhǎn"),
+        wordChips = listOf("了与:leyǔ", "人工智能:réngōngzhìnéng", "有关的:yǒuguānde", "这篇报道:Zhèpiānbàodào", "详细介绍:xiángxìjièshào", "最新进展:zuìxīnjìnzhǎn"),
         correctAnswer = "这篇报道,详细介绍,了与,人工智能,有关的,最新进展",
         audioToSpeak = "这篇报道详细介绍了与人工智能有关的最新进展。"
     )

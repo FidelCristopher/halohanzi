@@ -117,7 +117,7 @@ val bab48Stage2Part1Exercises = listOf(
         targetPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
         targetTranslation = "Tetangga memelihara seekor kucing kecil yang lucu.",
         sentenceWithBlank = "Tetangga memelihara seekor kucing kecil yang lucu. (arti 养 = ________)",
-        options = listOf("memelihara", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("kebun binatang", "memelihara", "panda raksasa", "hewan"),
         correctAnswer = "memelihara",
         audioToSpeak = "邻居家养了只可爱小猫。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage2Part1Exercises = listOf(
         targetTranslation = "Tetangga memelihara seekor kucing kecil yang lucu.",
         targetHanzi = "邻居家 养了 只 可爱 小猫",
         targetPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
-        wordChips = listOf("邻居家:Línjūjiā", "养了:yǎngle", "只:zhī", "可爱:kěài", "小猫:xiǎomāo"),
+        wordChips = listOf("可爱:kěài", "只:zhī", "养了:yǎngle", "小猫:xiǎomāo", "邻居家:Línjūjiā"),
         correctAnswer = "邻居家,养了,只,可爱,小猫",
         illustrationRes = 0,
         audioToSpeak = "邻居家养了只可爱小猫。"
@@ -140,7 +140,7 @@ val bab48Stage2Part1Exercises = listOf(
         targetTranslation = "Musim semi tiba, pohon persik sudah berbunga.",
         targetHanzi = "春天 到了 桃树 开花 了",
         targetPinyin = "Chūntiān dàole táoshù kāihuā le",
-        wordChips = listOf("春天:Chūntiān", "到了:dàole", "桃树:táoshù", "开花:kāihuā", "了:le"),
+        wordChips = listOf("开花:kāihuā", "了:le", "春天:Chūntiān", "到了:dàole", "桃树:táoshù"),
         correctAnswer = "春天,到了,桃树,开花,了",
         audioToSpeak = "春天到了桃树开花了。"
     )
@@ -255,7 +255,7 @@ val bab48Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒzàiyángtái shàngyǎnglejǐpén mòlìhuā xiàtiānyì kāihuāmǎnwū dōuxiāng",
         targetTranslation = "Saya merawat beberapa pot melati di balkon, begitu mekar seisi rumah wangi.",
         sentenceWithBlank = "Saya merawat beberapa pot melati di balkon, begitu mekar seisi rumah wangi. (arti 可爱 = ________)",
-        options = listOf("lucu", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("kebun binatang", "panda raksasa", "hewan", "lucu"),
         correctAnswer = "lucu",
         audioToSpeak = "我在阳台上养了几盆茉莉花夏天一开花满屋都香。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage2Part2Exercises = listOf(
         targetTranslation = "Saya merawat beberapa pot melati di balkon, begitu mekar seisi rumah wangi.",
         targetHanzi = "我在阳台 上养了几盆 茉莉花 夏天一 开花满屋 都香",
         targetPinyin = "Wǒzàiyángtái shàngyǎnglejǐpén mòlìhuā xiàtiānyì kāihuāmǎnwū dōuxiāng",
-        wordChips = listOf("我在阳台:Wǒzàiyángtái", "上养了几盆:shàngyǎnglejǐpén", "茉莉花:mòlìhuā", "夏天一:xiàtiānyì", "开花满屋:kāihuāmǎnwū", "都香:dōuxiāng"),
+        wordChips = listOf("夏天一:xiàtiānyì", "茉莉花:mòlìhuā", "开花满屋:kāihuāmǎnwū", "上养了几盆:shàngyǎnglejǐpén", "都香:dōuxiāng", "我在阳台:Wǒzàiyángtái"),
         correctAnswer = "我在阳台,上养了几盆,茉莉花,夏天一,开花满屋,都香",
         illustrationRes = 0,
         audioToSpeak = "我在阳台上养了几盆茉莉花夏天一开花满屋都香。"
@@ -278,7 +278,7 @@ val bab48Stage2Part2Exercises = listOf(
         targetTranslation = "Memelihara hewan peliharaan adalah tanggung jawab jangka panjang yang butuh perhatian tiap hari.",
         targetHanzi = "养宠物 是一份长期 责任要 每天细心 陪伴和 照顾",
         targetPinyin = "Yǎngchǒngwù shìyífènchángqī zérènyào měitiānxìxīn péibànhé zhàogù",
-        wordChips = listOf("养宠物:Yǎngchǒngwù", "是一份长期:shìyífènchángqī", "责任要:zérènyào", "每天细心:měitiānxìxīn", "陪伴和:péibànhé", "照顾:zhàogù"),
+        wordChips = listOf("照顾:zhàogù", "养宠物:Yǎngchǒngwù", "每天细心:měitiānxìxīn", "责任要:zérènyào", "是一份长期:shìyífènchángqī", "陪伴和:péibànhé"),
         correctAnswer = "养宠物,是一份长期,责任要,每天细心,陪伴和,照顾",
         audioToSpeak = "养宠物是一份长期责任要每天细心陪伴和照顾。"
     )

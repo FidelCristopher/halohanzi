@@ -117,7 +117,7 @@ val bab31Stage2Part1Exercises = listOf(
         targetPinyin = "Tāmen shì qīn jiěmèi",
         targetTranslation = "Mereka adalah kakak beradik kandung.",
         sentenceWithBlank = "Mereka adalah kakak beradik kandung. (arti 姐妹 = ________)",
-        options = listOf("saudara perempuan", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("suami istri", "saudara perempuan", "pasangan hidup", "menikah"),
         correctAnswer = "saudara perempuan",
         audioToSpeak = "她们是亲姐妹。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage2Part1Exercises = listOf(
         targetTranslation = "Mereka adalah kakak beradik kandung.",
         targetHanzi = "她们 是 亲 姐妹",
         targetPinyin = "Tāmen shì qīn jiěmèi",
-        wordChips = listOf("她们:Tāmen", "是:shì", "亲:qīn", "姐妹:jiěmèi"),
+        wordChips = listOf("亲:qīn", "她们:Tāmen", "是:shì", "姐妹:jiěmèi"),
         correctAnswer = "她们,是,亲,姐妹",
         illustrationRes = 0,
         audioToSpeak = "她们是亲姐妹。"
@@ -140,7 +140,7 @@ val bab31Stage2Part1Exercises = listOf(
         targetTranslation = "Tante Li sangat ramah.",
         targetHanzi = "李 阿姨 非常 热情",
         targetPinyin = "Lǐ āyí fēicháng rèqíng",
-        wordChips = listOf("李:Lǐ", "阿姨:āyí", "非常:fēicháng", "热情:rèqíng"),
+        wordChips = listOf("阿姨:āyí", "李:Lǐ", "热情:rèqíng", "非常:fēicháng"),
         correctAnswer = "李,阿姨,非常,热情",
         audioToSpeak = "李阿姨非常热情。"
     )
@@ -255,7 +255,7 @@ val bab31Stage2Part2Exercises = listOf(
         targetPinyin = "Wángshūshu měitiān zǎoshang dōuqù gōngyuándǎ tàijíquán",
         targetTranslation = "Paman Wang setiap pagi selalu ke taman berlatih taichi.",
         sentenceWithBlank = "Paman Wang setiap pagi selalu ke taman berlatih taichi. (arti 阿姨 = ________)",
-        options = listOf("bibi", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("suami istri", "pasangan hidup", "menikah", "bibi"),
         correctAnswer = "bibi",
         audioToSpeak = "王叔叔每天早上都去公园打太极拳。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage2Part2Exercises = listOf(
         targetTranslation = "Paman Wang setiap pagi selalu ke taman berlatih taichi.",
         targetHanzi = "王叔叔 每天 早上 都去 公园打 太极拳",
         targetPinyin = "Wángshūshu měitiān zǎoshang dōuqù gōngyuándǎ tàijíquán",
-        wordChips = listOf("王叔叔:Wángshūshu", "每天:měitiān", "早上:zǎoshang", "都去:dōuqù", "公园打:gōngyuándǎ", "太极拳:tàijíquán"),
+        wordChips = listOf("太极拳:tàijíquán", "每天:měitiān", "公园打:gōngyuándǎ", "王叔叔:Wángshūshu", "都去:dōuqù", "早上:zǎoshang"),
         correctAnswer = "王叔叔,每天,早上,都去,公园打,太极拳",
         illustrationRes = 0,
         audioToSpeak = "王叔叔每天早上都去公园打太极拳。"
@@ -278,7 +278,7 @@ val bab31Stage2Part2Exercises = listOf(
         targetTranslation = "Kedua saudara perempuan itu sifatnya mirip, sama-sama suka wisata.",
         targetHanzi = "她们两 姐妹 性格 很像都 喜欢 旅游",
         targetPinyin = "Tāmenliǎng jiěmèi xìnggé hěnxiàngdōu xǐhuan lǚyóu",
-        wordChips = listOf("她们两:Tāmenliǎng", "姐妹:jiěmèi", "性格:xìnggé", "很像都:hěnxiàngdōu", "喜欢:xǐhuan", "旅游:lǚyóu"),
+        wordChips = listOf("她们两:Tāmenliǎng", "喜欢:xǐhuan", "姐妹:jiěmèi", "旅游:lǚyóu", "很像都:hěnxiàngdōu", "性格:xìnggé"),
         correctAnswer = "她们两,姐妹,性格,很像都,喜欢,旅游",
         audioToSpeak = "她们两姐妹性格很像都喜欢旅游。"
     )

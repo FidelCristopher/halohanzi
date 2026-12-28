@@ -117,7 +117,7 @@ val bab51Stage5Part1Exercises = listOf(
         targetPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
         targetTranslation = "Apakah kamu masih mengenali teman lama ini?",
         sentenceWithBlank = "Apakah kamu masih mengenali teman lama ini? (arti 认得 = ________)",
-        options = listOf("mengenali rupa", "gembira", "sedih", "marah"),
+        options = listOf("marah", "sedih", "mengenali rupa", "gembira"),
         correctAnswer = "mengenali rupa",
         audioToSpeak = "这位老同学你还认得吗。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage5Part1Exercises = listOf(
         targetTranslation = "Apakah kamu masih mengenali teman lama ini?",
         targetHanzi = "这位老 同学 你还 认得 吗",
         targetPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
-        wordChips = listOf("这位老:Zhèwèilǎo", "同学:tóngxué", "你还:nǐhái", "认得:rènde", "吗:ma"),
+        wordChips = listOf("这位老:Zhèwèilǎo", "吗:ma", "你还:nǐhái", "同学:tóngxué", "认得:rènde"),
         correctAnswer = "这位老,同学,你还,认得,吗",
         illustrationRes = 0,
         audioToSpeak = "这位老同学你还认得吗。"
@@ -140,7 +140,7 @@ val bab51Stage5Part1Exercises = listOf(
         targetTranslation = "Saat keluar rumah jangan sampai lupa mengunci pintu.",
         targetHanzi = "出门 千万 别 忘记 锁门",
         targetPinyin = "Chūmén qiānwàn bié wàngjì suǒmén",
-        wordChips = listOf("出门:Chūmén", "千万:qiānwàn", "别:bié", "忘记:wàngjì", "锁门:suǒmén"),
+        wordChips = listOf("锁门:suǒmén", "出门:Chūmén", "千万:qiānwàn", "忘记:wàngjì", "别:bié"),
         correctAnswer = "出门,千万,别,忘记,锁门",
         audioToSpeak = "出门千万别忘记锁门。"
     )
@@ -255,7 +255,7 @@ val bab51Stage5Part2Exercises = listOf(
         targetPinyin = "Zhòngyàode rìchéngzuìhǎo jìzàishǒujī rìlìlǐ yǐmiǎnmáng qǐláiwàngjì",
         targetTranslation = "Jadwal penting sebaiknya dicatat di kalender ponsel agar tidak lupa saat sibuk.",
         sentenceWithBlank = "Jadwal penting sebaiknya dicatat di kalender ponsel agar tidak lupa saat sibuk. (arti 记 = ________)",
-        options = listOf("mengingat", "gembira", "sedih", "marah"),
+        options = listOf("mengingat", "marah", "gembira", "sedih"),
         correctAnswer = "mengingat",
         audioToSpeak = "重要的日程最好记在手机日历里以免忙起来忘记。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage5Part2Exercises = listOf(
         targetTranslation = "Jadwal penting sebaiknya dicatat di kalender ponsel agar tidak lupa saat sibuk.",
         targetHanzi = "重要的 日程最好 记在手机 日历里 以免忙 起来忘记",
         targetPinyin = "Zhòngyàode rìchéngzuìhǎo jìzàishǒujī rìlìlǐ yǐmiǎnmáng qǐláiwàngjì",
-        wordChips = listOf("重要的:Zhòngyàode", "日程最好:rìchéngzuìhǎo", "记在手机:jìzàishǒujī", "日历里:rìlìlǐ", "以免忙:yǐmiǎnmáng", "起来忘记:qǐláiwàngjì"),
+        wordChips = listOf("起来忘记:qǐláiwàngjì", "以免忙:yǐmiǎnmáng", "重要的:Zhòngyàode", "记在手机:jìzàishǒujī", "日程最好:rìchéngzuìhǎo", "日历里:rìlìlǐ"),
         correctAnswer = "重要的,日程最好,记在手机,日历里,以免忙,起来忘记",
         illustrationRes = 0,
         audioToSpeak = "重要的日程最好记在手机日历里以免忙起来忘记。"
@@ -278,7 +278,7 @@ val bab51Stage5Part2Exercises = listOf(
         targetTranslation = "Meski terpisah beberapa tahun, begitu bertemu kami langsung saling mengenali.",
         targetHanzi = "虽然分开 好几年了 但一见面 我们 马上就 认得彼此",
         targetPinyin = "Suīránfēnkāi hǎojǐniánle dànyíjiànmiàn wǒmen mǎshàngjiù rèndebǐcǐ",
-        wordChips = listOf("虽然分开:Suīránfēnkāi", "好几年了:hǎojǐniánle", "但一见面:dànyíjiànmiàn", "我们:wǒmen", "马上就:mǎshàngjiù", "认得彼此:rèndebǐcǐ"),
+        wordChips = listOf("我们:wǒmen", "马上就:mǎshàngjiù", "但一见面:dànyíjiànmiàn", "好几年了:hǎojǐniánle", "虽然分开:Suīránfēnkāi", "认得彼此:rèndebǐcǐ"),
         correctAnswer = "虽然分开,好几年了,但一见面,我们,马上就,认得彼此",
         audioToSpeak = "虽然分开好几年了但一见面我们马上就认得彼此。"
     )

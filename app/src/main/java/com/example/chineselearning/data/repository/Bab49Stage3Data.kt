@@ -117,7 +117,7 @@ val bab49Stage3Part1Exercises = listOf(
         targetPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
         targetTranslation = "Kota ini memiliki empat musim yang jelas.",
         sentenceWithBlank = "Kota ini memiliki empat musim yang jelas. (arti 冬天 = ________)",
-        options = listOf("musim dingin", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("angin", "bertiup kencang", "musim dingin", "sejuk"),
         correctAnswer = "musim dingin",
         audioToSpeak = "这座城市四季分明。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage3Part1Exercises = listOf(
         targetTranslation = "Kota ini memiliki empat musim yang jelas.",
         targetHanzi = "这 座 城市 四季 分明",
         targetPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
-        wordChips = listOf("这:Zhè", "座:zuò", "城市:chéngshì", "四季:sìjì", "分明:fēnmíng"),
+        wordChips = listOf("城市:chéngshì", "分明:fēnmíng", "座:zuò", "这:Zhè", "四季:sìjì"),
         correctAnswer = "这,座,城市,四季,分明",
         illustrationRes = 0,
         audioToSpeak = "这座城市四季分明。"
@@ -140,7 +140,7 @@ val bab49Stage3Part1Exercises = listOf(
         targetTranslation = "Saat turun salju di musim dingin pemandangannya sangat indah.",
         targetHanzi = "冬天 下雪 时 风景 很美",
         targetPinyin = "Dōngtiān xiàxuě shí fēngjǐng hěnměi",
-        wordChips = listOf("冬天:Dōngtiān", "下雪:xiàxuě", "时:shí", "风景:fēngjǐng", "很美:hěnměi"),
+        wordChips = listOf("时:shí", "冬天:Dōngtiān", "很美:hěnměi", "风景:fēngjǐng", "下雪:xiàxuě"),
         correctAnswer = "冬天,下雪,时,风景,很美",
         audioToSpeak = "冬天下雪时风景很美。"
     )
@@ -255,7 +255,7 @@ val bab49Stage3Part2Exercises = listOf(
         targetPinyin = "Kūnmíngqìhòu wēnhésìjì rúchūnměinián xīyǐnwúshù yóukèqiánlái dùjià",
         targetTranslation = "Iklim Kunming sejuk seperti musim semi sepanjang tahun, menarik banyak wisatawan.",
         sentenceWithBlank = "Iklim Kunming sejuk seperti musim semi sepanjang tahun, menarik banyak wisatawan. (arti 四季 = ________)",
-        options = listOf("empat musim", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("angin", "empat musim", "sejuk", "bertiup kencang"),
         correctAnswer = "empat musim",
         audioToSpeak = "昆明气候温和四季如春每年吸引无数游客前来度假。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage3Part2Exercises = listOf(
         targetTranslation = "Iklim Kunming sejuk seperti musim semi sepanjang tahun, menarik banyak wisatawan.",
         targetHanzi = "昆明气候 温和四季 如春每年 吸引无数 游客前来 度假",
         targetPinyin = "Kūnmíngqìhòu wēnhésìjì rúchūnměinián xīyǐnwúshù yóukèqiánlái dùjià",
-        wordChips = listOf("昆明气候:Kūnmíngqìhòu", "温和四季:wēnhésìjì", "如春每年:rúchūnměinián", "吸引无数:xīyǐnwúshù", "游客前来:yóukèqiánlái", "度假:dùjià"),
+        wordChips = listOf("如春每年:rúchūnměinián", "吸引无数:xīyǐnwúshù", "度假:dùjià", "游客前来:yóukèqiánlái", "温和四季:wēnhésìjì", "昆明气候:Kūnmíngqìhòu"),
         correctAnswer = "昆明气候,温和四季,如春每年,吸引无数,游客前来,度假",
         illustrationRes = 0,
         audioToSpeak = "昆明气候温和四季如春每年吸引无数游客前来度假。"
@@ -278,7 +278,7 @@ val bab49Stage3Part2Exercises = listOf(
         targetTranslation = "Setiap musim memiliki buah musiman berbeda yang segar sekaligus terjangkau.",
         targetHanzi = "不同季节有 不同的当季 水果吃 起来既 新鲜又 实惠",
         targetPinyin = "Bùtóngjìjiéyǒu bùtóngdedāngjì shuǐguǒchī qǐláijì xīnxiānyòu shíhuì",
-        wordChips = listOf("不同季节有:Bùtóngjìjiéyǒu", "不同的当季:bùtóngdedāngjì", "水果吃:shuǐguǒchī", "起来既:qǐláijì", "新鲜又:xīnxiānyòu", "实惠:shíhuì"),
+        wordChips = listOf("不同的当季:bùtóngdedāngjì", "水果吃:shuǐguǒchī", "不同季节有:Bùtóngjìjiéyǒu", "起来既:qǐláijì", "新鲜又:xīnxiānyòu", "实惠:shíhuì"),
         correctAnswer = "不同季节有,不同的当季,水果吃,起来既,新鲜又,实惠",
         audioToSpeak = "不同季节有不同的当季水果吃起来既新鲜又实惠。"
     )

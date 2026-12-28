@@ -117,7 +117,7 @@ val bab41Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
         targetTranslation = "Saya cari informasi sebentar di internet.",
         sentenceWithBlank = "Saya cari informasi sebentar di internet. (arti 查 = ________)",
-        options = listOf("memeriksa", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "memeriksa", "kalimat (satuan)", "kamus bahasa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "我上网查一下资料。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage7Part1Exercises = listOf(
         targetTranslation = "Saya cari informasi sebentar di internet.",
         targetHanzi = "我 上网 查 一下 资料",
         targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
-        wordChips = listOf("我:Wǒ", "上网:shàngwǎng", "查:chá", "一下:yíxià", "资料:zīliào"),
+        wordChips = listOf("资料:zīliào", "我:Wǒ", "一下:yíxià", "查:chá", "上网:shàngwǎng"),
         correctAnswer = "我,上网,查,一下,资料",
         illustrationRes = 0,
         audioToSpeak = "我上网查一下资料。"
@@ -140,7 +140,7 @@ val bab41Stage7Part1Exercises = listOf(
         targetTranslation = "Menguasai satu bahasa asing sangat berguna.",
         targetHanzi = "掌握 一门 外语 很 有用",
         targetPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
-        wordChips = listOf("掌握:Zhǎngwò", "一门:yìmén", "外语:wàiyǔ", "很:hěn", "有用:yǒuyòng"),
+        wordChips = listOf("有用:yǒuyòng", "外语:wàiyǔ", "很:hěn", "一门:yìmén", "掌握:Zhǎngwò"),
         correctAnswer = "掌握,一门,外语,很,有用",
         audioToSpeak = "掌握一门外语很有用。"
     )
@@ -255,7 +255,7 @@ val bab41Stage7Part2Exercises = listOf(
         targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
         targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
         sentenceWithBlank = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan. (arti 查 = ________)",
-        options = listOf("memeriksa", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "kalimat (satuan)", "kamus bahasa", "memeriksa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage7Part2Exercises = listOf(
         targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
         targetHanzi = "遇到不确定 的用法 随时 可以查 词典确认 一下",
         targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
-        wordChips = listOf("遇到不确定:Yùdàobúquèdìng", "的用法:deyòngfǎ", "随时:suíshí", "可以查:kěyǐchá", "词典确认:cídiǎnquèrèn", "一下:yíxià"),
+        wordChips = listOf("的用法:deyòngfǎ", "一下:yíxià", "可以查:kěyǐchá", "随时:suíshí", "遇到不确定:Yùdàobúquèdìng", "词典确认:cídiǎnquèrèn"),
         correctAnswer = "遇到不确定,的用法,随时,可以查,词典确认,一下",
         illustrationRes = 0,
         audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"
@@ -278,7 +278,7 @@ val bab41Stage7Part2Exercises = listOf(
         targetTranslation = "Belajar bahasa asing tak ada jalan pintas, hanya ketekunan tiap hari membuatnya lancar.",
         targetHanzi = "学习外语 没有捷径 唯有 日积月累 才能流利 表达",
         targetPinyin = "Xuéxíwàiyǔ méiyǒujiéjìng wéiyǒu rìjīyuèlěi cáinéngliúlì biǎodá",
-        wordChips = listOf("学习外语:Xuéxíwàiyǔ", "没有捷径:méiyǒujiéjìng", "唯有:wéiyǒu", "日积月累:rìjīyuèlěi", "才能流利:cáinéngliúlì", "表达:biǎodá"),
+        wordChips = listOf("表达:biǎodá", "日积月累:rìjīyuèlěi", "才能流利:cáinéngliúlì", "唯有:wéiyǒu", "学习外语:Xuéxíwàiyǔ", "没有捷径:méiyǒujiéjìng"),
         correctAnswer = "学习外语,没有捷径,唯有,日积月累,才能流利,表达",
         audioToSpeak = "学习外语没有捷径唯有日积月累才能流利表达。"
     )

@@ -117,7 +117,7 @@ val bab50Stage2Part1Exercises = listOf(
         targetPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
         targetTranslation = "Akhir-akhir ini pekerjaanmu sibuk tidak?",
         sentenceWithBlank = "Akhir-akhir ini pekerjaanmu sibuk tidak? (arti 过去 = ________)",
-        options = listOf("masa lalu", "dahulu", "setelah", "kemudian"),
+        options = listOf("kemudian", "setelah", "dahulu", "masa lalu"),
         correctAnswer = "masa lalu",
         audioToSpeak = "你最近工作忙不忙。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage2Part1Exercises = listOf(
         targetTranslation = "Akhir-akhir ini pekerjaanmu sibuk tidak?",
         targetHanzi = "你 最近 工作 忙不 忙",
         targetPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
-        wordChips = listOf("你:Nǐ", "最近:zuìjìn", "工作:gōngzuò", "忙不:mángbù", "忙:máng"),
+        wordChips = listOf("忙:máng", "忙不:mángbù", "你:Nǐ", "工作:gōngzuò", "最近:zuìjìn"),
         correctAnswer = "你,最近,工作,忙不,忙",
         illustrationRes = 0,
         audioToSpeak = "你最近工作忙不忙。"
@@ -140,7 +140,7 @@ val bab50Stage2Part1Exercises = listOf(
         targetTranslation = "Kota kuno ini memiliki sejarah panjang.",
         targetHanzi = "这 座 古城 历史 悠久",
         targetPinyin = "Zhè zuò gǔchéng lìshǐ yōujiǔ",
-        wordChips = listOf("这:Zhè", "座:zuò", "古城:gǔchéng", "历史:lìshǐ", "悠久:yōujiǔ"),
+        wordChips = listOf("座:zuò", "历史:lìshǐ", "这:Zhè", "悠久:yōujiǔ", "古城:gǔchéng"),
         correctAnswer = "这,座,古城,历史,悠久",
         audioToSpeak = "这座古城历史悠久。"
     )
@@ -255,7 +255,7 @@ val bab50Stage2Part2Exercises = listOf(
         targetPinyin = "Shíjiānguòde zhēnkuài zhuǎnyǎn jiānyígè xuéqīyòu guòqùle",
         targetTranslation = "Waktu berlalu begitu cepat, sekejap satu semester sudah lewat lagi.",
         sentenceWithBlank = "Waktu berlalu begitu cepat, sekejap satu semester sudah lewat lagi. (arti 最近 = ________)",
-        options = listOf("akhir-akhir ini", "dahulu", "setelah", "kemudian"),
+        options = listOf("setelah", "kemudian", "dahulu", "akhir-akhir ini"),
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "时间过得真快转眼间一个学期又过去了。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage2Part2Exercises = listOf(
         targetTranslation = "Waktu berlalu begitu cepat, sekejap satu semester sudah lewat lagi.",
         targetHanzi = "时间过得 真快 转眼 间一个 学期又 过去了",
         targetPinyin = "Shíjiānguòde zhēnkuài zhuǎnyǎn jiānyígè xuéqīyòu guòqùle",
-        wordChips = listOf("时间过得:Shíjiānguòde", "真快:zhēnkuài", "转眼:zhuǎnyǎn", "间一个:jiānyígè", "学期又:xuéqīyòu", "过去了:guòqùle"),
+        wordChips = listOf("间一个:jiānyígè", "真快:zhēnkuài", "转眼:zhuǎnyǎn", "时间过得:Shíjiānguòde", "学期又:xuéqīyòu", "过去了:guòqùle"),
         correctAnswer = "时间过得,真快,转眼,间一个,学期又,过去了",
         illustrationRes = 0,
         audioToSpeak = "时间过得真快转眼间一个学期又过去了。"
@@ -278,7 +278,7 @@ val bab50Stage2Part2Exercises = listOf(
         targetTranslation = "Belakangan saya membaca buku sejarah Jalur Sutra dan mendapat banyak wawasan.",
         targetHanzi = "最近我读 了一本 讲述 丝绸之路 历史的书 收获很大",
         targetPinyin = "Zuìjìnwǒdú leyìběn jiǎngshù Sīchóuzhīlù lìshǐdeshū shōuhuòhěndà",
-        wordChips = listOf("最近我读:Zuìjìnwǒdú", "了一本:leyìběn", "讲述:jiǎngshù", "丝绸之路:Sīchóuzhīlù", "历史的书:lìshǐdeshū", "收获很大:shōuhuòhěndà"),
+        wordChips = listOf("历史的书:lìshǐdeshū", "了一本:leyìběn", "收获很大:shōuhuòhěndà", "讲述:jiǎngshù", "丝绸之路:Sīchóuzhīlù", "最近我读:Zuìjìnwǒdú"),
         correctAnswer = "最近我读,了一本,讲述,丝绸之路,历史的书,收获很大",
         audioToSpeak = "最近我读了一本讲述丝绸之路历史的书收获很大。"
     )

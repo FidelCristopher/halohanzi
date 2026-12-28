@@ -117,7 +117,7 @@ val bab21Stage1Part1Exercises = listOf(
         targetPinyin = "Qǐng jìn bié kèqi",
         targetTranslation = "Silakan masuk, jangan sungkan.",
         sentenceWithBlank = "Silakan masuk, jangan sungkan. (arti 进 = ________)",
-        options = listOf("masuk", "masuk ke sini", "masuk ke sana", "keluar"),
+        options = listOf("masuk", "masuk ke sini", "keluar", "masuk ke sana"),
         correctAnswer = "masuk",
         audioToSpeak = "请进别客气。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage1Part1Exercises = listOf(
         targetTranslation = "Silakan masuk, jangan sungkan.",
         targetHanzi = "请 进 别 客气",
         targetPinyin = "Qǐng jìn bié kèqi",
-        wordChips = listOf("请:Qǐng", "进:jìn", "别:bié", "客气:kèqi"),
+        wordChips = listOf("别:bié", "客气:kèqi", "请:Qǐng", "进:jìn"),
         correctAnswer = "请,进,别,客气",
         illustrationRes = 0,
         audioToSpeak = "请进别客气。"
@@ -140,7 +140,7 @@ val bab21Stage1Part1Exercises = listOf(
         targetTranslation = "Di luar dingin, cepat masuk ke sini.",
         targetHanzi = "外面 冷 快 进来 吧",
         targetPinyin = "Wàimiàn lěng kuài jìnlái ba",
-        wordChips = listOf("外面:Wàimiàn", "冷:lěng", "快:kuài", "进来:jìnlái", "吧:ba"),
+        wordChips = listOf("快:kuài", "进来:jìnlái", "外面:Wàimiàn", "吧:ba", "冷:lěng"),
         correctAnswer = "外面,冷,快,进来,吧",
         audioToSpeak = "外面冷快进来吧。"
     )
@@ -255,7 +255,7 @@ val bab21Stage1Part2Exercises = listOf(
         targetPinyin = "Jìnmén qiánqǐng xiān qiāo yíxià mén",
         targetTranslation = "Sebelum masuk pintu harap ketuk pintu terlebih dahulu.",
         sentenceWithBlank = "Sebelum masuk pintu harap ketuk pintu terlebih dahulu. (arti 进 = ________)",
-        options = listOf("masuk", "masuk ke sini", "masuk ke sana", "keluar"),
+        options = listOf("keluar", "masuk ke sini", "masuk ke sana", "masuk"),
         correctAnswer = "masuk",
         audioToSpeak = "进门前请先敲一下门。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage1Part2Exercises = listOf(
         targetTranslation = "Sebelum masuk pintu harap ketuk pintu terlebih dahulu.",
         targetHanzi = "进门 前请 先 敲 一下 门",
         targetPinyin = "Jìnmén qiánqǐng xiān qiāo yíxià mén",
-        wordChips = listOf("进门:Jìnmén", "前请:qiánqǐng", "先:xiān", "敲:qiāo", "一下:yíxià", "门:mén"),
+        wordChips = listOf("门:mén", "敲:qiāo", "前请:qiánqǐng", "进门:Jìnmén", "一下:yíxià", "先:xiān"),
         correctAnswer = "进门,前请,先,敲,一下,门",
         illustrationRes = 0,
         audioToSpeak = "进门前请先敲一下门。"
@@ -278,7 +278,7 @@ val bab21Stage1Part2Exercises = listOf(
         targetTranslation = "Pintunya tidak dikunci, langsung dorong masuk saja.",
         targetHanzi = "门没 锁你 直接 推门 进来 就行",
         targetPinyin = "Ménméi suǒnǐ zhíjiē tuīmén jìnlái jiùxíng",
-        wordChips = listOf("门没:Ménméi", "锁你:suǒnǐ", "直接:zhíjiē", "推门:tuīmén", "进来:jìnlái", "就行:jiùxíng"),
+        wordChips = listOf("直接:zhíjiē", "就行:jiùxíng", "锁你:suǒnǐ", "进来:jìnlái", "门没:Ménméi", "推门:tuīmén"),
         correctAnswer = "门没,锁你,直接,推门,进来,就行",
         audioToSpeak = "门没锁你直接推门进来就行。"
     )

@@ -117,7 +117,7 @@ val bab9Stage2Part1Exercises = listOf(
         targetPinyin = "Shuǐ zài bēizi lǐ",
         targetTranslation = "Air ada di dalam gelas.",
         sentenceWithBlank = "Air ada di dalam gelas. (arti 里 = ________)",
-        options = listOf("dalam", "atas", "bawah", "luar"),
+        options = listOf("luar", "bawah", "atas", "dalam"),
         correctAnswer = "dalam",
         audioToSpeak = "水在杯子里。"
     ),
@@ -140,7 +140,7 @@ val bab9Stage2Part1Exercises = listOf(
         targetTranslation = "Di luar sedang turun hujan.",
         targetHanzi = "外边 正在 下雨 呢",
         targetPinyin = "Wàibian zhèngzài xiàyǔ ne",
-        wordChips = listOf("外边:Wàibian", "正在:zhèngzài", "下雨:xiàyǔ", "呢:ne"),
+        wordChips = listOf("呢:ne", "外边:Wàibian", "正在:zhèngzài", "下雨:xiàyǔ"),
         correctAnswer = "外边,正在,下雨,呢",
         audioToSpeak = "外边正在下雨呢。"
     )
@@ -255,7 +255,7 @@ val bab9Stage2Part2Exercises = listOf(
         targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
         targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
         sentenceWithBlank = "Di dalam tas ada dua buku bahasa Mandarin. (arti 里 = ________)",
-        options = listOf("dalam", "atas", "bawah", "luar"),
+        options = listOf("luar", "bawah", "atas", "dalam"),
         correctAnswer = "dalam",
         audioToSpeak = "书包里有两本汉语书。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage2Part2Exercises = listOf(
         targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
         targetHanzi = "书包 里有 两 本 汉语 书",
         targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
-        wordChips = listOf("书包:Shūbāo", "里有:lǐyǒu", "两:liǎng", "本:běn", "汉语:Hànyǔ", "书:shū"),
+        wordChips = listOf("书:shū", "两:liǎng", "里有:lǐyǒu", "汉语:Hànyǔ", "书包:Shūbāo", "本:běn"),
         correctAnswer = "书包,里有,两,本,汉语,书",
         illustrationRes = 0,
         audioToSpeak = "书包里有两本汉语书。"
@@ -278,7 +278,7 @@ val bab9Stage2Part2Exercises = listOf(
         targetTranslation = "Di luar angin kencang, cepat masuk ke dalam rumah ya.",
         targetHanzi = "外边 风大 快进 屋 里 吧",
         targetPinyin = "Wàibian fēngdà kuàijìn wū lǐ ba",
-        wordChips = listOf("外边:Wàibian", "风大:fēngdà", "快进:kuàijìn", "屋:wū", "里:lǐ", "吧:ba"),
+        wordChips = listOf("快进:kuàijìn", "里:lǐ", "外边:Wàibian", "屋:wū", "吧:ba", "风大:fēngdà"),
         correctAnswer = "外边,风大,快进,屋,里,吧",
         audioToSpeak = "外边风大快进屋里吧。"
     )

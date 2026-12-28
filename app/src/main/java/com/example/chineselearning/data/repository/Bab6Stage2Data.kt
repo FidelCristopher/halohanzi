@@ -117,7 +117,7 @@ val bab6Stage2Part1Exercises = listOf(
         targetPinyin = "Gēge zài Běijīng gōngzuò",
         targetTranslation = "Kakak laki-laki bekerja di Beijing.",
         sentenceWithBlank = "Kakak laki-laki bekerja di Beijing. (arti 哥哥 = ________)",
-        options = listOf("kakak laki-laki", "ayah", "ibu", "kakak perempuan"),
+        options = listOf("kakak perempuan", "ibu", "ayah", "kakak laki-laki"),
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "哥哥在北京工作。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage2Part1Exercises = listOf(
         targetTranslation = "Kakak laki-laki bekerja di Beijing.",
         targetHanzi = "哥哥 在 北京 工作",
         targetPinyin = "Gēge zài Běijīng gōngzuò",
-        wordChips = listOf("哥哥:Gēge", "在:zài", "北京:Běijīng", "工作:gōngzuò"),
+        wordChips = listOf("哥哥:Gēge", "在:zài", "工作:gōngzuò", "北京:Běijīng"),
         correctAnswer = "哥哥,在,北京,工作",
         illustrationRes = 0,
         audioToSpeak = "哥哥在北京工作。"
@@ -140,7 +140,7 @@ val bab6Stage2Part1Exercises = listOf(
         targetTranslation = "Kakak perempuan sangat suka menyanyi.",
         targetHanzi = "姐姐 很 喜欢 唱歌",
         targetPinyin = "Jiějie hěn xǐhuan chànggē",
-        wordChips = listOf("姐姐:Jiějie", "很:hěn", "喜欢:xǐhuan", "唱歌:chànggē"),
+        wordChips = listOf("姐姐:Jiějie", "很:hěn", "唱歌:chànggē", "喜欢:xǐhuan"),
         correctAnswer = "姐姐,很,喜欢,唱歌",
         audioToSpeak = "姐姐很喜欢唱歌。"
     )
@@ -255,7 +255,7 @@ val bab6Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒ gēge bǐwǒ dà sān suì",
         targetTranslation = "Kakak laki-laki saya lebih tua tiga tahun dari saya.",
         sentenceWithBlank = "Kakak laki-laki saya lebih tua tiga tahun dari saya. (arti 哥哥 = ________)",
-        options = listOf("kakak laki-laki", "ayah", "ibu", "kakak perempuan"),
+        options = listOf("kakak laki-laki", "ibu", "ayah", "kakak perempuan"),
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "我哥哥比我大三岁。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage2Part2Exercises = listOf(
         targetTranslation = "Kakak laki-laki saya lebih tua tiga tahun dari saya.",
         targetHanzi = "我 哥哥 比我 大 三 岁",
         targetPinyin = "Wǒ gēge bǐwǒ dà sān suì",
-        wordChips = listOf("我:Wǒ", "哥哥:gēge", "比我:bǐwǒ", "大:dà", "三:sān", "岁:suì"),
+        wordChips = listOf("大:dà", "岁:suì", "哥哥:gēge", "我:Wǒ", "比我:bǐwǒ", "三:sān"),
         correctAnswer = "我,哥哥,比我,大,三,岁",
         illustrationRes = 0,
         audioToSpeak = "我哥哥比我大三岁。"
@@ -278,7 +278,7 @@ val bab6Stage2Part2Exercises = listOf(
         targetTranslation = "Kakak perempuan akhir pekan sering membuatkan kami kue.",
         targetHanzi = "姐姐 周末 经常给 我们 做 蛋糕",
         targetPinyin = "Jiějie zhōumò jīngchánggěi wǒmen zuò dàngāo",
-        wordChips = listOf("姐姐:Jiějie", "周末:zhōumò", "经常给:jīngchánggěi", "我们:wǒmen", "做:zuò", "蛋糕:dàngāo"),
+        wordChips = listOf("蛋糕:dàngāo", "姐姐:Jiějie", "经常给:jīngchánggěi", "我们:wǒmen", "周末:zhōumò", "做:zuò"),
         correctAnswer = "姐姐,周末,经常给,我们,做,蛋糕",
         audioToSpeak = "姐姐周末经常给我们做蛋糕。"
     )

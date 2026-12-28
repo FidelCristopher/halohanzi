@@ -117,7 +117,7 @@ val bab9Stage4Part1Exercises = listOf(
         targetPinyin = "Fàn hòu qù sànbù",
         targetTranslation = "Setelah makan pergi jalan santai.",
         sentenceWithBlank = "Setelah makan pergi jalan santai. (arti 后 = ________)",
-        options = listOf("belakang", "atas", "bawah", "dalam"),
+        options = listOf("belakang", "bawah", "dalam", "atas"),
         correctAnswer = "belakang",
         audioToSpeak = "饭后去散步。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage4Part1Exercises = listOf(
         targetTranslation = "Setelah makan pergi jalan santai.",
         targetHanzi = "饭 后 去 散步",
         targetPinyin = "Fàn hòu qù sànbù",
-        wordChips = listOf("饭:Fàn", "后:hòu", "去:qù", "散步:sànbù"),
+        wordChips = listOf("后:hòu", "散步:sànbù", "饭:Fàn", "去:qù"),
         correctAnswer = "饭,后,去,散步",
         illustrationRes = 0,
         audioToSpeak = "饭后去散步。"
@@ -140,7 +140,7 @@ val bab9Stage4Part1Exercises = listOf(
         targetTranslation = "Di belakang adalah perpustakaan.",
         targetHanzi = "后面 是 图书馆",
         targetPinyin = "Hòumiàn shì túshūguǎn",
-        wordChips = listOf("后面:Hòumiàn", "是:shì", "图书馆:túshūguǎn"),
+        wordChips = listOf("图书馆:túshūguǎn", "是:shì", "后面:Hòumiàn"),
         correctAnswer = "后面,是,图书馆",
         audioToSpeak = "后面是图书馆。"
     )
@@ -255,7 +255,7 @@ val bab9Stage4Part2Exercises = listOf(
         targetPinyin = "Xiàkèhòu wǒmen yìqǐ qù shítáng chīfàn",
         targetTranslation = "Setelah kelas selesai kita makan bersama di kantin.",
         sentenceWithBlank = "Setelah kelas selesai kita makan bersama di kantin. (arti 后 = ________)",
-        options = listOf("belakang", "atas", "bawah", "dalam"),
+        options = listOf("bawah", "atas", "dalam", "belakang"),
         correctAnswer = "belakang",
         audioToSpeak = "下课后我们一起去食堂吃饭。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah kelas selesai kita makan bersama di kantin.",
         targetHanzi = "下课后 我们 一起 去 食堂 吃饭",
         targetPinyin = "Xiàkèhòu wǒmen yìqǐ qù shítáng chīfàn",
-        wordChips = listOf("下课后:Xiàkèhòu", "我们:wǒmen", "一起:yìqǐ", "去:qù", "食堂:shítáng", "吃饭:chīfàn"),
+        wordChips = listOf("一起:yìqǐ", "吃饭:chīfàn", "我们:wǒmen", "食堂:shítáng", "下课后:Xiàkèhòu", "去:qù"),
         correctAnswer = "下课后,我们,一起,去,食堂,吃饭",
         illustrationRes = 0,
         audioToSpeak = "下课后我们一起去食堂吃饭。"
@@ -278,7 +278,7 @@ val bab9Stage4Part2Exercises = listOf(
         targetTranslation = "Di belakang rumah ada sebuah taman bunga kecil.",
         targetHanzi = "房子 后面 有一 个 小 花园",
         targetPinyin = "Fángzi hòumiàn yǒuyí gè xiǎo huāyuán",
-        wordChips = listOf("房子:Fángzi", "后面:hòumiàn", "有一:yǒuyí", "个:gè", "小:xiǎo", "花园:huāyuán"),
+        wordChips = listOf("小:xiǎo", "房子:Fángzi", "花园:huāyuán", "后面:hòumiàn", "有一:yǒuyí", "个:gè"),
         correctAnswer = "房子,后面,有一,个,小,花园",
         audioToSpeak = "房子后面有一个小花园。"
     )

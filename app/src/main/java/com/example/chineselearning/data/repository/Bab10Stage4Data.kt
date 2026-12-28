@@ -117,7 +117,7 @@ val bab10Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ zuò fēijī huíguó",
         targetTranslation = "Saya pulang ke tanah air naik pesawat.",
         sentenceWithBlank = "Saya pulang ke tanah air naik pesawat. (arti 飞机 = ________)",
-        options = listOf("pesawat terbang", "kendaraan", "naik", "taksi"),
+        options = listOf("taksi", "pesawat terbang", "kendaraan", "naik"),
         correctAnswer = "pesawat terbang",
         audioToSpeak = "我坐飞机回国。"
     ),
@@ -128,7 +128,7 @@ val bab10Stage4Part1Exercises = listOf(
         targetTranslation = "Saya pulang ke tanah air naik pesawat.",
         targetHanzi = "我 坐 飞机 回国",
         targetPinyin = "Wǒ zuò fēijī huíguó",
-        wordChips = listOf("我:Wǒ", "坐:zuò", "飞机:fēijī", "回国:huíguó"),
+        wordChips = listOf("飞机:fēijī", "我:Wǒ", "回国:huíguó", "坐:zuò"),
         correctAnswer = "我,坐,飞机,回国",
         illustrationRes = 0,
         audioToSpeak = "我坐飞机回国。"
@@ -140,7 +140,7 @@ val bab10Stage4Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kamu pergi ke mana?",
         targetHanzi = "周末 你 去 哪儿",
         targetPinyin = "Zhōumò nǐ qù nǎr",
-        wordChips = listOf("周末:Zhōumò", "你:nǐ", "去:qù", "哪儿:nǎr"),
+        wordChips = listOf("哪儿:nǎr", "你:nǐ", "周末:Zhōumò", "去:qù"),
         correctAnswer = "周末,你,去,哪儿",
         audioToSpeak = "周末你去哪儿。"
     )
@@ -255,7 +255,7 @@ val bab10Stage4Part2Exercises = listOf(
         targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
         targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
         sentenceWithBlank = "Pesawat ini lepas landas pukul sembilan pagi. (arti 飞机 = ________)",
-        options = listOf("pesawat terbang", "kendaraan", "naik", "taksi"),
+        options = listOf("kendaraan", "pesawat terbang", "taksi", "naik"),
         correctAnswer = "pesawat terbang",
         audioToSpeak = "这趟飞机上午九点起飞。"
     ),
@@ -266,7 +266,7 @@ val bab10Stage4Part2Exercises = listOf(
         targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
         targetHanzi = "这趟 飞机 上午 九 点 起飞",
         targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
-        wordChips = listOf("这趟:Zhètàng", "飞机:fēijī", "上午:shàngwǔ", "九:jiǔ", "点:diǎn", "起飞:qǐfēi"),
+        wordChips = listOf("上午:shàngwǔ", "飞机:fēijī", "这趟:Zhètàng", "点:diǎn", "九:jiǔ", "起飞:qǐfēi"),
         correctAnswer = "这趟,飞机,上午,九,点,起飞",
         illustrationRes = 0,
         audioToSpeak = "这趟飞机上午九点起飞。"
@@ -278,7 +278,7 @@ val bab10Stage4Part2Exercises = listOf(
         targetTranslation = "Besok sore saya pergi ke bandara menjemput teman.",
         targetHanzi = "明天 下午 我去 机场 接 朋友",
         targetPinyin = "Míngtiān xiàwǔ wǒqù jīchǎng jiē péngyou",
-        wordChips = listOf("明天:Míngtiān", "下午:xiàwǔ", "我去:wǒqù", "机场:jīchǎng", "接:jiē", "朋友:péngyou"),
+        wordChips = listOf("朋友:péngyou", "机场:jīchǎng", "下午:xiàwǔ", "接:jiē", "我去:wǒqù", "明天:Míngtiān"),
         correctAnswer = "明天,下午,我去,机场,接,朋友",
         audioToSpeak = "明天下午我去机场接朋友。"
     )

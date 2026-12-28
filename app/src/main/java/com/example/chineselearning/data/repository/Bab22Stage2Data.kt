@@ -117,7 +117,7 @@ val bab22Stage2Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn jiù shì chēzhàn",
         targetTranslation = "Di depan persis adalah halte.",
         sentenceWithBlank = "Di depan persis adalah halte. (arti 车站 = ________)",
-        options = listOf("halte", "bus kota", "kereta bawah tanah", "stasiun"),
+        options = listOf("halte", "kereta bawah tanah", "stasiun", "bus kota"),
         correctAnswer = "halte",
         audioToSpeak = "前面就是车站。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage2Part1Exercises = listOf(
         targetTranslation = "Di depan persis adalah halte.",
         targetHanzi = "前面 就 是 车站",
         targetPinyin = "Qiánmiàn jiù shì chēzhàn",
-        wordChips = listOf("前面:Qiánmiàn", "就:jiù", "是:shì", "车站:chēzhàn"),
+        wordChips = listOf("前面:Qiánmiàn", "就:jiù", "车站:chēzhàn", "是:shì"),
         correctAnswer = "前面,就,是,车站",
         illustrationRes = 0,
         audioToSpeak = "前面就是车站。"
@@ -140,7 +140,7 @@ val bab22Stage2Part1Exercises = listOf(
         targetTranslation = "Tinggal dua stasiun lagi langsung sampai.",
         targetHanzi = "还有 两站 就 到 了",
         targetPinyin = "Háiyǒu liǎngzhàn jiù dào le",
-        wordChips = listOf("还有:Háiyǒu", "两站:liǎngzhàn", "就:jiù", "到:dào", "了:le"),
+        wordChips = listOf("两站:liǎngzhàn", "到:dào", "了:le", "还有:Háiyǒu", "就:jiù"),
         correctAnswer = "还有,两站,就,到,了",
         audioToSpeak = "还有两站就到了。"
     )
@@ -255,7 +255,7 @@ val bab22Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒjiālí gōngjiāo chēzhàn zhǐyào zǒusān fēnzhōng",
         targetTranslation = "Rumah saya ke halte bus hanya tiga menit jalan kaki.",
         sentenceWithBlank = "Rumah saya ke halte bus hanya tiga menit jalan kaki. (arti 车站 = ________)",
-        options = listOf("halte", "bus kota", "kereta bawah tanah", "stasiun"),
+        options = listOf("kereta bawah tanah", "stasiun", "halte", "bus kota"),
         correctAnswer = "halte",
         audioToSpeak = "我家离公交车站只要走三分钟。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage2Part2Exercises = listOf(
         targetTranslation = "Rumah saya ke halte bus hanya tiga menit jalan kaki.",
         targetHanzi = "我家离 公交 车站 只要 走三 分钟",
         targetPinyin = "Wǒjiālí gōngjiāo chēzhàn zhǐyào zǒusān fēnzhōng",
-        wordChips = listOf("我家离:Wǒjiālí", "公交:gōngjiāo", "车站:chēzhàn", "只要:zhǐyào", "走三:zǒusān", "分钟:fēnzhōng"),
+        wordChips = listOf("车站:chēzhàn", "只要:zhǐyào", "分钟:fēnzhōng", "公交:gōngjiāo", "我家离:Wǒjiālí", "走三:zǒusān"),
         correctAnswer = "我家离,公交,车站,只要,走三,分钟",
         illustrationRes = 0,
         audioToSpeak = "我家离公交车站只要走三分钟。"
@@ -278,7 +278,7 @@ val bab22Stage2Part2Exercises = listOf(
         targetTranslation = "Silakan turun di Stasiun Taman, jangan sampai terlewat.",
         targetHanzi = "请在 公园站 下车 别坐 过站 了",
         targetPinyin = "Qǐngzài gōngyuánzhàn xiàchē biézuò guòzhàn le",
-        wordChips = listOf("请在:Qǐngzài", "公园站:gōngyuánzhàn", "下车:xiàchē", "别坐:biézuò", "过站:guòzhàn", "了:le"),
+        wordChips = listOf("公园站:gōngyuánzhàn", "过站:guòzhàn", "别坐:biézuò", "请在:Qǐngzài", "了:le", "下车:xiàchē"),
         correctAnswer = "请在,公园站,下车,别坐,过站,了",
         audioToSpeak = "请在公园站下车别坐过站了。"
     )

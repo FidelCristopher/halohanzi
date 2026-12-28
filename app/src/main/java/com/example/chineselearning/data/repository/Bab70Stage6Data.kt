@@ -134,7 +134,7 @@ val bab70Stage6Part1Exercises = listOf(
         targetTranslation = "Buku ini layak dibaca.",
         targetHanzi = "这本 书 值得 看。",
         targetPinyin = "Zhèběn shū zhídé kàn.",
-        wordChips = listOf("这本:Zhèběn", "书:shū", "值得:zhídé", "看。:kàn."),
+        wordChips = listOf("书:shū", "看。:kàn.", "值得:zhídé", "这本:Zhèběn"),
         correctAnswer = "这本,书,值得,看。",
         audioToSpeak = "这本书值得看。"
     )
@@ -255,7 +255,7 @@ val bab70Stage6Part2Exercises = listOf(
         targetTranslation = "Kehidupan setiap orang berbeda-beda.",
         targetHanzi = "每个 人的 人生 都 不 一样。",
         targetPinyin = "Měigè rénde rénshēng dōu bù yīyàng.",
-        wordChips = listOf("每个:Měigè", "人的:rénde", "人生:rénshēng", "都:dōu", "不:bù", "一样。:yīyàng."),
+        wordChips = listOf("一样。:yīyàng.", "人生:rénshēng", "都:dōu", "不:bù", "每个:Měigè", "人的:rénde"),
         correctAnswer = "每个,人的,人生,都,不,一样。",
         illustrationRes = 0,
         audioToSpeak = "每个人的人生都不一样。"
@@ -268,7 +268,7 @@ val bab70Stage6Part2Exercises = listOf(
         targetTranslation = "Tempat ini sangat layak untuk dikunjungi.",
         targetHanzi = "这个 地方 很 值得 去 看看。",
         targetPinyin = "Zhège dìfang hěn zhídé qù kànkan.",
-        wordChips = listOf("这个:Zhège", "地方:dìfang", "很:hěn", "值得:zhídé", "去:qù", "看看。:kànkan."),
+        wordChips = listOf("值得:zhídé", "这个:Zhège", "看看。:kànkan.", "地方:dìfang", "去:qù", "很:hěn"),
         correctAnswer = "这个,地方,很,值得,去,看看。",
         audioToSpeak = "这个地方很值得去看看。"
     )

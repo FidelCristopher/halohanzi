@@ -117,7 +117,7 @@ val bab51Stage2Part1Exercises = listOf(
         targetPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
         targetTranslation = "Jangan panik, masih ada cukup waktu.",
         sentenceWithBlank = "Jangan panik, masih ada cukup waktu. (arti 着急 = ________)",
-        options = listOf("cemas tergesa", "gembira", "sedih", "marah"),
+        options = listOf("sedih", "marah", "cemas tergesa", "gembira"),
         correctAnswer = "cemas tergesa",
         audioToSpeak = "别着急还有充足时间。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage2Part1Exercises = listOf(
         targetTranslation = "Jangan panik, masih ada cukup waktu.",
         targetHanzi = "别 着急 还有 充足 时间",
         targetPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
-        wordChips = listOf("别:Bié", "着急:zháojí", "还有:háiyǒu", "充足:chōngzú", "时间:shíjiān"),
+        wordChips = listOf("别:Bié", "还有:háiyǒu", "着急:zháojí", "时间:shíjiān", "充足:chōngzú"),
         correctAnswer = "别,着急,还有,充足,时间",
         illustrationRes = 0,
         audioToSpeak = "别着急还有充足时间。"
@@ -140,7 +140,7 @@ val bab51Stage2Part1Exercises = listOf(
         targetTranslation = "Anjing kecil itu penakut, takut suara petir.",
         targetHanzi = "小狗 胆子 小怕 打雷 声",
         targetPinyin = "Xiǎogǒu dǎnzi xiǎopà dǎléi shēng",
-        wordChips = listOf("小狗:Xiǎogǒu", "胆子:dǎnzi", "小怕:xiǎopà", "打雷:dǎléi", "声:shēng"),
+        wordChips = listOf("打雷:dǎléi", "声:shēng", "小怕:xiǎopà", "胆子:dǎnzi", "小狗:Xiǎogǒu"),
         correctAnswer = "小狗,胆子,小怕,打雷,声",
         audioToSpeak = "小狗胆子小怕打雷声。"
     )
@@ -255,7 +255,7 @@ val bab51Stage2Part2Exercises = listOf(
         targetPinyin = "Dìyīcì shàngtáiyǎnjiǎng nánmiǎnyǒudiǎn jǐnzhānghàipà jiǎngwánjiù zìxìnduōle",
         targetTranslation = "Pertama kali pidato di panggung wajar agak takut, setelah selesai langsung percaya diri.",
         sentenceWithBlank = "Pertama kali pidato di panggung wajar agak takut, setelah selesai langsung percaya diri. (arti 害怕 = ________)",
-        options = listOf("takut waswas", "gembira", "sedih", "marah"),
+        options = listOf("gembira", "takut waswas", "sedih", "marah"),
         correctAnswer = "takut waswas",
         audioToSpeak = "第一次上台演讲难免有点紧张害怕讲完就自信多了。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage2Part2Exercises = listOf(
         targetTranslation = "Pertama kali pidato di panggung wajar agak takut, setelah selesai langsung percaya diri.",
         targetHanzi = "第一次 上台演讲 难免有点 紧张害怕 讲完就 自信多了",
         targetPinyin = "Dìyīcì shàngtáiyǎnjiǎng nánmiǎnyǒudiǎn jǐnzhānghàipà jiǎngwánjiù zìxìnduōle",
-        wordChips = listOf("第一次:Dìyīcì", "上台演讲:shàngtáiyǎnjiǎng", "难免有点:nánmiǎnyǒudiǎn", "紧张害怕:jǐnzhānghàipà", "讲完就:jiǎngwánjiù", "自信多了:zìxìnduōle"),
+        wordChips = listOf("紧张害怕:jǐnzhānghàipà", "难免有点:nánmiǎnyǒudiǎn", "自信多了:zìxìnduōle", "讲完就:jiǎngwánjiù", "第一次:Dìyīcì", "上台演讲:shàngtáiyǎnjiǎng"),
         correctAnswer = "第一次,上台演讲,难免有点,紧张害怕,讲完就,自信多了",
         illustrationRes = 0,
         audioToSpeak = "第一次上台演讲难免有点紧张害怕讲完就自信多了。"
@@ -278,7 +278,7 @@ val bab51Stage2Part2Exercises = listOf(
         targetTranslation = "Barang lupa dibawa juga jangan panik, kita kembali mengambil sekarang masih sempat.",
         targetHanzi = "东西忘带 了也别 着急我们 现在回去 拿还 来得及",
         targetPinyin = "Dōngxiwàngdài leyěbié zháojíwǒmen xiànzàihuíqù náhái láidejí",
-        wordChips = listOf("东西忘带:Dōngxiwàngdài", "了也别:leyěbié", "着急我们:zháojíwǒmen", "现在回去:xiànzàihuíqù", "拿还:náhái", "来得及:láidejí"),
+        wordChips = listOf("现在回去:xiànzàihuíqù", "拿还:náhái", "着急我们:zháojíwǒmen", "东西忘带:Dōngxiwàngdài", "了也别:leyěbié", "来得及:láidejí"),
         correctAnswer = "东西忘带,了也别,着急我们,现在回去,拿还,来得及",
         audioToSpeak = "东西忘带了也别着急我们现在回去拿还来得及。"
     )

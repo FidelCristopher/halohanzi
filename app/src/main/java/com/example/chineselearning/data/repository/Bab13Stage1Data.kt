@@ -117,7 +117,7 @@ val bab13Stage1Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì hěn shūfu",
         targetTranslation = "Cuaca hari ini sangat nyaman.",
         sentenceWithBlank = "Cuaca hari ini sangat nyaman. (arti 天气 = ________)",
-        options = listOf("cuaca", "hari", "bagaimana", "panas"),
+        options = listOf("bagaimana", "hari", "cuaca", "panas"),
         correctAnswer = "cuaca",
         audioToSpeak = "今天天气很舒服。"
     ),
@@ -128,7 +128,7 @@ val bab13Stage1Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini sangat nyaman.",
         targetHanzi = "今天 天气 很 舒服",
         targetPinyin = "Jīntiān tiānqì hěn shūfu",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("天气:tiānqì", "今天:Jīntiān", "很:hěn", "舒服:shūfu"),
         correctAnswer = "今天,天气,很,舒服",
         illustrationRes = 0,
         audioToSpeak = "今天天气很舒服。"
@@ -140,7 +140,7 @@ val bab13Stage1Part1Exercises = listOf(
         targetTranslation = "Langit hari ini sangat biru.",
         targetHanzi = "今天 天 很 蓝",
         targetPinyin = "Jīntiān tiān hěn lán",
-        wordChips = listOf("今天:Jīntiān", "天:tiān", "很:hěn", "蓝:lán"),
+        wordChips = listOf("很:hěn", "今天:Jīntiān", "蓝:lán", "天:tiān"),
         correctAnswer = "今天,天,很,蓝",
         audioToSpeak = "今天天很蓝。"
     )
@@ -255,7 +255,7 @@ val bab13Stage1Part2Exercises = listOf(
         targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
         targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
         sentenceWithBlank = "Cuaca musim gugur tidak dingin dan tidak panas. (arti 天气 = ________)",
-        options = listOf("cuaca", "hari", "bagaimana", "panas"),
+        options = listOf("bagaimana", "panas", "cuaca", "hari"),
         correctAnswer = "cuaca",
         audioToSpeak = "秋天的天气不冷也不热。"
     ),
@@ -266,7 +266,7 @@ val bab13Stage1Part2Exercises = listOf(
         targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
         targetHanzi = "秋天 的 天气 不冷 也不 热",
         targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
-        wordChips = listOf("秋天:Qiūtiān", "的:de", "天气:tiānqì", "不冷:bùlěng", "也不:yěbú", "热:rè"),
+        wordChips = listOf("也不:yěbú", "秋天:Qiūtiān", "的:de", "天气:tiānqì", "热:rè", "不冷:bùlěng"),
         correctAnswer = "秋天,的,天气,不冷,也不,热",
         illustrationRes = 0,
         audioToSpeak = "秋天的天气不冷也不热。"
@@ -278,7 +278,7 @@ val bab13Stage1Part2Exercises = listOf(
         targetTranslation = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
         targetHanzi = "这几天 一直 是 晴天 适合 出游",
         targetPinyin = "Zhèjǐtiān yìzhí shì qíngtiān shìhé chūyóu",
-        wordChips = listOf("这几天:Zhèjǐtiān", "一直:yìzhí", "是:shì", "晴天:qíngtiān", "适合:shìhé", "出游:chūyóu"),
+        wordChips = listOf("出游:chūyóu", "这几天:Zhèjǐtiān", "一直:yìzhí", "适合:shìhé", "是:shì", "晴天:qíngtiān"),
         correctAnswer = "这几天,一直,是,晴天,适合,出游",
         audioToSpeak = "这几天一直是晴天适合出游。"
     )

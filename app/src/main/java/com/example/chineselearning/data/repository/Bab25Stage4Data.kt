@@ -117,7 +117,7 @@ val bab25Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
         targetTranslation = "Tolong oper bolanya kepadaku.",
         sentenceWithBlank = "Tolong oper bolanya kepadaku. (arti 球 = ________)",
-        options = listOf("bola", "olahraga", "berlari", "lari pagi"),
+        options = listOf("berlari", "bola", "lari pagi", "olahraga"),
         correctAnswer = "bola",
         audioToSpeak = "请把球传给我。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong oper bolanya kepadaku.",
         targetHanzi = "请把 球 传 给 我",
         targetPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
-        wordChips = listOf("请把:Qǐngbǎ", "球:qiú", "传:chuán", "给:gěi", "我:wǒ"),
+        wordChips = listOf("球:qiú", "我:wǒ", "请把:Qǐngbǎ", "传:chuán", "给:gěi"),
         correctAnswer = "请把,球,传,给,我",
         illustrationRes = 0,
         audioToSpeak = "请把球传给我。"
@@ -140,7 +140,7 @@ val bab25Stage4Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kita pergi main bulu tangkis.",
         targetHanzi = "周末 我们 去 打 羽毛球",
         targetPinyin = "Zhōumò wǒmen qù dǎ yǔmáoqiú",
-        wordChips = listOf("周末:Zhōumò", "我们:wǒmen", "去:qù", "打:dǎ", "羽毛球:yǔmáoqiú"),
+        wordChips = listOf("羽毛球:yǔmáoqiú", "打:dǎ", "我们:wǒmen", "去:qù", "周末:Zhōumò"),
         correctAnswer = "周末,我们,去,打,羽毛球",
         audioToSpeak = "周末我们去打羽毛球。"
     )
@@ -255,7 +255,7 @@ val bab25Stage4Part2Exercises = listOf(
         targetPinyin = "Zhègè qiútī detài piàoliangle quánchǎng gǔzhǎng",
         targetTranslation = "Tendangan bola ini indah sekali, seluruh penonton bertepuk tangan.",
         sentenceWithBlank = "Tendangan bola ini indah sekali, seluruh penonton bertepuk tangan. (arti 球 = ________)",
-        options = listOf("bola", "olahraga", "berlari", "lari pagi"),
+        options = listOf("berlari", "bola", "lari pagi", "olahraga"),
         correctAnswer = "bola",
         audioToSpeak = "这个球踢得太漂亮了全场鼓掌。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage4Part2Exercises = listOf(
         targetTranslation = "Tendangan bola ini indah sekali, seluruh penonton bertepuk tangan.",
         targetHanzi = "这个 球踢 得太 漂亮了 全场 鼓掌",
         targetPinyin = "Zhègè qiútī detài piàoliangle quánchǎng gǔzhǎng",
-        wordChips = listOf("这个:Zhègè", "球踢:qiútī", "得太:detài", "漂亮了:piàoliangle", "全场:quánchǎng", "鼓掌:gǔzhǎng"),
+        wordChips = listOf("漂亮了:piàoliangle", "这个:Zhègè", "得太:detài", "球踢:qiútī", "鼓掌:gǔzhǎng", "全场:quánchǎng"),
         correctAnswer = "这个,球踢,得太,漂亮了,全场,鼓掌",
         illustrationRes = 0,
         audioToSpeak = "这个球踢得太漂亮了全场鼓掌。"
@@ -278,7 +278,7 @@ val bab25Stage4Part2Exercises = listOf(
         targetTranslation = "Ayah setiap pagi selalu ke taman berlatih taichi.",
         targetHanzi = "爸爸 每天 早上 都去 公园打 太极拳",
         targetPinyin = "Bàba měitiān zǎoshang dōuqù gōngyuándǎ tàijíquán",
-        wordChips = listOf("爸爸:Bàba", "每天:měitiān", "早上:zǎoshang", "都去:dōuqù", "公园打:gōngyuándǎ", "太极拳:tàijíquán"),
+        wordChips = listOf("公园打:gōngyuándǎ", "早上:zǎoshang", "爸爸:Bàba", "太极拳:tàijíquán", "每天:měitiān", "都去:dōuqù"),
         correctAnswer = "爸爸,每天,早上,都去,公园打,太极拳",
         audioToSpeak = "爸爸每天早上都去公园打太极拳。"
     )

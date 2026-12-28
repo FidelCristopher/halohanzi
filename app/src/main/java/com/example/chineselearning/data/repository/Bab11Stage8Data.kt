@@ -117,7 +117,7 @@ val bab11Stage8Part1Exercises = listOf(
         targetPinyin = "Wǒ zhèngzài xué Hànyǔ",
         targetTranslation = "Saya sedang belajar bahasa Mandarin.",
         sentenceWithBlank = "Saya sedang belajar bahasa Mandarin. (arti 汉语 = ________)",
-        options = listOf("bahasa Mandarin (lisan)", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("bahasa Mandarin (lisan)", "sekolah menengah", "sekolah", "sekolah dasar (SD)"),
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "我正在学汉语。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage8Part1Exercises = listOf(
         targetTranslation = "Saya sedang belajar bahasa Mandarin.",
         targetHanzi = "我 正在 学 汉语",
         targetPinyin = "Wǒ zhèngzài xué Hànyǔ",
-        wordChips = listOf("我:Wǒ", "正在:zhèngzài", "学:xué", "汉语:Hànyǔ"),
+        wordChips = listOf("我:Wǒ", "学:xué", "汉语:Hànyǔ", "正在:zhèngzài"),
         correctAnswer = "我,正在,学,汉语",
         illustrationRes = 0,
         audioToSpeak = "我正在学汉语。"
@@ -140,7 +140,7 @@ val bab11Stage8Part1Exercises = listOf(
         targetTranslation = "Bahasa Mandarinmu bagus sekali.",
         targetHanzi = "你 的 中文 真 好",
         targetPinyin = "Nǐ de Zhōngwén zhēn hǎo",
-        wordChips = listOf("你:Nǐ", "的:de", "中文:Zhōngwén", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("真:zhēn", "好:hǎo", "中文:Zhōngwén", "的:de", "你:Nǐ"),
         correctAnswer = "你,的,中文,真,好",
         audioToSpeak = "你的中文真好。"
     )
@@ -255,7 +255,7 @@ val bab11Stage8Part2Exercises = listOf(
         targetPinyin = "XuéHànyǔ ràngwǒ rènshile hěnduō xīn péngyou",
         targetTranslation = "Belajar bahasa Mandarin membuat saya mengenal banyak teman baru.",
         sentenceWithBlank = "Belajar bahasa Mandarin membuat saya mengenal banyak teman baru. (arti 汉语 = ________)",
-        options = listOf("bahasa Mandarin (lisan)", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah dasar (SD)", "bahasa Mandarin (lisan)", "sekolah menengah", "sekolah"),
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "学汉语让我认识了很多新朋友。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage8Part2Exercises = listOf(
         targetTranslation = "Belajar bahasa Mandarin membuat saya mengenal banyak teman baru.",
         targetHanzi = "学汉语 让我 认识了 很多 新 朋友",
         targetPinyin = "XuéHànyǔ ràngwǒ rènshile hěnduō xīn péngyou",
-        wordChips = listOf("学汉语:XuéHànyǔ", "让我:ràngwǒ", "认识了:rènshile", "很多:hěnduō", "新:xīn", "朋友:péngyou"),
+        wordChips = listOf("很多:hěnduō", "认识了:rènshile", "学汉语:XuéHànyǔ", "新:xīn", "让我:ràngwǒ", "朋友:péngyou"),
         correctAnswer = "学汉语,让我,认识了,很多,新,朋友",
         illustrationRes = 0,
         audioToSpeak = "学汉语让我认识了很多新朋友。"
@@ -278,7 +278,7 @@ val bab11Stage8Part2Exercises = listOf(
         targetTranslation = "Saya bisa sedikit bahasa Mandarin dan masih giat belajar.",
         targetHanzi = "我会说 一点儿 中文 还在 努力 学",
         targetPinyin = "Wǒhuìshuō yìdiǎnr Zhōngwén háizài nǔlì xué",
-        wordChips = listOf("我会说:Wǒhuìshuō", "一点儿:yìdiǎnr", "中文:Zhōngwén", "还在:háizài", "努力:nǔlì", "学:xué"),
+        wordChips = listOf("中文:Zhōngwén", "还在:háizài", "我会说:Wǒhuìshuō", "一点儿:yìdiǎnr", "学:xué", "努力:nǔlì"),
         correctAnswer = "我会说,一点儿,中文,还在,努力,学",
         audioToSpeak = "我会说一点儿中文还在努力学。"
     )

@@ -117,7 +117,7 @@ val bab15Stage6Part1Exercises = listOf(
         targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
         targetTranslation = "Maaf saya datang terlambat.",
         sentenceWithBlank = "Maaf saya datang terlambat. (arti 对不起 = ________)",
-        options = listOf("maaf", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("maaf", "halo (saat menelepon)", "ponsel", "telepon"),
         correctAnswer = "maaf",
         audioToSpeak = "对不起我来晚了。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage6Part1Exercises = listOf(
         targetTranslation = "Maaf saya datang terlambat.",
         targetHanzi = "对不起 我 来 晚 了",
         targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
-        wordChips = listOf("对不起:Duìbuqǐ", "我:wǒ", "来:lái", "晚:wǎn", "了:le"),
+        wordChips = listOf("了:le", "对不起:Duìbuqǐ", "晚:wǎn", "我:wǒ", "来:lái"),
         correctAnswer = "对不起,我,来,晚,了",
         illustrationRes = 0,
         audioToSpeak = "对不起我来晚了。"
@@ -140,7 +140,7 @@ val bab15Stage6Part1Exercises = listOf(
         targetTranslation = "Tidak apa-apa, saya juga baru tiba.",
         targetHanzi = "没关系 我 也 刚 到",
         targetPinyin = "Méiguānxi wǒ yě gāng dào",
-        wordChips = listOf("没关系:Méiguānxi", "我:wǒ", "也:yě", "刚:gāng", "到:dào"),
+        wordChips = listOf("我:wǒ", "也:yě", "没关系:Méiguānxi", "到:dào", "刚:gāng"),
         correctAnswer = "没关系,我,也,刚,到",
         audioToSpeak = "没关系我也刚到。"
     )
@@ -255,7 +255,7 @@ val bab15Stage6Part2Exercises = listOf(
         targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
         targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
         sentenceWithBlank = "Maaf barusan kurang jelas, tolong ulangi sekali lagi. (arti 对不起 = ________)",
-        options = listOf("maaf", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("ponsel", "maaf", "halo (saat menelepon)", "telepon"),
         correctAnswer = "maaf",
         audioToSpeak = "对不起刚才没听清请再说一遍。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage6Part2Exercises = listOf(
         targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
         targetHanzi = "对不起 刚才没 听清 请再 说 一遍",
         targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
-        wordChips = listOf("对不起:Duìbuqǐ", "刚才没:gāngcáiméi", "听清:tīngqīng", "请再:qǐngzài", "说:shuō", "一遍:yíbiàn"),
+        wordChips = listOf("听清:tīngqīng", "一遍:yíbiàn", "对不起:Duìbuqǐ", "请再:qǐngzài", "刚才没:gāngcáiméi", "说:shuō"),
         correctAnswer = "对不起,刚才没,听清,请再,说,一遍",
         illustrationRes = 0,
         audioToSpeak = "对不起刚才没听清请再说一遍。"
@@ -278,7 +278,7 @@ val bab15Stage6Part2Exercises = listOf(
         targetTranslation = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
         targetHanzi = "没关系 小事 一件 别放 在 心上",
         targetPinyin = "Méiguānxi xiǎoshì yíjiàn biéfàng zài xīnshàng",
-        wordChips = listOf("没关系:Méiguānxi", "小事:xiǎoshì", "一件:yíjiàn", "别放:biéfàng", "在:zài", "心上:xīnshàng"),
+        wordChips = listOf("没关系:Méiguānxi", "别放:biéfàng", "在:zài", "一件:yíjiàn", "小事:xiǎoshì", "心上:xīnshàng"),
         correctAnswer = "没关系,小事,一件,别放,在,心上",
         audioToSpeak = "没关系小事一件别放在心上。"
     )

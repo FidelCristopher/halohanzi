@@ -117,7 +117,7 @@ val bab3Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎi wǔ gè",
         targetTranslation = "Saya beli lima buah.",
         sentenceWithBlank = "Saya beli lima buah. (arti 五 = ________)",
-        options = listOf("lima", "satu", "dua", "tiga"),
+        options = listOf("satu", "lima", "dua", "tiga"),
         correctAnswer = "lima",
         audioToSpeak = "我买五个。"
     ),
@@ -140,7 +140,7 @@ val bab3Stage3Part1Exercises = listOf(
         targetTranslation = "Dia adalah orang yang baik.",
         targetHanzi = "他 是 一 个 好人",
         targetPinyin = "Tā shì yí gè hǎorén",
-        wordChips = listOf("他:Tā", "是:shì", "一:yí", "个:gè", "好人:hǎorén"),
+        wordChips = listOf("个:gè", "他:Tā", "是:shì", "好人:hǎorén", "一:yí"),
         correctAnswer = "他,是,一,个,好人",
         audioToSpeak = "他是一个好人。"
     )
@@ -255,7 +255,7 @@ val bab3Stage3Part2Exercises = listOf(
         targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
         targetTranslation = "Tolong ambilkan saya lima buah apel.",
         sentenceWithBlank = "Tolong ambilkan saya lima buah apel. (arti 五 = ________)",
-        options = listOf("lima", "satu", "dua", "tiga"),
+        options = listOf("dua", "tiga", "satu", "lima"),
         correctAnswer = "lima",
         audioToSpeak = "请帮我拿五个苹果。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage3Part2Exercises = listOf(
         targetTranslation = "Tolong ambilkan saya lima buah apel.",
         targetHanzi = "请帮 我 拿 五 个 苹果",
         targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
-        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "拿:ná", "五:wǔ", "个:gè", "苹果:píngguǒ"),
+        wordChips = listOf("个:gè", "我:wǒ", "苹果:píngguǒ", "五:wǔ", "请帮:Qǐngbāng", "拿:ná"),
         correctAnswer = "请帮,我,拿,五,个,苹果",
         illustrationRes = 0,
         audioToSpeak = "请帮我拿五个苹果。"
@@ -278,7 +278,7 @@ val bab3Stage3Part2Exercises = listOf(
         targetTranslation = "Di asrama kami total tinggal lima orang.",
         targetHanzi = "我们 宿舍 一共 住着 五个 人",
         targetPinyin = "Wǒmen sùshè yígòng zhùzhe wǔgè rén",
-        wordChips = listOf("我们:Wǒmen", "宿舍:sùshè", "一共:yígòng", "住着:zhùzhe", "五个:wǔgè", "人:rén"),
+        wordChips = listOf("住着:zhùzhe", "人:rén", "宿舍:sùshè", "五个:wǔgè", "一共:yígòng", "我们:Wǒmen"),
         correctAnswer = "我们,宿舍,一共,住着,五个,人",
         audioToSpeak = "我们宿舍一共住着五个人。"
     )

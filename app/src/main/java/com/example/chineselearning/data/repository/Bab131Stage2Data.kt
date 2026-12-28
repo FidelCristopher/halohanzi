@@ -134,7 +134,7 @@ val bab131Stage2Part1Exercises = listOf(
         targetTranslation = "Kamar ini sangat nyaman.",
         targetHanzi = "这间 房间 很 舒适。",
         targetPinyin = "Zhèjiān fángjiān hěn shūshì.",
-        wordChips = listOf("这间:Zhèjiān", "房间:fángjiān", "很:hěn", "舒适。:shūshì."),
+        wordChips = listOf("很:hěn", "舒适。:shūshì.", "房间:fángjiān", "这间:Zhèjiān"),
         correctAnswer = "这间,房间,很,舒适。",
         audioToSpeak = "这间房间很舒适。"
     )
@@ -255,7 +255,7 @@ val bab131Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah mendengar musik, hati saya jauh lebih tenang.",
         targetHanzi = "听完 音乐， 我的 心情 平静 很多。",
         targetPinyin = "Tīngwán yīnyuè, wǒde xīnqíng píngjìng hěnduō.",
-        wordChips = listOf("听完:Tīngwán", "音乐，:yīnyuè,", "我的:wǒde", "心情:xīnqíng", "平静:píngjìng", "很多。:hěnduō."),
+        wordChips = listOf("听完:Tīngwán", "心情:xīnqíng", "我的:wǒde", "很多。:hěnduō.", "音乐，:yīnyuè,", "平静:píngjìng"),
         correctAnswer = "听完,音乐，,我的,心情,平静,很多。",
         illustrationRes = 0,
         audioToSpeak = "听完音乐，我的心情平静很多。"
@@ -268,7 +268,7 @@ val bab131Stage2Part2Exercises = listOf(
         targetTranslation = "Memakai sepatu nyaman baru tidak lelah saat berjalan.",
         targetHanzi = "穿舒适 的 鞋子 走路 才 不累。",
         targetPinyin = "Chuānshūshì de xiézi zǒulù cái búlèi.",
-        wordChips = listOf("穿舒适:Chuānshūshì", "的:de", "鞋子:xiézi", "走路:zǒulù", "才:cái", "不累。:búlèi."),
+        wordChips = listOf("不累。:búlèi.", "走路:zǒulù", "才:cái", "穿舒适:Chuānshūshì", "鞋子:xiézi", "的:de"),
         correctAnswer = "穿舒适,的,鞋子,走路,才,不累。",
         audioToSpeak = "穿舒适的鞋子走路才不累。"
     )

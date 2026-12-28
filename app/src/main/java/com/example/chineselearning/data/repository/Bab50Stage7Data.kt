@@ -117,7 +117,7 @@ val bab50Stage7Part1Exercises = listOf(
         targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
         targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
         sentenceWithBlank = "Liburan yang lama dinantikan akhirnya tiba. (arti 终于 = ________)",
-        options = listOf("akhirnya", "dahulu", "setelah", "kemudian"),
+        options = listOf("setelah", "akhirnya", "kemudian", "dahulu"),
         correctAnswer = "akhirnya",
         audioToSpeak = "盼望已久的假期终于到了。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage7Part1Exercises = listOf(
         targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
         targetHanzi = "盼望 已久的 假期 终于 到了",
         targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
-        wordChips = listOf("盼望:Pànwàng", "已久的:yǐjiǔde", "假期:jiàqī", "终于:zhōngyú", "到了:dàole"),
+        wordChips = listOf("到了:dàole", "已久的:yǐjiǔde", "假期:jiàqī", "终于:zhōngyú", "盼望:Pànwàng"),
         correctAnswer = "盼望,已久的,假期,终于,到了",
         illustrationRes = 0,
         audioToSpeak = "盼望已久的假期终于到了。"
@@ -140,7 +140,7 @@ val bab50Stage7Part1Exercises = listOf(
         targetTranslation = "Urusan ini tidak perlu makan waktu terlalu lama.",
         targetHanzi = "这件 事 不用 花太 久",
         targetPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
-        wordChips = listOf("这件:Zhèjiàn", "事:shì", "不用:búyòng", "花太:huātài", "久:jiǔ"),
+        wordChips = listOf("久:jiǔ", "事:shì", "花太:huātài", "这件:Zhèjiàn", "不用:búyòng"),
         correctAnswer = "这件,事,不用,花太,久",
         audioToSpeak = "这件事不用花太久。"
     )
@@ -255,7 +255,7 @@ val bab50Stage7Part2Exercises = listOf(
         targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
         targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
         sentenceWithBlank = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi. (arti 终于 = ________)",
-        options = listOf("akhirnya", "dahulu", "setelah", "kemudian"),
+        options = listOf("dahulu", "kemudian", "akhirnya", "setelah"),
         correctAnswer = "akhirnya",
         audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
         targetHanzi = "经过三个 月的努力 练习他 终于顺利 通过了 驾驶考试",
         targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
-        wordChips = listOf("经过三个:Jīngguòsāngè", "月的努力:yuèdenǔlì", "练习他:liànxítā", "终于顺利:zhōngyúshùnlì", "通过了:tōngguòle", "驾驶考试:jiàshǐkǎoshì"),
+        wordChips = listOf("驾驶考试:jiàshǐkǎoshì", "月的努力:yuèdenǔlì", "练习他:liànxítā", "终于顺利:zhōngyúshùnlì", "通过了:tōngguòle", "经过三个:Jīngguòsāngè"),
         correctAnswer = "经过三个,月的努力,练习他,终于顺利,通过了,驾驶考试",
         illustrationRes = 0,
         audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"
@@ -278,7 +278,7 @@ val bab50Stage7Part2Exercises = listOf(
         targetTranslation = "Kami sudah saling kenal lebih dari sepuluh tahun, persahabatan kami tahan uji waktu.",
         targetHanzi = "我们已经 认识十多 年了友情 经得起 长久的 考验",
         targetPinyin = "Wǒmenyǐjīng rènshishíduō niánleyǒuqíng jīngdeqǐ chángjiǔde kǎoyàn",
-        wordChips = listOf("我们已经:Wǒmenyǐjīng", "认识十多:rènshishíduō", "年了友情:niánleyǒuqíng", "经得起:jīngdeqǐ", "长久的:chángjiǔde", "考验:kǎoyàn"),
+        wordChips = listOf("我们已经:Wǒmenyǐjīng", "经得起:jīngdeqǐ", "认识十多:rènshishíduō", "考验:kǎoyàn", "长久的:chángjiǔde", "年了友情:niánleyǒuqíng"),
         correctAnswer = "我们已经,认识十多,年了友情,经得起,长久的,考验",
         audioToSpeak = "我们已经认识十多年了友情经得起长久的考验。"
     )

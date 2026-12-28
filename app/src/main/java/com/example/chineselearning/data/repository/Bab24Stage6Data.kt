@@ -117,7 +117,7 @@ val bab24Stage6Part1Exercises = listOf(
         targetPinyin = "Jīntiān xuéle shígè xīn cí",
         targetTranslation = "Hari ini belajar sepuluh kata baru.",
         sentenceWithBlank = "Hari ini belajar sepuluh kata baru. (arti 词 = ________)",
-        options = listOf("kata", "SMA", "kelas", "ruang kelas"),
+        options = listOf("ruang kelas", "SMA", "kata", "kelas"),
         correctAnswer = "kata",
         audioToSpeak = "今天学了十个新词。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage6Part1Exercises = listOf(
         targetTranslation = "Hari ini belajar sepuluh kata baru.",
         targetHanzi = "今天 学了 十个 新 词",
         targetPinyin = "Jīntiān xuéle shígè xīn cí",
-        wordChips = listOf("今天:Jīntiān", "学了:xuéle", "十个:shígè", "新:xīn", "词:cí"),
+        wordChips = listOf("今天:Jīntiān", "学了:xuéle", "词:cí", "十个:shígè", "新:xīn"),
         correctAnswer = "今天,学了,十个,新,词",
         illustrationRes = 0,
         audioToSpeak = "今天学了十个新词。"
@@ -140,7 +140,7 @@ val bab24Stage6Part1Exercises = listOf(
         targetTranslation = "Pertandingan sebentar lagi akan dimulai.",
         targetHanzi = "比赛 马上 要 开始 了",
         targetPinyin = "Bǐsài mǎshàng yào kāishǐ le",
-        wordChips = listOf("比赛:Bǐsài", "马上:mǎshàng", "要:yào", "开始:kāishǐ", "了:le"),
+        wordChips = listOf("开始:kāishǐ", "要:yào", "了:le", "马上:mǎshàng", "比赛:Bǐsài"),
         correctAnswer = "比赛,马上,要,开始,了",
         audioToSpeak = "比赛马上要开始了。"
     )
@@ -255,7 +255,7 @@ val bab24Stage6Part2Exercises = listOf(
         targetPinyin = "Qǐngyòng zhège xīncí zàoyí gè jùzi",
         targetTranslation = "Silakan buat satu kalimat menggunakan kata baru ini.",
         sentenceWithBlank = "Silakan buat satu kalimat menggunakan kata baru ini. (arti 词 = ________)",
-        options = listOf("kata", "SMA", "kelas", "ruang kelas"),
+        options = listOf("SMA", "kata", "ruang kelas", "kelas"),
         correctAnswer = "kata",
         audioToSpeak = "请用这个新词造一个句子。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage6Part2Exercises = listOf(
         targetTranslation = "Silakan buat satu kalimat menggunakan kata baru ini.",
         targetHanzi = "请用 这个 新词 造一 个 句子",
         targetPinyin = "Qǐngyòng zhège xīncí zàoyí gè jùzi",
-        wordChips = listOf("请用:Qǐngyòng", "这个:zhège", "新词:xīncí", "造一:zàoyí", "个:gè", "句子:jùzi"),
+        wordChips = listOf("这个:zhège", "个:gè", "句子:jùzi", "造一:zàoyí", "新词:xīncí", "请用:Qǐngyòng"),
         correctAnswer = "请用,这个,新词,造一,个,句子",
         illustrationRes = 0,
         audioToSpeak = "请用这个新词造一个句子。"
@@ -278,7 +278,7 @@ val bab24Stage6Part2Exercises = listOf(
         targetTranslation = "Mulai hari ini saya rutin membaca Mandarin setiap hari.",
         targetHanzi = "从今天 开始我 每天 坚持 读 中文",
         targetPinyin = "Cóngjīntiān kāishǐwǒ měitiān jiānchí dú Zhōngwén",
-        wordChips = listOf("从今天:Cóngjīntiān", "开始我:kāishǐwǒ", "每天:měitiān", "坚持:jiānchí", "读:dú", "中文:Zhōngwén"),
+        wordChips = listOf("开始我:kāishǐwǒ", "读:dú", "坚持:jiānchí", "每天:měitiān", "中文:Zhōngwén", "从今天:Cóngjīntiān"),
         correctAnswer = "从今天,开始我,每天,坚持,读,中文",
         audioToSpeak = "从今天开始我每天坚持读中文。"
     )

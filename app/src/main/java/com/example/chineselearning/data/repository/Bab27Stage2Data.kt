@@ -117,7 +117,7 @@ val bab27Stage2Part1Exercises = listOf(
         targetPinyin = "Yángtái shàngde huā kāi le",
         targetTranslation = "Bunga di balkon sudah mekar.",
         sentenceWithBlank = "Bunga di balkon sudah mekar. (arti 花 = ________)",
-        options = listOf("bunga", "hobi", "melukis", "burung"),
+        options = listOf("hobi", "burung", "melukis", "bunga"),
         correctAnswer = "bunga",
         audioToSpeak = "阳台上的花开了。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage2Part1Exercises = listOf(
         targetTranslation = "Bunga di balkon sudah mekar.",
         targetHanzi = "阳台 上的 花 开 了",
         targetPinyin = "Yángtái shàngde huā kāi le",
-        wordChips = listOf("阳台:Yángtái", "上的:shàngde", "花:huā", "开:kāi", "了:le"),
+        wordChips = listOf("开:kāi", "上的:shàngde", "了:le", "花:huā", "阳台:Yángtái"),
         correctAnswer = "阳台,上的,花,开,了",
         illustrationRes = 0,
         audioToSpeak = "阳台上的花开了。"
@@ -140,7 +140,7 @@ val bab27Stage2Part1Exercises = listOf(
         targetTranslation = "Di dahan pohon hinggap dua ekor burung.",
         targetHanzi = "树枝 上 停着 两只 鸟",
         targetPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
-        wordChips = listOf("树枝:Shùzhī", "上:shàng", "停着:tíngzhe", "两只:liǎngzhī", "鸟:niǎo"),
+        wordChips = listOf("鸟:niǎo", "树枝:Shùzhī", "上:shàng", "停着:tíngzhe", "两只:liǎngzhī"),
         correctAnswer = "树枝,上,停着,两只,鸟",
         audioToSpeak = "树枝上停着两只鸟。"
     )
@@ -255,7 +255,7 @@ val bab27Stage2Part2Exercises = listOf(
         targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
         targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
         sentenceWithBlank = "Musim semi tiba, di taman penuh bunga berwarna cerah. (arti 花 = ________)",
-        options = listOf("bunga", "hobi", "melukis", "burung"),
+        options = listOf("hobi", "burung", "bunga", "melukis"),
         correctAnswer = "bunga",
         audioToSpeak = "春天到了公园里到处是鲜艳的花。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage2Part2Exercises = listOf(
         targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
         targetHanzi = "春天 到了 公园里 到处是 鲜艳 的花",
         targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
-        wordChips = listOf("春天:Chūntiān", "到了:dàole", "公园里:gōngyuánlǐ", "到处是:dàochùshì", "鲜艳:xiānyàn", "的花:dehuā"),
+        wordChips = listOf("鲜艳:xiānyàn", "到处是:dàochùshì", "春天:Chūntiān", "公园里:gōngyuánlǐ", "的花:dehuā", "到了:dàole"),
         correctAnswer = "春天,到了,公园里,到处是,鲜艳,的花",
         illustrationRes = 0,
         audioToSpeak = "春天到了公园里到处是鲜艳的花。"
@@ -278,7 +278,7 @@ val bab27Stage2Part2Exercises = listOf(
         targetTranslation = "Pagi hari kicau burung kecil di luar jendela sangat merdu.",
         targetHanzi = "清晨 窗外 小鸟的 叫声 特别 动听",
         targetPinyin = "Qīngchén chuāngwài xiǎoniǎode jiàoshēng tèbié dòngtīng",
-        wordChips = listOf("清晨:Qīngchén", "窗外:chuāngwài", "小鸟的:xiǎoniǎode", "叫声:jiàoshēng", "特别:tèbié", "动听:dòngtīng"),
+        wordChips = listOf("窗外:chuāngwài", "叫声:jiàoshēng", "特别:tèbié", "清晨:Qīngchén", "小鸟的:xiǎoniǎode", "动听:dòngtīng"),
         correctAnswer = "清晨,窗外,小鸟的,叫声,特别,动听",
         audioToSpeak = "清晨窗外小鸟的叫声特别动听。"
     )
