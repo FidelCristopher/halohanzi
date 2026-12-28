@@ -19,10 +19,9 @@ val bab11Stage7Part1Exercises = listOf(
         correctAnswer = "menulis",
         audioToSpeak = "写",
         pictureOptions = listOf(
-            PictureOption("u11_s7_p1_p1_1", "menulis", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u11_s7_p1_p1_1", "menulis", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u11_s7_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u11_s7_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab11Stage7Part1Exercises = listOf(
         correctAnswer = "aksara Hanzi",
         audioToSpeak = "汉字",
         pictureOptions = listOf(
-            PictureOption("u11_s7_p1_p2_1", "aksara Hanzi", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u11_s7_p1_p2_1", "aksara Hanzi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s7_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u11_s7_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab11Stage7Part2Exercises = listOf(
         correctAnswer = "menulis",
         audioToSpeak = "写",
         pictureOptions = listOf(
-            PictureOption("u11_s7_p2_p1_1", "menulis", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u11_s7_p2_p1_1", "menulis", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u11_s7_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u11_s7_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab11Stage7Part2Exercises = listOf(
         correctAnswer = "aksara Hanzi",
         audioToSpeak = "汉字",
         pictureOptions = listOf(
-            PictureOption("u11_s7_p2_p2_1", "aksara Hanzi", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u11_s7_p2_p2_1", "aksara Hanzi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s7_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u11_s7_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(

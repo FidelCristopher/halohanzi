@@ -19,10 +19,9 @@ val bab1Stage3Part1Exercises = listOf(
         correctAnswer = "kamu",
         audioToSpeak = "你",
         pictureOptions = listOf(
-            PictureOption("u1_s3_p1_p1_1", "kamu", "", R.drawable.art_edu_study, true),
-            PictureOption("u1_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u1_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u1_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u1_s3_p1_p1_1", "kamu", "", R.drawable.art_edu_study, true),
+            PictureOption("u1_s3_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u1_s3_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab1Stage3Part1Exercises = listOf(
         correctAnswer = "Tiongkok",
         audioToSpeak = "中国",
         pictureOptions = listOf(
-            PictureOption("u1_s3_p1_p2_1", "Tiongkok", "", R.drawable.art_tour_travel, true),
-            PictureOption("u1_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u1_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u1_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u1_s3_p1_p2_1", "Tiongkok", "", R.drawable.art_tour_passport, true),
+            PictureOption("u1_s3_p1_p2_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u1_s3_p1_p2_3", "pilot", "", R.drawable.art_person_pilot, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab1Stage3Part2Exercises = listOf(
         correctAnswer = "kamu",
         audioToSpeak = "你",
         pictureOptions = listOf(
-            PictureOption("u1_s3_p2_p1_1", "kamu", "", R.drawable.art_two_friends, true),
-            PictureOption("u1_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u1_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u1_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u1_s3_p2_p1_1", "kamu", "", R.drawable.art_two_friends, true),
+            PictureOption("u1_s3_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u1_s3_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab1Stage3Part2Exercises = listOf(
         correctAnswer = "Tiongkok",
         audioToSpeak = "中国",
         pictureOptions = listOf(
-            PictureOption("u1_s3_p2_p2_1", "Tiongkok", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u1_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u1_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u1_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u1_s3_p2_p2_1", "Tiongkok", "", R.drawable.art_tour_passport, true),
+            PictureOption("u1_s3_p2_p2_2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u1_s3_p2_p2_3", "polisi", "", R.drawable.art_law_police_station, false))
         )
     ),
     Exercise(

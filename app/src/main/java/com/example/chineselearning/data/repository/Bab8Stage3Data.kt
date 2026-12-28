@@ -19,10 +19,9 @@ val bab8Stage3Part1Exercises = listOf(
         correctAnswer = "uang",
         audioToSpeak = "钱",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p1_p1_1", "uang", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u8_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u8_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u8_s3_p1_p1_1", "uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u8_s3_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab8Stage3Part1Exercises = listOf(
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "块",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p1_p2_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u8_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u8_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u8_s3_p1_p2_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u8_s3_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab8Stage3Part2Exercises = listOf(
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "块",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p2_p1_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u8_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u8_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u8_s3_p2_p1_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u8_s3_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab8Stage3Part2Exercises = listOf(
         correctAnswer = "yuan (resmi)",
         audioToSpeak = "元",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p2_p2_1", "yuan (resmi)", "", R.drawable.art_food_noodles, true),
-            PictureOption("u8_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u8_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u8_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u8_s3_p2_p2_1", "yuan (resmi)", "", R.drawable.art_law_court, true),
+            PictureOption("u8_s3_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u8_s3_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(

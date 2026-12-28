@@ -19,10 +19,9 @@ val bab22Stage3Part1Exercises = listOf(
         correctAnswer = "naik taksi / pesan ojek mobil",
         audioToSpeak = "打车",
         pictureOptions = listOf(
-            PictureOption("u22_s3_p1_p1_1", "naik taksi / pesan ojek mobil", "", R.drawable.art_trans_car, true),
-            PictureOption("u22_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u22_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u22_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u22_s3_p1_p1_1", "naik taksi / pesan ojek mobil", "", R.drawable.art_digi_internet, true),
+            PictureOption("u22_s3_p1_p1_2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u22_s3_p1_p1_3", "mantel", "", R.drawable.art_cloth_coat, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab22Stage3Part1Exercises = listOf(
         correctAnswer = "berjalan / pergi",
         audioToSpeak = "走",
         pictureOptions = listOf(
-            PictureOption("u22_s3_p1_p2_1", "berjalan / pergi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u22_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u22_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u22_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u22_s3_p1_p2_1", "berjalan / pergi", "", R.drawable.art_sport_running, true),
+            PictureOption("u22_s3_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u22_s3_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab22Stage3Part2Exercises = listOf(
         correctAnswer = "naik taksi / pesan ojek mobil",
         audioToSpeak = "打车",
         pictureOptions = listOf(
-            PictureOption("u22_s3_p2_p1_1", "naik taksi / pesan ojek mobil", "", R.drawable.art_trans_car, true),
-            PictureOption("u22_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u22_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u22_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u22_s3_p2_p1_1", "naik taksi / pesan ojek mobil", "", R.drawable.art_digi_internet, true),
+            PictureOption("u22_s3_p2_p1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u22_s3_p2_p1_3", "celana", "", R.drawable.art_cloth_pants, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab22Stage3Part2Exercises = listOf(
         correctAnswer = "berjalan / pergi",
         audioToSpeak = "走",
         pictureOptions = listOf(
-            PictureOption("u22_s3_p2_p2_1", "berjalan / pergi", "", R.drawable.art_edu_study, true),
-            PictureOption("u22_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u22_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u22_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u22_s3_p2_p2_1", "berjalan / pergi", "", R.drawable.art_sport_running, true),
+            PictureOption("u22_s3_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u22_s3_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
         )
     ),
     Exercise(

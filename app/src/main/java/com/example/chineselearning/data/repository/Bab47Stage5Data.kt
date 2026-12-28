@@ -19,10 +19,9 @@ val bab47Stage5Part1Exercises = listOf(
         correctAnswer = "jam pelajaran / sesi",
         audioToSpeak = "节",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_p1_1", "jam pelajaran / sesi", "", R.drawable.art_person_guru, true),
-            PictureOption("u47_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u47_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u47_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u47_s5_p1_p1_1", "jam pelajaran / sesi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u47_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u47_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab47Stage5Part1Exercises = listOf(
         correctAnswer = "tokoh ternama",
         audioToSpeak = "名人",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p1_p2_1", "tokoh ternama", "", R.drawable.art_shop_mall, true),
-            PictureOption("u47_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u47_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u47_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u47_s5_p1_p2_1", "tokoh ternama", "", R.drawable.art_shop_store, true),
+            PictureOption("u47_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u47_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "tokoh ternama",
         audioToSpeak = "名人",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_p1_1", "tokoh ternama", "", R.drawable.art_shop_mall, true),
-            PictureOption("u47_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u47_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u47_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u47_s5_p2_p1_1", "tokoh ternama", "", R.drawable.art_shop_store, true),
+            PictureOption("u47_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u47_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "lembar / keping",
         audioToSpeak = "张",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_p2_1", "lembar / keping", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u47_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u47_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u47_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u47_s5_p2_p2_1", "lembar / keping", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u47_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u47_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(

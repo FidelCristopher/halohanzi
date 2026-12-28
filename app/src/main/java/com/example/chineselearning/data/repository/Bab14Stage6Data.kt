@@ -19,10 +19,9 @@ val bab14Stage6Part1Exercises = listOf(
         correctAnswer = "bioskop",
         audioToSpeak = "电影院",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p1_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u14_s6_p1_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
+            PictureOption("u14_s6_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u14_s6_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab14Stage6Part1Exercises = listOf(
         correctAnswer = "bagus / menarik (dilihat)",
         audioToSpeak = "好看",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p1_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u14_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u14_s6_p1_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u14_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u14_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab14Stage6Part2Exercises = listOf(
         correctAnswer = "bioskop",
         audioToSpeak = "电影院",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p2_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u14_s6_p2_p1_1", "bioskop", "", R.drawable.art_digi_camera, true),
+            PictureOption("u14_s6_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u14_s6_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab14Stage6Part2Exercises = listOf(
         correctAnswer = "bagus / menarik (dilihat)",
         audioToSpeak = "好看",
         pictureOptions = listOf(
-            PictureOption("u14_s6_p2_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_edu_study, true),
-            PictureOption("u14_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u14_s6_p2_p2_1", "bagus / menarik (dilihat)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u14_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u14_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(

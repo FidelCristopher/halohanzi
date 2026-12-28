@@ -19,10 +19,9 @@ val bab36Stage2Part1Exercises = listOf(
         correctAnswer = "lift / elevator",
         audioToSpeak = "电梯",
         pictureOptions = listOf(
-            PictureOption("u36_s2_p1_p1_1", "lift / elevator", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u36_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u36_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u36_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u36_s2_p1_p1_1", "lift / elevator", "", R.drawable.art_fam_room, true),
+            PictureOption("u36_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u36_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab36Stage2Part1Exercises = listOf(
         correctAnswer = "lantai / lapis",
         audioToSpeak = "层",
         pictureOptions = listOf(
-            PictureOption("u36_s2_p1_p2_1", "lantai / lapis", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u36_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u36_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u36_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u36_s2_p1_p2_1", "lantai / lapis", "", R.drawable.art_fam_room, true),
+            PictureOption("u36_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u36_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab36Stage2Part2Exercises = listOf(
         correctAnswer = "lantai / lapis",
         audioToSpeak = "层",
         pictureOptions = listOf(
-            PictureOption("u36_s2_p2_p1_1", "lantai / lapis", "", R.drawable.art_edu_study, true),
-            PictureOption("u36_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u36_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u36_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u36_s2_p2_p1_1", "lantai / lapis", "", R.drawable.art_fam_room, true),
+            PictureOption("u36_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u36_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab36Stage2Part2Exercises = listOf(
         correctAnswer = "aman / keselamatan",
         audioToSpeak = "安全",
         pictureOptions = listOf(
-            PictureOption("u36_s2_p2_p2_1", "aman / keselamatan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u36_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u36_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u36_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u36_s2_p2_p2_1", "aman / keselamatan", "", R.drawable.art_law_police_station, true),
+            PictureOption("u36_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u36_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(

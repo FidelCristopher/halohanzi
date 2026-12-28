@@ -19,10 +19,9 @@ val bab6Stage6Part1Exercises = listOf(
         correctAnswer = "rumah / keluarga",
         audioToSpeak = "家",
         pictureOptions = listOf(
-            PictureOption("u6_s6_p1_p1_1", "rumah / keluarga", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s6_p1_p1_1", "rumah / keluarga", "", R.drawable.art_fam_home, true),
+            PictureOption("u6_s6_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u6_s6_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab6Stage6Part1Exercises = listOf(
         correctAnswer = "anggota keluarga",
         audioToSpeak = "家人",
         pictureOptions = listOf(
-            PictureOption("u6_s6_p1_p2_1", "anggota keluarga", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s6_p1_p2_1", "anggota keluarga", "", R.drawable.art_fam_home, true),
+            PictureOption("u6_s6_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u6_s6_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab6Stage6Part2Exercises = listOf(
         correctAnswer = "anggota keluarga",
         audioToSpeak = "家人",
         pictureOptions = listOf(
-            PictureOption("u6_s6_p2_p1_1", "anggota keluarga", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s6_p2_p1_1", "anggota keluarga", "", R.drawable.art_fam_home, true),
+            PictureOption("u6_s6_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u6_s6_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab6Stage6Part2Exercises = listOf(
         correctAnswer = "tinggal",
         audioToSpeak = "住",
         pictureOptions = listOf(
-            PictureOption("u6_s6_p2_p2_1", "tinggal", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s6_p2_p2_1", "tinggal", "", R.drawable.art_fam_home, true),
+            PictureOption("u6_s6_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u6_s6_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
         )
     ),
     Exercise(

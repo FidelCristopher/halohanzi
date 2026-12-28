@@ -19,10 +19,9 @@ val bab27Stage2Part1Exercises = listOf(
         correctAnswer = "bunga",
         audioToSpeak = "花",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p1_p1_1", "bunga", "", R.drawable.art_edu_study, true),
-            PictureOption("u27_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u27_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u27_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u27_s2_p1_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s2_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u27_s2_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab27Stage2Part1Exercises = listOf(
         correctAnswer = "burung",
         audioToSpeak = "鸟",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p1_p2_1", "burung", "", R.drawable.art_tour_travel, true),
-            PictureOption("u27_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u27_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u27_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u27_s2_p1_p2_1", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s2_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s2_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "bunga",
         audioToSpeak = "花",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p2_p1_1", "bunga", "", R.drawable.art_two_friends, true),
-            PictureOption("u27_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u27_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u27_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u27_s2_p2_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s2_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s2_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "burung",
         audioToSpeak = "鸟",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p2_p2_1", "burung", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u27_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u27_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u27_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u27_s2_p2_p2_1", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u27_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(
