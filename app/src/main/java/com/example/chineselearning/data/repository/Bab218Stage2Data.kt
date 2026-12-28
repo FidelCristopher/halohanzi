@@ -42,6 +42,22 @@ val bab218Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u218_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肥胖",
+        targetPinyin = "féipàng",
+        targetTranslation = "obesitas / kegemukan",
+        correctAnswer = "obesitas / kegemukan",
+        audioToSpeak = "肥胖",
+        pictureOptions = listOf(
+            PictureOption("u218_s2_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u218_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u218_s2_p1_q3_pc1_opt3", "obesitas / kegemukan", "", R.drawable.art_med_headache, true),
+            PictureOption("u218_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u218_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab218Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u218_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肥沃",
+        targetPinyin = "féiwò",
+        targetTranslation = "subur (tanah)",
+        correctAnswer = "subur (tanah)",
+        audioToSpeak = "肥沃",
+        pictureOptions = listOf(
+            PictureOption("u218_s2_p2_q3_pc1_opt1", "subur (tanah)", "", R.drawable.art_nature_flower, true),
+            PictureOption("u218_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u218_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u218_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u218_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

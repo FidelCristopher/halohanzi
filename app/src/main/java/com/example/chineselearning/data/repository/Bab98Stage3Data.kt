@@ -42,6 +42,22 @@ val bab98Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u98_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "可惜",
+        targetPinyin = "kěxī",
+        targetTranslation = "Disayangkan",
+        correctAnswer = "Disayangkan",
+        audioToSpeak = "可惜",
+        pictureOptions = listOf(
+            PictureOption("u98_s3_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u98_s3_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u98_s3_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u98_s3_p1_q3_pc1_opt4", "Disayangkan", "", R.drawable.art_expr_sigh, true)
+        )
+    ),
+    Exercise(
         id = "u98_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab98Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u98_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "危险",
+        targetPinyin = "wēixiǎn",
+        targetTranslation = "Bahaya / berbahaya",
+        correctAnswer = "Bahaya / berbahaya",
+        audioToSpeak = "危险",
+        pictureOptions = listOf(
+            PictureOption("u98_s3_p2_q3_pc1_opt1", "Bahaya / berbahaya", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u98_s3_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u98_s3_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u98_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u98_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

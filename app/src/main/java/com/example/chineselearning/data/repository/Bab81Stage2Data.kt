@@ -42,6 +42,22 @@ val bab81Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u81_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅客",
+        targetPinyin = "lǚkè",
+        targetTranslation = "Pelancong / penumpang",
+        correctAnswer = "Pelancong / penumpang",
+        audioToSpeak = "旅客",
+        pictureOptions = listOf(
+            PictureOption("u81_s2_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u81_s2_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u81_s2_p1_q3_pc1_opt3", "Pelancong / penumpang", "", R.drawable.art_tour_travel, true),
+            PictureOption("u81_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u81_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab81Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u81_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "乘",
+        targetPinyin = "chéng",
+        targetTranslation = "Naik / mengendarai",
+        correctAnswer = "Naik / mengendarai",
+        audioToSpeak = "乘",
+        pictureOptions = listOf(
+            PictureOption("u81_s2_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u81_s2_p2_q3_pc1_opt2", "Naik / mengendarai", "", R.drawable.art_pos_up, true),
+            PictureOption("u81_s2_p2_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u81_s2_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
     Exercise(
         id = "u81_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

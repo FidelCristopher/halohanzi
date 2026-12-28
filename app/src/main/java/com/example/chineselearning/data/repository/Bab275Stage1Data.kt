@@ -42,6 +42,38 @@ val bab275Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u275_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "层次",
+        targetPinyin = "céngcì",
+        targetTranslation = "tingkatan / lapisan",
+        correctAnswer = "tingkatan / lapisan",
+        audioToSpeak = "层次",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u275_s1_p1_q3_pc1_opt2", "tingkatan / lapisan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u275_s1_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u275_s1_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高峰",
+        targetPinyin = "gāofēng",
+        targetTranslation = "puncak / jam sibuk",
+        correctAnswer = "puncak / jam sibuk",
+        audioToSpeak = "高峰",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p1_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u275_s1_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u275_s1_p1_q3_pc2_opt3", "puncak / jam sibuk", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s1_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
         id = "u275_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab275Stage1Part2Exercises = listOf(
             PictureOption("u275_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u275_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u275_s1_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "精通",
+        targetPinyin = "jīngtōng",
+        targetTranslation = "menguasai dengan mahir",
+        correctAnswer = "menguasai dengan mahir",
+        audioToSpeak = "精通",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p2_q3_pc1_opt1", "menguasai dengan mahir", "", R.drawable.art_edu_study, true),
+            PictureOption("u275_s1_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u275_s1_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u275_s1_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u275_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高峰",
+        targetPinyin = "gāofēng",
+        targetTranslation = "puncak / jam sibuk",
+        correctAnswer = "puncak / jam sibuk",
+        audioToSpeak = "高峰",
+        pictureOptions = listOf(
+            PictureOption("u275_s1_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u275_s1_p2_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u275_s1_p2_q3_pc2_opt3", "puncak / jam sibuk", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s1_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab76Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u76_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信息",
+        targetPinyin = "xìnxī",
+        targetTranslation = "Informasi / pesan",
+        correctAnswer = "Informasi / pesan",
+        audioToSpeak = "信息",
+        pictureOptions = listOf(
+            PictureOption("u76_s3_p1_q3_pc1_opt1", "Informasi / pesan", "", R.drawable.art_rel_care, true),
+            PictureOption("u76_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u76_s3_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u76_s3_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u76_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab76Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u76_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "短信",
+        targetPinyin = "duǎnxìn",
+        targetTranslation = "Pesan singkat / SMS",
+        correctAnswer = "Pesan singkat / SMS",
+        audioToSpeak = "短信",
+        pictureOptions = listOf(
+            PictureOption("u76_s3_p2_q3_pc1_opt1", "Pesan singkat / SMS", "", R.drawable.art_rel_care, true),
+            PictureOption("u76_s3_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u76_s3_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u76_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u76_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

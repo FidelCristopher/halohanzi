@@ -158,6 +158,22 @@ val bab163Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u163_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "新郎",
+        targetPinyin = "xīnláng",
+        targetTranslation = "Pengantin pria",
+        correctAnswer = "Pengantin pria",
+        audioToSpeak = "新郎",
+        pictureOptions = listOf(
+            PictureOption("u163_s7_p2_q2_pc1_opt1", "Pengantin pria", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u163_s7_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u163_s7_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u163_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u163_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

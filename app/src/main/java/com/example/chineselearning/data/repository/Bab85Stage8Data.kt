@@ -158,6 +158,22 @@ val bab85Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u85_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "期中",
+        targetPinyin = "qīzhōng",
+        targetTranslation = "Tengah semester",
+        correctAnswer = "Tengah semester",
+        audioToSpeak = "期中",
+        pictureOptions = listOf(
+            PictureOption("u85_s8_p2_q2_pc1_opt1", "Tengah semester", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u85_s8_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u85_s8_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u85_s8_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u85_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

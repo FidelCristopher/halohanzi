@@ -42,6 +42,22 @@ val bab140Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u140_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "迅速",
+        targetPinyin = "xùnsù",
+        targetTranslation = "cepat, sigap",
+        correctAnswer = "cepat, sigap",
+        audioToSpeak = "迅速",
+        pictureOptions = listOf(
+            PictureOption("u140_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u140_s2_p1_q3_pc1_opt2", "cepat, sigap", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u140_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u140_s2_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u140_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab140Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u140_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "破坏",
+        targetPinyin = "pòhuài",
+        targetTranslation = "merusak, menghancurkan",
+        correctAnswer = "merusak, menghancurkan",
+        audioToSpeak = "破坏",
+        pictureOptions = listOf(
+            PictureOption("u140_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u140_s2_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u140_s2_p2_q3_pc1_opt3", "merusak, menghancurkan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u140_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u140_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

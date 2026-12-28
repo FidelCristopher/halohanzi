@@ -158,6 +158,22 @@ val bab119Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u119_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "艰苦",
+        targetPinyin = "jiānkǔ",
+        targetTranslation = "Sulit / penuh perjuangan",
+        correctAnswer = "Sulit / penuh perjuangan",
+        audioToSpeak = "艰苦",
+        pictureOptions = listOf(
+            PictureOption("u119_s8_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u119_s8_p2_q2_pc1_opt2", "Sulit / penuh perjuangan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u119_s8_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u119_s8_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u119_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab200Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u200_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暖气",
+        targetPinyin = "nuǎnqì",
+        targetTranslation = "pemanas ruangan",
+        correctAnswer = "pemanas ruangan",
+        audioToSpeak = "暖气",
+        pictureOptions = listOf(
+            PictureOption("u200_s6_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u200_s6_p1_q3_pc1_opt2", "pemanas ruangan", "", R.drawable.art_weather_cold, true),
+            PictureOption("u200_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u200_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u200_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab200Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u200_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "淘气",
+        targetPinyin = "táoqì",
+        targetTranslation = "nakal / usil (anak-anak)",
+        correctAnswer = "nakal / usil (anak-anak)",
+        audioToSpeak = "淘气",
+        pictureOptions = listOf(
+            PictureOption("u200_s6_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u200_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u200_s6_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u200_s6_p2_q3_pc1_opt4", "nakal / usil (anak-anak)", "", R.drawable.art_child_boy, true)
+        )
+    ),
     Exercise(
         id = "u200_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

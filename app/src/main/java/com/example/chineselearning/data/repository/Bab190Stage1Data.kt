@@ -42,6 +42,22 @@ val bab190Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u190_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高尚",
+        targetPinyin = "gāoshàng",
+        targetTranslation = "mulia / luhur",
+        correctAnswer = "mulia / luhur",
+        audioToSpeak = "高尚",
+        pictureOptions = listOf(
+            PictureOption("u190_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u190_s1_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u190_s1_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u190_s1_p1_q3_pc1_opt4", "mulia / luhur", "", R.drawable.art_rel_care, true)
+        )
+    ),
+    Exercise(
         id = "u190_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab190Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u190_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "道德",
+        targetPinyin = "dàodé",
+        targetTranslation = "moral / etika",
+        correctAnswer = "moral / etika",
+        audioToSpeak = "道德",
+        pictureOptions = listOf(
+            PictureOption("u190_s1_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u190_s1_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u190_s1_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u190_s1_p2_q3_pc1_opt4", "moral / etika", "", R.drawable.art_rel_care, true)
+        )
+    ),
     Exercise(
         id = "u190_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

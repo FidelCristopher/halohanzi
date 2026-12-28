@@ -42,6 +42,22 @@ val bab70Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u70_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "食堂",
+        targetPinyin = "shítáng",
+        targetTranslation = "Kantin / ruang makan",
+        correctAnswer = "Kantin / ruang makan",
+        audioToSpeak = "食堂",
+        pictureOptions = listOf(
+            PictureOption("u70_s4_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u70_s4_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u70_s4_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u70_s4_p1_q3_pc1_opt4", "Kantin / ruang makan", "", R.drawable.art_action_eat, true)
+        )
+    ),
+    Exercise(
         id = "u70_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab70Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u70_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厨师",
+        targetPinyin = "chúshī",
+        targetTranslation = "Koki / juru masak",
+        correctAnswer = "Koki / juru masak",
+        audioToSpeak = "厨师",
+        pictureOptions = listOf(
+            PictureOption("u70_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u70_s4_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u70_s4_p2_q3_pc1_opt3", "Koki / juru masak", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u70_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u70_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

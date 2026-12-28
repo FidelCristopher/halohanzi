@@ -42,6 +42,22 @@ val bab94Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u94_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "摄氏度",
+        targetPinyin = "shèshìdù",
+        targetTranslation = "Derajat Celsius",
+        correctAnswer = "Derajat Celsius",
+        audioToSpeak = "摄氏度",
+        pictureOptions = listOf(
+            PictureOption("u94_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u94_s1_p1_q3_pc1_opt2", "Derajat Celsius", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u94_s1_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u94_s1_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u94_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab94Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u94_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "温度",
+        targetPinyin = "wēndù",
+        targetTranslation = "Temperatur / suhu",
+        correctAnswer = "Temperatur / suhu",
+        audioToSpeak = "温度",
+        pictureOptions = listOf(
+            PictureOption("u94_s1_p2_q3_pc1_opt1", "Temperatur / suhu", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u94_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u94_s1_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u94_s1_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u94_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

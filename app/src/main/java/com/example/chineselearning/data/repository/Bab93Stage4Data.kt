@@ -42,6 +42,22 @@ val bab93Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u93_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "流",
+        targetPinyin = "liú",
+        targetTranslation = "Mengalir",
+        correctAnswer = "Mengalir",
+        audioToSpeak = "流",
+        pictureOptions = listOf(
+            PictureOption("u93_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u93_s4_p1_q3_pc1_opt2", "Mengalir", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u93_s4_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u93_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u93_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab93Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u93_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "留",
+        targetPinyin = "liú",
+        targetTranslation = "Menyimpan / tinggal",
+        correctAnswer = "Menyimpan / tinggal",
+        audioToSpeak = "留",
+        pictureOptions = listOf(
+            PictureOption("u93_s4_p2_q3_pc1_opt1", "Menyimpan / tinggal", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u93_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u93_s4_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u93_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u93_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

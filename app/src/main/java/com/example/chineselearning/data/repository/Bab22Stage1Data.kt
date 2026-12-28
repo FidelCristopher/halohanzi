@@ -42,6 +42,38 @@ val bab22Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u22_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车站",
+        targetPinyin = "chēzhàn",
+        targetTranslation = "halte / stasiun",
+        correctAnswer = "halte / stasiun",
+        audioToSpeak = "车站",
+        pictureOptions = listOf(
+            PictureOption("u22_s1_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u22_s1_p1_q3_pc1_opt2", "halte / stasiun", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u22_s1_p1_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u22_s1_p1_q3_pc1_opt4", "berenang", "", R.drawable.art_sport_swim, false)
+        )
+    ),
+    Exercise(
+        id = "u22_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "站",
+        targetPinyin = "zhàn",
+        targetTranslation = "stasiun / pemberhentian / berdiri",
+        correctAnswer = "stasiun / pemberhentian / berdiri",
+        audioToSpeak = "站",
+        pictureOptions = listOf(
+            PictureOption("u22_s1_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u22_s1_p1_q3_pc2_opt2", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u22_s1_p1_q3_pc2_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u22_s1_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
         id = "u22_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab22Stage1Part2Exercises = listOf(
             PictureOption("u22_s1_p2_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u22_s1_p2_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u22_s1_p2_p2_4", "berlari", "", R.drawable.art_sport_running, false)
+        )
+    ),
+    Exercise(
+        id = "u22_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车站",
+        targetPinyin = "chēzhàn",
+        targetTranslation = "halte / stasiun",
+        correctAnswer = "halte / stasiun",
+        audioToSpeak = "车站",
+        pictureOptions = listOf(
+            PictureOption("u22_s1_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u22_s1_p2_q3_pc1_opt2", "halte / stasiun", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u22_s1_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u22_s1_p2_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u22_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "站",
+        targetPinyin = "zhàn",
+        targetTranslation = "stasiun / pemberhentian / berdiri",
+        correctAnswer = "stasiun / pemberhentian / berdiri",
+        audioToSpeak = "站",
+        pictureOptions = listOf(
+            PictureOption("u22_s1_p2_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u22_s1_p2_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u22_s1_p2_q3_pc2_opt3", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u22_s1_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(

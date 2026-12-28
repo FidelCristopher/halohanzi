@@ -42,6 +42,22 @@ val bab115Stage8Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u115_s8_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "铃",
+        targetPinyin = "líng",
+        targetTranslation = "Bel / lonceng",
+        correctAnswer = "Bel / lonceng",
+        audioToSpeak = "铃",
+        pictureOptions = listOf(
+            PictureOption("u115_s8_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u115_s8_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u115_s8_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u115_s8_p1_q3_pc1_opt4", "Bel / lonceng", "", R.drawable.art_gram_future, true)
+        )
+    ),
+    Exercise(
         id = "u115_s8_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab115Stage8Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u115_s8_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "叉子",
+        targetPinyin = "chāzi",
+        targetTranslation = "Garpu",
+        correctAnswer = "Garpu",
+        audioToSpeak = "叉子",
+        pictureOptions = listOf(
+            PictureOption("u115_s8_p2_q3_pc1_opt1", "Garpu", "", R.drawable.art_child_boy, true),
+            PictureOption("u115_s8_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u115_s8_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u115_s8_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u115_s8_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

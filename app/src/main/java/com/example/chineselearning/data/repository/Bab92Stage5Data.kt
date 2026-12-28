@@ -158,6 +158,22 @@ val bab92Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u92_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小组",
+        targetPinyin = "xiǎozǔ",
+        targetTranslation = "Kelompok kecil / tim",
+        correctAnswer = "Kelompok kecil / tim",
+        audioToSpeak = "小组",
+        pictureOptions = listOf(
+            PictureOption("u92_s5_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u92_s5_p2_q2_pc1_opt2", "Kelompok kecil / tim", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u92_s5_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u92_s5_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u92_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab247Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u247_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "案例",
+        targetPinyin = "ànlì",
+        targetTranslation = "kasus / studi kasus",
+        correctAnswer = "kasus / studi kasus",
+        audioToSpeak = "案例",
+        pictureOptions = listOf(
+            PictureOption("u247_s2_p1_q3_pc1_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u247_s2_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u247_s2_p1_q3_pc1_opt3", "kasus / studi kasus", "", R.drawable.art_edu_study, true),
+            PictureOption("u247_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "档案",
+        targetPinyin = "dàng'àn",
+        targetTranslation = "arsip / berkas",
+        correctAnswer = "arsip / berkas",
+        audioToSpeak = "档案",
+        pictureOptions = listOf(
+            PictureOption("u247_s2_p1_q3_pc2_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u247_s2_p1_q3_pc2_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u247_s2_p1_q3_pc2_opt3", "arsip / berkas", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u247_s2_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
         id = "u247_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab247Stage2Part2Exercises = listOf(
             PictureOption("u247_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u247_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u247_s2_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u247_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "案例",
+        targetPinyin = "ànlì",
+        targetTranslation = "kasus / studi kasus",
+        correctAnswer = "kasus / studi kasus",
+        audioToSpeak = "案例",
+        pictureOptions = listOf(
+            PictureOption("u247_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u247_s2_p2_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u247_s2_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u247_s2_p2_q3_pc1_opt4", "kasus / studi kasus", "", R.drawable.art_edu_study, true)
+        )
+    ),
+    Exercise(
+        id = "u247_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "档案",
+        targetPinyin = "dàng'àn",
+        targetTranslation = "arsip / berkas",
+        correctAnswer = "arsip / berkas",
+        audioToSpeak = "档案",
+        pictureOptions = listOf(
+            PictureOption("u247_s2_p2_q3_pc2_opt1", "arsip / berkas", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u247_s2_p2_q3_pc2_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u247_s2_p2_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u247_s2_p2_q3_pc2_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab68Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u68_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "队长",
+        targetPinyin = "duìzhǎng",
+        targetTranslation = "Ketua tim / kapten",
+        correctAnswer = "Ketua tim / kapten",
+        audioToSpeak = "队长",
+        pictureOptions = listOf(
+            PictureOption("u68_s3_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u68_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u68_s3_p1_q3_pc1_opt3", "Ketua tim / kapten", "", R.drawable.art_body_height, true),
+            PictureOption("u68_s3_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u68_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab68Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u68_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "管理",
+        targetPinyin = "guǎnlǐ",
+        targetTranslation = "Mengelola / manajemen",
+        correctAnswer = "Mengelola / manajemen",
+        audioToSpeak = "管理",
+        pictureOptions = listOf(
+            PictureOption("u68_s3_p2_q3_pc1_opt1", "Mengelola / manajemen", "", R.drawable.art_edu_study, true),
+            PictureOption("u68_s3_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u68_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u68_s3_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u68_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

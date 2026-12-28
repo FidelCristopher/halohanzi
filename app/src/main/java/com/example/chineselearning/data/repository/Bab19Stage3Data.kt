@@ -42,6 +42,38 @@ val bab19Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u19_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "饭馆",
+        targetPinyin = "fànguǎn",
+        targetTranslation = "rumah makan / restoran",
+        correctAnswer = "rumah makan / restoran",
+        audioToSpeak = "饭馆",
+        pictureOptions = listOf(
+            PictureOption("u19_s3_p1_q3_pc1_opt1", "rumah makan / restoran", "", R.drawable.art_action_eat, true),
+            PictureOption("u19_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s3_p1_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u19_s3_p1_q3_pc1_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "点",
+        targetPinyin = "diǎn",
+        targetTranslation = "memesan (makanan)",
+        correctAnswer = "memesan (makanan)",
+        audioToSpeak = "点",
+        pictureOptions = listOf(
+            PictureOption("u19_s3_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u19_s3_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u19_s3_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u19_s3_p1_q3_pc2_opt4", "memesan (makanan)", "", R.drawable.art_time_clock, true)
+        )
+    ),
+    Exercise(
         id = "u19_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab19Stage3Part2Exercises = listOf(
             PictureOption("u19_s3_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u19_s3_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u19_s3_p2_p2_4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "饭馆",
+        targetPinyin = "fànguǎn",
+        targetTranslation = "rumah makan / restoran",
+        correctAnswer = "rumah makan / restoran",
+        audioToSpeak = "饭馆",
+        pictureOptions = listOf(
+            PictureOption("u19_s3_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s3_p2_q3_pc1_opt2", "rumah makan / restoran", "", R.drawable.art_action_eat, true),
+            PictureOption("u19_s3_p2_q3_pc1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u19_s3_p2_q3_pc1_opt4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "点",
+        targetPinyin = "diǎn",
+        targetTranslation = "memesan (makanan)",
+        correctAnswer = "memesan (makanan)",
+        audioToSpeak = "点",
+        pictureOptions = listOf(
+            PictureOption("u19_s3_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u19_s3_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u19_s3_p2_q3_pc2_opt3", "memesan (makanan)", "", R.drawable.art_time_clock, true),
+            PictureOption("u19_s3_p2_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

@@ -158,6 +158,22 @@ val bab195Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u195_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老太太",
+        targetPinyin = "lǎotàitai",
+        targetTranslation = "nenek / ibu tua",
+        correctAnswer = "nenek / ibu tua",
+        audioToSpeak = "老太太",
+        pictureOptions = listOf(
+            PictureOption("u195_s7_p2_q2_pc1_opt1", "nenek / ibu tua", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u195_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u195_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u195_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u195_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

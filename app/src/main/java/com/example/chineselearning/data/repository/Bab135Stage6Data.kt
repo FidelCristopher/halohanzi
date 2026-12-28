@@ -42,6 +42,22 @@ val bab135Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u135_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尾巴",
+        targetPinyin = "wěiba",
+        targetTranslation = "ekor",
+        correctAnswer = "ekor",
+        audioToSpeak = "尾巴",
+        pictureOptions = listOf(
+            PictureOption("u135_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u135_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u135_s6_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u135_s6_p1_q3_pc1_opt4", "ekor", "", R.drawable.art_rel_couple, true)
+        )
+    ),
+    Exercise(
         id = "u135_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab135Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u135_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "神话",
+        targetPinyin = "shénhuà",
+        targetTranslation = "mitos, legenda",
+        correctAnswer = "mitos, legenda",
+        audioToSpeak = "神话",
+        pictureOptions = listOf(
+            PictureOption("u135_s6_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u135_s6_p2_q3_pc1_opt2", "mitos, legenda", "", R.drawable.art_food_noodles, true),
+            PictureOption("u135_s6_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u135_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u135_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

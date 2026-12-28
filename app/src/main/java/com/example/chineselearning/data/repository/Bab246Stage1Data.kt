@@ -42,6 +42,38 @@ val bab246Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u246_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规范",
+        targetPinyin = "guīfàn",
+        targetTranslation = "standar / menertibkan",
+        correctAnswer = "standar / menertibkan",
+        audioToSpeak = "规范",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u246_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u246_s1_p1_q3_pc1_opt3", "standar / menertibkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u246_s1_p1_q3_pc1_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "惩罚",
+        targetPinyin = "chéngfá",
+        targetTranslation = "menghukum",
+        correctAnswer = "menghukum",
+        audioToSpeak = "惩罚",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p1_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u246_s1_p1_q3_pc2_opt2", "menghukum", "", R.drawable.art_law_court, true),
+            PictureOption("u246_s1_p1_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u246_s1_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+        )
+    ),
+    Exercise(
         id = "u246_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab246Stage1Part2Exercises = listOf(
             PictureOption("u246_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u246_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u246_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法定",
+        targetPinyin = "fǎdìng",
+        targetTranslation = "resmi menurut hukum",
+        correctAnswer = "resmi menurut hukum",
+        audioToSpeak = "法定",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u246_s1_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u246_s1_p2_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u246_s1_p2_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
+        id = "u246_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "惩罚",
+        targetPinyin = "chéngfá",
+        targetTranslation = "menghukum",
+        correctAnswer = "menghukum",
+        audioToSpeak = "惩罚",
+        pictureOptions = listOf(
+            PictureOption("u246_s1_p2_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u246_s1_p2_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u246_s1_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u246_s1_p2_q3_pc2_opt4", "menghukum", "", R.drawable.art_law_court, true)
         )
     ),
     Exercise(

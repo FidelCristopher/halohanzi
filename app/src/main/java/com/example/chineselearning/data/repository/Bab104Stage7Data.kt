@@ -158,6 +158,22 @@ val bab104Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u104_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "稍",
+        targetPinyin = "shāo",
+        targetTranslation = "Sedikit / sebentar",
+        correctAnswer = "Sedikit / sebentar",
+        audioToSpeak = "稍",
+        pictureOptions = listOf(
+            PictureOption("u104_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u104_s7_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u104_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u104_s7_p2_q2_pc1_opt4", "Sedikit / sebentar", "", R.drawable.art_time_clock, true)
+        )
+    ),
+    Exercise(
         id = "u104_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

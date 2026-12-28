@@ -158,6 +158,22 @@ val bab112Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u112_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "等待",
+        targetPinyin = "děngdài",
+        targetTranslation = "Menunggu",
+        correctAnswer = "Menunggu",
+        audioToSpeak = "等待",
+        pictureOptions = listOf(
+            PictureOption("u112_s5_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u112_s5_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u112_s5_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u112_s5_p2_q2_pc1_opt4", "Menunggu", "", R.drawable.art_tour_hotel, true)
+        )
+    ),
+    Exercise(
         id = "u112_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

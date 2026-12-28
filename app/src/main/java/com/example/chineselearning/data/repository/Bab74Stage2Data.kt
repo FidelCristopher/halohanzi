@@ -42,6 +42,22 @@ val bab74Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u74_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "假",
+        targetPinyin = "jiǎ",
+        targetTranslation = "Palsu / tiruan",
+        correctAnswer = "Palsu / tiruan",
+        audioToSpeak = "假",
+        pictureOptions = listOf(
+            PictureOption("u74_s2_p1_q3_pc1_opt1", "Palsu / tiruan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u74_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u74_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u74_s2_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u74_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab74Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u74_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牌",
+        targetPinyin = "pái",
+        targetTranslation = "Papan tanda / medali",
+        correctAnswer = "Papan tanda / medali",
+        audioToSpeak = "牌",
+        pictureOptions = listOf(
+            PictureOption("u74_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u74_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u74_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u74_s2_p2_q3_pc1_opt4", "Papan tanda / medali", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
     Exercise(
         id = "u74_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

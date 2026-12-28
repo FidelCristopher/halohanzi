@@ -42,6 +42,22 @@ val bab202Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u202_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "伤口",
+        targetPinyin = "shāngkǒu",
+        targetTranslation = "luka",
+        correctAnswer = "luka",
+        audioToSpeak = "伤口",
+        pictureOptions = listOf(
+            PictureOption("u202_s6_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u202_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u202_s6_p1_q3_pc1_opt3", "luka", "", R.drawable.art_med_headache, true),
+            PictureOption("u202_s6_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u202_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab202Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u202_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "可口",
+        targetPinyin = "kěkǒu",
+        targetTranslation = "lezat / nikmat",
+        correctAnswer = "lezat / nikmat",
+        audioToSpeak = "可口",
+        pictureOptions = listOf(
+            PictureOption("u202_s6_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u202_s6_p2_q3_pc1_opt2", "lezat / nikmat", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u202_s6_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u202_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u202_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

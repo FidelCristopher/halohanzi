@@ -42,6 +42,22 @@ val bab184Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u184_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "价值",
+        targetPinyin = "jiàzhí",
+        targetTranslation = "nilai, harga",
+        correctAnswer = "nilai, harga",
+        audioToSpeak = "价值",
+        pictureOptions = listOf(
+            PictureOption("u184_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u184_s2_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u184_s2_p1_q3_pc1_opt3", "nilai, harga", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u184_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u184_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab184Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u184_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "观点",
+        targetPinyin = "guāndiǎn",
+        targetTranslation = "sudut pandang, pendapat",
+        correctAnswer = "sudut pandang, pendapat",
+        audioToSpeak = "观点",
+        pictureOptions = listOf(
+            PictureOption("u184_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u184_s2_p2_q3_pc1_opt2", "sudut pandang, pendapat", "", R.drawable.art_time_clock, true),
+            PictureOption("u184_s2_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u184_s2_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u184_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

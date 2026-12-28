@@ -42,6 +42,22 @@ val bab148Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u148_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特有",
+        targetPinyin = "tèyǒu",
+        targetTranslation = "Khas / unik milik",
+        correctAnswer = "Khas / unik milik",
+        audioToSpeak = "特有",
+        pictureOptions = listOf(
+            PictureOption("u148_s4_p1_q3_pc1_opt1", "Khas / unik milik", "", R.drawable.art_food_noodles, true),
+            PictureOption("u148_s4_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u148_s4_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u148_s4_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u148_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab148Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u148_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书法",
+        targetPinyin = "shūfǎ",
+        targetTranslation = "Kaligrafi",
+        correctAnswer = "Kaligrafi",
+        audioToSpeak = "书法",
+        pictureOptions = listOf(
+            PictureOption("u148_s4_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u148_s4_p2_q3_pc1_opt2", "Kaligrafi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u148_s4_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u148_s4_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u148_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

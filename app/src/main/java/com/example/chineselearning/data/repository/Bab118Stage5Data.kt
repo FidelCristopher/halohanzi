@@ -158,6 +158,22 @@ val bab118Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u118_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "忙碌",
+        targetPinyin = "mánglù",
+        targetTranslation = "Sibuk",
+        correctAnswer = "Sibuk",
+        audioToSpeak = "忙碌",
+        pictureOptions = listOf(
+            PictureOption("u118_s5_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u118_s5_p2_q2_pc1_opt2", "Sibuk", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u118_s5_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u118_s5_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u118_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

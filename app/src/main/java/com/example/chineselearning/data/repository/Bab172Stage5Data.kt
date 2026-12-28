@@ -42,6 +42,22 @@ val bab172Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u172_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "现代化",
+        targetPinyin = "xiàndàihuà",
+        targetTranslation = "Modernisasi",
+        correctAnswer = "Modernisasi",
+        audioToSpeak = "现代化",
+        pictureOptions = listOf(
+            PictureOption("u172_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u172_s5_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u172_s5_p1_q3_pc1_opt3", "Modernisasi", "", R.drawable.art_cal_today, true),
+            PictureOption("u172_s5_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u172_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab172Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u172_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "近代",
+        targetPinyin = "jìndài",
+        targetTranslation = "Zaman modern awal",
+        correctAnswer = "Zaman modern awal",
+        audioToSpeak = "近代",
+        pictureOptions = listOf(
+            PictureOption("u172_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u172_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u172_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u172_s5_p2_q3_pc1_opt4", "Zaman modern awal", "", R.drawable.art_pos_front, true)
+        )
+    ),
     Exercise(
         id = "u172_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

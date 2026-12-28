@@ -42,6 +42,38 @@ val bab32Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u32_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "矮",
+        targetPinyin = "ǎi",
+        targetTranslation = "pendek (tinggi)",
+        correctAnswer = "pendek (tinggi)",
+        audioToSpeak = "矮",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u32_s4_p1_q3_pc1_opt2", "pendek (tinggi)", "", R.drawable.art_body_height, true),
+            PictureOption("u32_s4_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u32_s4_p1_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+        )
+    ),
+    Exercise(
+        id = "u32_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胖",
+        targetPinyin = "pàng",
+        targetTranslation = "gemuk",
+        correctAnswer = "gemuk",
+        audioToSpeak = "胖",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p1_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u32_s4_p1_q3_pc2_opt2", "gemuk", "", R.drawable.art_body_height, true),
+            PictureOption("u32_s4_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u32_s4_p1_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u32_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab32Stage4Part2Exercises = listOf(
             PictureOption("u32_s4_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u32_s4_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u32_s4_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u32_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "矮",
+        targetPinyin = "ǎi",
+        targetTranslation = "pendek (tinggi)",
+        correctAnswer = "pendek (tinggi)",
+        audioToSpeak = "矮",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u32_s4_p2_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u32_s4_p2_q3_pc1_opt3", "pendek (tinggi)", "", R.drawable.art_body_height, true),
+            PictureOption("u32_s4_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
+        id = "u32_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胖",
+        targetPinyin = "pàng",
+        targetTranslation = "gemuk",
+        correctAnswer = "gemuk",
+        audioToSpeak = "胖",
+        pictureOptions = listOf(
+            PictureOption("u32_s4_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u32_s4_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u32_s4_p2_q3_pc2_opt3", "gemuk", "", R.drawable.art_body_height, true),
+            PictureOption("u32_s4_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab106Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u106_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哈",
+        targetPinyin = "hā",
+        targetTranslation = "Ha (suara tawa)",
+        correctAnswer = "Ha (suara tawa)",
+        audioToSpeak = "哈",
+        pictureOptions = listOf(
+            PictureOption("u106_s2_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u106_s2_p1_q3_pc1_opt2", "Ha (suara tawa)", "", R.drawable.art_body_ear, true),
+            PictureOption("u106_s2_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u106_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u106_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab106Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u106_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哦",
+        targetPinyin = "ò",
+        targetTranslation = "Oh (paham)",
+        correctAnswer = "Oh (paham)",
+        audioToSpeak = "哦",
+        pictureOptions = listOf(
+            PictureOption("u106_s2_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u106_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u106_s2_p2_q3_pc1_opt3", "Oh (paham)", "", R.drawable.art_expr_hey_oh, true),
+            PictureOption("u106_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u106_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab25Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u25_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "运动",
+        targetPinyin = "yùndòng",
+        targetTranslation = "olahraga",
+        correctAnswer = "olahraga",
+        audioToSpeak = "运动",
+        pictureOptions = listOf(
+            PictureOption("u25_s2_p1_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u25_s2_p1_q3_pc1_opt2", "olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u25_s2_p1_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u25_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u25_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "跑",
+        targetPinyin = "pǎo",
+        targetTranslation = "berlari",
+        correctAnswer = "berlari",
+        audioToSpeak = "跑",
+        pictureOptions = listOf(
+            PictureOption("u25_s2_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u25_s2_p1_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u25_s2_p1_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u25_s2_p1_q3_pc2_opt4", "berlari", "", R.drawable.art_sport_running, true)
+        )
+    ),
+    Exercise(
         id = "u25_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab25Stage2Part2Exercises = listOf(
             PictureOption("u25_s2_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u25_s2_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u25_s2_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u25_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "运动",
+        targetPinyin = "yùndòng",
+        targetTranslation = "olahraga",
+        correctAnswer = "olahraga",
+        audioToSpeak = "运动",
+        pictureOptions = listOf(
+            PictureOption("u25_s2_p2_q3_pc1_opt1", "olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u25_s2_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u25_s2_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u25_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u25_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "跑",
+        targetPinyin = "pǎo",
+        targetTranslation = "berlari",
+        correctAnswer = "berlari",
+        audioToSpeak = "跑",
+        pictureOptions = listOf(
+            PictureOption("u25_s2_p2_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, true),
+            PictureOption("u25_s2_p2_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u25_s2_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u25_s2_p2_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(

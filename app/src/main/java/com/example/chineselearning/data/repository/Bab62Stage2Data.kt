@@ -42,6 +42,22 @@ val bab62Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u62_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "笔试",
+        targetPinyin = "bǐshì",
+        targetTranslation = "Ujian tertulis",
+        correctAnswer = "Ujian tertulis",
+        audioToSpeak = "笔试",
+        pictureOptions = listOf(
+            PictureOption("u62_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u62_s2_p1_q3_pc1_opt2", "Ujian tertulis", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u62_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u62_s2_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u62_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab62Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u62_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "报考",
+        targetPinyin = "bàokǎo",
+        targetTranslation = "Mendaftar ujian",
+        correctAnswer = "Mendaftar ujian",
+        audioToSpeak = "报考",
+        pictureOptions = listOf(
+            PictureOption("u62_s2_p2_q3_pc1_opt1", "Mendaftar ujian", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u62_s2_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u62_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u62_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u62_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

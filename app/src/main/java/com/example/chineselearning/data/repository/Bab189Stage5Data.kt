@@ -42,6 +42,22 @@ val bab189Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u189_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "松",
+        targetPinyin = "sōng",
+        targetTranslation = "longgar / santai",
+        correctAnswer = "longgar / santai",
+        audioToSpeak = "松",
+        pictureOptions = listOf(
+            PictureOption("u189_s5_p1_q3_pc1_opt1", "longgar / santai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u189_s5_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u189_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u189_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u189_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab189Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u189_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "逼",
+        targetPinyin = "bī",
+        targetTranslation = "mendesak / memaksa",
+        correctAnswer = "mendesak / memaksa",
+        audioToSpeak = "逼",
+        pictureOptions = listOf(
+            PictureOption("u189_s5_p2_q3_pc1_opt1", "mendesak / memaksa", "", R.drawable.art_weather_snow, true),
+            PictureOption("u189_s5_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u189_s5_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u189_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u189_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

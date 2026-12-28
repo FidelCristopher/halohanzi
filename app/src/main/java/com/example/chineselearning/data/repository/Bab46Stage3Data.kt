@@ -42,6 +42,38 @@ val bab46Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u46_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "比赛",
+        targetPinyin = "bǐsài",
+        targetTranslation = "pertandingan / lomba",
+        correctAnswer = "pertandingan / lomba",
+        audioToSpeak = "比赛",
+        pictureOptions = listOf(
+            PictureOption("u46_s3_p1_q3_pc1_opt1", "pertandingan / lomba", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u46_s3_p1_q3_pc1_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u46_s3_p1_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u46_s3_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
+        id = "u46_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "运动会",
+        targetPinyin = "yùndònghuì",
+        targetTranslation = "pekan olahraga",
+        correctAnswer = "pekan olahraga",
+        audioToSpeak = "运动会",
+        pictureOptions = listOf(
+            PictureOption("u46_s3_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u46_s3_p1_q3_pc2_opt2", "pekan olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u46_s3_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u46_s3_p1_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
         id = "u46_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab46Stage3Part2Exercises = listOf(
             PictureOption("u46_s3_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u46_s3_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u46_s3_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u46_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "比赛",
+        targetPinyin = "bǐsài",
+        targetTranslation = "pertandingan / lomba",
+        correctAnswer = "pertandingan / lomba",
+        audioToSpeak = "比赛",
+        pictureOptions = listOf(
+            PictureOption("u46_s3_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u46_s3_p2_q3_pc1_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u46_s3_p2_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u46_s3_p2_q3_pc1_opt4", "pertandingan / lomba", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
+    Exercise(
+        id = "u46_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "运动会",
+        targetPinyin = "yùndònghuì",
+        targetTranslation = "pekan olahraga",
+        correctAnswer = "pekan olahraga",
+        audioToSpeak = "运动会",
+        pictureOptions = listOf(
+            PictureOption("u46_s3_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u46_s3_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u46_s3_p2_q3_pc2_opt3", "pekan olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u46_s3_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(

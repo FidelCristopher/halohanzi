@@ -42,6 +42,38 @@ val bab255Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u255_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "新媒体",
+        targetPinyin = "xīnméitǐ",
+        targetTranslation = "media baru / digital",
+        correctAnswer = "media baru / digital",
+        audioToSpeak = "新媒体",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u255_s7_p1_q3_pc1_opt2", "media baru / digital", "", R.drawable.art_digi_camera, true),
+            PictureOption("u255_s7_p1_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u255_s7_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多媒体",
+        targetPinyin = "duōméitǐ",
+        targetTranslation = "multimedia",
+        correctAnswer = "multimedia",
+        audioToSpeak = "多媒体",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u255_s7_p1_q3_pc2_opt2", "multimedia", "", R.drawable.art_digi_camera, true),
+            PictureOption("u255_s7_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u255_s7_p1_q3_pc2_opt4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u255_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab255Stage7Part2Exercises = listOf(
             PictureOption("u255_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u255_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u255_s7_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "新媒体",
+        targetPinyin = "xīnméitǐ",
+        targetTranslation = "media baru / digital",
+        correctAnswer = "media baru / digital",
+        audioToSpeak = "新媒体",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p2_q3_pc1_opt1", "media baru / digital", "", R.drawable.art_digi_camera, true),
+            PictureOption("u255_s7_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u255_s7_p2_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u255_s7_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u255_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多媒体",
+        targetPinyin = "duōméitǐ",
+        targetTranslation = "multimedia",
+        correctAnswer = "multimedia",
+        audioToSpeak = "多媒体",
+        pictureOptions = listOf(
+            PictureOption("u255_s7_p2_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u255_s7_p2_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u255_s7_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u255_s7_p2_q3_pc2_opt4", "multimedia", "", R.drawable.art_digi_camera, true)
         )
     ),
     Exercise(

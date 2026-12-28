@@ -42,6 +42,22 @@ val bab134Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u134_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "老百姓",
+        targetPinyin = "lǎobǎixìng",
+        targetTranslation = "rakyat biasa",
+        correctAnswer = "rakyat biasa",
+        audioToSpeak = "老百姓",
+        pictureOptions = listOf(
+            PictureOption("u134_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u134_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u134_s5_p1_q3_pc1_opt3", "rakyat biasa", "", R.drawable.art_fam_grandfather, true),
+            PictureOption("u134_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u134_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab134Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u134_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "命",
+        targetPinyin = "mìng",
+        targetTranslation = "nyawa, hidup, takdir",
+        correctAnswer = "nyawa, hidup, takdir",
+        audioToSpeak = "命",
+        pictureOptions = listOf(
+            PictureOption("u134_s5_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u134_s5_p2_q3_pc1_opt2", "nyawa, hidup, takdir", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u134_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u134_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u134_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

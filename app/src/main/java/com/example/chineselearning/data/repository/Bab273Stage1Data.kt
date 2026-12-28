@@ -42,6 +42,38 @@ val bab273Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u273_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多才多艺",
+        targetPinyin = "duōcáiduōyì",
+        targetTranslation = "serba bisa / multitalenta",
+        correctAnswer = "serba bisa / multitalenta",
+        audioToSpeak = "多才多艺",
+        pictureOptions = listOf(
+            PictureOption("u273_s1_p1_q3_pc1_opt1", "serba bisa / multitalenta", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u273_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u273_s1_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u273_s1_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成千上万",
+        targetPinyin = "chéngqiānshàngwàn",
+        targetTranslation = "beribu-ribu / sangat banyak",
+        correctAnswer = "beribu-ribu / sangat banyak",
+        audioToSpeak = "成千上万",
+        pictureOptions = listOf(
+            PictureOption("u273_s1_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s1_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s1_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s1_p1_q3_pc2_opt4", "beribu-ribu / sangat banyak", "", R.drawable.art_num_digits, true)
+        )
+    ),
+    Exercise(
         id = "u273_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab273Stage1Part2Exercises = listOf(
             PictureOption("u273_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u273_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u273_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成语",
+        targetPinyin = "chéngyǔ",
+        targetTranslation = "idiom / peribahasa empat aksara",
+        correctAnswer = "idiom / peribahasa empat aksara",
+        audioToSpeak = "成语",
+        pictureOptions = listOf(
+            PictureOption("u273_s1_p2_q3_pc1_opt1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
+            PictureOption("u273_s1_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s1_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u273_s1_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成千上万",
+        targetPinyin = "chéngqiānshàngwàn",
+        targetTranslation = "beribu-ribu / sangat banyak",
+        correctAnswer = "beribu-ribu / sangat banyak",
+        audioToSpeak = "成千上万",
+        pictureOptions = listOf(
+            PictureOption("u273_s1_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s1_p2_q3_pc2_opt2", "beribu-ribu / sangat banyak", "", R.drawable.art_num_digits, true),
+            PictureOption("u273_s1_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s1_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

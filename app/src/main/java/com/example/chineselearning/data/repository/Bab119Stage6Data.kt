@@ -158,6 +158,22 @@ val bab119Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u119_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "餐饮",
+        targetPinyin = "cānyǐn",
+        targetTranslation = "Kuliner / katering",
+        correctAnswer = "Kuliner / katering",
+        audioToSpeak = "餐饮",
+        pictureOptions = listOf(
+            PictureOption("u119_s6_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u119_s6_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u119_s6_p2_q2_pc1_opt3", "Kuliner / katering", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u119_s6_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u119_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

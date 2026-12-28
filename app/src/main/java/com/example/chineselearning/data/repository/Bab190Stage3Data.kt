@@ -42,6 +42,22 @@ val bab190Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u190_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高超",
+        targetPinyin = "gāochāo",
+        targetTranslation = "piawai / sangat mahir",
+        correctAnswer = "piawai / sangat mahir",
+        audioToSpeak = "高超",
+        pictureOptions = listOf(
+            PictureOption("u190_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u190_s3_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u190_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u190_s3_p1_q3_pc1_opt4", "piawai / sangat mahir", "", R.drawable.art_body_height, true)
+        )
+    ),
+    Exercise(
         id = "u190_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab190Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u190_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大方",
+        targetPinyin = "dàfang",
+        targetTranslation = "dermawan / luwes",
+        correctAnswer = "dermawan / luwes",
+        audioToSpeak = "大方",
+        pictureOptions = listOf(
+            PictureOption("u190_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u190_s3_p2_q3_pc1_opt2", "dermawan / luwes", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u190_s3_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u190_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u190_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

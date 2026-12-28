@@ -42,6 +42,38 @@ val bab242Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u242_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "谈判",
+        targetPinyin = "tánpàn",
+        targetTranslation = "bernegosiasi",
+        correctAnswer = "bernegosiasi",
+        audioToSpeak = "谈判",
+        pictureOptions = listOf(
+            PictureOption("u242_s4_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u242_s4_p1_q3_pc1_opt2", "bernegosiasi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u242_s4_p1_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u242_s4_p1_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "谈论",
+        targetPinyin = "tánlùn",
+        targetTranslation = "membicarakan / berdiskusi",
+        correctAnswer = "membicarakan / berdiskusi",
+        audioToSpeak = "谈论",
+        pictureOptions = listOf(
+            PictureOption("u242_s4_p1_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u242_s4_p1_q3_pc2_opt2", "membicarakan / berdiskusi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u242_s4_p1_q3_pc2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u242_s4_p1_q3_pc2_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
         id = "u242_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab242Stage4Part2Exercises = listOf(
             PictureOption("u242_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u242_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u242_s4_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "谈判",
+        targetPinyin = "tánpàn",
+        targetTranslation = "bernegosiasi",
+        correctAnswer = "bernegosiasi",
+        audioToSpeak = "谈判",
+        pictureOptions = listOf(
+            PictureOption("u242_s4_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u242_s4_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u242_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u242_s4_p2_q3_pc1_opt4", "bernegosiasi", "", R.drawable.art_social_discussion, true)
+        )
+    ),
+    Exercise(
+        id = "u242_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "谈论",
+        targetPinyin = "tánlùn",
+        targetTranslation = "membicarakan / berdiskusi",
+        correctAnswer = "membicarakan / berdiskusi",
+        audioToSpeak = "谈论",
+        pictureOptions = listOf(
+            PictureOption("u242_s4_p2_q3_pc2_opt1", "membicarakan / berdiskusi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u242_s4_p2_q3_pc2_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u242_s4_p2_q3_pc2_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u242_s4_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

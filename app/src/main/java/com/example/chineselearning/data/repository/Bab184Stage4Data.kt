@@ -42,6 +42,22 @@ val bab184Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u184_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高度",
+        targetPinyin = "gāodù",
+        targetTranslation = "ketinggian; sangat tinggi",
+        correctAnswer = "ketinggian; sangat tinggi",
+        audioToSpeak = "高度",
+        pictureOptions = listOf(
+            PictureOption("u184_s4_p1_q3_pc1_opt1", "ketinggian; sangat tinggi", "", R.drawable.art_body_height, true),
+            PictureOption("u184_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u184_s4_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u184_s4_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u184_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab184Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u184_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "完美",
+        targetPinyin = "wánměi",
+        targetTranslation = "sempurna",
+        correctAnswer = "sempurna",
+        audioToSpeak = "完美",
+        pictureOptions = listOf(
+            PictureOption("u184_s4_p2_q3_pc1_opt1", "sempurna", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u184_s4_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u184_s4_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u184_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u184_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

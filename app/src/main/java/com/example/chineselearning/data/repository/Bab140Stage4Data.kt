@@ -42,6 +42,22 @@ val bab140Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u140_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "偶然",
+        targetPinyin = "ǒurán",
+        targetTranslation = "kebetulan",
+        correctAnswer = "kebetulan",
+        audioToSpeak = "偶然",
+        pictureOptions = listOf(
+            PictureOption("u140_s4_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u140_s4_p1_q3_pc1_opt2", "kebetulan", "", R.drawable.art_person_single, true),
+            PictureOption("u140_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u140_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u140_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab140Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u140_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "果然",
+        targetPinyin = "guǒrán",
+        targetTranslation = "memang, sesuai dugaan",
+        correctAnswer = "memang, sesuai dugaan",
+        audioToSpeak = "果然",
+        pictureOptions = listOf(
+            PictureOption("u140_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u140_s4_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u140_s4_p2_q3_pc1_opt3", "memang, sesuai dugaan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u140_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u140_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

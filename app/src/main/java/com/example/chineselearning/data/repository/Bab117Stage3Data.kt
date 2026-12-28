@@ -42,6 +42,22 @@ val bab117Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u117_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "收看",
+        targetPinyin = "shōukàn",
+        targetTranslation = "Menonton siaran TV",
+        correctAnswer = "Menonton siaran TV",
+        audioToSpeak = "收看",
+        pictureOptions = listOf(
+            PictureOption("u117_s3_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u117_s3_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u117_s3_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u117_s3_p1_q3_pc1_opt4", "Menonton siaran TV", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
         id = "u117_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab117Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u117_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电器",
+        targetPinyin = "diànqì",
+        targetTranslation = "Peralatan listrik",
+        correctAnswer = "Peralatan listrik",
+        audioToSpeak = "电器",
+        pictureOptions = listOf(
+            PictureOption("u117_s3_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u117_s3_p2_q3_pc1_opt2", "Peralatan listrik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u117_s3_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u117_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u117_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

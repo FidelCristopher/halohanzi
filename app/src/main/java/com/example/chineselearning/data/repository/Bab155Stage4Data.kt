@@ -42,6 +42,22 @@ val bab155Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u155_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "最佳",
+        targetPinyin = "zuìjiā",
+        targetTranslation = "Terbaik / optimal",
+        correctAnswer = "Terbaik / optimal",
+        audioToSpeak = "最佳",
+        pictureOptions = listOf(
+            PictureOption("u155_s4_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u155_s4_p1_q3_pc1_opt2", "Terbaik / optimal", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u155_s4_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u155_s4_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u155_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab155Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u155_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鼓掌",
+        targetPinyin = "gǔzhǎng",
+        targetTranslation = "Bertepuk tangan",
+        correctAnswer = "Bertepuk tangan",
+        audioToSpeak = "鼓掌",
+        pictureOptions = listOf(
+            PictureOption("u155_s4_p2_q3_pc1_opt1", "Bertepuk tangan", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u155_s4_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u155_s4_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u155_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u155_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

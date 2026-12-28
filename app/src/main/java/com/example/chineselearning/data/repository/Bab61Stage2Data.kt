@@ -42,6 +42,22 @@ val bab61Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u61_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "院长",
+        targetPinyin = "yuànzhǎng",
+        targetTranslation = "Dekan",
+        correctAnswer = "Dekan",
+        audioToSpeak = "院长",
+        pictureOptions = listOf(
+            PictureOption("u61_s2_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u61_s2_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u61_s2_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u61_s2_p1_q3_pc1_opt4", "Dekan", "", R.drawable.art_body_height, true)
+        )
+    ),
+    Exercise(
         id = "u61_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab61Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u61_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学院",
+        targetPinyin = "xuéyuàn",
+        targetTranslation = "Fakultas / akademi",
+        correctAnswer = "Fakultas / akademi",
+        audioToSpeak = "学院",
+        pictureOptions = listOf(
+            PictureOption("u61_s2_p2_q3_pc1_opt1", "Fakultas / akademi", "", R.drawable.art_edu_school, true),
+            PictureOption("u61_s2_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u61_s2_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u61_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u61_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

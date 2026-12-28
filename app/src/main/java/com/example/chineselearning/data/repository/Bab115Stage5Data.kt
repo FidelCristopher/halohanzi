@@ -158,6 +158,22 @@ val bab115Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u115_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "提交",
+        targetPinyin = "tíjiāo",
+        targetTranslation = "Menyerahkan / mengajukan",
+        correctAnswer = "Menyerahkan / mengajukan",
+        audioToSpeak = "提交",
+        pictureOptions = listOf(
+            PictureOption("u115_s5_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u115_s5_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u115_s5_p2_q2_pc1_opt3", "Menyerahkan / mengajukan", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u115_s5_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u115_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

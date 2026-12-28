@@ -42,6 +42,22 @@ val bab172Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u172_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "双方",
+        targetPinyin = "shuāngfāng",
+        targetTranslation = "Kedua belah pihak",
+        correctAnswer = "Kedua belah pihak",
+        audioToSpeak = "双方",
+        pictureOptions = listOf(
+            PictureOption("u172_s1_p1_q3_pc1_opt1", "Kedua belah pihak", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u172_s1_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u172_s1_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u172_s1_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u172_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab172Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u172_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "沟通",
+        targetPinyin = "gōutōng",
+        targetTranslation = "Berkomunikasi",
+        correctAnswer = "Berkomunikasi",
+        audioToSpeak = "沟通",
+        pictureOptions = listOf(
+            PictureOption("u172_s1_p2_q3_pc1_opt1", "Berkomunikasi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u172_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u172_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u172_s1_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u172_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

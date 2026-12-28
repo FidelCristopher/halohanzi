@@ -42,6 +42,38 @@ val bab267Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u267_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "虽",
+        targetPinyin = "suī",
+        targetTranslation = "walaupun / meski",
+        correctAnswer = "walaupun / meski",
+        audioToSpeak = "虽",
+        pictureOptions = listOf(
+            PictureOption("u267_s1_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u267_s1_p1_q3_pc1_opt2", "walaupun / meski", "", R.drawable.art_tour_travel, true),
+            PictureOption("u267_s1_p1_q3_pc1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u267_s1_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "除非",
+        targetPinyin = "chúfēi",
+        targetTranslation = "kecuali jika",
+        correctAnswer = "kecuali jika",
+        audioToSpeak = "除非",
+        pictureOptions = listOf(
+            PictureOption("u267_s1_p1_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u267_s1_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u267_s1_p1_q3_pc2_opt3", "kecuali jika", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s1_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
         id = "u267_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab267Stage1Part2Exercises = listOf(
             PictureOption("u267_s1_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u267_s1_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u267_s1_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "即便",
+        targetPinyin = "jíbiàn",
+        targetTranslation = "meskipun / sekalipun",
+        correctAnswer = "meskipun / sekalipun",
+        audioToSpeak = "即便",
+        pictureOptions = listOf(
+            PictureOption("u267_s1_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u267_s1_p2_q3_pc1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u267_s1_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u267_s1_p2_q3_pc1_opt4", "meskipun / sekalipun", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
+        id = "u267_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "除非",
+        targetPinyin = "chúfēi",
+        targetTranslation = "kecuali jika",
+        correctAnswer = "kecuali jika",
+        audioToSpeak = "除非",
+        pictureOptions = listOf(
+            PictureOption("u267_s1_p2_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u267_s1_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u267_s1_p2_q3_pc2_opt3", "kecuali jika", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

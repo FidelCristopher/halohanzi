@@ -158,6 +158,22 @@ val bab216Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u216_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "墙壁",
+        targetPinyin = "qiángbì",
+        targetTranslation = "dinding / tembok",
+        correctAnswer = "dinding / tembok",
+        audioToSpeak = "墙壁",
+        pictureOptions = listOf(
+            PictureOption("u216_s7_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u216_s7_p2_q2_pc1_opt2", "dinding / tembok", "", R.drawable.art_fam_home, true),
+            PictureOption("u216_s7_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u216_s7_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u216_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

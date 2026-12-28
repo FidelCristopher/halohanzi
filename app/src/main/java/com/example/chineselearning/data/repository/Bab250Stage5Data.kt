@@ -42,6 +42,38 @@ val bab250Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u250_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "和平",
+        targetPinyin = "hépíng",
+        targetTranslation = "perdamaian",
+        correctAnswer = "perdamaian",
+        audioToSpeak = "和平",
+        pictureOptions = listOf(
+            PictureOption("u250_s5_p1_q3_pc1_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u250_s5_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s5_p1_q3_pc1_opt3", "perdamaian", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "和谐",
+        targetPinyin = "héxié",
+        targetTranslation = "harmonis",
+        correctAnswer = "harmonis",
+        audioToSpeak = "和谐",
+        pictureOptions = listOf(
+            PictureOption("u250_s5_p1_q3_pc2_opt1", "harmonis", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u250_s5_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u250_s5_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u250_s5_p1_q3_pc2_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u250_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab250Stage5Part2Exercises = listOf(
             PictureOption("u250_s5_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u250_s5_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u250_s5_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "和平",
+        targetPinyin = "hépíng",
+        targetTranslation = "perdamaian",
+        correctAnswer = "perdamaian",
+        audioToSpeak = "和平",
+        pictureOptions = listOf(
+            PictureOption("u250_s5_p2_q3_pc1_opt1", "perdamaian", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s5_p2_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u250_s5_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "和谐",
+        targetPinyin = "héxié",
+        targetTranslation = "harmonis",
+        correctAnswer = "harmonis",
+        audioToSpeak = "和谐",
+        pictureOptions = listOf(
+            PictureOption("u250_s5_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u250_s5_p2_q3_pc2_opt2", "harmonis", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u250_s5_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u250_s5_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

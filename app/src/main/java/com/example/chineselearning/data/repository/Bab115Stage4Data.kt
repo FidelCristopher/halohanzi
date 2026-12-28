@@ -158,6 +158,22 @@ val bab115Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u115_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "止",
+        targetPinyin = "zhǐ",
+        targetTranslation = "Berhenti / batas",
+        correctAnswer = "Berhenti / batas",
+        audioToSpeak = "止",
+        pictureOptions = listOf(
+            PictureOption("u115_s4_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u115_s4_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u115_s4_p2_q2_pc1_opt3", "Berhenti / batas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u115_s4_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u115_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

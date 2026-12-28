@@ -42,6 +42,22 @@ val bab105Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u105_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "偶尔",
+        targetPinyin = "ǒu'ěr",
+        targetTranslation = "Sesekali",
+        correctAnswer = "Sesekali",
+        audioToSpeak = "偶尔",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u105_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u105_s6_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u105_s6_p1_q3_pc1_opt4", "Sesekali", "", R.drawable.art_person_single, true)
+        )
+    ),
+    Exercise(
         id = "u105_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab105Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u105_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "与",
+        targetPinyin = "yǔ",
+        targetTranslation = "Dengan / dan",
+        correctAnswer = "Dengan / dan",
+        audioToSpeak = "与",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p2_q3_pc1_opt1", "Dengan / dan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u105_s6_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u105_s6_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u105_s6_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u105_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab110Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u110_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扶",
+        targetPinyin = "fú",
+        targetTranslation = "Memapah / menopang",
+        correctAnswer = "Memapah / menopang",
+        audioToSpeak = "扶",
+        pictureOptions = listOf(
+            PictureOption("u110_s3_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u110_s3_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u110_s3_p1_q3_pc1_opt3", "Memapah / menopang", "", R.drawable.art_rel_care, true),
+            PictureOption("u110_s3_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u110_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab110Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u110_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "靠",
+        targetPinyin = "kào",
+        targetTranslation = "Bersandar / mengandalkan",
+        correctAnswer = "Bersandar / mengandalkan",
+        audioToSpeak = "靠",
+        pictureOptions = listOf(
+            PictureOption("u110_s3_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u110_s3_p2_q3_pc1_opt2", "Bersandar / mengandalkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u110_s3_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u110_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u110_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

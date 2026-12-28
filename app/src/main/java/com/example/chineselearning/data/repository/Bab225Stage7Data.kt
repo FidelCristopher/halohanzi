@@ -158,6 +158,22 @@ val bab225Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u225_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "田",
+        targetPinyin = "tián",
+        targetTranslation = "sawah / ladang",
+        correctAnswer = "sawah / ladang",
+        audioToSpeak = "田",
+        pictureOptions = listOf(
+            PictureOption("u225_s7_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u225_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u225_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u225_s7_p2_q2_pc1_opt4", "sawah / ladang", "", R.drawable.art_nature_flower, true)
+        )
+    ),
+    Exercise(
         id = "u225_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab170Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u170_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "付出",
+        targetPinyin = "fùchū",
+        targetTranslation = "Mencurahkan / mengorbankan",
+        correctAnswer = "Mencurahkan / mengorbankan",
+        audioToSpeak = "付出",
+        pictureOptions = listOf(
+            PictureOption("u170_s6_p1_q3_pc1_opt1", "Mencurahkan / mengorbankan", "", R.drawable.art_pos_out, true),
+            PictureOption("u170_s6_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u170_s6_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u170_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u170_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab170Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u170_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "超出",
+        targetPinyin = "chāochū",
+        targetTranslation = "Melampaui / melebihi",
+        correctAnswer = "Melampaui / melebihi",
+        audioToSpeak = "超出",
+        pictureOptions = listOf(
+            PictureOption("u170_s6_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u170_s6_p2_q3_pc1_opt2", "Melampaui / melebihi", "", R.drawable.art_gram_future, true),
+            PictureOption("u170_s6_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u170_s6_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u170_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

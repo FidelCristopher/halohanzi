@@ -42,6 +42,22 @@ val bab182Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u182_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "或是",
+        targetPinyin = "huòshì",
+        targetTranslation = "atau",
+        correctAnswer = "atau",
+        audioToSpeak = "或是",
+        pictureOptions = listOf(
+            PictureOption("u182_s1_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u182_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u182_s1_p1_q3_pc1_opt3", "atau", "", R.drawable.art_gram_future, true),
+            PictureOption("u182_s1_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u182_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab182Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u182_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "及",
+        targetPinyin = "jí",
+        targetTranslation = "dan, serta",
+        correctAnswer = "dan, serta",
+        audioToSpeak = "及",
+        pictureOptions = listOf(
+            PictureOption("u182_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u182_s1_p2_q3_pc1_opt2", "dan, serta", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u182_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u182_s1_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u182_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

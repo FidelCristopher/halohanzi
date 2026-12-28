@@ -42,6 +42,22 @@ val bab210Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u210_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预期",
+        targetPinyin = "yùqī",
+        targetTranslation = "ekspektasi",
+        correctAnswer = "ekspektasi",
+        audioToSpeak = "预期",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u210_s5_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u210_s5_p1_q3_pc1_opt3", "ekspektasi", "", R.drawable.art_target_goal, true),
+            PictureOption("u210_s5_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u210_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab210Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u210_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预定",
+        targetPinyin = "yùdìng",
+        targetTranslation = "memesan / menjadwalkan",
+        correctAnswer = "memesan / menjadwalkan",
+        audioToSpeak = "预定",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u210_s5_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u210_s5_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u210_s5_p2_q3_pc1_opt4", "memesan / menjadwalkan", "", R.drawable.art_tour_flight_ticket, true)
+        )
+    ),
     Exercise(
         id = "u210_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

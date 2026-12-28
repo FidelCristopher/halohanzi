@@ -42,6 +42,38 @@ val bab261Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u261_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "理念",
+        targetPinyin = "lǐniàn",
+        targetTranslation = "konsep / prinsip",
+        correctAnswer = "konsep / prinsip",
+        audioToSpeak = "理念",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p1_q3_pc1_opt1", "konsep / prinsip", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s4_p1_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u261_s4_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s4_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "思路",
+        targetPinyin = "sīlù",
+        targetTranslation = "alur pemikiran",
+        correctAnswer = "alur pemikiran",
+        audioToSpeak = "思路",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u261_s4_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s4_p1_q3_pc2_opt3", "alur pemikiran", "", R.drawable.art_edu_study, true),
+            PictureOption("u261_s4_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+        )
+    ),
+    Exercise(
         id = "u261_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab261Stage4Part2Exercises = listOf(
             PictureOption("u261_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u261_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u261_s4_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "理念",
+        targetPinyin = "lǐniàn",
+        targetTranslation = "konsep / prinsip",
+        correctAnswer = "konsep / prinsip",
+        audioToSpeak = "理念",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p2_q3_pc1_opt1", "konsep / prinsip", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s4_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u261_s4_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s4_p2_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "思路",
+        targetPinyin = "sīlù",
+        targetTranslation = "alur pemikiran",
+        correctAnswer = "alur pemikiran",
+        audioToSpeak = "思路",
+        pictureOptions = listOf(
+            PictureOption("u261_s4_p2_q3_pc2_opt1", "alur pemikiran", "", R.drawable.art_edu_study, true),
+            PictureOption("u261_s4_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u261_s4_p2_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u261_s4_p2_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

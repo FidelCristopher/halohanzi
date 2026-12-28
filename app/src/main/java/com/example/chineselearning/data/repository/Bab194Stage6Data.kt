@@ -42,6 +42,22 @@ val bab194Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u194_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "捕",
+        targetPinyin = "bǔ",
+        targetTranslation = "menangkap (ikan/buruan)",
+        correctAnswer = "menangkap (ikan/buruan)",
+        audioToSpeak = "捕",
+        pictureOptions = listOf(
+            PictureOption("u194_s6_p1_q3_pc1_opt1", "menangkap (ikan/buruan)", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u194_s6_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u194_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u194_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u194_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab194Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u194_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拦",
+        targetPinyin = "lán",
+        targetTranslation = "menghadang / menghentikan",
+        correctAnswer = "menghadang / menghentikan",
+        audioToSpeak = "拦",
+        pictureOptions = listOf(
+            PictureOption("u194_s6_p2_q3_pc1_opt1", "menghadang / menghentikan", "", R.drawable.art_trans_taxi, true),
+            PictureOption("u194_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u194_s6_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u194_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u194_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

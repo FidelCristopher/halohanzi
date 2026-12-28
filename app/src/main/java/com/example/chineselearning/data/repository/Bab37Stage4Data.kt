@@ -42,6 +42,38 @@ val bab37Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u37_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东",
+        targetPinyin = "dōng",
+        targetTranslation = "timur",
+        correctAnswer = "timur",
+        audioToSpeak = "东",
+        pictureOptions = listOf(
+            PictureOption("u37_s4_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u37_s4_p1_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u37_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u37_s4_p1_q3_pc1_opt4", "timur", "", R.drawable.art_pos_right, true)
+        )
+    ),
+    Exercise(
+        id = "u37_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东方",
+        targetPinyin = "dōngfāng",
+        targetTranslation = "arah timur",
+        correctAnswer = "arah timur",
+        audioToSpeak = "东方",
+        pictureOptions = listOf(
+            PictureOption("u37_s4_p1_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u37_s4_p1_q3_pc2_opt2", "arah timur", "", R.drawable.art_gram_future, true),
+            PictureOption("u37_s4_p1_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u37_s4_p1_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
         id = "u37_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab37Stage4Part2Exercises = listOf(
             PictureOption("u37_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u37_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u37_s4_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东",
+        targetPinyin = "dōng",
+        targetTranslation = "timur",
+        correctAnswer = "timur",
+        audioToSpeak = "东",
+        pictureOptions = listOf(
+            PictureOption("u37_s4_p2_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u37_s4_p2_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u37_s4_p2_q3_pc1_opt3", "timur", "", R.drawable.art_pos_right, true),
+            PictureOption("u37_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u37_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东方",
+        targetPinyin = "dōngfāng",
+        targetTranslation = "arah timur",
+        correctAnswer = "arah timur",
+        audioToSpeak = "东方",
+        pictureOptions = listOf(
+            PictureOption("u37_s4_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u37_s4_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u37_s4_p2_q3_pc2_opt3", "arah timur", "", R.drawable.art_gram_future, true),
+            PictureOption("u37_s4_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(

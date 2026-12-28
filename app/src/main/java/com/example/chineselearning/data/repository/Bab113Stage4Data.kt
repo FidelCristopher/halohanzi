@@ -42,6 +42,22 @@ val bab113Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u113_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "搞",
+        targetPinyin = "gǎo",
+        targetTranslation = "Mengurus / melakukan",
+        correctAnswer = "Mengurus / melakukan",
+        audioToSpeak = "搞",
+        pictureOptions = listOf(
+            PictureOption("u113_s4_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u113_s4_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u113_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u113_s4_p1_q3_pc1_opt4", "Mengurus / melakukan", "", R.drawable.art_person_guru, true)
+        )
+    ),
+    Exercise(
         id = "u113_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab113Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u113_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大事",
+        targetPinyin = "dàshì",
+        targetTranslation = "Hal penting / urusan besar",
+        correctAnswer = "Hal penting / urusan besar",
+        audioToSpeak = "大事",
+        pictureOptions = listOf(
+            PictureOption("u113_s4_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u113_s4_p2_q3_pc1_opt2", "Hal penting / urusan besar", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u113_s4_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u113_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u113_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab185Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u185_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "通行",
+        targetPinyin = "tōngxíng",
+        targetTranslation = "melintas",
+        correctAnswer = "melintas",
+        audioToSpeak = "通行",
+        pictureOptions = listOf(
+            PictureOption("u185_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u185_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u185_s2_p1_q3_pc1_opt3", "melintas", "", R.drawable.art_trans_go, true),
+            PictureOption("u185_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u185_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab185Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u185_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一路",
+        targetPinyin = "yílù",
+        targetTranslation = "sepanjang perjalanan",
+        correctAnswer = "sepanjang perjalanan",
+        audioToSpeak = "一路",
+        pictureOptions = listOf(
+            PictureOption("u185_s2_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u185_s2_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u185_s2_p2_q3_pc1_opt3", "sepanjang perjalanan", "", R.drawable.art_body_height, true),
+            PictureOption("u185_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u185_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

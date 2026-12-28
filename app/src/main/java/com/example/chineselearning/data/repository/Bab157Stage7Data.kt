@@ -158,6 +158,22 @@ val bab157Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u157_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "作出",
+        targetPinyin = "zuòchū",
+        targetTranslation = "Membuat keputusan",
+        correctAnswer = "Membuat keputusan",
+        audioToSpeak = "作出",
+        pictureOptions = listOf(
+            PictureOption("u157_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u157_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u157_s7_p2_q2_pc1_opt3", "Membuat keputusan", "", R.drawable.art_pos_out, true),
+            PictureOption("u157_s7_p2_q2_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u157_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

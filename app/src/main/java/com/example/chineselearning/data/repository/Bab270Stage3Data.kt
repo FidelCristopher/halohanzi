@@ -42,6 +42,38 @@ val bab270Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u270_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "优化",
+        targetPinyin = "yōuhuà",
+        targetTranslation = "mengoptimalkan",
+        correctAnswer = "mengoptimalkan",
+        audioToSpeak = "优化",
+        pictureOptions = listOf(
+            PictureOption("u270_s3_p1_q3_pc1_opt1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u270_s3_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u270_s3_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u270_s3_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进化",
+        targetPinyin = "jìnhuà",
+        targetTranslation = "evolusi / berkembang maju",
+        correctAnswer = "evolusi / berkembang maju",
+        audioToSpeak = "进化",
+        pictureOptions = listOf(
+            PictureOption("u270_s3_p1_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u270_s3_p1_q3_pc2_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s3_p1_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u270_s3_p1_q3_pc2_opt4", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
+        )
+    ),
+    Exercise(
         id = "u270_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab270Stage3Part2Exercises = listOf(
             PictureOption("u270_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u270_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u270_s3_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "优化",
+        targetPinyin = "yōuhuà",
+        targetTranslation = "mengoptimalkan",
+        correctAnswer = "mengoptimalkan",
+        audioToSpeak = "优化",
+        pictureOptions = listOf(
+            PictureOption("u270_s3_p2_q3_pc1_opt1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u270_s3_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u270_s3_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u270_s3_p2_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u270_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进化",
+        targetPinyin = "jìnhuà",
+        targetTranslation = "evolusi / berkembang maju",
+        correctAnswer = "evolusi / berkembang maju",
+        audioToSpeak = "进化",
+        pictureOptions = listOf(
+            PictureOption("u270_s3_p2_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u270_s3_p2_q3_pc2_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s3_p2_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u270_s3_p2_q3_pc2_opt4", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab130Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u130_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "享受",
+        targetPinyin = "xiǎngshòu",
+        targetTranslation = "menikmati",
+        correctAnswer = "menikmati",
+        audioToSpeak = "享受",
+        pictureOptions = listOf(
+            PictureOption("u130_s3_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u130_s3_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u130_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u130_s3_p1_q3_pc1_opt4", "menikmati", "", R.drawable.art_edu_study, true)
+        )
+    ),
+    Exercise(
         id = "u130_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab130Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u130_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保质期",
+        targetPinyin = "bǎozhìqī",
+        targetTranslation = "masa simpan, kedaluwarsa",
+        correctAnswer = "masa simpan, kedaluwarsa",
+        audioToSpeak = "保质期",
+        pictureOptions = listOf(
+            PictureOption("u130_s3_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u130_s3_p2_q3_pc1_opt2", "masa simpan, kedaluwarsa", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u130_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u130_s3_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u130_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

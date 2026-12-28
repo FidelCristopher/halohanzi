@@ -158,6 +158,22 @@ val bab155Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u155_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宝",
+        targetPinyin = "bǎo",
+        targetTranslation = "Harta berharga / pusaka",
+        correctAnswer = "Harta berharga / pusaka",
+        audioToSpeak = "宝",
+        pictureOptions = listOf(
+            PictureOption("u155_s7_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u155_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u155_s7_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u155_s7_p2_q2_pc1_opt4", "Harta berharga / pusaka", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
         id = "u155_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab81Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u81_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "及时",
+        targetPinyin = "jíshí",
+        targetTranslation = "Tepat waktu / segera",
+        correctAnswer = "Tepat waktu / segera",
+        audioToSpeak = "及时",
+        pictureOptions = listOf(
+            PictureOption("u81_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u81_s5_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u81_s5_p1_q3_pc1_opt3", "Tepat waktu / segera", "", R.drawable.art_time_clock, true),
+            PictureOption("u81_s5_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u81_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab81Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u81_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推迟",
+        targetPinyin = "tuīchí",
+        targetTranslation = "Menunda",
+        correctAnswer = "Menunda",
+        audioToSpeak = "推迟",
+        pictureOptions = listOf(
+            PictureOption("u81_s5_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u81_s5_p2_q3_pc1_opt2", "Menunda", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u81_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u81_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u81_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

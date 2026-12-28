@@ -42,6 +42,38 @@ val bab260Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u260_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "古迹",
+        targetPinyin = "gǔjì",
+        targetTranslation = "situs bersejarah",
+        correctAnswer = "situs bersejarah",
+        audioToSpeak = "古迹",
+        pictureOptions = listOf(
+            PictureOption("u260_s1_p1_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u260_s1_p1_q3_pc1_opt2", "situs bersejarah", "", R.drawable.art_digi_internet, true),
+            PictureOption("u260_s1_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u260_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朝代",
+        targetPinyin = "cháodài",
+        targetTranslation = "dinasti",
+        correctAnswer = "dinasti",
+        audioToSpeak = "朝代",
+        pictureOptions = listOf(
+            PictureOption("u260_s1_p1_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u260_s1_p1_q3_pc2_opt2", "dinasti", "", R.drawable.art_pos_front, true),
+            PictureOption("u260_s1_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u260_s1_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
         id = "u260_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab260Stage1Part2Exercises = listOf(
             PictureOption("u260_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u260_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u260_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文明",
+        targetPinyin = "wénmíng",
+        targetTranslation = "peradaban / beradab",
+        correctAnswer = "peradaban / beradab",
+        audioToSpeak = "文明",
+        pictureOptions = listOf(
+            PictureOption("u260_s1_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u260_s1_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u260_s1_p2_q3_pc1_opt3", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s1_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朝代",
+        targetPinyin = "cháodài",
+        targetTranslation = "dinasti",
+        correctAnswer = "dinasti",
+        audioToSpeak = "朝代",
+        pictureOptions = listOf(
+            PictureOption("u260_s1_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u260_s1_p2_q3_pc2_opt2", "dinasti", "", R.drawable.art_pos_front, true),
+            PictureOption("u260_s1_p2_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u260_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

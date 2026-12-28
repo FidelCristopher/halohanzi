@@ -42,6 +42,22 @@ val bab133Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u133_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "危害",
+        targetPinyin = "wēihài",
+        targetTranslation = "membahayakan",
+        correctAnswer = "membahayakan",
+        audioToSpeak = "危害",
+        pictureOptions = listOf(
+            PictureOption("u133_s4_p1_q3_pc1_opt1", "membahayakan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u133_s4_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u133_s4_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u133_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u133_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab133Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u133_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "伤",
+        targetPinyin = "shāng",
+        targetTranslation = "luka, cedera",
+        correctAnswer = "luka, cedera",
+        audioToSpeak = "伤",
+        pictureOptions = listOf(
+            PictureOption("u133_s4_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u133_s4_p2_q3_pc1_opt2", "luka, cedera", "", R.drawable.art_med_headache, true),
+            PictureOption("u133_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u133_s4_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u133_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

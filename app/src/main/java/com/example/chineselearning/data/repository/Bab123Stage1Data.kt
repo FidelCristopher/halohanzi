@@ -42,6 +42,22 @@ val bab123Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u123_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "闲",
+        targetPinyin = "xián",
+        targetTranslation = "Senggang / tidak sibuk",
+        correctAnswer = "Senggang / tidak sibuk",
+        audioToSpeak = "闲",
+        pictureOptions = listOf(
+            PictureOption("u123_s1_p1_q3_pc1_opt1", "Senggang / tidak sibuk", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u123_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u123_s1_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u123_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u123_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab123Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u123_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "休闲",
+        targetPinyin = "xiūxián",
+        targetTranslation = "Santai / rekreasi",
+        correctAnswer = "Santai / rekreasi",
+        audioToSpeak = "休闲",
+        pictureOptions = listOf(
+            PictureOption("u123_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u123_s1_p2_q3_pc1_opt2", "Santai / rekreasi", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u123_s1_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u123_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u123_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

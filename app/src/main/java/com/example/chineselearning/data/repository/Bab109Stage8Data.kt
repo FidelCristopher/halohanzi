@@ -158,6 +158,22 @@ val bab109Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u109_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "品",
+        targetPinyin = "pǐn",
+        targetTranslation = "Kualitas",
+        correctAnswer = "Kualitas",
+        audioToSpeak = "品",
+        pictureOptions = listOf(
+            PictureOption("u109_s8_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u109_s8_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u109_s8_p2_q2_pc1_opt3", "Kualitas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u109_s8_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u109_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

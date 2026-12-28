@@ -158,6 +158,22 @@ val bab174Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u174_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中医",
+        targetPinyin = "zhōngyī",
+        targetTranslation = "Pengobatan",
+        correctAnswer = "Pengobatan",
+        audioToSpeak = "中医",
+        pictureOptions = listOf(
+            PictureOption("u174_s4_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u174_s4_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u174_s4_p2_q2_pc1_opt3", "Pengobatan", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u174_s4_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u174_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

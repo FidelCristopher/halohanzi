@@ -42,6 +42,22 @@ val bab179Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u179_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相当",
+        targetPinyin = "xiāngdāng",
+        targetTranslation = "cukup, lumayan; sepadan",
+        correctAnswer = "cukup, lumayan; sepadan",
+        audioToSpeak = "相当",
+        pictureOptions = listOf(
+            PictureOption("u179_s5_p1_q3_pc1_opt1", "cukup, lumayan; sepadan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u179_s5_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u179_s5_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u179_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u179_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab179Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u179_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "极其",
+        targetPinyin = "jíqí",
+        targetTranslation = "sangat, amat sangat",
+        correctAnswer = "sangat, amat sangat",
+        audioToSpeak = "极其",
+        pictureOptions = listOf(
+            PictureOption("u179_s5_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u179_s5_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u179_s5_p2_q3_pc1_opt3", "sangat, amat sangat", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u179_s5_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u179_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

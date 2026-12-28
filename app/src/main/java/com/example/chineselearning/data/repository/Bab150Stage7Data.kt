@@ -158,6 +158,22 @@ val bab150Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u150_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轻易",
+        targetPinyin = "qīngyì",
+        targetTranslation = "Dengan mudah",
+        correctAnswer = "Dengan mudah",
+        audioToSpeak = "轻易",
+        pictureOptions = listOf(
+            PictureOption("u150_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u150_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u150_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u150_s7_p2_q2_pc1_opt4", "Dengan mudah", "", R.drawable.art_expr_oh_my, true)
+        )
+    ),
+    Exercise(
         id = "u150_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

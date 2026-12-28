@@ -158,6 +158,22 @@ val bab123Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u123_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "居民",
+        targetPinyin = "jūmín",
+        targetTranslation = "Penduduk / warga",
+        correctAnswer = "Penduduk / warga",
+        audioToSpeak = "居民",
+        pictureOptions = listOf(
+            PictureOption("u123_s4_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u123_s4_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u123_s4_p2_q2_pc1_opt3", "Penduduk / warga", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u123_s4_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u123_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

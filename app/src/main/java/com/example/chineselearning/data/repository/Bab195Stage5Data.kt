@@ -42,6 +42,22 @@ val bab195Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u195_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "伤亡",
+        targetPinyin = "shāngwáng",
+        targetTranslation = "korban luka dan jiwa",
+        correctAnswer = "korban luka dan jiwa",
+        audioToSpeak = "伤亡",
+        pictureOptions = listOf(
+            PictureOption("u195_s5_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u195_s5_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u195_s5_p1_q3_pc1_opt3", "korban luka dan jiwa", "", R.drawable.art_med_headache, true),
+            PictureOption("u195_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u195_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab195Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u195_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好容易",
+        targetPinyin = "hǎoróngyì",
+        targetTranslation = "dengan susah payah akhirnya",
+        correctAnswer = "dengan susah payah akhirnya",
+        audioToSpeak = "好容易",
+        pictureOptions = listOf(
+            PictureOption("u195_s5_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u195_s5_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u195_s5_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u195_s5_p2_q3_pc1_opt4", "dengan susah payah akhirnya", "", R.drawable.art_target_goal, true)
+        )
+    ),
     Exercise(
         id = "u195_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

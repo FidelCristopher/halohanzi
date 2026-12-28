@@ -42,6 +42,22 @@ val bab226Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u226_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "算是",
+        targetPinyin = "suànshì",
+        targetTranslation = "terhitung / bisa dibilang",
+        correctAnswer = "terhitung / bisa dibilang",
+        audioToSpeak = "算是",
+        pictureOptions = listOf(
+            PictureOption("u226_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u226_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u226_s5_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u226_s5_p1_q3_pc1_opt4", "terhitung / bisa dibilang", "", R.drawable.art_edu_study, true)
+        )
+    ),
+    Exercise(
         id = "u226_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab226Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u226_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "未必",
+        targetPinyin = "wèibì",
+        targetTranslation = "belum tentu",
+        correctAnswer = "belum tentu",
+        audioToSpeak = "未必",
+        pictureOptions = listOf(
+            PictureOption("u226_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u226_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u226_s5_p2_q3_pc1_opt3", "belum tentu", "", R.drawable.art_gram_future, true),
+            PictureOption("u226_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u226_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

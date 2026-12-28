@@ -42,6 +42,38 @@ val bab7Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u7_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吃",
+        targetPinyin = "chī",
+        targetTranslation = "makan",
+        correctAnswer = "makan",
+        audioToSpeak = "吃",
+        pictureOptions = listOf(
+            PictureOption("u7_s5_p1_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u7_s5_p1_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u7_s5_p1_q3_pc1_opt3", "makan", "", R.drawable.art_action_eat, true),
+            PictureOption("u7_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
+        id = "u7_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "喝",
+        targetPinyin = "hē",
+        targetTranslation = "minum",
+        correctAnswer = "minum",
+        audioToSpeak = "喝",
+        pictureOptions = listOf(
+            PictureOption("u7_s5_p1_q3_pc2_opt1", "minum", "", R.drawable.art_action_drink, true),
+            PictureOption("u7_s5_p1_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u7_s5_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u7_s5_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u7_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab7Stage5Part2Exercises = listOf(
             PictureOption("u7_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u7_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u7_s5_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u7_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吃",
+        targetPinyin = "chī",
+        targetTranslation = "makan",
+        correctAnswer = "makan",
+        audioToSpeak = "吃",
+        pictureOptions = listOf(
+            PictureOption("u7_s5_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u7_s5_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u7_s5_p2_q3_pc1_opt3", "makan", "", R.drawable.art_action_eat, true),
+            PictureOption("u7_s5_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u7_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "喝",
+        targetPinyin = "hē",
+        targetTranslation = "minum",
+        correctAnswer = "minum",
+        audioToSpeak = "喝",
+        pictureOptions = listOf(
+            PictureOption("u7_s5_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u7_s5_p2_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u7_s5_p2_q3_pc2_opt3", "minum", "", R.drawable.art_action_drink, true),
+            PictureOption("u7_s5_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

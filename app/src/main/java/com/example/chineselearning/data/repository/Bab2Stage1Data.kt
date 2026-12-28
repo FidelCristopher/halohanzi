@@ -42,6 +42,38 @@ val bab2Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u2_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "们",
+        targetPinyin = "men",
+        targetTranslation = "akhiran jamak",
+        correctAnswer = "akhiran jamak",
+        audioToSpeak = "们",
+        pictureOptions = listOf(
+            PictureOption("u2_s1_p1_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u2_s1_p1_q3_pc1_opt2", "akhiran jamak", "", R.drawable.art_time_clock, true),
+            PictureOption("u2_s1_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u2_s1_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u2_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "男朋友",
+        targetPinyin = "nánpéngyou",
+        targetTranslation = "pacar laki-laki",
+        correctAnswer = "pacar laki-laki",
+        audioToSpeak = "男朋友",
+        pictureOptions = listOf(
+            PictureOption("u2_s1_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u2_s1_p1_q3_pc2_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u2_s1_p1_q3_pc2_opt3", "pacar laki-laki", "", R.drawable.art_rel_couple, true),
+            PictureOption("u2_s1_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u2_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab2Stage1Part2Exercises = listOf(
             PictureOption("u2_s1_p2_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u2_s1_p2_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u2_s1_p2_p2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u2_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "们",
+        targetPinyin = "men",
+        targetTranslation = "akhiran jamak",
+        correctAnswer = "akhiran jamak",
+        audioToSpeak = "们",
+        pictureOptions = listOf(
+            PictureOption("u2_s1_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u2_s1_p2_q3_pc1_opt2", "akhiran jamak", "", R.drawable.art_time_clock, true),
+            PictureOption("u2_s1_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u2_s1_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u2_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "男朋友",
+        targetPinyin = "nánpéngyou",
+        targetTranslation = "pacar laki-laki",
+        correctAnswer = "pacar laki-laki",
+        audioToSpeak = "男朋友",
+        pictureOptions = listOf(
+            PictureOption("u2_s1_p2_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u2_s1_p2_q3_pc2_opt2", "pacar laki-laki", "", R.drawable.art_rel_couple, true),
+            PictureOption("u2_s1_p2_q3_pc2_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u2_s1_p2_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(

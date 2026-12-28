@@ -42,6 +42,22 @@ val bab137Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u137_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "无限",
+        targetPinyin = "wúxiàn",
+        targetTranslation = "tak terbatas",
+        correctAnswer = "tak terbatas",
+        audioToSpeak = "无限",
+        pictureOptions = listOf(
+            PictureOption("u137_s4_p1_q3_pc1_opt1", "tak terbatas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u137_s4_p1_q3_pc1_opt2", "tas", "", R.drawable.art_food_cake, false),
+            PictureOption("u137_s4_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u137_s4_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u137_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab137Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u137_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "四周",
+        targetPinyin = "sìzhōu",
+        targetTranslation = "sekeliling, sekitar",
+        correctAnswer = "sekeliling, sekitar",
+        audioToSpeak = "四周",
+        pictureOptions = listOf(
+            PictureOption("u137_s4_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u137_s4_p2_q3_pc1_opt2", "sekeliling, sekitar", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u137_s4_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u137_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u137_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

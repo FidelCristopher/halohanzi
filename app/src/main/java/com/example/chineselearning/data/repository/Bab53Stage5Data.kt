@@ -42,6 +42,38 @@ val bab53Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u53_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "越",
+        targetPinyin = "yuè",
+        targetTranslation = "makin bertambah",
+        correctAnswer = "makin bertambah",
+        audioToSpeak = "越",
+        pictureOptions = listOf(
+            PictureOption("u53_s5_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u53_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u53_s5_p1_q3_pc1_opt3", "makin bertambah", "", R.drawable.art_pos_up, true),
+            PictureOption("u53_s5_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u53_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "而且",
+        targetPinyin = "érqiě",
+        targetTranslation = "bahkan / serta",
+        correctAnswer = "bahkan / serta",
+        audioToSpeak = "而且",
+        pictureOptions = listOf(
+            PictureOption("u53_s5_p1_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u53_s5_p1_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u53_s5_p1_q3_pc2_opt3", "bahkan / serta", "", R.drawable.art_tour_travel, true),
+            PictureOption("u53_s5_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
         id = "u53_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab53Stage5Part2Exercises = listOf(
             PictureOption("u53_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u53_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u53_s5_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u53_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "越",
+        targetPinyin = "yuè",
+        targetTranslation = "makin bertambah",
+        correctAnswer = "makin bertambah",
+        audioToSpeak = "越",
+        pictureOptions = listOf(
+            PictureOption("u53_s5_p2_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u53_s5_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u53_s5_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u53_s5_p2_q3_pc1_opt4", "makin bertambah", "", R.drawable.art_pos_up, true)
+        )
+    ),
+    Exercise(
+        id = "u53_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "而且",
+        targetPinyin = "érqiě",
+        targetTranslation = "bahkan / serta",
+        correctAnswer = "bahkan / serta",
+        audioToSpeak = "而且",
+        pictureOptions = listOf(
+            PictureOption("u53_s5_p2_q3_pc2_opt1", "bahkan / serta", "", R.drawable.art_tour_travel, true),
+            PictureOption("u53_s5_p2_q3_pc2_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u53_s5_p2_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u53_s5_p2_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(

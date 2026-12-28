@@ -42,6 +42,38 @@ val bab26Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u26_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头",
+        targetPinyin = "tóu",
+        targetTranslation = "kepala",
+        correctAnswer = "kepala",
+        audioToSpeak = "头",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p1_q3_pc1_opt1", "kepala", "", R.drawable.art_body_mouth, true),
+            PictureOption("u26_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u26_s2_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u26_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u26_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "疼",
+        targetPinyin = "téng",
+        targetTranslation = "sakit / nyeri",
+        correctAnswer = "sakit / nyeri",
+        audioToSpeak = "疼",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p1_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u26_s2_p1_q3_pc2_opt2", "sakit / nyeri", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u26_s2_p1_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u26_s2_p1_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u26_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab26Stage2Part2Exercises = listOf(
             PictureOption("u26_s2_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u26_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u26_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u26_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头",
+        targetPinyin = "tóu",
+        targetTranslation = "kepala",
+        correctAnswer = "kepala",
+        audioToSpeak = "头",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u26_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u26_s2_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u26_s2_p2_q3_pc1_opt4", "kepala", "", R.drawable.art_body_mouth, true)
+        )
+    ),
+    Exercise(
+        id = "u26_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "疼",
+        targetPinyin = "téng",
+        targetTranslation = "sakit / nyeri",
+        correctAnswer = "sakit / nyeri",
+        audioToSpeak = "疼",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p2_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u26_s2_p2_q3_pc2_opt2", "sakit / nyeri", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u26_s2_p2_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u26_s2_p2_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(

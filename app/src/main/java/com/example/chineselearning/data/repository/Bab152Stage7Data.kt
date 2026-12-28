@@ -158,6 +158,22 @@ val bab152Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u152_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学历",
+        targetPinyin = "xuélì",
+        targetTranslation = "Latar pendidikan",
+        correctAnswer = "Latar pendidikan",
+        audioToSpeak = "学历",
+        pictureOptions = listOf(
+            PictureOption("u152_s7_p2_q2_pc1_opt1", "Latar pendidikan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u152_s7_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u152_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u152_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u152_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab103Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u103_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "另外",
+        targetPinyin = "lìngwài",
+        targetTranslation = "Selain itu / yang lain",
+        correctAnswer = "Selain itu / yang lain",
+        audioToSpeak = "另外",
+        pictureOptions = listOf(
+            PictureOption("u103_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u103_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u103_s3_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u103_s3_p1_q3_pc1_opt4", "Selain itu / yang lain", "", R.drawable.art_pos_out, true)
+        )
+    ),
+    Exercise(
         id = "u103_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab103Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u103_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "并且",
+        targetPinyin = "bìngqiě",
+        targetTranslation = "Dan juga / serta",
+        correctAnswer = "Dan juga / serta",
+        audioToSpeak = "并且",
+        pictureOptions = listOf(
+            PictureOption("u103_s3_p2_q3_pc1_opt1", "Dan juga / serta", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u103_s3_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u103_s3_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u103_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u103_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab88Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u88_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "西红柿",
+        targetPinyin = "xīhóngshì",
+        targetTranslation = "Tomat",
+        correctAnswer = "Tomat",
+        audioToSpeak = "西红柿",
+        pictureOptions = listOf(
+            PictureOption("u88_s2_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u88_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u88_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u88_s2_p1_q3_pc1_opt4", "Tomat", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u88_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab88Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u88_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "零食",
+        targetPinyin = "língshí",
+        targetTranslation = "Camilan / snack",
+        correctAnswer = "Camilan / snack",
+        audioToSpeak = "零食",
+        pictureOptions = listOf(
+            PictureOption("u88_s2_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u88_s2_p2_q3_pc1_opt2", "Camilan / snack", "", R.drawable.art_food_bread, true),
+            PictureOption("u88_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u88_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u88_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

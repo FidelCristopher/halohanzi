@@ -158,6 +158,22 @@ val bab86Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u86_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "护士",
+        targetPinyin = "hùshi",
+        targetTranslation = "Perawat",
+        correctAnswer = "Perawat",
+        audioToSpeak = "护士",
+        pictureOptions = listOf(
+            PictureOption("u86_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u86_s7_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u86_s7_p2_q2_pc1_opt3", "Perawat", "", R.drawable.art_tour_passport, true),
+            PictureOption("u86_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u86_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

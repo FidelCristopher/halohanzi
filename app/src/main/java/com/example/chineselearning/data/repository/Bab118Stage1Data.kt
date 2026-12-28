@@ -42,6 +42,22 @@ val bab118Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u118_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "玉米",
+        targetPinyin = "yùmǐ",
+        targetTranslation = "Jagung",
+        correctAnswer = "Jagung",
+        audioToSpeak = "玉米",
+        pictureOptions = listOf(
+            PictureOption("u118_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u118_s1_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u118_s1_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u118_s1_p1_q3_pc1_opt4", "Jagung", "", R.drawable.art_food_rice, true)
+        )
+    ),
+    Exercise(
         id = "u118_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab118Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u118_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "蔬菜",
+        targetPinyin = "shūcài",
+        targetTranslation = "Sayuran",
+        correctAnswer = "Sayuran",
+        audioToSpeak = "蔬菜",
+        pictureOptions = listOf(
+            PictureOption("u118_s1_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u118_s1_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u118_s1_p2_q3_pc1_opt3", "Sayuran", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u118_s1_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u118_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

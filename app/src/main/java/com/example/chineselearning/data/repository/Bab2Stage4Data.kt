@@ -42,6 +42,38 @@ val bab2Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u2_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同学",
+        targetPinyin = "tóngxué",
+        targetTranslation = "teman sekelas",
+        correctAnswer = "teman sekelas",
+        audioToSpeak = "同学",
+        pictureOptions = listOf(
+            PictureOption("u2_s4_p1_q3_pc1_opt1", "teman sekelas", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s4_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u2_s4_p1_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u2_s4_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
+        id = "u2_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朋友",
+        targetPinyin = "péngyou",
+        targetTranslation = "teman",
+        correctAnswer = "teman",
+        audioToSpeak = "朋友",
+        pictureOptions = listOf(
+            PictureOption("u2_s4_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u2_s4_p1_q3_pc2_opt2", "teman", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s4_p1_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u2_s4_p1_q3_pc2_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u2_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab2Stage4Part2Exercises = listOf(
             PictureOption("u2_s4_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u2_s4_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u2_s4_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u2_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同学",
+        targetPinyin = "tóngxué",
+        targetTranslation = "teman sekelas",
+        correctAnswer = "teman sekelas",
+        audioToSpeak = "同学",
+        pictureOptions = listOf(
+            PictureOption("u2_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u2_s4_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u2_s4_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u2_s4_p2_q3_pc1_opt4", "teman sekelas", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
+        id = "u2_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朋友",
+        targetPinyin = "péngyou",
+        targetTranslation = "teman",
+        correctAnswer = "teman",
+        audioToSpeak = "朋友",
+        pictureOptions = listOf(
+            PictureOption("u2_s4_p2_q3_pc2_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u2_s4_p2_q3_pc2_opt2", "teman", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s4_p2_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u2_s4_p2_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

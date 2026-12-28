@@ -42,6 +42,38 @@ val bab265Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u265_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传承",
+        targetPinyin = "chuánchéng",
+        targetTranslation = "melestarikan & meneruskan",
+        correctAnswer = "melestarikan & meneruskan",
+        audioToSpeak = "传承",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p1_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u265_s2_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u265_s2_p1_q3_pc1_opt3", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u265_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "继承",
+        targetPinyin = "jìchéng",
+        targetTranslation = "mewarisi",
+        correctAnswer = "mewarisi",
+        audioToSpeak = "继承",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u265_s2_p1_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u265_s2_p1_q3_pc2_opt3", "mewarisi", "", R.drawable.art_edu_study, true),
+            PictureOption("u265_s2_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u265_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab265Stage2Part2Exercises = listOf(
             PictureOption("u265_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u265_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u265_s2_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传承",
+        targetPinyin = "chuánchéng",
+        targetTranslation = "melestarikan & meneruskan",
+        correctAnswer = "melestarikan & meneruskan",
+        audioToSpeak = "传承",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p2_q3_pc1_opt1", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u265_s2_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u265_s2_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u265_s2_p2_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "继承",
+        targetPinyin = "jìchéng",
+        targetTranslation = "mewarisi",
+        correctAnswer = "mewarisi",
+        audioToSpeak = "继承",
+        pictureOptions = listOf(
+            PictureOption("u265_s2_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u265_s2_p2_q3_pc2_opt2", "mewarisi", "", R.drawable.art_edu_study, true),
+            PictureOption("u265_s2_p2_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u265_s2_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(

@@ -42,6 +42,38 @@ val bab261Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u261_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "设想",
+        targetPinyin = "shèxiǎng",
+        targetTranslation = "membayangkan / gagasan",
+        correctAnswer = "membayangkan / gagasan",
+        audioToSpeak = "设想",
+        pictureOptions = listOf(
+            PictureOption("u261_s1_p1_q3_pc1_opt1", "membayangkan / gagasan", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s1_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u261_s1_p1_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u261_s1_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "怀念",
+        targetPinyin = "huáiniàn",
+        targetTranslation = "mengenang dengan rindu",
+        correctAnswer = "mengenang dengan rindu",
+        audioToSpeak = "怀念",
+        pictureOptions = listOf(
+            PictureOption("u261_s1_p1_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u261_s1_p1_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u261_s1_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u261_s1_p1_q3_pc2_opt4", "mengenang dengan rindu", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u261_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab261Stage1Part2Exercises = listOf(
             PictureOption("u261_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u261_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u261_s1_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "理念",
+        targetPinyin = "lǐniàn",
+        targetTranslation = "konsep / prinsip",
+        correctAnswer = "konsep / prinsip",
+        audioToSpeak = "理念",
+        pictureOptions = listOf(
+            PictureOption("u261_s1_p2_q3_pc1_opt1", "konsep / prinsip", "", R.drawable.art_action_think, true),
+            PictureOption("u261_s1_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u261_s1_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u261_s1_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
+        id = "u261_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "怀念",
+        targetPinyin = "huáiniàn",
+        targetTranslation = "mengenang dengan rindu",
+        correctAnswer = "mengenang dengan rindu",
+        audioToSpeak = "怀念",
+        pictureOptions = listOf(
+            PictureOption("u261_s1_p2_q3_pc2_opt1", "mengenang dengan rindu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u261_s1_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u261_s1_p2_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u261_s1_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

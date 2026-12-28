@@ -42,6 +42,22 @@ val bab158Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u158_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "导演",
+        targetPinyin = "dǎoyǎn",
+        targetTranslation = "Sutradara / mengarahkan",
+        correctAnswer = "Sutradara / mengarahkan",
+        audioToSpeak = "导演",
+        pictureOptions = listOf(
+            PictureOption("u158_s2_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u158_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u158_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u158_s2_p1_q3_pc1_opt4", "Sutradara / mengarahkan", "", R.drawable.art_art_actor, true)
+        )
+    ),
+    Exercise(
         id = "u158_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab158Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u158_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "领导",
+        targetPinyin = "lǐngdǎo",
+        targetTranslation = "Memimpin / pemimpin",
+        correctAnswer = "Memimpin / pemimpin",
+        audioToSpeak = "领导",
+        pictureOptions = listOf(
+            PictureOption("u158_s2_p2_q3_pc1_opt1", "Memimpin / pemimpin", "", R.drawable.art_action_sleep, true),
+            PictureOption("u158_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u158_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u158_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u158_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

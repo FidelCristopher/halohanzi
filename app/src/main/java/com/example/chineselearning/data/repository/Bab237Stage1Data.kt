@@ -42,6 +42,38 @@ val bab237Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u237_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "治理",
+        targetPinyin = "zhìlǐ",
+        targetTranslation = "mengelola / menata",
+        correctAnswer = "mengelola / menata",
+        audioToSpeak = "治理",
+        pictureOptions = listOf(
+            PictureOption("u237_s1_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u237_s1_p1_q3_pc1_opt2", "mengelola / menata", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u237_s1_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u237_s1_p1_q3_pc1_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u237_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "团体",
+        targetPinyin = "tuántǐ",
+        targetTranslation = "kelompok / rombongan",
+        correctAnswer = "kelompok / rombongan",
+        audioToSpeak = "团体",
+        pictureOptions = listOf(
+            PictureOption("u237_s1_p1_q3_pc2_opt1", "kelompok / rombongan", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s1_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u237_s1_p1_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u237_s1_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+        )
+    ),
+    Exercise(
         id = "u237_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab237Stage1Part2Exercises = listOf(
             PictureOption("u237_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u237_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u237_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u237_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "集团",
+        targetPinyin = "jítuán",
+        targetTranslation = "grup perusahaan / korporasi",
+        correctAnswer = "grup perusahaan / korporasi",
+        audioToSpeak = "集团",
+        pictureOptions = listOf(
+            PictureOption("u237_s1_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u237_s1_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u237_s1_p2_q3_pc1_opt3", "grup perusahaan / korporasi", "", R.drawable.art_work_office, true),
+            PictureOption("u237_s1_p2_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
+        id = "u237_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "团体",
+        targetPinyin = "tuántǐ",
+        targetTranslation = "kelompok / rombongan",
+        correctAnswer = "kelompok / rombongan",
+        audioToSpeak = "团体",
+        pictureOptions = listOf(
+            PictureOption("u237_s1_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u237_s1_p2_q3_pc2_opt2", "kelompok / rombongan", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s1_p2_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u237_s1_p2_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

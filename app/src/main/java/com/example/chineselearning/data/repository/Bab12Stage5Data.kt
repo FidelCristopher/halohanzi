@@ -42,6 +42,38 @@ val bab12Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u12_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "工作",
+        targetPinyin = "gōngzuò",
+        targetTranslation = "bekerja / pekerjaan",
+        correctAnswer = "bekerja / pekerjaan",
+        audioToSpeak = "工作",
+        pictureOptions = listOf(
+            PictureOption("u12_s5_p1_q3_pc1_opt1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s5_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u12_s5_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u12_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
+        id = "u12_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公司",
+        targetPinyin = "gōngsī",
+        targetTranslation = "perusahaan / kantor",
+        correctAnswer = "perusahaan / kantor",
+        audioToSpeak = "公司",
+        pictureOptions = listOf(
+            PictureOption("u12_s5_p1_q3_pc2_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u12_s5_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u12_s5_p1_q3_pc2_opt3", "perusahaan / kantor", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s5_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u12_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab12Stage5Part2Exercises = listOf(
             PictureOption("u12_s5_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u12_s5_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u12_s5_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u12_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "工作",
+        targetPinyin = "gōngzuò",
+        targetTranslation = "bekerja / pekerjaan",
+        correctAnswer = "bekerja / pekerjaan",
+        audioToSpeak = "工作",
+        pictureOptions = listOf(
+            PictureOption("u12_s5_p2_q3_pc1_opt1", "bekerja / pekerjaan", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u12_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u12_s5_p2_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+        )
+    ),
+    Exercise(
+        id = "u12_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公司",
+        targetPinyin = "gōngsī",
+        targetTranslation = "perusahaan / kantor",
+        correctAnswer = "perusahaan / kantor",
+        audioToSpeak = "公司",
+        pictureOptions = listOf(
+            PictureOption("u12_s5_p2_q3_pc2_opt1", "perusahaan / kantor", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s5_p2_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u12_s5_p2_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u12_s5_p2_q3_pc2_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(

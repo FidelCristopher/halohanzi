@@ -158,6 +158,22 @@ val bab130Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u130_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "涨",
+        targetPinyin = "zhǎng",
+        targetTranslation = "naik, meningkat",
+        correctAnswer = "naik, meningkat",
+        audioToSpeak = "涨",
+        pictureOptions = listOf(
+            PictureOption("u130_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u130_s7_p2_q2_pc1_opt2", "naik, meningkat", "", R.drawable.art_digi_internet, true),
+            PictureOption("u130_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u130_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u130_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

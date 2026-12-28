@@ -42,6 +42,22 @@ val bab200Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u200_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主流",
+        targetPinyin = "zhǔliú",
+        targetTranslation = "arus utama / mainstream",
+        correctAnswer = "arus utama / mainstream",
+        audioToSpeak = "主流",
+        pictureOptions = listOf(
+            PictureOption("u200_s1_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u200_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u200_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u200_s1_p1_q3_pc1_opt4", "arus utama / mainstream", "", R.drawable.art_gram_compare_scale, true)
+        )
+    ),
+    Exercise(
         id = "u200_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab200Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u200_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "潮流",
+        targetPinyin = "cháoliú",
+        targetTranslation = "tren / arus zaman",
+        correctAnswer = "tren / arus zaman",
+        audioToSpeak = "潮流",
+        pictureOptions = listOf(
+            PictureOption("u200_s1_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u200_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u200_s1_p2_q3_pc1_opt3", "tren / arus zaman", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u200_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u200_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

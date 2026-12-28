@@ -42,6 +42,38 @@ val bab258Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u258_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "绘画",
+        targetPinyin = "huìhuà",
+        targetTranslation = "seni lukis / melukis",
+        correctAnswer = "seni lukis / melukis",
+        audioToSpeak = "绘画",
+        pictureOptions = listOf(
+            PictureOption("u258_s7_p1_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u258_s7_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u258_s7_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u258_s7_p1_q3_pc1_opt4", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true)
+        )
+    ),
+    Exercise(
+        id = "u258_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "漫画",
+        targetPinyin = "mànhuà",
+        targetTranslation = "komik / kartun",
+        correctAnswer = "komik / kartun",
+        audioToSpeak = "漫画",
+        pictureOptions = listOf(
+            PictureOption("u258_s7_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u258_s7_p1_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u258_s7_p1_q3_pc2_opt3", "komik / kartun", "", R.drawable.art_tour_passport, true),
+            PictureOption("u258_s7_p1_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
         id = "u258_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab258Stage7Part2Exercises = listOf(
             PictureOption("u258_s7_p2_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u258_s7_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u258_s7_p2_p2_4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "绘画",
+        targetPinyin = "huìhuà",
+        targetTranslation = "seni lukis / melukis",
+        correctAnswer = "seni lukis / melukis",
+        audioToSpeak = "绘画",
+        pictureOptions = listOf(
+            PictureOption("u258_s7_p2_q3_pc1_opt1", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u258_s7_p2_q3_pc1_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u258_s7_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u258_s7_p2_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "漫画",
+        targetPinyin = "mànhuà",
+        targetTranslation = "komik / kartun",
+        correctAnswer = "komik / kartun",
+        audioToSpeak = "漫画",
+        pictureOptions = listOf(
+            PictureOption("u258_s7_p2_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u258_s7_p2_q3_pc2_opt2", "komik / kartun", "", R.drawable.art_tour_passport, true),
+            PictureOption("u258_s7_p2_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u258_s7_p2_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(

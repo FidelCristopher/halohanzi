@@ -42,6 +42,22 @@ val bab153Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u153_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "难得",
+        targetPinyin = "nándé",
+        targetTranslation = "Langka / sulit didapat",
+        correctAnswer = "Langka / sulit didapat",
+        audioToSpeak = "难得",
+        pictureOptions = listOf(
+            PictureOption("u153_s6_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u153_s6_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u153_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u153_s6_p1_q3_pc1_opt4", "Langka / sulit didapat", "", R.drawable.art_log_question, true)
+        )
+    ),
+    Exercise(
         id = "u153_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab153Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u153_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "删除",
+        targetPinyin = "shānchú",
+        targetTranslation = "Menghapus",
+        correctAnswer = "Menghapus",
+        audioToSpeak = "删除",
+        pictureOptions = listOf(
+            PictureOption("u153_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u153_s6_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u153_s6_p2_q3_pc1_opt3", "Menghapus", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u153_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u153_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

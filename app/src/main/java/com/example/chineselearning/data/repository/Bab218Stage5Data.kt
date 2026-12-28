@@ -42,6 +42,22 @@ val bab218Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u218_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "招收",
+        targetPinyin = "zhāoshōu",
+        targetTranslation = "menerima",
+        correctAnswer = "menerima",
+        audioToSpeak = "招收",
+        pictureOptions = listOf(
+            PictureOption("u218_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u218_s5_p1_q3_pc1_opt2", "menerima", "", R.drawable.art_etq_gift, true),
+            PictureOption("u218_s5_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u218_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u218_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab218Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u218_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "万物",
+        targetPinyin = "wànwù",
+        targetTranslation = "segala makhluk",
+        correctAnswer = "segala makhluk",
+        audioToSpeak = "万物",
+        pictureOptions = listOf(
+            PictureOption("u218_s5_p2_q3_pc1_opt1", "segala makhluk", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u218_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u218_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u218_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u218_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab220Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u220_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当天",
+        targetPinyin = "dàngtiān",
+        targetTranslation = "pada hari itu juga",
+        correctAnswer = "pada hari itu juga",
+        audioToSpeak = "当天",
+        pictureOptions = listOf(
+            PictureOption("u220_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u220_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u220_s5_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u220_s5_p1_q3_pc1_opt4", "pada hari itu juga", "", R.drawable.art_cal_today, true)
+        )
+    ),
+    Exercise(
         id = "u220_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab220Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u220_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "空地",
+        targetPinyin = "kòngdì",
+        targetTranslation = "tanah kosong / lahan lapang",
+        correctAnswer = "tanah kosong / lahan lapang",
+        audioToSpeak = "空地",
+        pictureOptions = listOf(
+            PictureOption("u220_s5_p2_q3_pc1_opt1", "tanah kosong / lahan lapang", "", R.drawable.art_nature_flower, true),
+            PictureOption("u220_s5_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_food_tea, false),
+            PictureOption("u220_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u220_s5_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u220_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

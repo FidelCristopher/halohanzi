@@ -42,6 +42,22 @@ val bab180Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u180_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "套",
+        targetPinyin = "tào",
+        targetTranslation = "set, stel, perangkat",
+        correctAnswer = "set, stel, perangkat",
+        audioToSpeak = "套",
+        pictureOptions = listOf(
+            PictureOption("u180_s4_p1_q3_pc1_opt1", "set, stel, perangkat", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u180_s4_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u180_s4_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u180_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u180_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab180Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u180_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "册",
+        targetPinyin = "cè",
+        targetTranslation = "kata bantu bilangan untuk b.",
+        correctAnswer = "kata bantu bilangan untuk b.",
+        audioToSpeak = "册",
+        pictureOptions = listOf(
+            PictureOption("u180_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u180_s4_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u180_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u180_s4_p2_q3_pc1_opt4", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true)
+        )
+    ),
     Exercise(
         id = "u180_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

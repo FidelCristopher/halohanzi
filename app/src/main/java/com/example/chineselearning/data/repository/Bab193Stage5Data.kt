@@ -42,6 +42,22 @@ val bab193Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u193_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "猜测",
+        targetPinyin = "cāicè",
+        targetTranslation = "menduga / menebak",
+        correctAnswer = "menduga / menebak",
+        audioToSpeak = "猜测",
+        pictureOptions = listOf(
+            PictureOption("u193_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u193_s5_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u193_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u193_s5_p1_q3_pc1_opt4", "menduga / menebak", "", R.drawable.art_log_question, true)
+        )
+    ),
+    Exercise(
         id = "u193_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab193Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u193_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "比重",
+        targetPinyin = "bǐzhòng",
+        targetTranslation = "proporsi / porsi",
+        correctAnswer = "proporsi / porsi",
+        audioToSpeak = "比重",
+        pictureOptions = listOf(
+            PictureOption("u193_s5_p2_q3_pc1_opt1", "proporsi / porsi", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u193_s5_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u193_s5_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u193_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u193_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

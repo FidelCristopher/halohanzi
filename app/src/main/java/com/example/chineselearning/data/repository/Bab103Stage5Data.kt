@@ -42,6 +42,22 @@ val bab103Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u103_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "而",
+        targetPinyin = "ér",
+        targetTranslation = "Sedangkan / namun",
+        correctAnswer = "Sedangkan / namun",
+        audioToSpeak = "而",
+        pictureOptions = listOf(
+            PictureOption("u103_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u103_s5_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u103_s5_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u103_s5_p1_q3_pc1_opt4", "Sedangkan / namun", "", R.drawable.art_etq_bow, true)
+        )
+    ),
+    Exercise(
         id = "u103_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab103Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u103_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "即使",
+        targetPinyin = "jíshǐ",
+        targetTranslation = "Meskipun / sekalipun",
+        correctAnswer = "Meskipun / sekalipun",
+        audioToSpeak = "即使",
+        pictureOptions = listOf(
+            PictureOption("u103_s5_p2_q3_pc1_opt1", "Meskipun / sekalipun", "", R.drawable.art_weather_snow, true),
+            PictureOption("u103_s5_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u103_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u103_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u103_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

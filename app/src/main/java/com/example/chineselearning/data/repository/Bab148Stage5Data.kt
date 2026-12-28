@@ -42,6 +42,22 @@ val bab148Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u148_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "匹",
+        targetPinyin = "pǐ",
+        targetTranslation = "Satuan kuda / kain",
+        correctAnswer = "Satuan kuda / kain",
+        audioToSpeak = "匹",
+        pictureOptions = listOf(
+            PictureOption("u148_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u148_s5_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u148_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u148_s5_p1_q3_pc1_opt4", "Satuan kuda / kain", "", R.drawable.art_cloth_shirt, true)
+        )
+    ),
+    Exercise(
         id = "u148_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab148Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u148_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "届",
+        targetPinyin = "jiè",
+        targetTranslation = "Satuan angkatan / edisi",
+        correctAnswer = "Satuan angkatan / edisi",
+        audioToSpeak = "届",
+        pictureOptions = listOf(
+            PictureOption("u148_s5_p2_q3_pc1_opt1", "Satuan angkatan / edisi", "", R.drawable.art_body_mouth, true),
+            PictureOption("u148_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u148_s5_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u148_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u148_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

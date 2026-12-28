@@ -158,6 +158,22 @@ val bab215Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u215_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "娶",
+        targetPinyin = "qǔ",
+        targetTranslation = "menikahi (memperistri)",
+        correctAnswer = "menikahi (memperistri)",
+        audioToSpeak = "娶",
+        pictureOptions = listOf(
+            PictureOption("u215_s7_p2_q2_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u215_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u215_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u215_s7_p2_q2_pc1_opt4", "menikahi (memperistri)", "", R.drawable.art_rel_wedding, true)
+        )
+    ),
+    Exercise(
         id = "u215_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

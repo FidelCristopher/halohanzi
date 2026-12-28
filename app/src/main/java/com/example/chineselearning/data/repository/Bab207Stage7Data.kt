@@ -158,6 +158,22 @@ val bab207Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u207_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "母",
+        targetPinyin = "mǔ",
+        targetTranslation = "ibu / betina / induk",
+        correctAnswer = "ibu / betina / induk",
+        audioToSpeak = "母",
+        pictureOptions = listOf(
+            PictureOption("u207_s7_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u207_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u207_s7_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u207_s7_p2_q2_pc1_opt4", "ibu / betina / induk", "", R.drawable.art_rel_aunt, true)
+        )
+    ),
+    Exercise(
         id = "u207_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab24Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u24_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高中",
+        targetPinyin = "gāozhōng",
+        targetTranslation = "SMA",
+        correctAnswer = "SMA",
+        audioToSpeak = "高中",
+        pictureOptions = listOf(
+            PictureOption("u24_s2_p1_q3_pc1_opt1", "SMA", "", R.drawable.art_pos_in, true),
+            PictureOption("u24_s2_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u24_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u24_s2_p1_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "班",
+        targetPinyin = "bān",
+        targetTranslation = "kelas / rombongan",
+        correctAnswer = "kelas / rombongan",
+        audioToSpeak = "班",
+        pictureOptions = listOf(
+            PictureOption("u24_s2_p1_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u24_s2_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u24_s2_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u24_s2_p1_q3_pc2_opt4", "kelas / rombongan", "", R.drawable.art_edu_classroom, true)
+        )
+    ),
+    Exercise(
         id = "u24_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab24Stage2Part2Exercises = listOf(
             PictureOption("u24_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u24_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u24_s2_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高中",
+        targetPinyin = "gāozhōng",
+        targetTranslation = "SMA",
+        correctAnswer = "SMA",
+        audioToSpeak = "高中",
+        pictureOptions = listOf(
+            PictureOption("u24_s2_p2_q3_pc1_opt1", "SMA", "", R.drawable.art_pos_in, true),
+            PictureOption("u24_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u24_s2_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u24_s2_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "班",
+        targetPinyin = "bān",
+        targetTranslation = "kelas / rombongan",
+        correctAnswer = "kelas / rombongan",
+        audioToSpeak = "班",
+        pictureOptions = listOf(
+            PictureOption("u24_s2_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u24_s2_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u24_s2_p2_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u24_s2_p2_q3_pc2_opt4", "kelas / rombongan", "", R.drawable.art_edu_classroom, true)
         )
     ),
     Exercise(

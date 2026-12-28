@@ -42,6 +42,38 @@ val bab266Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u266_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前提",
+        targetPinyin = "qiántí",
+        targetTranslation = "syarat utama / premis",
+        correctAnswer = "syarat utama / premis",
+        audioToSpeak = "前提",
+        pictureOptions = listOf(
+            PictureOption("u266_s7_p1_q3_pc1_opt1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u266_s7_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u266_s7_p1_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s7_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "假设",
+        targetPinyin = "jiǎshè",
+        targetTranslation = "andaikan / hipotesis",
+        correctAnswer = "andaikan / hipotesis",
+        audioToSpeak = "假设",
+        pictureOptions = listOf(
+            PictureOption("u266_s7_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u266_s7_p1_q3_pc2_opt2", "andaikan / hipotesis", "", R.drawable.art_two_friends, true),
+            PictureOption("u266_s7_p1_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u266_s7_p1_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
         id = "u266_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab266Stage7Part2Exercises = listOf(
             PictureOption("u266_s7_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u266_s7_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u266_s7_p2_p2_4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前提",
+        targetPinyin = "qiántí",
+        targetTranslation = "syarat utama / premis",
+        correctAnswer = "syarat utama / premis",
+        audioToSpeak = "前提",
+        pictureOptions = listOf(
+            PictureOption("u266_s7_p2_q3_pc1_opt1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u266_s7_p2_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s7_p2_q3_pc1_opt3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u266_s7_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "假设",
+        targetPinyin = "jiǎshè",
+        targetTranslation = "andaikan / hipotesis",
+        correctAnswer = "andaikan / hipotesis",
+        audioToSpeak = "假设",
+        pictureOptions = listOf(
+            PictureOption("u266_s7_p2_q3_pc2_opt1", "andaikan / hipotesis", "", R.drawable.art_two_friends, true),
+            PictureOption("u266_s7_p2_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u266_s7_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u266_s7_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

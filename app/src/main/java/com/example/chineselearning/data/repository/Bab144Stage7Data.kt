@@ -158,6 +158,22 @@ val bab144Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u144_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本地",
+        targetPinyin = "běndì",
+        targetTranslation = "lokal, daerah sendiri",
+        correctAnswer = "lokal, daerah sendiri",
+        audioToSpeak = "本地",
+        pictureOptions = listOf(
+            PictureOption("u144_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u144_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u144_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u144_s7_p2_q2_pc1_opt4", "lokal, daerah sendiri", "", R.drawable.art_tour_travel, true)
+        )
+    ),
+    Exercise(
         id = "u144_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

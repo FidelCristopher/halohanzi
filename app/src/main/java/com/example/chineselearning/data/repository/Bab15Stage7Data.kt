@@ -42,6 +42,38 @@ val bab15Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u15_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电话",
+        targetPinyin = "diànhuà",
+        targetTranslation = "telepon",
+        correctAnswer = "telepon",
+        audioToSpeak = "电话",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p1_q3_pc1_opt1", "telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s7_p1_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u15_s7_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u15_s7_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "手机",
+        targetPinyin = "shǒujī",
+        targetTranslation = "ponsel / HP",
+        correctAnswer = "ponsel / HP",
+        audioToSpeak = "手机",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p1_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s7_p1_q3_pc2_opt2", "ponsel / HP", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s7_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u15_s7_p1_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
         id = "u15_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab15Stage7Part2Exercises = listOf(
             PictureOption("u15_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u15_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u15_s7_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电话",
+        targetPinyin = "diànhuà",
+        targetTranslation = "telepon",
+        correctAnswer = "telepon",
+        audioToSpeak = "电话",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p2_q3_pc1_opt1", "telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u15_s7_p2_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u15_s7_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u15_s7_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "手机",
+        targetPinyin = "shǒujī",
+        targetTranslation = "ponsel / HP",
+        correctAnswer = "ponsel / HP",
+        audioToSpeak = "手机",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u15_s7_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u15_s7_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s7_p2_q3_pc2_opt4", "ponsel / HP", "", R.drawable.art_digi_internet, true)
         )
     ),
     Exercise(

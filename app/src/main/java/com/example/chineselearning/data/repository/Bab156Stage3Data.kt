@@ -42,6 +42,22 @@ val bab156Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u156_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "足够",
+        targetPinyin = "zúgòu",
+        targetTranslation = "Cukup / memadai",
+        correctAnswer = "Cukup / memadai",
+        audioToSpeak = "足够",
+        pictureOptions = listOf(
+            PictureOption("u156_s3_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u156_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u156_s3_p1_q3_pc1_opt3", "Cukup / memadai", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u156_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u156_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab156Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u156_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "失业",
+        targetPinyin = "shīyè",
+        targetTranslation = "Menganggur / hilang kerja",
+        correctAnswer = "Menganggur / hilang kerja",
+        audioToSpeak = "失业",
+        pictureOptions = listOf(
+            PictureOption("u156_s3_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u156_s3_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u156_s3_p2_q3_pc1_opt3", "Menganggur / hilang kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u156_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u156_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

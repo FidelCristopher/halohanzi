@@ -42,6 +42,22 @@ val bab193Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u193_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "重心",
+        targetPinyin = "zhòngxīn",
+        targetTranslation = "pusat gravitasi",
+        correctAnswer = "pusat gravitasi",
+        audioToSpeak = "重心",
+        pictureOptions = listOf(
+            PictureOption("u193_s4_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u193_s4_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u193_s4_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u193_s4_p1_q3_pc1_opt4", "pusat gravitasi", "", R.drawable.art_body_height, true)
+        )
+    ),
+    Exercise(
         id = "u193_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab193Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u193_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "沉重",
+        targetPinyin = "chénzhòng",
+        targetTranslation = "berat (beban/hati)",
+        correctAnswer = "berat (beban/hati)",
+        audioToSpeak = "沉重",
+        pictureOptions = listOf(
+            PictureOption("u193_s4_p2_q3_pc1_opt1", "berat (beban/hati)", "", R.drawable.art_body_height, true),
+            PictureOption("u193_s4_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u193_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u193_s4_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u193_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

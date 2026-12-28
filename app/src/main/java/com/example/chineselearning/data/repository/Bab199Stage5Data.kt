@@ -42,6 +42,22 @@ val bab199Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u199_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "百分点",
+        targetPinyin = "bǎifēndiǎn",
+        targetTranslation = "poin persentase",
+        correctAnswer = "poin persentase",
+        audioToSpeak = "百分点",
+        pictureOptions = listOf(
+            PictureOption("u199_s5_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u199_s5_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u199_s5_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u199_s5_p1_q3_pc1_opt4", "poin persentase", "", R.drawable.art_time_clock, true)
+        )
+    ),
+    Exercise(
         id = "u199_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab199Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u199_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尺寸",
+        targetPinyin = "chǐcùn",
+        targetTranslation = "ukuran / dimensi",
+        correctAnswer = "ukuran / dimensi",
+        audioToSpeak = "尺寸",
+        pictureOptions = listOf(
+            PictureOption("u199_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u199_s5_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u199_s5_p2_q3_pc1_opt3", "ukuran / dimensi", "", R.drawable.art_body_height, true),
+            PictureOption("u199_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u199_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

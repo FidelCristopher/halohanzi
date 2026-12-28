@@ -158,6 +158,22 @@ val bab82Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u82_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "快餐",
+        targetPinyin = "kuàicān",
+        targetTranslation = "Makanan cepat saji",
+        correctAnswer = "Makanan cepat saji",
+        audioToSpeak = "快餐",
+        pictureOptions = listOf(
+            PictureOption("u82_s7_p2_q2_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u82_s7_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u82_s7_p2_q2_pc1_opt3", "Makanan cepat saji", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u82_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u82_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -158,6 +158,22 @@ val bab92Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u92_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "所有",
+        targetPinyin = "suǒyǒu",
+        targetTranslation = "Semua / seluruh",
+        correctAnswer = "Semua / seluruh",
+        audioToSpeak = "所有",
+        pictureOptions = listOf(
+            PictureOption("u92_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u92_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u92_s7_p2_q2_pc1_opt3", "Semua / seluruh", "", R.drawable.art_med_healthy, true),
+            PictureOption("u92_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u92_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

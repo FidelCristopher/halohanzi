@@ -42,6 +42,22 @@ val bab105Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u105_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "使",
+        targetPinyin = "shǐ",
+        targetTranslation = "Membuat / menyebabkan",
+        correctAnswer = "Membuat / menyebabkan",
+        audioToSpeak = "使",
+        pictureOptions = listOf(
+            PictureOption("u105_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u105_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u105_s5_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u105_s5_p1_q3_pc1_opt4", "Membuat / menyebabkan", "", R.drawable.art_edu_book_chinese, true)
+        )
+    ),
+    Exercise(
         id = "u105_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab105Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u105_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "总结",
+        targetPinyin = "zǒngjié",
+        targetTranslation = "Menyimpulkan / ringkasan",
+        correctAnswer = "Menyimpulkan / ringkasan",
+        audioToSpeak = "总结",
+        pictureOptions = listOf(
+            PictureOption("u105_s5_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u105_s5_p2_q3_pc1_opt2", "Menyimpulkan / ringkasan", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u105_s5_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u105_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u105_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

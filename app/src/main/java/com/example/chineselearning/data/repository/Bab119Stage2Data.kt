@@ -158,6 +158,22 @@ val bab119Stage2Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u119_s2_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "烧",
+        targetPinyin = "shāo",
+        targetTranslation = "Membakar / memasak",
+        correctAnswer = "Membakar / memasak",
+        audioToSpeak = "烧",
+        pictureOptions = listOf(
+            PictureOption("u119_s2_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u119_s2_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u119_s2_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u119_s2_p2_q2_pc1_opt4", "Membakar / memasak", "", R.drawable.art_weather_hot, true)
+        )
+    ),
+    Exercise(
         id = "u119_s2_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

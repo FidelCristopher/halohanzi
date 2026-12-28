@@ -158,6 +158,22 @@ val bab121Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u121_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "独立",
+        targetPinyin = "dúlì",
+        targetTranslation = "Mandiri",
+        correctAnswer = "Mandiri",
+        audioToSpeak = "独立",
+        pictureOptions = listOf(
+            PictureOption("u121_s6_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u121_s6_p2_q2_pc1_opt2", "Mandiri", "", R.drawable.art_person_single, true),
+            PictureOption("u121_s6_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u121_s6_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u121_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

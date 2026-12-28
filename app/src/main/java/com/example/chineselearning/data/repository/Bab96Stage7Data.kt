@@ -158,6 +158,22 @@ val bab96Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u96_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刀",
+        targetPinyin = "dāo",
+        targetTranslation = "Pisau / benda tajam",
+        correctAnswer = "Pisau / benda tajam",
+        audioToSpeak = "刀",
+        pictureOptions = listOf(
+            PictureOption("u96_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u96_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u96_s7_p2_q2_pc1_opt3", "Pisau / benda tajam", "", R.drawable.art_time_clock, true),
+            PictureOption("u96_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u96_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

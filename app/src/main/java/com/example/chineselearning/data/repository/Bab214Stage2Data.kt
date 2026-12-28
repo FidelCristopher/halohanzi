@@ -42,6 +42,22 @@ val bab214Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u214_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "羽绒服",
+        targetPinyin = "yǔróngfú",
+        targetTranslation = "jaket bulu angsa (musim din.",
+        correctAnswer = "jaket bulu angsa (musim din.",
+        audioToSpeak = "羽绒服",
+        pictureOptions = listOf(
+            PictureOption("u214_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u214_s2_p1_q3_pc1_opt2", "jaket bulu angsa (musim din.", "", R.drawable.art_weather_cold, true),
+            PictureOption("u214_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u214_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u214_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab214Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u214_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "珍珠",
+        targetPinyin = "zhēnzhū",
+        targetTranslation = "mutiara",
+        correctAnswer = "mutiara",
+        audioToSpeak = "珍珠",
+        pictureOptions = listOf(
+            PictureOption("u214_s2_p2_q3_pc1_opt1", "mutiara", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u214_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u214_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u214_s2_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u214_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

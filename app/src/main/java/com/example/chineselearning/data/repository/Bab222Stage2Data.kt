@@ -42,6 +42,22 @@ val bab222Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u222_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发电",
+        targetPinyin = "fādiàn",
+        targetTranslation = "membangkitkan listrik",
+        correctAnswer = "membangkitkan listrik",
+        audioToSpeak = "发电",
+        pictureOptions = listOf(
+            PictureOption("u222_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u222_s2_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u222_s2_p1_q3_pc1_opt3", "membangkitkan listrik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u222_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u222_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab222Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u222_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电力",
+        targetPinyin = "diànlì",
+        targetTranslation = "tenaga listrik",
+        correctAnswer = "tenaga listrik",
+        audioToSpeak = "电力",
+        pictureOptions = listOf(
+            PictureOption("u222_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u222_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u222_s2_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u222_s2_p2_q3_pc1_opt4", "tenaga listrik", "", R.drawable.art_digi_internet, true)
+        )
+    ),
     Exercise(
         id = "u222_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

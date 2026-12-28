@@ -158,6 +158,22 @@ val bab220Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u220_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "脆",
+        targetPinyin = "cuì",
+        targetTranslation = "renyah / garing / nyaring",
+        correctAnswer = "renyah / garing / nyaring",
+        audioToSpeak = "脆",
+        pictureOptions = listOf(
+            PictureOption("u220_s7_p2_q2_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u220_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u220_s7_p2_q2_pc1_opt3", "renyah / garing / nyaring", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u220_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u220_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab51Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u51_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生气",
+        targetPinyin = "shēngqì",
+        targetTranslation = "marah / gusar",
+        correctAnswer = "marah / gusar",
+        audioToSpeak = "生气",
+        pictureOptions = listOf(
+            PictureOption("u51_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u51_s1_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u51_s1_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u51_s1_p1_q3_pc1_opt4", "marah / gusar", "", R.drawable.art_mod_wrong, true)
+        )
+    ),
+    Exercise(
+        id = "u51_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "着急",
+        targetPinyin = "zháojí",
+        targetTranslation = "cemas tergesa",
+        correctAnswer = "cemas tergesa",
+        audioToSpeak = "着急",
+        pictureOptions = listOf(
+            PictureOption("u51_s1_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u51_s1_p1_q3_pc2_opt2", "cemas tergesa", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u51_s1_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u51_s1_p1_q3_pc2_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u51_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab51Stage1Part2Exercises = listOf(
             PictureOption("u51_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u51_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u51_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开心",
+        targetPinyin = "kāixīn",
+        targetTranslation = "gembira / bahagia",
+        correctAnswer = "gembira / bahagia",
+        audioToSpeak = "开心",
+        pictureOptions = listOf(
+            PictureOption("u51_s1_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u51_s1_p2_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u51_s1_p2_q3_pc1_opt3", "gembira / bahagia", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u51_s1_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "着急",
+        targetPinyin = "zháojí",
+        targetTranslation = "cemas tergesa",
+        correctAnswer = "cemas tergesa",
+        audioToSpeak = "着急",
+        pictureOptions = listOf(
+            PictureOption("u51_s1_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u51_s1_p2_q3_pc2_opt2", "cemas tergesa", "", R.drawable.art_emotion_worry, true),
+            PictureOption("u51_s1_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u51_s1_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab225Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u225_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时光",
+        targetPinyin = "shíguāng",
+        targetTranslation = "waktu / masa",
+        correctAnswer = "waktu / masa",
+        audioToSpeak = "时光",
+        pictureOptions = listOf(
+            PictureOption("u225_s4_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u225_s4_p1_q3_pc1_opt2", "waktu / masa", "", R.drawable.art_time_clock, true),
+            PictureOption("u225_s4_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u225_s4_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u225_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab225Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u225_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "月光",
+        targetPinyin = "yuèguāng",
+        targetTranslation = "cahaya bulan",
+        correctAnswer = "cahaya bulan",
+        audioToSpeak = "月光",
+        pictureOptions = listOf(
+            PictureOption("u225_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u225_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u225_s4_p2_q3_pc1_opt3", "cahaya bulan", "", R.drawable.art_sun_morning, true),
+            PictureOption("u225_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u225_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

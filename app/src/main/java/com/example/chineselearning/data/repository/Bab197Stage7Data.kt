@@ -158,6 +158,22 @@ val bab197Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u197_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "毫米",
+        targetPinyin = "háomǐ",
+        targetTranslation = "milimeter",
+        correctAnswer = "milimeter",
+        audioToSpeak = "毫米",
+        pictureOptions = listOf(
+            PictureOption("u197_s7_p2_q2_pc1_opt1", "milimeter", "", R.drawable.art_body_height, true),
+            PictureOption("u197_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u197_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u197_s7_p2_q2_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u197_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

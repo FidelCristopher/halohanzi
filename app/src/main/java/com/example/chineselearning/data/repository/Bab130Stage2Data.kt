@@ -42,6 +42,22 @@ val bab130Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u130_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吸管",
+        targetPinyin = "xīguǎn",
+        targetTranslation = "sedotan",
+        correctAnswer = "sedotan",
+        audioToSpeak = "吸管",
+        pictureOptions = listOf(
+            PictureOption("u130_s2_p1_q3_pc1_opt1", "sedotan", "", R.drawable.art_rel_care, true),
+            PictureOption("u130_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u130_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u130_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u130_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab130Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u130_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "呼吸",
+        targetPinyin = "hūxī",
+        targetTranslation = "bernapas",
+        correctAnswer = "bernapas",
+        audioToSpeak = "呼吸",
+        pictureOptions = listOf(
+            PictureOption("u130_s2_p2_q3_pc1_opt1", "bernapas", "", R.drawable.art_log_question, true),
+            PictureOption("u130_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u130_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u130_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u130_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

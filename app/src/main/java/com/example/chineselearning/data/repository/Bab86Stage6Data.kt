@@ -42,6 +42,22 @@ val bab86Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u86_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "体重",
+        targetPinyin = "tǐzhòng",
+        targetTranslation = "Berat badan",
+        correctAnswer = "Berat badan",
+        audioToSpeak = "体重",
+        pictureOptions = listOf(
+            PictureOption("u86_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u86_s6_p1_q3_pc1_opt2", "Berat badan", "", R.drawable.art_body_height, true),
+            PictureOption("u86_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u86_s6_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u86_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab86Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u86_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "体检",
+        targetPinyin = "tǐjiǎn",
+        targetTranslation = "Pemeriksaan medis",
+        correctAnswer = "Pemeriksaan medis",
+        audioToSpeak = "体检",
+        pictureOptions = listOf(
+            PictureOption("u86_s6_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u86_s6_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u86_s6_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u86_s6_p2_q3_pc1_opt4", "Pemeriksaan medis", "", R.drawable.art_med_healthy, true)
+        )
+    ),
     Exercise(
         id = "u86_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

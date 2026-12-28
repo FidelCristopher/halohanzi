@@ -42,6 +42,38 @@ val bab20Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u20_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左",
+        targetPinyin = "zuǒ",
+        targetTranslation = "kiri",
+        correctAnswer = "kiri",
+        audioToSpeak = "左",
+        pictureOptions = listOf(
+            PictureOption("u20_s7_p1_q3_pc1_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u20_s7_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u20_s7_p1_q3_pc1_opt3", "kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s7_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u20_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        targetTranslation = "sebelah kiri",
+        correctAnswer = "sebelah kiri",
+        audioToSpeak = "左边",
+        pictureOptions = listOf(
+            PictureOption("u20_s7_p1_q3_pc2_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u20_s7_p1_q3_pc2_opt2", "sebelah kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s7_p1_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s7_p1_q3_pc2_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+        )
+    ),
+    Exercise(
         id = "u20_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab20Stage7Part2Exercises = listOf(
             PictureOption("u20_s7_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u20_s7_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u20_s7_p2_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
+        id = "u20_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左",
+        targetPinyin = "zuǒ",
+        targetTranslation = "kiri",
+        correctAnswer = "kiri",
+        audioToSpeak = "左",
+        pictureOptions = listOf(
+            PictureOption("u20_s7_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u20_s7_p2_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u20_s7_p2_q3_pc1_opt3", "kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s7_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u20_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        targetTranslation = "sebelah kiri",
+        correctAnswer = "sebelah kiri",
+        audioToSpeak = "左边",
+        pictureOptions = listOf(
+            PictureOption("u20_s7_p2_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u20_s7_p2_q3_pc2_opt2", "sebelah kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s7_p2_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s7_p2_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

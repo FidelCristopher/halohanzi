@@ -42,6 +42,22 @@ val bab129Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u129_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "含有",
+        targetPinyin = "hányǒu",
+        targetTranslation = "mengandung",
+        correctAnswer = "mengandung",
+        audioToSpeak = "含有",
+        pictureOptions = listOf(
+            PictureOption("u129_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u129_s3_p1_q3_pc1_opt2", "mengandung", "", R.drawable.art_pos_in, true),
+            PictureOption("u129_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u129_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u129_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab129Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u129_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "药品",
+        targetPinyin = "yàopǐn",
+        targetTranslation = "obat-obatan, farmasi",
+        correctAnswer = "obat-obatan, farmasi",
+        audioToSpeak = "药品",
+        pictureOptions = listOf(
+            PictureOption("u129_s3_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u129_s3_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u129_s3_p2_q3_pc1_opt3", "obat-obatan, farmasi", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u129_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u129_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

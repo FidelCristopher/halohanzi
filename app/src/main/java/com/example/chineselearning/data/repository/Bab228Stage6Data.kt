@@ -42,6 +42,22 @@ val bab228Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u228_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "铜",
+        targetPinyin = "tóng",
+        targetTranslation = "tembaga",
+        correctAnswer = "tembaga",
+        audioToSpeak = "铜",
+        pictureOptions = listOf(
+            PictureOption("u228_s6_p1_q3_pc1_opt1", "tembaga", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u228_s6_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u228_s6_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u228_s6_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u228_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab228Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u228_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朗读",
+        targetPinyin = "lǎngdú",
+        targetTranslation = "membaca nyaring",
+        correctAnswer = "membaca nyaring",
+        audioToSpeak = "朗读",
+        pictureOptions = listOf(
+            PictureOption("u228_s6_p2_q3_pc1_opt1", "membaca nyaring", "", R.drawable.art_body_mouth, true),
+            PictureOption("u228_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u228_s6_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u228_s6_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u228_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

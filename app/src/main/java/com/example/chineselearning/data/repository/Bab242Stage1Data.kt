@@ -42,6 +42,38 @@ val bab242Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u242_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "访谈",
+        targetPinyin = "fǎngtán",
+        targetTranslation = "wawancara / bincang",
+        correctAnswer = "wawancara / bincang",
+        audioToSpeak = "访谈",
+        pictureOptions = listOf(
+            PictureOption("u242_s1_p1_q3_pc1_opt1", "wawancara / bincang", "", R.drawable.art_social_discussion, true),
+            PictureOption("u242_s1_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u242_s1_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u242_s1_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保障",
+        targetPinyin = "bǎozhàng",
+        targetTranslation = "menjamin / perlindungan",
+        correctAnswer = "menjamin / perlindungan",
+        audioToSpeak = "保障",
+        pictureOptions = listOf(
+            PictureOption("u242_s1_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u242_s1_p1_q3_pc2_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u242_s1_p1_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u242_s1_p1_q3_pc2_opt4", "menjamin / perlindungan", "", R.drawable.art_law_police_station, true)
+        )
+    ),
+    Exercise(
         id = "u242_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab242Stage1Part2Exercises = listOf(
             PictureOption("u242_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u242_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u242_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "谈判",
+        targetPinyin = "tánpàn",
+        targetTranslation = "bernegosiasi",
+        correctAnswer = "bernegosiasi",
+        audioToSpeak = "谈判",
+        pictureOptions = listOf(
+            PictureOption("u242_s1_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u242_s1_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u242_s1_p2_q3_pc1_opt3", "bernegosiasi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u242_s1_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u242_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保障",
+        targetPinyin = "bǎozhàng",
+        targetTranslation = "menjamin / perlindungan",
+        correctAnswer = "menjamin / perlindungan",
+        audioToSpeak = "保障",
+        pictureOptions = listOf(
+            PictureOption("u242_s1_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u242_s1_p2_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u242_s1_p2_q3_pc2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u242_s1_p2_q3_pc2_opt4", "menjamin / perlindungan", "", R.drawable.art_law_police_station, true)
         )
     ),
     Exercise(

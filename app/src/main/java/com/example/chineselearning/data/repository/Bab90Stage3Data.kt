@@ -42,6 +42,22 @@ val bab90Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u90_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "美好",
+        targetPinyin = "měihǎo",
+        targetTranslation = "Indah / luar biasa",
+        correctAnswer = "Indah / luar biasa",
+        audioToSpeak = "美好",
+        pictureOptions = listOf(
+            PictureOption("u90_s3_p1_q3_pc1_opt1", "Indah / luar biasa", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u90_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u90_s3_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u90_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u90_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab90Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u90_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "美",
+        targetPinyin = "měi",
+        targetTranslation = "Cantik / indah",
+        correctAnswer = "Cantik / indah",
+        audioToSpeak = "美",
+        pictureOptions = listOf(
+            PictureOption("u90_s3_p2_q3_pc1_opt1", "Cantik / indah", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u90_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u90_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u90_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u90_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

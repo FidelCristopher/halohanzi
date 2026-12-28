@@ -42,6 +42,38 @@ val bab254Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u254_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "危机",
+        targetPinyin = "wēijī",
+        targetTranslation = "krisis",
+        correctAnswer = "krisis",
+        audioToSpeak = "危机",
+        pictureOptions = listOf(
+            PictureOption("u254_s2_p1_q3_pc1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u254_s2_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u254_s2_p1_q3_pc1_opt3", "krisis", "", R.drawable.art_med_emergency, true),
+            PictureOption("u254_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "误解",
+        targetPinyin = "wùjiě",
+        targetTranslation = "salah paham",
+        correctAnswer = "salah paham",
+        audioToSpeak = "误解",
+        pictureOptions = listOf(
+            PictureOption("u254_s2_p1_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u254_s2_p1_q3_pc2_opt2", "salah paham", "", R.drawable.art_edu_study, true),
+            PictureOption("u254_s2_p1_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u254_s2_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u254_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab254Stage2Part2Exercises = listOf(
             PictureOption("u254_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u254_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u254_s2_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "危机",
+        targetPinyin = "wēijī",
+        targetTranslation = "krisis",
+        correctAnswer = "krisis",
+        audioToSpeak = "危机",
+        pictureOptions = listOf(
+            PictureOption("u254_s2_p2_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u254_s2_p2_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u254_s2_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u254_s2_p2_q3_pc1_opt4", "krisis", "", R.drawable.art_med_emergency, true)
+        )
+    ),
+    Exercise(
+        id = "u254_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "误解",
+        targetPinyin = "wùjiě",
+        targetTranslation = "salah paham",
+        correctAnswer = "salah paham",
+        audioToSpeak = "误解",
+        pictureOptions = listOf(
+            PictureOption("u254_s2_p2_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u254_s2_p2_q3_pc2_opt2", "salah paham", "", R.drawable.art_edu_study, true),
+            PictureOption("u254_s2_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u254_s2_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(

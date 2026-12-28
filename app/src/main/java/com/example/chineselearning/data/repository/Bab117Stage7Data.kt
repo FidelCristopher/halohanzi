@@ -158,6 +158,22 @@ val bab117Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u117_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "适用",
+        targetPinyin = "shìyòng",
+        targetTranslation = "Cocok / berlaku",
+        correctAnswer = "Cocok / berlaku",
+        audioToSpeak = "适用",
+        pictureOptions = listOf(
+            PictureOption("u117_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u117_s7_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u117_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u117_s7_p2_q2_pc1_opt4", "Cocok / berlaku", "", R.drawable.art_gram_compare_scale, true)
+        )
+    ),
+    Exercise(
         id = "u117_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

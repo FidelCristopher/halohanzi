@@ -42,6 +42,38 @@ val bab256Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u256_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学位",
+        targetPinyin = "xuéwèi",
+        targetTranslation = "gelar akademik",
+        correctAnswer = "gelar akademik",
+        audioToSpeak = "学位",
+        pictureOptions = listOf(
+            PictureOption("u256_s6_p1_q3_pc1_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u256_s6_p1_q3_pc1_opt2", "gelar akademik", "", R.drawable.art_edu_school, true),
+            PictureOption("u256_s6_p1_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s6_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "导师",
+        targetPinyin = "dǎoshī",
+        targetTranslation = "dosen pembimbing",
+        correctAnswer = "dosen pembimbing",
+        audioToSpeak = "导师",
+        pictureOptions = listOf(
+            PictureOption("u256_s6_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u256_s6_p1_q3_pc2_opt2", "dosen pembimbing", "", R.drawable.art_person_guru, true),
+            PictureOption("u256_s6_p1_q3_pc2_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u256_s6_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
         id = "u256_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab256Stage6Part2Exercises = listOf(
             PictureOption("u256_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u256_s6_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u256_s6_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学位",
+        targetPinyin = "xuéwèi",
+        targetTranslation = "gelar akademik",
+        correctAnswer = "gelar akademik",
+        audioToSpeak = "学位",
+        pictureOptions = listOf(
+            PictureOption("u256_s6_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s6_p2_q3_pc1_opt2", "gelar akademik", "", R.drawable.art_edu_school, true),
+            PictureOption("u256_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u256_s6_p2_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "导师",
+        targetPinyin = "dǎoshī",
+        targetTranslation = "dosen pembimbing",
+        correctAnswer = "dosen pembimbing",
+        audioToSpeak = "导师",
+        pictureOptions = listOf(
+            PictureOption("u256_s6_p2_q3_pc2_opt1", "dosen pembimbing", "", R.drawable.art_person_guru, true),
+            PictureOption("u256_s6_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u256_s6_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u256_s6_p2_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(

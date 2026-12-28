@@ -158,6 +158,22 @@ val bab64Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u64_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "家乡",
+        targetPinyin = "jiāxiāng",
+        targetTranslation = "Kampung halaman",
+        correctAnswer = "Kampung halaman",
+        audioToSpeak = "家乡",
+        pictureOptions = listOf(
+            PictureOption("u64_s7_p2_q2_pc1_opt1", "Kampung halaman", "", R.drawable.art_fam_home, true),
+            PictureOption("u64_s7_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u64_s7_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u64_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u64_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

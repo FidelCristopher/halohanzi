@@ -42,6 +42,38 @@ val bab54Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u54_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "该",
+        targetPinyin = "gāi",
+        targetTranslation = "sepatutnya / giliran",
+        correctAnswer = "sepatutnya / giliran",
+        audioToSpeak = "该",
+        pictureOptions = listOf(
+            PictureOption("u54_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u54_s1_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u54_s1_p1_q3_pc1_opt3", "sepatutnya / giliran", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u54_s1_p1_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u54_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "得",
+        targetPinyin = "děi",
+        targetTranslation = "harus / mesti",
+        correctAnswer = "harus / mesti",
+        audioToSpeak = "得",
+        pictureOptions = listOf(
+            PictureOption("u54_s1_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u54_s1_p1_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u54_s1_p1_q3_pc2_opt3", "harus / mesti", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u54_s1_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u54_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab54Stage1Part2Exercises = listOf(
             PictureOption("u54_s1_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u54_s1_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u54_s1_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u54_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "必须",
+        targetPinyin = "bìxū",
+        targetTranslation = "harus / wajib mutlak",
+        correctAnswer = "harus / wajib mutlak",
+        audioToSpeak = "必须",
+        pictureOptions = listOf(
+            PictureOption("u54_s1_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u54_s1_p2_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u54_s1_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u54_s1_p2_q3_pc1_opt4", "harus / wajib mutlak", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
+        id = "u54_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "得",
+        targetPinyin = "děi",
+        targetTranslation = "harus / mesti",
+        correctAnswer = "harus / mesti",
+        audioToSpeak = "得",
+        pictureOptions = listOf(
+            PictureOption("u54_s1_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u54_s1_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u54_s1_p2_q3_pc2_opt3", "harus / mesti", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u54_s1_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(

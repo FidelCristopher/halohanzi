@@ -42,6 +42,38 @@ val bab238Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u238_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "金融",
+        targetPinyin = "jīnróng",
+        targetTranslation = "keuangan / finansial",
+        correctAnswer = "keuangan / finansial",
+        audioToSpeak = "金融",
+        pictureOptions = listOf(
+            PictureOption("u238_s2_p1_q3_pc1_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u238_s2_p1_q3_pc1_opt2", "keuangan / finansial", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s2_p1_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u238_s2_p1_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u238_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "财产",
+        targetPinyin = "cáichǎn",
+        targetTranslation = "harta / properti",
+        correctAnswer = "harta / properti",
+        audioToSpeak = "财产",
+        pictureOptions = listOf(
+            PictureOption("u238_s2_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u238_s2_p1_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u238_s2_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u238_s2_p1_q3_pc2_opt4", "harta / properti", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
         id = "u238_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab238Stage2Part2Exercises = listOf(
             PictureOption("u238_s2_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u238_s2_p2_p2_3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u238_s2_p2_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
+        )
+    ),
+    Exercise(
+        id = "u238_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "金融",
+        targetPinyin = "jīnróng",
+        targetTranslation = "keuangan / finansial",
+        correctAnswer = "keuangan / finansial",
+        audioToSpeak = "金融",
+        pictureOptions = listOf(
+            PictureOption("u238_s2_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u238_s2_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u238_s2_p2_q3_pc1_opt3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u238_s2_p2_q3_pc1_opt4", "keuangan / finansial", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
+        id = "u238_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "财产",
+        targetPinyin = "cáichǎn",
+        targetTranslation = "harta / properti",
+        correctAnswer = "harta / properti",
+        audioToSpeak = "财产",
+        pictureOptions = listOf(
+            PictureOption("u238_s2_p2_q3_pc2_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u238_s2_p2_q3_pc2_opt2", "harta / properti", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s2_p2_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u238_s2_p2_q3_pc2_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(

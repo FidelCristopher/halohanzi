@@ -42,6 +42,22 @@ val bab193Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u193_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "清醒",
+        targetPinyin = "qīngxǐng",
+        targetTranslation = "sadar / jernih pikiran",
+        correctAnswer = "sadar / jernih pikiran",
+        audioToSpeak = "清醒",
+        pictureOptions = listOf(
+            PictureOption("u193_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u193_s3_p1_q3_pc1_opt2", "sadar / jernih pikiran", "", R.drawable.art_clean_bath, true),
+            PictureOption("u193_s3_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u193_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u193_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab193Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u193_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "清晨",
+        targetPinyin = "qīngchén",
+        targetTranslation = "pagi buta / dini hari",
+        correctAnswer = "pagi buta / dini hari",
+        audioToSpeak = "清晨",
+        pictureOptions = listOf(
+            PictureOption("u193_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u193_s3_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u193_s3_p2_q3_pc1_opt3", "pagi buta / dini hari", "", R.drawable.art_time_clock, true),
+            PictureOption("u193_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u193_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab143Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u143_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "沿",
+        targetPinyin = "yán",
+        targetTranslation = "sepanjang, menyusuri",
+        correctAnswer = "sepanjang, menyusuri",
+        audioToSpeak = "沿",
+        pictureOptions = listOf(
+            PictureOption("u143_s4_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u143_s4_p1_q3_pc1_opt2", "sepanjang, menyusuri", "", R.drawable.art_body_height, true),
+            PictureOption("u143_s4_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u143_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u143_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab143Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u143_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "方",
+        targetPinyin = "fāng",
+        targetTranslation = "persegi; arah, pihak",
+        correctAnswer = "persegi; arah, pihak",
+        audioToSpeak = "方",
+        pictureOptions = listOf(
+            PictureOption("u143_s4_p2_q3_pc1_opt1", "persegi; arah, pihak", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u143_s4_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u143_s4_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u143_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u143_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab120Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u120_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打听",
+        targetPinyin = "dǎting",
+        targetTranslation = "Menanyakan / mencari tahu",
+        correctAnswer = "Menanyakan / mencari tahu",
+        audioToSpeak = "打听",
+        pictureOptions = listOf(
+            PictureOption("u120_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u120_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u120_s2_p1_q3_pc1_opt3", "Menanyakan / mencari tahu", "", R.drawable.art_body_ear, true),
+            PictureOption("u120_s2_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u120_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab120Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u120_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拨打",
+        targetPinyin = "bōdǎ",
+        targetTranslation = "Menghubungi / menelepon",
+        correctAnswer = "Menghubungi / menelepon",
+        audioToSpeak = "拨打",
+        pictureOptions = listOf(
+            PictureOption("u120_s2_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u120_s2_p2_q3_pc1_opt2", "Menghubungi / menelepon", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u120_s2_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u120_s2_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u120_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

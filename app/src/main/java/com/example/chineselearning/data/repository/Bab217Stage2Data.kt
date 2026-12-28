@@ -42,6 +42,22 @@ val bab217Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u217_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "干旱",
+        targetPinyin = "gānhàn",
+        targetTranslation = "kering / kemarau",
+        correctAnswer = "kering / kemarau",
+        audioToSpeak = "干旱",
+        pictureOptions = listOf(
+            PictureOption("u217_s2_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u217_s2_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u217_s2_p1_q3_pc1_opt3", "kering / kemarau", "", R.drawable.art_weather_hot, true),
+            PictureOption("u217_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u217_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab217Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u217_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "雷",
+        targetPinyin = "léi",
+        targetTranslation = "guntur / petir",
+        correctAnswer = "guntur / petir",
+        audioToSpeak = "雷",
+        pictureOptions = listOf(
+            PictureOption("u217_s2_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u217_s2_p2_q3_pc1_opt2", "guntur / petir", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u217_s2_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u217_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u217_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

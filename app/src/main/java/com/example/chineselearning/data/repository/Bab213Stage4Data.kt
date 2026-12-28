@@ -42,6 +42,22 @@ val bab213Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u213_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "场合",
+        targetPinyin = "chǎnghé",
+        targetTranslation = "kesempatan / acara / situasi",
+        correctAnswer = "kesempatan / acara / situasi",
+        audioToSpeak = "场合",
+        pictureOptions = listOf(
+            PictureOption("u213_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u213_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u213_s4_p1_q3_pc1_opt3", "kesempatan / acara / situasi", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u213_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u213_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab213Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u213_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "策略",
+        targetPinyin = "cèlüè",
+        targetTranslation = "strategi / taktik",
+        correctAnswer = "strategi / taktik",
+        audioToSpeak = "策略",
+        pictureOptions = listOf(
+            PictureOption("u213_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u213_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u213_s4_p2_q3_pc1_opt3", "strategi / taktik", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u213_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u213_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

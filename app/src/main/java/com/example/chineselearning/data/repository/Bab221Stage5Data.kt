@@ -42,6 +42,22 @@ val bab221Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u221_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一再",
+        targetPinyin = "yízài",
+        targetTranslation = "berulang kali",
+        correctAnswer = "berulang kali",
+        audioToSpeak = "一再",
+        pictureOptions = listOf(
+            PictureOption("u221_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u221_s5_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u221_s5_p1_q3_pc1_opt3", "berulang kali", "", R.drawable.art_edu_school, true),
+            PictureOption("u221_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u221_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab221Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u221_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认可",
+        targetPinyin = "rènkě",
+        targetTranslation = "mengakui / menyetujui",
+        correctAnswer = "mengakui / menyetujui",
+        audioToSpeak = "认可",
+        pictureOptions = listOf(
+            PictureOption("u221_s5_p2_q3_pc1_opt1", "mengakui / menyetujui", "", R.drawable.art_pos_right, true),
+            PictureOption("u221_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u221_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u221_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u221_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

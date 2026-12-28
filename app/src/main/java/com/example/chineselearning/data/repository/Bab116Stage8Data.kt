@@ -158,6 +158,22 @@ val bab116Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "西装",
+        targetPinyin = "xīzhuāng",
+        targetTranslation = "Setelan jas",
+        correctAnswer = "Setelan jas",
+        audioToSpeak = "西装",
+        pictureOptions = listOf(
+            PictureOption("u116_s8_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u116_s8_p2_q2_pc1_opt2", "Setelan jas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u116_s8_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u116_s8_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u116_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

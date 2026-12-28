@@ -158,6 +158,22 @@ val bab173Stage2Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u173_s2_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文学",
+        targetPinyin = "wénxué",
+        targetTranslation = "Sastra",
+        correctAnswer = "Sastra",
+        audioToSpeak = "文学",
+        pictureOptions = listOf(
+            PictureOption("u173_s2_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u173_s2_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u173_s2_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u173_s2_p2_q2_pc1_opt4", "Sastra", "", R.drawable.art_edu_book_chinese, true)
+        )
+    ),
+    Exercise(
         id = "u173_s2_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

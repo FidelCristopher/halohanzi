@@ -158,6 +158,22 @@ val bab191Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u191_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人士",
+        targetPinyin = "rénshì",
+        targetTranslation = "tokoh / kalangan",
+        correctAnswer = "tokoh / kalangan",
+        audioToSpeak = "人士",
+        pictureOptions = listOf(
+            PictureOption("u191_s7_p2_q2_pc1_opt1", "tokoh / kalangan", "", R.drawable.art_rel_uncle, true),
+            PictureOption("u191_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u191_s7_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u191_s7_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u191_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

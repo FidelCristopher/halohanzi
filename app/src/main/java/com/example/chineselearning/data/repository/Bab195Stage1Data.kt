@@ -42,6 +42,22 @@ val bab195Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u195_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "释放",
+        targetPinyin = "shìfàng",
+        targetTranslation = "melepaskan (tekanan/energi)",
+        correctAnswer = "melepaskan (tekanan/energi)",
+        audioToSpeak = "释放",
+        pictureOptions = listOf(
+            PictureOption("u195_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u195_s1_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u195_s1_p1_q3_pc1_opt3", "melepaskan (tekanan/energi)", "", R.drawable.art_pos_out, true),
+            PictureOption("u195_s1_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u195_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab195Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u195_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "倾听",
+        targetPinyin = "qīngtīng",
+        targetTranslation = "mendengarkan dengan saksama",
+        correctAnswer = "mendengarkan dengan saksama",
+        audioToSpeak = "倾听",
+        pictureOptions = listOf(
+            PictureOption("u195_s1_p2_q3_pc1_opt1", "mendengarkan dengan saksama", "", R.drawable.art_body_ear, true),
+            PictureOption("u195_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u195_s1_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u195_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u195_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

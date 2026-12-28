@@ -158,6 +158,22 @@ val bab162Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u162_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胡同",
+        targetPinyin = "hútòng",
+        targetTranslation = "Gang tradisional / hutong",
+        correctAnswer = "Gang tradisional / hutong",
+        audioToSpeak = "胡同",
+        pictureOptions = listOf(
+            PictureOption("u162_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u162_s7_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u162_s7_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u162_s7_p2_q2_pc1_opt4", "Gang tradisional / hutong", "", R.drawable.art_body_face, true)
+        )
+    ),
+    Exercise(
         id = "u162_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

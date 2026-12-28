@@ -42,6 +42,38 @@ val bab17Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u17_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        targetTranslation = "suami",
+        correctAnswer = "suami",
+        audioToSpeak = "丈夫",
+        pictureOptions = listOf(
+            PictureOption("u17_s1_p1_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u17_s1_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s1_p1_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u17_s1_p1_q3_pc1_opt4", "suami", "", R.drawable.art_rel_couple, true)
+        )
+    ),
+    Exercise(
+        id = "u17_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        targetTranslation = "istri",
+        correctAnswer = "istri",
+        audioToSpeak = "妻子",
+        pictureOptions = listOf(
+            PictureOption("u17_s1_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u17_s1_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u17_s1_p1_q3_pc2_opt3", "istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s1_p1_q3_pc2_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
         id = "u17_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab17Stage1Part2Exercises = listOf(
             PictureOption("u17_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u17_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u17_s1_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "丈夫",
+        targetPinyin = "zhàngfu",
+        targetTranslation = "suami",
+        correctAnswer = "suami",
+        audioToSpeak = "丈夫",
+        pictureOptions = listOf(
+            PictureOption("u17_s1_p2_q3_pc1_opt1", "suami", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s1_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s1_p2_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u17_s1_p2_q3_pc1_opt4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妻子",
+        targetPinyin = "qīzi",
+        targetTranslation = "istri",
+        correctAnswer = "istri",
+        audioToSpeak = "妻子",
+        pictureOptions = listOf(
+            PictureOption("u17_s1_p2_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u17_s1_p2_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u17_s1_p2_q3_pc2_opt3", "istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u17_s1_p2_q3_pc2_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(

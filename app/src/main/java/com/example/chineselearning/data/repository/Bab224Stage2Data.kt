@@ -42,6 +42,22 @@ val bab224Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u224_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "淹",
+        targetPinyin = "yān",
+        targetTranslation = "merendam / kebanjiran",
+        correctAnswer = "merendam / kebanjiran",
+        audioToSpeak = "淹",
+        pictureOptions = listOf(
+            PictureOption("u224_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u224_s2_p1_q3_pc1_opt2", "merendam / kebanjiran", "", R.drawable.art_weather_rain, true),
+            PictureOption("u224_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u224_s2_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u224_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab224Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u224_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "洪水",
+        targetPinyin = "hóngshuǐ",
+        targetTranslation = "banjir bandang",
+        correctAnswer = "banjir bandang",
+        audioToSpeak = "洪水",
+        pictureOptions = listOf(
+            PictureOption("u224_s2_p2_q3_pc1_opt1", "banjir bandang", "", R.drawable.art_weather_rain, true),
+            PictureOption("u224_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u224_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u224_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u224_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

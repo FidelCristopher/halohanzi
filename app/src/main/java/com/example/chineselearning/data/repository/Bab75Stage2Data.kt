@@ -42,6 +42,22 @@ val bab75Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u75_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "加入",
+        targetPinyin = "jiārù",
+        targetTranslation = "Bergabung / menambahkan",
+        correctAnswer = "Bergabung / menambahkan",
+        audioToSpeak = "加入",
+        pictureOptions = listOf(
+            PictureOption("u75_s2_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u75_s2_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u75_s2_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u75_s2_p1_q3_pc1_opt4", "Bergabung / menambahkan", "", R.drawable.art_expr_oh_my, true)
+        )
+    ),
+    Exercise(
         id = "u75_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab75Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u75_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "全球",
+        targetPinyin = "quánqiú",
+        targetTranslation = "Seluruh dunia / global",
+        correctAnswer = "Seluruh dunia / global",
+        audioToSpeak = "全球",
+        pictureOptions = listOf(
+            PictureOption("u75_s2_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u75_s2_p2_q3_pc1_opt2", "Seluruh dunia / global", "", R.drawable.art_tour_travel, true),
+            PictureOption("u75_s2_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u75_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u75_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

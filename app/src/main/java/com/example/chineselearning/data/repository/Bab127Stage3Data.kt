@@ -42,6 +42,22 @@ val bab127Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u127_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "抽",
+        targetPinyin = "chōu",
+        targetTranslation = "menarik keluar; merokok",
+        correctAnswer = "menarik keluar; merokok",
+        audioToSpeak = "抽",
+        pictureOptions = listOf(
+            PictureOption("u127_s3_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u127_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u127_s3_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u127_s3_p1_q3_pc1_opt4", "menarik keluar; merokok", "", R.drawable.art_pos_out, true)
+        )
+    ),
+    Exercise(
         id = "u127_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab127Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u127_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "抓",
+        targetPinyin = "zhuā",
+        targetTranslation = "meraih, menangkap",
+        correctAnswer = "meraih, menangkap",
+        audioToSpeak = "抓",
+        pictureOptions = listOf(
+            PictureOption("u127_s3_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u127_s3_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u127_s3_p2_q3_pc1_opt3", "meraih, menangkap", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u127_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u127_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

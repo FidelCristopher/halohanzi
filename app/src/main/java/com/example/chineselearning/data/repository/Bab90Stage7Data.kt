@@ -158,6 +158,22 @@ val bab90Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u90_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "眼前",
+        targetPinyin = "yǎnqián",
+        targetTranslation = "Di depan mata",
+        correctAnswer = "Di depan mata",
+        audioToSpeak = "眼前",
+        pictureOptions = listOf(
+            PictureOption("u90_s7_p2_q2_pc1_opt1", "Di depan mata", "", R.drawable.art_pos_front, true),
+            PictureOption("u90_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u90_s7_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u90_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u90_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

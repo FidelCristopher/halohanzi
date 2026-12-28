@@ -42,6 +42,22 @@ val bab161Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u161_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亏",
+        targetPinyin = "kuī",
+        targetTranslation = "Rugi / merugi",
+        correctAnswer = "Rugi / merugi",
+        audioToSpeak = "亏",
+        pictureOptions = listOf(
+            PictureOption("u161_s3_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u161_s3_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u161_s3_p1_q3_pc1_opt3", "Rugi / merugi", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u161_s3_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u161_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab161Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u161_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "利润",
+        targetPinyin = "lìrùn",
+        targetTranslation = "Laba / keuntungan",
+        correctAnswer = "Laba / keuntungan",
+        audioToSpeak = "利润",
+        pictureOptions = listOf(
+            PictureOption("u161_s3_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u161_s3_p2_q3_pc1_opt2", "Laba / keuntungan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u161_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u161_s3_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u161_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

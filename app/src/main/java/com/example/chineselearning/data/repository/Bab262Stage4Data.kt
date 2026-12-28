@@ -42,6 +42,38 @@ val bab262Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u262_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "母语",
+        targetPinyin = "mǔyǔ",
+        targetTranslation = "bahasa ibu",
+        correctAnswer = "bahasa ibu",
+        audioToSpeak = "母语",
+        pictureOptions = listOf(
+            PictureOption("u262_s4_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u262_s4_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u262_s4_p1_q3_pc1_opt3", "bahasa ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u262_s4_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        targetTranslation = "tertulis / ragam tulisan",
+        correctAnswer = "tertulis / ragam tulisan",
+        audioToSpeak = "书面",
+        pictureOptions = listOf(
+            PictureOption("u262_s4_p1_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u262_s4_p1_q3_pc2_opt2", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u262_s4_p1_q3_pc2_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u262_s4_p1_q3_pc2_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u262_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab262Stage4Part2Exercises = listOf(
             PictureOption("u262_s4_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u262_s4_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u262_s4_p2_p2_4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "母语",
+        targetPinyin = "mǔyǔ",
+        targetTranslation = "bahasa ibu",
+        correctAnswer = "bahasa ibu",
+        audioToSpeak = "母语",
+        pictureOptions = listOf(
+            PictureOption("u262_s4_p2_q3_pc1_opt1", "bahasa ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u262_s4_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u262_s4_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u262_s4_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书面",
+        targetPinyin = "shūmiàn",
+        targetTranslation = "tertulis / ragam tulisan",
+        correctAnswer = "tertulis / ragam tulisan",
+        audioToSpeak = "书面",
+        pictureOptions = listOf(
+            PictureOption("u262_s4_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u262_s4_p2_q3_pc2_opt2", "tertulis / ragam tulisan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u262_s4_p2_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u262_s4_p2_q3_pc2_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

@@ -158,6 +158,22 @@ val bab122Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u122_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "省份",
+        targetPinyin = "shěngfèn",
+        targetTranslation = "Provinsi",
+        correctAnswer = "Provinsi",
+        audioToSpeak = "省份",
+        pictureOptions = listOf(
+            PictureOption("u122_s8_p2_q2_pc1_opt1", "Provinsi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u122_s8_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u122_s8_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u122_s8_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u122_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab222Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u222_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "能量",
+        targetPinyin = "néngliàng",
+        targetTranslation = "energi / tenaga",
+        correctAnswer = "energi / tenaga",
+        audioToSpeak = "能量",
+        pictureOptions = listOf(
+            PictureOption("u222_s3_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u222_s3_p1_q3_pc1_opt2", "energi / tenaga", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u222_s3_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u222_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u222_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab222Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u222_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "节能",
+        targetPinyin = "jiénéng",
+        targetTranslation = "hemat energi",
+        correctAnswer = "hemat energi",
+        audioToSpeak = "节能",
+        pictureOptions = listOf(
+            PictureOption("u222_s3_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u222_s3_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u222_s3_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u222_s3_p2_q3_pc1_opt4", "hemat energi", "", R.drawable.art_digi_internet, true)
+        )
+    ),
     Exercise(
         id = "u222_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

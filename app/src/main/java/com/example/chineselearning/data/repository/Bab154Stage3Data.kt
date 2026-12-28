@@ -42,6 +42,22 @@ val bab154Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u154_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "超级",
+        targetPinyin = "chāojí",
+        targetTranslation = "Super / sangat",
+        correctAnswer = "Super / sangat",
+        audioToSpeak = "超级",
+        pictureOptions = listOf(
+            PictureOption("u154_s3_p1_q3_pc1_opt1", "Super / sangat", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u154_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u154_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u154_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab154Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u154_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "级",
+        targetPinyin = "jí",
+        targetTranslation = "Tingkat / level",
+        correctAnswer = "Tingkat / level",
+        audioToSpeak = "级",
+        pictureOptions = listOf(
+            PictureOption("u154_s3_p2_q3_pc1_opt1", "Tingkat / level", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s3_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u154_s3_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u154_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u154_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

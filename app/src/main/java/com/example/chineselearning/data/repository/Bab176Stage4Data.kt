@@ -42,6 +42,22 @@ val bab176Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u176_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早晚",
+        targetPinyin = "zǎowǎn",
+        targetTranslation = "pagi dan malam",
+        correctAnswer = "pagi dan malam",
+        audioToSpeak = "早晚",
+        pictureOptions = listOf(
+            PictureOption("u176_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u176_s4_p1_q3_pc1_opt2", "pagi dan malam", "", R.drawable.art_time_clock, true),
+            PictureOption("u176_s4_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u176_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u176_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab176Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u176_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "期间",
+        targetPinyin = "qījiān",
+        targetTranslation = "selama, periode",
+        correctAnswer = "selama, periode",
+        audioToSpeak = "期间",
+        pictureOptions = listOf(
+            PictureOption("u176_s4_p2_q3_pc1_opt1", "selama, periode", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u176_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u176_s4_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u176_s4_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u176_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab52Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u52_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "把",
+        targetPinyin = "bǎ",
+        targetTranslation = "partikel disposisi bǎ",
+        correctAnswer = "partikel disposisi bǎ",
+        audioToSpeak = "把",
+        pictureOptions = listOf(
+            PictureOption("u52_s2_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u52_s2_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u52_s2_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u52_s2_p1_q3_pc1_opt4", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
+        id = "u52_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "被",
+        targetPinyin = "bèi",
+        targetTranslation = "oleh (penanda pasif)",
+        correctAnswer = "oleh (penanda pasif)",
+        audioToSpeak = "被",
+        pictureOptions = listOf(
+            PictureOption("u52_s2_p1_q3_pc2_opt1", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u52_s2_p1_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u52_s2_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u52_s2_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u52_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab52Stage2Part2Exercises = listOf(
             PictureOption("u52_s2_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u52_s2_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u52_s2_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "把",
+        targetPinyin = "bǎ",
+        targetTranslation = "partikel disposisi bǎ",
+        correctAnswer = "partikel disposisi bǎ",
+        audioToSpeak = "把",
+        pictureOptions = listOf(
+            PictureOption("u52_s2_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u52_s2_p2_q3_pc1_opt2", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u52_s2_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u52_s2_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "被",
+        targetPinyin = "bèi",
+        targetTranslation = "oleh (penanda pasif)",
+        correctAnswer = "oleh (penanda pasif)",
+        audioToSpeak = "被",
+        pictureOptions = listOf(
+            PictureOption("u52_s2_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u52_s2_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u52_s2_p2_q3_pc2_opt3", "oleh (penanda pasif)", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u52_s2_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

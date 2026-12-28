@@ -42,6 +42,22 @@ val bab91Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u91_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "京剧",
+        targetPinyin = "jīngjù",
+        targetTranslation = "Opera Peking",
+        correctAnswer = "Opera Peking",
+        audioToSpeak = "京剧",
+        pictureOptions = listOf(
+            PictureOption("u91_s1_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u91_s1_p1_q3_pc1_opt2", "Opera Peking", "", R.drawable.art_art_actor, true),
+            PictureOption("u91_s1_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u91_s1_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u91_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab91Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u91_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电视剧",
+        targetPinyin = "diànshìjù",
+        targetTranslation = "Serial TV / drama TV",
+        correctAnswer = "Serial TV / drama TV",
+        audioToSpeak = "电视剧",
+        pictureOptions = listOf(
+            PictureOption("u91_s1_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u91_s1_p2_q3_pc1_opt2", "Serial TV / drama TV", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u91_s1_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u91_s1_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u91_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

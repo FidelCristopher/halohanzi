@@ -158,6 +158,22 @@ val bab121Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u121_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "个别",
+        targetPinyin = "gèbié",
+        targetTranslation = "Beberapa / sebagian kecil",
+        correctAnswer = "Beberapa / sebagian kecil",
+        audioToSpeak = "个别",
+        pictureOptions = listOf(
+            PictureOption("u121_s8_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u121_s8_p2_q2_pc1_opt2", "Beberapa / sebagian kecil", "", R.drawable.art_person_single, true),
+            PictureOption("u121_s8_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u121_s8_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u121_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

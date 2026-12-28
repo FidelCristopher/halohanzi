@@ -42,6 +42,22 @@ val bab133Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u133_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "首次",
+        targetPinyin = "shǒucì",
+        targetTranslation = "pertama kali",
+        correctAnswer = "pertama kali",
+        audioToSpeak = "首次",
+        pictureOptions = listOf(
+            PictureOption("u133_s6_p1_q3_pc1_opt1", "pertama kali", "", R.drawable.art_pos_front, true),
+            PictureOption("u133_s6_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u133_s6_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u133_s6_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u133_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab133Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u133_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预防",
+        targetPinyin = "yùfáng",
+        targetTranslation = "mencegah",
+        correctAnswer = "mencegah",
+        audioToSpeak = "预防",
+        pictureOptions = listOf(
+            PictureOption("u133_s6_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u133_s6_p2_q3_pc1_opt2", "mencegah", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u133_s6_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u133_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u133_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

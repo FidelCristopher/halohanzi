@@ -158,6 +158,22 @@ val bab110Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u110_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "如同",
+        targetPinyin = "rútóng",
+        targetTranslation = "Bagaikan / seperti",
+        correctAnswer = "Bagaikan / seperti",
+        audioToSpeak = "如同",
+        pictureOptions = listOf(
+            PictureOption("u110_s6_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u110_s6_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u110_s6_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u110_s6_p2_q2_pc1_opt4", "Bagaikan / seperti", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
         id = "u110_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

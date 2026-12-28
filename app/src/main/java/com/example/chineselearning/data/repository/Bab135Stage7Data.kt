@@ -158,6 +158,22 @@ val bab135Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u135_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "非洲",
+        targetPinyin = "Fēizhōu",
+        targetTranslation = "Afrika",
+        correctAnswer = "Afrika",
+        audioToSpeak = "非洲",
+        pictureOptions = listOf(
+            PictureOption("u135_s7_p2_q2_pc1_opt1", "Afrika", "", R.drawable.art_tour_travel, true),
+            PictureOption("u135_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u135_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u135_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u135_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

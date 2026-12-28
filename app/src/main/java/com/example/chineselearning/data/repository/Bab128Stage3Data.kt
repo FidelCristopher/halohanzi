@@ -42,6 +42,22 @@ val bab128Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u128_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不符",
+        targetPinyin = "bùfú",
+        targetTranslation = "tidak sesuai",
+        correctAnswer = "tidak sesuai",
+        audioToSpeak = "不符",
+        pictureOptions = listOf(
+            PictureOption("u128_s3_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u128_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s3_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u128_s3_p1_q3_pc1_opt4", "tidak sesuai", "", R.drawable.art_gram_compare_scale, true)
+        )
+    ),
+    Exercise(
         id = "u128_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab128Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u128_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不足",
+        targetPinyin = "bùzú",
+        targetTranslation = "kurang, tidak cukup",
+        correctAnswer = "kurang, tidak cukup",
+        audioToSpeak = "不足",
+        pictureOptions = listOf(
+            PictureOption("u128_s3_p2_q3_pc1_opt1", "kurang, tidak cukup", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u128_s3_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u128_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u128_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u128_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab118Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u118_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "贡献",
+        targetPinyin = "gòngxiàn",
+        targetTranslation = "Kontribusi / menyumbang",
+        correctAnswer = "Kontribusi / menyumbang",
+        audioToSpeak = "贡献",
+        pictureOptions = listOf(
+            PictureOption("u118_s7_p2_q2_pc1_opt1", "Kontribusi / menyumbang", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u118_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u118_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u118_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u118_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

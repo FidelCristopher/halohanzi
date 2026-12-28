@@ -42,6 +42,22 @@ val bab205Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u205_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "口头",
+        targetPinyin = "kǒutóu",
+        targetTranslation = "lisan / secara verbal",
+        correctAnswer = "lisan / secara verbal",
+        audioToSpeak = "口头",
+        pictureOptions = listOf(
+            PictureOption("u205_s4_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u205_s4_p1_q3_pc1_opt2", "lisan / secara verbal", "", R.drawable.art_body_mouth, true),
+            PictureOption("u205_s4_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u205_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u205_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab205Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u205_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面子",
+        targetPinyin = "miànzi",
+        targetTranslation = "muka / gengsi / kehormatan",
+        correctAnswer = "muka / gengsi / kehormatan",
+        audioToSpeak = "面子",
+        pictureOptions = listOf(
+            PictureOption("u205_s4_p2_q3_pc1_opt1", "muka / gengsi / kehormatan", "", R.drawable.art_body_face, true),
+            PictureOption("u205_s4_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u205_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u205_s4_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u205_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

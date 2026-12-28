@@ -42,6 +42,22 @@ val bab215Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u215_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "结尾",
+        targetPinyin = "jiéwěi",
+        targetTranslation = "akhir / penutup cerita",
+        correctAnswer = "akhir / penutup cerita",
+        audioToSpeak = "结尾",
+        pictureOptions = listOf(
+            PictureOption("u215_s4_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u215_s4_p1_q3_pc1_opt2", "akhir / penutup cerita", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u215_s4_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u215_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u215_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab215Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u215_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "诞生",
+        targetPinyin = "dànshēng",
+        targetTranslation = "lahir / tercipta",
+        correctAnswer = "lahir / tercipta",
+        audioToSpeak = "诞生",
+        pictureOptions = listOf(
+            PictureOption("u215_s4_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u215_s4_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u215_s4_p2_q3_pc1_opt3", "lahir / tercipta", "", R.drawable.art_person_murid, true),
+            PictureOption("u215_s4_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u215_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

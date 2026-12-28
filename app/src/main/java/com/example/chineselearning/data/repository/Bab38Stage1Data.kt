@@ -42,6 +42,38 @@ val bab38Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u38_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高铁",
+        targetPinyin = "gāotiě",
+        targetTranslation = "kereta cepat",
+        correctAnswer = "kereta cepat",
+        audioToSpeak = "高铁",
+        pictureOptions = listOf(
+            PictureOption("u38_s1_p1_q3_pc1_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u38_s1_p1_q3_pc1_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s1_p1_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u38_s1_p1_q3_pc1_opt4", "kereta cepat", "", R.drawable.art_gram_speedometer, true)
+        )
+    ),
+    Exercise(
+        id = "u38_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "船",
+        targetPinyin = "chuán",
+        targetTranslation = "kapal / perahu",
+        correctAnswer = "kapal / perahu",
+        audioToSpeak = "船",
+        pictureOptions = listOf(
+            PictureOption("u38_s1_p1_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u38_s1_p1_q3_pc2_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u38_s1_p1_q3_pc2_opt3", "kapal / perahu", "", R.drawable.art_sport_swim, true),
+            PictureOption("u38_s1_p1_q3_pc2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+        )
+    ),
+    Exercise(
         id = "u38_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab38Stage1Part2Exercises = listOf(
             PictureOption("u38_s1_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u38_s1_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u38_s1_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
+        id = "u38_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "汽车",
+        targetPinyin = "qìchē",
+        targetTranslation = "mobil",
+        correctAnswer = "mobil",
+        audioToSpeak = "汽车",
+        pictureOptions = listOf(
+            PictureOption("u38_s1_p2_q3_pc1_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u38_s1_p2_q3_pc1_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u38_s1_p2_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u38_s1_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u38_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "船",
+        targetPinyin = "chuán",
+        targetTranslation = "kapal / perahu",
+        correctAnswer = "kapal / perahu",
+        audioToSpeak = "船",
+        pictureOptions = listOf(
+            PictureOption("u38_s1_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u38_s1_p2_q3_pc2_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u38_s1_p2_q3_pc2_opt3", "kapal / perahu", "", R.drawable.art_sport_swim, true),
+            PictureOption("u38_s1_p2_q3_pc2_opt4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

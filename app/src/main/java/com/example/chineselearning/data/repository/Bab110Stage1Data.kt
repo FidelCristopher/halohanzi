@@ -42,6 +42,22 @@ val bab110Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u110_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亲朋好友",
+        targetPinyin = "qīnpéng hǎoyǒu",
+        targetTranslation = "Sanak saudara dan sahabat",
+        correctAnswer = "Sanak saudara dan sahabat",
+        audioToSpeak = "亲朋好友",
+        pictureOptions = listOf(
+            PictureOption("u110_s1_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u110_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u110_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u110_s1_p1_q3_pc1_opt4", "Sanak saudara dan sahabat", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
         id = "u110_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab110Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u110_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亲",
+        targetPinyin = "qīn",
+        targetTranslation = "Akrab / mencium / kerabat",
+        correctAnswer = "Akrab / mencium / kerabat",
+        audioToSpeak = "亲",
+        pictureOptions = listOf(
+            PictureOption("u110_s1_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u110_s1_p2_q3_pc1_opt2", "Akrab / mencium / kerabat", "", R.drawable.art_rel_couple, true),
+            PictureOption("u110_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u110_s1_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u110_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

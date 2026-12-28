@@ -42,6 +42,38 @@ val bab258Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u258_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "书画",
+        targetPinyin = "shūhuà",
+        targetTranslation = "kaligrafi dan lukisan",
+        correctAnswer = "kaligrafi dan lukisan",
+        audioToSpeak = "书画",
+        pictureOptions = listOf(
+            PictureOption("u258_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u258_s1_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s1_p1_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u258_s1_p1_q3_pc1_opt4", "kaligrafi dan lukisan", "", R.drawable.art_hobby_painting, true)
+        )
+    ),
+    Exercise(
+        id = "u258_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "创意",
+        targetPinyin = "chuàngyì",
+        targetTranslation = "kreativitas / ide kreatif",
+        correctAnswer = "kreativitas / ide kreatif",
+        audioToSpeak = "创意",
+        pictureOptions = listOf(
+            PictureOption("u258_s1_p1_q3_pc2_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u258_s1_p1_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u258_s1_p1_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p1_q3_pc2_opt4", "kreativitas / ide kreatif", "", R.drawable.art_action_think, true)
+        )
+    ),
+    Exercise(
         id = "u258_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab258Stage1Part2Exercises = listOf(
             PictureOption("u258_s1_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u258_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u258_s1_p2_p2_4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "绘画",
+        targetPinyin = "huìhuà",
+        targetTranslation = "seni lukis / melukis",
+        correctAnswer = "seni lukis / melukis",
+        audioToSpeak = "绘画",
+        pictureOptions = listOf(
+            PictureOption("u258_s1_p2_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u258_s1_p2_q3_pc1_opt2", "seni lukis / melukis", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u258_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u258_s1_p2_q3_pc1_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "创意",
+        targetPinyin = "chuàngyì",
+        targetTranslation = "kreativitas / ide kreatif",
+        correctAnswer = "kreativitas / ide kreatif",
+        audioToSpeak = "创意",
+        pictureOptions = listOf(
+            PictureOption("u258_s1_p2_q3_pc2_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u258_s1_p2_q3_pc2_opt2", "kreativitas / ide kreatif", "", R.drawable.art_action_think, true),
+            PictureOption("u258_s1_p2_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s1_p2_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(

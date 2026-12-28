@@ -42,6 +42,22 @@ val bab80Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u80_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "力气",
+        targetPinyin = "lìqi",
+        targetTranslation = "Tenaga fisik",
+        correctAnswer = "Tenaga fisik",
+        audioToSpeak = "力气",
+        pictureOptions = listOf(
+            PictureOption("u80_s2_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u80_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u80_s2_p1_q3_pc1_opt3", "Tenaga fisik", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u80_s2_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u80_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab80Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u80_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "加油",
+        targetPinyin = "jiāyóu",
+        targetTranslation = "Isi BBM / semangat",
+        correctAnswer = "Isi BBM / semangat",
+        audioToSpeak = "加油",
+        pictureOptions = listOf(
+            PictureOption("u80_s2_p2_q3_pc1_opt1", "Isi BBM / semangat", "", R.drawable.art_expr_cheer_yay, true),
+            PictureOption("u80_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u80_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u80_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

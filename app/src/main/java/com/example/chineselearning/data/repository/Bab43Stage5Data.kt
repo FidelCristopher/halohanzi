@@ -42,6 +42,38 @@ val bab43Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u43_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网站",
+        targetPinyin = "wǎngzhàn",
+        targetTranslation = "situs web",
+        correctAnswer = "situs web",
+        audioToSpeak = "网站",
+        pictureOptions = listOf(
+            PictureOption("u43_s5_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u43_s5_p1_q3_pc1_opt2", "situs web", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u43_s5_p1_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电子书",
+        targetPinyin = "diànzǐshū",
+        targetTranslation = "buku elektronik",
+        correctAnswer = "buku elektronik",
+        audioToSpeak = "电子书",
+        pictureOptions = listOf(
+            PictureOption("u43_s5_p1_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u43_s5_p1_q3_pc2_opt2", "buku elektronik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u43_s5_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u43_s5_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u43_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab43Stage5Part2Exercises = listOf(
             PictureOption("u43_s5_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u43_s5_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u43_s5_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
+        id = "u43_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网站",
+        targetPinyin = "wǎngzhàn",
+        targetTranslation = "situs web",
+        correctAnswer = "situs web",
+        audioToSpeak = "网站",
+        pictureOptions = listOf(
+            PictureOption("u43_s5_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u43_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u43_s5_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u43_s5_p2_q3_pc1_opt4", "situs web", "", R.drawable.art_digi_internet, true)
+        )
+    ),
+    Exercise(
+        id = "u43_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电子书",
+        targetPinyin = "diànzǐshū",
+        targetTranslation = "buku elektronik",
+        correctAnswer = "buku elektronik",
+        audioToSpeak = "电子书",
+        pictureOptions = listOf(
+            PictureOption("u43_s5_p2_q3_pc2_opt1", "buku elektronik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u43_s5_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u43_s5_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u43_s5_p2_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

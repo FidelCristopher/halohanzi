@@ -42,6 +42,22 @@ val bab145Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u145_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "光明",
+        targetPinyin = "guāngmíng",
+        targetTranslation = "terang, cerah",
+        correctAnswer = "terang, cerah",
+        audioToSpeak = "光明",
+        pictureOptions = listOf(
+            PictureOption("u145_s1_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u145_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u145_s1_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u145_s1_p1_q3_pc1_opt4", "terang, cerah", "", R.drawable.art_sun_morning, true)
+        )
+    ),
+    Exercise(
         id = "u145_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab145Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u145_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "光线",
+        targetPinyin = "guāngxiàn",
+        targetTranslation = "cahaya, sinar",
+        correctAnswer = "cahaya, sinar",
+        audioToSpeak = "光线",
+        pictureOptions = listOf(
+            PictureOption("u145_s1_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u145_s1_p2_q3_pc1_opt2", "cahaya, sinar", "", R.drawable.art_sun_morning, true),
+            PictureOption("u145_s1_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u145_s1_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u145_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

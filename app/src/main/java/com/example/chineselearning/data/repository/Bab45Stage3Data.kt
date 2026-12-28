@@ -42,6 +42,38 @@ val bab45Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u45_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "病人",
+        targetPinyin = "bìngrén",
+        targetTranslation = "pasien / orang sakit",
+        correctAnswer = "pasien / orang sakit",
+        audioToSpeak = "病人",
+        pictureOptions = listOf(
+            PictureOption("u45_s3_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u45_s3_p1_q3_pc1_opt2", "pasien / orang sakit", "", R.drawable.art_person_single, true),
+            PictureOption("u45_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u45_s3_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u45_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "住院",
+        targetPinyin = "zhùyuàn",
+        targetTranslation = "rawat inap",
+        correctAnswer = "rawat inap",
+        audioToSpeak = "住院",
+        pictureOptions = listOf(
+            PictureOption("u45_s3_p1_q3_pc2_opt1", "rawat inap", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u45_s3_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u45_s3_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u45_s3_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u45_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab45Stage3Part2Exercises = listOf(
             PictureOption("u45_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u45_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u45_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u45_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "病人",
+        targetPinyin = "bìngrén",
+        targetTranslation = "pasien / orang sakit",
+        correctAnswer = "pasien / orang sakit",
+        audioToSpeak = "病人",
+        pictureOptions = listOf(
+            PictureOption("u45_s3_p2_q3_pc1_opt1", "pasien / orang sakit", "", R.drawable.art_person_single, true),
+            PictureOption("u45_s3_p2_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u45_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u45_s3_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u45_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "住院",
+        targetPinyin = "zhùyuàn",
+        targetTranslation = "rawat inap",
+        correctAnswer = "rawat inap",
+        audioToSpeak = "住院",
+        pictureOptions = listOf(
+            PictureOption("u45_s3_p2_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u45_s3_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u45_s3_p2_q3_pc2_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u45_s3_p2_q3_pc2_opt4", "rawat inap", "", R.drawable.art_med_bed_rest, true)
         )
     ),
     Exercise(

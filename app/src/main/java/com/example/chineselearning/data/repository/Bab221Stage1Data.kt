@@ -42,6 +42,22 @@ val bab221Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u221_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "绿化",
+        targetPinyin = "lǜhuà",
+        targetTranslation = "penghijauan",
+        correctAnswer = "penghijauan",
+        audioToSpeak = "绿化",
+        pictureOptions = listOf(
+            PictureOption("u221_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u221_s1_p1_q3_pc1_opt2", "penghijauan", "", R.drawable.art_eco_recycle, true),
+            PictureOption("u221_s1_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u221_s1_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u221_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab221Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u221_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生态",
+        targetPinyin = "shēngtài",
+        targetTranslation = "ekologi / ekosistem",
+        correctAnswer = "ekologi / ekosistem",
+        audioToSpeak = "生态",
+        pictureOptions = listOf(
+            PictureOption("u221_s1_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u221_s1_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u221_s1_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u221_s1_p2_q3_pc1_opt4", "ekologi / ekosistem", "", R.drawable.art_eco_recycle, true)
+        )
+    ),
     Exercise(
         id = "u221_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

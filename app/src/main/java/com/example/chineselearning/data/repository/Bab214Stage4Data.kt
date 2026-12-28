@@ -42,6 +42,22 @@ val bab214Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u214_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "服用",
+        targetPinyin = "fúyòng",
+        targetTranslation = "meminum / mengonsumsi (obat)",
+        correctAnswer = "meminum / mengonsumsi (obat)",
+        audioToSpeak = "服用",
+        pictureOptions = listOf(
+            PictureOption("u214_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u214_s4_p1_q3_pc1_opt2", "meminum / mengonsumsi (obat)", "", R.drawable.art_action_drink, true),
+            PictureOption("u214_s4_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u214_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u214_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab214Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u214_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "服",
+        targetPinyin = "fú",
+        targetTranslation = "kagum / tunduk / minum obat",
+        correctAnswer = "kagum / tunduk / minum obat",
+        audioToSpeak = "服",
+        pictureOptions = listOf(
+            PictureOption("u214_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u214_s4_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u214_s4_p2_q3_pc1_opt3", "kagum / tunduk / minum obat", "", R.drawable.art_action_drink, true),
+            PictureOption("u214_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u214_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

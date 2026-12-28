@@ -158,6 +158,22 @@ val bab170Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u170_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "立即",
+        targetPinyin = "lìjí",
+        targetTranslation = "Segera / langsung",
+        correctAnswer = "Segera / langsung",
+        audioToSpeak = "立即",
+        pictureOptions = listOf(
+            PictureOption("u170_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u170_s7_p2_q2_pc1_opt2", "Segera / langsung", "", R.drawable.art_cal_today, true),
+            PictureOption("u170_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u170_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u170_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab208Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u208_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打卡",
+        targetPinyin = "dǎkǎ",
+        targetTranslation = "absen / check-in tempat hits",
+        correctAnswer = "absen / check-in tempat hits",
+        audioToSpeak = "打卡",
+        pictureOptions = listOf(
+            PictureOption("u208_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u208_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u208_s6_p1_q3_pc1_opt3", "absen / check-in tempat hits", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u208_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u208_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab208Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u208_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "昂贵",
+        targetPinyin = "ángguì",
+        targetTranslation = "mahal sekali",
+        correctAnswer = "mahal sekali",
+        audioToSpeak = "昂贵",
+        pictureOptions = listOf(
+            PictureOption("u208_s6_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u208_s6_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u208_s6_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u208_s6_p2_q3_pc1_opt4", "mahal sekali", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
     Exercise(
         id = "u208_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

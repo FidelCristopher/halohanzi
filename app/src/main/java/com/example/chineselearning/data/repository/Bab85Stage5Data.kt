@@ -158,6 +158,22 @@ val bab85Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u85_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "农村",
+        targetPinyin = "nóngcūn",
+        targetTranslation = "Pedesaan",
+        correctAnswer = "Pedesaan",
+        audioToSpeak = "农村",
+        pictureOptions = listOf(
+            PictureOption("u85_s5_p2_q2_pc1_opt1", "Pedesaan", "", R.drawable.art_fam_home, true),
+            PictureOption("u85_s5_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u85_s5_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u85_s5_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u85_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

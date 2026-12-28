@@ -158,6 +158,22 @@ val bab138Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u138_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "熬夜",
+        targetPinyin = "áoyè",
+        targetTranslation = "begadang",
+        correctAnswer = "begadang",
+        audioToSpeak = "熬夜",
+        pictureOptions = listOf(
+            PictureOption("u138_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u138_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u138_s7_p2_q2_pc1_opt3", "begadang", "", R.drawable.art_time_clock, true),
+            PictureOption("u138_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u138_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

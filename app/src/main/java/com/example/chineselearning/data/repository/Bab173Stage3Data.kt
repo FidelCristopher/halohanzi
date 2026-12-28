@@ -42,6 +42,22 @@ val bab173Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u173_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "剧场",
+        targetPinyin = "jùchǎng",
+        targetTranslation = "Gedung teater",
+        correctAnswer = "Gedung teater",
+        audioToSpeak = "剧场",
+        pictureOptions = listOf(
+            PictureOption("u173_s3_p1_q3_pc1_opt1", "Gedung teater", "", R.drawable.art_art_actor, true),
+            PictureOption("u173_s3_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u173_s3_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u173_s3_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u173_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab173Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u173_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "戏剧",
+        targetPinyin = "xìjù",
+        targetTranslation = "Drama / teater",
+        correctAnswer = "Drama / teater",
+        audioToSpeak = "戏剧",
+        pictureOptions = listOf(
+            PictureOption("u173_s3_p2_q3_pc1_opt1", "Drama / teater", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u173_s3_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u173_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u173_s3_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u173_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

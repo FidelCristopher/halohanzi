@@ -158,6 +158,22 @@ val bab187Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u187_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "毫不",
+        targetPinyin = "háobù",
+        targetTranslation = "sama sekali tidak",
+        correctAnswer = "sama sekali tidak",
+        audioToSpeak = "毫不",
+        pictureOptions = listOf(
+            PictureOption("u187_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u187_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u187_s7_p2_q2_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u187_s7_p2_q2_pc1_opt4", "sama sekali tidak", "", R.drawable.art_fam_home, true)
+        )
+    ),
+    Exercise(
         id = "u187_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

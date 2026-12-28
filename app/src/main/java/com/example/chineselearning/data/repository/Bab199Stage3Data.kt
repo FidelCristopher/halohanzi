@@ -42,6 +42,22 @@ val bab199Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u199_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分级",
+        targetPinyin = "fēnjí",
+        targetTranslation = "membagi tingkatan",
+        correctAnswer = "membagi tingkatan",
+        audioToSpeak = "分级",
+        pictureOptions = listOf(
+            PictureOption("u199_s3_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u199_s3_p1_q3_pc1_opt2", "membagi tingkatan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u199_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u199_s3_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u199_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab199Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u199_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规划",
+        targetPinyin = "guīhuà",
+        targetTranslation = "perencanaan / merancang",
+        correctAnswer = "perencanaan / merancang",
+        audioToSpeak = "规划",
+        pictureOptions = listOf(
+            PictureOption("u199_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u199_s3_p2_q3_pc1_opt2", "perencanaan / merancang", "", R.drawable.art_target_goal, true),
+            PictureOption("u199_s3_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u199_s3_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u199_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

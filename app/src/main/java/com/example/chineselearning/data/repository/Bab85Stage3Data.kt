@@ -42,6 +42,22 @@ val bab85Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u85_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "区",
+        targetPinyin = "qū",
+        targetTranslation = "Distrik / wilayah",
+        correctAnswer = "Distrik / wilayah",
+        audioToSpeak = "区",
+        pictureOptions = listOf(
+            PictureOption("u85_s3_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u85_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u85_s3_p1_q3_pc1_opt3", "Distrik / wilayah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u85_s3_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u85_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab85Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u85_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "首都",
+        targetPinyin = "shǒudū",
+        targetTranslation = "Ibu kota",
+        correctAnswer = "Ibu kota",
+        audioToSpeak = "首都",
+        pictureOptions = listOf(
+            PictureOption("u85_s3_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u85_s3_p2_q3_pc1_opt2", "Ibu kota", "", R.drawable.art_pos_front, true),
+            PictureOption("u85_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u85_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u85_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

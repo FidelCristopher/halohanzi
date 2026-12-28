@@ -42,6 +42,22 @@ val bab211Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u211_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "养老",
+        targetPinyin = "yǎnglǎo",
+        targetTranslation = "hari tua / pensiun",
+        correctAnswer = "hari tua / pensiun",
+        audioToSpeak = "养老",
+        pictureOptions = listOf(
+            PictureOption("u211_s5_p1_q3_pc1_opt1", "hari tua / pensiun", "", R.drawable.art_fam_home, true),
+            PictureOption("u211_s5_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u211_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u211_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u211_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab211Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u211_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "调节",
+        targetPinyin = "tiáojié",
+        targetTranslation = "mengatur / menyeimbangkan",
+        correctAnswer = "mengatur / menyeimbangkan",
+        audioToSpeak = "调节",
+        pictureOptions = listOf(
+            PictureOption("u211_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u211_s5_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u211_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u211_s5_p2_q3_pc1_opt4", "mengatur / menyeimbangkan", "", R.drawable.art_gram_compare_scale, true)
+        )
+    ),
     Exercise(
         id = "u211_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

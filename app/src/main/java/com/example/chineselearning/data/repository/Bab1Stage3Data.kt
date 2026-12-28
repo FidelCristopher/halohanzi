@@ -42,6 +42,38 @@ val bab1Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u1_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        targetTranslation = "halo",
+        correctAnswer = "halo",
+        audioToSpeak = "你好",
+        pictureOptions = listOf(
+            PictureOption("u1_s3_p1_q3_pc1_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u1_s3_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u1_s3_p1_q3_pc1_opt3", "halo", "", R.drawable.art_expr_hey_oh, true),
+            PictureOption("u1_s3_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        targetTranslation = "Indonesia",
+        correctAnswer = "Indonesia",
+        audioToSpeak = "印度尼西亚",
+        pictureOptions = listOf(
+            PictureOption("u1_s3_p1_q3_pc2_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u1_s3_p1_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u1_s3_p1_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u1_s3_p1_q3_pc2_opt4", "Indonesia", "", R.drawable.art_tour_passport, true)
+        )
+    ),
+    Exercise(
         id = "u1_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab1Stage3Part2Exercises = listOf(
             PictureOption("u1_s3_p2_p2_2", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u1_s3_p2_p2_3", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u1_s3_p2_p2_4", "berenang", "", R.drawable.art_sport_swim, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        targetTranslation = "halo",
+        correctAnswer = "halo",
+        audioToSpeak = "你好",
+        pictureOptions = listOf(
+            PictureOption("u1_s3_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u1_s3_p2_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u1_s3_p2_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u1_s3_p2_q3_pc1_opt4", "halo", "", R.drawable.art_expr_hey_oh, true)
+        )
+    ),
+    Exercise(
+        id = "u1_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        targetTranslation = "Indonesia",
+        correctAnswer = "Indonesia",
+        audioToSpeak = "印度尼西亚",
+        pictureOptions = listOf(
+            PictureOption("u1_s3_p2_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u1_s3_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u1_s3_p2_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u1_s3_p2_q3_pc2_opt4", "Indonesia", "", R.drawable.art_tour_passport, true)
         )
     ),
     Exercise(

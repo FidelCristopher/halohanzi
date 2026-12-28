@@ -42,6 +42,22 @@ val bab126Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u126_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "低头",
+        targetPinyin = "dītóu",
+        targetTranslation = "menundukkan kepala",
+        correctAnswer = "menundukkan kepala",
+        audioToSpeak = "低头",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u126_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u126_s3_p1_q3_pc1_opt3", "menundukkan kepala", "", R.drawable.art_pos_down, true),
+            PictureOption("u126_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u126_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab126Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u126_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牙齿",
+        targetPinyin = "yáchǐ",
+        targetTranslation = "gigi",
+        correctAnswer = "gigi",
+        audioToSpeak = "牙齿",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p2_q3_pc1_opt1", "gigi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u126_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u126_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u126_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u126_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

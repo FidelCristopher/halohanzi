@@ -158,6 +158,22 @@ val bab120Stage3Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u120_s3_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打断",
+        targetPinyin = "dǎduàn",
+        targetTranslation = "Menyela / memutus",
+        correctAnswer = "Menyela / memutus",
+        audioToSpeak = "打断",
+        pictureOptions = listOf(
+            PictureOption("u120_s3_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u120_s3_p2_q2_pc1_opt2", "Menyela / memutus", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u120_s3_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u120_s3_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u120_s3_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

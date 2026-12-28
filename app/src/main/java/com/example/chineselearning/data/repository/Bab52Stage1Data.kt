@@ -42,6 +42,38 @@ val bab52Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u52_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "变成",
+        targetPinyin = "biànchéng",
+        targetTranslation = "berubah menjadi",
+        correctAnswer = "berubah menjadi",
+        audioToSpeak = "变成",
+        pictureOptions = listOf(
+            PictureOption("u52_s1_p1_q3_pc1_opt1", "berubah menjadi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u52_s1_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u52_s1_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u52_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分开",
+        targetPinyin = "fēnkāi",
+        targetTranslation = "memisahkan / berpisah",
+        correctAnswer = "memisahkan / berpisah",
+        audioToSpeak = "分开",
+        pictureOptions = listOf(
+            PictureOption("u52_s1_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u52_s1_p1_q3_pc2_opt2", "memisahkan / berpisah", "", R.drawable.art_nature_flower, true),
+            PictureOption("u52_s1_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u52_s1_p1_q3_pc2_opt4", "tomat", "", R.drawable.art_food_tomato, false)
+        )
+    ),
+    Exercise(
         id = "u52_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab52Stage1Part2Exercises = listOf(
             PictureOption("u52_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u52_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u52_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "把",
+        targetPinyin = "bǎ",
+        targetTranslation = "partikel disposisi bǎ",
+        correctAnswer = "partikel disposisi bǎ",
+        audioToSpeak = "把",
+        pictureOptions = listOf(
+            PictureOption("u52_s1_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u52_s1_p2_q3_pc1_opt2", "partikel disposisi bǎ", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u52_s1_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u52_s1_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分开",
+        targetPinyin = "fēnkāi",
+        targetTranslation = "memisahkan / berpisah",
+        correctAnswer = "memisahkan / berpisah",
+        audioToSpeak = "分开",
+        pictureOptions = listOf(
+            PictureOption("u52_s1_p2_q3_pc2_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u52_s1_p2_q3_pc2_opt2", "memisahkan / berpisah", "", R.drawable.art_nature_flower, true),
+            PictureOption("u52_s1_p2_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u52_s1_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

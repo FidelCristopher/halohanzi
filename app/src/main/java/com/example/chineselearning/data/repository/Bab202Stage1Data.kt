@@ -42,6 +42,22 @@ val bab202Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u202_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聚集",
+        targetPinyin = "jùjí",
+        targetTranslation = "berkumpul / memusat",
+        correctAnswer = "berkumpul / memusat",
+        audioToSpeak = "聚集",
+        pictureOptions = listOf(
+            PictureOption("u202_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u202_s1_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u202_s1_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u202_s1_p1_q3_pc1_opt4", "berkumpul / memusat", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
+    Exercise(
         id = "u202_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab202Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u202_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "流动",
+        targetPinyin = "liúdòng",
+        targetTranslation = "mengalir / berpindah-pindah",
+        correctAnswer = "mengalir / berpindah-pindah",
+        audioToSpeak = "流动",
+        pictureOptions = listOf(
+            PictureOption("u202_s1_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u202_s1_p2_q3_pc1_opt2", "mengalir / berpindah-pindah", "", R.drawable.art_trans_go, true),
+            PictureOption("u202_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u202_s1_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u202_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

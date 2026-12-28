@@ -42,6 +42,22 @@ val bab145Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u145_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "白",
+        targetPinyin = "bái",
+        targetTranslation = "putih; sia-sia",
+        correctAnswer = "putih; sia-sia",
+        audioToSpeak = "白",
+        pictureOptions = listOf(
+            PictureOption("u145_s2_p1_q3_pc1_opt1", "putih; sia-sia", "", R.drawable.art_cal_today, true),
+            PictureOption("u145_s2_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u145_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u145_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u145_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab145Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u145_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暗",
+        targetPinyin = "àn",
+        targetTranslation = "gelap, redup",
+        correctAnswer = "gelap, redup",
+        audioToSpeak = "暗",
+        pictureOptions = listOf(
+            PictureOption("u145_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u145_s2_p2_q3_pc1_opt2", "gelap, redup", "", R.drawable.art_gram_future, true),
+            PictureOption("u145_s2_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u145_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u145_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

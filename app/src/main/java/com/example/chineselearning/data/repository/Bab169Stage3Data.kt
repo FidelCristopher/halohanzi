@@ -42,6 +42,22 @@ val bab169Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u169_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "改善",
+        targetPinyin = "gǎishàn",
+        targetTranslation = "Memperbaiki kondisi",
+        correctAnswer = "Memperbaiki kondisi",
+        audioToSpeak = "改善",
+        pictureOptions = listOf(
+            PictureOption("u169_s3_p1_q3_pc1_opt1", "Memperbaiki kondisi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u169_s3_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u169_s3_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u169_s3_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u169_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab169Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u169_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "改革",
+        targetPinyin = "gǎigé",
+        targetTranslation = "Reformasi / pembaruan",
+        correctAnswer = "Reformasi / pembaruan",
+        audioToSpeak = "改革",
+        pictureOptions = listOf(
+            PictureOption("u169_s3_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u169_s3_p2_q3_pc1_opt2", "Reformasi / pembaruan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u169_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u169_s3_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u169_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

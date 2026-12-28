@@ -42,6 +42,38 @@ val bab232Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u232_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "材质",
+        targetPinyin = "cáizhì",
+        targetTranslation = "bahan dan tekstur",
+        correctAnswer = "bahan dan tekstur",
+        audioToSpeak = "材质",
+        pictureOptions = listOf(
+            PictureOption("u232_s2_p1_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u232_s2_p1_q3_pc1_opt2", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u232_s2_p1_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u232_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "原材料",
+        targetPinyin = "yuáncáiliào",
+        targetTranslation = "bahan mentah",
+        correctAnswer = "bahan mentah",
+        audioToSpeak = "原材料",
+        pictureOptions = listOf(
+            PictureOption("u232_s2_p1_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u232_s2_p1_q3_pc2_opt2", "bahan mentah", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u232_s2_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u232_s2_p1_q3_pc2_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u232_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab232Stage2Part2Exercises = listOf(
             PictureOption("u232_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u232_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u232_s2_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "材质",
+        targetPinyin = "cáizhì",
+        targetTranslation = "bahan dan tekstur",
+        correctAnswer = "bahan dan tekstur",
+        audioToSpeak = "材质",
+        pictureOptions = listOf(
+            PictureOption("u232_s2_p2_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u232_s2_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u232_s2_p2_q3_pc1_opt3", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u232_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
+        id = "u232_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "原材料",
+        targetPinyin = "yuáncáiliào",
+        targetTranslation = "bahan mentah",
+        correctAnswer = "bahan mentah",
+        audioToSpeak = "原材料",
+        pictureOptions = listOf(
+            PictureOption("u232_s2_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u232_s2_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u232_s2_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u232_s2_p2_q3_pc2_opt4", "bahan mentah", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(

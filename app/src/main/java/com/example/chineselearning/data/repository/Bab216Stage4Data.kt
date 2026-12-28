@@ -42,6 +42,22 @@ val bab216Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u216_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "气质",
+        targetPinyin = "qìzhì",
+        targetTranslation = "aura / pembawaan elegan",
+        correctAnswer = "aura / pembawaan elegan",
+        audioToSpeak = "气质",
+        pictureOptions = listOf(
+            PictureOption("u216_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u216_s4_p1_q3_pc1_opt2", "aura / pembawaan elegan", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u216_s4_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u216_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u216_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab216Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u216_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "化石",
+        targetPinyin = "huàshí",
+        targetTranslation = "fosil",
+        correctAnswer = "fosil",
+        audioToSpeak = "化石",
+        pictureOptions = listOf(
+            PictureOption("u216_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u216_s4_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u216_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u216_s4_p2_q3_pc1_opt4", "fosil", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
     Exercise(
         id = "u216_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

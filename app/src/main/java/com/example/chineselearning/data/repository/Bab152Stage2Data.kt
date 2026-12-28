@@ -42,6 +42,22 @@ val bab152Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u152_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学科",
+        targetPinyin = "xuékē",
+        targetTranslation = "Disiplin ilmu",
+        correctAnswer = "Disiplin ilmu",
+        audioToSpeak = "学科",
+        pictureOptions = listOf(
+            PictureOption("u152_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u152_s2_p1_q3_pc1_opt2", "Disiplin ilmu", "", R.drawable.art_edu_study, true),
+            PictureOption("u152_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u152_s2_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u152_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab152Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u152_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "物理",
+        targetPinyin = "wùlǐ",
+        targetTranslation = "Fisika",
+        correctAnswer = "Fisika",
+        audioToSpeak = "物理",
+        pictureOptions = listOf(
+            PictureOption("u152_s2_p2_q3_pc1_opt1", "Fisika", "", R.drawable.art_edu_study, true),
+            PictureOption("u152_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u152_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u152_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u152_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

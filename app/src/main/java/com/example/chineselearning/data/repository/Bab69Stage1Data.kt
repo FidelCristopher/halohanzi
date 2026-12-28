@@ -42,6 +42,22 @@ val bab69Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u69_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过程",
+        targetPinyin = "guòchéng",
+        targetTranslation = "Proses",
+        correctAnswer = "Proses",
+        audioToSpeak = "过程",
+        pictureOptions = listOf(
+            PictureOption("u69_s1_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u69_s1_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u69_s1_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u69_s1_p1_q3_pc1_opt4", "Proses", "", R.drawable.art_calendar_clock, true)
+        )
+    ),
+    Exercise(
         id = "u69_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab69Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u69_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "办理",
+        targetPinyin = "bànlǐ",
+        targetTranslation = "Mengurus / memproses",
+        correctAnswer = "Mengurus / memproses",
+        audioToSpeak = "办理",
+        pictureOptions = listOf(
+            PictureOption("u69_s1_p2_q3_pc1_opt1", "Mengurus / memproses", "", R.drawable.art_edu_study, true),
+            PictureOption("u69_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u69_s1_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u69_s1_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u69_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

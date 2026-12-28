@@ -42,6 +42,22 @@ val bab128Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u128_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "疼痛",
+        targetPinyin = "téngtòng",
+        targetTranslation = "nyeri, rasa sakit",
+        correctAnswer = "nyeri, rasa sakit",
+        audioToSpeak = "疼痛",
+        pictureOptions = listOf(
+            PictureOption("u128_s1_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u128_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u128_s1_p1_q3_pc1_opt3", "nyeri, rasa sakit", "", R.drawable.art_med_headache, true),
+            PictureOption("u128_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u128_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab128Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u128_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "疾病",
+        targetPinyin = "jíbìng",
+        targetTranslation = "penyakit",
+        correctAnswer = "penyakit",
+        audioToSpeak = "疾病",
+        pictureOptions = listOf(
+            PictureOption("u128_s1_p2_q3_pc1_opt1", "penyakit", "", R.drawable.art_med_headache, true),
+            PictureOption("u128_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u128_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u128_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

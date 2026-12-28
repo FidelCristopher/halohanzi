@@ -42,6 +42,22 @@ val bab133Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u133_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "意外",
+        targetPinyin = "yìwài",
+        targetTranslation = "tak terduga, kecelakaan",
+        correctAnswer = "tak terduga, kecelakaan",
+        audioToSpeak = "意外",
+        pictureOptions = listOf(
+            PictureOption("u133_s1_p1_q3_pc1_opt1", "tak terduga, kecelakaan", "", R.drawable.art_emotion_surprise, true),
+            PictureOption("u133_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u133_s1_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u133_s1_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u133_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab133Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u133_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "事故",
+        targetPinyin = "shìgù",
+        targetTranslation = "kecelakaan, insiden",
+        correctAnswer = "kecelakaan, insiden",
+        audioToSpeak = "事故",
+        pictureOptions = listOf(
+            PictureOption("u133_s1_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u133_s1_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u133_s1_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u133_s1_p2_q3_pc1_opt4", "kecelakaan, insiden", "", R.drawable.art_fam_home, true)
+        )
+    ),
     Exercise(
         id = "u133_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

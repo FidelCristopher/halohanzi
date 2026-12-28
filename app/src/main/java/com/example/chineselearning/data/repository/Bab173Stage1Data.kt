@@ -42,6 +42,22 @@ val bab173Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u173_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "图画",
+        targetPinyin = "túhuà",
+        targetTranslation = "Gambar / lukisan",
+        correctAnswer = "Gambar / lukisan",
+        audioToSpeak = "图画",
+        pictureOptions = listOf(
+            PictureOption("u173_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u173_s1_p1_q3_pc1_opt2", "Gambar / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u173_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u173_s1_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u173_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab173Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u173_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "美术",
+        targetPinyin = "měishù",
+        targetTranslation = "Seni rupa",
+        correctAnswer = "Seni rupa",
+        audioToSpeak = "美术",
+        pictureOptions = listOf(
+            PictureOption("u173_s1_p2_q3_pc1_opt1", "Seni rupa", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u173_s1_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u173_s1_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u173_s1_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u173_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

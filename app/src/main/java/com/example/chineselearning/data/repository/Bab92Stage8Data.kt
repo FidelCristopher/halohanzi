@@ -158,6 +158,22 @@ val bab92Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u92_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其中",
+        targetPinyin = "qízhōng",
+        targetTranslation = "Di antaranya / di dalam",
+        correctAnswer = "Di antaranya / di dalam",
+        audioToSpeak = "其中",
+        pictureOptions = listOf(
+            PictureOption("u92_s8_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u92_s8_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u92_s8_p2_q2_pc1_opt3", "Di antaranya / di dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u92_s8_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u92_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

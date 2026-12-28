@@ -42,6 +42,22 @@ val bab62Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u62_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "做法",
+        targetPinyin = "zuòfǎ",
+        targetTranslation = "Cara / pendekatan",
+        correctAnswer = "Cara / pendekatan",
+        audioToSpeak = "做法",
+        pictureOptions = listOf(
+            PictureOption("u62_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u62_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u62_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u62_s5_p1_q3_pc1_opt4", "Cara / pendekatan", "", R.drawable.art_body_mouth, true)
+        )
+    ),
+    Exercise(
         id = "u62_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab62Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u62_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "研究",
+        targetPinyin = "yánjiū",
+        targetTranslation = "Meneliti / penelitian",
+        correctAnswer = "Meneliti / penelitian",
+        audioToSpeak = "研究",
+        pictureOptions = listOf(
+            PictureOption("u62_s5_p2_q3_pc1_opt1", "Meneliti / penelitian", "", R.drawable.art_edu_study, true),
+            PictureOption("u62_s5_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u62_s5_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u62_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u62_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

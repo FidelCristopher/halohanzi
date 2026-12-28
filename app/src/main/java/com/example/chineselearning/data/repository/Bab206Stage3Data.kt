@@ -42,6 +42,22 @@ val bab206Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u206_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "棉",
+        targetPinyin = "mián",
+        targetTranslation = "kapas / katun",
+        correctAnswer = "kapas / katun",
+        audioToSpeak = "棉",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p1_q3_pc1_opt1", "kapas / katun", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u206_s3_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u206_s3_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u206_s3_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u206_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab206Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u206_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有机",
+        targetPinyin = "yǒujī",
+        targetTranslation = "organik",
+        correctAnswer = "organik",
+        audioToSpeak = "有机",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p2_q3_pc1_opt1", "organik", "", R.drawable.art_tour_airport, true),
+            PictureOption("u206_s3_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u206_s3_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u206_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u206_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

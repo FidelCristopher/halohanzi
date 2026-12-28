@@ -42,6 +42,38 @@ val bab23Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u23_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅游",
+        targetPinyin = "lǚyóu",
+        targetTranslation = "berwisata",
+        correctAnswer = "berwisata",
+        audioToSpeak = "旅游",
+        pictureOptions = listOf(
+            PictureOption("u23_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u23_s6_p1_q3_pc1_opt2", "berwisata", "", R.drawable.art_tour_travel, true),
+            PictureOption("u23_s6_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u23_s6_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
+        id = "u23_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外国",
+        targetPinyin = "wàiguó",
+        targetTranslation = "luar negeri",
+        correctAnswer = "luar negeri",
+        audioToSpeak = "外国",
+        pictureOptions = listOf(
+            PictureOption("u23_s6_p1_q3_pc2_opt1", "luar negeri", "", R.drawable.art_pos_out, true),
+            PictureOption("u23_s6_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u23_s6_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u23_s6_p1_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u23_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab23Stage6Part2Exercises = listOf(
             PictureOption("u23_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u23_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u23_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u23_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅游",
+        targetPinyin = "lǚyóu",
+        targetTranslation = "berwisata",
+        correctAnswer = "berwisata",
+        audioToSpeak = "旅游",
+        pictureOptions = listOf(
+            PictureOption("u23_s6_p2_q3_pc1_opt1", "berwisata", "", R.drawable.art_tour_travel, true),
+            PictureOption("u23_s6_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u23_s6_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u23_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u23_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外国",
+        targetPinyin = "wàiguó",
+        targetTranslation = "luar negeri",
+        correctAnswer = "luar negeri",
+        audioToSpeak = "外国",
+        pictureOptions = listOf(
+            PictureOption("u23_s6_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u23_s6_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u23_s6_p2_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u23_s6_p2_q3_pc2_opt4", "luar negeri", "", R.drawable.art_pos_out, true)
         )
     ),
     Exercise(

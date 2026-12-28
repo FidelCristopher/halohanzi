@@ -158,6 +158,22 @@ val bab213Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u213_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "彩虹",
+        targetPinyin = "cǎihóng",
+        targetTranslation = "pelangi",
+        correctAnswer = "pelangi",
+        audioToSpeak = "彩虹",
+        pictureOptions = listOf(
+            PictureOption("u213_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u213_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u213_s7_p2_q2_pc1_opt3", "pelangi", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u213_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u213_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

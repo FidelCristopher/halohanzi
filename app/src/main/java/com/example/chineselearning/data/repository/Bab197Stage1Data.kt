@@ -42,6 +42,22 @@ val bab197Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u197_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "住宅",
+        targetPinyin = "zhùzhái",
+        targetTranslation = "rumah tinggal / hunian",
+        correctAnswer = "rumah tinggal / hunian",
+        audioToSpeak = "住宅",
+        pictureOptions = listOf(
+            PictureOption("u197_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u197_s1_p1_q3_pc1_opt2", "rumah tinggal / hunian", "", R.drawable.art_fam_home, true),
+            PictureOption("u197_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u197_s1_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u197_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab197Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u197_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "衣食住行",
+        targetPinyin = "yīshízhùxíng",
+        targetTranslation = "sandang pangan papan transp.",
+        correctAnswer = "sandang pangan papan transp.",
+        audioToSpeak = "衣食住行",
+        pictureOptions = listOf(
+            PictureOption("u197_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u197_s1_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u197_s1_p2_q3_pc1_opt3", "sandang pangan papan transp.", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u197_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u197_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

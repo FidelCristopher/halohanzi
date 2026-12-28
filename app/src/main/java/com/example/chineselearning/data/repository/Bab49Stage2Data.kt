@@ -42,6 +42,38 @@ val bab49Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u49_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "风",
+        targetPinyin = "fēng",
+        targetTranslation = "angin",
+        correctAnswer = "angin",
+        audioToSpeak = "风",
+        pictureOptions = listOf(
+            PictureOption("u49_s2_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u49_s2_p1_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u49_s2_p1_q3_pc1_opt3", "angin", "", R.drawable.art_weather_rain, true),
+            PictureOption("u49_s2_p1_q3_pc1_opt4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刮",
+        targetPinyin = "guā",
+        targetTranslation = "bertiup kencang",
+        correctAnswer = "bertiup kencang",
+        audioToSpeak = "刮",
+        pictureOptions = listOf(
+            PictureOption("u49_s2_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u49_s2_p1_q3_pc2_opt2", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u49_s2_p1_q3_pc2_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
         id = "u49_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab49Stage2Part2Exercises = listOf(
             PictureOption("u49_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u49_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u49_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "风",
+        targetPinyin = "fēng",
+        targetTranslation = "angin",
+        correctAnswer = "angin",
+        audioToSpeak = "风",
+        pictureOptions = listOf(
+            PictureOption("u49_s2_p2_q3_pc1_opt1", "angin", "", R.drawable.art_weather_rain, true),
+            PictureOption("u49_s2_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u49_s2_p2_q3_pc1_opt3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u49_s2_p2_q3_pc1_opt4", "berlari", "", R.drawable.art_sport_running, false)
+        )
+    ),
+    Exercise(
+        id = "u49_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刮",
+        targetPinyin = "guā",
+        targetTranslation = "bertiup kencang",
+        correctAnswer = "bertiup kencang",
+        audioToSpeak = "刮",
+        pictureOptions = listOf(
+            PictureOption("u49_s2_p2_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u49_s2_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u49_s2_p2_q3_pc2_opt3", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p2_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
     Exercise(

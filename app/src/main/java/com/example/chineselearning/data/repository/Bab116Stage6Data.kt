@@ -158,6 +158,22 @@ val bab116Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "病房",
+        targetPinyin = "bìngfáng",
+        targetTranslation = "Ruang rawat / bangsal",
+        correctAnswer = "Ruang rawat / bangsal",
+        audioToSpeak = "病房",
+        pictureOptions = listOf(
+            PictureOption("u116_s6_p2_q2_pc1_opt1", "Ruang rawat / bangsal", "", R.drawable.art_med_headache, true),
+            PictureOption("u116_s6_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u116_s6_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u116_s6_p2_q2_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u116_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

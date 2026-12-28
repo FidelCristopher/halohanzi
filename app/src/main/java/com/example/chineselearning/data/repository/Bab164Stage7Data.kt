@@ -158,6 +158,22 @@ val bab164Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u164_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "赞成",
+        targetPinyin = "zànchéng",
+        targetTranslation = "Menyetujui / mendukung",
+        correctAnswer = "Menyetujui / mendukung",
+        audioToSpeak = "赞成",
+        pictureOptions = listOf(
+            PictureOption("u164_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u164_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u164_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u164_s7_p2_q2_pc1_opt4", "Menyetujui / mendukung", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
+    Exercise(
         id = "u164_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

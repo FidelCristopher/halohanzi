@@ -158,6 +158,22 @@ val bab224Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u224_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "脆弱",
+        targetPinyin = "cuìruò",
+        targetTranslation = "rapuh / rentan",
+        correctAnswer = "rapuh / rentan",
+        audioToSpeak = "脆弱",
+        pictureOptions = listOf(
+            PictureOption("u224_s7_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u224_s7_p2_q2_pc1_opt2", "rapuh / rentan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u224_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u224_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u224_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

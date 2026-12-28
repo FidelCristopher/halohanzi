@@ -42,6 +42,38 @@ val bab41Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u41_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "语言",
+        targetPinyin = "yǔyán",
+        targetTranslation = "bahasa",
+        correctAnswer = "bahasa",
+        audioToSpeak = "语言",
+        pictureOptions = listOf(
+            PictureOption("u41_s6_p1_q3_pc1_opt1", "bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s6_p1_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u41_s6_p1_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u41_s6_p1_q3_pc1_opt4", "berenang", "", R.drawable.art_sport_swim, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "词典",
+        targetPinyin = "cídiǎn",
+        targetTranslation = "kamus bahasa",
+        correctAnswer = "kamus bahasa",
+        audioToSpeak = "词典",
+        pictureOptions = listOf(
+            PictureOption("u41_s6_p1_q3_pc2_opt1", "kamus bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s6_p1_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u41_s6_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u41_s6_p1_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
         id = "u41_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab41Stage6Part2Exercises = listOf(
             PictureOption("u41_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u41_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u41_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "语言",
+        targetPinyin = "yǔyán",
+        targetTranslation = "bahasa",
+        correctAnswer = "bahasa",
+        audioToSpeak = "语言",
+        pictureOptions = listOf(
+            PictureOption("u41_s6_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u41_s6_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u41_s6_p2_q3_pc1_opt3", "bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s6_p2_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u41_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "词典",
+        targetPinyin = "cídiǎn",
+        targetTranslation = "kamus bahasa",
+        correctAnswer = "kamus bahasa",
+        audioToSpeak = "词典",
+        pictureOptions = listOf(
+            PictureOption("u41_s6_p2_q3_pc2_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u41_s6_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u41_s6_p2_q3_pc2_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u41_s6_p2_q3_pc2_opt4", "kamus bahasa", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(

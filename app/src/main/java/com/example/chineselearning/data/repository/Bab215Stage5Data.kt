@@ -42,6 +42,22 @@ val bab215Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u215_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "逗",
+        targetPinyin = "dòu",
+        targetTranslation = "menggoda / menghibur",
+        correctAnswer = "menggoda / menghibur",
+        audioToSpeak = "逗",
+        pictureOptions = listOf(
+            PictureOption("u215_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u215_s5_p1_q3_pc1_opt2", "menggoda / menghibur", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u215_s5_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u215_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u215_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab215Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u215_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不耐烦",
+        targetPinyin = "búnàifán",
+        targetTranslation = "tidak sabaran / jengkel",
+        correctAnswer = "tidak sabaran / jengkel",
+        audioToSpeak = "不耐烦",
+        pictureOptions = listOf(
+            PictureOption("u215_s5_p2_q3_pc1_opt1", "tidak sabaran / jengkel", "", R.drawable.art_rel_care, true),
+            PictureOption("u215_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u215_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u215_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u215_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

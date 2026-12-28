@@ -42,6 +42,22 @@ val bab227Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u227_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "专利",
+        targetPinyin = "zhuānlì",
+        targetTranslation = "hak paten",
+        correctAnswer = "hak paten",
+        audioToSpeak = "专利",
+        pictureOptions = listOf(
+            PictureOption("u227_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u227_s1_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u227_s1_p1_q3_pc1_opt3", "hak paten", "", R.drawable.art_digi_internet, true),
+            PictureOption("u227_s1_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u227_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab227Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u227_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高新技术",
+        targetPinyin = "gāoxīnjìshù",
+        targetTranslation = "teknologi tinggi / mutakhir",
+        correctAnswer = "teknologi tinggi / mutakhir",
+        audioToSpeak = "高新技术",
+        pictureOptions = listOf(
+            PictureOption("u227_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u227_s1_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u227_s1_p2_q3_pc1_opt3", "teknologi tinggi / mutakhir", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u227_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u227_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab175Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u175_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "汇率",
+        targetPinyin = "huìlǜ",
+        targetTranslation = "Kurs mata uang",
+        correctAnswer = "Kurs mata uang",
+        audioToSpeak = "汇率",
+        pictureOptions = listOf(
+            PictureOption("u175_s5_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u175_s5_p2_q2_pc1_opt2", "Kurs mata uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u175_s5_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u175_s5_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u175_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab40Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u40_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "班级",
+        targetPinyin = "bānjí",
+        targetTranslation = "rombongan belajar / kelas",
+        correctAnswer = "rombongan belajar / kelas",
+        audioToSpeak = "班级",
+        pictureOptions = listOf(
+            PictureOption("u40_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u40_s5_p1_q3_pc1_opt2", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s5_p1_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u40_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "年级",
+        targetPinyin = "niánjí",
+        targetTranslation = "tingkat kelas",
+        correctAnswer = "tingkat kelas",
+        audioToSpeak = "年级",
+        pictureOptions = listOf(
+            PictureOption("u40_s5_p1_q3_pc2_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u40_s5_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u40_s5_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u40_s5_p1_q3_pc2_opt4", "tingkat kelas", "", R.drawable.art_edu_classroom, true)
+        )
+    ),
+    Exercise(
         id = "u40_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab40Stage5Part2Exercises = listOf(
             PictureOption("u40_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u40_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u40_s5_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "班级",
+        targetPinyin = "bānjí",
+        targetTranslation = "rombongan belajar / kelas",
+        correctAnswer = "rombongan belajar / kelas",
+        audioToSpeak = "班级",
+        pictureOptions = listOf(
+            PictureOption("u40_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u40_s5_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u40_s5_p2_q3_pc1_opt3", "rombongan belajar / kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u40_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "年级",
+        targetPinyin = "niánjí",
+        targetTranslation = "tingkat kelas",
+        correctAnswer = "tingkat kelas",
+        audioToSpeak = "年级",
+        pictureOptions = listOf(
+            PictureOption("u40_s5_p2_q3_pc2_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u40_s5_p2_q3_pc2_opt2", "tingkat kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s5_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u40_s5_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

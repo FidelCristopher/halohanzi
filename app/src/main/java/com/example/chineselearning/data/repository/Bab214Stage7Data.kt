@@ -158,6 +158,22 @@ val bab214Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u214_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "北美洲",
+        targetPinyin = "Běiměizhōu",
+        targetTranslation = "Amerika Utara",
+        correctAnswer = "Amerika Utara",
+        audioToSpeak = "北美洲",
+        pictureOptions = listOf(
+            PictureOption("u214_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u214_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u214_s7_p2_q2_pc1_opt3", "Amerika Utara", "", R.drawable.art_tour_travel, true),
+            PictureOption("u214_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u214_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,22 @@ val bab166Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u166_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "区域",
+        targetPinyin = "qūyù",
+        targetTranslation = "Wilayah / zona",
+        correctAnswer = "Wilayah / zona",
+        audioToSpeak = "区域",
+        pictureOptions = listOf(
+            PictureOption("u166_s2_p1_q3_pc1_opt1", "Wilayah / zona", "", R.drawable.art_tour_travel, true),
+            PictureOption("u166_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u166_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u166_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u166_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab166Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u166_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "故乡",
+        targetPinyin = "gùxiāng",
+        targetTranslation = "Kampung halaman",
+        correctAnswer = "Kampung halaman",
+        audioToSpeak = "故乡",
+        pictureOptions = listOf(
+            PictureOption("u166_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u166_s2_p2_q3_pc1_opt2", "Kampung halaman", "", R.drawable.art_fam_home, true),
+            PictureOption("u166_s2_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u166_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u166_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

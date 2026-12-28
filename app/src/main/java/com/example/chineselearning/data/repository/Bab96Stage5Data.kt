@@ -42,6 +42,22 @@ val bab96Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u96_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "剩",
+        targetPinyin = "shèng",
+        targetTranslation = "Tersisa",
+        correctAnswer = "Tersisa",
+        audioToSpeak = "剩",
+        pictureOptions = listOf(
+            PictureOption("u96_s5_p1_q3_pc1_opt1", "Tersisa", "", R.drawable.art_edu_study, true),
+            PictureOption("u96_s5_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u96_s5_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u96_s5_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u96_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab96Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u96_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "办公",
+        targetPinyin = "bàngōng",
+        targetTranslation = "Bekerja di kantor",
+        correctAnswer = "Bekerja di kantor",
+        audioToSpeak = "办公",
+        pictureOptions = listOf(
+            PictureOption("u96_s5_p2_q3_pc1_opt1", "Bekerja di kantor", "", R.drawable.art_work_office, true),
+            PictureOption("u96_s5_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u96_s5_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u96_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u96_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

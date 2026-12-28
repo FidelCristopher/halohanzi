@@ -42,6 +42,22 @@ val bab179Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u179_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "增强",
+        targetPinyin = "zēngqiáng",
+        targetTranslation = "memperkuat, meningkatkan",
+        correctAnswer = "memperkuat, meningkatkan",
+        audioToSpeak = "增强",
+        pictureOptions = listOf(
+            PictureOption("u179_s4_p1_q3_pc1_opt1", "memperkuat, meningkatkan", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u179_s4_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u179_s4_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u179_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u179_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab179Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u179_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "强度",
+        targetPinyin = "qiángdù",
+        targetTranslation = "intensitas, kekuatan",
+        correctAnswer = "intensitas, kekuatan",
+        audioToSpeak = "强度",
+        pictureOptions = listOf(
+            PictureOption("u179_s4_p2_q3_pc1_opt1", "intensitas, kekuatan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u179_s4_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u179_s4_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u179_s4_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u179_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

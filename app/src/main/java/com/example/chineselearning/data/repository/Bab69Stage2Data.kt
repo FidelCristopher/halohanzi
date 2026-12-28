@@ -42,6 +42,22 @@ val bab69Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u69_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "奖金",
+        targetPinyin = "jiǎngjīn",
+        targetTranslation = "Bonus / hadiah uang",
+        correctAnswer = "Bonus / hadiah uang",
+        audioToSpeak = "奖金",
+        pictureOptions = listOf(
+            PictureOption("u69_s2_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u69_s2_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u69_s2_p1_q3_pc1_opt3", "Bonus / hadiah uang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u69_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u69_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab69Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u69_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "奖",
+        targetPinyin = "jiǎng",
+        targetTranslation = "Penghargaan / hadiah",
+        correctAnswer = "Penghargaan / hadiah",
+        audioToSpeak = "奖",
+        pictureOptions = listOf(
+            PictureOption("u69_s2_p2_q3_pc1_opt1", "Penghargaan / hadiah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u69_s2_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u69_s2_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u69_s2_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u69_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

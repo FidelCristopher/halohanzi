@@ -42,6 +42,22 @@ val bab177Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u177_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好转",
+        targetPinyin = "hǎozhuǎn",
+        targetTranslation = "membaik, berangsur baik",
+        correctAnswer = "membaik, berangsur baik",
+        audioToSpeak = "好转",
+        pictureOptions = listOf(
+            PictureOption("u177_s3_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u177_s3_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u177_s3_p1_q3_pc1_opt3", "membaik, berangsur baik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u177_s3_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u177_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab177Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u177_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "趋势",
+        targetPinyin = "qūshì",
+        targetTranslation = "tren, kecenderungan",
+        correctAnswer = "tren, kecenderungan",
+        audioToSpeak = "趋势",
+        pictureOptions = listOf(
+            PictureOption("u177_s3_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u177_s3_p2_q3_pc1_opt2", "tren, kecenderungan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u177_s3_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u177_s3_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u177_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

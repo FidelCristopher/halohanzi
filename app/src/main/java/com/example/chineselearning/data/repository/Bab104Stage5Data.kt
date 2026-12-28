@@ -42,6 +42,22 @@ val bab104Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u104_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "并",
+        targetPinyin = "bìng",
+        targetTranslation = "Sesungguhnya",
+        correctAnswer = "Sesungguhnya",
+        audioToSpeak = "并",
+        pictureOptions = listOf(
+            PictureOption("u104_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u104_s5_p1_q3_pc1_opt2", "Sesungguhnya", "", R.drawable.art_weather_snow, true),
+            PictureOption("u104_s5_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u104_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u104_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab104Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u104_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "实际上",
+        targetPinyin = "shíjìshàng",
+        targetTranslation = "Sebenarnya / faktanya",
+        correctAnswer = "Sebenarnya / faktanya",
+        audioToSpeak = "实际上",
+        pictureOptions = listOf(
+            PictureOption("u104_s5_p2_q3_pc1_opt1", "Sebenarnya / faktanya", "", R.drawable.art_log_question, true),
+            PictureOption("u104_s5_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u104_s5_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u104_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u104_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

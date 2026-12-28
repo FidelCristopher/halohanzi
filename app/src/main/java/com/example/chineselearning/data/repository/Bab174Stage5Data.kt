@@ -42,6 +42,22 @@ val bab174Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u174_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "统一",
+        targetPinyin = "tǒngyī",
+        targetTranslation = "Menyatukan / seragam",
+        correctAnswer = "Menyatukan / seragam",
+        audioToSpeak = "统一",
+        pictureOptions = listOf(
+            PictureOption("u174_s5_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u174_s5_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u174_s5_p1_q3_pc1_opt3", "Menyatukan / seragam", "", R.drawable.art_edu_study, true),
+            PictureOption("u174_s5_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u174_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab174Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u174_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人民币",
+        targetPinyin = "rénmínbì",
+        targetTranslation = "Renminbi",
+        correctAnswer = "Renminbi",
+        audioToSpeak = "人民币",
+        pictureOptions = listOf(
+            PictureOption("u174_s5_p2_q3_pc1_opt1", "Renminbi", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u174_s5_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u174_s5_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u174_s5_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u174_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

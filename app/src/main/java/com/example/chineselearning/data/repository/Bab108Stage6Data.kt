@@ -42,6 +42,22 @@ val bab108Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u108_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "洒",
+        targetPinyin = "sǎ",
+        targetTranslation = "Memercikkan / tumpah",
+        correctAnswer = "Memercikkan / tumpah",
+        audioToSpeak = "洒",
+        pictureOptions = listOf(
+            PictureOption("u108_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u108_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u108_s6_p1_q3_pc1_opt3", "Memercikkan / tumpah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u108_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u108_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab108Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u108_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "拆",
+        targetPinyin = "chāi",
+        targetTranslation = "Membongkar / membuka",
+        correctAnswer = "Membongkar / membuka",
+        audioToSpeak = "拆",
+        pictureOptions = listOf(
+            PictureOption("u108_s6_p2_q3_pc1_opt1", "Membongkar / membuka", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u108_s6_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u108_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u108_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u108_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

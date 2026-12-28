@@ -158,6 +158,22 @@ val bab111Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u111_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妇女",
+        targetPinyin = "fùnǚ",
+        targetTranslation = "Kaum wanita",
+        correctAnswer = "Kaum wanita",
+        audioToSpeak = "妇女",
+        pictureOptions = listOf(
+            PictureOption("u111_s6_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u111_s6_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u111_s6_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u111_s6_p2_q2_pc1_opt4", "Kaum wanita", "", R.drawable.art_child_girl, true)
+        )
+    ),
+    Exercise(
         id = "u111_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

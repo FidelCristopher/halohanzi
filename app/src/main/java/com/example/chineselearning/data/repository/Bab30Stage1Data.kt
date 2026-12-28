@@ -42,6 +42,38 @@ val bab30Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u30_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周",
+        targetPinyin = "zhōu",
+        targetTranslation = "pekan / minggu",
+        correctAnswer = "pekan / minggu",
+        audioToSpeak = "周",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p1_q3_pc1_opt1", "pekan / minggu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u30_s1_p1_q3_pc1_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u30_s1_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u30_s1_p1_q3_pc1_opt4", "pilot", "", R.drawable.art_person_pilot, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晴",
+        targetPinyin = "qíng",
+        targetTranslation = "cerah",
+        correctAnswer = "cerah",
+        audioToSpeak = "晴",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p1_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u30_s1_p1_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u30_s1_p1_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u30_s1_p1_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
         id = "u30_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab30Stage1Part2Exercises = listOf(
             PictureOption("u30_s1_p2_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u30_s1_p2_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u30_s1_p2_p2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周",
+        targetPinyin = "zhōu",
+        targetTranslation = "pekan / minggu",
+        correctAnswer = "pekan / minggu",
+        audioToSpeak = "周",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p2_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u30_s1_p2_q3_pc1_opt2", "pekan / minggu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u30_s1_p2_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u30_s1_p2_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晴",
+        targetPinyin = "qíng",
+        targetTranslation = "cerah",
+        correctAnswer = "cerah",
+        audioToSpeak = "晴",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p2_q3_pc2_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u30_s1_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u30_s1_p2_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u30_s1_p2_q3_pc2_opt4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(

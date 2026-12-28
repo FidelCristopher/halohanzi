@@ -42,6 +42,22 @@ val bab75Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u75_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "减轻",
+        targetPinyin = "jiǎnqīng",
+        targetTranslation = "Meringankan beban",
+        correctAnswer = "Meringankan beban",
+        audioToSpeak = "减轻",
+        pictureOptions = listOf(
+            PictureOption("u75_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u75_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u75_s3_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u75_s3_p1_q3_pc1_opt4", "Meringankan beban", "", R.drawable.art_emotion_worry, true)
+        )
+    ),
+    Exercise(
         id = "u75_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab75Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u75_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "增加",
+        targetPinyin = "zēngjiā",
+        targetTranslation = "Menambah / meningkat",
+        correctAnswer = "Menambah / meningkat",
+        audioToSpeak = "增加",
+        pictureOptions = listOf(
+            PictureOption("u75_s3_p2_q3_pc1_opt1", "Menambah / meningkat", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u75_s3_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u75_s3_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u75_s3_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u75_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

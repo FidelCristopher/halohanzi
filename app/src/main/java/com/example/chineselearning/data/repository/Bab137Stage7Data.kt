@@ -158,6 +158,22 @@ val bab137Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u137_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电池",
+        targetPinyin = "diànchí",
+        targetTranslation = "baterai",
+        correctAnswer = "baterai",
+        audioToSpeak = "电池",
+        pictureOptions = listOf(
+            PictureOption("u137_s7_p2_q2_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u137_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u137_s7_p2_q2_pc1_opt3", "baterai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u137_s7_p2_q2_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u137_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

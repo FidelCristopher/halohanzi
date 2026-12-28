@@ -158,6 +158,22 @@ val bab124Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u124_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "充值",
+        targetPinyin = "chōngzhí",
+        targetTranslation = "Isi ulang / top up",
+        correctAnswer = "Isi ulang / top up",
+        audioToSpeak = "充值",
+        pictureOptions = listOf(
+            PictureOption("u124_s8_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u124_s8_p2_q2_pc1_opt2", "Isi ulang / top up", "", R.drawable.art_pos_in, true),
+            PictureOption("u124_s8_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u124_s8_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u124_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

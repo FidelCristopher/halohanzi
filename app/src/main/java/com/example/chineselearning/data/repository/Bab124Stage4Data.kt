@@ -42,6 +42,22 @@ val bab124Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u124_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时刻",
+        targetPinyin = "shíkè",
+        targetTranslation = "Momen / selalu",
+        correctAnswer = "Momen / selalu",
+        audioToSpeak = "时刻",
+        pictureOptions = listOf(
+            PictureOption("u124_s4_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u124_s4_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u124_s4_p1_q3_pc1_opt3", "Momen / selalu", "", R.drawable.art_time_clock, true),
+            PictureOption("u124_s4_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u124_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab124Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u124_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当年",
+        targetPinyin = "dāngnián",
+        targetTranslation = "Tahun itu / masa lalu",
+        correctAnswer = "Tahun itu / masa lalu",
+        audioToSpeak = "当年",
+        pictureOptions = listOf(
+            PictureOption("u124_s4_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u124_s4_p2_q3_pc1_opt2", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u124_s4_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u124_s4_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u124_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

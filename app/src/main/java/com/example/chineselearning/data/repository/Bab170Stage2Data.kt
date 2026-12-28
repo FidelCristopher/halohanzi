@@ -42,6 +42,22 @@ val bab170Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u170_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预报",
+        targetPinyin = "yùbào",
+        targetTranslation = "Meramalkan / prakiraan",
+        correctAnswer = "Meramalkan / prakiraan",
+        audioToSpeak = "预报",
+        pictureOptions = listOf(
+            PictureOption("u170_s2_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u170_s2_p1_q3_pc1_opt2", "Meramalkan / prakiraan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u170_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u170_s2_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u170_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab170Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u170_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "媒体",
+        targetPinyin = "méitǐ",
+        targetTranslation = "Media",
+        correctAnswer = "Media",
+        audioToSpeak = "媒体",
+        pictureOptions = listOf(
+            PictureOption("u170_s2_p2_q3_pc1_opt1", "Media", "", R.drawable.art_med_healthy, true),
+            PictureOption("u170_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u170_s2_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u170_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u170_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

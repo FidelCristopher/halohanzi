@@ -42,6 +42,38 @@ val bab260Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u260_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文明",
+        targetPinyin = "wénmíng",
+        targetTranslation = "peradaban / beradab",
+        correctAnswer = "peradaban / beradab",
+        audioToSpeak = "文明",
+        pictureOptions = listOf(
+            PictureOption("u260_s6_p1_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u260_s6_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u260_s6_p1_q3_pc1_opt3", "peradaban / beradab", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文物",
+        targetPinyin = "wénwù",
+        targetTranslation = "benda cagar budaya / artefak",
+        correctAnswer = "benda cagar budaya / artefak",
+        audioToSpeak = "文物",
+        pictureOptions = listOf(
+            PictureOption("u260_s6_p1_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u260_s6_p1_q3_pc2_opt2", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u260_s6_p1_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s6_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u260_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab260Stage6Part2Exercises = listOf(
             PictureOption("u260_s6_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u260_s6_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u260_s6_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文明",
+        targetPinyin = "wénmíng",
+        targetTranslation = "peradaban / beradab",
+        correctAnswer = "peradaban / beradab",
+        audioToSpeak = "文明",
+        pictureOptions = listOf(
+            PictureOption("u260_s6_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u260_s6_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u260_s6_p2_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u260_s6_p2_q3_pc1_opt4", "peradaban / beradab", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
+    Exercise(
+        id = "u260_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "文物",
+        targetPinyin = "wénwù",
+        targetTranslation = "benda cagar budaya / artefak",
+        correctAnswer = "benda cagar budaya / artefak",
+        audioToSpeak = "文物",
+        pictureOptions = listOf(
+            PictureOption("u260_s6_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s6_p2_q3_pc2_opt2", "benda cagar budaya / artefak", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u260_s6_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u260_s6_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

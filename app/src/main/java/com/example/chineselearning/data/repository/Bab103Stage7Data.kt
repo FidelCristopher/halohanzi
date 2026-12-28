@@ -158,6 +158,22 @@ val bab103Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u103_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "按",
+        targetPinyin = "àn",
+        targetTranslation = "Menurut / sesuai / menekan",
+        correctAnswer = "Menurut / sesuai / menekan",
+        audioToSpeak = "按",
+        pictureOptions = listOf(
+            PictureOption("u103_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u103_s7_p2_q2_pc1_opt2", "Menurut / sesuai / menekan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u103_s7_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u103_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u103_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

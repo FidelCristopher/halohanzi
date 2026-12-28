@@ -42,6 +42,38 @@ val bab31Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u31_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爱人",
+        targetPinyin = "àiren",
+        targetTranslation = "pasangan hidup",
+        correctAnswer = "pasangan hidup",
+        audioToSpeak = "爱人",
+        pictureOptions = listOf(
+            PictureOption("u31_s4_p1_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u31_s4_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u31_s4_p1_q3_pc1_opt3", "pasangan hidup", "", R.drawable.art_rel_couple, true),
+            PictureOption("u31_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u31_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夫妻",
+        targetPinyin = "fūqī",
+        targetTranslation = "suami istri",
+        correctAnswer = "suami istri",
+        audioToSpeak = "夫妻",
+        pictureOptions = listOf(
+            PictureOption("u31_s4_p1_q3_pc2_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u31_s4_p1_q3_pc2_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u31_s4_p1_q3_pc2_opt3", "suami istri", "", R.drawable.art_rel_couple, true),
+            PictureOption("u31_s4_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
         id = "u31_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab31Stage4Part2Exercises = listOf(
             PictureOption("u31_s4_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u31_s4_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u31_s4_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u31_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爱人",
+        targetPinyin = "àiren",
+        targetTranslation = "pasangan hidup",
+        correctAnswer = "pasangan hidup",
+        audioToSpeak = "爱人",
+        pictureOptions = listOf(
+            PictureOption("u31_s4_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u31_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u31_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u31_s4_p2_q3_pc1_opt4", "pasangan hidup", "", R.drawable.art_rel_couple, true)
+        )
+    ),
+    Exercise(
+        id = "u31_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夫妻",
+        targetPinyin = "fūqī",
+        targetTranslation = "suami istri",
+        correctAnswer = "suami istri",
+        audioToSpeak = "夫妻",
+        pictureOptions = listOf(
+            PictureOption("u31_s4_p2_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u31_s4_p2_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u31_s4_p2_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u31_s4_p2_q3_pc2_opt4", "suami istri", "", R.drawable.art_rel_couple, true)
         )
     ),
     Exercise(

@@ -42,6 +42,38 @@ val bab252Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u252_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "透明",
+        targetPinyin = "tòumíng",
+        targetTranslation = "transparan / bening",
+        correctAnswer = "transparan / bening",
+        audioToSpeak = "透明",
+        pictureOptions = listOf(
+            PictureOption("u252_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u252_s1_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u252_s1_p1_q3_pc1_opt3", "transparan / bening", "", R.drawable.art_tour_travel, true),
+            PictureOption("u252_s1_p1_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "共计",
+        targetPinyin = "gòngjì",
+        targetTranslation = "berjumlah total",
+        correctAnswer = "berjumlah total",
+        audioToSpeak = "共计",
+        pictureOptions = listOf(
+            PictureOption("u252_s1_p1_q3_pc2_opt1", "berjumlah total", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u252_s1_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s1_p1_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u252_s1_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+        )
+    ),
+    Exercise(
         id = "u252_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab252Stage1Part2Exercises = listOf(
             PictureOption("u252_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u252_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u252_s1_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "监测",
+        targetPinyin = "jiāncè",
+        targetTranslation = "memantau / monitoring",
+        correctAnswer = "memantau / monitoring",
+        audioToSpeak = "监测",
+        pictureOptions = listOf(
+            PictureOption("u252_s1_p2_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u252_s1_p2_q3_pc1_opt2", "memantau / monitoring", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u252_s1_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u252_s1_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
+        id = "u252_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "共计",
+        targetPinyin = "gòngjì",
+        targetTranslation = "berjumlah total",
+        correctAnswer = "berjumlah total",
+        audioToSpeak = "共计",
+        pictureOptions = listOf(
+            PictureOption("u252_s1_p2_q3_pc2_opt1", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u252_s1_p2_q3_pc2_opt2", "berjumlah total", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u252_s1_p2_q3_pc2_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u252_s1_p2_q3_pc2_opt4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(

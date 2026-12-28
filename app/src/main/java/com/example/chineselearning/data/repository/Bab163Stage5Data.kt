@@ -42,6 +42,22 @@ val bab163Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u163_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "优惠",
+        targetPinyin = "yōuhuì",
+        targetTranslation = "Potongan / promo",
+        correctAnswer = "Potongan / promo",
+        audioToSpeak = "优惠",
+        pictureOptions = listOf(
+            PictureOption("u163_s5_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u163_s5_p1_q3_pc1_opt2", "Potongan / promo", "", R.drawable.art_fam_home, true),
+            PictureOption("u163_s5_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u163_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u163_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab163Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u163_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商人",
+        targetPinyin = "shāngrén",
+        targetTranslation = "Pengusaha / pedagang",
+        correctAnswer = "Pengusaha / pedagang",
+        audioToSpeak = "商人",
+        pictureOptions = listOf(
+            PictureOption("u163_s5_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u163_s5_p2_q3_pc1_opt2", "Pengusaha / pedagang", "", R.drawable.art_work_office, true),
+            PictureOption("u163_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u163_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u163_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

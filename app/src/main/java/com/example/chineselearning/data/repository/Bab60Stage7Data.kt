@@ -158,6 +158,22 @@ val bab60Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u60_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相反",
+        targetPinyin = "xiāngfǎn",
+        targetTranslation = "Sebaliknya / berlawanan",
+        correctAnswer = "Sebaliknya / berlawanan",
+        audioToSpeak = "相反",
+        pictureOptions = listOf(
+            PictureOption("u60_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u60_s7_p2_q2_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u60_s7_p2_q2_pc1_opt3", "Sebaliknya / berlawanan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u60_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u60_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

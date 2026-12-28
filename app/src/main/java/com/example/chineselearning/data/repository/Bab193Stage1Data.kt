@@ -42,6 +42,22 @@ val bab193Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u193_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自豪",
+        targetPinyin = "zìháo",
+        targetTranslation = "bangga",
+        correctAnswer = "bangga",
+        audioToSpeak = "自豪",
+        pictureOptions = listOf(
+            PictureOption("u193_s1_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u193_s1_p1_q3_pc1_opt2", "bangga", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u193_s1_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u193_s1_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u193_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab193Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u193_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自律",
+        targetPinyin = "zìlǜ",
+        targetTranslation = "disiplin diri",
+        correctAnswer = "disiplin diri",
+        audioToSpeak = "自律",
+        pictureOptions = listOf(
+            PictureOption("u193_s1_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u193_s1_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u193_s1_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u193_s1_p2_q3_pc1_opt4", "disiplin diri", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
     Exercise(
         id = "u193_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

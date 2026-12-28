@@ -42,6 +42,22 @@ val bab199Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u199_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "常规",
+        targetPinyin = "chángguī",
+        targetTranslation = "rutin / konvensional",
+        correctAnswer = "rutin / konvensional",
+        audioToSpeak = "常规",
+        pictureOptions = listOf(
+            PictureOption("u199_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u199_s2_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u199_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u199_s2_p1_q3_pc1_opt4", "rutin / konvensional", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u199_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab199Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u199_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规矩",
+        targetPinyin = "guīju",
+        targetTranslation = "aturan / tata krama",
+        correctAnswer = "aturan / tata krama",
+        audioToSpeak = "规矩",
+        pictureOptions = listOf(
+            PictureOption("u199_s2_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u199_s2_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u199_s2_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u199_s2_p2_q3_pc1_opt4", "aturan / tata krama", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
     Exercise(
         id = "u199_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

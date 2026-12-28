@@ -42,6 +42,38 @@ val bab269Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u269_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "延续",
+        targetPinyin = "yánxù",
+        targetTranslation = "berlanjut / meneruskan",
+        correctAnswer = "berlanjut / meneruskan",
+        audioToSpeak = "延续",
+        pictureOptions = listOf(
+            PictureOption("u269_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u269_s1_p1_q3_pc1_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u269_s1_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u269_s1_p1_q3_pc1_opt4", "berlanjut / meneruskan", "", R.drawable.art_edu_study, true)
+        )
+    ),
+    Exercise(
+        id = "u269_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "顿时",
+        targetPinyin = "dùnshí",
+        targetTranslation = "seketika / langsung",
+        correctAnswer = "seketika / langsung",
+        audioToSpeak = "顿时",
+        pictureOptions = listOf(
+            PictureOption("u269_s1_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u269_s1_p1_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u269_s1_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u269_s1_p1_q3_pc2_opt4", "seketika / langsung", "", R.drawable.art_gram_speedometer, true)
+        )
+    ),
+    Exercise(
         id = "u269_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab269Stage1Part2Exercises = listOf(
             PictureOption("u269_s1_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u269_s1_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u269_s1_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当今",
+        targetPinyin = "dāngjīn",
+        targetTranslation = "masa kini / zaman sekarang",
+        correctAnswer = "masa kini / zaman sekarang",
+        audioToSpeak = "当今",
+        pictureOptions = listOf(
+            PictureOption("u269_s1_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u269_s1_p2_q3_pc1_opt2", "masa kini / zaman sekarang", "", R.drawable.art_time_clock, true),
+            PictureOption("u269_s1_p2_q3_pc1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u269_s1_p2_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "顿时",
+        targetPinyin = "dùnshí",
+        targetTranslation = "seketika / langsung",
+        correctAnswer = "seketika / langsung",
+        audioToSpeak = "顿时",
+        pictureOptions = listOf(
+            PictureOption("u269_s1_p2_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u269_s1_p2_q3_pc2_opt2", "seketika / langsung", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u269_s1_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u269_s1_p2_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

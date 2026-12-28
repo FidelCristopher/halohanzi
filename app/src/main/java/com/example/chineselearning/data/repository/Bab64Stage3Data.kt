@@ -42,6 +42,22 @@ val bab64Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u64_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "无法",
+        targetPinyin = "wúfǎ",
+        targetTranslation = "Tidak mampu / tak dapat",
+        correctAnswer = "Tidak mampu / tak dapat",
+        audioToSpeak = "无法",
+        pictureOptions = listOf(
+            PictureOption("u64_s3_p1_q3_pc1_opt1", "Tidak mampu / tak dapat", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u64_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u64_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u64_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab64Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u64_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "能力",
+        targetPinyin = "nénglì",
+        targetTranslation = "Kemampuan / kapabilitas",
+        correctAnswer = "Kemampuan / kapabilitas",
+        audioToSpeak = "能力",
+        pictureOptions = listOf(
+            PictureOption("u64_s3_p2_q3_pc1_opt1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true),
+            PictureOption("u64_s3_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u64_s3_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u64_s3_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u64_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

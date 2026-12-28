@@ -42,6 +42,22 @@ val bab159Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u159_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "控制",
+        targetPinyin = "kòngzhì",
+        targetTranslation = "Mengendalikan / kontrol",
+        correctAnswer = "Mengendalikan / kontrol",
+        audioToSpeak = "控制",
+        pictureOptions = listOf(
+            PictureOption("u159_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u159_s5_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u159_s5_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u159_s5_p1_q3_pc1_opt4", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true)
+        )
+    ),
+    Exercise(
         id = "u159_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab159Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u159_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "制度",
+        targetPinyin = "zhìdù",
+        targetTranslation = "Sistem / aturan",
+        correctAnswer = "Sistem / aturan",
+        audioToSpeak = "制度",
+        pictureOptions = listOf(
+            PictureOption("u159_s5_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u159_s5_p2_q3_pc1_opt2", "Sistem / aturan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u159_s5_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u159_s5_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u159_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

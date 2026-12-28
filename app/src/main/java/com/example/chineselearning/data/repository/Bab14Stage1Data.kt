@@ -42,6 +42,38 @@ val bab14Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u14_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "玩",
+        targetPinyin = "wán",
+        targetTranslation = "bermain / jalan-jalan",
+        correctAnswer = "bermain / jalan-jalan",
+        audioToSpeak = "玩",
+        pictureOptions = listOf(
+            PictureOption("u14_s1_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u14_s1_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u14_s1_p1_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u14_s1_p1_q3_pc1_opt4", "bermain / jalan-jalan", "", R.drawable.art_sport_soccer, true)
+        )
+    ),
+    Exercise(
+        id = "u14_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好玩儿",
+        targetPinyin = "hǎowánr",
+        targetTranslation = "seru / menyenangkan",
+        correctAnswer = "seru / menyenangkan",
+        audioToSpeak = "好玩儿",
+        pictureOptions = listOf(
+            PictureOption("u14_s1_p1_q3_pc2_opt1", "seru / menyenangkan", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u14_s1_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u14_s1_p1_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u14_s1_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
         id = "u14_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab14Stage1Part2Exercises = listOf(
             PictureOption("u14_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u14_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u14_s1_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "玩",
+        targetPinyin = "wán",
+        targetTranslation = "bermain / jalan-jalan",
+        correctAnswer = "bermain / jalan-jalan",
+        audioToSpeak = "玩",
+        pictureOptions = listOf(
+            PictureOption("u14_s1_p2_q3_pc1_opt1", "bermain / jalan-jalan", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u14_s1_p2_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u14_s1_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u14_s1_p2_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好玩儿",
+        targetPinyin = "hǎowánr",
+        targetTranslation = "seru / menyenangkan",
+        correctAnswer = "seru / menyenangkan",
+        audioToSpeak = "好玩儿",
+        pictureOptions = listOf(
+            PictureOption("u14_s1_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u14_s1_p2_q3_pc2_opt2", "seru / menyenangkan", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u14_s1_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u14_s1_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

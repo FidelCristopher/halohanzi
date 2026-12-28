@@ -42,6 +42,22 @@ val bab87Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u87_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "汗",
+        targetPinyin = "hàn",
+        targetTranslation = "Keringat",
+        correctAnswer = "Keringat",
+        audioToSpeak = "汗",
+        pictureOptions = listOf(
+            PictureOption("u87_s1_p1_q3_pc1_opt1", "Keringat", "", R.drawable.art_weather_hot, true),
+            PictureOption("u87_s1_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u87_s1_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u87_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u87_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab87Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u87_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "健身",
+        targetPinyin = "jiànshēn",
+        targetTranslation = "Olahraga kebugaran",
+        correctAnswer = "Olahraga kebugaran",
+        audioToSpeak = "健身",
+        pictureOptions = listOf(
+            PictureOption("u87_s1_p2_q3_pc1_opt1", "Olahraga kebugaran", "", R.drawable.art_med_healthy, true),
+            PictureOption("u87_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u87_s1_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u87_s1_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u87_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

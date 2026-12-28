@@ -42,6 +42,38 @@ val bab273Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u273_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成语",
+        targetPinyin = "chéngyǔ",
+        targetTranslation = "idiom / peribahasa empat aksara",
+        correctAnswer = "idiom / peribahasa empat aksara",
+        audioToSpeak = "成语",
+        pictureOptions = listOf(
+            PictureOption("u273_s3_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u273_s3_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u273_s3_p1_q3_pc1_opt4", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true)
+        )
+    ),
+    Exercise(
+        id = "u273_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一帆风顺",
+        targetPinyin = "yīfānfēngshùn",
+        targetTranslation = "lancar jaya tanpa hambatan",
+        correctAnswer = "lancar jaya tanpa hambatan",
+        audioToSpeak = "一帆风顺",
+        pictureOptions = listOf(
+            PictureOption("u273_s3_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s3_p1_q3_pc2_opt2", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u273_s3_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s3_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
         id = "u273_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab273Stage3Part2Exercises = listOf(
             PictureOption("u273_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u273_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u273_s3_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成语",
+        targetPinyin = "chéngyǔ",
+        targetTranslation = "idiom / peribahasa empat aksara",
+        correctAnswer = "idiom / peribahasa empat aksara",
+        audioToSpeak = "成语",
+        pictureOptions = listOf(
+            PictureOption("u273_s3_p2_q3_pc1_opt1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
+            PictureOption("u273_s3_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s3_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u273_s3_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一帆风顺",
+        targetPinyin = "yīfānfēngshùn",
+        targetTranslation = "lancar jaya tanpa hambatan",
+        correctAnswer = "lancar jaya tanpa hambatan",
+        audioToSpeak = "一帆风顺",
+        pictureOptions = listOf(
+            PictureOption("u273_s3_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u273_s3_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u273_s3_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u273_s3_p2_q3_pc2_opt4", "lancar jaya tanpa hambatan", "", R.drawable.art_trophy_celebration, true)
         )
     ),
     Exercise(

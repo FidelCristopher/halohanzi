@@ -158,6 +158,22 @@ val bab229Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u229_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "柔软",
+        targetPinyin = "róuruǎn",
+        targetTranslation = "lembut / empuk",
+        correctAnswer = "lembut / empuk",
+        audioToSpeak = "柔软",
+        pictureOptions = listOf(
+            PictureOption("u229_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u229_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u229_s7_p2_q2_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u229_s7_p2_q2_pc1_opt4", "lembut / empuk", "", R.drawable.art_rel_couple, true)
+        )
+    ),
+    Exercise(
         id = "u229_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

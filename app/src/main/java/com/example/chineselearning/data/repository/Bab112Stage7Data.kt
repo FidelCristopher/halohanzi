@@ -158,6 +158,22 @@ val bab112Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u112_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "私人",
+        targetPinyin = "sīrén",
+        targetTranslation = "Pribadi / privat",
+        correctAnswer = "Pribadi / privat",
+        audioToSpeak = "私人",
+        pictureOptions = listOf(
+            PictureOption("u112_s7_p2_q2_pc1_opt1", "Pribadi / privat", "", R.drawable.art_rel_care, true),
+            PictureOption("u112_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u112_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u112_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u112_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

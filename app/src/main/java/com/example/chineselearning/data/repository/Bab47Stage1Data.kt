@@ -42,6 +42,38 @@ val bab47Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u47_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "节目",
+        targetPinyin = "jiémù",
+        targetTranslation = "acara pertunjukan",
+        correctAnswer = "acara pertunjukan",
+        audioToSpeak = "节目",
+        pictureOptions = listOf(
+            PictureOption("u47_s1_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u47_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u47_s1_p1_q3_pc1_opt3", "acara pertunjukan", "", R.drawable.art_art_actor, true),
+            PictureOption("u47_s1_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "表演",
+        targetPinyin = "biǎoyǎn",
+        targetTranslation = "menampilkan / pentas",
+        correctAnswer = "menampilkan / pentas",
+        audioToSpeak = "表演",
+        pictureOptions = listOf(
+            PictureOption("u47_s1_p1_q3_pc2_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u47_s1_p1_q3_pc2_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u47_s1_p1_q3_pc2_opt3", "menampilkan / pentas", "", R.drawable.art_art_actor, true),
+            PictureOption("u47_s1_p1_q3_pc2_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
         id = "u47_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab47Stage1Part2Exercises = listOf(
             PictureOption("u47_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u47_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u47_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "音乐",
+        targetPinyin = "yīnyuè",
+        targetTranslation = "musik / melodi",
+        correctAnswer = "musik / melodi",
+        audioToSpeak = "音乐",
+        pictureOptions = listOf(
+            PictureOption("u47_s1_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u47_s1_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u47_s1_p2_q3_pc1_opt3", "musik / melodi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s1_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "表演",
+        targetPinyin = "biǎoyǎn",
+        targetTranslation = "menampilkan / pentas",
+        correctAnswer = "menampilkan / pentas",
+        audioToSpeak = "表演",
+        pictureOptions = listOf(
+            PictureOption("u47_s1_p2_q3_pc2_opt1", "menampilkan / pentas", "", R.drawable.art_art_actor, true),
+            PictureOption("u47_s1_p2_q3_pc2_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u47_s1_p2_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u47_s1_p2_q3_pc2_opt4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(

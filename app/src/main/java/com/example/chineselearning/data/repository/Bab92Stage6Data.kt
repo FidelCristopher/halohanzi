@@ -158,6 +158,22 @@ val bab92Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u92_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本来",
+        targetPinyin = "běnlái",
+        targetTranslation = "Semula / sebenarnya",
+        correctAnswer = "Semula / sebenarnya",
+        audioToSpeak = "本来",
+        pictureOptions = listOf(
+            PictureOption("u92_s6_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u92_s6_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u92_s6_p2_q2_pc1_opt3", "Semula / sebenarnya", "", R.drawable.art_pos_front, true),
+            PictureOption("u92_s6_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u92_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

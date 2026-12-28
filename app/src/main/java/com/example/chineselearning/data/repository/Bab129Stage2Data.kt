@@ -42,6 +42,22 @@ val bab129Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u129_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "治",
+        targetPinyin = "zhì",
+        targetTranslation = "mengobati, menyembuhkan",
+        correctAnswer = "mengobati, menyembuhkan",
+        audioToSpeak = "治",
+        pictureOptions = listOf(
+            PictureOption("u129_s2_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u129_s2_p1_q3_pc1_opt2", "mengobati, menyembuhkan", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u129_s2_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u129_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u129_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab129Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u129_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "医疗",
+        targetPinyin = "yīliáo",
+        targetTranslation = "perawatan medis",
+        correctAnswer = "perawatan medis",
+        audioToSpeak = "医疗",
+        pictureOptions = listOf(
+            PictureOption("u129_s2_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u129_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u129_s2_p2_q3_pc1_opt3", "perawatan medis", "", R.drawable.art_person_dokter, true),
+            PictureOption("u129_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u129_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

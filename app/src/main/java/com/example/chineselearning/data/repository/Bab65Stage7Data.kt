@@ -158,6 +158,22 @@ val bab65Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u65_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "友好",
+        targetPinyin = "yǒuhǎo",
+        targetTranslation = "Ramah / bersahabat",
+        correctAnswer = "Ramah / bersahabat",
+        audioToSpeak = "友好",
+        pictureOptions = listOf(
+            PictureOption("u65_s7_p2_q2_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u65_s7_p2_q2_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u65_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u65_s7_p2_q2_pc1_opt4", "Ramah / bersahabat", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
         id = "u65_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

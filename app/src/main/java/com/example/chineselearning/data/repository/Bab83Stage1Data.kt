@@ -42,6 +42,22 @@ val bab83Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u83_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暑假",
+        targetPinyin = "shǔjià",
+        targetTranslation = "Liburan musim panas",
+        correctAnswer = "Liburan musim panas",
+        audioToSpeak = "暑假",
+        pictureOptions = listOf(
+            PictureOption("u83_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u83_s1_p1_q3_pc1_opt2", "Liburan musim panas", "", R.drawable.art_weather_hot, true),
+            PictureOption("u83_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u83_s1_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u83_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab83Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u83_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "假日",
+        targetPinyin = "jiàrì",
+        targetTranslation = "Hari libur",
+        correctAnswer = "Hari libur",
+        audioToSpeak = "假日",
+        pictureOptions = listOf(
+            PictureOption("u83_s1_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u83_s1_p2_q3_pc1_opt2", "Hari libur", "", R.drawable.art_cal_today, true),
+            PictureOption("u83_s1_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u83_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u83_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

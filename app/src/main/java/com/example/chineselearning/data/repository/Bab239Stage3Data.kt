@@ -42,6 +42,38 @@ val bab239Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u239_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "贸易",
+        targetPinyin = "màoyì",
+        targetTranslation = "perdagangan",
+        correctAnswer = "perdagangan",
+        audioToSpeak = "贸易",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p1_q3_pc1_opt1", "perdagangan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s3_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u239_s3_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u239_s3_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商标",
+        targetPinyin = "shāngbiāo",
+        targetTranslation = "merek dagang",
+        correctAnswer = "merek dagang",
+        audioToSpeak = "商标",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u239_s3_p1_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u239_s3_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u239_s3_p1_q3_pc2_opt4", "merek dagang", "", R.drawable.art_shop_mall, true)
+        )
+    ),
+    Exercise(
         id = "u239_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab239Stage3Part2Exercises = listOf(
             PictureOption("u239_s3_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u239_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u239_s3_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "贸易",
+        targetPinyin = "màoyì",
+        targetTranslation = "perdagangan",
+        correctAnswer = "perdagangan",
+        audioToSpeak = "贸易",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u239_s3_p2_q3_pc1_opt2", "perdagangan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s3_p2_q3_pc1_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u239_s3_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商标",
+        targetPinyin = "shāngbiāo",
+        targetTranslation = "merek dagang",
+        correctAnswer = "merek dagang",
+        audioToSpeak = "商标",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u239_s3_p2_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u239_s3_p2_q3_pc2_opt3", "merek dagang", "", R.drawable.art_shop_mall, true),
+            PictureOption("u239_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

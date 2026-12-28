@@ -42,6 +42,38 @@ val bab29Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u29_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "因为",
+        targetPinyin = "yīnwèi",
+        targetTranslation = "karena",
+        correctAnswer = "karena",
+        audioToSpeak = "因为",
+        pictureOptions = listOf(
+            PictureOption("u29_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u29_s4_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u29_s4_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u29_s4_p1_q3_pc1_opt4", "karena", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
+        id = "u29_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "所以",
+        targetPinyin = "suǒyǐ",
+        targetTranslation = "maka / jadi",
+        correctAnswer = "maka / jadi",
+        audioToSpeak = "所以",
+        pictureOptions = listOf(
+            PictureOption("u29_s4_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u29_s4_p1_q3_pc2_opt2", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u29_s4_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s4_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
         id = "u29_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab29Stage4Part2Exercises = listOf(
             PictureOption("u29_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u29_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u29_s4_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u29_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "因为",
+        targetPinyin = "yīnwèi",
+        targetTranslation = "karena",
+        correctAnswer = "karena",
+        audioToSpeak = "因为",
+        pictureOptions = listOf(
+            PictureOption("u29_s4_p2_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u29_s4_p2_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u29_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u29_s4_p2_q3_pc1_opt4", "karena", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
+        id = "u29_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "所以",
+        targetPinyin = "suǒyǐ",
+        targetTranslation = "maka / jadi",
+        correctAnswer = "maka / jadi",
+        audioToSpeak = "所以",
+        pictureOptions = listOf(
+            PictureOption("u29_s4_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u29_s4_p2_q3_pc2_opt2", "maka / jadi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u29_s4_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u29_s4_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

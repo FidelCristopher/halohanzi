@@ -42,6 +42,22 @@ val bab174Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u174_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "承受",
+        targetPinyin = "chéngshòu",
+        targetTranslation = "Menanggung / menahan",
+        correctAnswer = "Menanggung / menahan",
+        audioToSpeak = "承受",
+        pictureOptions = listOf(
+            PictureOption("u174_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u174_s6_p1_q3_pc1_opt2", "Menanggung / menahan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u174_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u174_s6_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u174_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab174Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u174_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中介",
+        targetPinyin = "zhōngjiè",
+        targetTranslation = "Agen / perantara",
+        correctAnswer = "Agen / perantara",
+        audioToSpeak = "中介",
+        pictureOptions = listOf(
+            PictureOption("u174_s6_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u174_s6_p2_q3_pc1_opt2", "Agen / perantara", "", R.drawable.art_pos_right, true),
+            PictureOption("u174_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u174_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u174_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

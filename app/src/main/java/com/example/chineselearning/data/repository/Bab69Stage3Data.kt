@@ -42,6 +42,22 @@ val bab69Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u69_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有效",
+        targetPinyin = "yǒuxiào",
+        targetTranslation = "Efektif / berlaku",
+        correctAnswer = "Efektif / berlaku",
+        audioToSpeak = "有效",
+        pictureOptions = listOf(
+            PictureOption("u69_s3_p1_q3_pc1_opt1", "Efektif / berlaku", "", R.drawable.art_target_goal, true),
+            PictureOption("u69_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u69_s3_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u69_s3_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u69_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab69Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u69_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "结果",
+        targetPinyin = "jiéguǒ",
+        targetTranslation = "Hasil / akibatnya",
+        correctAnswer = "Hasil / akibatnya",
+        audioToSpeak = "结果",
+        pictureOptions = listOf(
+            PictureOption("u69_s3_p2_q3_pc1_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u69_s3_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u69_s3_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u69_s3_p2_q3_pc1_opt4", "Hasil / akibatnya", "", R.drawable.art_food_tomato, true)
+        )
+    ),
     Exercise(
         id = "u69_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

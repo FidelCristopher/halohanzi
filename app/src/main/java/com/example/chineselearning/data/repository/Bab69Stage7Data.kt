@@ -158,6 +158,22 @@ val bab69Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u69_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "举",
+        targetPinyin = "jǔ",
+        targetTranslation = "Mengangkat / beri contoh",
+        correctAnswer = "Mengangkat / beri contoh",
+        audioToSpeak = "举",
+        pictureOptions = listOf(
+            PictureOption("u69_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u69_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u69_s7_p2_q2_pc1_opt3", "Mengangkat / beri contoh", "", R.drawable.art_pos_up, true),
+            PictureOption("u69_s7_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u69_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

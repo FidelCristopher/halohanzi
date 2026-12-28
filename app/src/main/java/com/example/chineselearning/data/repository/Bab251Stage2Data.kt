@@ -42,6 +42,38 @@ val bab251Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u251_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公民",
+        targetPinyin = "gōngmín",
+        targetTranslation = "warga negara",
+        correctAnswer = "warga negara",
+        audioToSpeak = "公民",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u251_s2_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u251_s2_p1_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u251_s2_p1_q3_pc1_opt4", "warga negara", "", R.drawable.art_rel_neighbor, true)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "民主",
+        targetPinyin = "mínzhǔ",
+        targetTranslation = "demokrasi",
+        correctAnswer = "demokrasi",
+        audioToSpeak = "民主",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p1_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u251_s2_p1_q3_pc2_opt2", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s2_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u251_s2_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
         id = "u251_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab251Stage2Part2Exercises = listOf(
             PictureOption("u251_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u251_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u251_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公民",
+        targetPinyin = "gōngmín",
+        targetTranslation = "warga negara",
+        correctAnswer = "warga negara",
+        audioToSpeak = "公民",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u251_s2_p2_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u251_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u251_s2_p2_q3_pc1_opt4", "warga negara", "", R.drawable.art_rel_neighbor, true)
+        )
+    ),
+    Exercise(
+        id = "u251_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "民主",
+        targetPinyin = "mínzhǔ",
+        targetTranslation = "demokrasi",
+        correctAnswer = "demokrasi",
+        audioToSpeak = "民主",
+        pictureOptions = listOf(
+            PictureOption("u251_s2_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u251_s2_p2_q3_pc2_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u251_s2_p2_q3_pc2_opt3", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s2_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

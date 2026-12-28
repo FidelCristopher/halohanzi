@@ -158,6 +158,22 @@ val bab91Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u91_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "游玩",
+        targetPinyin = "yóuwán",
+        targetTranslation = "Berekreasi / jalan-jalan",
+        correctAnswer = "Berekreasi / jalan-jalan",
+        audioToSpeak = "游玩",
+        pictureOptions = listOf(
+            PictureOption("u91_s5_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u91_s5_p2_q2_pc1_opt2", "Berekreasi / jalan-jalan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u91_s5_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u91_s5_p2_q2_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u91_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

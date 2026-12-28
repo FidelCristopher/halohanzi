@@ -158,6 +158,22 @@ val bab108Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u108_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "深入",
+        targetPinyin = "shēnrù",
+        targetTranslation = "Mendalam / menyeluruh",
+        correctAnswer = "Mendalam / menyeluruh",
+        audioToSpeak = "深入",
+        pictureOptions = listOf(
+            PictureOption("u108_s8_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u108_s8_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u108_s8_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u108_s8_p2_q2_pc1_opt4", "Mendalam / menyeluruh", "", R.drawable.art_pos_in, true)
+        )
+    ),
+    Exercise(
         id = "u108_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

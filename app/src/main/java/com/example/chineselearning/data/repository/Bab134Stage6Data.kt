@@ -42,6 +42,22 @@ val bab134Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u134_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "擅长",
+        targetPinyin = "shàncháng",
+        targetTranslation = "mahir, ahli dalam",
+        correctAnswer = "mahir, ahli dalam",
+        audioToSpeak = "擅长",
+        pictureOptions = listOf(
+            PictureOption("u134_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u134_s6_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u134_s6_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u134_s6_p1_q3_pc1_opt4", "mahir, ahli dalam", "", R.drawable.art_body_height, true)
+        )
+    ),
+    Exercise(
         id = "u134_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab134Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u134_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "近年来",
+        targetPinyin = "jìnnián lái",
+        targetTranslation = "dalam beberapa tahun terakh.",
+        correctAnswer = "dalam beberapa tahun terakh.",
+        audioToSpeak = "近年来",
+        pictureOptions = listOf(
+            PictureOption("u134_s6_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u134_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u134_s6_p2_q3_pc1_opt3", "dalam beberapa tahun terakh.", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u134_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u134_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

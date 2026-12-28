@@ -42,6 +42,38 @@ val bab237Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u237_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "集团",
+        targetPinyin = "jítuán",
+        targetTranslation = "grup perusahaan / korporasi",
+        correctAnswer = "grup perusahaan / korporasi",
+        audioToSpeak = "集团",
+        pictureOptions = listOf(
+            PictureOption("u237_s5_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u237_s5_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u237_s5_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u237_s5_p1_q3_pc1_opt4", "grup perusahaan / korporasi", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
+        id = "u237_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "合并",
+        targetPinyin = "hébìng",
+        targetTranslation = "menggabungkan / merger",
+        correctAnswer = "menggabungkan / merger",
+        audioToSpeak = "合并",
+        pictureOptions = listOf(
+            PictureOption("u237_s5_p1_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u237_s5_p1_q3_pc2_opt2", "menggabungkan / merger", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u237_s5_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u237_s5_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u237_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab237Stage5Part2Exercises = listOf(
             PictureOption("u237_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u237_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u237_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u237_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "集团",
+        targetPinyin = "jítuán",
+        targetTranslation = "grup perusahaan / korporasi",
+        correctAnswer = "grup perusahaan / korporasi",
+        audioToSpeak = "集团",
+        pictureOptions = listOf(
+            PictureOption("u237_s5_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u237_s5_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u237_s5_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u237_s5_p2_q3_pc1_opt4", "grup perusahaan / korporasi", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
+        id = "u237_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "合并",
+        targetPinyin = "hébìng",
+        targetTranslation = "menggabungkan / merger",
+        correctAnswer = "menggabungkan / merger",
+        audioToSpeak = "合并",
+        pictureOptions = listOf(
+            PictureOption("u237_s5_p2_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u237_s5_p2_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u237_s5_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u237_s5_p2_q3_pc2_opt4", "menggabungkan / merger", "", R.drawable.art_work_clipboard, true)
         )
     ),
     Exercise(

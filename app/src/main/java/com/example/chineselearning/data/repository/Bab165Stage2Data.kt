@@ -42,6 +42,22 @@ val bab165Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u165_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "义务",
+        targetPinyin = "yìwù",
+        targetTranslation = "Kewajiban / sukarela",
+        correctAnswer = "Kewajiban / sukarela",
+        audioToSpeak = "义务",
+        pictureOptions = listOf(
+            PictureOption("u165_s2_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u165_s2_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u165_s2_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u165_s2_p1_q3_pc1_opt4", "Kewajiban / sukarela", "", R.drawable.art_rel_care, true)
+        )
+    ),
+    Exercise(
         id = "u165_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab165Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u165_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "承担",
+        targetPinyin = "chéngdān",
+        targetTranslation = "Memikul / menanggung",
+        correctAnswer = "Memikul / menanggung",
+        audioToSpeak = "承担",
+        pictureOptions = listOf(
+            PictureOption("u165_s2_p2_q3_pc1_opt1", "Memikul / menanggung", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u165_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u165_s2_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u165_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u165_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

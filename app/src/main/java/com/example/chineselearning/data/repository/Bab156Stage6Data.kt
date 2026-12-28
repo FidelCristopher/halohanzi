@@ -42,6 +42,22 @@ val bab156Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u156_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面向",
+        targetPinyin = "miànxiàng",
+        targetTranslation = "Berorientasi pada",
+        correctAnswer = "Berorientasi pada",
+        audioToSpeak = "面向",
+        pictureOptions = listOf(
+            PictureOption("u156_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u156_s6_p1_q3_pc1_opt2", "Berorientasi pada", "", R.drawable.art_food_noodles, true),
+            PictureOption("u156_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u156_s6_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u156_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab156Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u156_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尝试",
+        targetPinyin = "chángshì",
+        targetTranslation = "Mencoba",
+        correctAnswer = "Mencoba",
+        audioToSpeak = "尝试",
+        pictureOptions = listOf(
+            PictureOption("u156_s6_p2_q3_pc1_opt1", "Mencoba", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u156_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u156_s6_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u156_s6_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u156_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

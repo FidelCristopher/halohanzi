@@ -42,6 +42,38 @@ val bab39Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u39_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宾馆",
+        targetPinyin = "bīnguǎn",
+        targetTranslation = "hotel / wisma",
+        correctAnswer = "hotel / wisma",
+        audioToSpeak = "宾馆",
+        pictureOptions = listOf(
+            PictureOption("u39_s5_p1_q3_pc1_opt1", "hotel / wisma", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u39_s5_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u39_s5_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u39_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "护照",
+        targetPinyin = "hùzhào",
+        targetTranslation = "paspor",
+        correctAnswer = "paspor",
+        audioToSpeak = "护照",
+        pictureOptions = listOf(
+            PictureOption("u39_s5_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, true),
+            PictureOption("u39_s5_p1_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u39_s5_p1_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u39_s5_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
         id = "u39_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab39Stage5Part2Exercises = listOf(
             PictureOption("u39_s5_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u39_s5_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u39_s5_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宾馆",
+        targetPinyin = "bīnguǎn",
+        targetTranslation = "hotel / wisma",
+        correctAnswer = "hotel / wisma",
+        audioToSpeak = "宾馆",
+        pictureOptions = listOf(
+            PictureOption("u39_s5_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u39_s5_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u39_s5_p2_q3_pc1_opt3", "hotel / wisma", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u39_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "护照",
+        targetPinyin = "hùzhào",
+        targetTranslation = "paspor",
+        correctAnswer = "paspor",
+        audioToSpeak = "护照",
+        pictureOptions = listOf(
+            PictureOption("u39_s5_p2_q3_pc2_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u39_s5_p2_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, true),
+            PictureOption("u39_s5_p2_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u39_s5_p2_q3_pc2_opt4", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(

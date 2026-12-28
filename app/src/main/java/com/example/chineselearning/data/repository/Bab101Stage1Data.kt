@@ -42,6 +42,22 @@ val bab101Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u101_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "提前",
+        targetPinyin = "tíqián",
+        targetTranslation = "Lebih awal / memajukan",
+        correctAnswer = "Lebih awal / memajukan",
+        audioToSpeak = "提前",
+        pictureOptions = listOf(
+            PictureOption("u101_s1_p1_q3_pc1_opt1", "Lebih awal / memajukan", "", R.drawable.art_pos_front, true),
+            PictureOption("u101_s1_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u101_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u101_s1_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u101_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab101Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u101_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "按时",
+        targetPinyin = "ànshí",
+        targetTranslation = "Tepat waktu / sesuai jadwal",
+        correctAnswer = "Tepat waktu / sesuai jadwal",
+        audioToSpeak = "按时",
+        pictureOptions = listOf(
+            PictureOption("u101_s1_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u101_s1_p2_q3_pc1_opt2", "Tepat waktu / sesuai jadwal", "", R.drawable.art_time_clock, true),
+            PictureOption("u101_s1_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u101_s1_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u101_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

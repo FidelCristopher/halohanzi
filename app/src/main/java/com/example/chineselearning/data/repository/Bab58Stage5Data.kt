@@ -42,6 +42,22 @@ val bab58Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u58_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头痛",
+        targetPinyin = "tóutòng",
+        targetTranslation = "Sakit kepala",
+        correctAnswer = "Sakit kepala",
+        audioToSpeak = "头痛",
+        pictureOptions = listOf(
+            PictureOption("u58_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u58_s5_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u58_s5_p1_q3_pc1_opt3", "Sakit kepala", "", R.drawable.art_med_headache, true),
+            PictureOption("u58_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u58_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab58Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u58_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "压",
+        targetPinyin = "yā",
+        targetTranslation = "Menekan / menindih",
+        correctAnswer = "Menekan / menindih",
+        audioToSpeak = "压",
+        pictureOptions = listOf(
+            PictureOption("u58_s5_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u58_s5_p2_q3_pc1_opt2", "Menekan / menindih", "", R.drawable.art_digi_internet, true),
+            PictureOption("u58_s5_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u58_s5_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u58_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

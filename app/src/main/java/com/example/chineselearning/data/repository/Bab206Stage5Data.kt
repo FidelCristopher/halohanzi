@@ -42,6 +42,22 @@ val bab206Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u206_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "经商",
+        targetPinyin = "jīngshāng",
+        targetTranslation = "berdagang / berbisnis",
+        correctAnswer = "berdagang / berbisnis",
+        audioToSpeak = "经商",
+        pictureOptions = listOf(
+            PictureOption("u206_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u206_s5_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u206_s5_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u206_s5_p1_q3_pc1_opt4", "berdagang / berbisnis", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
         id = "u206_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab206Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u206_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法官",
+        targetPinyin = "fǎguān",
+        targetTranslation = "hakim",
+        correctAnswer = "hakim",
+        audioToSpeak = "法官",
+        pictureOptions = listOf(
+            PictureOption("u206_s5_p2_q3_pc1_opt1", "hakim", "", R.drawable.art_rel_uncle, true),
+            PictureOption("u206_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u206_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u206_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u206_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

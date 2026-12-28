@@ -42,6 +42,38 @@ val bab274Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u274_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "方方面面",
+        targetPinyin = "fāngfāngmiànmiàn",
+        targetTranslation = "segala aspek / berbagai sisi",
+        correctAnswer = "segala aspek / berbagai sisi",
+        audioToSpeak = "方方面面",
+        pictureOptions = listOf(
+            PictureOption("u274_s1_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u274_s1_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u274_s1_p1_q3_pc1_opt3", "segala aspek / berbagai sisi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u274_s1_p1_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大吃一惊",
+        targetPinyin = "dàchīyījīng",
+        targetTranslation = "sangat terkejut",
+        correctAnswer = "sangat terkejut",
+        audioToSpeak = "大吃一惊",
+        pictureOptions = listOf(
+            PictureOption("u274_s1_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u274_s1_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u274_s1_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u274_s1_p1_q3_pc2_opt4", "sangat terkejut", "", R.drawable.art_emotion_surprise, true)
+        )
+    ),
+    Exercise(
         id = "u274_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab274Stage1Part2Exercises = listOf(
             PictureOption("u274_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u274_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u274_s1_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "至关重要",
+        targetPinyin = "zhìguānzhòngyào",
+        targetTranslation = "sangat krusial / amat penting",
+        correctAnswer = "sangat krusial / amat penting",
+        audioToSpeak = "至关重要",
+        pictureOptions = listOf(
+            PictureOption("u274_s1_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u274_s1_p2_q3_pc1_opt2", "sangat krusial / amat penting", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u274_s1_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u274_s1_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大吃一惊",
+        targetPinyin = "dàchīyījīng",
+        targetTranslation = "sangat terkejut",
+        correctAnswer = "sangat terkejut",
+        audioToSpeak = "大吃一惊",
+        pictureOptions = listOf(
+            PictureOption("u274_s1_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u274_s1_p2_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u274_s1_p2_q3_pc2_opt3", "sangat terkejut", "", R.drawable.art_emotion_surprise, true),
+            PictureOption("u274_s1_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

@@ -42,6 +42,38 @@ val bab264Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u264_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "心灵",
+        targetPinyin = "xīnlíng",
+        targetTranslation = "jiwa / batin",
+        correctAnswer = "jiwa / batin",
+        audioToSpeak = "心灵",
+        pictureOptions = listOf(
+            PictureOption("u264_s3_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u264_s3_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u264_s3_p1_q3_pc1_opt3", "jiwa / batin", "", R.drawable.art_two_friends, true),
+            PictureOption("u264_s3_p1_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信念",
+        targetPinyin = "xìnniàn",
+        targetTranslation = "keyakinan teguh",
+        correctAnswer = "keyakinan teguh",
+        audioToSpeak = "信念",
+        pictureOptions = listOf(
+            PictureOption("u264_s3_p1_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u264_s3_p1_q3_pc2_opt2", "keyakinan teguh", "", R.drawable.art_action_think, true),
+            PictureOption("u264_s3_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s3_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u264_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab264Stage3Part2Exercises = listOf(
             PictureOption("u264_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u264_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u264_s3_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "心灵",
+        targetPinyin = "xīnlíng",
+        targetTranslation = "jiwa / batin",
+        correctAnswer = "jiwa / batin",
+        audioToSpeak = "心灵",
+        pictureOptions = listOf(
+            PictureOption("u264_s3_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u264_s3_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u264_s3_p2_q3_pc1_opt3", "jiwa / batin", "", R.drawable.art_two_friends, true),
+            PictureOption("u264_s3_p2_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信念",
+        targetPinyin = "xìnniàn",
+        targetTranslation = "keyakinan teguh",
+        correctAnswer = "keyakinan teguh",
+        audioToSpeak = "信念",
+        pictureOptions = listOf(
+            PictureOption("u264_s3_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u264_s3_p2_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s3_p2_q3_pc2_opt3", "keyakinan teguh", "", R.drawable.art_action_think, true),
+            PictureOption("u264_s3_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

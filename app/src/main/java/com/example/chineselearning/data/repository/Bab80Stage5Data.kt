@@ -42,6 +42,22 @@ val bab80Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u80_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高于",
+        targetPinyin = "gāoyú",
+        targetTranslation = "Lebih tinggi dari",
+        correctAnswer = "Lebih tinggi dari",
+        audioToSpeak = "高于",
+        pictureOptions = listOf(
+            PictureOption("u80_s5_p1_q3_pc1_opt1", "Lebih tinggi dari", "", R.drawable.art_body_height, true),
+            PictureOption("u80_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u80_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u80_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u80_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab80Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u80_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "底下",
+        targetPinyin = "dǐxia",
+        targetTranslation = "Di bawah",
+        correctAnswer = "Di bawah",
+        audioToSpeak = "底下",
+        pictureOptions = listOf(
+            PictureOption("u80_s5_p2_q3_pc1_opt1", "Di bawah", "", R.drawable.art_pos_down, true),
+            PictureOption("u80_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u80_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u80_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u80_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

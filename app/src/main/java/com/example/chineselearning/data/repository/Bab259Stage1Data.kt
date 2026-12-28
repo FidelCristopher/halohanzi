@@ -42,6 +42,38 @@ val bab259Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u259_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上台",
+        targetPinyin = "shàngtái",
+        targetTranslation = "naik ke atas panggung",
+        correctAnswer = "naik ke atas panggung",
+        audioToSpeak = "上台",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u259_s1_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u259_s1_p1_q3_pc1_opt3", "naik ke atas panggung", "", R.drawable.art_art_actor, true),
+            PictureOption("u259_s1_p1_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "戏曲",
+        targetPinyin = "xìqǔ",
+        targetTranslation = "opera tradisional Tiongkok",
+        correctAnswer = "opera tradisional Tiongkok",
+        audioToSpeak = "戏曲",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p1_q3_pc2_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u259_s1_p1_q3_pc2_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u259_s1_p1_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true)
+        )
+    ),
+    Exercise(
         id = "u259_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab259Stage1Part2Exercises = listOf(
             PictureOption("u259_s1_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u259_s1_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u259_s1_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扮演",
+        targetPinyin = "bànyǎn",
+        targetTranslation = "memerankan tokoh",
+        correctAnswer = "memerankan tokoh",
+        audioToSpeak = "扮演",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p2_q3_pc1_opt1", "memerankan tokoh", "", R.drawable.art_shop_store, true),
+            PictureOption("u259_s1_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u259_s1_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u259_s1_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "戏曲",
+        targetPinyin = "xìqǔ",
+        targetTranslation = "opera tradisional Tiongkok",
+        correctAnswer = "opera tradisional Tiongkok",
+        audioToSpeak = "戏曲",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p2_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u259_s1_p2_q3_pc2_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u259_s1_p2_q3_pc2_opt4", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true)
         )
     ),
     Exercise(

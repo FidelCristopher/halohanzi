@@ -158,6 +158,22 @@ val bab149Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u149_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过分",
+        targetPinyin = "guòfèn",
+        targetTranslation = "Berlebihan",
+        correctAnswer = "Berlebihan",
+        audioToSpeak = "过分",
+        pictureOptions = listOf(
+            PictureOption("u149_s7_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u149_s7_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u149_s7_p2_q2_pc1_opt3", "Berlebihan", "", R.drawable.art_time_clock, true),
+            PictureOption("u149_s7_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u149_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

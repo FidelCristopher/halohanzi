@@ -42,6 +42,22 @@ val bab206Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u206_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中旬",
+        targetPinyin = "zhōngxún",
+        targetTranslation = "pertengahan bulan (tgl 11–2.",
+        correctAnswer = "pertengahan bulan (tgl 11–2.",
+        audioToSpeak = "中旬",
+        pictureOptions = listOf(
+            PictureOption("u206_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u206_s6_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u206_s6_p1_q3_pc1_opt3", "pertengahan bulan (tgl 11–2.", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u206_s6_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u206_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab206Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u206_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "救命",
+        targetPinyin = "jiùmìng",
+        targetTranslation = "tolong!",
+        correctAnswer = "tolong!",
+        audioToSpeak = "救命",
+        pictureOptions = listOf(
+            PictureOption("u206_s6_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u206_s6_p2_q3_pc1_opt2", "tolong!", "", R.drawable.art_person_dokter, true),
+            PictureOption("u206_s6_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u206_s6_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u206_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

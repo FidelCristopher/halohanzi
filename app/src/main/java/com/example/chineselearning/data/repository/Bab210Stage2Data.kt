@@ -42,6 +42,22 @@ val bab210Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u210_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发病",
+        targetPinyin = "fābìng",
+        targetTranslation = "jatuh sakit / kambuh",
+        correctAnswer = "jatuh sakit / kambuh",
+        audioToSpeak = "发病",
+        pictureOptions = listOf(
+            PictureOption("u210_s2_p1_q3_pc1_opt1", "jatuh sakit / kambuh", "", R.drawable.art_med_headache, true),
+            PictureOption("u210_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u210_s2_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u210_s2_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u210_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab210Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u210_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "消毒",
+        targetPinyin = "xiāodú",
+        targetTranslation = "mensterilkan / disinfeksi",
+        correctAnswer = "mensterilkan / disinfeksi",
+        audioToSpeak = "消毒",
+        pictureOptions = listOf(
+            PictureOption("u210_s2_p2_q3_pc1_opt1", "mensterilkan / disinfeksi", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u210_s2_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u210_s2_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u210_s2_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u210_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

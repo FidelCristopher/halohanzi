@@ -158,6 +158,22 @@ val bab158Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u158_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "别",
+        targetPinyin = "bié",
+        targetTranslation = "Berpisah",
+        correctAnswer = "Berpisah",
+        audioToSpeak = "别",
+        pictureOptions = listOf(
+            PictureOption("u158_s7_p2_q2_pc1_opt1", "Berpisah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u158_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u158_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u158_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u158_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

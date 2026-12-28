@@ -42,6 +42,22 @@ val bab140Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u140_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "滑",
+        targetPinyin = "huá",
+        targetTranslation = "licin; terpeleset",
+        correctAnswer = "licin; terpeleset",
+        audioToSpeak = "滑",
+        pictureOptions = listOf(
+            PictureOption("u140_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u140_s1_p1_q3_pc1_opt2", "licin; terpeleset", "", R.drawable.art_weather_snow, true),
+            PictureOption("u140_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u140_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u140_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab140Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u140_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地震",
+        targetPinyin = "dìzhèn",
+        targetTranslation = "gempa bumi",
+        correctAnswer = "gempa bumi",
+        audioToSpeak = "地震",
+        pictureOptions = listOf(
+            PictureOption("u140_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u140_s1_p2_q3_pc1_opt2", "gempa bumi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u140_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u140_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u140_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

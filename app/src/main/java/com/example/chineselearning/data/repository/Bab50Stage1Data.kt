@@ -42,6 +42,38 @@ val bab50Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u50_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "后来",
+        targetPinyin = "hòulái",
+        targetTranslation = "kemudian / belakangan",
+        correctAnswer = "kemudian / belakangan",
+        audioToSpeak = "后来",
+        pictureOptions = listOf(
+            PictureOption("u50_s1_p1_q3_pc1_opt1", "kemudian / belakangan", "", R.drawable.art_pos_back, true),
+            PictureOption("u50_s1_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u50_s1_p1_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u50_s1_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过去",
+        targetPinyin = "guòqù",
+        targetTranslation = "masa lalu / lewat",
+        correctAnswer = "masa lalu / lewat",
+        audioToSpeak = "过去",
+        pictureOptions = listOf(
+            PictureOption("u50_s1_p1_q3_pc2_opt1", "masa lalu / lewat", "", R.drawable.art_time_clock, true),
+            PictureOption("u50_s1_p1_q3_pc2_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u50_s1_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u50_s1_p1_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
         id = "u50_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab50Stage1Part2Exercises = listOf(
             PictureOption("u50_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u50_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u50_s1_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以前",
+        targetPinyin = "yǐqián",
+        targetTranslation = "dahulu / sebelum",
+        correctAnswer = "dahulu / sebelum",
+        audioToSpeak = "以前",
+        pictureOptions = listOf(
+            PictureOption("u50_s1_p2_q3_pc1_opt1", "dahulu / sebelum", "", R.drawable.art_pos_front, true),
+            PictureOption("u50_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u50_s1_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u50_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过去",
+        targetPinyin = "guòqù",
+        targetTranslation = "masa lalu / lewat",
+        correctAnswer = "masa lalu / lewat",
+        audioToSpeak = "过去",
+        pictureOptions = listOf(
+            PictureOption("u50_s1_p2_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u50_s1_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u50_s1_p2_q3_pc2_opt3", "masa lalu / lewat", "", R.drawable.art_time_clock, true),
+            PictureOption("u50_s1_p2_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab200Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u200_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "现存",
+        targetPinyin = "xiàncún",
+        targetTranslation = "yang masih ada saat ini",
+        correctAnswer = "yang masih ada saat ini",
+        audioToSpeak = "现存",
+        pictureOptions = listOf(
+            PictureOption("u200_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u200_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u200_s2_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u200_s2_p1_q3_pc1_opt4", "yang masih ada saat ini", "", R.drawable.art_digi_internet, true)
+        )
+    ),
+    Exercise(
         id = "u200_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab200Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u200_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "当代",
+        targetPinyin = "dāngdài",
+        targetTranslation = "masa kini / kontemporer",
+        correctAnswer = "masa kini / kontemporer",
+        audioToSpeak = "当代",
+        pictureOptions = listOf(
+            PictureOption("u200_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u200_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u200_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u200_s2_p2_q3_pc1_opt4", "masa kini / kontemporer", "", R.drawable.art_edu_school, true)
+        )
+    ),
     Exercise(
         id = "u200_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

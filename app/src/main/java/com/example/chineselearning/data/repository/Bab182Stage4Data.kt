@@ -42,6 +42,22 @@ val bab182Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u182_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "带动",
+        targetPinyin = "dàidòng",
+        targetTranslation = "mendorong, menggerakkan",
+        correctAnswer = "mendorong, menggerakkan",
+        audioToSpeak = "带动",
+        pictureOptions = listOf(
+            PictureOption("u182_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u182_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u182_s4_p1_q3_pc1_opt3", "mendorong, menggerakkan", "", R.drawable.art_trans_go, true),
+            PictureOption("u182_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u182_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab182Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u182_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "连接",
+        targetPinyin = "liánjiē",
+        targetTranslation = "menghubungkan, menyambung",
+        correctAnswer = "menghubungkan, menyambung",
+        audioToSpeak = "连接",
+        pictureOptions = listOf(
+            PictureOption("u182_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u182_s4_p2_q3_pc1_opt2", "menghubungkan, menyambung", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u182_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u182_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u182_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

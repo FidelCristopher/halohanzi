@@ -42,6 +42,22 @@ val bab204Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u204_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "音节",
+        targetPinyin = "yīnjié",
+        targetTranslation = "suku kata",
+        correctAnswer = "suku kata",
+        audioToSpeak = "音节",
+        pictureOptions = listOf(
+            PictureOption("u204_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u204_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u204_s4_p1_q3_pc1_opt3", "suku kata", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u204_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab204Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u204_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "节奏",
+        targetPinyin = "jiézòu",
+        targetTranslation = "ritme / irama",
+        correctAnswer = "ritme / irama",
+        audioToSpeak = "节奏",
+        pictureOptions = listOf(
+            PictureOption("u204_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u204_s4_p2_q3_pc1_opt2", "ritme / irama", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u204_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u204_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u204_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

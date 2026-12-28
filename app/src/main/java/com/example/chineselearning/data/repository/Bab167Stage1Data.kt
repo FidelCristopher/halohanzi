@@ -42,6 +42,22 @@ val bab167Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u167_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进一步",
+        targetPinyin = "jìnyíbù",
+        targetTranslation = "Lebih lanjut",
+        correctAnswer = "Lebih lanjut",
+        audioToSpeak = "进一步",
+        pictureOptions = listOf(
+            PictureOption("u167_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u167_s1_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u167_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u167_s1_p1_q3_pc1_opt4", "Lebih lanjut", "", R.drawable.art_cloth_shoes, true)
+        )
+    ),
+    Exercise(
         id = "u167_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab167Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u167_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "步行",
+        targetPinyin = "bùxíng",
+        targetTranslation = "Berjalan kaki",
+        correctAnswer = "Berjalan kaki",
+        audioToSpeak = "步行",
+        pictureOptions = listOf(
+            PictureOption("u167_s1_p2_q3_pc1_opt1", "Berjalan kaki", "", R.drawable.art_cloth_shoes, true),
+            PictureOption("u167_s1_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u167_s1_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u167_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u167_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

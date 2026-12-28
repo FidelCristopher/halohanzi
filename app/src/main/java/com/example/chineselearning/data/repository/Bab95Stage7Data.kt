@@ -158,6 +158,22 @@ val bab95Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u95_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大约",
+        targetPinyin = "dàyuē",
+        targetTranslation = "Kira-kira / sekitar",
+        correctAnswer = "Kira-kira / sekitar",
+        audioToSpeak = "大约",
+        pictureOptions = listOf(
+            PictureOption("u95_s7_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u95_s7_p2_q2_pc1_opt2", "Kira-kira / sekitar", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u95_s7_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u95_s7_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u95_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

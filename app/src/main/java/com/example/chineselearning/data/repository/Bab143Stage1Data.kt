@@ -42,6 +42,22 @@ val bab143Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u143_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "位置",
+        targetPinyin = "wèizhì",
+        targetTranslation = "lokasi, posisi",
+        correctAnswer = "lokasi, posisi",
+        audioToSpeak = "位置",
+        pictureOptions = listOf(
+            PictureOption("u143_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u143_s1_p1_q3_pc1_opt2", "lokasi, posisi", "", R.drawable.art_fam_room, true),
+            PictureOption("u143_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u143_s1_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u143_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab143Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u143_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地理",
+        targetPinyin = "dìlǐ",
+        targetTranslation = "geografi",
+        correctAnswer = "geografi",
+        audioToSpeak = "地理",
+        pictureOptions = listOf(
+            PictureOption("u143_s1_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u143_s1_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u143_s1_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u143_s1_p2_q3_pc1_opt4", "geografi", "", R.drawable.art_edu_study, true)
+        )
+    ),
     Exercise(
         id = "u143_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

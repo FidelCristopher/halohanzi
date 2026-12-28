@@ -42,6 +42,22 @@ val bab153Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u153_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "深度",
+        targetPinyin = "shēndù",
+        targetTranslation = "Kedalaman",
+        correctAnswer = "Kedalaman",
+        audioToSpeak = "深度",
+        pictureOptions = listOf(
+            PictureOption("u153_s4_p1_q3_pc1_opt1", "Kedalaman", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u153_s4_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u153_s4_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u153_s4_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u153_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab153Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u153_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "尺子",
+        targetPinyin = "chǐzi",
+        targetTranslation = "Penggaris",
+        correctAnswer = "Penggaris",
+        audioToSpeak = "尺子",
+        pictureOptions = listOf(
+            PictureOption("u153_s4_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u153_s4_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u153_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u153_s4_p2_q3_pc1_opt4", "Penggaris", "", R.drawable.art_child_boy, true)
+        )
+    ),
     Exercise(
         id = "u153_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

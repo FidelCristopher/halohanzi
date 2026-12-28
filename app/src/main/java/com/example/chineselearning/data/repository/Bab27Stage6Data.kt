@@ -42,6 +42,38 @@ val bab27Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u27_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爱好",
+        targetPinyin = "àihào",
+        targetTranslation = "hobi",
+        correctAnswer = "hobi",
+        audioToSpeak = "爱好",
+        pictureOptions = listOf(
+            PictureOption("u27_s6_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u27_s6_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u27_s6_p1_q3_pc1_opt3", "hobi", "", R.drawable.art_emotion_like, true),
+            PictureOption("u27_s6_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "画",
+        targetPinyin = "huà",
+        targetTranslation = "melukis / lukisan",
+        correctAnswer = "melukis / lukisan",
+        audioToSpeak = "画",
+        pictureOptions = listOf(
+            PictureOption("u27_s6_p1_q3_pc2_opt1", "melukis / lukisan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u27_s6_p1_q3_pc2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u27_s6_p1_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u27_s6_p1_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u27_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab27Stage6Part2Exercises = listOf(
             PictureOption("u27_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u27_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u27_s6_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爱好",
+        targetPinyin = "àihào",
+        targetTranslation = "hobi",
+        correctAnswer = "hobi",
+        audioToSpeak = "爱好",
+        pictureOptions = listOf(
+            PictureOption("u27_s6_p2_q3_pc1_opt1", "hobi", "", R.drawable.art_emotion_like, true),
+            PictureOption("u27_s6_p2_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u27_s6_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u27_s6_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "画",
+        targetPinyin = "huà",
+        targetTranslation = "melukis / lukisan",
+        correctAnswer = "melukis / lukisan",
+        audioToSpeak = "画",
+        pictureOptions = listOf(
+            PictureOption("u27_s6_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s6_p2_q3_pc2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u27_s6_p2_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u27_s6_p2_q3_pc2_opt4", "melukis / lukisan", "", R.drawable.art_hobby_painting, true)
         )
     ),
     Exercise(

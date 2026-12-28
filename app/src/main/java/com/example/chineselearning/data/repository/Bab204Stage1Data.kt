@@ -42,6 +42,22 @@ val bab204Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u204_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "民歌",
+        targetPinyin = "míngē",
+        targetTranslation = "lagu daerah / lagu rakyat",
+        correctAnswer = "lagu daerah / lagu rakyat",
+        audioToSpeak = "民歌",
+        pictureOptions = listOf(
+            PictureOption("u204_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u204_s1_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u204_s1_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u204_s1_p1_q3_pc1_opt4", "lagu daerah / lagu rakyat", "", R.drawable.art_digi_music_sing, true)
+        )
+    ),
+    Exercise(
         id = "u204_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab204Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u204_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "民俗",
+        targetPinyin = "mínsú",
+        targetTranslation = "adat istiadat rakyat",
+        correctAnswer = "adat istiadat rakyat",
+        audioToSpeak = "民俗",
+        pictureOptions = listOf(
+            PictureOption("u204_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u204_s1_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u204_s1_p2_q3_pc1_opt3", "adat istiadat rakyat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u204_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u204_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

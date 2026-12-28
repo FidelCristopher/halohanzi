@@ -42,6 +42,38 @@ val bab244Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u244_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扩展",
+        targetPinyin = "kuòzhǎn",
+        targetTranslation = "memperluas / ekspansi",
+        correctAnswer = "memperluas / ekspansi",
+        audioToSpeak = "扩展",
+        pictureOptions = listOf(
+            PictureOption("u244_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u244_s1_p1_q3_pc1_opt2", "memperluas / ekspansi", "", R.drawable.art_edu_study, true),
+            PictureOption("u244_s1_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u244_s1_p1_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亏损",
+        targetPinyin = "kuīsǔn",
+        targetTranslation = "mengalami kerugian",
+        correctAnswer = "mengalami kerugian",
+        audioToSpeak = "亏损",
+        pictureOptions = listOf(
+            PictureOption("u244_s1_p1_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u244_s1_p1_q3_pc2_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u244_s1_p1_q3_pc2_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u244_s1_p1_q3_pc2_opt4", "mengalami kerugian", "", R.drawable.art_mod_wrong, true)
+        )
+    ),
+    Exercise(
         id = "u244_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab244Stage1Part2Exercises = listOf(
             PictureOption("u244_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u244_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u244_s1_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厂商",
+        targetPinyin = "chǎngshāng",
+        targetTranslation = "pabrikan / produsen",
+        correctAnswer = "pabrikan / produsen",
+        audioToSpeak = "厂商",
+        pictureOptions = listOf(
+            PictureOption("u244_s1_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u244_s1_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u244_s1_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u244_s1_p2_q3_pc1_opt4", "pabrikan / produsen", "", R.drawable.art_city_construction, true)
+        )
+    ),
+    Exercise(
+        id = "u244_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亏损",
+        targetPinyin = "kuīsǔn",
+        targetTranslation = "mengalami kerugian",
+        correctAnswer = "mengalami kerugian",
+        audioToSpeak = "亏损",
+        pictureOptions = listOf(
+            PictureOption("u244_s1_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u244_s1_p2_q3_pc2_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u244_s1_p2_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u244_s1_p2_q3_pc2_opt4", "mengalami kerugian", "", R.drawable.art_mod_wrong, true)
         )
     ),
     Exercise(

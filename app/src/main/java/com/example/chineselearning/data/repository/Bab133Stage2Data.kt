@@ -42,6 +42,22 @@ val bab133Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u133_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "抢救",
+        targetPinyin = "qiǎngjiù",
+        targetTranslation = "menyelamatkan (darurat)",
+        correctAnswer = "menyelamatkan (darurat)",
+        audioToSpeak = "抢救",
+        pictureOptions = listOf(
+            PictureOption("u133_s2_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u133_s2_p1_q3_pc1_opt2", "menyelamatkan (darurat)", "", R.drawable.art_person_dokter, true),
+            PictureOption("u133_s2_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u133_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u133_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab133Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u133_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "救护车",
+        targetPinyin = "jiùhùchē",
+        targetTranslation = "ambulans",
+        correctAnswer = "ambulans",
+        audioToSpeak = "救护车",
+        pictureOptions = listOf(
+            PictureOption("u133_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u133_s2_p2_q3_pc1_opt2", "ambulans", "", R.drawable.art_person_dokter, true),
+            PictureOption("u133_s2_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u133_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u133_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

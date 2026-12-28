@@ -42,6 +42,22 @@ val bab179Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u179_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相对",
+        targetPinyin = "xiāngduì",
+        targetTranslation = "relatif; saling berhadapan",
+        correctAnswer = "relatif; saling berhadapan",
+        audioToSpeak = "相对",
+        pictureOptions = listOf(
+            PictureOption("u179_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u179_s1_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u179_s1_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u179_s1_p1_q3_pc1_opt4", "relatif; saling berhadapan", "", R.drawable.art_gram_compare_scale, true)
+        )
+    ),
+    Exercise(
         id = "u179_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab179Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u179_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "对比",
+        targetPinyin = "duìbǐ",
+        targetTranslation = "membandingkan",
+        correctAnswer = "membandingkan",
+        audioToSpeak = "对比",
+        pictureOptions = listOf(
+            PictureOption("u179_s1_p2_q3_pc1_opt1", "membandingkan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u179_s1_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u179_s1_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u179_s1_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u179_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

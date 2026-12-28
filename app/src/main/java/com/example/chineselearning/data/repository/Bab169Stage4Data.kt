@@ -158,6 +158,22 @@ val bab169Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u169_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "改正",
+        targetPinyin = "gǎizhèng",
+        targetTranslation = "Mengoreksi / membetulkan",
+        correctAnswer = "Mengoreksi / membetulkan",
+        audioToSpeak = "改正",
+        pictureOptions = listOf(
+            PictureOption("u169_s4_p2_q2_pc1_opt1", "Mengoreksi / membetulkan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u169_s4_p2_q2_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u169_s4_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u169_s4_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u169_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

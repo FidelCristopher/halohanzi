@@ -42,6 +42,22 @@ val bab206Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u206_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "瓷器",
+        targetPinyin = "cíqì",
+        targetTranslation = "porselen / keramik",
+        correctAnswer = "porselen / keramik",
+        audioToSpeak = "瓷器",
+        pictureOptions = listOf(
+            PictureOption("u206_s4_p1_q3_pc1_opt1", "porselen / keramik", "", R.drawable.art_food_cup, true),
+            PictureOption("u206_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u206_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u206_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u206_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab206Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u206_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开关",
+        targetPinyin = "kāiguān",
+        targetTranslation = "sakelar / tombol on-off",
+        correctAnswer = "sakelar / tombol on-off",
+        audioToSpeak = "开关",
+        pictureOptions = listOf(
+            PictureOption("u206_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u206_s4_p2_q3_pc1_opt2", "sakelar / tombol on-off", "", R.drawable.art_fam_room, true),
+            PictureOption("u206_s4_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u206_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u206_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

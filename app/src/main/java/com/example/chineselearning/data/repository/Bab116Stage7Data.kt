@@ -158,6 +158,22 @@ val bab116Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "邮局",
+        targetPinyin = "yóujú",
+        targetTranslation = "Kantor pos",
+        correctAnswer = "Kantor pos",
+        audioToSpeak = "邮局",
+        pictureOptions = listOf(
+            PictureOption("u116_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u116_s7_p2_q2_pc1_opt2", "Kantor pos", "", R.drawable.art_work_office, true),
+            PictureOption("u116_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u116_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u116_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab253Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u253_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "海域",
+        targetPinyin = "hǎiyù",
+        targetTranslation = "wilayah perairan laut",
+        correctAnswer = "wilayah perairan laut",
+        audioToSpeak = "海域",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p1_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u253_s1_p1_q3_pc1_opt2", "wilayah perairan laut", "", R.drawable.art_food_water, true),
+            PictureOption("u253_s1_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u253_s1_p1_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出境",
+        targetPinyin = "chūjìng",
+        targetTranslation = "keluar negeri / imigrasi keluar",
+        correctAnswer = "keluar negeri / imigrasi keluar",
+        audioToSpeak = "出境",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p1_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u253_s1_p1_q3_pc2_opt2", "keluar negeri / imigrasi keluar", "", R.drawable.art_pos_out, true),
+            PictureOption("u253_s1_p1_q3_pc2_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u253_s1_p1_q3_pc2_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u253_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab253Stage1Part2Exercises = listOf(
             PictureOption("u253_s1_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u253_s1_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u253_s1_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本土",
+        targetPinyin = "běntǔ",
+        targetTranslation = "lokal / dalam negeri",
+        correctAnswer = "lokal / dalam negeri",
+        audioToSpeak = "本土",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p2_q3_pc1_opt1", "lokal / dalam negeri", "", R.drawable.art_pos_in, true),
+            PictureOption("u253_s1_p2_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u253_s1_p2_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u253_s1_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出境",
+        targetPinyin = "chūjìng",
+        targetTranslation = "keluar negeri / imigrasi keluar",
+        correctAnswer = "keluar negeri / imigrasi keluar",
+        audioToSpeak = "出境",
+        pictureOptions = listOf(
+            PictureOption("u253_s1_p2_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u253_s1_p2_q3_pc2_opt2", "keluar negeri / imigrasi keluar", "", R.drawable.art_pos_out, true),
+            PictureOption("u253_s1_p2_q3_pc2_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u253_s1_p2_q3_pc2_opt4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(

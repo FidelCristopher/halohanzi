@@ -42,6 +42,22 @@ val bab230Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u230_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "搭",
+        targetPinyin = "dā",
+        targetTranslation = "mendirikan (tenda)",
+        correctAnswer = "mendirikan (tenda)",
+        audioToSpeak = "搭",
+        pictureOptions = listOf(
+            PictureOption("u230_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u230_s2_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u230_s2_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u230_s2_p1_q3_pc1_opt4", "mendirikan (tenda)", "", R.drawable.art_nature_bird, true)
+        )
+    ),
+    Exercise(
         id = "u230_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab230Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u230_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "工地",
+        targetPinyin = "gōngdì",
+        targetTranslation = "lokasi proyek / konstruksi",
+        correctAnswer = "lokasi proyek / konstruksi",
+        audioToSpeak = "工地",
+        pictureOptions = listOf(
+            PictureOption("u230_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u230_s2_p2_q3_pc1_opt2", "lokasi proyek / konstruksi", "", R.drawable.art_fam_home, true),
+            PictureOption("u230_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u230_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u230_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

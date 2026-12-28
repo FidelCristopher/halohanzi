@@ -42,6 +42,38 @@ val bab264Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u264_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "神奇",
+        targetPinyin = "shénqí",
+        targetTranslation = "ajaib / menakjubkan",
+        correctAnswer = "ajaib / menakjubkan",
+        audioToSpeak = "神奇",
+        pictureOptions = listOf(
+            PictureOption("u264_s1_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u264_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u264_s1_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u264_s1_p1_q3_pc1_opt4", "ajaib / menakjubkan", "", R.drawable.art_expr_wow, true)
+        )
+    ),
+    Exercise(
+        id = "u264_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "童话",
+        targetPinyin = "tónghuà",
+        targetTranslation = "cerita dongeng",
+        correctAnswer = "cerita dongeng",
+        audioToSpeak = "童话",
+        pictureOptions = listOf(
+            PictureOption("u264_s1_p1_q3_pc2_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u264_s1_p1_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u264_s1_p1_q3_pc2_opt3", "cerita dongeng", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u264_s1_p1_q3_pc2_opt4", "berlari", "", R.drawable.art_sport_running, false)
+        )
+    ),
+    Exercise(
         id = "u264_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab264Stage1Part2Exercises = listOf(
             PictureOption("u264_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u264_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u264_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "心灵",
+        targetPinyin = "xīnlíng",
+        targetTranslation = "jiwa / batin",
+        correctAnswer = "jiwa / batin",
+        audioToSpeak = "心灵",
+        pictureOptions = listOf(
+            PictureOption("u264_s1_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u264_s1_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u264_s1_p2_q3_pc1_opt3", "jiwa / batin", "", R.drawable.art_two_friends, true),
+            PictureOption("u264_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "童话",
+        targetPinyin = "tónghuà",
+        targetTranslation = "cerita dongeng",
+        correctAnswer = "cerita dongeng",
+        audioToSpeak = "童话",
+        pictureOptions = listOf(
+            PictureOption("u264_s1_p2_q3_pc2_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt4", "cerita dongeng", "", R.drawable.art_edu_book_chinese, true)
         )
     ),
     Exercise(

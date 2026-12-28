@@ -42,6 +42,22 @@ val bab154Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u154_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "及格",
+        targetPinyin = "jígé",
+        targetTranslation = "Lulus ujian",
+        correctAnswer = "Lulus ujian",
+        audioToSpeak = "及格",
+        pictureOptions = listOf(
+            PictureOption("u154_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u154_s1_p1_q3_pc1_opt2", "Lulus ujian", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s1_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u154_s1_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u154_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab154Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u154_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "测试",
+        targetPinyin = "cèshì",
+        targetTranslation = "Menguji / tes",
+        correctAnswer = "Menguji / tes",
+        audioToSpeak = "测试",
+        pictureOptions = listOf(
+            PictureOption("u154_s1_p2_q3_pc1_opt1", "Menguji / tes", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u154_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u154_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u154_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab72Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u72_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "各地",
+        targetPinyin = "gèdì",
+        targetTranslation = "Berbagai tempat",
+        correctAnswer = "Berbagai tempat",
+        audioToSpeak = "各地",
+        pictureOptions = listOf(
+            PictureOption("u72_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u72_s4_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u72_s4_p1_q3_pc1_opt3", "Berbagai tempat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u72_s4_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u72_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab72Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u72_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进入",
+        targetPinyin = "jìnrù",
+        targetTranslation = "Memasuki / masuk",
+        correctAnswer = "Memasuki / masuk",
+        audioToSpeak = "进入",
+        pictureOptions = listOf(
+            PictureOption("u72_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u72_s4_p2_q3_pc1_opt2", "Memasuki / masuk", "", R.drawable.art_pos_in, true),
+            PictureOption("u72_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u72_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u72_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

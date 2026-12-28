@@ -42,6 +42,22 @@ val bab82Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u82_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "堵车",
+        targetPinyin = "dǔchē",
+        targetTranslation = "Macet lalu lintas",
+        correctAnswer = "Macet lalu lintas",
+        audioToSpeak = "堵车",
+        pictureOptions = listOf(
+            PictureOption("u82_s2_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u82_s2_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u82_s2_p1_q3_pc1_opt3", "Macet lalu lintas", "", R.drawable.art_trans_car, true),
+            PictureOption("u82_s2_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u82_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab82Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u82_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "交通",
+        targetPinyin = "jiāotōng",
+        targetTranslation = "Lalu lintas",
+        correctAnswer = "Lalu lintas",
+        audioToSpeak = "交通",
+        pictureOptions = listOf(
+            PictureOption("u82_s2_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u82_s2_p2_q3_pc1_opt2", "Lalu lintas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u82_s2_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u82_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u82_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab129Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u129_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "选手",
+        targetPinyin = "xuǎnshǒu",
+        targetTranslation = "peserta, atlet",
+        correctAnswer = "peserta, atlet",
+        audioToSpeak = "选手",
+        pictureOptions = listOf(
+            PictureOption("u129_s7_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u129_s7_p2_q2_pc1_opt2", "peserta, atlet", "", R.drawable.art_weather_snow, true),
+            PictureOption("u129_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u129_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u129_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

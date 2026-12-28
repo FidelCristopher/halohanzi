@@ -42,6 +42,22 @@ val bab73Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u73_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小伙子",
+        targetPinyin = "xiǎohuǒzi",
+        targetTranslation = "Pemuda / anak muda",
+        correctAnswer = "Pemuda / anak muda",
+        audioToSpeak = "小伙子",
+        pictureOptions = listOf(
+            PictureOption("u73_s5_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u73_s5_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u73_s5_p1_q3_pc1_opt3", "Pemuda / anak muda", "", R.drawable.art_child_boy, true),
+            PictureOption("u73_s5_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u73_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab73Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u73_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "亚洲",
+        targetPinyin = "Yàzhōu",
+        targetTranslation = "Asia",
+        correctAnswer = "Asia",
+        audioToSpeak = "亚洲",
+        pictureOptions = listOf(
+            PictureOption("u73_s5_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u73_s5_p2_q3_pc1_opt2", "Asia", "", R.drawable.art_tour_travel, true),
+            PictureOption("u73_s5_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u73_s5_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u73_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab208Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u208_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肺炎",
+        targetPinyin = "fèiyán",
+        targetTranslation = "pneumonia / radang paru-paru",
+        correctAnswer = "pneumonia / radang paru-paru",
+        audioToSpeak = "肺炎",
+        pictureOptions = listOf(
+            PictureOption("u208_s3_p1_q3_pc1_opt1", "pneumonia / radang paru-paru", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s3_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u208_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u208_s3_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u208_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab208Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u208_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发炎",
+        targetPinyin = "fāyán",
+        targetTranslation = "meradang",
+        correctAnswer = "meradang",
+        audioToSpeak = "发炎",
+        pictureOptions = listOf(
+            PictureOption("u208_s3_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u208_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u208_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u208_s3_p2_q3_pc1_opt4", "meradang", "", R.drawable.art_med_headache, true)
+        )
+    ),
     Exercise(
         id = "u208_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

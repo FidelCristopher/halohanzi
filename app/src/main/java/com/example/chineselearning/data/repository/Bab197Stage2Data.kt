@@ -42,6 +42,22 @@ val bab197Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u197_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "饮用水",
+        targetPinyin = "yǐnyòngshuǐ",
+        targetTranslation = "air minum",
+        correctAnswer = "air minum",
+        audioToSpeak = "饮用水",
+        pictureOptions = listOf(
+            PictureOption("u197_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u197_s2_p1_q3_pc1_opt2", "air minum", "", R.drawable.art_food_water, true),
+            PictureOption("u197_s2_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u197_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u197_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab197Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u197_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "家常",
+        targetPinyin = "jiācháng",
+        targetTranslation = "rumahan / sehari-hari",
+        correctAnswer = "rumahan / sehari-hari",
+        audioToSpeak = "家常",
+        pictureOptions = listOf(
+            PictureOption("u197_s2_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u197_s2_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u197_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u197_s2_p2_q3_pc1_opt4", "rumahan / sehari-hari", "", R.drawable.art_fam_home, true)
+        )
+    ),
     Exercise(
         id = "u197_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

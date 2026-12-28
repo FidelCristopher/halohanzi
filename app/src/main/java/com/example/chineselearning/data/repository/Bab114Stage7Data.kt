@@ -158,6 +158,22 @@ val bab114Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u114_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "赔",
+        targetPinyin = "péi",
+        targetTranslation = "Mengganti rugi",
+        correctAnswer = "Mengganti rugi",
+        audioToSpeak = "赔",
+        pictureOptions = listOf(
+            PictureOption("u114_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u114_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u114_s7_p2_q2_pc1_opt3", "Mengganti rugi", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u114_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u114_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

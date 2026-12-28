@@ -42,6 +42,38 @@ val bab250Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u250_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "温和",
+        targetPinyin = "wēnhé",
+        targetTranslation = "lembut / sejuk",
+        correctAnswer = "lembut / sejuk",
+        audioToSpeak = "温和",
+        pictureOptions = listOf(
+            PictureOption("u250_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u250_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u250_s1_p1_q3_pc1_opt3", "lembut / sejuk", "", R.drawable.art_weather_cold, true),
+            PictureOption("u250_s1_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "国旗",
+        targetPinyin = "guóqí",
+        targetTranslation = "bendera nasional",
+        correctAnswer = "bendera nasional",
+        audioToSpeak = "国旗",
+        pictureOptions = listOf(
+            PictureOption("u250_s1_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u250_s1_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u250_s1_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u250_s1_p1_q3_pc2_opt4", "bendera nasional", "", R.drawable.art_food_rice, true)
+        )
+    ),
+    Exercise(
         id = "u250_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab250Stage1Part2Exercises = listOf(
             PictureOption("u250_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u250_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u250_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "和平",
+        targetPinyin = "hépíng",
+        targetTranslation = "perdamaian",
+        correctAnswer = "perdamaian",
+        audioToSpeak = "和平",
+        pictureOptions = listOf(
+            PictureOption("u250_s1_p2_q3_pc1_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u250_s1_p2_q3_pc1_opt2", "perdamaian", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u250_s1_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s1_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
+        id = "u250_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "国旗",
+        targetPinyin = "guóqí",
+        targetTranslation = "bendera nasional",
+        correctAnswer = "bendera nasional",
+        audioToSpeak = "国旗",
+        pictureOptions = listOf(
+            PictureOption("u250_s1_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u250_s1_p2_q3_pc2_opt2", "bendera nasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u250_s1_p2_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u250_s1_p2_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

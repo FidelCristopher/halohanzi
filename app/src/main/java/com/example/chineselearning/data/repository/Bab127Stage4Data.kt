@@ -42,6 +42,22 @@ val bab127Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u127_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "跳远",
+        targetPinyin = "tiàoyuǎn",
+        targetTranslation = "lompat jauh",
+        correctAnswer = "lompat jauh",
+        audioToSpeak = "跳远",
+        pictureOptions = listOf(
+            PictureOption("u127_s4_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u127_s4_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u127_s4_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u127_s4_p1_q3_pc1_opt4", "lompat jauh", "", R.drawable.art_tour_travel, true)
+        )
+    ),
+    Exercise(
         id = "u127_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab127Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u127_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "摔",
+        targetPinyin = "shuāi",
+        targetTranslation = "jatuh, terjatuh",
+        correctAnswer = "jatuh, terjatuh",
+        audioToSpeak = "摔",
+        pictureOptions = listOf(
+            PictureOption("u127_s4_p2_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u127_s4_p2_q3_pc1_opt2", "jatuh, terjatuh", "", R.drawable.art_pos_down, true),
+            PictureOption("u127_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u127_s4_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u127_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

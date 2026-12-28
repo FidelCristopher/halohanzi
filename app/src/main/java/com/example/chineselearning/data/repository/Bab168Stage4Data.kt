@@ -42,6 +42,22 @@ val bab168Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u168_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规模",
+        targetPinyin = "guīmó",
+        targetTranslation = "Skala / ukuran",
+        correctAnswer = "Skala / ukuran",
+        audioToSpeak = "规模",
+        pictureOptions = listOf(
+            PictureOption("u168_s4_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u168_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u168_s4_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u168_s4_p1_q3_pc1_opt4", "Skala / ukuran", "", R.drawable.art_body_height, true)
+        )
+    ),
+    Exercise(
         id = "u168_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab168Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u168_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "规则",
+        targetPinyin = "guīzé",
+        targetTranslation = "Aturan / peraturan",
+        correctAnswer = "Aturan / peraturan",
+        audioToSpeak = "规则",
+        pictureOptions = listOf(
+            PictureOption("u168_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u168_s4_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u168_s4_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u168_s4_p2_q3_pc1_opt4", "Aturan / peraturan", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
     Exercise(
         id = "u168_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

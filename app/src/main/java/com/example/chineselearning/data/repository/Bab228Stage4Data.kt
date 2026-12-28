@@ -42,6 +42,22 @@ val bab228Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u228_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "坚硬",
+        targetPinyin = "jiānyìng",
+        targetTranslation = "keras / padat kuat",
+        correctAnswer = "keras / padat kuat",
+        audioToSpeak = "坚硬",
+        pictureOptions = listOf(
+            PictureOption("u228_s4_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u228_s4_p1_q3_pc1_opt2", "keras / padat kuat", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u228_s4_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u228_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u228_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab228Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u228_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "机动车",
+        targetPinyin = "jīdòngchē",
+        targetTranslation = "kendaraan bermotor",
+        correctAnswer = "kendaraan bermotor",
+        audioToSpeak = "机动车",
+        pictureOptions = listOf(
+            PictureOption("u228_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u228_s4_p2_q3_pc1_opt2", "kendaraan bermotor", "", R.drawable.art_trans_car, true),
+            PictureOption("u228_s4_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u228_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u228_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

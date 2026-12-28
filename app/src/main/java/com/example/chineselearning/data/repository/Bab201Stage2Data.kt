@@ -42,6 +42,22 @@ val bab201Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u201_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "贫困",
+        targetPinyin = "pínkùn",
+        targetTranslation = "miskin / kurang mampu",
+        correctAnswer = "miskin / kurang mampu",
+        audioToSpeak = "贫困",
+        pictureOptions = listOf(
+            PictureOption("u201_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u201_s2_p1_q3_pc1_opt2", "miskin / kurang mampu", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u201_s2_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u201_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u201_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab201Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u201_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "福利",
+        targetPinyin = "fúlì",
+        targetTranslation = "kesejahteraan / tunjangan",
+        correctAnswer = "kesejahteraan / tunjangan",
+        audioToSpeak = "福利",
+        pictureOptions = listOf(
+            PictureOption("u201_s2_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u201_s2_p2_q3_pc1_opt2", "kesejahteraan / tunjangan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u201_s2_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u201_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u201_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

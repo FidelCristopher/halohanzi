@@ -42,6 +42,22 @@ val bab226Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u226_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "模拟",
+        targetPinyin = "mónǐ",
+        targetTranslation = "simulasi / meniru",
+        correctAnswer = "simulasi / meniru",
+        audioToSpeak = "模拟",
+        pictureOptions = listOf(
+            PictureOption("u226_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u226_s1_p1_q3_pc1_opt2", "simulasi / meniru", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u226_s1_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u226_s1_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u226_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab226Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u226_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人工智能",
+        targetPinyin = "réngōngzhìnéng",
+        targetTranslation = "kecerdasan buatan (AI)",
+        correctAnswer = "kecerdasan buatan (AI)",
+        audioToSpeak = "人工智能",
+        pictureOptions = listOf(
+            PictureOption("u226_s1_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u226_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u226_s1_p2_q3_pc1_opt3", "kecerdasan buatan (AI)", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u226_s1_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u226_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

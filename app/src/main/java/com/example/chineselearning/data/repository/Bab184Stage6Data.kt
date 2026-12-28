@@ -42,6 +42,22 @@ val bab184Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u184_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "众多",
+        targetPinyin = "zhòngduō",
+        targetTranslation = "sangat banyak, berlimpah",
+        correctAnswer = "sangat banyak, berlimpah",
+        audioToSpeak = "众多",
+        pictureOptions = listOf(
+            PictureOption("u184_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u184_s6_p1_q3_pc1_opt2", "sangat banyak, berlimpah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u184_s6_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u184_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u184_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab184Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u184_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大多",
+        targetPinyin = "dàduō",
+        targetTranslation = "sebagian besar, kebanyakan",
+        correctAnswer = "sebagian besar, kebanyakan",
+        audioToSpeak = "大多",
+        pictureOptions = listOf(
+            PictureOption("u184_s6_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u184_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u184_s6_p2_q3_pc1_opt3", "sebagian besar, kebanyakan", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u184_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u184_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

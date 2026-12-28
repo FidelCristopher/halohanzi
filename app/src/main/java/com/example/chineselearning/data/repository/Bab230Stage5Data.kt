@@ -42,6 +42,22 @@ val bab230Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u230_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胶水",
+        targetPinyin = "jiāoshuǐ",
+        targetTranslation = "lem cair",
+        correctAnswer = "lem cair",
+        audioToSpeak = "胶水",
+        pictureOptions = listOf(
+            PictureOption("u230_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u230_s5_p1_q3_pc1_opt2", "lem cair", "", R.drawable.art_food_water, true),
+            PictureOption("u230_s5_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u230_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u230_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab230Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u230_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "薪水",
+        targetPinyin = "xīnshui",
+        targetTranslation = "gaji / upah",
+        correctAnswer = "gaji / upah",
+        audioToSpeak = "薪水",
+        pictureOptions = listOf(
+            PictureOption("u230_s5_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u230_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u230_s5_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u230_s5_p2_q3_pc1_opt4", "gaji / upah", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
     Exercise(
         id = "u230_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

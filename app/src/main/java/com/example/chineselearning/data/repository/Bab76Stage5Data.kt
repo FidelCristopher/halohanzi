@@ -42,6 +42,22 @@ val bab76Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u76_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "无",
+        targetPinyin = "wú",
+        targetTranslation = "Tanpa / tidak ada",
+        correctAnswer = "Tanpa / tidak ada",
+        audioToSpeak = "无",
+        pictureOptions = listOf(
+            PictureOption("u76_s5_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u76_s5_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u76_s5_p1_q3_pc1_opt3", "Tanpa / tidak ada", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u76_s5_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u76_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab76Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u76_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "数字",
+        targetPinyin = "shùzì",
+        targetTranslation = "Angka / digit",
+        correctAnswer = "Angka / digit",
+        audioToSpeak = "数字",
+        pictureOptions = listOf(
+            PictureOption("u76_s5_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u76_s5_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u76_s5_p2_q3_pc1_opt3", "Angka / digit", "", R.drawable.art_digi_internet, true),
+            PictureOption("u76_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u76_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

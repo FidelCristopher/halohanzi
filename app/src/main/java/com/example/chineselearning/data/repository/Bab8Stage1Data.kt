@@ -42,6 +42,38 @@ val bab8Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u8_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东西",
+        targetPinyin = "dōngxi",
+        targetTranslation = "barang / sesuatu",
+        correctAnswer = "barang / sesuatu",
+        audioToSpeak = "东西",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u8_s1_p1_q3_pc1_opt2", "barang / sesuatu", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s1_p1_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u8_s1_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u8_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        targetTranslation = "toko",
+        correctAnswer = "toko",
+        audioToSpeak = "商店",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p1_q3_pc2_opt1", "toko", "", R.drawable.art_shop_store, true),
+            PictureOption("u8_s1_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u8_s1_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u8_s1_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u8_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab8Stage1Part2Exercises = listOf(
             PictureOption("u8_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u8_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u8_s1_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u8_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "买",
+        targetPinyin = "mǎi",
+        targetTranslation = "membeli",
+        correctAnswer = "membeli",
+        audioToSpeak = "买",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p2_q3_pc1_opt1", "membeli", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s1_p2_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u8_s1_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u8_s1_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u8_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商店",
+        targetPinyin = "shāngdiàn",
+        targetTranslation = "toko",
+        correctAnswer = "toko",
+        audioToSpeak = "商店",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p2_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u8_s1_p2_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u8_s1_p2_q3_pc2_opt3", "toko", "", R.drawable.art_shop_store, true),
+            PictureOption("u8_s1_p2_q3_pc2_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(

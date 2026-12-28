@@ -42,6 +42,38 @@ val bab6Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u6_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哥哥",
+        targetPinyin = "gēge",
+        targetTranslation = "kakak laki-laki",
+        correctAnswer = "kakak laki-laki",
+        audioToSpeak = "哥哥",
+        pictureOptions = listOf(
+            PictureOption("u6_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u6_s1_p1_q3_pc1_opt2", "kakak laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u6_s1_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u6_s1_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "姐姐",
+        targetPinyin = "jiějie",
+        targetTranslation = "kakak perempuan",
+        correctAnswer = "kakak perempuan",
+        audioToSpeak = "姐姐",
+        pictureOptions = listOf(
+            PictureOption("u6_s1_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u6_s1_p1_q3_pc2_opt2", "kakak perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u6_s1_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u6_s1_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
         id = "u6_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab6Stage1Part2Exercises = listOf(
             PictureOption("u6_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u6_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u6_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哥哥",
+        targetPinyin = "gēge",
+        targetTranslation = "kakak laki-laki",
+        correctAnswer = "kakak laki-laki",
+        audioToSpeak = "哥哥",
+        pictureOptions = listOf(
+            PictureOption("u6_s1_p2_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u6_s1_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u6_s1_p2_q3_pc1_opt3", "kakak laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u6_s1_p2_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "姐姐",
+        targetPinyin = "jiějie",
+        targetTranslation = "kakak perempuan",
+        correctAnswer = "kakak perempuan",
+        audioToSpeak = "姐姐",
+        pictureOptions = listOf(
+            PictureOption("u6_s1_p2_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u6_s1_p2_q3_pc2_opt2", "kakak perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u6_s1_p2_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u6_s1_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
         )
     ),
     Exercise(

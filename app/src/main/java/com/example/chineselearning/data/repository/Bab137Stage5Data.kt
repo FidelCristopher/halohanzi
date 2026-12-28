@@ -42,6 +42,22 @@ val bab137Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u137_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "如何",
+        targetPinyin = "rúhé",
+        targetTranslation = "bagaimana",
+        correctAnswer = "bagaimana",
+        audioToSpeak = "如何",
+        pictureOptions = listOf(
+            PictureOption("u137_s5_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u137_s5_p1_q3_pc1_opt2", "bagaimana", "", R.drawable.art_log_question, true),
+            PictureOption("u137_s5_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u137_s5_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u137_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab137Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u137_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "季度",
+        targetPinyin = "jìdù",
+        targetTranslation = "triwulan, kuartal",
+        correctAnswer = "triwulan, kuartal",
+        audioToSpeak = "季度",
+        pictureOptions = listOf(
+            PictureOption("u137_s5_p2_q3_pc1_opt1", "triwulan, kuartal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u137_s5_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u137_s5_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u137_s5_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u137_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

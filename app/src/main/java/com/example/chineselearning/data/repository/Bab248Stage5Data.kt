@@ -42,6 +42,38 @@ val bab248Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u248_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "政策",
+        targetPinyin = "zhèngcè",
+        targetTranslation = "kebijakan",
+        correctAnswer = "kebijakan",
+        audioToSpeak = "政策",
+        pictureOptions = listOf(
+            PictureOption("u248_s5_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u248_s5_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u248_s5_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u248_s5_p1_q3_pc1_opt4", "kebijakan", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
+        id = "u248_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "官方",
+        targetPinyin = "guānfāng",
+        targetTranslation = "resmi (pemerintah/lembaga)",
+        correctAnswer = "resmi (pemerintah/lembaga)",
+        audioToSpeak = "官方",
+        pictureOptions = listOf(
+            PictureOption("u248_s5_p1_q3_pc2_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u248_s5_p1_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u248_s5_p1_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u248_s5_p1_q3_pc2_opt4", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
         id = "u248_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab248Stage5Part2Exercises = listOf(
             PictureOption("u248_s5_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u248_s5_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u248_s5_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u248_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "政策",
+        targetPinyin = "zhèngcè",
+        targetTranslation = "kebijakan",
+        correctAnswer = "kebijakan",
+        audioToSpeak = "政策",
+        pictureOptions = listOf(
+            PictureOption("u248_s5_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u248_s5_p2_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u248_s5_p2_q3_pc1_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u248_s5_p2_q3_pc1_opt4", "kebijakan", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
+        id = "u248_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "官方",
+        targetPinyin = "guānfāng",
+        targetTranslation = "resmi (pemerintah/lembaga)",
+        correctAnswer = "resmi (pemerintah/lembaga)",
+        audioToSpeak = "官方",
+        pictureOptions = listOf(
+            PictureOption("u248_s5_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u248_s5_p2_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u248_s5_p2_q3_pc2_opt3", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u248_s5_p2_q3_pc2_opt4", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true)
         )
     ),
     Exercise(

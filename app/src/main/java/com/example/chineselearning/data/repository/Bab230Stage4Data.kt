@@ -42,6 +42,22 @@ val bab230Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u230_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "污水",
+        targetPinyin = "wūshuǐ",
+        targetTranslation = "air limbah",
+        correctAnswer = "air limbah",
+        audioToSpeak = "污水",
+        pictureOptions = listOf(
+            PictureOption("u230_s4_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u230_s4_p1_q3_pc1_opt2", "air limbah", "", R.drawable.art_food_water, true),
+            PictureOption("u230_s4_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u230_s4_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u230_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab230Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u230_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "水稻",
+        targetPinyin = "shuǐdào",
+        targetTranslation = "tanaman padi",
+        correctAnswer = "tanaman padi",
+        audioToSpeak = "水稻",
+        pictureOptions = listOf(
+            PictureOption("u230_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u230_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u230_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u230_s4_p2_q3_pc1_opt4", "tanaman padi", "", R.drawable.art_nature_flower, true)
+        )
+    ),
     Exercise(
         id = "u230_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

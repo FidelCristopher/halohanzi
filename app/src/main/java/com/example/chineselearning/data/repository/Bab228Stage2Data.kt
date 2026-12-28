@@ -42,6 +42,22 @@ val bab228Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u228_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保修",
+        targetPinyin = "bǎoxiū",
+        targetTranslation = "garansi servis",
+        correctAnswer = "garansi servis",
+        audioToSpeak = "保修",
+        pictureOptions = listOf(
+            PictureOption("u228_s2_p1_q3_pc1_opt1", "garansi servis", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u228_s2_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u228_s2_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u228_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u228_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab228Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u228_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "故障",
+        targetPinyin = "gùzhàng",
+        targetTranslation = "gangguan teknis / kerusakan",
+        correctAnswer = "gangguan teknis / kerusakan",
+        audioToSpeak = "故障",
+        pictureOptions = listOf(
+            PictureOption("u228_s2_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u228_s2_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u228_s2_p2_q3_pc1_opt3", "gangguan teknis / kerusakan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u228_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u228_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

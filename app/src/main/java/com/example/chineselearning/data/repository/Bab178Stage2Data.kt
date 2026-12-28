@@ -42,6 +42,22 @@ val bab178Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u178_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "由此",
+        targetPinyin = "yóu cǐ",
+        targetTranslation = "dari sini, oleh karena itu",
+        correctAnswer = "dari sini, oleh karena itu",
+        audioToSpeak = "由此",
+        pictureOptions = listOf(
+            PictureOption("u178_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u178_s2_p1_q3_pc1_opt2", "dari sini, oleh karena itu", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u178_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u178_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u178_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab178Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u178_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "因素",
+        targetPinyin = "yīnsù",
+        targetTranslation = "faktor, unsur",
+        correctAnswer = "faktor, unsur",
+        audioToSpeak = "因素",
+        pictureOptions = listOf(
+            PictureOption("u178_s2_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u178_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u178_s2_p2_q3_pc1_opt3", "faktor, unsur", "", R.drawable.art_art_actor, true),
+            PictureOption("u178_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u178_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

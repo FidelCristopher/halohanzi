@@ -158,6 +158,22 @@ val bab143Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u143_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地位",
+        targetPinyin = "dìwèi",
+        targetTranslation = "kedudukan, status",
+        correctAnswer = "kedudukan, status",
+        audioToSpeak = "地位",
+        pictureOptions = listOf(
+            PictureOption("u143_s7_p2_q2_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u143_s7_p2_q2_pc1_opt2", "kedudukan, status", "", R.drawable.art_fam_chair, true),
+            PictureOption("u143_s7_p2_q2_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u143_s7_p2_q2_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u143_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

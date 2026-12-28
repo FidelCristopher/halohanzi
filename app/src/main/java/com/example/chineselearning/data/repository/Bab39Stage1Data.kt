@@ -42,6 +42,38 @@ val bab39Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u39_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "游客",
+        targetPinyin = "yóukè",
+        targetTranslation = "wisatawan",
+        correctAnswer = "wisatawan",
+        audioToSpeak = "游客",
+        pictureOptions = listOf(
+            PictureOption("u39_s1_p1_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u39_s1_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u39_s1_p1_q3_pc1_opt3", "wisatawan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u39_s1_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "客人",
+        targetPinyin = "kèrén",
+        targetTranslation = "tamu",
+        correctAnswer = "tamu",
+        audioToSpeak = "客人",
+        pictureOptions = listOf(
+            PictureOption("u39_s1_p1_q3_pc2_opt1", "tamu", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u39_s1_p1_q3_pc2_opt2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u39_s1_p1_q3_pc2_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u39_s1_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
         id = "u39_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab39Stage1Part2Exercises = listOf(
             PictureOption("u39_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u39_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u39_s1_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宾馆",
+        targetPinyin = "bīnguǎn",
+        targetTranslation = "hotel / wisma",
+        correctAnswer = "hotel / wisma",
+        audioToSpeak = "宾馆",
+        pictureOptions = listOf(
+            PictureOption("u39_s1_p2_q3_pc1_opt1", "hotel / wisma", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u39_s1_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u39_s1_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u39_s1_p2_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false)
+        )
+    ),
+    Exercise(
+        id = "u39_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "客人",
+        targetPinyin = "kèrén",
+        targetTranslation = "tamu",
+        correctAnswer = "tamu",
+        audioToSpeak = "客人",
+        pictureOptions = listOf(
+            PictureOption("u39_s1_p2_q3_pc2_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u39_s1_p2_q3_pc2_opt2", "tamu", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u39_s1_p2_q3_pc2_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u39_s1_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
         )
     ),
     Exercise(

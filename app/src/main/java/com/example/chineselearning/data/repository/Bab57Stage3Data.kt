@@ -42,6 +42,22 @@ val bab57Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u57_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聚餐",
+        targetPinyin = "jùcān",
+        targetTranslation = "Makan bersama",
+        correctAnswer = "Makan bersama",
+        audioToSpeak = "聚餐",
+        pictureOptions = listOf(
+            PictureOption("u57_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u57_s3_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u57_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u57_s3_p1_q3_pc1_opt4", "Makan bersama", "", R.drawable.art_food_restaurant, true)
+        )
+    ),
+    Exercise(
         id = "u57_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab57Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u57_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "聚",
+        targetPinyin = "jù",
+        targetTranslation = "Berkumpul",
+        correctAnswer = "Berkumpul",
+        audioToSpeak = "聚",
+        pictureOptions = listOf(
+            PictureOption("u57_s3_p2_q3_pc1_opt1", "Berkumpul", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u57_s3_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u57_s3_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u57_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u57_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

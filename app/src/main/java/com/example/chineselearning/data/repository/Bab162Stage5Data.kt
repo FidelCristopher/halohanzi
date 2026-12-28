@@ -42,6 +42,22 @@ val bab162Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u162_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "从事",
+        targetPinyin = "cóngshì",
+        targetTranslation = "Menekuni / bergerak di",
+        correctAnswer = "Menekuni / bergerak di",
+        audioToSpeak = "从事",
+        pictureOptions = listOf(
+            PictureOption("u162_s5_p1_q3_pc1_opt1", "Menekuni / bergerak di", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u162_s5_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u162_s5_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u162_s5_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u162_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab162Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u162_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "短期",
+        targetPinyin = "duǎnqī",
+        targetTranslation = "Jangka pendek",
+        correctAnswer = "Jangka pendek",
+        audioToSpeak = "短期",
+        pictureOptions = listOf(
+            PictureOption("u162_s5_p2_q3_pc1_opt1", "Jangka pendek", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u162_s5_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u162_s5_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u162_s5_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u162_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

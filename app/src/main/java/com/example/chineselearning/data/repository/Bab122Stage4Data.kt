@@ -158,6 +158,22 @@ val bab122Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u122_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "折扣",
+        targetPinyin = "zhékòu",
+        targetTranslation = "Diskon",
+        correctAnswer = "Diskon",
+        audioToSpeak = "折扣",
+        pictureOptions = listOf(
+            PictureOption("u122_s4_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u122_s4_p2_q2_pc1_opt2", "Diskon", "", R.drawable.art_log_question, true),
+            PictureOption("u122_s4_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u122_s4_p2_q2_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u122_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

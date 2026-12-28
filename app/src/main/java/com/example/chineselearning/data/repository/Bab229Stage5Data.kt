@@ -42,6 +42,22 @@ val bab229Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u229_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刹车",
+        targetPinyin = "shāchē",
+        targetTranslation = "rem / mengerem",
+        correctAnswer = "rem / mengerem",
+        audioToSpeak = "刹车",
+        pictureOptions = listOf(
+            PictureOption("u229_s5_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u229_s5_p1_q3_pc1_opt2", "rem / mengerem", "", R.drawable.art_trans_car, true),
+            PictureOption("u229_s5_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u229_s5_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u229_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab229Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u229_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "利息",
+        targetPinyin = "lìxī",
+        targetTranslation = "bunga (bank)",
+        correctAnswer = "bunga (bank)",
+        audioToSpeak = "利息",
+        pictureOptions = listOf(
+            PictureOption("u229_s5_p2_q3_pc1_opt1", "bunga (bank)", "", R.drawable.art_nature_flower, true),
+            PictureOption("u229_s5_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u229_s5_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u229_s5_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u229_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

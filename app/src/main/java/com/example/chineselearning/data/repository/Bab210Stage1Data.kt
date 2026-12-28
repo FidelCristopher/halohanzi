@@ -42,6 +42,22 @@ val bab210Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u210_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保健",
+        targetPinyin = "bǎojiàn",
+        targetTranslation = "perawatan kesehatan",
+        correctAnswer = "perawatan kesehatan",
+        audioToSpeak = "保健",
+        pictureOptions = listOf(
+            PictureOption("u210_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u210_s1_p1_q3_pc1_opt2", "perawatan kesehatan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u210_s1_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u210_s1_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u210_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab210Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u210_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "免疫",
+        targetPinyin = "miǎnyì",
+        targetTranslation = "imun / kekebalan tubuh",
+        correctAnswer = "imun / kekebalan tubuh",
+        audioToSpeak = "免疫",
+        pictureOptions = listOf(
+            PictureOption("u210_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u210_s1_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u210_s1_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u210_s1_p2_q3_pc1_opt4", "imun / kekebalan tubuh", "", R.drawable.art_med_healthy, true)
+        )
+    ),
     Exercise(
         id = "u210_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab171Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u171_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高科技",
+        targetPinyin = "gāokējì",
+        targetTranslation = "Teknologi tinggi",
+        correctAnswer = "Teknologi tinggi",
+        audioToSpeak = "高科技",
+        pictureOptions = listOf(
+            PictureOption("u171_s4_p2_q2_pc1_opt1", "Teknologi tinggi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u171_s4_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u171_s4_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u171_s4_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u171_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

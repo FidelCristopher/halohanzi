@@ -42,6 +42,22 @@ val bab190Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u190_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中",
+        targetPinyin = "zhòng",
+        targetTranslation = "tepat sasaran",
+        correctAnswer = "tepat sasaran",
+        audioToSpeak = "中",
+        pictureOptions = listOf(
+            PictureOption("u190_s6_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u190_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u190_s6_p1_q3_pc1_opt3", "tepat sasaran", "", R.drawable.art_pos_right, true),
+            PictureOption("u190_s6_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u190_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab190Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u190_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "闭",
+        targetPinyin = "bì",
+        targetTranslation = "menutup (mata/mulut)",
+        correctAnswer = "menutup (mata/mulut)",
+        audioToSpeak = "闭",
+        pictureOptions = listOf(
+            PictureOption("u190_s6_p2_q3_pc1_opt1", "menutup (mata/mulut)", "", R.drawable.art_body_mouth, true),
+            PictureOption("u190_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u190_s6_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u190_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u190_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

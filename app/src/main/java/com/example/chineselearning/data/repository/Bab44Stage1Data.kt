@@ -42,6 +42,38 @@ val bab44Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u44_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信用卡",
+        targetPinyin = "xìnyòngkǎ",
+        targetTranslation = "kartu kredit",
+        correctAnswer = "kartu kredit",
+        audioToSpeak = "信用卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u44_s1_p1_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u44_s1_p1_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u44_s1_p1_q3_pc1_opt4", "kartu kredit", "", R.drawable.art_pay_cashier, true)
+        )
+    ),
+    Exercise(
+        id = "u44_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卡",
+        targetPinyin = "kǎ",
+        targetTranslation = "kartu",
+        correctAnswer = "kartu",
+        audioToSpeak = "卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p1_q3_pc2_opt1", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u44_s1_p1_q3_pc2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u44_s1_p1_q3_pc2_opt3", "kartu", "", R.drawable.art_tour_passport, true),
+            PictureOption("u44_s1_p1_q3_pc2_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u44_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab44Stage1Part2Exercises = listOf(
             PictureOption("u44_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u44_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u44_s1_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行",
+        targetPinyin = "yínháng",
+        targetTranslation = "bank",
+        correctAnswer = "bank",
+        audioToSpeak = "银行",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p2_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u44_s1_p2_q3_pc1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u44_s1_p2_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u44_s1_p2_q3_pc1_opt4", "bank", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
+        id = "u44_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卡",
+        targetPinyin = "kǎ",
+        targetTranslation = "kartu",
+        correctAnswer = "kartu",
+        audioToSpeak = "卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s1_p2_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s1_p2_q3_pc2_opt2", "kartu", "", R.drawable.art_tour_passport, true),
+            PictureOption("u44_s1_p2_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u44_s1_p2_q3_pc2_opt4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(

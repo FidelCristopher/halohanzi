@@ -42,6 +42,38 @@ val bab271Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u271_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "衡量",
+        targetPinyin = "héngliáng",
+        targetTranslation = "menimbang / mengukur",
+        correctAnswer = "menimbang / mengukur",
+        audioToSpeak = "衡量",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u271_s1_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u271_s1_p1_q3_pc1_opt3", "menimbang / mengukur", "", R.drawable.art_expr_hmm_think, true),
+            PictureOption("u271_s1_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "听取",
+        targetPinyin = "tīngqǔ",
+        targetTranslation = "mendengarkan masukan",
+        correctAnswer = "mendengarkan masukan",
+        audioToSpeak = "听取",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u271_s1_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u271_s1_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u271_s1_p1_q3_pc2_opt4", "mendengarkan masukan", "", R.drawable.art_action_listen, true)
+        )
+    ),
+    Exercise(
         id = "u271_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab271Stage1Part2Exercises = listOf(
             PictureOption("u271_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u271_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u271_s1_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要点",
+        targetPinyin = "yàodiǎn",
+        targetTranslation = "poin utama",
+        correctAnswer = "poin utama",
+        audioToSpeak = "要点",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p2_q3_pc1_opt1", "poin utama", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u271_s1_p2_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u271_s1_p2_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u271_s1_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "听取",
+        targetPinyin = "tīngqǔ",
+        targetTranslation = "mendengarkan masukan",
+        correctAnswer = "mendengarkan masukan",
+        audioToSpeak = "听取",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p2_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u271_s1_p2_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u271_s1_p2_q3_pc2_opt3", "mendengarkan masukan", "", R.drawable.art_action_listen, true),
+            PictureOption("u271_s1_p2_q3_pc2_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
         )
     ),
     Exercise(

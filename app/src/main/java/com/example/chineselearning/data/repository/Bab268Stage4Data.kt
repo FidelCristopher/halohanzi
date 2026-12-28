@@ -42,6 +42,38 @@ val bab268Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u268_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "极为",
+        targetPinyin = "jíwéi",
+        targetTranslation = "sangat amat",
+        correctAnswer = "sangat amat",
+        audioToSpeak = "极为",
+        pictureOptions = listOf(
+            PictureOption("u268_s4_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u268_s4_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u268_s4_p1_q3_pc1_opt3", "sangat amat", "", R.drawable.art_edu_study, true),
+            PictureOption("u268_s4_p1_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "极端",
+        targetPinyin = "jíduān",
+        targetTranslation = "ekstrem",
+        correctAnswer = "ekstrem",
+        audioToSpeak = "极端",
+        pictureOptions = listOf(
+            PictureOption("u268_s4_p1_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u268_s4_p1_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u268_s4_p1_q3_pc2_opt3", "ekstrem", "", R.drawable.art_tour_travel, true),
+            PictureOption("u268_s4_p1_q3_pc2_opt4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
         id = "u268_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab268Stage4Part2Exercises = listOf(
             PictureOption("u268_s4_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u268_s4_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u268_s4_p2_p2_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "极为",
+        targetPinyin = "jíwéi",
+        targetTranslation = "sangat amat",
+        correctAnswer = "sangat amat",
+        audioToSpeak = "极为",
+        pictureOptions = listOf(
+            PictureOption("u268_s4_p2_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u268_s4_p2_q3_pc1_opt2", "sangat amat", "", R.drawable.art_edu_study, true),
+            PictureOption("u268_s4_p2_q3_pc1_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u268_s4_p2_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "极端",
+        targetPinyin = "jíduān",
+        targetTranslation = "ekstrem",
+        correctAnswer = "ekstrem",
+        audioToSpeak = "极端",
+        pictureOptions = listOf(
+            PictureOption("u268_s4_p2_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u268_s4_p2_q3_pc2_opt2", "ekstrem", "", R.drawable.art_tour_travel, true),
+            PictureOption("u268_s4_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u268_s4_p2_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(

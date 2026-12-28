@@ -42,6 +42,22 @@ val bab140Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u140_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自动",
+        targetPinyin = "zìdòng",
+        targetTranslation = "otomatis",
+        correctAnswer = "otomatis",
+        audioToSpeak = "自动",
+        pictureOptions = listOf(
+            PictureOption("u140_s6_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u140_s6_p1_q3_pc1_opt2", "otomatis", "", R.drawable.art_tech_ai_robot, true),
+            PictureOption("u140_s6_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u140_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u140_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab140Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u140_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "独自",
+        targetPinyin = "dúzì",
+        targetTranslation = "sendirian",
+        correctAnswer = "sendirian",
+        audioToSpeak = "独自",
+        pictureOptions = listOf(
+            PictureOption("u140_s6_p2_q3_pc1_opt1", "sendirian", "", R.drawable.art_person_single, true),
+            PictureOption("u140_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u140_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u140_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u140_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

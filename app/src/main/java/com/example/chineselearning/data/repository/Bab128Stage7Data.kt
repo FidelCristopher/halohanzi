@@ -158,6 +158,22 @@ val bab128Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u128_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "集体",
+        targetPinyin = "jítǐ",
+        targetTranslation = "kolektif, bersama",
+        correctAnswer = "kolektif, bersama",
+        audioToSpeak = "集体",
+        pictureOptions = listOf(
+            PictureOption("u128_s7_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u128_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u128_s7_p2_q2_pc1_opt3", "kolektif, bersama", "", R.drawable.art_med_healthy, true),
+            PictureOption("u128_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u128_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

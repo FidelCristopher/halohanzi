@@ -42,6 +42,22 @@ val bab138Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u138_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "根本",
+        targetPinyin = "gēnběn",
+        targetTranslation = "mendasar; sama sekali",
+        correctAnswer = "mendasar; sama sekali",
+        audioToSpeak = "根本",
+        pictureOptions = listOf(
+            PictureOption("u138_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u138_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u138_s4_p1_q3_pc1_opt3", "mendasar; sama sekali", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u138_s4_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u138_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab138Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u138_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "种类",
+        targetPinyin = "zhǒnglèi",
+        targetTranslation = "jenis, macam",
+        correctAnswer = "jenis, macam",
+        audioToSpeak = "种类",
+        pictureOptions = listOf(
+            PictureOption("u138_s4_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u138_s4_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u138_s4_p2_q3_pc1_opt3", "jenis, macam", "", R.drawable.art_nature_flower, true),
+            PictureOption("u138_s4_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u138_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

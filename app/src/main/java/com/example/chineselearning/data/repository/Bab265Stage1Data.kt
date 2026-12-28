@@ -42,6 +42,38 @@ val bab265Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u265_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "借鉴",
+        targetPinyin = "jièjiàn",
+        targetTranslation = "belajar dari pengalaman lain",
+        correctAnswer = "belajar dari pengalaman lain",
+        audioToSpeak = "借鉴",
+        pictureOptions = listOf(
+            PictureOption("u265_s1_p1_q3_pc1_opt1", "belajar dari pengalaman lain", "", R.drawable.art_edu_study, true),
+            PictureOption("u265_s1_p1_q3_pc1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u265_s1_p1_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u265_s1_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多元",
+        targetPinyin = "duōyuán",
+        targetTranslation = "beragam / multikultural",
+        correctAnswer = "beragam / multikultural",
+        audioToSpeak = "多元",
+        pictureOptions = listOf(
+            PictureOption("u265_s1_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u265_s1_p1_q3_pc2_opt2", "beragam / multikultural", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u265_s1_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u265_s1_p1_q3_pc2_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u265_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab265Stage1Part2Exercises = listOf(
             PictureOption("u265_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u265_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u265_s1_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传承",
+        targetPinyin = "chuánchéng",
+        targetTranslation = "melestarikan & meneruskan",
+        correctAnswer = "melestarikan & meneruskan",
+        audioToSpeak = "传承",
+        pictureOptions = listOf(
+            PictureOption("u265_s1_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u265_s1_p2_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u265_s1_p2_q3_pc1_opt3", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u265_s1_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+        )
+    ),
+    Exercise(
+        id = "u265_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多元",
+        targetPinyin = "duōyuán",
+        targetTranslation = "beragam / multikultural",
+        correctAnswer = "beragam / multikultural",
+        audioToSpeak = "多元",
+        pictureOptions = listOf(
+            PictureOption("u265_s1_p2_q3_pc2_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u265_s1_p2_q3_pc2_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u265_s1_p2_q3_pc2_opt3", "beragam / multikultural", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u265_s1_p2_q3_pc2_opt4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(

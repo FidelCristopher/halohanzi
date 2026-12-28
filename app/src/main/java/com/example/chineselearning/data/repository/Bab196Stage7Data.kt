@@ -158,6 +158,22 @@ val bab196Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u196_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轮子",
+        targetPinyin = "lúnzi",
+        targetTranslation = "roda",
+        correctAnswer = "roda",
+        audioToSpeak = "轮子",
+        pictureOptions = listOf(
+            PictureOption("u196_s7_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u196_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u196_s7_p2_q2_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u196_s7_p2_q2_pc1_opt4", "roda", "", R.drawable.art_trans_car, true)
+        )
+    ),
+    Exercise(
         id = "u196_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

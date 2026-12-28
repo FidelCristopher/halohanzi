@@ -158,6 +158,22 @@ val bab105Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u105_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夜晚",
+        targetPinyin = "yèwǎn",
+        targetTranslation = "Malam hari",
+        correctAnswer = "Malam hari",
+        audioToSpeak = "夜晚",
+        pictureOptions = listOf(
+            PictureOption("u105_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u105_s7_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u105_s7_p2_q2_pc1_opt3", "Malam hari", "", R.drawable.art_time_clock, true),
+            PictureOption("u105_s7_p2_q2_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u105_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

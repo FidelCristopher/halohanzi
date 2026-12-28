@@ -42,6 +42,22 @@ val bab214Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u214_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "修订",
+        targetPinyin = "xiūdìng",
+        targetTranslation = "merevisi / menyempurnakan",
+        correctAnswer = "merevisi / menyempurnakan",
+        audioToSpeak = "修订",
+        pictureOptions = listOf(
+            PictureOption("u214_s5_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u214_s5_p1_q3_pc1_opt2", "merevisi / menyempurnakan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u214_s5_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u214_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u214_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab214Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u214_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "首要",
+        targetPinyin = "shǒuyào",
+        targetTranslation = "utama / paling penting",
+        correctAnswer = "utama / paling penting",
+        audioToSpeak = "首要",
+        pictureOptions = listOf(
+            PictureOption("u214_s5_p2_q3_pc1_opt1", "utama / paling penting", "", R.drawable.art_pos_front, true),
+            PictureOption("u214_s5_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u214_s5_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u214_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u214_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

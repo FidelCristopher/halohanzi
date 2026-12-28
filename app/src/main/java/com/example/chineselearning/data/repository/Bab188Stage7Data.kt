@@ -158,6 +158,22 @@ val bab188Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u188_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "内衣",
+        targetPinyin = "nèiyī",
+        targetTranslation = "pakaian dalam",
+        correctAnswer = "pakaian dalam",
+        audioToSpeak = "内衣",
+        pictureOptions = listOf(
+            PictureOption("u188_s7_p2_q2_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u188_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u188_s7_p2_q2_pc1_opt3", "pakaian dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u188_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u188_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

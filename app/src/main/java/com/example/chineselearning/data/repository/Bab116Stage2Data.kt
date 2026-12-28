@@ -42,6 +42,22 @@ val bab116Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "租金",
+        targetPinyin = "zūjīn",
+        targetTranslation = "Uang sewa",
+        correctAnswer = "Uang sewa",
+        audioToSpeak = "租金",
+        pictureOptions = listOf(
+            PictureOption("u116_s2_p1_q3_pc1_opt1", "Uang sewa", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u116_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u116_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u116_s2_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u116_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab116Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u116_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "住宿",
+        targetPinyin = "zhùsù",
+        targetTranslation = "Menginap / penginapan",
+        correctAnswer = "Menginap / penginapan",
+        audioToSpeak = "住宿",
+        pictureOptions = listOf(
+            PictureOption("u116_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u116_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u116_s2_p2_q3_pc1_opt3", "Menginap / penginapan", "", R.drawable.art_tour_hotel, true),
+            PictureOption("u116_s2_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u116_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

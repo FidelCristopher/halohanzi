@@ -42,6 +42,38 @@ val bab44Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u44_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行",
+        targetPinyin = "yínháng",
+        targetTranslation = "bank",
+        correctAnswer = "bank",
+        audioToSpeak = "银行",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p1_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u44_s2_p1_q3_pc1_opt2", "bank", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s2_p1_q3_pc1_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u44_s2_p1_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行卡",
+        targetPinyin = "yínhángkǎ",
+        targetTranslation = "kartu bank / debit",
+        correctAnswer = "kartu bank / debit",
+        audioToSpeak = "银行卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p1_q3_pc2_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p1_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u44_s2_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u44_s2_p1_q3_pc2_opt4", "kartu bank / debit", "", R.drawable.art_yuan_currency, true)
+        )
+    ),
+    Exercise(
         id = "u44_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab44Stage2Part2Exercises = listOf(
             PictureOption("u44_s2_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u44_s2_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u44_s2_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行",
+        targetPinyin = "yínháng",
+        targetTranslation = "bank",
+        correctAnswer = "bank",
+        audioToSpeak = "银行",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p2_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u44_s2_p2_q3_pc1_opt2", "bank", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u44_s2_p2_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u44_s2_p2_q3_pc1_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+        )
+    ),
+    Exercise(
+        id = "u44_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "银行卡",
+        targetPinyin = "yínhángkǎ",
+        targetTranslation = "kartu bank / debit",
+        correctAnswer = "kartu bank / debit",
+        audioToSpeak = "银行卡",
+        pictureOptions = listOf(
+            PictureOption("u44_s2_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u44_s2_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u44_s2_p2_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u44_s2_p2_q3_pc2_opt4", "kartu bank / debit", "", R.drawable.art_yuan_currency, true)
         )
     ),
     Exercise(

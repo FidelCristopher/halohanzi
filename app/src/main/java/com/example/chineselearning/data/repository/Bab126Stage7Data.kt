@@ -158,6 +158,22 @@ val bab126Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u126_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前往",
+        targetPinyin = "qiánwǎng",
+        targetTranslation = "menuju ke",
+        correctAnswer = "menuju ke",
+        audioToSpeak = "前往",
+        pictureOptions = listOf(
+            PictureOption("u126_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u126_s7_p2_q2_pc1_opt2", "menuju ke", "", R.drawable.art_pos_front, true),
+            PictureOption("u126_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u126_s7_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u126_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

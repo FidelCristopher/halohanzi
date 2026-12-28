@@ -42,6 +42,22 @@ val bab227Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u227_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "科幻",
+        targetPinyin = "kēhuàn",
+        targetTranslation = "fiksi ilmiah (sci-fi)",
+        correctAnswer = "fiksi ilmiah (sci-fi)",
+        audioToSpeak = "科幻",
+        pictureOptions = listOf(
+            PictureOption("u227_s4_p1_q3_pc1_opt1", "fiksi ilmiah (sci-fi)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u227_s4_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u227_s4_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u227_s4_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u227_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab227Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u227_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高端",
+        targetPinyin = "gāoduān",
+        targetTranslation = "kelas atas / high-end",
+        correctAnswer = "kelas atas / high-end",
+        audioToSpeak = "高端",
+        pictureOptions = listOf(
+            PictureOption("u227_s4_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u227_s4_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u227_s4_p2_q3_pc1_opt3", "kelas atas / high-end", "", R.drawable.art_pos_up, true),
+            PictureOption("u227_s4_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u227_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

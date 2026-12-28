@@ -42,6 +42,22 @@ val bab112Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u112_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主人",
+        targetPinyin = "zhǔrén",
+        targetTranslation = "Tuan rumah / pemilik",
+        correctAnswer = "Tuan rumah / pemilik",
+        audioToSpeak = "主人",
+        pictureOptions = listOf(
+            PictureOption("u112_s1_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u112_s1_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u112_s1_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u112_s1_p1_q3_pc1_opt4", "Tuan rumah / pemilik", "", R.drawable.art_fam_home, true)
+        )
+    ),
+    Exercise(
         id = "u112_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab112Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u112_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "光临",
+        targetPinyin = "guānglín",
+        targetTranslation = "Berkenan hadir",
+        correctAnswer = "Berkenan hadir",
+        audioToSpeak = "光临",
+        pictureOptions = listOf(
+            PictureOption("u112_s1_p2_q3_pc1_opt1", "Berkenan hadir", "", R.drawable.art_sun_morning, true),
+            PictureOption("u112_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u112_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u112_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u112_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

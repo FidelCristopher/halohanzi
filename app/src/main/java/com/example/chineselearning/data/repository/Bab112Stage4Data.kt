@@ -158,6 +158,22 @@ val bab112Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u112_s4_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "称赞",
+        targetPinyin = "chēngzàn",
+        targetTranslation = "Memuji",
+        correctAnswer = "Memuji",
+        audioToSpeak = "称赞",
+        pictureOptions = listOf(
+            PictureOption("u112_s4_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u112_s4_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u112_s4_p2_q2_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u112_s4_p2_q2_pc1_opt4", "Memuji", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
+    Exercise(
         id = "u112_s4_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

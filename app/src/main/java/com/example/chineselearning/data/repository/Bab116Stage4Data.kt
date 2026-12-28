@@ -42,6 +42,22 @@ val bab116Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "内部",
+        targetPinyin = "nèibù",
+        targetTranslation = "Bagian dalam / internal",
+        correctAnswer = "Bagian dalam / internal",
+        audioToSpeak = "内部",
+        pictureOptions = listOf(
+            PictureOption("u116_s4_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u116_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u116_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u116_s4_p1_q3_pc1_opt4", "Bagian dalam / internal", "", R.drawable.art_pos_in, true)
+        )
+    ),
+    Exercise(
         id = "u116_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab116Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u116_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "墙",
+        targetPinyin = "qiáng",
+        targetTranslation = "Dinding / tembok",
+        correctAnswer = "Dinding / tembok",
+        audioToSpeak = "墙",
+        pictureOptions = listOf(
+            PictureOption("u116_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u116_s4_p2_q3_pc1_opt2", "Dinding / tembok", "", R.drawable.art_fam_home, true),
+            PictureOption("u116_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u116_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u116_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

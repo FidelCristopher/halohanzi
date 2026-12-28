@@ -42,6 +42,38 @@ val bab10Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u10_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车",
+        targetPinyin = "chē",
+        targetTranslation = "kendaraan / mobil",
+        correctAnswer = "kendaraan / mobil",
+        audioToSpeak = "车",
+        pictureOptions = listOf(
+            PictureOption("u10_s5_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u10_s5_p1_q3_pc1_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u10_s5_p1_q3_pc1_opt3", "kendaraan / mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s5_p1_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u10_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "坐",
+        targetPinyin = "zuò",
+        targetTranslation = "naik / duduk",
+        correctAnswer = "naik / duduk",
+        audioToSpeak = "坐",
+        pictureOptions = listOf(
+            PictureOption("u10_s5_p1_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u10_s5_p1_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u10_s5_p1_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u10_s5_p1_q3_pc2_opt4", "naik / duduk", "", R.drawable.art_fam_chair, true)
+        )
+    ),
+    Exercise(
         id = "u10_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab10Stage5Part2Exercises = listOf(
             PictureOption("u10_s5_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u10_s5_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u10_s5_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u10_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车",
+        targetPinyin = "chē",
+        targetTranslation = "kendaraan / mobil",
+        correctAnswer = "kendaraan / mobil",
+        audioToSpeak = "车",
+        pictureOptions = listOf(
+            PictureOption("u10_s5_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u10_s5_p2_q3_pc1_opt2", "kendaraan / mobil", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s5_p2_q3_pc1_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u10_s5_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u10_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "坐",
+        targetPinyin = "zuò",
+        targetTranslation = "naik / duduk",
+        correctAnswer = "naik / duduk",
+        audioToSpeak = "坐",
+        pictureOptions = listOf(
+            PictureOption("u10_s5_p2_q3_pc2_opt1", "naik / duduk", "", R.drawable.art_fam_chair, true),
+            PictureOption("u10_s5_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u10_s5_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u10_s5_p2_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

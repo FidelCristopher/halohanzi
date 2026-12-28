@@ -42,6 +42,22 @@ val bab174Stage7Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u174_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "悄悄",
+        targetPinyin = "qiāoqiāo",
+        targetTranslation = "Diam-diam / pelan-pelan",
+        correctAnswer = "Diam-diam / pelan-pelan",
+        audioToSpeak = "悄悄",
+        pictureOptions = listOf(
+            PictureOption("u174_s7_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u174_s7_p1_q3_pc1_opt2", "Diam-diam / pelan-pelan", "", R.drawable.art_expr_shh_quiet, true),
+            PictureOption("u174_s7_p1_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u174_s7_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u174_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab174Stage7Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u174_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "隔",
+        targetPinyin = "gé",
+        targetTranslation = "Memisahkan / berjarak",
+        correctAnswer = "Memisahkan / berjarak",
+        audioToSpeak = "隔",
+        pictureOptions = listOf(
+            PictureOption("u174_s7_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u174_s7_p2_q3_pc1_opt2", "Memisahkan / berjarak", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u174_s7_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u174_s7_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u174_s7_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

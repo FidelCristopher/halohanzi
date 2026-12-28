@@ -42,6 +42,22 @@ val bab217Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u217_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "泡",
+        targetPinyin = "pào",
+        targetTranslation = "menyeduh / merendam",
+        correctAnswer = "menyeduh / merendam",
+        audioToSpeak = "泡",
+        pictureOptions = listOf(
+            PictureOption("u217_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u217_s5_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_cake, false),
+            PictureOption("u217_s5_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u217_s5_p1_q3_pc1_opt4", "menyeduh / merendam", "", R.drawable.art_food_tea, true)
+        )
+    ),
+    Exercise(
         id = "u217_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

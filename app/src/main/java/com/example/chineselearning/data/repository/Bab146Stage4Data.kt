@@ -42,6 +42,22 @@ val bab146Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u146_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哲学",
+        targetPinyin = "zhéxué",
+        targetTranslation = "Filsafat",
+        correctAnswer = "Filsafat",
+        audioToSpeak = "哲学",
+        pictureOptions = listOf(
+            PictureOption("u146_s4_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u146_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u146_s4_p1_q3_pc1_opt3", "Filsafat", "", R.drawable.art_edu_study, true),
+            PictureOption("u146_s4_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u146_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab146Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u146_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学术",
+        targetPinyin = "xuéshù",
+        targetTranslation = "Akademik / keilmuan",
+        correctAnswer = "Akademik / keilmuan",
+        audioToSpeak = "学术",
+        pictureOptions = listOf(
+            PictureOption("u146_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u146_s4_p2_q3_pc1_opt2", "Akademik / keilmuan", "", R.drawable.art_edu_study, true),
+            PictureOption("u146_s4_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u146_s4_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u146_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

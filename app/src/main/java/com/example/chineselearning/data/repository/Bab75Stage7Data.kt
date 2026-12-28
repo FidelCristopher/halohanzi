@@ -158,6 +158,22 @@ val bab75Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u75_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "内",
+        targetPinyin = "nèi",
+        targetTranslation = "Di dalam / dalam kurun",
+        correctAnswer = "Di dalam / dalam kurun",
+        audioToSpeak = "内",
+        pictureOptions = listOf(
+            PictureOption("u75_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u75_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u75_s7_p2_q2_pc1_opt3", "Di dalam / dalam kurun", "", R.drawable.art_pos_in, true),
+            PictureOption("u75_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u75_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

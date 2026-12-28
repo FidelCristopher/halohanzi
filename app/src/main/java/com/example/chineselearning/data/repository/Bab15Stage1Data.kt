@@ -42,6 +42,38 @@ val bab15Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u15_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "喂",
+        targetPinyin = "wèi",
+        targetTranslation = "halo (saat menelepon)",
+        correctAnswer = "halo (saat menelepon)",
+        audioToSpeak = "喂",
+        pictureOptions = listOf(
+            PictureOption("u15_s1_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u15_s1_p1_q3_pc1_opt3", "halo (saat menelepon)", "", R.drawable.art_expr_hey_oh, true),
+            PictureOption("u15_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "说话",
+        targetPinyin = "shuōhuà",
+        targetTranslation = "berbicara",
+        correctAnswer = "berbicara",
+        audioToSpeak = "说话",
+        pictureOptions = listOf(
+            PictureOption("u15_s1_p1_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u15_s1_p1_q3_pc2_opt2", "berbicara", "", R.drawable.art_body_mouth, true),
+            PictureOption("u15_s1_p1_q3_pc2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u15_s1_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u15_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab15Stage1Part2Exercises = listOf(
             PictureOption("u15_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u15_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u15_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "喂",
+        targetPinyin = "wèi",
+        targetTranslation = "halo (saat menelepon)",
+        correctAnswer = "halo (saat menelepon)",
+        audioToSpeak = "喂",
+        pictureOptions = listOf(
+            PictureOption("u15_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u15_s1_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u15_s1_p2_q3_pc1_opt3", "halo (saat menelepon)", "", R.drawable.art_expr_hey_oh, true),
+            PictureOption("u15_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "说话",
+        targetPinyin = "shuōhuà",
+        targetTranslation = "berbicara",
+        correctAnswer = "berbicara",
+        audioToSpeak = "说话",
+        pictureOptions = listOf(
+            PictureOption("u15_s1_p2_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u15_s1_p2_q3_pc2_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u15_s1_p2_q3_pc2_opt3", "berbicara", "", R.drawable.art_body_mouth, true),
+            PictureOption("u15_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

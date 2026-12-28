@@ -158,6 +158,22 @@ val bab56Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u56_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "孙子",
+        targetPinyin = "sūnzi",
+        targetTranslation = "Cucu laki-laki",
+        correctAnswer = "Cucu laki-laki",
+        audioToSpeak = "孙子",
+        pictureOptions = listOf(
+            PictureOption("u56_s5_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u56_s5_p2_q2_pc1_opt2", "Cucu laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u56_s5_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u56_s5_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u56_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

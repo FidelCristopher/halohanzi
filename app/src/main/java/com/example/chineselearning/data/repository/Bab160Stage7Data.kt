@@ -158,6 +158,22 @@ val bab160Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u160_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "促进",
+        targetPinyin = "cùjìn",
+        targetTranslation = "Mendorong / memajukan",
+        correctAnswer = "Mendorong / memajukan",
+        audioToSpeak = "促进",
+        pictureOptions = listOf(
+            PictureOption("u160_s7_p2_q2_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u160_s7_p2_q2_pc1_opt2", "Mendorong / memajukan", "", R.drawable.art_trans_go, true),
+            PictureOption("u160_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u160_s7_p2_q2_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u160_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

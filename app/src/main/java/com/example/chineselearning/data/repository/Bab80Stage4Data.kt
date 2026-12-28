@@ -42,6 +42,22 @@ val bab80Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u80_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "污染",
+        targetPinyin = "wūrǎn",
+        targetTranslation = "Polusi / mencemari",
+        correctAnswer = "Polusi / mencemari",
+        audioToSpeak = "污染",
+        pictureOptions = listOf(
+            PictureOption("u80_s4_p1_q3_pc1_opt1", "Polusi / mencemari", "", R.drawable.art_body_hair, true),
+            PictureOption("u80_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u80_s4_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u80_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab80Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u80_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "空气",
+        targetPinyin = "kōngqì",
+        targetTranslation = "Udara / atmosfer",
+        correctAnswer = "Udara / atmosfer",
+        audioToSpeak = "空气",
+        pictureOptions = listOf(
+            PictureOption("u80_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u80_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u80_s4_p2_q3_pc1_opt3", "Udara / atmosfer", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u80_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u80_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

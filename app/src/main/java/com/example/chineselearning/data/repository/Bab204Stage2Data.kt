@@ -42,6 +42,22 @@ val bab204Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u204_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吉祥",
+        targetPinyin = "jíxiáng",
+        targetTranslation = "membawa keberuntungan / baik",
+        correctAnswer = "membawa keberuntungan / baik",
+        audioToSpeak = "吉祥",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u204_s2_p1_q3_pc1_opt2", "membawa keberuntungan / baik", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u204_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u204_s2_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u204_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab204Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u204_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仪式",
+        targetPinyin = "yíshì",
+        targetTranslation = "upacara / ritual",
+        correctAnswer = "upacara / ritual",
+        audioToSpeak = "仪式",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u204_s2_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u204_s2_p2_q3_pc1_opt3", "upacara / ritual", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u204_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u204_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

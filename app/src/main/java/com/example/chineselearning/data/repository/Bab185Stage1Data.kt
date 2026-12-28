@@ -42,6 +42,22 @@ val bab185Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u185_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "酸甜苦辣",
+        targetPinyin = "suāntián kǔlà",
+        targetTranslation = "asam manis pahit pedas",
+        correctAnswer = "asam manis pahit pedas",
+        audioToSpeak = "酸甜苦辣",
+        pictureOptions = listOf(
+            PictureOption("u185_s1_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u185_s1_p1_q3_pc1_opt2", "asam manis pahit pedas", "", R.drawable.art_food_cake, true),
+            PictureOption("u185_s1_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u185_s1_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u185_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab185Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u185_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "丰富多彩",
+        targetPinyin = "fēngfù duōcǎi",
+        targetTranslation = "kaya ragam dan berwarna-war.",
+        correctAnswer = "kaya ragam dan berwarna-war.",
+        audioToSpeak = "丰富多彩",
+        pictureOptions = listOf(
+            PictureOption("u185_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u185_s1_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u185_s1_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u185_s1_p2_q3_pc1_opt4", "kaya ragam dan berwarna-war.", "", R.drawable.art_hobby_painting, true)
+        )
+    ),
     Exercise(
         id = "u185_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab256Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u256_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "升学",
+        targetPinyin = "shēngxué",
+        targetTranslation = "melanjutkan studi",
+        correctAnswer = "melanjutkan studi",
+        audioToSpeak = "升学",
+        pictureOptions = listOf(
+            PictureOption("u256_s1_p1_q3_pc1_opt1", "melanjutkan studi", "", R.drawable.art_edu_study, true),
+            PictureOption("u256_s1_p1_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u256_s1_p1_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u256_s1_p1_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "初等",
+        targetPinyin = "chūděng",
+        targetTranslation = "tingkat dasar",
+        correctAnswer = "tingkat dasar",
+        audioToSpeak = "初等",
+        pictureOptions = listOf(
+            PictureOption("u256_s1_p1_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u256_s1_p1_q3_pc2_opt2", "tingkat dasar", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u256_s1_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u256_s1_p1_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
         id = "u256_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab256Stage1Part2Exercises = listOf(
             PictureOption("u256_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u256_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u256_s1_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学位",
+        targetPinyin = "xuéwèi",
+        targetTranslation = "gelar akademik",
+        correctAnswer = "gelar akademik",
+        audioToSpeak = "学位",
+        pictureOptions = listOf(
+            PictureOption("u256_s1_p2_q3_pc1_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u256_s1_p2_q3_pc1_opt2", "gelar akademik", "", R.drawable.art_edu_school, true),
+            PictureOption("u256_s1_p2_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u256_s1_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "初等",
+        targetPinyin = "chūděng",
+        targetTranslation = "tingkat dasar",
+        correctAnswer = "tingkat dasar",
+        audioToSpeak = "初等",
+        pictureOptions = listOf(
+            PictureOption("u256_s1_p2_q3_pc2_opt1", "tingkat dasar", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u256_s1_p2_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u256_s1_p2_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u256_s1_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(

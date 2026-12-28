@@ -158,6 +158,22 @@ val bab59Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u59_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "性",
+        targetPinyin = "xìng",
+        targetTranslation = "Sifat / kualitas (-itas)",
+        correctAnswer = "Sifat / kualitas (-itas)",
+        audioToSpeak = "性",
+        pictureOptions = listOf(
+            PictureOption("u59_s7_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u59_s7_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u59_s7_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u59_s7_p2_q2_pc1_opt4", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true)
+        )
+    ),
+    Exercise(
         id = "u59_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

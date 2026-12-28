@@ -157,6 +157,52 @@ class CurriculumContractRegressionTest {
     }
 
     @Test
+    fun allMatchPairsItemsArePrecededByPictureChoiceInEveryPart() {
+        val units = LearningRepository.units
+        val violations = mutableListOf<String>()
+        var checkedParts = 0
+
+        units.forEach { unit ->
+            unit.lessons.forEach { lesson ->
+                val parts = listOf(
+                    1 to lesson.exercisesPart1,
+                    2 to lesson.exercisesPart2,
+                    3 to lesson.exercisesPart3
+                ).filter { it.second.isNotEmpty() }
+                val partLists = if (parts.isEmpty()) listOf("base" to lesson.exercises) else parts.map { "p${it.first}" to it.second }
+
+                partLists.forEach { (partLabel, exercises) ->
+                    val pcSeen = mutableSetOf<String>()
+                    var hasMp = false
+                    exercises.forEach { ex ->
+                        when (ex.type) {
+                            ExerciseType.PICTURE_CHOICE -> {
+                                if (ex.targetHanzi.isNotBlank()) pcSeen.add(ex.targetHanzi)
+                            }
+                            ExerciseType.MATCH_PAIRS -> {
+                                hasMp = true
+                                ex.matchPairs.forEach { pair ->
+                                    if (pair.hanzi !in pcSeen) {
+                                        violations.add("${unit.id}/${lesson.id}/$partLabel/${ex.id}: '${pair.hanzi}' not preceded by PICTURE_CHOICE")
+                                    }
+                                }
+                            }
+                            else -> {}
+                        }
+                    }
+                    if (hasMp) checkedParts++
+                }
+            }
+        }
+
+        assertTrue("Expected to check > 1000 parts with MATCH_PAIRS, got $checkedParts", checkedParts > 1000)
+        assertTrue(
+            "Found ${violations.size} MATCH_PAIRS items missing prior PICTURE_CHOICE (first 10): ${violations.take(10)}",
+            violations.isEmpty()
+        )
+    }
+
+    @Test
     fun buildChapterReviewLessonWorksForAllUnits() {
         val units = LearningRepository.units
         units.forEach { unit ->

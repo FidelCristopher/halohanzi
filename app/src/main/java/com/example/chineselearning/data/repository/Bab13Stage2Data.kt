@@ -42,6 +42,38 @@ val bab13Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u13_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
+        targetTranslation = "cuaca",
+        correctAnswer = "cuaca",
+        audioToSpeak = "天气",
+        pictureOptions = listOf(
+            PictureOption("u13_s2_p1_q3_pc1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u13_s2_p1_q3_pc1_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u13_s2_p1_q3_pc1_opt3", "cuaca", "", R.drawable.art_weather_rain, true),
+            PictureOption("u13_s2_p1_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+        )
+    ),
+    Exercise(
+        id = "u13_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
+        targetTranslation = "hari / langit",
+        correctAnswer = "hari / langit",
+        audioToSpeak = "天",
+        pictureOptions = listOf(
+            PictureOption("u13_s2_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u13_s2_p1_q3_pc2_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u13_s2_p1_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u13_s2_p1_q3_pc2_opt4", "hari / langit", "", R.drawable.art_sun_morning, true)
+        )
+    ),
+    Exercise(
         id = "u13_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab13Stage2Part2Exercises = listOf(
             PictureOption("u13_s2_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u13_s2_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u13_s2_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u13_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
+        targetTranslation = "cuaca",
+        correctAnswer = "cuaca",
+        audioToSpeak = "天气",
+        pictureOptions = listOf(
+            PictureOption("u13_s2_p2_q3_pc1_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u13_s2_p2_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u13_s2_p2_q3_pc1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u13_s2_p2_q3_pc1_opt4", "cuaca", "", R.drawable.art_weather_rain, true)
+        )
+    ),
+    Exercise(
+        id = "u13_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
+        targetTranslation = "hari / langit",
+        correctAnswer = "hari / langit",
+        audioToSpeak = "天",
+        pictureOptions = listOf(
+            PictureOption("u13_s2_p2_q3_pc2_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u13_s2_p2_q3_pc2_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u13_s2_p2_q3_pc2_opt3", "hari / langit", "", R.drawable.art_sun_morning, true),
+            PictureOption("u13_s2_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

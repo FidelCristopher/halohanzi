@@ -158,6 +158,22 @@ val bab63Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u63_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "父母",
+        targetPinyin = "fùmǔ",
+        targetTranslation = "Orang tua",
+        correctAnswer = "Orang tua",
+        audioToSpeak = "父母",
+        pictureOptions = listOf(
+            PictureOption("u63_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u63_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u63_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u63_s7_p2_q2_pc1_opt4", "Orang tua", "", R.drawable.art_fam_father, true)
+        )
+    ),
+    Exercise(
         id = "u63_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

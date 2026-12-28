@@ -176,6 +176,22 @@ val bab207Stage4Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u207_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分散",
+        targetPinyin = "fēnsàn",
+        targetTranslation = "tersebar / mengalihkan",
+        correctAnswer = "tersebar / mengalihkan",
+        audioToSpeak = "分散",
+        pictureOptions = listOf(
+            PictureOption("u207_s4_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u207_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u207_s4_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u207_s4_p2_q3_pc1_opt4", "tersebar / mengalihkan", "", R.drawable.art_time_clock, true)
+        )
+    ),
+    Exercise(
         id = "u207_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

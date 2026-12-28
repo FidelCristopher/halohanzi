@@ -42,6 +42,22 @@ val bab205Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u205_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "闻名",
+        targetPinyin = "wénmíng",
+        targetTranslation = "terkenal / tersohor",
+        correctAnswer = "terkenal / tersohor",
+        audioToSpeak = "闻名",
+        pictureOptions = listOf(
+            PictureOption("u205_s1_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u205_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u205_s1_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u205_s1_p1_q3_pc1_opt4", "terkenal / tersohor", "", R.drawable.art_eval_trophy, true)
+        )
+    ),
+    Exercise(
         id = "u205_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab205Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u205_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "荣誉",
+        targetPinyin = "róngyù",
+        targetTranslation = "kehormatan / penghargaan",
+        correctAnswer = "kehormatan / penghargaan",
+        audioToSpeak = "荣誉",
+        pictureOptions = listOf(
+            PictureOption("u205_s1_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u205_s1_p2_q3_pc1_opt2", "kehormatan / penghargaan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u205_s1_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u205_s1_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u205_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

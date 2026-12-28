@@ -42,6 +42,22 @@ val bab185Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u185_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "全面",
+        targetPinyin = "quánmiàn",
+        targetTranslation = "menyeluruh, komprehensif",
+        correctAnswer = "menyeluruh, komprehensif",
+        audioToSpeak = "全面",
+        pictureOptions = listOf(
+            PictureOption("u185_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u185_s6_p1_q3_pc1_opt2", "menyeluruh, komprehensif", "", R.drawable.art_food_noodles, true),
+            PictureOption("u185_s6_p1_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u185_s6_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u185_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab185Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u185_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "唯一",
+        targetPinyin = "wéiyī",
+        targetTranslation = "satu-satunya, tunggal",
+        correctAnswer = "satu-satunya, tunggal",
+        audioToSpeak = "唯一",
+        pictureOptions = listOf(
+            PictureOption("u185_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u185_s6_p2_q3_pc1_opt2", "satu-satunya, tunggal", "", R.drawable.art_digi_camera, true),
+            PictureOption("u185_s6_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u185_s6_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u185_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

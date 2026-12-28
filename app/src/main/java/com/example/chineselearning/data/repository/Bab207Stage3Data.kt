@@ -42,6 +42,22 @@ val bab207Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u207_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "散发",
+        targetPinyin = "sànfā",
+        targetTranslation = "memancarkan",
+        correctAnswer = "memancarkan",
+        audioToSpeak = "散发",
+        pictureOptions = listOf(
+            PictureOption("u207_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u207_s3_p1_q3_pc1_opt2", "memancarkan", "", R.drawable.art_pos_out, true),
+            PictureOption("u207_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u207_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u207_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

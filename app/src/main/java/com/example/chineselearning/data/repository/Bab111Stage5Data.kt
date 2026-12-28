@@ -42,6 +42,22 @@ val bab111Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u111_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "姥爷",
+        targetPinyin = "lǎoye",
+        targetTranslation = "Kakek (pihak ibu)",
+        correctAnswer = "Kakek (pihak ibu)",
+        audioToSpeak = "姥爷",
+        pictureOptions = listOf(
+            PictureOption("u111_s5_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u111_s5_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u111_s5_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u111_s5_p1_q3_pc1_opt4", "Kakek (pihak ibu)", "", R.drawable.art_fam_grandfather, true)
+        )
+    ),
+    Exercise(
         id = "u111_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab111Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u111_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大妈",
+        targetPinyin = "dàmā",
+        targetTranslation = "Bibi / ibu paruh baya",
+        correctAnswer = "Bibi / ibu paruh baya",
+        audioToSpeak = "大妈",
+        pictureOptions = listOf(
+            PictureOption("u111_s5_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u111_s5_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u111_s5_p2_q3_pc1_opt3", "Bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u111_s5_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u111_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

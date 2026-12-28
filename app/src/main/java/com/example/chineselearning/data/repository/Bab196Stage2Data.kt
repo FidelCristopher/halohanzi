@@ -42,6 +42,22 @@ val bab196Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u196_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "后代",
+        targetPinyin = "hòudài",
+        targetTranslation = "keturunan / generasi penerus",
+        correctAnswer = "keturunan / generasi penerus",
+        audioToSpeak = "后代",
+        pictureOptions = listOf(
+            PictureOption("u196_s2_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u196_s2_p1_q3_pc1_opt2", "keturunan / generasi penerus", "", R.drawable.art_pos_down, true),
+            PictureOption("u196_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u196_s2_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u196_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab196Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u196_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "长辈",
+        targetPinyin = "zhǎngbèi",
+        targetTranslation = "orang yang lebih tua / tetua",
+        correctAnswer = "orang yang lebih tua / tetua",
+        audioToSpeak = "长辈",
+        pictureOptions = listOf(
+            PictureOption("u196_s2_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u196_s2_p2_q3_pc1_opt2", "orang yang lebih tua / tetua", "", R.drawable.art_fam_father, true),
+            PictureOption("u196_s2_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u196_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u196_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab177Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u177_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "更换",
+        targetPinyin = "gēnghuàn",
+        targetTranslation = "mengganti, menukar",
+        correctAnswer = "mengganti, menukar",
+        audioToSpeak = "更换",
+        pictureOptions = listOf(
+            PictureOption("u177_s7_p2_q2_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u177_s7_p2_q2_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u177_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u177_s7_p2_q2_pc1_opt4", "mengganti, menukar", "", R.drawable.art_edu_notebook, true)
+        )
+    ),
+    Exercise(
         id = "u177_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

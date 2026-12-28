@@ -158,6 +158,22 @@ val bab221Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u221_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "环",
+        targetPinyin = "huán",
+        targetTranslation = "lingkaran",
+        correctAnswer = "lingkaran",
+        audioToSpeak = "环",
+        pictureOptions = listOf(
+            PictureOption("u221_s7_p2_q2_pc1_opt1", "lingkaran", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u221_s7_p2_q2_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u221_s7_p2_q2_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u221_s7_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u221_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

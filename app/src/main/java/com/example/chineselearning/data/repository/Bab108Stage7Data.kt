@@ -158,6 +158,22 @@ val bab108Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u108_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "冻",
+        targetPinyin = "dòng",
+        targetTranslation = "Membeku / kedinginan",
+        correctAnswer = "Membeku / kedinginan",
+        audioToSpeak = "冻",
+        pictureOptions = listOf(
+            PictureOption("u108_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u108_s7_p2_q2_pc1_opt2", "Membeku / kedinginan", "", R.drawable.art_weather_snow, true),
+            PictureOption("u108_s7_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u108_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u108_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

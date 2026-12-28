@@ -42,6 +42,22 @@ val bab209Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u209_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "原理",
+        targetPinyin = "yuánlǐ",
+        targetTranslation = "prinsip / cara kerja",
+        correctAnswer = "prinsip / cara kerja",
+        audioToSpeak = "原理",
+        pictureOptions = listOf(
+            PictureOption("u209_s1_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u209_s1_p1_q3_pc1_opt2", "prinsip / cara kerja", "", R.drawable.art_edu_study, true),
+            PictureOption("u209_s1_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u209_s1_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u209_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab209Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u209_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "医药",
+        targetPinyin = "yīyào",
+        targetTranslation = "medis dan farmasi",
+        correctAnswer = "medis dan farmasi",
+        audioToSpeak = "医药",
+        pictureOptions = listOf(
+            PictureOption("u209_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u209_s1_p2_q3_pc1_opt2", "medis dan farmasi", "", R.drawable.art_med_pharmacy, true),
+            PictureOption("u209_s1_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u209_s1_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u209_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

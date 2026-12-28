@@ -42,6 +42,22 @@ val bab191Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u191_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "兰花",
+        targetPinyin = "lánhuā",
+        targetTranslation = "bunga anggrek",
+        correctAnswer = "bunga anggrek",
+        audioToSpeak = "兰花",
+        pictureOptions = listOf(
+            PictureOption("u191_s5_p1_q3_pc1_opt1", "bunga anggrek", "", R.drawable.art_nature_flower, true),
+            PictureOption("u191_s5_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u191_s5_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u191_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u191_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab191Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u191_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生命力",
+        targetPinyin = "shēngmìnglì",
+        targetTranslation = "daya hidup / vitalitas",
+        correctAnswer = "daya hidup / vitalitas",
+        audioToSpeak = "生命力",
+        pictureOptions = listOf(
+            PictureOption("u191_s5_p2_q3_pc1_opt1", "daya hidup / vitalitas", "", R.drawable.art_med_healthy, true),
+            PictureOption("u191_s5_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u191_s5_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u191_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u191_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

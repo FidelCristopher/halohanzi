@@ -42,6 +42,22 @@ val bab203Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u203_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "防治",
+        targetPinyin = "fángzhì",
+        targetTranslation = "mencegah dan mengatasi",
+        correctAnswer = "mencegah dan mengatasi",
+        audioToSpeak = "防治",
+        pictureOptions = listOf(
+            PictureOption("u203_s2_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u203_s2_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u203_s2_p1_q3_pc1_opt3", "mencegah dan mengatasi", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u203_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u203_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab203Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u203_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公安",
+        targetPinyin = "gōng’ān",
+        targetTranslation = "keamanan publik / kepolisian",
+        correctAnswer = "keamanan publik / kepolisian",
+        audioToSpeak = "公安",
+        pictureOptions = listOf(
+            PictureOption("u203_s2_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u203_s2_p2_q3_pc1_opt2", "keamanan publik / kepolisian", "", R.drawable.art_rel_care, true),
+            PictureOption("u203_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u203_s2_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u203_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

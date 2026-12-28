@@ -42,6 +42,38 @@ val bab243Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u243_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "职员",
+        targetPinyin = "zhíyuán",
+        targetTranslation = "pegawai / staf kantor",
+        correctAnswer = "pegawai / staf kantor",
+        audioToSpeak = "职员",
+        pictureOptions = listOf(
+            PictureOption("u243_s3_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u243_s3_p1_q3_pc1_opt2", "pegawai / staf kantor", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u243_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u243_s3_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        targetTranslation = "memimpin / mendominasi",
+        correctAnswer = "memimpin / mendominasi",
+        audioToSpeak = "主导",
+        pictureOptions = listOf(
+            PictureOption("u243_s3_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u243_s3_p1_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u243_s3_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u243_s3_p1_q3_pc2_opt4", "memimpin / mendominasi", "", R.drawable.art_food_rice, true)
+        )
+    ),
+    Exercise(
         id = "u243_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab243Stage3Part2Exercises = listOf(
             PictureOption("u243_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u243_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u243_s3_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u243_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "职员",
+        targetPinyin = "zhíyuán",
+        targetTranslation = "pegawai / staf kantor",
+        correctAnswer = "pegawai / staf kantor",
+        audioToSpeak = "职员",
+        pictureOptions = listOf(
+            PictureOption("u243_s3_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u243_s3_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u243_s3_p2_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u243_s3_p2_q3_pc1_opt4", "pegawai / staf kantor", "", R.drawable.art_work_gentleman, true)
+        )
+    ),
+    Exercise(
+        id = "u243_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主导",
+        targetPinyin = "zhǔdǎo",
+        targetTranslation = "memimpin / mendominasi",
+        correctAnswer = "memimpin / mendominasi",
+        audioToSpeak = "主导",
+        pictureOptions = listOf(
+            PictureOption("u243_s3_p2_q3_pc2_opt1", "memimpin / mendominasi", "", R.drawable.art_food_rice, true),
+            PictureOption("u243_s3_p2_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u243_s3_p2_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u243_s3_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

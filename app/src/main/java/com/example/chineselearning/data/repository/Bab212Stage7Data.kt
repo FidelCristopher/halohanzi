@@ -158,6 +158,22 @@ val bab212Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u212_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "摩托车",
+        targetPinyin = "mótuōchē",
+        targetTranslation = "sepeda motor",
+        correctAnswer = "sepeda motor",
+        audioToSpeak = "摩托车",
+        pictureOptions = listOf(
+            PictureOption("u212_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u212_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u212_s7_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u212_s7_p2_q2_pc1_opt4", "sepeda motor", "", R.drawable.art_trans_car, true)
+        )
+    ),
+    Exercise(
         id = "u212_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

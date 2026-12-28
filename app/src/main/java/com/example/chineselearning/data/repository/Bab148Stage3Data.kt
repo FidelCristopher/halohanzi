@@ -42,6 +42,22 @@ val bab148Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u148_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "语文",
+        targetPinyin = "yǔwén",
+        targetTranslation = "Bahasa dan sastra",
+        correctAnswer = "Bahasa dan sastra",
+        audioToSpeak = "语文",
+        pictureOptions = listOf(
+            PictureOption("u148_s3_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u148_s3_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u148_s3_p1_q3_pc1_opt3", "Bahasa dan sastra", "", R.drawable.art_body_mouth, true),
+            PictureOption("u148_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u148_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab148Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u148_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "意义",
+        targetPinyin = "yìyì",
+        targetTranslation = "Makna / arti penting",
+        correctAnswer = "Makna / arti penting",
+        audioToSpeak = "意义",
+        pictureOptions = listOf(
+            PictureOption("u148_s3_p2_q3_pc1_opt1", "Makna / arti penting", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u148_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u148_s3_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u148_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u148_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab48Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u48_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物",
+        targetPinyin = "dòngwù",
+        targetTranslation = "hewan / satwa",
+        correctAnswer = "hewan / satwa",
+        audioToSpeak = "动物",
+        pictureOptions = listOf(
+            PictureOption("u48_s6_p1_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u48_s6_p1_q3_pc1_opt2", "hewan / satwa", "", R.drawable.art_nature_bird, true),
+            PictureOption("u48_s6_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u48_s6_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物园",
+        targetPinyin = "dòngwùyuán",
+        targetTranslation = "kebun binatang",
+        correctAnswer = "kebun binatang",
+        audioToSpeak = "动物园",
+        pictureOptions = listOf(
+            PictureOption("u48_s6_p1_q3_pc2_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u48_s6_p1_q3_pc2_opt2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u48_s6_p1_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u48_s6_p1_q3_pc2_opt4", "kebun binatang", "", R.drawable.art_nature_bird, true)
+        )
+    ),
+    Exercise(
         id = "u48_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab48Stage6Part2Exercises = listOf(
             PictureOption("u48_s6_p2_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u48_s6_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u48_s6_p2_p2_4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物",
+        targetPinyin = "dòngwù",
+        targetTranslation = "hewan / satwa",
+        correctAnswer = "hewan / satwa",
+        audioToSpeak = "动物",
+        pictureOptions = listOf(
+            PictureOption("u48_s6_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u48_s6_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u48_s6_p2_q3_pc1_opt3", "hewan / satwa", "", R.drawable.art_nature_bird, true),
+            PictureOption("u48_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物园",
+        targetPinyin = "dòngwùyuán",
+        targetTranslation = "kebun binatang",
+        correctAnswer = "kebun binatang",
+        audioToSpeak = "动物园",
+        pictureOptions = listOf(
+            PictureOption("u48_s6_p2_q3_pc2_opt1", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u48_s6_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u48_s6_p2_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u48_s6_p2_q3_pc2_opt4", "kebun binatang", "", R.drawable.art_nature_bird, true)
         )
     ),
     Exercise(

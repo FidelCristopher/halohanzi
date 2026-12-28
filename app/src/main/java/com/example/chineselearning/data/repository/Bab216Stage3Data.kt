@@ -42,6 +42,22 @@ val bab216Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u216_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地质",
+        targetPinyin = "dìzhì",
+        targetTranslation = "geologi",
+        correctAnswer = "geologi",
+        audioToSpeak = "地质",
+        pictureOptions = listOf(
+            PictureOption("u216_s3_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u216_s3_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u216_s3_p1_q3_pc1_opt3", "geologi", "", R.drawable.art_edu_study, true),
+            PictureOption("u216_s3_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u216_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab216Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u216_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大地",
+        targetPinyin = "dàdì",
+        targetTranslation = "bumi / daratan luas",
+        correctAnswer = "bumi / daratan luas",
+        audioToSpeak = "大地",
+        pictureOptions = listOf(
+            PictureOption("u216_s3_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u216_s3_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u216_s3_p2_q3_pc1_opt3", "bumi / daratan luas", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u216_s3_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u216_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

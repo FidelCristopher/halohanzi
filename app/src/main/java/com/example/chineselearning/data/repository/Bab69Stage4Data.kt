@@ -42,6 +42,22 @@ val bab69Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u69_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "顺利",
+        targetPinyin = "shùnlì",
+        targetTranslation = "Lancar / sukses",
+        correctAnswer = "Lancar / sukses",
+        audioToSpeak = "顺利",
+        pictureOptions = listOf(
+            PictureOption("u69_s4_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u69_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u69_s4_p1_q3_pc1_opt3", "Lancar / sukses", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u69_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u69_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab69Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u69_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "普通话",
+        targetPinyin = "pǔtōnghuà",
+        targetTranslation = "Bahasa Mandarin standar",
+        correctAnswer = "Bahasa Mandarin standar",
+        audioToSpeak = "普通话",
+        pictureOptions = listOf(
+            PictureOption("u69_s4_p2_q3_pc1_opt1", "Bahasa Mandarin standar", "", R.drawable.art_body_mouth, true),
+            PictureOption("u69_s4_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u69_s4_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u69_s4_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u69_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

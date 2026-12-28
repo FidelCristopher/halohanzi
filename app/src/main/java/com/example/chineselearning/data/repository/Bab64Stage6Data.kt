@@ -42,6 +42,22 @@ val bab64Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u64_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "发送",
+        targetPinyin = "fāsòng",
+        targetTranslation = "Mengirim",
+        correctAnswer = "Mengirim",
+        audioToSpeak = "发送",
+        pictureOptions = listOf(
+            PictureOption("u64_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u64_s6_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u64_s6_p1_q3_pc1_opt3", "Mengirim", "", R.drawable.art_body_hair, true),
+            PictureOption("u64_s6_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u64_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab64Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u64_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "硕士",
+        targetPinyin = "shuòshì",
+        targetTranslation = "Gelar magister (S2)",
+        correctAnswer = "Gelar magister (S2)",
+        audioToSpeak = "硕士",
+        pictureOptions = listOf(
+            PictureOption("u64_s6_p2_q3_pc1_opt1", "Gelar magister (S2)", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u64_s6_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u64_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u64_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

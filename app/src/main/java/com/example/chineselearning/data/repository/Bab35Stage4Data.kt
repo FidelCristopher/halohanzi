@@ -42,6 +42,38 @@ val bab35Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u35_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "房子",
+        targetPinyin = "fángzi",
+        targetTranslation = "rumah / bangunan",
+        correctAnswer = "rumah / bangunan",
+        audioToSpeak = "房子",
+        pictureOptions = listOf(
+            PictureOption("u35_s4_p1_q3_pc1_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u35_s4_p1_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s4_p1_q3_pc1_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u35_s4_p1_q3_pc1_opt4", "rumah / bangunan", "", R.drawable.art_fam_home, true)
+        )
+    ),
+    Exercise(
+        id = "u35_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "屋子",
+        targetPinyin = "wūzi",
+        targetTranslation = "ruangan / kamar",
+        correctAnswer = "ruangan / kamar",
+        audioToSpeak = "屋子",
+        pictureOptions = listOf(
+            PictureOption("u35_s4_p1_q3_pc2_opt1", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s4_p1_q3_pc2_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u35_s4_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s4_p1_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false)
+        )
+    ),
+    Exercise(
         id = "u35_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab35Stage4Part2Exercises = listOf(
             PictureOption("u35_s4_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u35_s4_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u35_s4_p2_p2_4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
+        id = "u35_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "房子",
+        targetPinyin = "fángzi",
+        targetTranslation = "rumah / bangunan",
+        correctAnswer = "rumah / bangunan",
+        audioToSpeak = "房子",
+        pictureOptions = listOf(
+            PictureOption("u35_s4_p2_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s4_p2_q3_pc1_opt2", "rumah / bangunan", "", R.drawable.art_fam_home, true),
+            PictureOption("u35_s4_p2_q3_pc1_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u35_s4_p2_q3_pc1_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
+        )
+    ),
+    Exercise(
+        id = "u35_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "屋子",
+        targetPinyin = "wūzi",
+        targetTranslation = "ruangan / kamar",
+        correctAnswer = "ruangan / kamar",
+        audioToSpeak = "屋子",
+        pictureOptions = listOf(
+            PictureOption("u35_s4_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u35_s4_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u35_s4_p2_q3_pc2_opt3", "ruangan / kamar", "", R.drawable.art_fam_room, true),
+            PictureOption("u35_s4_p2_q3_pc2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

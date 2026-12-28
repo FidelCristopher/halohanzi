@@ -158,6 +158,22 @@ val bab166Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u166_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "范围",
+        targetPinyin = "fànwéi",
+        targetTranslation = "Cakupan / jangkauan",
+        correctAnswer = "Cakupan / jangkauan",
+        audioToSpeak = "范围",
+        pictureOptions = listOf(
+            PictureOption("u166_s6_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u166_s6_p2_q2_pc1_opt2", "Cakupan / jangkauan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u166_s6_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u166_s6_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u166_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

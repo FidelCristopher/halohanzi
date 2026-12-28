@@ -158,6 +158,22 @@ val bab109Stage3Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u109_s3_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "虚心",
+        targetPinyin = "xūxīn",
+        targetTranslation = "Rendah hati",
+        correctAnswer = "Rendah hati",
+        audioToSpeak = "虚心",
+        pictureOptions = listOf(
+            PictureOption("u109_s3_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u109_s3_p2_q2_pc1_opt2", "Rendah hati", "", R.drawable.art_med_healthy, true),
+            PictureOption("u109_s3_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u109_s3_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u109_s3_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

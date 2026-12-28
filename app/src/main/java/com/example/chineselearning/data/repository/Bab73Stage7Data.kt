@@ -158,6 +158,22 @@ val bab73Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u73_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "点头",
+        targetPinyin = "diǎntóu",
+        targetTranslation = "Mengangguk",
+        correctAnswer = "Mengangguk",
+        audioToSpeak = "点头",
+        pictureOptions = listOf(
+            PictureOption("u73_s7_p2_q2_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u73_s7_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u73_s7_p2_q2_pc1_opt3", "Mengangguk", "", R.drawable.art_time_clock, true),
+            PictureOption("u73_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u73_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

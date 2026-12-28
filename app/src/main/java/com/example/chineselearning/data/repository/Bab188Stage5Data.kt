@@ -42,6 +42,22 @@ val bab188Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u188_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "减压",
+        targetPinyin = "jiǎnyā",
+        targetTranslation = "mengurangi stres",
+        correctAnswer = "mengurangi stres",
+        audioToSpeak = "减压",
+        pictureOptions = listOf(
+            PictureOption("u188_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u188_s5_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u188_s5_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u188_s5_p1_q3_pc1_opt4", "mengurangi stres", "", R.drawable.art_med_headache, true)
+        )
+    ),
+    Exercise(
         id = "u188_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab188Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u188_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "丧失",
+        targetPinyin = "sàngshī",
+        targetTranslation = "kehilangan",
+        correctAnswer = "kehilangan",
+        audioToSpeak = "丧失",
+        pictureOptions = listOf(
+            PictureOption("u188_s5_p2_q3_pc1_opt1", "kehilangan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u188_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u188_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u188_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u188_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

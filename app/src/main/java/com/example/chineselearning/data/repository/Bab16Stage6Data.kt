@@ -42,6 +42,38 @@ val bab16Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u16_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
+        targetTranslation = "sakit",
+        correctAnswer = "sakit",
+        audioToSpeak = "生病",
+        pictureOptions = listOf(
+            PictureOption("u16_s6_p1_q3_pc1_opt1", "sakit", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u16_s6_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u16_s6_p1_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u16_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
+        targetTranslation = "berobat / periksa dokter",
+        correctAnswer = "berobat / periksa dokter",
+        audioToSpeak = "看病",
+        pictureOptions = listOf(
+            PictureOption("u16_s6_p1_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s6_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u16_s6_p1_q3_pc2_opt3", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s6_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u16_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab16Stage6Part2Exercises = listOf(
             PictureOption("u16_s6_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u16_s6_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u16_s6_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
+        targetTranslation = "sakit",
+        correctAnswer = "sakit",
+        audioToSpeak = "生病",
+        pictureOptions = listOf(
+            PictureOption("u16_s6_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u16_s6_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u16_s6_p2_q3_pc1_opt3", "sakit", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u16_s6_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
+        targetTranslation = "berobat / periksa dokter",
+        correctAnswer = "berobat / periksa dokter",
+        audioToSpeak = "看病",
+        pictureOptions = listOf(
+            PictureOption("u16_s6_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u16_s6_p2_q3_pc2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s6_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u16_s6_p2_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true)
         )
     ),
     Exercise(

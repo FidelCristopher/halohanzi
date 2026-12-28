@@ -158,6 +158,22 @@ val bab68Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u68_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "从此",
+        targetPinyin = "cóngcǐ",
+        targetTranslation = "Sejak saat itu",
+        correctAnswer = "Sejak saat itu",
+        audioToSpeak = "从此",
+        pictureOptions = listOf(
+            PictureOption("u68_s7_p2_q2_pc1_opt1", "Sejak saat itu", "", R.drawable.art_edu_study, true),
+            PictureOption("u68_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u68_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u68_s7_p2_q2_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u68_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

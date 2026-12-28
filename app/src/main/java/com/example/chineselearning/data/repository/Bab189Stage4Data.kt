@@ -42,6 +42,22 @@ val bab189Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u189_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "占有",
+        targetPinyin = "zhànyǒu",
+        targetTranslation = "memiliki / menguasai",
+        correctAnswer = "memiliki / menguasai",
+        audioToSpeak = "占有",
+        pictureOptions = listOf(
+            PictureOption("u189_s4_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u189_s4_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u189_s4_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u189_s4_p1_q3_pc1_opt4", "memiliki / menguasai", "", R.drawable.art_food_noodles, true)
+        )
+    ),
+    Exercise(
         id = "u189_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab189Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u189_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "罕见",
+        targetPinyin = "hǎnjiàn",
+        targetTranslation = "langka / jarang terjadi",
+        correctAnswer = "langka / jarang terjadi",
+        audioToSpeak = "罕见",
+        pictureOptions = listOf(
+            PictureOption("u189_s4_p2_q3_pc1_opt1", "langka / jarang terjadi", "", R.drawable.art_gram_future, true),
+            PictureOption("u189_s4_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u189_s4_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u189_s4_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u189_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

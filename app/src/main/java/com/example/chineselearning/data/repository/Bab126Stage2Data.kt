@@ -42,6 +42,22 @@ val bab126Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u126_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胃",
+        targetPinyin = "wèi",
+        targetTranslation = "lambung, perut",
+        correctAnswer = "lambung, perut",
+        audioToSpeak = "胃",
+        pictureOptions = listOf(
+            PictureOption("u126_s2_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u126_s2_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u126_s2_p1_q3_pc1_opt3", "lambung, perut", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u126_s2_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u126_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab126Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u126_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "背",
+        targetPinyin = "bèi",
+        targetTranslation = "punggung; menggendong",
+        correctAnswer = "punggung; menggendong",
+        audioToSpeak = "背",
+        pictureOptions = listOf(
+            PictureOption("u126_s2_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u126_s2_p2_q3_pc1_opt2", "punggung; menggendong", "", R.drawable.art_med_healthy, true),
+            PictureOption("u126_s2_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u126_s2_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u126_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

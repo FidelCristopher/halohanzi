@@ -158,6 +158,22 @@ val bab110Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u110_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "好",
+        targetPinyin = "hào",
+        targetTranslation = "Gemar / suka",
+        correctAnswer = "Gemar / suka",
+        audioToSpeak = "好",
+        pictureOptions = listOf(
+            PictureOption("u110_s8_p2_q2_pc1_opt1", "Gemar / suka", "", R.drawable.art_etq_bow, true),
+            PictureOption("u110_s8_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u110_s8_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u110_s8_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u110_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

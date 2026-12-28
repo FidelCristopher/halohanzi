@@ -42,6 +42,22 @@ val bab153Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u153_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "平衡",
+        targetPinyin = "pínghéng",
+        targetTranslation = "Seimbang / menyeimbangkan",
+        correctAnswer = "Seimbang / menyeimbangkan",
+        audioToSpeak = "平衡",
+        pictureOptions = listOf(
+            PictureOption("u153_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u153_s2_p1_q3_pc1_opt2", "Seimbang / menyeimbangkan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u153_s2_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u153_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u153_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab153Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u153_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "比例",
+        targetPinyin = "bǐlì",
+        targetTranslation = "Proporsi / rasio",
+        correctAnswer = "Proporsi / rasio",
+        audioToSpeak = "比例",
+        pictureOptions = listOf(
+            PictureOption("u153_s2_p2_q3_pc1_opt1", "Proporsi / rasio", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u153_s2_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u153_s2_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u153_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u153_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

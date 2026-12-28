@@ -42,6 +42,22 @@ val bab223Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u223_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "变质",
+        targetPinyin = "biànzhì",
+        targetTranslation = "basi / rusak mutunya",
+        correctAnswer = "basi / rusak mutunya",
+        audioToSpeak = "变质",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u223_s2_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u223_s2_p1_q3_pc1_opt3", "basi / rusak mutunya", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u223_s2_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u223_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab223Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u223_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "融化",
+        targetPinyin = "rónghuà",
+        targetTranslation = "mencair / meleleh",
+        correctAnswer = "mencair / meleleh",
+        audioToSpeak = "融化",
+        pictureOptions = listOf(
+            PictureOption("u223_s2_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u223_s2_p2_q3_pc1_opt2", "mencair / meleleh", "", R.drawable.art_weather_snow, true),
+            PictureOption("u223_s2_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u223_s2_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u223_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

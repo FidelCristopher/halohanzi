@@ -42,6 +42,22 @@ val bab128Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u128_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "违反",
+        targetPinyin = "wéifǎn",
+        targetTranslation = "melanggar",
+        correctAnswer = "melanggar",
+        audioToSpeak = "违反",
+        pictureOptions = listOf(
+            PictureOption("u128_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u128_s6_p1_q3_pc1_opt2", "melanggar", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u128_s6_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u128_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u128_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab128Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u128_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "反",
+        targetPinyin = "fǎn",
+        targetTranslation = "terbalik, menentang",
+        correctAnswer = "terbalik, menentang",
+        audioToSpeak = "反",
+        pictureOptions = listOf(
+            PictureOption("u128_s6_p2_q3_pc1_opt1", "terbalik, menentang", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u128_s6_p2_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u128_s6_p2_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u128_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u128_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

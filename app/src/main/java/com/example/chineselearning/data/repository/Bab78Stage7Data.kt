@@ -158,6 +158,22 @@ val bab78Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u78_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "闻",
+        targetPinyin = "wén",
+        targetTranslation = "Mencium aroma",
+        correctAnswer = "Mencium aroma",
+        audioToSpeak = "闻",
+        pictureOptions = listOf(
+            PictureOption("u78_s7_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u78_s7_p2_q2_pc1_opt2", "Mencium aroma", "", R.drawable.art_body_nose, true),
+            PictureOption("u78_s7_p2_q2_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u78_s7_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u78_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

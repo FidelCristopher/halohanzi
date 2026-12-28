@@ -42,6 +42,38 @@ val bab9Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u9_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上",
+        targetPinyin = "shàng",
+        targetTranslation = "atas",
+        correctAnswer = "atas",
+        audioToSpeak = "上",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p1_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u9_s2_p1_q3_pc1_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u9_s2_p1_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p1_q3_pc1_opt4", "atas", "", R.drawable.art_pos_up, true)
+        )
+    ),
+    Exercise(
+        id = "u9_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "下",
+        targetPinyin = "xià",
+        targetTranslation = "bawah",
+        correctAnswer = "bawah",
+        audioToSpeak = "下",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p1_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u9_s2_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u9_s2_p1_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u9_s2_p1_q3_pc2_opt4", "bawah", "", R.drawable.art_pos_down, true)
+        )
+    ),
+    Exercise(
         id = "u9_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab9Stage2Part2Exercises = listOf(
             PictureOption("u9_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u9_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u9_s2_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u9_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上",
+        targetPinyin = "shàng",
+        targetTranslation = "atas",
+        correctAnswer = "atas",
+        audioToSpeak = "上",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p2_q3_pc1_opt1", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u9_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p2_q3_pc1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u9_s2_p2_q3_pc1_opt4", "atas", "", R.drawable.art_pos_up, true)
+        )
+    ),
+    Exercise(
+        id = "u9_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "下",
+        targetPinyin = "xià",
+        targetTranslation = "bawah",
+        correctAnswer = "bawah",
+        audioToSpeak = "下",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u9_s2_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u9_s2_p2_q3_pc2_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u9_s2_p2_q3_pc2_opt4", "bawah", "", R.drawable.art_pos_down, true)
         )
     ),
     Exercise(

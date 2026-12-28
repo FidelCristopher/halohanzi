@@ -42,6 +42,22 @@ val bab95Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u95_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "千万",
+        targetPinyin = "qiānwàn",
+        targetTranslation = "Jangan sekali-kali",
+        correctAnswer = "Jangan sekali-kali",
+        audioToSpeak = "千万",
+        pictureOptions = listOf(
+            PictureOption("u95_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u95_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u95_s5_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u95_s5_p1_q3_pc1_opt4", "Jangan sekali-kali", "", R.drawable.art_rel_neighbor, true)
+        )
+    ),
+    Exercise(
         id = "u95_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab95Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u95_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卫生",
+        targetPinyin = "wèishēng",
+        targetTranslation = "Kebersihan / sanitasi",
+        correctAnswer = "Kebersihan / sanitasi",
+        audioToSpeak = "卫生",
+        pictureOptions = listOf(
+            PictureOption("u95_s5_p2_q3_pc1_opt1", "Kebersihan / sanitasi", "", R.drawable.art_clean_bath, true),
+            PictureOption("u95_s5_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u95_s5_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u95_s5_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u95_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

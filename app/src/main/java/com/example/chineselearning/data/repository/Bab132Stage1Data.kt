@@ -42,6 +42,22 @@ val bab132Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u132_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "比分",
+        targetPinyin = "bǐfēn",
+        targetTranslation = "skor",
+        correctAnswer = "skor",
+        audioToSpeak = "比分",
+        pictureOptions = listOf(
+            PictureOption("u132_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u132_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u132_s1_p1_q3_pc1_opt3", "skor", "", R.drawable.art_time_clock, true),
+            PictureOption("u132_s1_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u132_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab132Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u132_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "赛场",
+        targetPinyin = "sàichǎng",
+        targetTranslation = "arena pertandingan",
+        correctAnswer = "arena pertandingan",
+        audioToSpeak = "赛场",
+        pictureOptions = listOf(
+            PictureOption("u132_s1_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u132_s1_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u132_s1_p2_q3_pc1_opt3", "arena pertandingan", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u132_s1_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u132_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab180Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u180_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "堆",
+        targetPinyin = "duī",
+        targetTranslation = "tumpukan; menumpuk",
+        correctAnswer = "tumpukan; menumpuk",
+        audioToSpeak = "堆",
+        pictureOptions = listOf(
+            PictureOption("u180_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u180_s7_p2_q2_pc1_opt2", "tumpukan; menumpuk", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u180_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u180_s7_p2_q2_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u180_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

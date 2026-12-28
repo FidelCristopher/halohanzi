@@ -42,6 +42,22 @@ val bab134Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u134_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成熟",
+        targetPinyin = "chéngshú",
+        targetTranslation = "dewasa, matang",
+        correctAnswer = "dewasa, matang",
+        audioToSpeak = "成熟",
+        pictureOptions = listOf(
+            PictureOption("u134_s1_p1_q3_pc1_opt1", "dewasa, matang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u134_s1_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u134_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u134_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u134_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab134Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u134_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成长",
+        targetPinyin = "chéngzhǎng",
+        targetTranslation = "tumbuh dewasa",
+        correctAnswer = "tumbuh dewasa",
+        audioToSpeak = "成长",
+        pictureOptions = listOf(
+            PictureOption("u134_s1_p2_q3_pc1_opt1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
+            PictureOption("u134_s1_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u134_s1_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u134_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u134_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

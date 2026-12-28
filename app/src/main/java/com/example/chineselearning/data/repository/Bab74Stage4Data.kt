@@ -42,6 +42,22 @@ val bab74Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u74_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厚",
+        targetPinyin = "hòu",
+        targetTranslation = "Tebal",
+        correctAnswer = "Tebal",
+        audioToSpeak = "厚",
+        pictureOptions = listOf(
+            PictureOption("u74_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u74_s4_p1_q3_pc1_opt2", "Tebal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u74_s4_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u74_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u74_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab74Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u74_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "各种",
+        targetPinyin = "gèzhǒng",
+        targetTranslation = "Bermacam-macam",
+        correctAnswer = "Bermacam-macam",
+        audioToSpeak = "各种",
+        pictureOptions = listOf(
+            PictureOption("u74_s4_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u74_s4_p2_q3_pc1_opt2", "Bermacam-macam", "", R.drawable.art_nature_flower, true),
+            PictureOption("u74_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u74_s4_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u74_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

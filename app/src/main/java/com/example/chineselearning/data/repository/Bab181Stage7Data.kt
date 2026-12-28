@@ -158,6 +158,22 @@ val bab181Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u181_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "必需",
+        targetPinyin = "bìxū",
+        targetTranslation = "sangat diperlukan, wajib ada",
+        correctAnswer = "sangat diperlukan, wajib ada",
+        audioToSpeak = "必需",
+        pictureOptions = listOf(
+            PictureOption("u181_s7_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u181_s7_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u181_s7_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u181_s7_p2_q2_pc1_opt4", "sangat diperlukan, wajib ada", "", R.drawable.art_med_headache, true)
+        )
+    ),
+    Exercise(
         id = "u181_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

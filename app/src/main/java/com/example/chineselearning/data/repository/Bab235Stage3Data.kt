@@ -42,6 +42,38 @@ val bab235Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u235_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "步骤",
+        targetPinyin = "bùzhòu",
+        targetTranslation = "langkah / tahapan",
+        correctAnswer = "langkah / tahapan",
+        audioToSpeak = "步骤",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p1_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u235_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p1_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u235_s3_p1_q3_pc1_opt4", "langkah / tahapan", "", R.drawable.art_sport_running, true)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "初步",
+        targetPinyin = "chūbù",
+        targetTranslation = "awal / pendahuluan",
+        correctAnswer = "awal / pendahuluan",
+        audioToSpeak = "初步",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u235_s3_p1_q3_pc2_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u235_s3_p1_q3_pc2_opt3", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
+            PictureOption("u235_s3_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+        )
+    ),
+    Exercise(
         id = "u235_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab235Stage3Part2Exercises = listOf(
             PictureOption("u235_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u235_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u235_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "步骤",
+        targetPinyin = "bùzhòu",
+        targetTranslation = "langkah / tahapan",
+        correctAnswer = "langkah / tahapan",
+        audioToSpeak = "步骤",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p2_q3_pc1_opt1", "langkah / tahapan", "", R.drawable.art_sport_running, true),
+            PictureOption("u235_s3_p2_q3_pc1_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u235_s3_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s3_p2_q3_pc1_opt4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "初步",
+        targetPinyin = "chūbù",
+        targetTranslation = "awal / pendahuluan",
+        correctAnswer = "awal / pendahuluan",
+        audioToSpeak = "初步",
+        pictureOptions = listOf(
+            PictureOption("u235_s3_p2_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u235_s3_p2_q3_pc2_opt2", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
+            PictureOption("u235_s3_p2_q3_pc2_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u235_s3_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(

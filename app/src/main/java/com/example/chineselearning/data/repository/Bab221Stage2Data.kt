@@ -42,6 +42,22 @@ val bab221Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u221_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "再生",
+        targetPinyin = "zàishēng",
+        targetTranslation = "terbarukan / daur ulang",
+        correctAnswer = "terbarukan / daur ulang",
+        audioToSpeak = "再生",
+        pictureOptions = listOf(
+            PictureOption("u221_s2_p1_q3_pc1_opt1", "terbarukan / daur ulang", "", R.drawable.art_eco_recycle, true),
+            PictureOption("u221_s2_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u221_s2_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u221_s2_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u221_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab221Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u221_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "排放",
+        targetPinyin = "páifàng",
+        targetTranslation = "emisi / pembuangan",
+        correctAnswer = "emisi / pembuangan",
+        audioToSpeak = "排放",
+        pictureOptions = listOf(
+            PictureOption("u221_s2_p2_q3_pc1_opt1", "emisi / pembuangan", "", R.drawable.art_eco_recycle, true),
+            PictureOption("u221_s2_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u221_s2_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u221_s2_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u221_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

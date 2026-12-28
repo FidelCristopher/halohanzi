@@ -42,6 +42,38 @@ val bab27Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u27_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "花",
+        targetPinyin = "huā",
+        targetTranslation = "bunga",
+        correctAnswer = "bunga",
+        audioToSpeak = "花",
+        pictureOptions = listOf(
+            PictureOption("u27_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s1_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p1_q3_pc1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u27_s1_p1_q3_pc1_opt4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鸟",
+        targetPinyin = "niǎo",
+        targetTranslation = "burung",
+        correctAnswer = "burung",
+        audioToSpeak = "鸟",
+        pictureOptions = listOf(
+            PictureOption("u27_s1_p1_q3_pc2_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u27_s1_p1_q3_pc2_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s1_p1_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s1_p1_q3_pc2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+        )
+    ),
+    Exercise(
         id = "u27_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab27Stage1Part2Exercises = listOf(
             PictureOption("u27_s1_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u27_s1_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u27_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "花",
+        targetPinyin = "huā",
+        targetTranslation = "bunga",
+        correctAnswer = "bunga",
+        audioToSpeak = "花",
+        pictureOptions = listOf(
+            PictureOption("u27_s1_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u27_s1_p2_q3_pc1_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u27_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, true),
+            PictureOption("u27_s1_p2_q3_pc1_opt4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u27_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鸟",
+        targetPinyin = "niǎo",
+        targetTranslation = "burung",
+        correctAnswer = "burung",
+        audioToSpeak = "鸟",
+        pictureOptions = listOf(
+            PictureOption("u27_s1_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u27_s1_p2_q3_pc2_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u27_s1_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, true),
+            PictureOption("u27_s1_p2_q3_pc2_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

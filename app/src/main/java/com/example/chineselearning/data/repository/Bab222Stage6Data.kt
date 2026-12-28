@@ -42,6 +42,22 @@ val bab222Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u222_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "势力",
+        targetPinyin = "shìlì",
+        targetTranslation = "kekuatan pengaruh / kubu",
+        correctAnswer = "kekuatan pengaruh / kubu",
+        audioToSpeak = "势力",
+        pictureOptions = listOf(
+            PictureOption("u222_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u222_s6_p1_q3_pc1_opt2", "kekuatan pengaruh / kubu", "", R.drawable.art_sport_running, true),
+            PictureOption("u222_s6_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u222_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u222_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab222Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u222_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "源于",
+        targetPinyin = "yuányú",
+        targetTranslation = "berasal dari",
+        correctAnswer = "berasal dari",
+        audioToSpeak = "源于",
+        pictureOptions = listOf(
+            PictureOption("u222_s6_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_cake, false),
+            PictureOption("u222_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u222_s6_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u222_s6_p2_q3_pc1_opt4", "berasal dari", "", R.drawable.art_food_rice, true)
+        )
+    ),
     Exercise(
         id = "u222_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

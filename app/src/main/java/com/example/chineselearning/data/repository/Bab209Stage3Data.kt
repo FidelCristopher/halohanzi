@@ -42,6 +42,22 @@ val bab209Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u209_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "招手",
+        targetPinyin = "zhāoshǒu",
+        targetTranslation = "melambaikan tangan",
+        correctAnswer = "melambaikan tangan",
+        audioToSpeak = "招手",
+        pictureOptions = listOf(
+            PictureOption("u209_s3_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u209_s3_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u209_s3_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u209_s3_p1_q3_pc1_opt4", "melambaikan tangan", "", R.drawable.art_edu_school, true)
+        )
+    ),
+    Exercise(
         id = "u209_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab209Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u209_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "清理",
+        targetPinyin = "qīnglǐ",
+        targetTranslation = "membersihkan / membereskan",
+        correctAnswer = "membersihkan / membereskan",
+        audioToSpeak = "清理",
+        pictureOptions = listOf(
+            PictureOption("u209_s3_p2_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u209_s3_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u209_s3_p2_q3_pc1_opt3", "membersihkan / membereskan", "", R.drawable.art_clean_bath, true),
+            PictureOption("u209_s3_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u209_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

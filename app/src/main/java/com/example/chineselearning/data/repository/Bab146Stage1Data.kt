@@ -42,6 +42,22 @@ val bab146Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u146_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学年",
+        targetPinyin = "xuénián",
+        targetTranslation = "Tahun akademik",
+        correctAnswer = "Tahun akademik",
+        audioToSpeak = "学年",
+        pictureOptions = listOf(
+            PictureOption("u146_s1_p1_q3_pc1_opt1", "Tahun akademik", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u146_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u146_s1_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u146_s1_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u146_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab146Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u146_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "系",
+        targetPinyin = "xì",
+        targetTranslation = "Jurusan / departemen",
+        correctAnswer = "Jurusan / departemen",
+        audioToSpeak = "系",
+        pictureOptions = listOf(
+            PictureOption("u146_s1_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u146_s1_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u146_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u146_s1_p2_q3_pc1_opt4", "Jurusan / departemen", "", R.drawable.art_edu_school, true)
+        )
+    ),
     Exercise(
         id = "u146_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

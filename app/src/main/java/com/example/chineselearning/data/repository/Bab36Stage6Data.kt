@@ -42,6 +42,38 @@ val bab36Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u36_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "附近",
+        targetPinyin = "fùjìn",
+        targetTranslation = "di sekitar / dekat",
+        correctAnswer = "di sekitar / dekat",
+        audioToSpeak = "附近",
+        pictureOptions = listOf(
+            PictureOption("u36_s6_p1_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u36_s6_p1_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u36_s6_p1_q3_pc1_opt3", "di sekitar / dekat", "", R.drawable.art_gram_pointer_near, true),
+            PictureOption("u36_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u36_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小区",
+        targetPinyin = "xiǎoqū",
+        targetTranslation = "kompleks perumahan",
+        correctAnswer = "kompleks perumahan",
+        audioToSpeak = "小区",
+        pictureOptions = listOf(
+            PictureOption("u36_s6_p1_q3_pc2_opt1", "kompleks perumahan", "", R.drawable.art_fam_home, true),
+            PictureOption("u36_s6_p1_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u36_s6_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u36_s6_p1_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u36_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab36Stage6Part2Exercises = listOf(
             PictureOption("u36_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u36_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u36_s6_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
+        )
+    ),
+    Exercise(
+        id = "u36_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "附近",
+        targetPinyin = "fùjìn",
+        targetTranslation = "di sekitar / dekat",
+        correctAnswer = "di sekitar / dekat",
+        audioToSpeak = "附近",
+        pictureOptions = listOf(
+            PictureOption("u36_s6_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u36_s6_p2_q3_pc1_opt2", "di sekitar / dekat", "", R.drawable.art_gram_pointer_near, true),
+            PictureOption("u36_s6_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u36_s6_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u36_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小区",
+        targetPinyin = "xiǎoqū",
+        targetTranslation = "kompleks perumahan",
+        correctAnswer = "kompleks perumahan",
+        audioToSpeak = "小区",
+        pictureOptions = listOf(
+            PictureOption("u36_s6_p2_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s6_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u36_s6_p2_q3_pc2_opt3", "kompleks perumahan", "", R.drawable.art_fam_home, true),
+            PictureOption("u36_s6_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(

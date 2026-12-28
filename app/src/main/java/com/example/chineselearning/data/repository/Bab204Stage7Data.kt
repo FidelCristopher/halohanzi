@@ -158,6 +158,22 @@ val bab204Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u204_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "刺",
+        targetPinyin = "cì",
+        targetTranslation = "duri / menusuk",
+        correctAnswer = "duri / menusuk",
+        audioToSpeak = "刺",
+        pictureOptions = listOf(
+            PictureOption("u204_s7_p2_q2_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u204_s7_p2_q2_pc1_opt2", "duri / menusuk", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u204_s7_p2_q2_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u204_s7_p2_q2_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u204_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

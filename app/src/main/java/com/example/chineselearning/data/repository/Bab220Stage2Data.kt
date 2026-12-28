@@ -42,6 +42,22 @@ val bab220Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u220_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人行道",
+        targetPinyin = "rénxíngdào",
+        targetTranslation = "trotoar / jalur pejalan kaki",
+        correctAnswer = "trotoar / jalur pejalan kaki",
+        audioToSpeak = "人行道",
+        pictureOptions = listOf(
+            PictureOption("u220_s2_p1_q3_pc1_opt1", "trotoar / jalur pejalan kaki", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u220_s2_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u220_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u220_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u220_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab220Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u220_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轨道",
+        targetPinyin = "guǐdào",
+        targetTranslation = "orbit / rel kereta",
+        correctAnswer = "orbit / rel kereta",
+        audioToSpeak = "轨道",
+        pictureOptions = listOf(
+            PictureOption("u220_s2_p2_q3_pc1_opt1", "orbit / rel kereta", "", R.drawable.art_space_rocket, true),
+            PictureOption("u220_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u220_s2_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u220_s2_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u220_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

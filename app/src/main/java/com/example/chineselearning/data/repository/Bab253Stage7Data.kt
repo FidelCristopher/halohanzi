@@ -42,6 +42,38 @@ val bab253Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u253_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本土",
+        targetPinyin = "běntǔ",
+        targetTranslation = "lokal / dalam negeri",
+        correctAnswer = "lokal / dalam negeri",
+        audioToSpeak = "本土",
+        pictureOptions = listOf(
+            PictureOption("u253_s7_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u253_s7_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u253_s7_p1_q3_pc1_opt3", "lokal / dalam negeri", "", R.drawable.art_pos_in, true),
+            PictureOption("u253_s7_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        targetTranslation = "wilayah / kawasan",
+        correctAnswer = "wilayah / kawasan",
+        audioToSpeak = "地域",
+        pictureOptions = listOf(
+            PictureOption("u253_s7_p1_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u253_s7_p1_q3_pc2_opt2", "wilayah / kawasan", "", R.drawable.art_city_plaza, true),
+            PictureOption("u253_s7_p1_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u253_s7_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u253_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab253Stage7Part2Exercises = listOf(
             PictureOption("u253_s7_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u253_s7_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u253_s7_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本土",
+        targetPinyin = "běntǔ",
+        targetTranslation = "lokal / dalam negeri",
+        correctAnswer = "lokal / dalam negeri",
+        audioToSpeak = "本土",
+        pictureOptions = listOf(
+            PictureOption("u253_s7_p2_q3_pc1_opt1", "lokal / dalam negeri", "", R.drawable.art_pos_in, true),
+            PictureOption("u253_s7_p2_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u253_s7_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u253_s7_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
+        id = "u253_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地域",
+        targetPinyin = "dìyù",
+        targetTranslation = "wilayah / kawasan",
+        correctAnswer = "wilayah / kawasan",
+        audioToSpeak = "地域",
+        pictureOptions = listOf(
+            PictureOption("u253_s7_p2_q3_pc2_opt1", "wilayah / kawasan", "", R.drawable.art_city_plaza, true),
+            PictureOption("u253_s7_p2_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u253_s7_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u253_s7_p2_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

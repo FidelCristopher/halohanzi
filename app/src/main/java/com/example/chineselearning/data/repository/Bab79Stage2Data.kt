@@ -42,6 +42,22 @@ val bab79Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u79_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推出",
+        targetPinyin = "tuīchū",
+        targetTranslation = "Meluncurkan",
+        correctAnswer = "Meluncurkan",
+        audioToSpeak = "推出",
+        pictureOptions = listOf(
+            PictureOption("u79_s2_p1_q3_pc1_opt1", "Meluncurkan", "", R.drawable.art_trans_go, true),
+            PictureOption("u79_s2_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u79_s2_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u79_s2_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u79_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab79Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u79_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "基础",
+        targetPinyin = "jīchǔ",
+        targetTranslation = "Dasar / fondasi",
+        correctAnswer = "Dasar / fondasi",
+        audioToSpeak = "基础",
+        pictureOptions = listOf(
+            PictureOption("u79_s2_p2_q3_pc1_opt1", "Dasar / fondasi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u79_s2_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u79_s2_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u79_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u79_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

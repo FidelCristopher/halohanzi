@@ -158,6 +158,22 @@ val bab76Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u76_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "点名",
+        targetPinyin = "diǎnmíng",
+        targetTranslation = "Memanggil absen",
+        correctAnswer = "Memanggil absen",
+        audioToSpeak = "点名",
+        pictureOptions = listOf(
+            PictureOption("u76_s7_p2_q2_pc1_opt1", "Memanggil absen", "", R.drawable.art_time_clock, true),
+            PictureOption("u76_s7_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u76_s7_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u76_s7_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u76_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

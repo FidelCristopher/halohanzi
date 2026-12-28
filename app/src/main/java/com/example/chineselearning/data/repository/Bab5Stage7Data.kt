@@ -42,6 +42,38 @@ val bab5Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u5_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早上",
+        targetPinyin = "zǎoshang",
+        targetTranslation = "pagi hari",
+        correctAnswer = "pagi hari",
+        audioToSpeak = "早上",
+        pictureOptions = listOf(
+            PictureOption("u5_s7_p1_q3_pc1_opt1", "pagi hari", "", R.drawable.art_sun_morning, true),
+            PictureOption("u5_s7_p1_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u5_s7_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u5_s7_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早",
+        targetPinyin = "zǎo",
+        targetTranslation = "pagi / awal",
+        correctAnswer = "pagi / awal",
+        audioToSpeak = "早",
+        pictureOptions = listOf(
+            PictureOption("u5_s7_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u5_s7_p1_q3_pc2_opt2", "pagi / awal", "", R.drawable.art_sun_morning, true),
+            PictureOption("u5_s7_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u5_s7_p1_q3_pc2_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u5_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab5Stage7Part2Exercises = listOf(
             PictureOption("u5_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u5_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u5_s7_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早上",
+        targetPinyin = "zǎoshang",
+        targetTranslation = "pagi hari",
+        correctAnswer = "pagi hari",
+        audioToSpeak = "早上",
+        pictureOptions = listOf(
+            PictureOption("u5_s7_p2_q3_pc1_opt1", "pagi hari", "", R.drawable.art_sun_morning, true),
+            PictureOption("u5_s7_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u5_s7_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u5_s7_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早",
+        targetPinyin = "zǎo",
+        targetTranslation = "pagi / awal",
+        correctAnswer = "pagi / awal",
+        audioToSpeak = "早",
+        pictureOptions = listOf(
+            PictureOption("u5_s7_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u5_s7_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u5_s7_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u5_s7_p2_q3_pc2_opt4", "pagi / awal", "", R.drawable.art_sun_morning, true)
         )
     ),
     Exercise(

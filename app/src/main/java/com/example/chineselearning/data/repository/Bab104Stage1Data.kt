@@ -42,6 +42,22 @@ val bab104Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u104_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "真正",
+        targetPinyin = "zhēnzhèng",
+        targetTranslation = "Sejati / sungguh-sungguh",
+        correctAnswer = "Sejati / sungguh-sungguh",
+        audioToSpeak = "真正",
+        pictureOptions = listOf(
+            PictureOption("u104_s1_p1_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u104_s1_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u104_s1_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u104_s1_p1_q3_pc1_opt4", "Sejati / sungguh-sungguh", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
+    Exercise(
         id = "u104_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab104Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u104_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肯定",
+        targetPinyin = "kěndìng",
+        targetTranslation = "Pasti / menegaskan",
+        correctAnswer = "Pasti / menegaskan",
+        audioToSpeak = "肯定",
+        pictureOptions = listOf(
+            PictureOption("u104_s1_p2_q3_pc1_opt1", "Pasti / menegaskan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u104_s1_p2_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u104_s1_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u104_s1_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u104_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

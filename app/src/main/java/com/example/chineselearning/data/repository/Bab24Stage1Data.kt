@@ -42,6 +42,38 @@ val bab24Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u24_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        targetTranslation = "ruang kelas",
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "教室",
+        pictureOptions = listOf(
+            PictureOption("u24_s1_p1_q3_pc1_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u24_s1_p1_q3_pc1_opt2", "ruang kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u24_s1_p1_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u24_s1_p1_q3_pc1_opt4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        targetTranslation = "masuk sekolah / awal semester",
+        correctAnswer = "masuk sekolah / awal semester",
+        audioToSpeak = "开学",
+        pictureOptions = listOf(
+            PictureOption("u24_s1_p1_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u24_s1_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u24_s1_p1_q3_pc2_opt3", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
+            PictureOption("u24_s1_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u24_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab24Stage1Part2Exercises = listOf(
             PictureOption("u24_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u24_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u24_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "教室",
+        targetPinyin = "jiàoshì",
+        targetTranslation = "ruang kelas",
+        correctAnswer = "ruang kelas",
+        audioToSpeak = "教室",
+        pictureOptions = listOf(
+            PictureOption("u24_s1_p2_q3_pc1_opt1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u24_s1_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u24_s1_p2_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u24_s1_p2_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
+        id = "u24_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开学",
+        targetPinyin = "kāixué",
+        targetTranslation = "masuk sekolah / awal semester",
+        correctAnswer = "masuk sekolah / awal semester",
+        audioToSpeak = "开学",
+        pictureOptions = listOf(
+            PictureOption("u24_s1_p2_q3_pc2_opt1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
+            PictureOption("u24_s1_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u24_s1_p2_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u24_s1_p2_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

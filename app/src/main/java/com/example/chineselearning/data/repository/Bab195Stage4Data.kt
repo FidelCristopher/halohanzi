@@ -42,6 +42,22 @@ val bab195Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u195_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "飞速",
+        targetPinyin = "fēisù",
+        targetTranslation = "melaju sangat cepat",
+        correctAnswer = "melaju sangat cepat",
+        audioToSpeak = "飞速",
+        pictureOptions = listOf(
+            PictureOption("u195_s4_p1_q3_pc1_opt1", "melaju sangat cepat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u195_s4_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u195_s4_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u195_s4_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u195_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab195Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u195_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一同",
+        targetPinyin = "yìtóng",
+        targetTranslation = "bersama-sama",
+        correctAnswer = "bersama-sama",
+        audioToSpeak = "一同",
+        pictureOptions = listOf(
+            PictureOption("u195_s4_p2_q3_pc1_opt1", "bersama-sama", "", R.drawable.art_two_friends, true),
+            PictureOption("u195_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u195_s4_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u195_s4_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u195_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab155Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u155_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "握",
+        targetPinyin = "wò",
+        targetTranslation = "Menggenggam / memegang",
+        correctAnswer = "Menggenggam / memegang",
+        audioToSpeak = "握",
+        pictureOptions = listOf(
+            PictureOption("u155_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u155_s5_p1_q3_pc1_opt2", "Menggenggam / memegang", "", R.drawable.art_tour_passport, true),
+            PictureOption("u155_s5_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u155_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u155_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab155Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u155_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自身",
+        targetPinyin = "zìshēn",
+        targetTranslation = "Diri sendiri",
+        correctAnswer = "Diri sendiri",
+        audioToSpeak = "自身",
+        pictureOptions = listOf(
+            PictureOption("u155_s5_p2_q3_pc1_opt1", "Diri sendiri", "", R.drawable.art_person_single, true),
+            PictureOption("u155_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u155_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u155_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u155_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

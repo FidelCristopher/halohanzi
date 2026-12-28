@@ -158,6 +158,22 @@ val bab218Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u218_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "蹲",
+        targetPinyin = "dūn",
+        targetTranslation = "berjongkok",
+        correctAnswer = "berjongkok",
+        audioToSpeak = "蹲",
+        pictureOptions = listOf(
+            PictureOption("u218_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u218_s7_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u218_s7_p2_q2_pc1_opt3", "berjongkok", "", R.drawable.art_pos_down, true),
+            PictureOption("u218_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u218_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

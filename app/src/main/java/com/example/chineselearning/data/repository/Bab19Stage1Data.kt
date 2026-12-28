@@ -42,6 +42,38 @@ val bab19Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u19_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肉",
+        targetPinyin = "ròu",
+        targetTranslation = "daging",
+        correctAnswer = "daging",
+        audioToSpeak = "肉",
+        pictureOptions = listOf(
+            PictureOption("u19_s1_p1_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u19_s1_p1_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u19_s1_p1_q3_pc1_opt3", "daging", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u19_s1_p1_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鱼",
+        targetPinyin = "yú",
+        targetTranslation = "ikan",
+        correctAnswer = "ikan",
+        audioToSpeak = "鱼",
+        pictureOptions = listOf(
+            PictureOption("u19_s1_p1_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u19_s1_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u19_s1_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u19_s1_p1_q3_pc2_opt4", "ikan", "", R.drawable.art_food_chinese_cuisine, true)
+        )
+    ),
+    Exercise(
         id = "u19_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab19Stage1Part2Exercises = listOf(
             PictureOption("u19_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u19_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u19_s1_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肉",
+        targetPinyin = "ròu",
+        targetTranslation = "daging",
+        correctAnswer = "daging",
+        audioToSpeak = "肉",
+        pictureOptions = listOf(
+            PictureOption("u19_s1_p2_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u19_s1_p2_q3_pc1_opt2", "daging", "", R.drawable.art_food_chinese_cuisine, true),
+            PictureOption("u19_s1_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u19_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u19_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "鱼",
+        targetPinyin = "yú",
+        targetTranslation = "ikan",
+        correctAnswer = "ikan",
+        audioToSpeak = "鱼",
+        pictureOptions = listOf(
+            PictureOption("u19_s1_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u19_s1_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u19_s1_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u19_s1_p2_q3_pc2_opt4", "ikan", "", R.drawable.art_food_chinese_cuisine, true)
         )
     ),
     Exercise(

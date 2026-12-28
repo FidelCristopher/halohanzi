@@ -42,6 +42,22 @@ val bab97Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u97_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "周围",
+        targetPinyin = "zhōuwéi",
+        targetTranslation = "Sekitar / sekeliling",
+        correctAnswer = "Sekitar / sekeliling",
+        audioToSpeak = "周围",
+        pictureOptions = listOf(
+            PictureOption("u97_s1_p1_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u97_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u97_s1_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u97_s1_p1_q3_pc1_opt4", "Sekitar / sekeliling", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u97_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab97Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u97_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "社会",
+        targetPinyin = "shèhuì",
+        targetTranslation = "Masyarakat / sosial",
+        correctAnswer = "Masyarakat / sosial",
+        audioToSpeak = "社会",
+        pictureOptions = listOf(
+            PictureOption("u97_s1_p2_q3_pc1_opt1", "Masyarakat / sosial", "", R.drawable.art_fam_home, true),
+            PictureOption("u97_s1_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u97_s1_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u97_s1_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u97_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

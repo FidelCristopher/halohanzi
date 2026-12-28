@@ -42,6 +42,22 @@ val bab93Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u93_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "交流",
+        targetPinyin = "jiāoliú",
+        targetTranslation = "Berkomunikasi / pertukaran",
+        correctAnswer = "Berkomunikasi / pertukaran",
+        audioToSpeak = "交流",
+        pictureOptions = listOf(
+            PictureOption("u93_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u93_s3_p1_q3_pc1_opt2", "Berkomunikasi / pertukaran", "", R.drawable.art_social_discussion, true),
+            PictureOption("u93_s3_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u93_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u93_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab93Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u93_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "民族",
+        targetPinyin = "mínzú",
+        targetTranslation = "Suku bangsa / etnis",
+        correctAnswer = "Suku bangsa / etnis",
+        audioToSpeak = "民族",
+        pictureOptions = listOf(
+            PictureOption("u93_s3_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u93_s3_p2_q3_pc1_opt2", "Suku bangsa / etnis", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u93_s3_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u93_s3_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u93_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab229Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u229_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网",
+        targetPinyin = "wǎng",
+        targetTranslation = "jaring / jaringan internet",
+        correctAnswer = "jaring / jaringan internet",
+        audioToSpeak = "网",
+        pictureOptions = listOf(
+            PictureOption("u229_s1_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u229_s1_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u229_s1_p1_q3_pc1_opt3", "jaring / jaringan internet", "", R.drawable.art_digi_internet, true),
+            PictureOption("u229_s1_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u229_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab229Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u229_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "联网",
+        targetPinyin = "liánwǎng",
+        targetTranslation = "terhubung internet / online",
+        correctAnswer = "terhubung internet / online",
+        audioToSpeak = "联网",
+        pictureOptions = listOf(
+            PictureOption("u229_s1_p2_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u229_s1_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u229_s1_p2_q3_pc1_opt3", "terhubung internet / online", "", R.drawable.art_digi_internet, true),
+            PictureOption("u229_s1_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u229_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

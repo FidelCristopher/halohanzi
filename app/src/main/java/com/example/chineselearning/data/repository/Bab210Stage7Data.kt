@@ -158,6 +158,22 @@ val bab210Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u210_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "泥",
+        targetPinyin = "ní",
+        targetTranslation = "lumpur / tanah liat",
+        correctAnswer = "lumpur / tanah liat",
+        audioToSpeak = "泥",
+        pictureOptions = listOf(
+            PictureOption("u210_s7_p2_q2_pc1_opt1", "lumpur / tanah liat", "", R.drawable.art_nature_flower, true),
+            PictureOption("u210_s7_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u210_s7_p2_q2_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u210_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u210_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

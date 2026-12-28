@@ -42,6 +42,22 @@ val bab226Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u226_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "来往",
+        targetPinyin = "láiwǎng",
+        targetTranslation = "hilir mudik / berhubungan",
+        correctAnswer = "hilir mudik / berhubungan",
+        audioToSpeak = "来往",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u226_s3_p1_q3_pc1_opt2", "hilir mudik / berhubungan", "", R.drawable.art_nature_flower, true),
+            PictureOption("u226_s3_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u226_s3_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u226_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab226Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u226_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "来临",
+        targetPinyin = "láilín",
+        targetTranslation = "tiba / datang (era/musim)",
+        correctAnswer = "tiba / datang (era/musim)",
+        audioToSpeak = "来临",
+        pictureOptions = listOf(
+            PictureOption("u226_s3_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u226_s3_p2_q3_pc1_opt2", "tiba / datang (era/musim)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u226_s3_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u226_s3_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u226_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

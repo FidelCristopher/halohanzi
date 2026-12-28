@@ -42,6 +42,22 @@ val bab125Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u125_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "填",
+        targetPinyin = "tián",
+        targetTranslation = "Mengisi formulir",
+        correctAnswer = "Mengisi formulir",
+        audioToSpeak = "填",
+        pictureOptions = listOf(
+            PictureOption("u125_s5_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u125_s5_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u125_s5_p1_q3_pc1_opt3", "Mengisi formulir", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u125_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u125_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab125Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u125_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开通",
+        targetPinyin = "kāitōng",
+        targetTranslation = "Mengaktifkan layanan",
+        correctAnswer = "Mengaktifkan layanan",
+        audioToSpeak = "开通",
+        pictureOptions = listOf(
+            PictureOption("u125_s5_p2_q3_pc1_opt1", "Mengaktifkan layanan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u125_s5_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u125_s5_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u125_s5_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u125_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab188Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u188_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "望",
+        targetPinyin = "wàng",
+        targetTranslation = "memandang jauh / berharap",
+        correctAnswer = "memandang jauh / berharap",
+        audioToSpeak = "望",
+        pictureOptions = listOf(
+            PictureOption("u188_s6_p1_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u188_s6_p1_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u188_s6_p1_q3_pc1_opt3", "memandang jauh / berharap", "", R.drawable.art_gram_future, true),
+            PictureOption("u188_s6_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u188_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab188Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u188_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血压",
+        targetPinyin = "xuèyā",
+        targetTranslation = "tekanan darah",
+        correctAnswer = "tekanan darah",
+        audioToSpeak = "血压",
+        pictureOptions = listOf(
+            PictureOption("u188_s6_p2_q3_pc1_opt1", "tekanan darah", "", R.drawable.art_med_healthy, true),
+            PictureOption("u188_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u188_s6_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u188_s6_p2_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
     Exercise(
         id = "u188_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

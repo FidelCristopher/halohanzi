@@ -42,6 +42,22 @@ val bab86Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u86_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "痛",
+        targetPinyin = "tòng",
+        targetTranslation = "Sakit / perih",
+        correctAnswer = "Sakit / perih",
+        audioToSpeak = "痛",
+        pictureOptions = listOf(
+            PictureOption("u86_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u86_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u86_s4_p1_q3_pc1_opt3", "Sakit / perih", "", R.drawable.art_med_headache, true),
+            PictureOption("u86_s4_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u86_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab86Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u86_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "受伤",
+        targetPinyin = "shòushāng",
+        targetTranslation = "Terluka / cedera",
+        correctAnswer = "Terluka / cedera",
+        audioToSpeak = "受伤",
+        pictureOptions = listOf(
+            PictureOption("u86_s4_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u86_s4_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u86_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u86_s4_p2_q3_pc1_opt4", "Terluka / cedera", "", R.drawable.art_med_headache, true)
+        )
+    ),
     Exercise(
         id = "u86_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab185Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u185_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "劳verb",
+        targetPinyin = "láodòng",
+        targetTranslation = "bekerja, tenaga kerja",
+        correctAnswer = "bekerja, tenaga kerja",
+        audioToSpeak = "劳verb",
+        pictureOptions = listOf(
+            PictureOption("u185_s5_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u185_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u185_s5_p1_q3_pc1_opt3", "bekerja, tenaga kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u185_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u185_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab185Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u185_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "各行各业",
+        targetPinyin = "gèháng gèyè",
+        targetTranslation = "berbagai bidang profesi",
+        correctAnswer = "berbagai bidang profesi",
+        audioToSpeak = "各行各业",
+        pictureOptions = listOf(
+            PictureOption("u185_s5_p2_q3_pc1_opt1", "berbagai bidang profesi", "", R.drawable.art_trans_go, true),
+            PictureOption("u185_s5_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u185_s5_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u185_s5_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u185_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

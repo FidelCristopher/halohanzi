@@ -158,6 +158,22 @@ val bab121Stage3Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u121_s3_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "熟人",
+        targetPinyin = "shúrén",
+        targetTranslation = "Kenalan",
+        correctAnswer = "Kenalan",
+        audioToSpeak = "熟人",
+        pictureOptions = listOf(
+            PictureOption("u121_s3_p2_q2_pc1_opt1", "Kenalan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u121_s3_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u121_s3_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u121_s3_p2_q2_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u121_s3_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

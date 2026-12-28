@@ -42,6 +42,22 @@ val bab111Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u111_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "离婚",
+        targetPinyin = "líhūn",
+        targetTranslation = "Bercerai",
+        correctAnswer = "Bercerai",
+        audioToSpeak = "离婚",
+        pictureOptions = listOf(
+            PictureOption("u111_s2_p1_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u111_s2_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u111_s2_p1_q3_pc1_opt3", "Bercerai", "", R.drawable.art_rel_wedding, true),
+            PictureOption("u111_s2_p1_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
         id = "u111_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab111Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u111_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "婚礼",
+        targetPinyin = "hūnlǐ",
+        targetTranslation = "Upacara pernikahan",
+        correctAnswer = "Upacara pernikahan",
+        audioToSpeak = "婚礼",
+        pictureOptions = listOf(
+            PictureOption("u111_s2_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u111_s2_p2_q3_pc1_opt2", "Upacara pernikahan", "", R.drawable.art_rel_wedding, true),
+            PictureOption("u111_s2_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u111_s2_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u111_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

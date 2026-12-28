@@ -42,6 +42,22 @@ val bab160Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u160_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前进",
+        targetPinyin = "qiánjìn",
+        targetTranslation = "Maju ke depan",
+        correctAnswer = "Maju ke depan",
+        audioToSpeak = "前进",
+        pictureOptions = listOf(
+            PictureOption("u160_s6_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u160_s6_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u160_s6_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u160_s6_p1_q3_pc1_opt4", "Maju ke depan", "", R.drawable.art_pos_front, true)
+        )
+    ),
+    Exercise(
         id = "u160_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab160Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u160_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "进口",
+        targetPinyin = "jìnkǒu",
+        targetTranslation = "Mengimpor / impor",
+        correctAnswer = "Mengimpor / impor",
+        audioToSpeak = "进口",
+        pictureOptions = listOf(
+            PictureOption("u160_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u160_s6_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u160_s6_p2_q3_pc1_opt3", "Mengimpor / impor", "", R.drawable.art_body_mouth, true),
+            PictureOption("u160_s6_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u160_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

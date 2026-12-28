@@ -158,6 +158,22 @@ val bab217Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u217_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "偷",
+        targetPinyin = "tōu",
+        targetTranslation = "mencuri / diam-diam",
+        correctAnswer = "mencuri / diam-diam",
+        audioToSpeak = "偷",
+        pictureOptions = listOf(
+            PictureOption("u217_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u217_s7_p2_q2_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u217_s7_p2_q2_pc1_opt3", "mencuri / diam-diam", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u217_s7_p2_q2_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u217_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

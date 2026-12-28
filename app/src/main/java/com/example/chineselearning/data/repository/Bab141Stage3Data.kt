@@ -42,6 +42,22 @@ val bab141Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u141_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车厢",
+        targetPinyin = "chēxiāng",
+        targetTranslation = "gerbong kereta",
+        correctAnswer = "gerbong kereta",
+        audioToSpeak = "车厢",
+        pictureOptions = listOf(
+            PictureOption("u141_s3_p1_q3_pc1_opt1", "gerbong kereta", "", R.drawable.art_trans_car, true),
+            PictureOption("u141_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u141_s3_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u141_s3_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u141_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab141Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u141_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "电动",
+        targetPinyin = "diàndòng",
+        targetTranslation = "bertenaga listrik",
+        correctAnswer = "bertenaga listrik",
+        audioToSpeak = "电动",
+        pictureOptions = listOf(
+            PictureOption("u141_s3_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u141_s3_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u141_s3_p2_q3_pc1_opt3", "bertenaga listrik", "", R.drawable.art_digi_internet, true),
+            PictureOption("u141_s3_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u141_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

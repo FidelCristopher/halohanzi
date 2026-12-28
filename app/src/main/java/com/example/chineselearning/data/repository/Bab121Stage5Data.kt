@@ -158,6 +158,22 @@ val bab121Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u121_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人才",
+        targetPinyin = "réncái",
+        targetTranslation = "Orang berbakat / talenta",
+        correctAnswer = "Orang berbakat / talenta",
+        audioToSpeak = "人才",
+        pictureOptions = listOf(
+            PictureOption("u121_s5_p2_q2_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u121_s5_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u121_s5_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u121_s5_p2_q2_pc1_opt4", "Orang berbakat / talenta", "", R.drawable.art_edu_study, true)
+        )
+    ),
+    Exercise(
         id = "u121_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

@@ -42,6 +42,38 @@ val bab241Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u241_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分工",
+        targetPinyin = "fēngōng",
+        targetTranslation = "pembagian kerja",
+        correctAnswer = "pembagian kerja",
+        audioToSpeak = "分工",
+        pictureOptions = listOf(
+            PictureOption("u241_s5_p1_q3_pc1_opt1", "pembagian kerja", "", R.drawable.art_work_office, true),
+            PictureOption("u241_s5_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u241_s5_p1_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u241_s5_p1_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "协调",
+        targetPinyin = "xiétiáo",
+        targetTranslation = "berkoordinasi",
+        correctAnswer = "berkoordinasi",
+        audioToSpeak = "协调",
+        pictureOptions = listOf(
+            PictureOption("u241_s5_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u241_s5_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u241_s5_p1_q3_pc2_opt3", "berkoordinasi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u241_s5_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
         id = "u241_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab241Stage5Part2Exercises = listOf(
             PictureOption("u241_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u241_s5_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u241_s5_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u241_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分工",
+        targetPinyin = "fēngōng",
+        targetTranslation = "pembagian kerja",
+        correctAnswer = "pembagian kerja",
+        audioToSpeak = "分工",
+        pictureOptions = listOf(
+            PictureOption("u241_s5_p2_q3_pc1_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u241_s5_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u241_s5_p2_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u241_s5_p2_q3_pc1_opt4", "pembagian kerja", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
+        id = "u241_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "协调",
+        targetPinyin = "xiétiáo",
+        targetTranslation = "berkoordinasi",
+        correctAnswer = "berkoordinasi",
+        audioToSpeak = "协调",
+        pictureOptions = listOf(
+            PictureOption("u241_s5_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u241_s5_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u241_s5_p2_q3_pc2_opt3", "berkoordinasi", "", R.drawable.art_social_discussion, true),
+            PictureOption("u241_s5_p2_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

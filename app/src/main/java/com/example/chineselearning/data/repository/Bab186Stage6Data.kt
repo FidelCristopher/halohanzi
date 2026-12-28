@@ -42,6 +42,22 @@ val bab186Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u186_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卡片",
+        targetPinyin = "kǎpiàn",
+        targetTranslation = "kartu",
+        correctAnswer = "kartu",
+        audioToSpeak = "卡片",
+        pictureOptions = listOf(
+            PictureOption("u186_s6_p1_q3_pc1_opt1", "kartu", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u186_s6_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u186_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u186_s6_p1_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
+    Exercise(
         id = "u186_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab186Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u186_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "口感",
+        targetPinyin = "kǒugǎn",
+        targetTranslation = "tekstur rasa di mulut",
+        correctAnswer = "tekstur rasa di mulut",
+        audioToSpeak = "口感",
+        pictureOptions = listOf(
+            PictureOption("u186_s6_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u186_s6_p2_q3_pc1_opt2", "tekstur rasa di mulut", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u186_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u186_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u186_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab266Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u266_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "含义",
+        targetPinyin = "hányì",
+        targetTranslation = "makna / arti mendalam",
+        correctAnswer = "makna / arti mendalam",
+        audioToSpeak = "含义",
+        pictureOptions = listOf(
+            PictureOption("u266_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u266_s1_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u266_s1_p1_q3_pc1_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u266_s1_p1_q3_pc1_opt4", "makna / arti mendalam", "", R.drawable.art_pos_in, true)
+        )
+    ),
+    Exercise(
+        id = "u266_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暗示",
+        targetPinyin = "ànshì",
+        targetTranslation = "mengisyaratkan / kode",
+        correctAnswer = "mengisyaratkan / kode",
+        audioToSpeak = "暗示",
+        pictureOptions = listOf(
+            PictureOption("u266_s1_p1_q3_pc2_opt1", "mengisyaratkan / kode", "", R.drawable.art_work_computer, true),
+            PictureOption("u266_s1_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u266_s1_p1_q3_pc2_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u266_s1_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
+        )
+    ),
+    Exercise(
         id = "u266_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab266Stage1Part2Exercises = listOf(
             PictureOption("u266_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u266_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u266_s1_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前提",
+        targetPinyin = "qiántí",
+        targetTranslation = "syarat utama / premis",
+        correctAnswer = "syarat utama / premis",
+        audioToSpeak = "前提",
+        pictureOptions = listOf(
+            PictureOption("u266_s1_p2_q3_pc1_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s1_p2_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u266_s1_p2_q3_pc1_opt3", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u266_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暗示",
+        targetPinyin = "ànshì",
+        targetTranslation = "mengisyaratkan / kode",
+        correctAnswer = "mengisyaratkan / kode",
+        audioToSpeak = "暗示",
+        pictureOptions = listOf(
+            PictureOption("u266_s1_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u266_s1_p2_q3_pc2_opt2", "mengisyaratkan / kode", "", R.drawable.art_work_computer, true),
+            PictureOption("u266_s1_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u266_s1_p2_q3_pc2_opt4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

@@ -42,6 +42,22 @@ val bab189Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u189_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "肝",
+        targetPinyin = "gān",
+        targetTranslation = "hati (organ tubuh)",
+        correctAnswer = "hati (organ tubuh)",
+        audioToSpeak = "肝",
+        pictureOptions = listOf(
+            PictureOption("u189_s6_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u189_s6_p1_q3_pc1_opt2", "hati (organ tubuh)", "", R.drawable.art_med_healthy, true),
+            PictureOption("u189_s6_p1_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u189_s6_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u189_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab189Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u189_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "视力",
+        targetPinyin = "shìlì",
+        targetTranslation = "daya penglihatan",
+        correctAnswer = "daya penglihatan",
+        audioToSpeak = "视力",
+        pictureOptions = listOf(
+            PictureOption("u189_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u189_s6_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u189_s6_p2_q3_pc1_opt3", "daya penglihatan", "", R.drawable.art_sport_running, true),
+            PictureOption("u189_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u189_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

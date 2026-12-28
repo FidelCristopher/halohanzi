@@ -42,6 +42,38 @@ val bab22Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u22_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公交车",
+        targetPinyin = "gōngjiāochē",
+        targetTranslation = "bus kota",
+        correctAnswer = "bus kota",
+        audioToSpeak = "公交车",
+        pictureOptions = listOf(
+            PictureOption("u22_s5_p1_q3_pc1_opt1", "bus kota", "", R.drawable.art_city_plaza, true),
+            PictureOption("u22_s5_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u22_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u22_s5_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
+        id = "u22_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地铁",
+        targetPinyin = "dìtiě",
+        targetTranslation = "kereta bawah tanah / MRT",
+        correctAnswer = "kereta bawah tanah / MRT",
+        audioToSpeak = "地铁",
+        pictureOptions = listOf(
+            PictureOption("u22_s5_p1_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u22_s5_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u22_s5_p1_q3_pc2_opt3", "kereta bawah tanah / MRT", "", R.drawable.art_city_village, true),
+            PictureOption("u22_s5_p1_q3_pc2_opt4", "berenang", "", R.drawable.art_sport_swim, false)
+        )
+    ),
+    Exercise(
         id = "u22_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab22Stage5Part2Exercises = listOf(
             PictureOption("u22_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u22_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u22_s5_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+        )
+    ),
+    Exercise(
+        id = "u22_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公交车",
+        targetPinyin = "gōngjiāochē",
+        targetTranslation = "bus kota",
+        correctAnswer = "bus kota",
+        audioToSpeak = "公交车",
+        pictureOptions = listOf(
+            PictureOption("u22_s5_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u22_s5_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u22_s5_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u22_s5_p2_q3_pc1_opt4", "bus kota", "", R.drawable.art_city_plaza, true)
+        )
+    ),
+    Exercise(
+        id = "u22_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地铁",
+        targetPinyin = "dìtiě",
+        targetTranslation = "kereta bawah tanah / MRT",
+        correctAnswer = "kereta bawah tanah / MRT",
+        audioToSpeak = "地铁",
+        pictureOptions = listOf(
+            PictureOption("u22_s5_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u22_s5_p2_q3_pc2_opt2", "kereta bawah tanah / MRT", "", R.drawable.art_city_village, true),
+            PictureOption("u22_s5_p2_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u22_s5_p2_q3_pc2_opt4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(

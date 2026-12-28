@@ -158,6 +158,22 @@ val bab122Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u122_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "消费",
+        targetPinyin = "xiāofèi",
+        targetTranslation = "Berkonsumsi / berbelanja",
+        correctAnswer = "Berkonsumsi / berbelanja",
+        audioToSpeak = "消费",
+        pictureOptions = listOf(
+            PictureOption("u122_s6_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u122_s6_p2_q2_pc1_opt2", "Berkonsumsi / berbelanja", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u122_s6_p2_q2_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u122_s6_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u122_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

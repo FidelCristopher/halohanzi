@@ -42,6 +42,22 @@ val bab134Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u134_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "年代",
+        targetPinyin = "niándài",
+        targetTranslation = "era, dekade",
+        correctAnswer = "era, dekade",
+        audioToSpeak = "年代",
+        pictureOptions = listOf(
+            PictureOption("u134_s4_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u134_s4_p1_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u134_s4_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u134_s4_p1_q3_pc1_opt4", "era, dekade", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u134_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab134Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u134_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "代",
+        targetPinyin = "dài",
+        targetTranslation = "generasi; mewakili",
+        correctAnswer = "generasi; mewakili",
+        audioToSpeak = "代",
+        pictureOptions = listOf(
+            PictureOption("u134_s4_p2_q3_pc1_opt1", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u134_s4_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u134_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u134_s4_p2_q3_pc1_opt4", "generasi; mewakili", "", R.drawable.art_med_healthy, true)
+        )
+    ),
     Exercise(
         id = "u134_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

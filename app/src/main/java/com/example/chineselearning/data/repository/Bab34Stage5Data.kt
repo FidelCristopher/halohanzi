@@ -42,6 +42,38 @@ val bab34Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u34_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "蛋糕",
+        targetPinyin = "dàngāo",
+        targetTranslation = "kue tart / cake",
+        correctAnswer = "kue tart / cake",
+        audioToSpeak = "蛋糕",
+        pictureOptions = listOf(
+            PictureOption("u34_s5_p1_q3_pc1_opt1", "kue tart / cake", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s5_p1_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u34_s5_p1_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u34_s5_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
+        id = "u34_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "饱",
+        targetPinyin = "bǎo",
+        targetTranslation = "kenyang",
+        correctAnswer = "kenyang",
+        audioToSpeak = "饱",
+        pictureOptions = listOf(
+            PictureOption("u34_s5_p1_q3_pc2_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u34_s5_p1_q3_pc2_opt2", "kenyang", "", R.drawable.art_action_eat, true),
+            PictureOption("u34_s5_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u34_s5_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u34_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab34Stage5Part2Exercises = listOf(
             PictureOption("u34_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u34_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u34_s5_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
+        )
+    ),
+    Exercise(
+        id = "u34_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "蛋糕",
+        targetPinyin = "dàngāo",
+        targetTranslation = "kue tart / cake",
+        correctAnswer = "kue tart / cake",
+        audioToSpeak = "蛋糕",
+        pictureOptions = listOf(
+            PictureOption("u34_s5_p2_q3_pc1_opt1", "kue tart / cake", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s5_p2_q3_pc1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u34_s5_p2_q3_pc1_opt3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u34_s5_p2_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
+        )
+    ),
+    Exercise(
+        id = "u34_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "饱",
+        targetPinyin = "bǎo",
+        targetTranslation = "kenyang",
+        correctAnswer = "kenyang",
+        audioToSpeak = "饱",
+        pictureOptions = listOf(
+            PictureOption("u34_s5_p2_q3_pc2_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u34_s5_p2_q3_pc2_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u34_s5_p2_q3_pc2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u34_s5_p2_q3_pc2_opt4", "kenyang", "", R.drawable.art_action_eat, true)
         )
     ),
     Exercise(

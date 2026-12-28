@@ -42,6 +42,22 @@ val bab144Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u144_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地区",
+        targetPinyin = "dìqū",
+        targetTranslation = "wilayah, daerah",
+        correctAnswer = "wilayah, daerah",
+        audioToSpeak = "地区",
+        pictureOptions = listOf(
+            PictureOption("u144_s6_p1_q3_pc1_opt1", "wilayah, daerah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u144_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u144_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u144_s6_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u144_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab144Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u144_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地面",
+        targetPinyin = "dìmiàn",
+        targetTranslation = "permukaan tanah, lantai",
+        correctAnswer = "permukaan tanah, lantai",
+        audioToSpeak = "地面",
+        pictureOptions = listOf(
+            PictureOption("u144_s6_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u144_s6_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u144_s6_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u144_s6_p2_q3_pc1_opt4", "permukaan tanah, lantai", "", R.drawable.art_body_face, true)
+        )
+    ),
     Exercise(
         id = "u144_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

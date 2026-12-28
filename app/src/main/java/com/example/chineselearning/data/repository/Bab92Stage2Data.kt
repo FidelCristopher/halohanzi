@@ -42,6 +42,22 @@ val bab92Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u92_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自学",
+        targetPinyin = "zìxué",
+        targetTranslation = "Belajar otodidak",
+        correctAnswer = "Belajar otodidak",
+        audioToSpeak = "自学",
+        pictureOptions = listOf(
+            PictureOption("u92_s2_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u92_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u92_s2_p1_q3_pc1_opt3", "Belajar otodidak", "", R.drawable.art_edu_study, true),
+            PictureOption("u92_s2_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u92_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab92Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u92_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小说",
+        targetPinyin = "xiǎoshuō",
+        targetTranslation = "Novel / fiksi",
+        correctAnswer = "Novel / fiksi",
+        audioToSpeak = "小说",
+        pictureOptions = listOf(
+            PictureOption("u92_s2_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u92_s2_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u92_s2_p2_q3_pc1_opt3", "Novel / fiksi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u92_s2_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
     Exercise(
         id = "u92_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

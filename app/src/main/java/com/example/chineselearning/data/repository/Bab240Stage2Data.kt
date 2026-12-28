@@ -42,6 +42,38 @@ val bab240Stage2Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u240_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "畅销",
+        targetPinyin = "chàngxiāo",
+        targetTranslation = "laris manis",
+        correctAnswer = "laris manis",
+        audioToSpeak = "畅销",
+        pictureOptions = listOf(
+            PictureOption("u240_s2_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u240_s2_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u240_s2_p1_q3_pc1_opt3", "laris manis", "", R.drawable.art_food_cake, true),
+            PictureOption("u240_s2_p1_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s2_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        targetTranslation = "mempromosikan / menjual",
+        correctAnswer = "mempromosikan / menjual",
+        audioToSpeak = "推销",
+        pictureOptions = listOf(
+            PictureOption("u240_s2_p1_q3_pc2_opt1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s2_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u240_s2_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u240_s2_p1_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u240_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab240Stage2Part2Exercises = listOf(
             PictureOption("u240_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u240_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u240_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "畅销",
+        targetPinyin = "chàngxiāo",
+        targetTranslation = "laris manis",
+        correctAnswer = "laris manis",
+        audioToSpeak = "畅销",
+        pictureOptions = listOf(
+            PictureOption("u240_s2_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u240_s2_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u240_s2_p2_q3_pc1_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u240_s2_p2_q3_pc1_opt4", "laris manis", "", R.drawable.art_food_cake, true)
+        )
+    ),
+    Exercise(
+        id = "u240_s2_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "推销",
+        targetPinyin = "tuīxiāo",
+        targetTranslation = "mempromosikan / menjual",
+        correctAnswer = "mempromosikan / menjual",
+        audioToSpeak = "推销",
+        pictureOptions = listOf(
+            PictureOption("u240_s2_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u240_s2_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u240_s2_p2_q3_pc2_opt3", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s2_p2_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(

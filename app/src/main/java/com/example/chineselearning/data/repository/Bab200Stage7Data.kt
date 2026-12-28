@@ -158,6 +158,22 @@ val bab200Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u200_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轮椅",
+        targetPinyin = "lúnyǐ",
+        targetTranslation = "kursi roda",
+        correctAnswer = "kursi roda",
+        audioToSpeak = "轮椅",
+        pictureOptions = listOf(
+            PictureOption("u200_s7_p2_q2_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u200_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u200_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u200_s7_p2_q2_pc1_opt4", "kursi roda", "", R.drawable.art_med_bed_rest, true)
+        )
+    ),
+    Exercise(
         id = "u200_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

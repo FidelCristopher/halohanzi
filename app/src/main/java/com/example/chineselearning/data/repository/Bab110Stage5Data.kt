@@ -42,6 +42,22 @@ val bab110Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u110_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有助于",
+        targetPinyin = "yǒuzhùyú",
+        targetTranslation = "Bermanfaat bagi / membantu",
+        correctAnswer = "Bermanfaat bagi / membantu",
+        audioToSpeak = "有助于",
+        pictureOptions = listOf(
+            PictureOption("u110_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u110_s5_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u110_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u110_s5_p1_q3_pc1_opt4", "Bermanfaat bagi / membantu", "", R.drawable.art_rel_care, true)
+        )
+    ),
+    Exercise(
         id = "u110_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab110Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u110_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "良好",
+        targetPinyin = "liánghǎo",
+        targetTranslation = "Baik / positif",
+        correctAnswer = "Baik / positif",
+        audioToSpeak = "良好",
+        pictureOptions = listOf(
+            PictureOption("u110_s5_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u110_s5_p2_q3_pc1_opt2", "Baik / positif", "", R.drawable.art_digi_internet, true),
+            PictureOption("u110_s5_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u110_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u110_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

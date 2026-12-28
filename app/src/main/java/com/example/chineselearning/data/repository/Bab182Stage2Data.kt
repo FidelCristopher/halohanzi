@@ -42,6 +42,22 @@ val bab182Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u182_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同",
+        targetPinyin = "tóng",
+        targetTranslation = "sama; bersama, dengan",
+        correctAnswer = "sama; bersama, dengan",
+        audioToSpeak = "同",
+        pictureOptions = listOf(
+            PictureOption("u182_s2_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u182_s2_p1_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u182_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u182_s2_p1_q3_pc1_opt4", "sama; bersama, dengan", "", R.drawable.art_two_friends, true)
+        )
+    ),
+    Exercise(
         id = "u182_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab182Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u182_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "从而",
+        targetPinyin = "cóng’ér",
+        targetTranslation = "sehingga, dengan demikian",
+        correctAnswer = "sehingga, dengan demikian",
+        audioToSpeak = "从而",
+        pictureOptions = listOf(
+            PictureOption("u182_s2_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u182_s2_p2_q3_pc1_opt2", "sehingga, dengan demikian", "", R.drawable.art_food_noodles, true),
+            PictureOption("u182_s2_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u182_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u182_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab89Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u89_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "桶",
+        targetPinyin = "tǒng",
+        targetTranslation = "Ember / tong",
+        correctAnswer = "Ember / tong",
+        audioToSpeak = "桶",
+        pictureOptions = listOf(
+            PictureOption("u89_s5_p1_q3_pc1_opt1", "Ember / tong", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u89_s5_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u89_s5_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u89_s5_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u89_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab89Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u89_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "擦",
+        targetPinyin = "cā",
+        targetTranslation = "Mengelap / menyeka",
+        correctAnswer = "Mengelap / menyeka",
+        audioToSpeak = "擦",
+        pictureOptions = listOf(
+            PictureOption("u89_s5_p2_q3_pc1_opt1", "Mengelap / menyeka", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u89_s5_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u89_s5_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u89_s5_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u89_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

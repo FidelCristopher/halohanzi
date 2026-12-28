@@ -42,6 +42,38 @@ val bab245Stage4Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u245_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仓库",
+        targetPinyin = "cāngkù",
+        targetTranslation = "gudang",
+        correctAnswer = "gudang",
+        audioToSpeak = "仓库",
+        pictureOptions = listOf(
+            PictureOption("u245_s4_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u245_s4_p1_q3_pc1_opt2", "gudang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u245_s4_p1_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u245_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s4_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        targetTranslation = "menyimpan persediaan",
+        correctAnswer = "menyimpan persediaan",
+        audioToSpeak = "储存",
+        pictureOptions = listOf(
+            PictureOption("u245_s4_p1_q3_pc2_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u245_s4_p1_q3_pc2_opt2", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u245_s4_p1_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u245_s4_p1_q3_pc2_opt4", "pilot", "", R.drawable.art_person_pilot, false)
+        )
+    ),
+    Exercise(
         id = "u245_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab245Stage4Part2Exercises = listOf(
             PictureOption("u245_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u245_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u245_s4_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
+        )
+    ),
+    Exercise(
+        id = "u245_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仓库",
+        targetPinyin = "cāngkù",
+        targetTranslation = "gudang",
+        correctAnswer = "gudang",
+        audioToSpeak = "仓库",
+        pictureOptions = listOf(
+            PictureOption("u245_s4_p2_q3_pc1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u245_s4_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u245_s4_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u245_s4_p2_q3_pc1_opt4", "gudang", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
+    Exercise(
+        id = "u245_s4_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "储存",
+        targetPinyin = "chǔcún",
+        targetTranslation = "menyimpan persediaan",
+        correctAnswer = "menyimpan persediaan",
+        audioToSpeak = "储存",
+        pictureOptions = listOf(
+            PictureOption("u245_s4_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u245_s4_p2_q3_pc2_opt2", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u245_s4_p2_q3_pc2_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u245_s4_p2_q3_pc2_opt4", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(

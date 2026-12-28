@@ -42,6 +42,22 @@ val bab193Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u193_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "摆脱",
+        targetPinyin = "bǎituō",
+        targetTranslation = "melepaskan diri dari",
+        correctAnswer = "melepaskan diri dari",
+        audioToSpeak = "摆脱",
+        pictureOptions = listOf(
+            PictureOption("u193_s2_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u193_s2_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u193_s2_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u193_s2_p1_q3_pc1_opt4", "melepaskan diri dari", "", R.drawable.art_fam_table, true)
+        )
+    ),
+    Exercise(
         id = "u193_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab193Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u193_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自我",
+        targetPinyin = "zìwǒ",
+        targetTranslation = "diri sendiri / ego",
+        correctAnswer = "diri sendiri / ego",
+        audioToSpeak = "自我",
+        pictureOptions = listOf(
+            PictureOption("u193_s2_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u193_s2_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u193_s2_p2_q3_pc1_opt3", "diri sendiri / ego", "", R.drawable.art_person_single, true),
+            PictureOption("u193_s2_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false)
+        )
+    ),
     Exercise(
         id = "u193_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

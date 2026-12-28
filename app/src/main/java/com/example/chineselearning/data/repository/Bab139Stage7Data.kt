@@ -158,6 +158,22 @@ val bab139Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u139_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宽",
+        targetPinyin = "kuān",
+        targetTranslation = "lebar, luas",
+        correctAnswer = "lebar, luas",
+        audioToSpeak = "宽",
+        pictureOptions = listOf(
+            PictureOption("u139_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u139_s7_p2_q2_pc1_opt2", "lebar, luas", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u139_s7_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u139_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u139_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

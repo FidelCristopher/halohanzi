@@ -42,6 +42,22 @@ val bab78Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u78_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "难道",
+        targetPinyin = "nándào",
+        targetTranslation = "Mungkinkah / masakan",
+        correctAnswer = "Mungkinkah / masakan",
+        audioToSpeak = "难道",
+        pictureOptions = listOf(
+            PictureOption("u78_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u78_s6_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u78_s6_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u78_s6_p1_q3_pc1_opt4", "Mungkinkah / masakan", "", R.drawable.art_food_restaurant, true)
+        )
+    ),
+    Exercise(
         id = "u78_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab78Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u78_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "本科",
+        targetPinyin = "běnkē",
+        targetTranslation = "Program sarjana S1",
+        correctAnswer = "Program sarjana S1",
+        audioToSpeak = "本科",
+        pictureOptions = listOf(
+            PictureOption("u78_s6_p2_q3_pc1_opt1", "Program sarjana S1", "", R.drawable.art_edu_school, true),
+            PictureOption("u78_s6_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u78_s6_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u78_s6_p2_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
     Exercise(
         id = "u78_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

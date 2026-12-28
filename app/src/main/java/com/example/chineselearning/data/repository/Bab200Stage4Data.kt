@@ -42,6 +42,22 @@ val bab200Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u200_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时速",
+        targetPinyin = "shísù",
+        targetTranslation = "kecepatan per jam",
+        correctAnswer = "kecepatan per jam",
+        audioToSpeak = "时速",
+        pictureOptions = listOf(
+            PictureOption("u200_s4_p1_q3_pc1_opt1", "kecepatan per jam", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u200_s4_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u200_s4_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u200_s4_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u200_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab200Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u200_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "活跃",
+        targetPinyin = "huóyuè",
+        targetTranslation = "aktif / hidup / semarak",
+        correctAnswer = "aktif / hidup / semarak",
+        audioToSpeak = "活跃",
+        pictureOptions = listOf(
+            PictureOption("u200_s4_p2_q3_pc1_opt1", "aktif / hidup / semarak", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u200_s4_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u200_s4_p2_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u200_s4_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u200_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,38 @@ val bab42Stage7Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u42_s7_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "办公室",
+        targetPinyin = "bàngōngshì",
+        targetTranslation = "ruang kantor",
+        correctAnswer = "ruang kantor",
+        audioToSpeak = "办公室",
+        pictureOptions = listOf(
+            PictureOption("u42_s7_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u42_s7_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u42_s7_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u42_s7_p1_q3_pc1_opt4", "ruang kantor", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
+        id = "u42_s7_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同事",
+        targetPinyin = "tóngshì",
+        targetTranslation = "rekan kerja",
+        correctAnswer = "rekan kerja",
+        audioToSpeak = "同事",
+        pictureOptions = listOf(
+            PictureOption("u42_s7_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u42_s7_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u42_s7_p1_q3_pc2_opt3", "rekan kerja", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u42_s7_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
+        )
+    ),
+    Exercise(
         id = "u42_s7_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab42Stage7Part2Exercises = listOf(
             PictureOption("u42_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u42_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u42_s7_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
+        )
+    ),
+    Exercise(
+        id = "u42_s7_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "办公室",
+        targetPinyin = "bàngōngshì",
+        targetTranslation = "ruang kantor",
+        correctAnswer = "ruang kantor",
+        audioToSpeak = "办公室",
+        pictureOptions = listOf(
+            PictureOption("u42_s7_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u42_s7_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u42_s7_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u42_s7_p2_q3_pc1_opt4", "ruang kantor", "", R.drawable.art_work_office, true)
+        )
+    ),
+    Exercise(
+        id = "u42_s7_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "同事",
+        targetPinyin = "tóngshì",
+        targetTranslation = "rekan kerja",
+        correctAnswer = "rekan kerja",
+        audioToSpeak = "同事",
+        pictureOptions = listOf(
+            PictureOption("u42_s7_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u42_s7_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u42_s7_p2_q3_pc2_opt3", "rekan kerja", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u42_s7_p2_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
         )
     ),
     Exercise(

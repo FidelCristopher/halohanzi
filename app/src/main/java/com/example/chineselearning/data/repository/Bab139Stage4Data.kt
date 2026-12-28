@@ -42,6 +42,22 @@ val bab139Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u139_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生动",
+        targetPinyin = "shēngdòng",
+        targetTranslation = "hidup, menarik, ekspresif",
+        correctAnswer = "hidup, menarik, ekspresif",
+        audioToSpeak = "生动",
+        pictureOptions = listOf(
+            PictureOption("u139_s4_p1_q3_pc1_opt1", "hidup, menarik, ekspresif", "", R.drawable.art_trans_go, true),
+            PictureOption("u139_s4_p1_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u139_s4_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u139_s4_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u139_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab139Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u139_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "存在",
+        targetPinyin = "cúnzài",
+        targetTranslation = "ada, eksis",
+        correctAnswer = "ada, eksis",
+        audioToSpeak = "存在",
+        pictureOptions = listOf(
+            PictureOption("u139_s4_p2_q3_pc1_opt1", "ada, eksis", "", R.drawable.art_med_healthy, true),
+            PictureOption("u139_s4_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u139_s4_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u139_s4_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u139_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

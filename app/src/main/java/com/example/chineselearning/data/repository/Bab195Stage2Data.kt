@@ -42,6 +42,22 @@ val bab195Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u195_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特意",
+        targetPinyin = "tèyì",
+        targetTranslation = "khusus / sengaja",
+        correctAnswer = "khusus / sengaja",
+        audioToSpeak = "特意",
+        pictureOptions = listOf(
+            PictureOption("u195_s2_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u195_s2_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u195_s2_p1_q3_pc1_opt3", "khusus / sengaja", "", R.drawable.art_med_healthy, true),
+            PictureOption("u195_s2_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u195_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab195Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u195_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "用心",
+        targetPinyin = "yòngxīn",
+        targetTranslation = "dengan sepenuh hati",
+        correctAnswer = "dengan sepenuh hati",
+        audioToSpeak = "用心",
+        pictureOptions = listOf(
+            PictureOption("u195_s2_p2_q3_pc1_opt1", "dengan sepenuh hati", "", R.drawable.art_med_healthy, true),
+            PictureOption("u195_s2_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u195_s2_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u195_s2_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u195_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab106Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u106_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "采取",
+        targetPinyin = "cǎiqǔ",
+        targetTranslation = "Mengambil langkah",
+        correctAnswer = "Mengambil langkah",
+        audioToSpeak = "采取",
+        pictureOptions = listOf(
+            PictureOption("u106_s8_p2_q2_pc1_opt1", "Mengambil langkah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u106_s8_p2_q2_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u106_s8_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u106_s8_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u106_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

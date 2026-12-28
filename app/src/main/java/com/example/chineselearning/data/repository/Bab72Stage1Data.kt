@@ -42,6 +42,22 @@ val bab72Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u72_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学费",
+        targetPinyin = "xuéfèi",
+        targetTranslation = "Biaya pendidikan / SPP",
+        correctAnswer = "Biaya pendidikan / SPP",
+        audioToSpeak = "学费",
+        pictureOptions = listOf(
+            PictureOption("u72_s1_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u72_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u72_s1_p1_q3_pc1_opt3", "Biaya pendidikan / SPP", "", R.drawable.art_edu_study, true),
+            PictureOption("u72_s1_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u72_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab72Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u72_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "价钱",
+        targetPinyin = "jiàqián",
+        targetTranslation = "Harga",
+        correctAnswer = "Harga",
+        audioToSpeak = "价钱",
+        pictureOptions = listOf(
+            PictureOption("u72_s1_p2_q3_pc1_opt1", "Harga", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u72_s1_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u72_s1_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u72_s1_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u72_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

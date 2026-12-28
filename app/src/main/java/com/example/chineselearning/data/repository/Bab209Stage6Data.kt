@@ -42,6 +42,22 @@ val bab209Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u209_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "总理",
+        targetPinyin = "zǒnglǐ",
+        targetTranslation = "perdana menteri",
+        correctAnswer = "perdana menteri",
+        audioToSpeak = "总理",
+        pictureOptions = listOf(
+            PictureOption("u209_s6_p1_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u209_s6_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u209_s6_p1_q3_pc1_opt3", "perdana menteri", "", R.drawable.art_rel_uncle, true),
+            PictureOption("u209_s6_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u209_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab209Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u209_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高手",
+        targetPinyin = "gāoshǒu",
+        targetTranslation = "ahli / jagoan",
+        correctAnswer = "ahli / jagoan",
+        audioToSpeak = "高手",
+        pictureOptions = listOf(
+            PictureOption("u209_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u209_s6_p2_q3_pc1_opt2", "ahli / jagoan", "", R.drawable.art_person_guru, true),
+            PictureOption("u209_s6_p2_q3_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u209_s6_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u209_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

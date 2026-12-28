@@ -42,6 +42,22 @@ val bab64Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u64_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成为",
+        targetPinyin = "chéngwéi",
+        targetTranslation = "Menjadi",
+        correctAnswer = "Menjadi",
+        audioToSpeak = "成为",
+        pictureOptions = listOf(
+            PictureOption("u64_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u64_s2_p1_q3_pc1_opt2", "Menjadi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s2_p1_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u64_s2_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u64_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab64Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u64_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "理想",
+        targetPinyin = "lǐxiǎng",
+        targetTranslation = "Cita-cita / ideal",
+        correctAnswer = "Cita-cita / ideal",
+        audioToSpeak = "理想",
+        pictureOptions = listOf(
+            PictureOption("u64_s2_p2_q3_pc1_opt1", "Cita-cita / ideal", "", R.drawable.art_edu_study, true),
+            PictureOption("u64_s2_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u64_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u64_s2_p2_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
     Exercise(
         id = "u64_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

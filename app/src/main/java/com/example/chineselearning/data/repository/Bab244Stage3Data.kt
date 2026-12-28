@@ -42,6 +42,38 @@ val bab244Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u244_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厂商",
+        targetPinyin = "chǎngshāng",
+        targetTranslation = "pabrikan / produsen",
+        correctAnswer = "pabrikan / produsen",
+        audioToSpeak = "厂商",
+        pictureOptions = listOf(
+            PictureOption("u244_s3_p1_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u244_s3_p1_q3_pc1_opt2", "pabrikan / produsen", "", R.drawable.art_city_construction, true),
+            PictureOption("u244_s3_p1_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u244_s3_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "创办",
+        targetPinyin = "chuàngbàn",
+        targetTranslation = "mendirikan usaha",
+        correctAnswer = "mendirikan usaha",
+        audioToSpeak = "创办",
+        pictureOptions = listOf(
+            PictureOption("u244_s3_p1_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u244_s3_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u244_s3_p1_q3_pc2_opt3", "mendirikan usaha", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u244_s3_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u244_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab244Stage3Part2Exercises = listOf(
             PictureOption("u244_s3_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u244_s3_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u244_s3_p2_p2_4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厂商",
+        targetPinyin = "chǎngshāng",
+        targetTranslation = "pabrikan / produsen",
+        correctAnswer = "pabrikan / produsen",
+        audioToSpeak = "厂商",
+        pictureOptions = listOf(
+            PictureOption("u244_s3_p2_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u244_s3_p2_q3_pc1_opt2", "pabrikan / produsen", "", R.drawable.art_city_construction, true),
+            PictureOption("u244_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u244_s3_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+        )
+    ),
+    Exercise(
+        id = "u244_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "创办",
+        targetPinyin = "chuàngbàn",
+        targetTranslation = "mendirikan usaha",
+        correctAnswer = "mendirikan usaha",
+        audioToSpeak = "创办",
+        pictureOptions = listOf(
+            PictureOption("u244_s3_p2_q3_pc2_opt1", "mendirikan usaha", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u244_s3_p2_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u244_s3_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u244_s3_p2_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(

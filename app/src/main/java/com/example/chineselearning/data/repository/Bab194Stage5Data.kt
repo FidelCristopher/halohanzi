@@ -42,6 +42,22 @@ val bab194Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u194_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "游人",
+        targetPinyin = "yóurén",
+        targetTranslation = "wisatawan / pengunjung",
+        correctAnswer = "wisatawan / pengunjung",
+        audioToSpeak = "游人",
+        pictureOptions = listOf(
+            PictureOption("u194_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u194_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u194_s5_p1_q3_pc1_opt3", "wisatawan / pengunjung", "", R.drawable.art_tour_travel, true),
+            PictureOption("u194_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u194_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab194Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u194_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "军人",
+        targetPinyin = "jūnrén",
+        targetTranslation = "tentara / prajurit",
+        correctAnswer = "tentara / prajurit",
+        audioToSpeak = "军人",
+        pictureOptions = listOf(
+            PictureOption("u194_s5_p2_q3_pc1_opt1", "tentara / prajurit", "", R.drawable.art_person_single, true),
+            PictureOption("u194_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u194_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u194_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u194_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

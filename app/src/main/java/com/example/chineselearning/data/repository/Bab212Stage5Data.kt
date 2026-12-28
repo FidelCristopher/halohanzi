@@ -42,6 +42,22 @@ val bab212Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u212_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "恶心",
+        targetPinyin = "ěxin",
+        targetTranslation = "mual / menjijikkan",
+        correctAnswer = "mual / menjijikkan",
+        audioToSpeak = "恶心",
+        pictureOptions = listOf(
+            PictureOption("u212_s5_p1_q3_pc1_opt1", "mual / menjijikkan", "", R.drawable.art_med_headache, true),
+            PictureOption("u212_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u212_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u212_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u212_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab212Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u212_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保管",
+        targetPinyin = "bǎoguǎn",
+        targetTranslation = "menyimpan",
+        correctAnswer = "menyimpan",
+        audioToSpeak = "保管",
+        pictureOptions = listOf(
+            PictureOption("u212_s5_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u212_s5_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u212_s5_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u212_s5_p2_q3_pc1_opt4", "menyimpan", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
     Exercise(
         id = "u212_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

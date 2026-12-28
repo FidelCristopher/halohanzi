@@ -42,6 +42,22 @@ val bab180Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u180_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "总体",
+        targetPinyin = "zǒngtǐ",
+        targetTranslation = "secara keseluruhan, umum",
+        correctAnswer = "secara keseluruhan, umum",
+        audioToSpeak = "总体",
+        pictureOptions = listOf(
+            PictureOption("u180_s1_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u180_s1_p1_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u180_s1_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u180_s1_p1_q3_pc1_opt4", "secara keseluruhan, umum", "", R.drawable.art_med_healthy, true)
+        )
+    ),
+    Exercise(
         id = "u180_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab180Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u180_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "全体",
+        targetPinyin = "quántǐ",
+        targetTranslation = "seluruh, segenap",
+        correctAnswer = "seluruh, segenap",
+        audioToSpeak = "全体",
+        pictureOptions = listOf(
+            PictureOption("u180_s1_p2_q3_pc1_opt1", "seluruh, segenap", "", R.drawable.art_med_healthy, true),
+            PictureOption("u180_s1_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u180_s1_p2_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u180_s1_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u180_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

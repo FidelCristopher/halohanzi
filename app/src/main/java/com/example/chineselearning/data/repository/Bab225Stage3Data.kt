@@ -42,6 +42,22 @@ val bab225Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u225_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "塔",
+        targetPinyin = "tǎ",
+        targetTranslation = "pagoda / menara",
+        correctAnswer = "pagoda / menara",
+        audioToSpeak = "塔",
+        pictureOptions = listOf(
+            PictureOption("u225_s3_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u225_s3_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u225_s3_p1_q3_pc1_opt3", "pagoda / menara", "", R.drawable.art_fam_home, true),
+            PictureOption("u225_s3_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u225_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab225Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u225_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "园林",
+        targetPinyin = "yuánlín",
+        targetTranslation = "taman klasik",
+        correctAnswer = "taman klasik",
+        audioToSpeak = "园林",
+        pictureOptions = listOf(
+            PictureOption("u225_s3_p2_q3_pc1_opt1", "taman klasik", "", R.drawable.art_nature_flower, true),
+            PictureOption("u225_s3_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u225_s3_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u225_s3_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u225_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab230Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u230_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地道",
+        targetPinyin = "dìdao",
+        targetTranslation = "autentik / asli khas",
+        correctAnswer = "autentik / asli khas",
+        audioToSpeak = "地道",
+        pictureOptions = listOf(
+            PictureOption("u230_s3_p1_q3_pc1_opt1", "autentik / asli khas", "", R.drawable.art_tour_travel, true),
+            PictureOption("u230_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u230_s3_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u230_s3_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u230_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab230Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u230_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "基地",
+        targetPinyin = "jīdì",
+        targetTranslation = "pangkalan / pusat basis",
+        correctAnswer = "pangkalan / pusat basis",
+        audioToSpeak = "基地",
+        pictureOptions = listOf(
+            PictureOption("u230_s3_p2_q3_pc1_opt1", "pangkalan / pusat basis", "", R.drawable.art_tour_travel, true),
+            PictureOption("u230_s3_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u230_s3_p2_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u230_s3_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
     Exercise(
         id = "u230_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

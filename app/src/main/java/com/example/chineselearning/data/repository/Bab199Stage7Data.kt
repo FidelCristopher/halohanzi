@@ -158,6 +158,22 @@ val bab199Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u199_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "描写",
+        targetPinyin = "miáoxiě",
+        targetTranslation = "menggambarkan",
+        correctAnswer = "menggambarkan",
+        audioToSpeak = "描写",
+        pictureOptions = listOf(
+            PictureOption("u199_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u199_s7_p2_q2_pc1_opt2", "menggambarkan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u199_s7_p2_q2_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u199_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u199_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

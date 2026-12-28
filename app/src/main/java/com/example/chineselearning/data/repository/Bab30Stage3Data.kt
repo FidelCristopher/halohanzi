@@ -42,6 +42,38 @@ val bab30Stage3Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u30_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "万",
+        targetPinyin = "wàn",
+        targetTranslation = "sepuluh ribu",
+        correctAnswer = "sepuluh ribu",
+        audioToSpeak = "万",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p1_q3_pc1_opt1", "sepuluh ribu", "", R.drawable.art_num_digits, true),
+            PictureOption("u30_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u30_s3_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u30_s3_p1_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s3_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商场",
+        targetPinyin = "shāngchǎng",
+        targetTranslation = "mal / pusat perbelanjaan",
+        correctAnswer = "mal / pusat perbelanjaan",
+        audioToSpeak = "商场",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p1_q3_pc2_opt1", "mal / pusat perbelanjaan", "", R.drawable.art_pos_in, true),
+            PictureOption("u30_s3_p1_q3_pc2_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u30_s3_p1_q3_pc2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u30_s3_p1_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
         id = "u30_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab30Stage3Part2Exercises = listOf(
             PictureOption("u30_s3_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u30_s3_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u30_s3_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "万",
+        targetPinyin = "wàn",
+        targetTranslation = "sepuluh ribu",
+        correctAnswer = "sepuluh ribu",
+        audioToSpeak = "万",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p2_q3_pc1_opt1", "sepuluh ribu", "", R.drawable.art_num_digits, true),
+            PictureOption("u30_s3_p2_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u30_s3_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u30_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u30_s3_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商场",
+        targetPinyin = "shāngchǎng",
+        targetTranslation = "mal / pusat perbelanjaan",
+        correctAnswer = "mal / pusat perbelanjaan",
+        audioToSpeak = "商场",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p2_q3_pc2_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u30_s3_p2_q3_pc2_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u30_s3_p2_q3_pc2_opt3", "mal / pusat perbelanjaan", "", R.drawable.art_pos_in, true),
+            PictureOption("u30_s3_p2_q3_pc2_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
         )
     ),
     Exercise(

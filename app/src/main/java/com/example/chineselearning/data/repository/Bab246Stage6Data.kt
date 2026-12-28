@@ -42,6 +42,38 @@ val bab246Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u246_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法定",
+        targetPinyin = "fǎdìng",
+        targetTranslation = "resmi menurut hukum",
+        correctAnswer = "resmi menurut hukum",
+        audioToSpeak = "法定",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u246_s6_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u246_s6_p1_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u246_s6_p1_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        targetTranslation = "peraturan perundang-undangan",
+        correctAnswer = "peraturan perundang-undangan",
+        audioToSpeak = "法规",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u246_s6_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u246_s6_p1_q3_pc2_opt3", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
+            PictureOption("u246_s6_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
         id = "u246_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab246Stage6Part2Exercises = listOf(
             PictureOption("u246_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u246_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u246_s6_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法定",
+        targetPinyin = "fǎdìng",
+        targetTranslation = "resmi menurut hukum",
+        correctAnswer = "resmi menurut hukum",
+        audioToSpeak = "法定",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u246_s6_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u246_s6_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u246_s6_p2_q3_pc1_opt4", "resmi menurut hukum", "", R.drawable.art_law_court, true)
+        )
+    ),
+    Exercise(
+        id = "u246_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "法规",
+        targetPinyin = "fǎguī",
+        targetTranslation = "peraturan perundang-undangan",
+        correctAnswer = "peraturan perundang-undangan",
+        audioToSpeak = "法规",
+        pictureOptions = listOf(
+            PictureOption("u246_s6_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u246_s6_p2_q3_pc2_opt2", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
+            PictureOption("u246_s6_p2_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u246_s6_p2_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(

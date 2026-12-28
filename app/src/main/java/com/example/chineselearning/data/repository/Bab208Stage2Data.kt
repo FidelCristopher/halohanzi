@@ -42,6 +42,22 @@ val bab208Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u208_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "症状",
+        targetPinyin = "zhèngzhuàng",
+        targetTranslation = "gejala penyakit",
+        correctAnswer = "gejala penyakit",
+        audioToSpeak = "症状",
+        pictureOptions = listOf(
+            PictureOption("u208_s2_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u208_s2_p1_q3_pc1_opt2", "gejala penyakit", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s2_p1_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u208_s2_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u208_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab208Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u208_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "传染",
+        targetPinyin = "chuánrǎn",
+        targetTranslation = "menular / menularkan",
+        correctAnswer = "menular / menularkan",
+        audioToSpeak = "传染",
+        pictureOptions = listOf(
+            PictureOption("u208_s2_p2_q3_pc1_opt1", "menular / menularkan", "", R.drawable.art_med_headache, true),
+            PictureOption("u208_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u208_s2_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u208_s2_p2_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
     Exercise(
         id = "u208_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

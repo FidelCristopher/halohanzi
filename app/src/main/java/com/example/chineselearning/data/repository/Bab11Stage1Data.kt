@@ -42,6 +42,38 @@ val bab11Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u11_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中学",
+        targetPinyin = "zhōngxué",
+        targetTranslation = "sekolah menengah",
+        correctAnswer = "sekolah menengah",
+        audioToSpeak = "中学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u11_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u11_s1_p1_q3_pc1_opt3", "sekolah menengah", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p1_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+        )
+    ),
+    Exercise(
+        id = "u11_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大学",
+        targetPinyin = "dàxué",
+        targetTranslation = "universitas",
+        correctAnswer = "universitas",
+        audioToSpeak = "大学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p1_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u11_s1_p1_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u11_s1_p1_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u11_s1_p1_q3_pc2_opt4", "universitas", "", R.drawable.art_edu_school, true)
+        )
+    ),
+    Exercise(
         id = "u11_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab11Stage1Part2Exercises = listOf(
             PictureOption("u11_s1_p2_p2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u11_s1_p2_p2_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u11_s1_p2_p2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u11_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中学",
+        targetPinyin = "zhōngxué",
+        targetTranslation = "sekolah menengah",
+        correctAnswer = "sekolah menengah",
+        audioToSpeak = "中学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u11_s1_p2_q3_pc1_opt2", "sekolah menengah", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p2_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u11_s1_p2_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+        )
+    ),
+    Exercise(
+        id = "u11_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大学",
+        targetPinyin = "dàxué",
+        targetTranslation = "universitas",
+        correctAnswer = "universitas",
+        audioToSpeak = "大学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u11_s1_p2_q3_pc2_opt2", "universitas", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p2_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u11_s1_p2_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(

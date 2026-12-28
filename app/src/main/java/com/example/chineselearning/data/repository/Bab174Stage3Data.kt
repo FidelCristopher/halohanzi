@@ -42,6 +42,22 @@ val bab174Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u174_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "族",
+        targetPinyin = "zú",
+        targetTranslation = "Suku / etnis / golongan",
+        correctAnswer = "Suku / etnis / golongan",
+        audioToSpeak = "族",
+        pictureOptions = listOf(
+            PictureOption("u174_s3_p1_q3_pc1_opt1", "Suku / etnis / golongan", "", R.drawable.art_gram_future, true),
+            PictureOption("u174_s3_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u174_s3_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u174_s3_p1_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+    Exercise(
         id = "u174_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab174Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u174_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "中华",
+        targetPinyin = "Zhōnghuá",
+        targetTranslation = "Tionghoa / Tiongkok",
+        correctAnswer = "Tionghoa / Tiongkok",
+        audioToSpeak = "中华",
+        pictureOptions = listOf(
+            PictureOption("u174_s3_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u174_s3_p2_q3_pc1_opt2", "Tionghoa / Tiongkok", "", R.drawable.art_pos_right, true),
+            PictureOption("u174_s3_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u174_s3_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u174_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab64Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u64_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "养成",
+        targetPinyin = "yǎngchéng",
+        targetTranslation = "Membentuk kebiasaan",
+        correctAnswer = "Membentuk kebiasaan",
+        audioToSpeak = "养成",
+        pictureOptions = listOf(
+            PictureOption("u64_s4_p1_q3_pc1_opt1", "Membentuk kebiasaan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s4_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u64_s4_p1_q3_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u64_s4_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u64_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab64Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u64_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成功",
+        targetPinyin = "chénggōng",
+        targetTranslation = "Berhasil / sukses",
+        correctAnswer = "Berhasil / sukses",
+        audioToSpeak = "成功",
+        pictureOptions = listOf(
+            PictureOption("u64_s4_p2_q3_pc1_opt1", "Berhasil / sukses", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u64_s4_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u64_s4_p2_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u64_s4_p2_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
     Exercise(
         id = "u64_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

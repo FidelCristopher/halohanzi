@@ -158,6 +158,22 @@ val bab88Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u88_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "油",
+        targetPinyin = "yóu",
+        targetTranslation = "Minyak",
+        correctAnswer = "Minyak",
+        audioToSpeak = "油",
+        pictureOptions = listOf(
+            PictureOption("u88_s7_p2_q2_pc1_opt1", "Minyak", "", R.drawable.art_food_noodles, true),
+            PictureOption("u88_s7_p2_q2_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u88_s7_p2_q2_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u88_s7_p2_q2_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u88_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

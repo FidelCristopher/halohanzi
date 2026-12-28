@@ -158,6 +158,22 @@ val bab192Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u192_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "烂",
+        targetPinyin = "làn",
+        targetTranslation = "busuk / empuk sekali / rusak",
+        correctAnswer = "busuk / empuk sekali / rusak",
+        audioToSpeak = "烂",
+        pictureOptions = listOf(
+            PictureOption("u192_s7_p2_q2_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u192_s7_p2_q2_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u192_s7_p2_q2_pc1_opt3", "busuk / empuk sekali / rusak", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u192_s7_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u192_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

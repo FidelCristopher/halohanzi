@@ -42,6 +42,22 @@ val bab175Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u175_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "似乎",
+        targetPinyin = "sìhū",
+        targetTranslation = "Sepertinya / seolah-olah",
+        correctAnswer = "Sepertinya / seolah-olah",
+        audioToSpeak = "似乎",
+        pictureOptions = listOf(
+            PictureOption("u175_s6_p1_q3_pc1_opt1", "Sepertinya / seolah-olah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u175_s6_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u175_s6_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u175_s6_p1_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
         id = "u175_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab175Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u175_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "视为",
+        targetPinyin = "shìwéi",
+        targetTranslation = "Menganggap sebagai",
+        correctAnswer = "Menganggap sebagai",
+        audioToSpeak = "视为",
+        pictureOptions = listOf(
+            PictureOption("u175_s6_p2_q3_pc1_opt1", "Menganggap sebagai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u175_s6_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u175_s6_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u175_s6_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
     Exercise(
         id = "u175_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -158,6 +158,22 @@ val bab183Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u183_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "完整",
+        targetPinyin = "wánzhěng",
+        targetTranslation = "lengkap, utuh",
+        correctAnswer = "lengkap, utuh",
+        audioToSpeak = "完整",
+        pictureOptions = listOf(
+            PictureOption("u183_s7_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u183_s7_p2_q2_pc1_opt2", "lengkap, utuh", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u183_s7_p2_q2_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u183_s7_p2_q2_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
         id = "u183_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

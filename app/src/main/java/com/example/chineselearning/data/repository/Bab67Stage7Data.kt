@@ -158,6 +158,22 @@ val bab67Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u67_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "排队",
+        targetPinyin = "páiduì",
+        targetTranslation = "Mengantre / berbaris",
+        correctAnswer = "Mengantre / berbaris",
+        audioToSpeak = "排队",
+        pictureOptions = listOf(
+            PictureOption("u67_s7_p2_q2_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u67_s7_p2_q2_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u67_s7_p2_q2_pc1_opt3", "Mengantre / berbaris", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u67_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u67_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

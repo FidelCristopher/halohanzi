@@ -42,6 +42,22 @@ val bab158Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u158_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "水分",
+        targetPinyin = "shuǐfèn",
+        targetTranslation = "Kadar air / kelembapan",
+        correctAnswer = "Kadar air / kelembapan",
+        audioToSpeak = "水分",
+        pictureOptions = listOf(
+            PictureOption("u158_s6_p1_q3_pc1_opt1", "Kadar air / kelembapan", "", R.drawable.art_weather_rain, true),
+            PictureOption("u158_s6_p1_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u158_s6_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u158_s6_p1_q3_pc1_opt4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
         id = "u158_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab158Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u158_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "物业",
+        targetPinyin = "wùyè",
+        targetTranslation = "Manajemen properti",
+        correctAnswer = "Manajemen properti",
+        audioToSpeak = "物业",
+        pictureOptions = listOf(
+            PictureOption("u158_s6_p2_q3_pc1_opt1", "Manajemen properti", "", R.drawable.art_edu_school, true),
+            PictureOption("u158_s6_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u158_s6_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u158_s6_p2_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
     Exercise(
         id = "u158_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

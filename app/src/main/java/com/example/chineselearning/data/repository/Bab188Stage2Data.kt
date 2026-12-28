@@ -42,6 +42,22 @@ val bab188Stage2Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u188_s2_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "愁",
+        targetPinyin = "chóu",
+        targetTranslation = "sedih / risau",
+        correctAnswer = "sedih / risau",
+        audioToSpeak = "愁",
+        pictureOptions = listOf(
+            PictureOption("u188_s2_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u188_s2_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u188_s2_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u188_s2_p1_q3_pc1_opt4", "sedih / risau", "", R.drawable.art_emotion_worry, true)
+        )
+    ),
+    Exercise(
         id = "u188_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab188Stage2Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u188_s2_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "孤独",
+        targetPinyin = "gūdú",
+        targetTranslation = "kesepian / sendiri",
+        correctAnswer = "kesepian / sendiri",
+        audioToSpeak = "孤独",
+        pictureOptions = listOf(
+            PictureOption("u188_s2_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u188_s2_p2_q3_pc1_opt2", "kesepian / sendiri", "", R.drawable.art_person_single, true),
+            PictureOption("u188_s2_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u188_s2_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
     Exercise(
         id = "u188_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

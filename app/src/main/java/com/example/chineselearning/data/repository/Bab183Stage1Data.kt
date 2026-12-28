@@ -42,6 +42,22 @@ val bab183Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u183_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "持续",
+        targetPinyin = "chíxù",
+        targetTranslation = "berlanjut, berlangsung terus",
+        correctAnswer = "berlanjut, berlangsung terus",
+        audioToSpeak = "持续",
+        pictureOptions = listOf(
+            PictureOption("u183_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u183_s1_p1_q3_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u183_s1_p1_q3_pc1_opt3", "berlanjut, berlangsung terus", "", R.drawable.art_tour_passport, true),
+            PictureOption("u183_s1_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u183_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab183Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u183_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保持",
+        targetPinyin = "bǎochí",
+        targetTranslation = "menjaga, mempertahankan",
+        correctAnswer = "menjaga, mempertahankan",
+        audioToSpeak = "保持",
+        pictureOptions = listOf(
+            PictureOption("u183_s1_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u183_s1_p2_q3_pc1_opt2", "menjaga, mempertahankan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u183_s1_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u183_s1_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u183_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

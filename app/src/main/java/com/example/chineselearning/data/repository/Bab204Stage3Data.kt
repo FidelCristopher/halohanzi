@@ -42,6 +42,22 @@ val bab204Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u204_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "口号",
+        targetPinyin = "kǒuhào",
+        targetTranslation = "slogan / yel-yel",
+        correctAnswer = "slogan / yel-yel",
+        audioToSpeak = "口号",
+        pictureOptions = listOf(
+            PictureOption("u204_s3_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u204_s3_p1_q3_pc1_opt2", "slogan / yel-yel", "", R.drawable.art_body_mouth, true),
+            PictureOption("u204_s3_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u204_s3_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u204_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab204Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u204_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "符号",
+        targetPinyin = "fúhào",
+        targetTranslation = "simbol / tanda",
+        correctAnswer = "simbol / tanda",
+        audioToSpeak = "符号",
+        pictureOptions = listOf(
+            PictureOption("u204_s3_p2_q3_pc1_opt1", "simbol / tanda", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u204_s3_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u204_s3_p2_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u204_s3_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u204_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

@@ -42,6 +42,22 @@ val bab70Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u70_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "记者",
+        targetPinyin = "jìzhě",
+        targetTranslation = "Wartawan / reporter",
+        correctAnswer = "Wartawan / reporter",
+        audioToSpeak = "记者",
+        pictureOptions = listOf(
+            PictureOption("u70_s3_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u70_s3_p1_q3_pc1_opt2", "Wartawan / reporter", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u70_s3_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u70_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u70_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab70Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u70_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "歌手",
+        targetPinyin = "gēshǒu",
+        targetTranslation = "Penyanyi",
+        correctAnswer = "Penyanyi",
+        audioToSpeak = "歌手",
+        pictureOptions = listOf(
+            PictureOption("u70_s3_p2_q3_pc1_opt1", "Penyanyi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u70_s3_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u70_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u70_s3_p2_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
     Exercise(
         id = "u70_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

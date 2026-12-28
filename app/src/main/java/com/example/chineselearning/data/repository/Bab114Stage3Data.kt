@@ -158,6 +158,22 @@ val bab114Stage3Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u114_s3_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信任",
+        targetPinyin = "xìnrèn",
+        targetTranslation = "Mempercayai",
+        correctAnswer = "Mempercayai",
+        audioToSpeak = "信任",
+        pictureOptions = listOf(
+            PictureOption("u114_s3_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u114_s3_p2_q2_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u114_s3_p2_q2_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u114_s3_p2_q2_pc1_opt4", "Mempercayai", "", R.drawable.art_rel_care, true)
+        )
+    ),
+    Exercise(
         id = "u114_s3_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

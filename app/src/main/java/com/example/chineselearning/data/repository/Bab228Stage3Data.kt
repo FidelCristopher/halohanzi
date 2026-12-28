@@ -42,6 +42,22 @@ val bab228Stage3Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u228_s3_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "排除",
+        targetPinyin = "páichú",
+        targetTranslation = "menyingkirkan",
+        correctAnswer = "menyingkirkan",
+        audioToSpeak = "排除",
+        pictureOptions = listOf(
+            PictureOption("u228_s3_p1_q3_pc1_opt1", "menyingkirkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u228_s3_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u228_s3_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u228_s3_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u228_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab228Stage3Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u228_s3_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扫描",
+        targetPinyin = "sǎomiáo",
+        targetTranslation = "memindai (scan)",
+        correctAnswer = "memindai (scan)",
+        audioToSpeak = "扫描",
+        pictureOptions = listOf(
+            PictureOption("u228_s3_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u228_s3_p2_q3_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u228_s3_p2_q3_pc1_opt3", "memindai (scan)", "", R.drawable.art_digi_internet, true),
+            PictureOption("u228_s3_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
     Exercise(
         id = "u228_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

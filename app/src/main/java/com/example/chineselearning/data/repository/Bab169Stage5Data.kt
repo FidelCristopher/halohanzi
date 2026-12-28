@@ -42,6 +42,22 @@ val bab169Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u169_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "即将",
+        targetPinyin = "jíjiāng",
+        targetTranslation = "Akan segera",
+        correctAnswer = "Akan segera",
+        audioToSpeak = "即将",
+        pictureOptions = listOf(
+            PictureOption("u169_s5_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u169_s5_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u169_s5_p1_q3_pc1_opt3", "Akan segera", "", R.drawable.art_gram_future, true),
+            PictureOption("u169_s5_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+    Exercise(
         id = "u169_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab169Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u169_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公布",
+        targetPinyin = "gōngbù",
+        targetTranslation = "Mengumumkan resmi",
+        correctAnswer = "Mengumumkan resmi",
+        audioToSpeak = "公布",
+        pictureOptions = listOf(
+            PictureOption("u169_s5_p2_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u169_s5_p2_q3_pc1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u169_s5_p2_q3_pc1_opt3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u169_s5_p2_q3_pc1_opt4", "Mengumumkan resmi", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
     Exercise(
         id = "u169_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

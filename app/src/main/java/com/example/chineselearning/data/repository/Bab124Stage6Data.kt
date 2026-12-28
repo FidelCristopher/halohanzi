@@ -42,6 +42,22 @@ val bab124Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u124_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "细节",
+        targetPinyin = "xìjié",
+        targetTranslation = "Detail / rincian",
+        correctAnswer = "Detail / rincian",
+        audioToSpeak = "细节",
+        pictureOptions = listOf(
+            PictureOption("u124_s6_p1_q3_pc1_opt1", "Detail / rincian", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u124_s6_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u124_s6_p1_q3_pc1_opt3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u124_s6_p1_q3_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u124_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab124Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u124_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "深刻",
+        targetPinyin = "shēnkè",
+        targetTranslation = "Mendalam",
+        correctAnswer = "Mendalam",
+        audioToSpeak = "深刻",
+        pictureOptions = listOf(
+            PictureOption("u124_s6_p2_q3_pc1_opt1", "Mendalam", "", R.drawable.art_time_clock, true),
+            PictureOption("u124_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u124_s6_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u124_s6_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u124_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

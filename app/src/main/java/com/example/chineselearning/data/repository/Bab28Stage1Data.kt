@@ -42,6 +42,38 @@ val bab28Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u28_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "得",
+        targetPinyin = "de",
+        targetTranslation = "partikel derajat/komplemen",
+        correctAnswer = "partikel derajat/komplemen",
+        audioToSpeak = "得",
+        pictureOptions = listOf(
+            PictureOption("u28_s1_p1_q3_pc1_opt1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s1_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u28_s1_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u28_s1_p1_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        )
+    ),
+    Exercise(
+        id = "u28_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        targetTranslation = "partikel keterangan (-ly)",
+        correctAnswer = "partikel keterangan (-ly)",
+        audioToSpeak = "地",
+        pictureOptions = listOf(
+            PictureOption("u28_s1_p1_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u28_s1_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u28_s1_p1_q3_pc2_opt3", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true),
+            PictureOption("u28_s1_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
+        )
+    ),
+    Exercise(
         id = "u28_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab28Stage1Part2Exercises = listOf(
             PictureOption("u28_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u28_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u28_s1_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
+        id = "u28_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "得",
+        targetPinyin = "de",
+        targetTranslation = "partikel derajat/komplemen",
+        correctAnswer = "partikel derajat/komplemen",
+        audioToSpeak = "得",
+        pictureOptions = listOf(
+            PictureOption("u28_s1_p2_q3_pc1_opt1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s1_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u28_s1_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u28_s1_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u28_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "地",
+        targetPinyin = "de",
+        targetTranslation = "partikel keterangan (-ly)",
+        correctAnswer = "partikel keterangan (-ly)",
+        audioToSpeak = "地",
+        pictureOptions = listOf(
+            PictureOption("u28_s1_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u28_s1_p2_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u28_s1_p2_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u28_s1_p2_q3_pc2_opt4", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true)
         )
     ),
     Exercise(

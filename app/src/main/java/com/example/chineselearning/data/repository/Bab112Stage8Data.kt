@@ -158,6 +158,22 @@ val bab112Stage8Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u112_s8_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "重复",
+        targetPinyin = "chóngfù",
+        targetTranslation = "Mengulang",
+        correctAnswer = "Mengulang",
+        audioToSpeak = "重复",
+        pictureOptions = listOf(
+            PictureOption("u112_s8_p2_q2_pc1_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u112_s8_p2_q2_pc1_opt2", "Mengulang", "", R.drawable.art_body_height, true),
+            PictureOption("u112_s8_p2_q2_pc1_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u112_s8_p2_q2_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false)
+        )
+    ),
+    Exercise(
         id = "u112_s8_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

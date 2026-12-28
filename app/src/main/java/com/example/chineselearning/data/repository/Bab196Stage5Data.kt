@@ -42,6 +42,22 @@ val bab196Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u196_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "胡子",
+        targetPinyin = "húzi",
+        targetTranslation = "jenggot / kumis",
+        correctAnswer = "jenggot / kumis",
+        audioToSpeak = "胡子",
+        pictureOptions = listOf(
+            PictureOption("u196_s5_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u196_s5_p1_q3_pc1_opt2", "jenggot / kumis", "", R.drawable.art_body_face, true),
+            PictureOption("u196_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u196_s5_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u196_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab196Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u196_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "脖子",
+        targetPinyin = "bózi",
+        targetTranslation = "leher",
+        correctAnswer = "leher",
+        audioToSpeak = "脖子",
+        pictureOptions = listOf(
+            PictureOption("u196_s5_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u196_s5_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u196_s5_p2_q3_pc1_opt3", "leher", "", R.drawable.art_child_boy, true),
+            PictureOption("u196_s5_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u196_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

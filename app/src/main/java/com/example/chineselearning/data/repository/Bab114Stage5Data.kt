@@ -158,6 +158,22 @@ val bab114Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u114_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "依据",
+        targetPinyin = "yījù",
+        targetTranslation = "Dasar / berdasarkan",
+        correctAnswer = "Dasar / berdasarkan",
+        audioToSpeak = "依据",
+        pictureOptions = listOf(
+            PictureOption("u114_s5_p2_q2_pc1_opt1", "Dasar / berdasarkan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u114_s5_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u114_s5_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u114_s5_p2_q2_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u114_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

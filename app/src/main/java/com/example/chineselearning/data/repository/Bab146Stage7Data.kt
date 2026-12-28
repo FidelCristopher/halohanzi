@@ -158,6 +158,22 @@ val bab146Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u146_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "挡",
+        targetPinyin = "dǎng",
+        targetTranslation = "Menghalangi / memblokir",
+        correctAnswer = "Menghalangi / memblokir",
+        audioToSpeak = "挡",
+        pictureOptions = listOf(
+            PictureOption("u146_s7_p2_q2_pc1_opt1", "Menghalangi / memblokir", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u146_s7_p2_q2_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u146_s7_p2_q2_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u146_s7_p2_q2_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
         id = "u146_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

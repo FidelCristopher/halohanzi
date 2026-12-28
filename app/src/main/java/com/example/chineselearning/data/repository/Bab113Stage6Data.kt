@@ -158,6 +158,22 @@ val bab113Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u113_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "类型",
+        targetPinyin = "lèixíng",
+        targetTranslation = "Jenis / tipe",
+        correctAnswer = "Jenis / tipe",
+        audioToSpeak = "类型",
+        pictureOptions = listOf(
+            PictureOption("u113_s6_p2_q2_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u113_s6_p2_q2_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u113_s6_p2_q2_pc1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u113_s6_p2_q2_pc1_opt4", "Jenis / tipe", "", R.drawable.art_work_clipboard, true)
+        )
+    ),
+    Exercise(
         id = "u113_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

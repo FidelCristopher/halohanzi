@@ -42,6 +42,38 @@ val bab263Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u263_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "古典",
+        targetPinyin = "gǔdiǎn",
+        targetTranslation = "klasik",
+        correctAnswer = "klasik",
+        audioToSpeak = "古典",
+        pictureOptions = listOf(
+            PictureOption("u263_s6_p1_q3_pc1_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u263_s6_p1_q3_pc1_opt2", "klasik", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u263_s6_p1_q3_pc1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u263_s6_p1_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宫",
+        targetPinyin = "gōng",
+        targetTranslation = "istana",
+        correctAnswer = "istana",
+        audioToSpeak = "宫",
+        pictureOptions = listOf(
+            PictureOption("u263_s6_p1_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u263_s6_p1_q3_pc2_opt2", "istana", "", R.drawable.art_tour_travel, true),
+            PictureOption("u263_s6_p1_q3_pc2_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u263_s6_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u263_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab263Stage6Part2Exercises = listOf(
             PictureOption("u263_s6_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u263_s6_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u263_s6_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "古典",
+        targetPinyin = "gǔdiǎn",
+        targetTranslation = "klasik",
+        correctAnswer = "klasik",
+        audioToSpeak = "古典",
+        pictureOptions = listOf(
+            PictureOption("u263_s6_p2_q3_pc1_opt1", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u263_s6_p2_q3_pc1_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u263_s6_p2_q3_pc1_opt3", "klasik", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u263_s6_p2_q3_pc1_opt4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "宫",
+        targetPinyin = "gōng",
+        targetTranslation = "istana",
+        correctAnswer = "istana",
+        audioToSpeak = "宫",
+        pictureOptions = listOf(
+            PictureOption("u263_s6_p2_q3_pc2_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u263_s6_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u263_s6_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u263_s6_p2_q3_pc2_opt4", "istana", "", R.drawable.art_tour_travel, true)
         )
     ),
     Exercise(

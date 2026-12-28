@@ -42,6 +42,22 @@ val bab198Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u198_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "干燥",
+        targetPinyin = "gānzào",
+        targetTranslation = "kering (udara/kulit)",
+        correctAnswer = "kering (udara/kulit)",
+        audioToSpeak = "干燥",
+        pictureOptions = listOf(
+            PictureOption("u198_s4_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u198_s4_p1_q3_pc1_opt2", "kering (udara/kulit)", "", R.drawable.art_weather_hot, true),
+            PictureOption("u198_s4_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u198_s4_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u198_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab198Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u198_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "凌晨",
+        targetPinyin = "língchén",
+        targetTranslation = "dini hari",
+        correctAnswer = "dini hari",
+        audioToSpeak = "凌晨",
+        pictureOptions = listOf(
+            PictureOption("u198_s4_p2_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u198_s4_p2_q3_pc1_opt2", "dini hari", "", R.drawable.art_time_clock, true),
+            PictureOption("u198_s4_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u198_s4_p2_q3_pc1_opt4", "teh", "", R.drawable.art_food_tea, false)
+        )
+    ),
     Exercise(
         id = "u198_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

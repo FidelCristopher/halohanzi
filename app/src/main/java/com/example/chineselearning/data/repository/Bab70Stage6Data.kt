@@ -42,6 +42,22 @@ val bab70Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u70_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "值得",
+        targetPinyin = "zhídé",
+        targetTranslation = "Layak / pantas",
+        correctAnswer = "Layak / pantas",
+        audioToSpeak = "值得",
+        pictureOptions = listOf(
+            PictureOption("u70_s6_p1_q3_pc1_opt1", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u70_s6_p1_q3_pc1_opt2", "Layak / pantas", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u70_s6_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u70_s6_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false)
+        )
+    ),
+    Exercise(
         id = "u70_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab70Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u70_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "感人",
+        targetPinyin = "gǎnrén",
+        targetTranslation = "Menyentuh hati",
+        correctAnswer = "Menyentuh hati",
+        audioToSpeak = "感人",
+        pictureOptions = listOf(
+            PictureOption("u70_s6_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u70_s6_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u70_s6_p2_q3_pc1_opt3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u70_s6_p2_q3_pc1_opt4", "Menyentuh hati", "", R.drawable.art_rel_care, true)
+        )
+    ),
     Exercise(
         id = "u70_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

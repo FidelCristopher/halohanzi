@@ -42,6 +42,22 @@ val bab156Stage4Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u156_s4_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "行业",
+        targetPinyin = "hángyè",
+        targetTranslation = "Industri / sektor",
+        correctAnswer = "Industri / sektor",
+        audioToSpeak = "行业",
+        pictureOptions = listOf(
+            PictureOption("u156_s4_p1_q3_pc1_opt1", "Industri / sektor", "", R.drawable.art_trans_go, true),
+            PictureOption("u156_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u156_s4_p1_q3_pc1_opt3", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u156_s4_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u156_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab156Stage4Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u156_s4_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上升",
+        targetPinyin = "shàngshēng",
+        targetTranslation = "Naik / meningkat",
+        correctAnswer = "Naik / meningkat",
+        audioToSpeak = "上升",
+        pictureOptions = listOf(
+            PictureOption("u156_s4_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u156_s4_p2_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u156_s4_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u156_s4_p2_q3_pc1_opt4", "Naik / meningkat", "", R.drawable.art_pos_up, true)
+        )
+    ),
     Exercise(
         id = "u156_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

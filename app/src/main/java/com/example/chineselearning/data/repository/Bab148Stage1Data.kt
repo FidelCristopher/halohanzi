@@ -42,6 +42,22 @@ val bab148Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u148_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "语音",
+        targetPinyin = "yǔyīn",
+        targetTranslation = "Fonetik / suara ujaran",
+        correctAnswer = "Fonetik / suara ujaran",
+        audioToSpeak = "语音",
+        pictureOptions = listOf(
+            PictureOption("u148_s1_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u148_s1_p1_q3_pc1_opt2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u148_s1_p1_q3_pc1_opt3", "Fonetik / suara ujaran", "", R.drawable.art_body_ear, true),
+            PictureOption("u148_s1_p1_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u148_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab148Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u148_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "词汇",
+        targetPinyin = "cíhuì",
+        targetTranslation = "Kosakata",
+        correctAnswer = "Kosakata",
+        audioToSpeak = "词汇",
+        pictureOptions = listOf(
+            PictureOption("u148_s1_p2_q3_pc1_opt1", "Kosakata", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u148_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u148_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u148_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u148_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

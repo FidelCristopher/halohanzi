@@ -158,6 +158,22 @@ val bab206Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u206_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "因",
+        targetPinyin = "yīn",
+        targetTranslation = "karena / sebab",
+        correctAnswer = "karena / sebab",
+        audioToSpeak = "因",
+        pictureOptions = listOf(
+            PictureOption("u206_s7_p2_q2_pc1_opt1", "karena / sebab", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u206_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u206_s7_p2_q2_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u206_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u206_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

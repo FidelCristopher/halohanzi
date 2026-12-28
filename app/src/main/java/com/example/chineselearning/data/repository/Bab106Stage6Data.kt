@@ -158,6 +158,22 @@ val bab106Stage6Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u106_s6_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时常",
+        targetPinyin = "shícháng",
+        targetTranslation = "Sering kali",
+        correctAnswer = "Sering kali",
+        audioToSpeak = "时常",
+        pictureOptions = listOf(
+            PictureOption("u106_s6_p2_q2_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u106_s6_p2_q2_pc1_opt2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u106_s6_p2_q2_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u106_s6_p2_q2_pc1_opt4", "Sering kali", "", R.drawable.art_cal_week_cycle, true)
+        )
+    ),
+    Exercise(
         id = "u106_s6_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

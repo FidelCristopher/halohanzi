@@ -158,6 +158,22 @@ val bab145Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u145_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "藏",
+        targetPinyin = "cáng",
+        targetTranslation = "bersembunyi, menyembunyikan",
+        correctAnswer = "bersembunyi, menyembunyikan",
+        audioToSpeak = "藏",
+        pictureOptions = listOf(
+            PictureOption("u145_s7_p2_q2_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u145_s7_p2_q2_pc1_opt2", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u145_s7_p2_q2_pc1_opt3", "bersembunyi, menyembunyikan", "", R.drawable.art_nature_bird, true),
+            PictureOption("u145_s7_p2_q2_pc1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
+        )
+    ),
+    Exercise(
         id = "u145_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

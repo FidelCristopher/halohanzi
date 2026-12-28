@@ -42,6 +42,22 @@ val bab182Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u182_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "保留",
+        targetPinyin = "bǎoliú",
+        targetTranslation = "mempertahankan, menyimpan",
+        correctAnswer = "mempertahankan, menyimpan",
+        audioToSpeak = "保留",
+        pictureOptions = listOf(
+            PictureOption("u182_s5_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u182_s5_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u182_s5_p1_q3_pc1_opt3", "mempertahankan, menyimpan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u182_s5_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
         id = "u182_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab182Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u182_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "反复",
+        targetPinyin = "fǎnfù",
+        targetTranslation = "berulang kali; mengulang",
+        correctAnswer = "berulang kali; mengulang",
+        audioToSpeak = "反复",
+        pictureOptions = listOf(
+            PictureOption("u182_s5_p2_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u182_s5_p2_q3_pc1_opt2", "berulang kali; mengulang", "", R.drawable.art_med_bed_rest, true),
+            PictureOption("u182_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u182_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u182_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

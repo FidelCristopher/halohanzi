@@ -42,6 +42,22 @@ val bab207Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u207_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "微小",
+        targetPinyin = "wēixiǎo",
+        targetTranslation = "sangat kecil / mikro",
+        correctAnswer = "sangat kecil / mikro",
+        audioToSpeak = "微小",
+        pictureOptions = listOf(
+            PictureOption("u207_s6_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u207_s6_p1_q3_pc1_opt2", "sangat kecil / mikro", "", R.drawable.art_food_noodles, true),
+            PictureOption("u207_s6_p1_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u207_s6_p1_q3_pc1_opt4", "air", "", R.drawable.art_food_water, false)
+        )
+    ),
+    Exercise(
         id = "u207_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab207Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u207_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "气体",
+        targetPinyin = "qìtǐ",
+        targetTranslation = "gas (zat)",
+        correctAnswer = "gas (zat)",
+        audioToSpeak = "气体",
+        pictureOptions = listOf(
+            PictureOption("u207_s6_p2_q3_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u207_s6_p2_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u207_s6_p2_q3_pc1_opt3", "gas (zat)", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u207_s6_p2_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
     Exercise(
         id = "u207_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

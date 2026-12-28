@@ -42,6 +42,22 @@ val bab75Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u75_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "增长",
+        targetPinyin = "zēngzhǎng",
+        targetTranslation = "Bertumbuh / meningkat",
+        correctAnswer = "Bertumbuh / meningkat",
+        audioToSpeak = "增长",
+        pictureOptions = listOf(
+            PictureOption("u75_s1_p1_q3_pc1_opt1", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u75_s1_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u75_s1_p1_q3_pc1_opt3", "Bertumbuh / meningkat", "", R.drawable.art_body_height, true),
+            PictureOption("u75_s1_p1_q3_pc1_opt4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+    Exercise(
         id = "u75_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab75Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u75_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "经济",
+        targetPinyin = "jīngjì",
+        targetTranslation = "Ekonomi / ekonomis",
+        correctAnswer = "Ekonomi / ekonomis",
+        audioToSpeak = "经济",
+        pictureOptions = listOf(
+            PictureOption("u75_s1_p2_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u75_s1_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u75_s1_p2_q3_pc1_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u75_s1_p2_q3_pc1_opt4", "Ekonomi / ekonomis", "", R.drawable.art_work_gentleman, true)
+        )
+    ),
     Exercise(
         id = "u75_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

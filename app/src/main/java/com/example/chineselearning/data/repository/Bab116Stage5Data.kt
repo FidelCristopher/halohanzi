@@ -158,6 +158,22 @@ val bab116Stage5Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u116_s5_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "装饰",
+        targetPinyin = "zhuāngshì",
+        targetTranslation = "Dekorasi / menghias",
+        correctAnswer = "Dekorasi / menghias",
+        audioToSpeak = "装饰",
+        pictureOptions = listOf(
+            PictureOption("u116_s5_p2_q2_pc1_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u116_s5_p2_q2_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u116_s5_p2_q2_pc1_opt3", "Dekorasi / menghias", "", R.drawable.art_fam_room, true),
+            PictureOption("u116_s5_p2_q2_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+        )
+    ),
+    Exercise(
         id = "u116_s5_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

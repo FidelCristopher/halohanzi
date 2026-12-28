@@ -42,6 +42,22 @@ val bab76Stage1Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u76_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网友",
+        targetPinyin = "wǎngyǒu",
+        targetTranslation = "Warganet / teman daring",
+        correctAnswer = "Warganet / teman daring",
+        audioToSpeak = "网友",
+        pictureOptions = listOf(
+            PictureOption("u76_s1_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u76_s1_p1_q3_pc1_opt2", "Warganet / teman daring", "", R.drawable.art_two_friends, true),
+            PictureOption("u76_s1_p1_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u76_s1_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+        )
+    ),
+    Exercise(
         id = "u76_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab76Stage1Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u76_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "互联网",
+        targetPinyin = "hùliánwǎng",
+        targetTranslation = "Internet",
+        correctAnswer = "Internet",
+        audioToSpeak = "互联网",
+        pictureOptions = listOf(
+            PictureOption("u76_s1_p2_q3_pc1_opt1", "Internet", "", R.drawable.art_digi_internet, true),
+            PictureOption("u76_s1_p2_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u76_s1_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u76_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
     Exercise(
         id = "u76_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

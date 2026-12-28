@@ -42,6 +42,38 @@ val bab33Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u33_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上衣",
+        targetPinyin = "shàngyī",
+        targetTranslation = "baju atasan",
+        correctAnswer = "baju atasan",
+        audioToSpeak = "上衣",
+        pictureOptions = listOf(
+            PictureOption("u33_s1_p1_q3_pc1_opt1", "baju atasan", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s1_p1_q3_pc1_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u33_s1_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u33_s1_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "短",
+        targetPinyin = "duǎn",
+        targetTranslation = "pendek (ukuran/waktu)",
+        correctAnswer = "pendek (ukuran/waktu)",
+        audioToSpeak = "短",
+        pictureOptions = listOf(
+            PictureOption("u33_s1_p1_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u33_s1_p1_q3_pc2_opt2", "pendek (ukuran/waktu)", "", R.drawable.art_body_height, true),
+            PictureOption("u33_s1_p1_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u33_s1_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+        )
+    ),
+    Exercise(
         id = "u33_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab33Stage1Part2Exercises = listOf(
             PictureOption("u33_s1_p2_p2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u33_s1_p2_p2_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u33_s1_p2_p2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "衬衫",
+        targetPinyin = "chènshān",
+        targetTranslation = "kemeja",
+        correctAnswer = "kemeja",
+        audioToSpeak = "衬衫",
+        pictureOptions = listOf(
+            PictureOption("u33_s1_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, true),
+            PictureOption("u33_s1_p2_q3_pc1_opt2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u33_s1_p2_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u33_s1_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "短",
+        targetPinyin = "duǎn",
+        targetTranslation = "pendek (ukuran/waktu)",
+        correctAnswer = "pendek (ukuran/waktu)",
+        audioToSpeak = "短",
+        pictureOptions = listOf(
+            PictureOption("u33_s1_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u33_s1_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u33_s1_p2_q3_pc2_opt3", "pendek (ukuran/waktu)", "", R.drawable.art_body_height, true),
+            PictureOption("u33_s1_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

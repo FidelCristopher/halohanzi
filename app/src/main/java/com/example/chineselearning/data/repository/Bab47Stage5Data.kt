@@ -42,6 +42,38 @@ val bab47Stage5Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u47_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "音乐",
+        targetPinyin = "yīnyuè",
+        targetTranslation = "musik / melodi",
+        correctAnswer = "musik / melodi",
+        audioToSpeak = "音乐",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p1_q3_pc1_opt1", "musik / melodi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s5_p1_q3_pc1_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u47_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u47_s5_p1_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s5_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晚会",
+        targetPinyin = "wǎnhuì",
+        targetTranslation = "pesta gala malam",
+        correctAnswer = "pesta gala malam",
+        audioToSpeak = "晚会",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u47_s5_p1_q3_pc2_opt2", "pesta gala malam", "", R.drawable.art_social_party, true),
+            PictureOption("u47_s5_p1_q3_pc2_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u47_s5_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+        )
+    ),
+    Exercise(
         id = "u47_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab47Stage5Part2Exercises = listOf(
             PictureOption("u47_s5_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u47_s5_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u47_s5_p2_p2_4", "guru", "", R.drawable.art_person_guru, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "音乐",
+        targetPinyin = "yīnyuè",
+        targetTranslation = "musik / melodi",
+        correctAnswer = "musik / melodi",
+        audioToSpeak = "音乐",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u47_s5_p2_q3_pc1_opt2", "musik / melodi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s5_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u47_s5_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+    Exercise(
+        id = "u47_s5_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晚会",
+        targetPinyin = "wǎnhuì",
+        targetTranslation = "pesta gala malam",
+        correctAnswer = "pesta gala malam",
+        audioToSpeak = "晚会",
+        pictureOptions = listOf(
+            PictureOption("u47_s5_p2_q3_pc2_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u47_s5_p2_q3_pc2_opt2", "pesta gala malam", "", R.drawable.art_social_party, true),
+            PictureOption("u47_s5_p2_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u47_s5_p2_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false)
         )
     ),
     Exercise(

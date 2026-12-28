@@ -42,6 +42,38 @@ val bab6Stage6Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u6_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爸爸",
+        targetPinyin = "bàba",
+        targetTranslation = "ayah",
+        correctAnswer = "ayah",
+        audioToSpeak = "爸爸",
+        pictureOptions = listOf(
+            PictureOption("u6_s6_p1_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u6_s6_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u6_s6_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u6_s6_p1_q3_pc1_opt4", "ayah", "", R.drawable.art_fam_father, true)
+        )
+    ),
+    Exercise(
+        id = "u6_s6_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妈妈",
+        targetPinyin = "māma",
+        targetTranslation = "ibu",
+        correctAnswer = "ibu",
+        audioToSpeak = "妈妈",
+        pictureOptions = listOf(
+            PictureOption("u6_s6_p1_q3_pc2_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u6_s6_p1_q3_pc2_opt2", "ibu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u6_s6_p1_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u6_s6_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u6_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab6Stage6Part2Exercises = listOf(
             PictureOption("u6_s6_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u6_s6_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u6_s6_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "爸爸",
+        targetPinyin = "bàba",
+        targetTranslation = "ayah",
+        correctAnswer = "ayah",
+        audioToSpeak = "爸爸",
+        pictureOptions = listOf(
+            PictureOption("u6_s6_p2_q3_pc1_opt1", "ayah", "", R.drawable.art_fam_father, true),
+            PictureOption("u6_s6_p2_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u6_s6_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u6_s6_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s6_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "妈妈",
+        targetPinyin = "māma",
+        targetTranslation = "ibu",
+        correctAnswer = "ibu",
+        audioToSpeak = "妈妈",
+        pictureOptions = listOf(
+            PictureOption("u6_s6_p2_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u6_s6_p2_q3_pc2_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u6_s6_p2_q3_pc2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u6_s6_p2_q3_pc2_opt4", "ibu", "", R.drawable.art_fam_grandmother, true)
         )
     ),
     Exercise(

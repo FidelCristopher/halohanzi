@@ -42,6 +42,22 @@ val bab77Stage6Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u77_s6_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "讨厌",
+        targetPinyin = "tǎoyàn",
+        targetTranslation = "Tidak suka / menyebalkan",
+        correctAnswer = "Tidak suka / menyebalkan",
+        audioToSpeak = "讨厌",
+        pictureOptions = listOf(
+            PictureOption("u77_s6_p1_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u77_s6_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u77_s6_p1_q3_pc1_opt3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u77_s6_p1_q3_pc1_opt4", "Tidak suka / menyebalkan", "", R.drawable.art_cal_today, true)
+        )
+    ),
+    Exercise(
         id = "u77_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab77Stage6Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u77_s6_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开玩笑",
+        targetPinyin = "kāi wánxiào",
+        targetTranslation = "Bercanda / bergurau",
+        correctAnswer = "Bercanda / bergurau",
+        audioToSpeak = "开玩笑",
+        pictureOptions = listOf(
+            PictureOption("u77_s6_p2_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u77_s6_p2_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u77_s6_p2_q3_pc1_opt3", "Bercanda / bergurau", "", R.drawable.art_body_face, true),
+            PictureOption("u77_s6_p2_q3_pc1_opt4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
     Exercise(
         id = "u77_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

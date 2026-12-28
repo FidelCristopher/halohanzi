@@ -158,6 +158,22 @@ val bab176Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u176_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "先进",
+        targetPinyin = "xiānjìn",
+        targetTranslation = "maju, canggih",
+        correctAnswer = "maju, canggih",
+        audioToSpeak = "先进",
+        pictureOptions = listOf(
+            PictureOption("u176_s7_p2_q2_pc1_opt1", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u176_s7_p2_q2_pc1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u176_s7_p2_q2_pc1_opt3", "maju, canggih", "", R.drawable.art_pos_in, true),
+            PictureOption("u176_s7_p2_q2_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        )
+    ),
+    Exercise(
         id = "u176_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

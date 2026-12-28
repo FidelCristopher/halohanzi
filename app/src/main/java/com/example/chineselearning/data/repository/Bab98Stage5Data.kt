@@ -42,6 +42,22 @@ val bab98Stage5Part1Exercises = listOf(
     ),
 
     Exercise(
+        id = "u98_s5_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "将来",
+        targetPinyin = "jiānglái",
+        targetTranslation = "Masa depan",
+        correctAnswer = "Masa depan",
+        audioToSpeak = "将来",
+        pictureOptions = listOf(
+            PictureOption("u98_s5_p1_q3_pc1_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u98_s5_p1_q3_pc1_opt2", "Masa depan", "", R.drawable.art_gram_future, true),
+            PictureOption("u98_s5_p1_q3_pc1_opt3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u98_s5_p1_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+        )
+    ),
+    Exercise(
         id = "u98_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -175,6 +191,22 @@ val bab98Stage5Part2Exercises = listOf(
         )
     ),
 
+    Exercise(
+        id = "u98_s5_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "互相",
+        targetPinyin = "hùxiāng",
+        targetTranslation = "Saling / satu sama lain",
+        correctAnswer = "Saling / satu sama lain",
+        audioToSpeak = "互相",
+        pictureOptions = listOf(
+            PictureOption("u98_s5_p2_q3_pc1_opt1", "Saling / satu sama lain", "", R.drawable.art_two_friends, true),
+            PictureOption("u98_s5_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u98_s5_p2_q3_pc1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u98_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
     Exercise(
         id = "u98_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,

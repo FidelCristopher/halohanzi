@@ -158,6 +158,22 @@ val bab111Stage7Part2Exercises = listOf(
     ),
 
     Exercise(
+        id = "u111_s7_p2_q2_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "配",
+        targetPinyin = "pèi",
+        targetTranslation = "Serasi / mencocokkan",
+        correctAnswer = "Serasi / mencocokkan",
+        audioToSpeak = "配",
+        pictureOptions = listOf(
+            PictureOption("u111_s7_p2_q2_pc1_opt1", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u111_s7_p2_q2_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u111_s7_p2_q2_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u111_s7_p2_q2_pc1_opt4", "Serasi / mencocokkan", "", R.drawable.art_digi_music_sing, true)
+        )
+    ),
+    Exercise(
         id = "u111_s7_p2_q2",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",

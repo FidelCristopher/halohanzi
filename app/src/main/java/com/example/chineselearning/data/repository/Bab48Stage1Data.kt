@@ -42,6 +42,38 @@ val bab48Stage1Part1Exercises = listOf(
         )
     ),
     Exercise(
+        id = "u48_s1_p1_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大熊猫",
+        targetPinyin = "dàxióngmāo",
+        targetTranslation = "panda raksasa",
+        correctAnswer = "panda raksasa",
+        audioToSpeak = "大熊猫",
+        pictureOptions = listOf(
+            PictureOption("u48_s1_p1_q3_pc1_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u48_s1_p1_q3_pc1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u48_s1_p1_q3_pc1_opt3", "panda raksasa", "", R.drawable.art_nature_bird, true),
+            PictureOption("u48_s1_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s1_p1_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "养",
+        targetPinyin = "yǎng",
+        targetTranslation = "memelihara",
+        correctAnswer = "memelihara",
+        audioToSpeak = "养",
+        pictureOptions = listOf(
+            PictureOption("u48_s1_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u48_s1_p1_q3_pc2_opt2", "memelihara", "", R.drawable.art_two_friends, true),
+            PictureOption("u48_s1_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u48_s1_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+        )
+    ),
+    Exercise(
         id = "u48_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
@@ -177,6 +209,38 @@ val bab48Stage1Part2Exercises = listOf(
             PictureOption("u48_s1_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u48_s1_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u48_s1_p2_p2_4", "roti", "", R.drawable.art_food_bread, false)
+        )
+    ),
+    Exercise(
+        id = "u48_s1_p2_q3_pc1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "动物",
+        targetPinyin = "dòngwù",
+        targetTranslation = "hewan / satwa",
+        correctAnswer = "hewan / satwa",
+        audioToSpeak = "动物",
+        pictureOptions = listOf(
+            PictureOption("u48_s1_p2_q3_pc1_opt1", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u48_s1_p2_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u48_s1_p2_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u48_s1_p2_q3_pc1_opt4", "hewan / satwa", "", R.drawable.art_nature_bird, true)
+        )
+    ),
+    Exercise(
+        id = "u48_s1_p2_q3_pc2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "养",
+        targetPinyin = "yǎng",
+        targetTranslation = "memelihara",
+        correctAnswer = "memelihara",
+        audioToSpeak = "养",
+        pictureOptions = listOf(
+            PictureOption("u48_s1_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u48_s1_p2_q3_pc2_opt2", "memelihara", "", R.drawable.art_two_friends, true),
+            PictureOption("u48_s1_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u48_s1_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
