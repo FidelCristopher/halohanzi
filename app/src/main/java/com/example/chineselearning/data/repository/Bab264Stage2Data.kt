@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 264 - Stage 2: Dongeng, Turun-Temurun & Dewa/Luar Biasa
+ * Kosakata: 童话 (tónghuà), 相传 (xiāngchuán), 神 (shén)
+ */
+
+val bab264Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u264_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "童话",
+        targetPinyin = "tónghuà",
+        targetTranslation = "cerita dongeng",
+        correctAnswer = "cerita dongeng",
+        audioToSpeak = "童话",
+        pictureOptions = listOf(
+            PictureOption("u264_s2_p1_p1_1", "cerita dongeng", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u264_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相传",
+        targetPinyin = "xiāngchuán",
+        targetTranslation = "menurut legenda turun-temurun",
+        correctAnswer = "menurut legenda turun-temurun",
+        audioToSpeak = "相传",
+        pictureOptions = listOf(
+            PictureOption("u264_s2_p1_p2_1", "menurut legenda turun-temurun", "", R.drawable.art_edu_study, true),
+            PictureOption("u264_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u264_s2_p1_q3_1", "童话", "tónghuà", "cerita dongeng"),
+            MatchPairItem("u264_s2_p1_q3_2", "相传", "xiāngchuán", "menurut legenda turun-temurun"),
+            MatchPairItem("u264_s2_p1_q3_3", "心灵", "xīnlíng", "jiwa / batin"),
+            MatchPairItem("u264_s2_p1_q3_4", "信念", "xìnniàn", "keyakinan teguh")
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cerita dongeng",
+        sentenceWithBlank = "童话 (________)",
+        targetHanzi = "童话",
+        targetPinyin = "tónghuà",
+        correctAnswer = "tonghua",
+        keyboardKeys = listOf("t", "o", "n", "g", "h", "u", "a", "e", "i", "b", "d", "j"),
+        audioToSpeak = "童话"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menurut legenda turun-temurun",
+        sentenceWithBlank = "相传 (________)",
+        targetHanzi = "相传",
+        targetPinyin = "xiāngchuán",
+        correctAnswer = "xiangchuan",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "h", "u", "e", "o", "b", "d"),
+        audioToSpeak = "相传"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下雪 后的 小镇 美得 像 童话 世界 一样",
+        targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        options = listOf(
+            "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        audioToSpeak = "下雪后的小镇美得像童话世界一样。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "相传 这棵 千年 古树 是 当地 居民 种下的",
+        targetPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
+        targetTranslation = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+        options = listOf(
+            "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+        audioToSpeak = "相传这棵千年古树是当地居民种下的。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下雪 后的 小镇 美得 像 童话 世界 一样",
+        targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        sentenceWithBlank = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng. (arti 童话 = ________)",
+        options = listOf("cerita dongeng", "jiwa", "keyakinan teguh", "ajaib"),
+        correctAnswer = "cerita dongeng",
+        audioToSpeak = "下雪后的小镇美得像童话世界一样。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        targetHanzi = "下雪 后的 小镇 美得 像 童话 世界 一样",
+        targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        wordChips = listOf("下雪:Xiàxuě", "后的:hòude", "小镇:xiǎozhèn", "美得:měide", "像:xiàng", "童话:tónghuà", "世界:shìjiè", "一样:yíyàng"),
+        correctAnswer = "下雪,后的,小镇,美得,像,童话,世界,一样",
+        illustrationRes = 0,
+        audioToSpeak = "下雪后的小镇美得像童话世界一样。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+        targetHanzi = "相传 这棵 千年 古树 是 当地 居民 种下的",
+        targetPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
+        wordChips = listOf("相传:Xiāngchuán", "这棵:zhèkē", "千年:qiānnián", "古树:gǔshù", "是:shì", "当地:dāngdì", "居民:jūmín", "种下的:zhòngxiàde"),
+        correctAnswer = "相传,这棵,千年,古树,是,当地,居民,种下的",
+        audioToSpeak = "相传这棵千年古树是当地居民种下的。"
+    )
+)
+
+val bab264Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u264_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "相传",
+        targetPinyin = "xiāngchuán",
+        targetTranslation = "menurut legenda turun-temurun",
+        correctAnswer = "menurut legenda turun-temurun",
+        audioToSpeak = "相传",
+        pictureOptions = listOf(
+            PictureOption("u264_s2_p2_p1_1", "menurut legenda turun-temurun", "", R.drawable.art_tour_travel, true),
+            PictureOption("u264_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "神",
+        targetPinyin = "shén",
+        targetTranslation = "dewa / semangat / luar biasa",
+        correctAnswer = "dewa / semangat / luar biasa",
+        audioToSpeak = "神",
+        pictureOptions = listOf(
+            PictureOption("u264_s2_p2_p2_1", "dewa / semangat / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u264_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u264_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u264_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u264_s2_p2_q3_1", "相传", "xiāngchuán", "menurut legenda turun-temurun"),
+            MatchPairItem("u264_s2_p2_q3_2", "神", "shén", "dewa / semangat / luar biasa"),
+            MatchPairItem("u264_s2_p2_q3_3", "心灵", "xīnlíng", "jiwa / batin"),
+            MatchPairItem("u264_s2_p2_q3_4", "信念", "xìnniàn", "keyakinan teguh")
+        )
+    ),
+    Exercise(
+        id = "u264_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menurut legenda turun-temurun",
+        sentenceWithBlank = "相传 (________)",
+        targetHanzi = "相传",
+        targetPinyin = "xiāngchuán",
+        correctAnswer = "xiangchuan",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "h", "u", "e", "o", "b", "d"),
+        audioToSpeak = "相传"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dewa / semangat / luar biasa",
+        sentenceWithBlank = "神 (________)",
+        targetHanzi = "神",
+        targetPinyin = "shén",
+        correctAnswer = "shen",
+        keyboardKeys = listOf("s", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "神"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中国 古代 神 话 故事 充满了 丰富 想象力",
+        targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
+        targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
+        options = listOf(
+            "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
+        audioToSpeak = "中国古代神话故事充满了丰富想象力。"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爸爸 每天 晚上 都给 孩子 讲 童话 故事",
+        targetPinyin = "Bàba měitiān wǎnshang dōugěi háizi jiǎng tónghuà gùshi",
+        targetTranslation = "Ayah setiap malam membacakan cerita dongeng untuk anak.",
+        options = listOf(
+            "Ayah setiap malam membacakan cerita dongeng untuk anak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ayah setiap malam membacakan cerita dongeng untuk anak.",
+        audioToSpeak = "爸爸每天晚上都给孩子讲童话故事。"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "中国 古代 神 话 故事 充满了 丰富 想象力",
+        targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
+        targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
+        sentenceWithBlank = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya. (arti 相传 = ________)",
+        options = listOf("menurut legenda turun-temurun", "jiwa", "keyakinan teguh", "ajaib"),
+        correctAnswer = "menurut legenda turun-temurun",
+        audioToSpeak = "中国古代神话故事充满了丰富想象力。"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
+        targetHanzi = "中国 古代 神 话 故事 充满了 丰富 想象力",
+        targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
+        wordChips = listOf("中国:Zhōngguó", "古代:gǔdài", "神:shén", "话:huà", "故事:gùshi", "充满了:chōngmǎnle", "丰富:fēngfù", "想象力:xiǎngxiànglì"),
+        correctAnswer = "中国,古代,神,话,故事,充满了,丰富,想象力",
+        illustrationRes = 0,
+        audioToSpeak = "中国古代神话故事充满了丰富想象力。"
+    ),
+    Exercise(
+        id = "u264_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ayah setiap malam membacakan cerita dongeng untuk anak.",
+        targetHanzi = "爸爸 每天 晚上 都给 孩子 讲 童话 故事",
+        targetPinyin = "Bàba měitiān wǎnshang dōugěi háizi jiǎng tónghuà gùshi",
+        wordChips = listOf("爸爸:Bàba", "每天:měitiān", "晚上:wǎnshang", "都给:dōugěi", "孩子:háizi", "讲:jiǎng", "童话:tónghuà", "故事:gùshi"),
+        correctAnswer = "爸爸,每天,晚上,都给,孩子,讲,童话,故事",
+        audioToSpeak = "爸爸每天晚上都给孩子讲童话故事。"
+    )
+)

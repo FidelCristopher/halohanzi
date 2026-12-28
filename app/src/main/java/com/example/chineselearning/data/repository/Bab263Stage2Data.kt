@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 263 - Stage 2: Berwisata, Perjalanan & Di Jalan
+ * Kosakata: 出游 (chūyóu), 旅程 (lǚchéng), 旅途 (lǚtú)
+ */
+
+val bab263Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u263_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出游",
+        targetPinyin = "chūyóu",
+        targetTranslation = "bepergian wisata",
+        correctAnswer = "bepergian wisata",
+        audioToSpeak = "出游",
+        pictureOptions = listOf(
+            PictureOption("u263_s2_p1_p1_1", "bepergian wisata", "", R.drawable.art_two_friends, true),
+            PictureOption("u263_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u263_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u263_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅程",
+        targetPinyin = "lǚchéng",
+        targetTranslation = "perjalanan wisata",
+        correctAnswer = "perjalanan wisata",
+        audioToSpeak = "旅程",
+        pictureOptions = listOf(
+            PictureOption("u263_s2_p1_p2_1", "perjalanan wisata", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u263_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u263_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u263_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u263_s2_p1_q3_1", "出游", "chūyóu", "bepergian wisata"),
+            MatchPairItem("u263_s2_p1_q3_2", "旅程", "lǚchéng", "perjalanan wisata"),
+            MatchPairItem("u263_s2_p1_q3_3", "古典", "gǔdiǎn", "klasik"),
+            MatchPairItem("u263_s2_p1_q3_4", "宫", "gōng", "istana")
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bepergian wisata",
+        sentenceWithBlank = "出游 (________)",
+        targetHanzi = "出游",
+        targetPinyin = "chūyóu",
+        correctAnswer = "chuyou",
+        keyboardKeys = listOf("c", "h", "u", "y", "o", "a", "e", "i", "b", "d", "g", "j"),
+        audioToSpeak = "出游"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "perjalanan wisata",
+        sentenceWithBlank = "旅程 (________)",
+        targetHanzi = "旅程",
+        targetPinyin = "lǚchéng",
+        correctAnswer = "lvcheng",
+        keyboardKeys = listOf("l", "v", "c", "h", "e", "n", "g", "a", "i", "o", "u", "b"),
+        audioToSpeak = "旅程"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春天 暖和了 全家人 打算 周末 开车 出游",
+        targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        options = listOf(
+            "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        audioToSpeak = "春天暖和了全家人打算周末开车出游。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "祝 你 这次 云南 之行 旅途 平安 愉快",
+        targetPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
+        targetTranslation = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+        options = listOf(
+            "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+        audioToSpeak = "祝你这次云南之行旅途平安愉快。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "春天 暖和了 全家人 打算 周末 开车 出游",
+        targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        sentenceWithBlank = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan. (arti 出游 = ________)",
+        options = listOf("bepergian wisata", "klasik", "istana", "warisan budaya"),
+        correctAnswer = "bepergian wisata",
+        audioToSpeak = "春天暖和了全家人打算周末开车出游。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        targetHanzi = "春天 暖和了 全家人 打算 周末 开车 出游",
+        targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        wordChips = listOf("春天:Chūntiān", "暖和了:nuǎnhuole", "全家人:quánjiārén", "打算:dǎsuàn", "周末:zhōumò", "开车:kāichē", "出游:chūyóu"),
+        correctAnswer = "春天,暖和了,全家人,打算,周末,开车,出游",
+        illustrationRes = 0,
+        audioToSpeak = "春天暖和了全家人打算周末开车出游。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+        targetHanzi = "祝 你 这次 云南 之行 旅途 平安 愉快",
+        targetPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
+        wordChips = listOf("祝:Zhù", "你:nǐ", "这次:zhècì", "云南:Yúnnán", "之行:zhīxíng", "旅途:lǚtú", "平安:píng'ān", "愉快:yúkuài"),
+        correctAnswer = "祝,你,这次,云南,之行,旅途,平安,愉快",
+        audioToSpeak = "祝你这次云南之行旅途平安愉快。"
+    )
+)
+
+val bab263Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u263_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅程",
+        targetPinyin = "lǚchéng",
+        targetTranslation = "perjalanan wisata",
+        correctAnswer = "perjalanan wisata",
+        audioToSpeak = "旅程",
+        pictureOptions = listOf(
+            PictureOption("u263_s2_p2_p1_1", "perjalanan wisata", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u263_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u263_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u263_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "旅途",
+        targetPinyin = "lǚtú",
+        targetTranslation = "dalam perjalanan",
+        correctAnswer = "dalam perjalanan",
+        audioToSpeak = "旅途",
+        pictureOptions = listOf(
+            PictureOption("u263_s2_p2_p2_1", "dalam perjalanan", "", R.drawable.art_pos_in, true),
+            PictureOption("u263_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u263_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u263_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u263_s2_p2_q3_1", "旅程", "lǚchéng", "perjalanan wisata"),
+            MatchPairItem("u263_s2_p2_q3_2", "旅途", "lǚtú", "dalam perjalanan"),
+            MatchPairItem("u263_s2_p2_q3_3", "古典", "gǔdiǎn", "klasik"),
+            MatchPairItem("u263_s2_p2_q3_4", "宫", "gōng", "istana")
+        )
+    ),
+    Exercise(
+        id = "u263_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "perjalanan wisata",
+        sentenceWithBlank = "旅程 (________)",
+        targetHanzi = "旅程",
+        targetPinyin = "lǚchéng",
+        correctAnswer = "lvcheng",
+        keyboardKeys = listOf("l", "v", "c", "h", "e", "n", "g", "a", "i", "o", "u", "b"),
+        audioToSpeak = "旅程"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dalam perjalanan",
+        sentenceWithBlank = "旅途 (________)",
+        targetHanzi = "旅途",
+        targetPinyin = "lǚtú",
+        correctAnswer = "lvtu",
+        keyboardKeys = listOf("l", "v", "t", "u", "a", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "旅途"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这趟 为期 一周 的 丝绸之路 旅程 令人 难忘",
+        targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
+        targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
+        options = listOf(
+            "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
+        audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "旅途中 结识 的新 朋友 让 旅程 更 精彩",
+        targetPinyin = "Lǚtúzhōng jiéshí dexīn péngyou ràng lǚchéng gèng jīngcǎi",
+        targetTranslation = "Teman baru yang dikenal di perjalanan membuat wisata makin berkesan.",
+        options = listOf(
+            "Teman baru yang dikenal di perjalanan membuat wisata makin berkesan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Teman baru yang dikenal di perjalanan membuat wisata makin berkesan.",
+        audioToSpeak = "旅途中结识的新朋友让旅程更精彩。"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这趟 为期 一周 的 丝绸之路 旅程 令人 难忘",
+        targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
+        targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
+        sentenceWithBlank = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan. (arti 旅程 = ________)",
+        options = listOf("perjalanan wisata", "klasik", "istana", "warisan budaya"),
+        correctAnswer = "perjalanan wisata",
+        audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
+        targetHanzi = "这趟 为期 一周 的 丝绸之路 旅程 令人 难忘",
+        targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
+        wordChips = listOf("这趟:Zhètàng", "为期:wéiqī", "一周:yìzhōu", "的:de", "丝绸之路:Sīchóuzhīlù", "旅程:lǚchéng", "令人:lìngrén", "难忘:nánwàng"),
+        correctAnswer = "这趟,为期,一周,的,丝绸之路,旅程,令人,难忘",
+        illustrationRes = 0,
+        audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"
+    ),
+    Exercise(
+        id = "u263_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Teman baru yang dikenal di perjalanan membuat wisata makin berkesan.",
+        targetHanzi = "旅途中 结识 的新 朋友 让 旅程 更 精彩",
+        targetPinyin = "Lǚtúzhōng jiéshí dexīn péngyou ràng lǚchéng gèng jīngcǎi",
+        wordChips = listOf("旅途中:Lǚtúzhōng", "结识:jiéshí", "的新:dexīn", "朋友:péngyou", "让:ràng", "旅程:lǚchéng", "更:gèng", "精彩:jīngcǎi"),
+        correctAnswer = "旅途中,结识,的新,朋友,让,旅程,更,精彩",
+        audioToSpeak = "旅途中结识的新朋友让旅程更精彩。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 262 - Stage 6: Bersekolah, Sulit Berat & Wajah
+ * Kosakata: 念书 (niànshū), 艰难 (jiānnán), 面部 (miànbù)
+ */
+
+val bab262Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u262_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "念书",
+        targetPinyin = "niànshū",
+        targetTranslation = "bersekolah / belajar",
+        correctAnswer = "bersekolah / belajar",
+        audioToSpeak = "念书",
+        pictureOptions = listOf(
+            PictureOption("u262_s6_p1_p1_1", "bersekolah / belajar", "", R.drawable.art_person_guru, true),
+            PictureOption("u262_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "艰难",
+        targetPinyin = "jiānnán",
+        targetTranslation = "berat dan sulit",
+        correctAnswer = "berat dan sulit",
+        audioToSpeak = "艰难",
+        pictureOptions = listOf(
+            PictureOption("u262_s6_p1_p2_1", "berat dan sulit", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u262_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s6_p1_q3_1", "念书", "niànshū", "bersekolah / belajar"),
+            MatchPairItem("u262_s6_p1_q3_2", "艰难", "jiānnán", "berat dan sulit"),
+            MatchPairItem("u262_s6_p1_q3_3", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s6_p1_q3_4", "书面", "shūmiàn", "tertulis / ragam tulisan")
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bersekolah / belajar",
+        sentenceWithBlank = "念书 (________)",
+        targetHanzi = "念书",
+        targetPinyin = "niànshū",
+        correctAnswer = "nianshu",
+        keyboardKeys = listOf("n", "i", "a", "s", "h", "u", "e", "o", "b", "d", "g", "j"),
+        audioToSpeak = "念书"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berat dan sulit",
+        sentenceWithBlank = "艰难 (________)",
+        targetHanzi = "艰难",
+        targetPinyin = "jiānnán",
+        correctAnswer = "jiannan",
+        keyboardKeys = listOf("j", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "艰难"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "弟弟 现在 在 外地 上 大学 念书",
+        targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        options = listOf(
+            "Adik laki-laki sekarang sedang kuliah di luar kota.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        audioToSpeak = "弟弟现在在外地上大学念书。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "虽然 创业 初期很 艰难 但 我们 坚持 下来了",
+        targetPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
+        targetTranslation = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+        options = listOf(
+            "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+        audioToSpeak = "虽然创业初期很艰难但我们坚持下来了。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "弟弟 现在 在 外地 上 大学 念书",
+        targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        sentenceWithBlank = "Adik laki-laki sekarang sedang kuliah di luar kota. (arti 念书 = ________)",
+        options = listOf("bersekolah", "bahasa ibu", "tertulis", "profil singkat"),
+        correctAnswer = "bersekolah",
+        audioToSpeak = "弟弟现在在外地上大学念书。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        targetHanzi = "弟弟 现在 在 外地 上 大学 念书",
+        targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        wordChips = listOf("弟弟:Dìdi", "现在:xiànzài", "在:zài", "外地:wàidì", "上:shàng", "大学:dàxué", "念书:niànshū"),
+        correctAnswer = "弟弟,现在,在,外地,上,大学,念书",
+        illustrationRes = 0,
+        audioToSpeak = "弟弟现在在外地上大学念书。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+        targetHanzi = "虽然 创业 初期很 艰难 但 我们 坚持 下来了",
+        targetPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
+        wordChips = listOf("虽然:Suīrán", "创业:chuàngyè", "初期很:chūqīhěn", "艰难:jiānnán", "但:dàn", "我们:wǒmen", "坚持:jiānchí", "下来了:xiàláile"),
+        correctAnswer = "虽然,创业,初期很,艰难,但,我们,坚持,下来了",
+        audioToSpeak = "虽然创业初期很艰难但我们坚持下来了。"
+    )
+)
+
+val bab262Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u262_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "艰难",
+        targetPinyin = "jiānnán",
+        targetTranslation = "berat dan sulit",
+        correctAnswer = "berat dan sulit",
+        audioToSpeak = "艰难",
+        pictureOptions = listOf(
+            PictureOption("u262_s6_p2_p1_1", "berat dan sulit", "", R.drawable.art_edu_study, true),
+            PictureOption("u262_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面部",
+        targetPinyin = "miànbù",
+        targetTranslation = "bagian wajah",
+        correctAnswer = "bagian wajah",
+        audioToSpeak = "面部",
+        pictureOptions = listOf(
+            PictureOption("u262_s6_p2_p2_1", "bagian wajah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u262_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u262_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u262_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u262_s6_p2_q3_1", "艰难", "jiānnán", "berat dan sulit"),
+            MatchPairItem("u262_s6_p2_q3_2", "面部", "miànbù", "bagian wajah"),
+            MatchPairItem("u262_s6_p2_q3_3", "母语", "mǔyǔ", "bahasa ibu"),
+            MatchPairItem("u262_s6_p2_q3_4", "书面", "shūmiàn", "tertulis / ragam tulisan")
+        )
+    ),
+    Exercise(
+        id = "u262_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berat dan sulit",
+        sentenceWithBlank = "艰难 (________)",
+        targetHanzi = "艰难",
+        targetPinyin = "jiānnán",
+        correctAnswer = "jiannan",
+        keyboardKeys = listOf("j", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "艰难"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bagian wajah",
+        sentenceWithBlank = "面部 (________)",
+        targetHanzi = "面部",
+        targetPinyin = "miànbù",
+        correctAnswer = "mianbu",
+        keyboardKeys = listOf("m", "i", "a", "n", "b", "u", "e", "o", "d", "g", "h", "j"),
+        audioToSpeak = "面部"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "冬天 空气 干燥 要 注意 做好 面部 保湿",
+        targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
+        targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
+        options = listOf(
+            "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
+        audioToSpeak = "冬天空气干燥要注意做好面部保湿。"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "好好 念书 是 改变 未来 最 稳妥的 道路",
+        targetPinyin = "Hǎohāo niànshū shì gǎibiàn wèilái zuì wěntuǒde dàolù",
+        targetTranslation = "Belajar dengan giat adalah jalan paling mantap mengubah masa depan.",
+        options = listOf(
+            "Belajar dengan giat adalah jalan paling mantap mengubah masa depan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Belajar dengan giat adalah jalan paling mantap mengubah masa depan.",
+        audioToSpeak = "好好念书是改变未来最稳妥的道路。"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "冬天 空气 干燥 要 注意 做好 面部 保湿",
+        targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
+        targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
+        sentenceWithBlank = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah. (arti 艰难 = ________)",
+        options = listOf("berat dan sulit", "bahasa ibu", "tertulis", "profil singkat"),
+        correctAnswer = "berat dan sulit",
+        audioToSpeak = "冬天空气干燥要注意做好面部保湿。"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
+        targetHanzi = "冬天 空气 干燥 要 注意 做好 面部 保湿",
+        targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
+        wordChips = listOf("冬天:Dōngtiān", "空气:kōngqì", "干燥:gānzào", "要:yào", "注意:zhùyì", "做好:zuòhǎo", "面部:miànbù", "保湿:bǎoshī"),
+        correctAnswer = "冬天,空气,干燥,要,注意,做好,面部,保湿",
+        illustrationRes = 0,
+        audioToSpeak = "冬天空气干燥要注意做好面部保湿。"
+    ),
+    Exercise(
+        id = "u262_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Belajar dengan giat adalah jalan paling mantap mengubah masa depan.",
+        targetHanzi = "好好 念书 是 改变 未来 最 稳妥的 道路",
+        targetPinyin = "Hǎohāo niànshū shì gǎibiàn wèilái zuì wěntuǒde dàolù",
+        wordChips = listOf("好好:Hǎohāo", "念书:niànshū", "是:shì", "改变:gǎibiàn", "未来:wèilái", "最:zuì", "稳妥的:wěntuǒde", "道路:dàolù"),
+        correctAnswer = "好好,念书,是,改变,未来,最,稳妥的,道路",
+        audioToSpeak = "好好念书是改变未来最稳妥的道路。"
+    )
+)
