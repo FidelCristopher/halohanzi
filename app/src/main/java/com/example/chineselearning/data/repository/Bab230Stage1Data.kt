@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab230Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u230_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "建筑物",
+        targetPinyin = "jiànzhùwù",
+        targetTranslation = "bangunan / gedung",
+        correctAnswer = "bangunan / gedung",
+        audioToSpeak = "建筑物",
+        pictureOptions = listOf(
+            PictureOption("u230_s1_p1_opt1_1", "bangunan / gedung", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u230_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u230_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u230_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "桥梁",
+        targetPinyin = "qiáoliáng",
+        targetTranslation = "jembatan",
+        correctAnswer = "jembatan",
+        audioToSpeak = "桥梁",
+        pictureOptions = listOf(
+            PictureOption("u230_s1_p1_opt2_1", "jembatan", "", R.drawable.art_log_question, true),
+            PictureOption("u230_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u230_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u230_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u230_s1_p1_m3_1", "建筑物", "jiànzhùwù", "bangunan / gedung"),
+            MatchPairItem("u230_s1_p1_m3_2", "桥梁", "qiáoliáng", "jembatan"),
+            MatchPairItem("u230_s1_p1_m3_3", "构造", "gòuzào", "struktur / konstruksi")
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bangunan / gedung",
+        sentenceWithBlank = "建筑物 (________)",
+        targetHanzi = "建筑物",
+        targetPinyin = "jiànzhùwù",
+        correctAnswer = "jianzhuwu",
+        keyboardKeys = listOf("j", "i", "a", "n", "z", "h", "u", "w", "e", "o", "g", "s"),
+        audioToSpeak = "建筑物"
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jembatan",
+        sentenceWithBlank = "桥梁 (________)",
+        targetHanzi = "桥梁",
+        targetPinyin = "qiáoliáng",
+        correctAnswer = "qiaoliang",
+        keyboardKeys = listOf("q", "i", "a", "o", "l", "n", "g", "e", "u", "h", "s", "t"),
+        audioToSpeak = "桥梁"
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这座 古城 保留 了 许多 百年 历史 的 建筑物",
+        targetPinyin = "Zhèzuò gǔchéng bǎoliú le xǔduō bǎinián lìshǐ de jiànzhùwù",
+        targetTranslation = "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+        correctAnswer = "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+        audioToSpeak = "这座古城保留了许多百年历史的建筑物",
+        options = listOf(
+            "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+            "Masuk lokasi proyek konstruksi wajib mengenakan helm pengaman.",
+            "Para pekerja sedang menambal permukaan jalan rusak dengan semen.",
+            "Saat berkemah kami bekerja sama cepat mendirikan tenda."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "跨海 大桥 是 连接 两 座 城市 的 重要 桥梁",
+        targetPinyin = "Kuàhǎi dàqiáo shì liánjiē liǎng zuò chéngshì de zhòngyào qiáoliáng",
+        targetTranslation = "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+        correctAnswer = "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+        illustrationRes = 0,
+        audioToSpeak = "跨海大桥是连接两座城市的重要桥梁",
+        options = listOf(
+            "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+            "Saat berkemah kami bekerja sama cepat mendirikan tenda.",
+            "Atasan putih ini dipadukan celana jins sangat segar.",
+            "Akhir pekan kami mengunjungi pusat penangkaran panda Chengdu."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+        targetHanzi = "这座 古城 保留 了 许多 百年 历史 的 建筑物",
+        targetPinyin = "Zhèzuò gǔchéng bǎoliú le xǔduō bǎinián lìshǐ de jiànzhùwù",
+        wordChips = listOf("这座:Zhèzuò", "古城:gǔchéng", "保留:bǎoliú", "了:le", "许多:xǔduō", "百年:bǎinián", "历史:lìshǐ", "的:de", "建筑物:jiànzhùwù"),
+        correctAnswer = "这座,古城,保留,了,许多,百年,历史,的,建筑物",
+        illustrationRes = 0,
+        audioToSpeak = "这座古城保留了许多百年历史的建筑物"
+    ),
+
+    Exercise(
+        id = "u230_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+        targetHanzi = "跨海 大桥 是 连接 两 座 城市 的 重要 桥梁",
+        targetPinyin = "Kuàhǎi dàqiáo shì liánjiē liǎng zuò chéngshì de zhòngyào qiáoliáng",
+        wordChips = listOf("跨海:Kuàhǎi", "大桥:dàqiáo", "是:shì", "连接:liánjiē", "两:liǎng", "座:zuò", "城市:chéngshì", "的:de", "重要:zhòngyào", "桥梁:qiáoliáng"),
+        correctAnswer = "跨海,大桥,是,连接,两,座,城市,的,重要,桥梁",
+        audioToSpeak = "跨海大桥是连接两座城市的重要桥梁"
+    )
+)
+
+val bab230Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u230_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "桥梁",
+        targetPinyin = "qiáoliáng",
+        targetTranslation = "jembatan",
+        correctAnswer = "jembatan",
+        audioToSpeak = "桥梁",
+        pictureOptions = listOf(
+            PictureOption("u230_s1_p2_opt1_1", "jembatan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u230_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u230_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u230_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "构造",
+        targetPinyin = "gòuzào",
+        targetTranslation = "struktur / konstruksi",
+        correctAnswer = "struktur / konstruksi",
+        audioToSpeak = "构造",
+        pictureOptions = listOf(
+            PictureOption("u230_s1_p2_opt2_1", "struktur / konstruksi", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u230_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u230_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u230_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u230_s1_p2_m3_1", "建筑物", "jiànzhùwù", "bangunan / gedung"),
+            MatchPairItem("u230_s1_p2_m3_2", "桥梁", "qiáoliáng", "jembatan"),
+            MatchPairItem("u230_s1_p2_m3_3", "构造", "gòuzào", "struktur / konstruksi")
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jembatan",
+        sentenceWithBlank = "桥梁 (________)",
+        targetHanzi = "桥梁",
+        targetPinyin = "qiáoliáng",
+        correctAnswer = "qiaoliang",
+        keyboardKeys = listOf("q", "i", "a", "o", "l", "n", "g", "e", "u", "h", "s", "t"),
+        audioToSpeak = "桥梁"
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "struktur / konstruksi",
+        sentenceWithBlank = "构造 (________)",
+        targetHanzi = "构造",
+        targetPinyin = "gòuzào",
+        correctAnswer = "gouzao",
+        keyboardKeys = listOf("g", "o", "u", "z", "a", "e", "i", "n", "h", "s", "t", "l"),
+        audioToSpeak = "构造"
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "工程师 向 我们 介绍 了 这 座 大桥 的 内部 构造",
+        targetPinyin = "Gōngchéngshī xiàng wǒmen jièshào le zhè zuò dàqiáo de nèibù gòuzào",
+        targetTranslation = "Insinyur menjelaskan struktur bagian dalam jembatan ini kepada kami.",
+        correctAnswer = "Insinyur menjelaskan struktur bagian dalam jembatan ini kepada kami.",
+        audioToSpeak = "工程师向我们介绍了这座大桥的内部构造",
+        options = listOf(
+            "Insinyur menjelaskan struktur bagian dalam jembatan ini kepada kami.",
+            "Para pekerja sedang menambal permukaan jalan rusak dengan semen.",
+            "Saat berkemah kami bekerja sama cepat mendirikan tenda.",
+            "Atasan putih ini dipadukan celana jins sangat segar."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "语言 是 促进 不同 文化 交流 的 桥梁",
+        targetPinyin = "Yǔyán shì cùjìn bùtóng wénhuà jiāoliú de qiáoliáng",
+        targetTranslation = "Bahasa adalah jembatan yang mendorong pertukaran antarbudaya.",
+        correctAnswer = "Bahasa adalah jembatan yang mendorong pertukaran antarbudaya.",
+        illustrationRes = 0,
+        audioToSpeak = "语言是促进不同文化交流的桥梁",
+        options = listOf(
+            "Bahasa adalah jembatan yang mendorong pertukaran antarbudaya.",
+            "Atasan putih ini dipadukan celana jins sangat segar.",
+            "Akhir pekan kami mengunjungi pusat penangkaran panda Chengdu.",
+            "Di kedua sisi jalan komersial ini penuh toko kecil khas."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Insinyur menjelaskan struktur bagian dalam jembatan ini kepada kami.",
+        targetHanzi = "工程师 向 我们 介绍 了 这 座 大桥 的 内部 构造",
+        targetPinyin = "Gōngchéngshī xiàng wǒmen jièshào le zhè zuò dàqiáo de nèibù gòuzào",
+        wordChips = listOf("工程师:Gōngchéngshī", "向:xiàng", "我们:wǒmen", "介绍:jièshào", "了:le", "这:zhè", "座:zuò", "大桥:dàqiáo", "的:de", "内部:nèibù", "构造:gòuzào"),
+        correctAnswer = "工程师,向,我们,介绍,了,这,座,大桥,的,内部,构造",
+        illustrationRes = 0,
+        audioToSpeak = "工程师向我们介绍了这座大桥的内部构造"
+    ),
+
+    Exercise(
+        id = "u230_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Bahasa adalah jembatan yang mendorong pertukaran antarbudaya.",
+        targetHanzi = "语言 是 促进 不同 文化 交流 的 桥梁",
+        targetPinyin = "Yǔyán shì cùjìn bùtóng wénhuà jiāoliú de qiáoliáng",
+        wordChips = listOf("语言:Yǔyán", "是:shì", "促进:cùjìn", "不同:bùtóng", "文化:wénhuà", "交流:jiāoliú", "的:de", "桥梁:qiáoliáng"),
+        correctAnswer = "语言,是,促进,不同,文化,交流,的,桥梁",
+        audioToSpeak = "语言是促进不同文化交流的桥梁"
+    )
+)

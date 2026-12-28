@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab230Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u230_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "遍地",
+        targetPinyin = "biàndì",
+        targetTranslation = "di mana-mana",
+        correctAnswer = "di mana-mana",
+        audioToSpeak = "遍地",
+        pictureOptions = listOf(
+            PictureOption("u230_s7_p1_opt1_1", "di mana-mana", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u230_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u230_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u230_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特地",
+        targetPinyin = "tèdì",
+        targetTranslation = "khusus / sengaja demi",
+        correctAnswer = "khusus / sengaja demi",
+        audioToSpeak = "特地",
+        pictureOptions = listOf(
+            PictureOption("u230_s7_p1_opt2_1", "khusus / sengaja demi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u230_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u230_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u230_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u230_s7_p1_m3_1", "遍地", "biàndì", "di mana-mana"),
+            MatchPairItem("u230_s7_p1_m3_2", "特地", "tèdì", "khusus / sengaja demi")
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di mana-mana",
+        sentenceWithBlank = "遍地 (________)",
+        targetHanzi = "遍地",
+        targetPinyin = "biàndì",
+        correctAnswer = "biandi",
+        keyboardKeys = listOf("b", "i", "a", "n", "d", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "遍地"
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "khusus / sengaja demi",
+        sentenceWithBlank = "特地 (________)",
+        targetHanzi = "特地",
+        targetPinyin = "tèdì",
+        correctAnswer = "tedi",
+        keyboardKeys = listOf("t", "e", "d", "i", "a", "o", "u", "n", "g", "h", "s", "l"),
+        audioToSpeak = "特地"
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天 公园 的 小路 上 遍地 都 是 金黄 落叶",
+        targetPinyin = "Qiūtiān gōngyuán de xiǎolù shàng biàndì dōu shì jīnhuáng luòyè",
+        targetTranslation = "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+        correctAnswer = "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+        audioToSpeak = "秋天公园的小路上遍地都是金黄落叶",
+        options = listOf(
+            "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+            "Musim gugur padi yang bernas menyambut musim panen.",
+            "Pekerjaan baru ini bukan hanya gajinya bagus tapi prospeknya juga luas.",
+            "Dia suka parfum beraroma bunga yang lembut."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "妈妈 特地 一大早 起床 给 我 煮 了 长寿面",
+        targetPinyin = "Māma tèdì yídàzǎo qǐchuáng gěi wǒ zhǔ le chángshòumiàn",
+        targetTranslation = "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+        correctAnswer = "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈特地一大早起床给我煮了长寿面",
+        options = listOf(
+            "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+            "Final loncat indah tadi malam atlet masuk air nyaris tanpa cipratan.",
+            "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+            "Terima kasih sudah khusus datang mengantarkan dokumen ini."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+        targetHanzi = "秋天 公园 的 小路 上 遍地 都 是 金黄 落叶",
+        targetPinyin = "Qiūtiān gōngyuán de xiǎolù shàng biàndì dōu shì jīnhuáng luòyè",
+        wordChips = listOf("秋天:Qiūtiān", "公园:gōngyuán", "的:de", "小路:xiǎolù", "上:shàng", "遍地:biàndì", "都:dōu", "是:shì", "金黄:jīnhuáng", "落叶:luòyè"),
+        correctAnswer = "秋天,公园,的,小路,上,遍地,都,是,金黄,落叶",
+        illustrationRes = 0,
+        audioToSpeak = "秋天公园的小路上遍地都是金黄落叶"
+    ),
+
+    Exercise(
+        id = "u230_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+        targetHanzi = "妈妈 特地 一大早 起床 给 我 煮 了 长寿面",
+        targetPinyin = "Māma tèdì yídàzǎo qǐchuáng gěi wǒ zhǔ le chángshòumiàn",
+        wordChips = listOf("妈妈:Māma", "特地:tèdì", "一大早:yídàzǎo", "起床:qǐchuáng", "给:gěi", "我:wǒ", "煮:zhǔ", "了:le", "长寿面:chángshòumiàn"),
+        correctAnswer = "妈妈,特地,一大早,起床,给,我,煮,了,长寿面",
+        audioToSpeak = "妈妈特地一大早起床给我煮了长寿面"
+    )
+)
+
+val bab230Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u230_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特地",
+        targetPinyin = "tèdì",
+        targetTranslation = "khusus / sengaja demi",
+        correctAnswer = "khusus / sengaja demi",
+        audioToSpeak = "特地",
+        pictureOptions = listOf(
+            PictureOption("u230_s7_p2_opt1_1", "khusus / sengaja demi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u230_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u230_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u230_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u230_s7_p2_m2_1", "遍地", "biàndì", "di mana-mana"),
+            MatchPairItem("u230_s7_p2_m2_2", "特地", "tèdì", "khusus / sengaja demi")
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "khusus / sengaja demi",
+        sentenceWithBlank = "特地 (________)",
+        targetHanzi = "特地",
+        targetPinyin = "tèdì",
+        correctAnswer = "tedi",
+        keyboardKeys = listOf("t", "e", "d", "i", "a", "o", "u", "n", "g", "h", "s", "l"),
+        audioToSpeak = "特地"
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "谢谢 你 特地 跑 一 趟 把 文件 送 过来",
+        targetPinyin = "Xièxie nǐ tèdì pǎo yí tàng bǎ wénjiàn sòng guòlái",
+        targetTranslation = "Terima kasih sudah khusus datang mengantarkan dokumen ini.",
+        correctAnswer = "Terima kasih sudah khusus datang mengantarkan dokumen ini.",
+        audioToSpeak = "谢谢你特地跑一趟把文件送过来",
+        options = listOf(
+            "Terima kasih sudah khusus datang mengantarkan dokumen ini.",
+            "Pekerjaan baru ini bukan hanya gajinya bagus tapi prospeknya juga luas.",
+            "Dia suka parfum beraroma bunga yang lembut.",
+            "Anak kecil menempel kertas warna di buku gambar dengan lem."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "春天 雨后 山谷 里 遍地 开 满 了 野花",
+        targetPinyin = "Chūntiān yǔhòu shāngǔ lǐ biàndì kāi mǎn le yěhuā",
+        targetTranslation = "Setelah hujan musim semi lembah dipenuhi bunga liar di mana-mana.",
+        correctAnswer = "Setelah hujan musim semi lembah dipenuhi bunga liar di mana-mana.",
+        illustrationRes = 0,
+        audioToSpeak = "春天雨后山谷里遍地开满了野花",
+        options = listOf(
+            "Setelah hujan musim semi lembah dipenuhi bunga liar di mana-mana.",
+            "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+            "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+            "Terima kasih sudah khusus datang mengantarkan dokumen ini."
+        )
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Terima kasih sudah khusus datang mengantarkan dokumen ini.",
+        targetHanzi = "谢谢 你 特地 跑 一 趟 把 文件 送 过来",
+        targetPinyin = "Xièxie nǐ tèdì pǎo yí tàng bǎ wénjiàn sòng guòlái",
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "特地:tèdì", "跑:pǎo", "一:yí", "趟:tàng", "把:bǎ", "文件:wénjiàn", "送:sòng", "过来:guòlái"),
+        correctAnswer = "谢谢,你,特地,跑,一,趟,把,文件,送,过来",
+        illustrationRes = 0,
+        audioToSpeak = "谢谢你特地跑一趟把文件送过来"
+    ),
+
+    Exercise(
+        id = "u230_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Setelah hujan musim semi lembah dipenuhi bunga liar di mana-mana.",
+        targetHanzi = "春天 雨后 山谷 里 遍地 开 满 了 野花",
+        targetPinyin = "Chūntiān yǔhòu shāngǔ lǐ biàndì kāi mǎn le yěhuā",
+        wordChips = listOf("春天:Chūntiān", "雨后:yǔhòu", "山谷:shāngǔ", "里:lǐ", "遍地:biàndì", "开:kāi", "满:mǎn", "了:le", "野花:yěhuā"),
+        correctAnswer = "春天,雨后,山谷,里,遍地,开,满,了,野花",
+        audioToSpeak = "春天雨后山谷里遍地开满了野花"
+    )
+)
