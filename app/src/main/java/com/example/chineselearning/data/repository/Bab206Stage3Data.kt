@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab206Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u206_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有机",
+        targetPinyin = "yǒujī",
+        targetTranslation = "organik",
+        correctAnswer = "organik",
+        audioToSpeak = "有机",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p1_opt1_1", "organik", "", R.drawable.art_gram_future, true),
+            PictureOption("u206_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u206_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u206_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "花生",
+        targetPinyin = "huāshēng",
+        targetTranslation = "kacang tanah",
+        correctAnswer = "kacang tanah",
+        audioToSpeak = "花生",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p1_opt2_1", "kacang tanah", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u206_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u206_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u206_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u206_s3_p1_m3_1", "有机", "yǒujī", "organik"),
+            MatchPairItem("u206_s3_p1_m3_2", "花生", "huāshēng", "kacang tanah"),
+            MatchPairItem("u206_s3_p1_m3_3", "棉", "mián", "kapas / katun")
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "organik",
+        sentenceWithBlank = "有机 (________)",
+        targetHanzi = "有机",
+        targetPinyin = "yǒujī",
+        correctAnswer = "youji",
+        keyboardKeys = listOf("y", "o", "u", "j", "i", "a", "e", "n", "g", "h", "s", "t"),
+        audioToSpeak = "有机"
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kacang tanah",
+        sentenceWithBlank = "花生 (________)",
+        targetHanzi = "花生",
+        targetPinyin = "huāshēng",
+        correctAnswer = "huasheng",
+        keyboardKeys = listOf("h", "u", "a", "s", "e", "n", "g", "i", "o", "t", "l", "m"),
+        audioToSpeak = "花生"
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈 喜欢 去 超市 买 新鲜 的 有机 蔬菜",
+        targetPinyin = "Māma xǐhuan qù chāoshì mǎi xīnxiān de yǒujī shūcài",
+        targetTranslation = "Ibu suka membeli sayuran organik segar di supermarket.",
+        correctAnswer = "Ibu suka membeli sayuran organik segar di supermarket.",
+        audioToSpeak = "妈妈喜欢去超市买新鲜的有机蔬菜",
+        options = listOf(
+            "Ibu suka membeli sayuran organik segar di supermarket.",
+            "Mengisi daya dengan benar bisa memperpanjang umur baterai ponsel.",
+            "Sepiring kacang tanah goreng ini harum dan renyah.",
+            "Kemeja katun murni ini sangat lembut dipakai."
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 盘 炒 花生 又 香 又 脆",
+        targetPinyin = "Zhè pán chǎo huāshēng yòu xiāng yòu cuì",
+        targetTranslation = "Sepiring kacang tanah goreng ini harum dan renyah.",
+        correctAnswer = "Sepiring kacang tanah goreng ini harum dan renyah.",
+        illustrationRes = 0,
+        audioToSpeak = "这盘炒花生又香又脆",
+        options = listOf(
+            "Sepiring kacang tanah goreng ini harum dan renyah.",
+            "Sebelum meninggalkan kamar tolong matikan sakelar lampu.",
+            "Musim dingin sebelum mandi ingat nyalakan pemanas air lebih dulu.",
+            "Porselen biru putih Jingdezhen terkenal di seluruh dunia."
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu suka membeli sayuran organik segar di supermarket.",
+        targetHanzi = "妈妈 喜欢 去 超市 买 新鲜 的 有机 蔬菜",
+        targetPinyin = "Māma xǐhuan qù chāoshì mǎi xīnxiān de yǒujī shūcài",
+        wordChips = listOf("妈妈:Māma", "喜欢:xǐhuan", "去:qù", "超市:chāoshì", "买:mǎi", "新鲜:xīnxiān", "的:de", "有机:yǒujī", "蔬菜:shūcài"),
+        correctAnswer = "妈妈,喜欢,去,超市,买,新鲜,的,有机,蔬菜",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈喜欢去超市买新鲜的有机蔬菜"
+    ),
+
+    Exercise(
+        id = "u206_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Sepiring kacang tanah goreng ini harum dan renyah.",
+        targetHanzi = "这 盘 炒 花生 又 香 又 脆",
+        targetPinyin = "Zhè pán chǎo huāshēng yòu xiāng yòu cuì",
+        wordChips = listOf("这:Zhè", "盘:pán", "炒:chǎo", "花生:huāshēng", "又:yòu", "香:xiāng", "又:yòu", "脆:cuì"),
+        correctAnswer = "这,盘,炒,花生,又,香,又,脆",
+        audioToSpeak = "这盘炒花生又香又脆"
+    )
+)
+
+val bab206Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u206_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "花生",
+        targetPinyin = "huāshēng",
+        targetTranslation = "kacang tanah",
+        correctAnswer = "kacang tanah",
+        audioToSpeak = "花生",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p2_opt1_1", "kacang tanah", "", R.drawable.art_log_question, true),
+            PictureOption("u206_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u206_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u206_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "棉",
+        targetPinyin = "mián",
+        targetTranslation = "kapas / katun",
+        correctAnswer = "kapas / katun",
+        audioToSpeak = "棉",
+        pictureOptions = listOf(
+            PictureOption("u206_s3_p2_opt2_1", "kapas / katun", "", R.drawable.art_cal_today, true),
+            PictureOption("u206_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u206_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u206_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u206_s3_p2_m3_1", "有机", "yǒujī", "organik"),
+            MatchPairItem("u206_s3_p2_m3_2", "花生", "huāshēng", "kacang tanah"),
+            MatchPairItem("u206_s3_p2_m3_3", "棉", "mián", "kapas / katun")
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kacang tanah",
+        sentenceWithBlank = "花生 (________)",
+        targetHanzi = "花生",
+        targetPinyin = "huāshēng",
+        correctAnswer = "huasheng",
+        keyboardKeys = listOf("h", "u", "a", "s", "e", "n", "g", "i", "o", "t", "l", "m"),
+        audioToSpeak = "花生"
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kapas / katun",
+        sentenceWithBlank = "棉 (________)",
+        targetHanzi = "棉",
+        targetPinyin = "mián",
+        correctAnswer = "mian",
+        keyboardKeys = listOf("m", "i", "a", "n", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "棉"
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 件 纯 棉 衬衫 穿 起来 非常 柔软",
+        targetPinyin = "Zhè jiàn chún mián chènshān chuān qǐlái fēicháng róuruǎn",
+        targetTranslation = "Kemeja katun murni ini sangat lembut dipakai.",
+        correctAnswer = "Kemeja katun murni ini sangat lembut dipakai.",
+        audioToSpeak = "这件纯棉衬衫穿起来非常柔软",
+        options = listOf(
+            "Kemeja katun murni ini sangat lembut dipakai.",
+            "Ibu suka membeli sayuran organik segar di supermarket.",
+            "Sepiring kacang tanah goreng ini harum dan renyah.",
+            "Kalau alergi kacang tanah saat beli camilan harus cek komposisi."
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "如果 对 花生 过敏 买 零食 时 要 看 配料表",
+        targetPinyin = "Rúguǒ duì huāshēng guòmǐn mǎi língshí shí yào kàn pèiliàobiǎo",
+        targetTranslation = "Kalau alergi kacang tanah saat beli camilan harus cek komposisi.",
+        correctAnswer = "Kalau alergi kacang tanah saat beli camilan harus cek komposisi.",
+        illustrationRes = 0,
+        audioToSpeak = "如果对花生过敏买零食时要看配料表",
+        options = listOf(
+            "Kalau alergi kacang tanah saat beli camilan harus cek komposisi.",
+            "Musim dingin sebelum mandi ingat nyalakan pemanas air lebih dulu.",
+            "Porselen biru putih Jingdezhen terkenal di seluruh dunia.",
+            "Di dinding pintu dapur terpasang dua buah sakelar."
+        )
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kemeja katun murni ini sangat lembut dipakai.",
+        targetHanzi = "这 件 纯 棉 衬衫 穿 起来 非常 柔软",
+        targetPinyin = "Zhè jiàn chún mián chènshān chuān qǐlái fēicháng róuruǎn",
+        wordChips = listOf("这:Zhè", "件:jiàn", "纯:chún", "棉:mián", "衬衫:chènshān", "穿:chuān", "起来:qǐlái", "非常:fēicháng", "柔软:róuruǎn"),
+        correctAnswer = "这,件,纯,棉,衬衫,穿,起来,非常,柔软",
+        illustrationRes = 0,
+        audioToSpeak = "这件纯棉衬衫穿起来非常柔软"
+    ),
+
+    Exercise(
+        id = "u206_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Kalau alergi kacang tanah saat beli camilan harus cek komposisi.",
+        targetHanzi = "如果 对 花生 过敏 买 零食 时 要 看 配料表",
+        targetPinyin = "Rúguǒ duì huāshēng guòmǐn mǎi língshí shí yào kàn pèiliàobiǎo",
+        wordChips = listOf("如果:Rúguǒ", "对:duì", "花生:huāshēng", "过敏:guòmǐn", "买:mǎi", "零食:língshí", "时:shí", "要:yào", "看:kàn", "配料表:pèiliàobiǎo"),
+        correctAnswer = "如果,对,花生,过敏,买,零食,时,要,看,配料表",
+        audioToSpeak = "如果对花生过敏买零食时要看配料表"
+    )
+)

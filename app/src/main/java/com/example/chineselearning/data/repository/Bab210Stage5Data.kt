@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab210Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u210_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预定",
+        targetPinyin = "yùdìng",
+        targetTranslation = "memesan / menjadwalkan",
+        correctAnswer = "memesan / menjadwalkan",
+        audioToSpeak = "预定",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p1_opt1_1", "memesan / menjadwalkan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u210_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u210_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u210_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预料",
+        targetPinyin = "yùliào",
+        targetTranslation = "memperkirakan / menduga",
+        correctAnswer = "memperkirakan / menduga",
+        audioToSpeak = "预料",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p1_opt2_1", "memperkirakan / menduga", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u210_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u210_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u210_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u210_s5_p1_m3_1", "预定", "yùdìng", "memesan / menjadwalkan"),
+            MatchPairItem("u210_s5_p1_m3_2", "预料", "yùliào", "memperkirakan / menduga"),
+            MatchPairItem("u210_s5_p1_m3_3", "预期", "yùqī", "ekspektasi")
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memesan / menjadwalkan",
+        sentenceWithBlank = "预定 (________)",
+        targetHanzi = "预定",
+        targetPinyin = "yùdìng",
+        correctAnswer = "yuding",
+        keyboardKeys = listOf("y", "u", "d", "i", "n", "g", "a", "e", "o", "h", "s", "t"),
+        audioToSpeak = "预定"
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memperkirakan / menduga",
+        sentenceWithBlank = "预料 (________)",
+        targetHanzi = "预料",
+        targetPinyin = "yùliào",
+        correctAnswer = "yuliao",
+        keyboardKeys = listOf("y", "u", "l", "i", "a", "o", "e", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预料"
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 已经 预定 了 明天 晚上 六 点 的 餐厅",
+        targetPinyin = "Wǒ yǐjīng yùdìng le míngtiān wǎnshang liù diǎn de cāntīng",
+        targetTranslation = "Saya sudah memesan restoran untuk besok pukul enam sore.",
+        correctAnswer = "Saya sudah memesan restoran untuk besok pukul enam sore.",
+        audioToSpeak = "我已经预定了明天晚上六点的餐厅",
+        options = listOf(
+            "Saya sudah memesan restoran untuk besok pukul enam sore.",
+            "Berendam air hangat sangat efektif menghilangkan lelah seharian.",
+            "Jalur pemadam kebakaran di lorong dilarang ditaruh barang.",
+            "Belanja mencapai seratus yuan bebas ongkos kirim."
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "比赛 的 结果 完全 出乎 大家 的 预料",
+        targetPinyin = "Bǐsài de jiéguǒ wánquán chūhū dàjiā de yùliào",
+        targetTranslation = "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+        correctAnswer = "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+        illustrationRes = 0,
+        audioToSpeak = "比赛的结果完全出乎大家的预料",
+        options = listOf(
+            "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+            "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+            "Rapat dimulai tepat waktu sesuai jadwal yang ditetapkan.",
+            "Akhir film ini membuat banyak penonton merasa sedih."
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya sudah memesan restoran untuk besok pukul enam sore.",
+        targetHanzi = "我 已经 预定 了 明天 晚上 六 点 的 餐厅",
+        targetPinyin = "Wǒ yǐjīng yùdìng le míngtiān wǎnshang liù diǎn de cāntīng",
+        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "预定:yùdìng", "了:le", "明天:míngtiān", "晚上:wǎnshang", "六:liù", "点:diǎn", "的:de", "餐厅:cāntīng"),
+        correctAnswer = "我,已经,预定,了,明天,晚上,六,点,的,餐厅",
+        illustrationRes = 0,
+        audioToSpeak = "我已经预定了明天晚上六点的餐厅"
+    ),
+
+    Exercise(
+        id = "u210_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+        targetHanzi = "比赛 的 结果 完全 出乎 大家 的 预料",
+        targetPinyin = "Bǐsài de jiéguǒ wánquán chūhū dàjiā de yùliào",
+        wordChips = listOf("比赛:Bǐsài", "的:de", "结果:jiéguǒ", "完全:wánquán", "出乎:chūhū", "大家:dàjiā", "的:de", "预料:yùliào"),
+        correctAnswer = "比赛,的,结果,完全,出乎,大家,的,预料",
+        audioToSpeak = "比赛的结果完全出乎大家的预料"
+    )
+)
+
+val bab210Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u210_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预料",
+        targetPinyin = "yùliào",
+        targetTranslation = "memperkirakan / menduga",
+        correctAnswer = "memperkirakan / menduga",
+        audioToSpeak = "预料",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p2_opt1_1", "memperkirakan / menduga", "", R.drawable.art_fam_home, true),
+            PictureOption("u210_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u210_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u210_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "预期",
+        targetPinyin = "yùqī",
+        targetTranslation = "ekspektasi",
+        correctAnswer = "ekspektasi",
+        audioToSpeak = "预期",
+        pictureOptions = listOf(
+            PictureOption("u210_s5_p2_opt2_1", "ekspektasi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u210_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u210_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u210_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u210_s5_p2_m3_1", "预定", "yùdìng", "memesan / menjadwalkan"),
+            MatchPairItem("u210_s5_p2_m3_2", "预料", "yùliào", "memperkirakan / menduga"),
+            MatchPairItem("u210_s5_p2_m3_3", "预期", "yùqī", "ekspektasi")
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memperkirakan / menduga",
+        sentenceWithBlank = "预料 (________)",
+        targetHanzi = "预料",
+        targetPinyin = "yùliào",
+        correctAnswer = "yuliao",
+        keyboardKeys = listOf("y", "u", "l", "i", "a", "o", "e", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预料"
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ekspektasi",
+        sentenceWithBlank = "预期 (________)",
+        targetHanzi = "预期",
+        targetPinyin = "yùqī",
+        correctAnswer = "yuqi",
+        keyboardKeys = listOf("y", "u", "q", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预期"
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 次 新 产品 的 销量 达到 了 预期 目标",
+        targetPinyin = "Zhè cì xīn chǎnpǐn de xiāoliàng dádào le yùqī mùbiāo",
+        targetTranslation = "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+        correctAnswer = "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+        audioToSpeak = "这次新产品的销量达到了预期目标",
+        options = listOf(
+            "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+            "Jalur pemadam kebakaran di lorong dilarang ditaruh barang.",
+            "Belanja mencapai seratus yuan bebas ongkos kirim.",
+            "Pertama kali berpidato wajar saja sedikit gugup."
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "会议 按 预定 时间 准时 开始",
+        targetPinyin = "Huìyì àn yùdìng shíjiān zhǔnshí kāishǐ",
+        targetTranslation = "Rapat dimulai tepat waktu sesuai jadwal yang ditetapkan.",
+        correctAnswer = "Rapat dimulai tepat waktu sesuai jadwal yang ditetapkan.",
+        illustrationRes = 0,
+        audioToSpeak = "会议按预定时间准时开始",
+        options = listOf(
+            "Rapat dimulai tepat waktu sesuai jadwal yang ditetapkan.",
+            "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+            "Akhir film ini membuat banyak penonton merasa sedih.",
+            "Mendengar dia resign untuk merintis usaha saya sangat terkejut."
+        )
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Penjualan produk baru kali ini mencapai target yang diharapkan.",
+        targetHanzi = "这 次 新 产品 的 销量 达到 了 预期 目标",
+        targetPinyin = "Zhè cì xīn chǎnpǐn de xiāoliàng dádào le yùqī mùbiāo",
+        wordChips = listOf("这:Zhè", "次:cì", "新:xīn", "产品:chǎnpǐn", "的:de", "销量:xiāoliàng", "达到:dádào", "了:le", "预期:yùqī", "目标:mùbiāo"),
+        correctAnswer = "这,次,新,产品,的,销量,达到,了,预期,目标",
+        illustrationRes = 0,
+        audioToSpeak = "这次新产品的销量达到了预期目标"
+    ),
+
+    Exercise(
+        id = "u210_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Rapat dimulai tepat waktu sesuai jadwal yang ditetapkan.",
+        targetHanzi = "会议 按 预定 时间 准时 开始",
+        targetPinyin = "Huìyì àn yùdìng shíjiān zhǔnshí kāishǐ",
+        wordChips = listOf("会议:Huìyì", "按:àn", "预定:yùdìng", "时间:shíjiān", "准时:zhǔnshí", "开始:kāishǐ"),
+        correctAnswer = "会议,按,预定,时间,准时,开始",
+        audioToSpeak = "会议按预定时间准时开始"
+    )
+)
