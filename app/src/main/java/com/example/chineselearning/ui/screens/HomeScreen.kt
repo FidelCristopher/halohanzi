@@ -103,6 +103,10 @@ import com.example.chineselearning.ui.theme.LeafGreen
 import com.example.chineselearning.ui.theme.LeafGreenRim
 import com.example.chineselearning.ui.theme.LeafSoftBg
 import com.example.chineselearning.ui.theme.NunitoFontFamily
+import com.example.chineselearning.ui.theme.OceanAccent
+import com.example.chineselearning.ui.theme.OceanDeepNav
+import com.example.chineselearning.ui.theme.OceanNavBorder
+import com.example.chineselearning.ui.theme.OceanSoftBg
 import com.example.chineselearning.ui.theme.SlateGray
 import kotlinx.coroutines.launch
 
@@ -207,7 +211,7 @@ fun HomeScreen(
                         Surface(
                             shape = RoundedCornerShape(22.dp),
                             color = BotanicalSurface,
-                            border = BorderStroke(1.dp, BotanicalBorder),
+                            border = BorderStroke(1.dp, OceanNavBorder),
                             shadowElevation = 3.dp,
                             modifier = Modifier.bouncyClick { showHskMenu = true }
                         ) {
@@ -219,7 +223,7 @@ fun HomeScreen(
                                     modifier = Modifier
                                         .size(22.dp)
                                         .clip(CircleShape)
-                                        .background(ForestBanner),
+                                        .background(OceanDeepNav),
                                     contentAlignment = Alignment.Center
                                 ) {
                                     Icon(
@@ -235,7 +239,7 @@ fun HomeScreen(
                                     fontFamily = AppFontFamily,
                                     fontSize = 13.5.sp,
                                     fontWeight = FontWeight.Bold,
-                                    color = ForestBanner
+                                    color = OceanDeepNav
                                 )
                                 Spacer(modifier = Modifier.width(4.dp))
                                 Icon(
@@ -244,7 +248,7 @@ fun HomeScreen(
                                     modifier = Modifier
                                         .size(18.dp)
                                         .rotate(arrowRotation),
-                                    tint = ForestBanner
+                                    tint = OceanDeepNav
                                 )
                             }
                         }
@@ -254,7 +258,7 @@ fun HomeScreen(
                             onDismissRequest = { showHskMenu = false },
                             shape = RoundedCornerShape(20.dp),
                             containerColor = BotanicalSurface,
-                            border = BorderStroke(1.dp, BotanicalBorder),
+                            border = BorderStroke(1.dp, OceanNavBorder),
                             shadowElevation = 8.dp
                         ) {
                             Text(
@@ -267,7 +271,7 @@ fun HomeScreen(
                                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
                             )
 
-                            HorizontalDivider(color = BotanicalBorder, thickness = 1.dp)
+                            HorizontalDivider(color = OceanNavBorder, thickness = 1.dp)
 
                             listOf(
                                 1 to Pair("HSK 1: Pemula", "16 Bab - 300 Kosakata"),
@@ -286,7 +290,7 @@ fun HomeScreen(
                                         Surface(
                                             modifier = Modifier.fillMaxWidth(),
                                             shape = RoundedCornerShape(14.dp),
-                                            color = if (isSelected) LeafSoftBg else Color.Transparent
+                                            color = if (isSelected) OceanSoftBg else Color.Transparent
                                         ) {
                                             Row(
                                                 modifier = Modifier
@@ -298,7 +302,7 @@ fun HomeScreen(
                                                     Icon(
                                                         painter = painterResource(R.drawable.ic_story_quiz_check),
                                                         contentDescription = null,
-                                                        tint = LeafGreen,
+                                                        tint = OceanAccent,
                                                         modifier = Modifier.size(16.dp)
                                                     )
                                                     Spacer(modifier = Modifier.width(8.dp))
@@ -311,7 +315,7 @@ fun HomeScreen(
                                                         fontFamily = AppFontFamily,
                                                         fontWeight = if (isSelected) FontWeight.Bold else FontWeight.SemiBold,
                                                         fontSize = 13.sp,
-                                                        color = if (isSelected) ForestBanner else DeepNavy
+                                                        color = if (isSelected) OceanDeepNav else DeepNavy
                                                     )
                                                     Text(
                                                         text = info.second,
