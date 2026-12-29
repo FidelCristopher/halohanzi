@@ -45,19 +45,20 @@ import kotlin.math.sin
 val HaloOrange = Color(0xFFFF7A1A)
 val HaloCoral = Color(0xFFF25444)
 val HaloTeal = Color(0xFF25B5BD)
+val HaloSoftYellow = Color(0xFFFFEFB5)
 val CobaltBlue = HaloOrange
-val CobaltDark = HaloCoral
-val CobaltBlueLight = Color(0xFFFF9640)
+val CobaltDark = Color(0xFFE06008)
+val CobaltBlueLight = Color(0xFFFF9447)
 val LavenderCanvas = Color(0xFFFFFDF6)
 val PathRibbonLavender = Color(0xFFFFEBD6)
-val PromptCardLavender = Color(0xFFFFF0DE)
+val PromptCardLavender = Color(0xFFFFF4E6)
 val MascotYellow = Color(0xFFFFC933)
 val MascotYellowDark = Color(0xFFE5A910)
-val PastelPink = HaloTeal
+val PastelPink = HaloCoral
 val InkDark = Color(0xFF2E140B)
-val MutedSlate = Color(0xFF7D655A)
-val BorderSubtle = Color(0xFFF2E2D2)
-val DashedSlotBorder = Color(0xFFDDC5AE)
+val MutedSlate = Color(0xFF7A6E67)
+val BorderSubtle = Color(0xFFF0E4D7)
+val DashedSlotBorder = Color(0xFFD9C6B2)
 
 val CLEAN_PATH_X_FRACTIONS = listOf(0.68f, 0.56f, 0.34f, 0.42f, 0.64f, 0.48f, 0.36f, 0.54f)
 val CLEAN_NODE_ROW_HEIGHT = 104.dp
@@ -198,7 +199,7 @@ fun CleanHeroHeader(
                         modifier = Modifier
                             .size(34.dp)
                             .clip(CircleShape)
-                            .background(PastelPink),
+                            .background(HaloSoftYellow),
                         contentAlignment = Alignment.Center
                     ) {
                         Text(
@@ -493,12 +494,12 @@ fun CleanWindingPathCanvas(
             )
         )
 
-        // Small 4-point sparkles (#F3B7F5 & #A5B4FC) flanking the winding path
+        // Small 4-point sparkles (#FFC933 & #25B5BD) flanking the winding path
         val sparkles = listOf(
-            Triple(Offset(w * 0.22f, rowH * 0.95f), 7.dp.toPx(), PastelPink),
-            Triple(Offset(w * 0.84f, rowH * 1.65f), 6.dp.toPx(), Color(0xFFA5B4FC)),
-            Triple(Offset(w * 0.18f, rowH * 2.55f), 6.5.dp.toPx(), Color(0xFFA5B4FC)),
-            Triple(Offset(w * 0.82f, rowH * 3.35f), 7.dp.toPx(), PastelPink)
+            Triple(Offset(w * 0.22f, rowH * 0.95f), 7.dp.toPx(), MascotYellow),
+            Triple(Offset(w * 0.84f, rowH * 1.65f), 6.dp.toPx(), HaloTeal),
+            Triple(Offset(w * 0.18f, rowH * 2.55f), 6.5.dp.toPx(), HaloTeal),
+            Triple(Offset(w * 0.82f, rowH * 3.35f), 7.dp.toPx(), MascotYellow)
         )
         sparkles.forEach { (center, r, color) ->
             if (center.y < size.height) {
@@ -692,7 +693,7 @@ fun CleanAwningPromptCard(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                PipMascot(size = 72.dp)
+                RedPandaMascot(size = 80.dp)
 
                 Surface(
                     modifier = Modifier.weight(1f),
@@ -714,7 +715,7 @@ fun CleanAwningPromptCard(
                                 modifier = Modifier
                                     .size(28.dp)
                                     .clip(CircleShape)
-                                    .background(CobaltBlue),
+                                    .background(HaloTeal),
                                 contentAlignment = Alignment.Center
                             ) {
                                 Icon(
@@ -753,12 +754,12 @@ fun CleanAwningPromptCard(
                 }
             }
 
-            // Bottom Cobalt Blue accent bar
+            // Bottom Halo Orange accent bar (16.dp)
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(10.dp)
-                    .background(CobaltBlue)
+                    .height(16.dp)
+                    .background(HaloOrange)
             )
         }
     }
