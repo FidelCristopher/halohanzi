@@ -38,16 +38,16 @@ function extractStoriesFromFile(filePath) {
   const txt = fs.readFileSync(filePath, "utf-8");
   const tasks = [];
 
-  // Split by `Story(` blocks
-  const storyParts = txt.split(/\bStory\s*\(/);
+  // Split by line-start `Story(` blocks (avoid splitting inside comments)
+  const storyParts = txt.split(/^[ \t]*Story\s*\(/m);
   for (let i = 1; i < storyParts.length; i++) {
     const block = storyParts[i];
     const idMatch = block.match(/\bid\s*=\s*"([^"]+)"/);
     if (!idMatch) continue;
     const storyId = idMatch[1];
 
-    // Find all Sentence(...) blocks within this story
-    const sentRegex = /\bSentence\s*\(\s*id\s*=\s*"([^"]+)"\s*,\s*hanzi\s*=\s*"((?:[^"\\]|\\.)*)"/g;
+    // Find all Sentence(...) blocks within this story (both named and positional args)
+    const sentRegex = /\bSentence\s*\(\s*(?:id\s*=\s*)?"([^"]+)"\s*,\s*(?:hanzi\s*=\s*)?"((?:[^"\\]|\\.)*)"/g;
     let m;
     while ((m = sentRegex.exec(block)) !== null) {
       const sentenceId = m[1];
@@ -80,9 +80,10 @@ async function synthesizeOne(task, maxRetries = 4) {
       const { audioStream } = tts.toStream(task.hanzi, { rate: "-30%" });
       const chunks = [];
       await new Promise((resolve, reject) => {
+        const timer = setTimeout(() => reject(new Error("Stream timeout (15s)")), 15000);
         audioStream.on("data", (c) => chunks.push(c));
-        audioStream.on("end", resolve);
-        audioStream.on("error", reject);
+        audioStream.on("end", () => { clearTimeout(timer); resolve(); });
+        audioStream.on("error", (err) => { clearTimeout(timer); reject(err); });
       });
       const buf = Buffer.concat(chunks);
       if (buf.length <= 1024) {
