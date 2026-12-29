@@ -36,6 +36,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -76,6 +77,11 @@ fun StoryListScreen(
     onSearchQueryChange: (String) -> Unit = {},
     onSelectStory: (Story) -> Unit
 ) {
+    val context = LocalContext.current
+    val branchMascotResId = remember(context) {
+        val id = context.resources.getIdentifier("mascot_red_panda_branch", "drawable", context.packageName)
+        if (id != 0) id else R.drawable.mascot_red_panda
+    }
     val coroutineScope = rememberCoroutineScope()
     val allStories = LearningRepository.stories
     val totalXp = remember(LearningRepository.stageProgress.size) {
@@ -113,19 +119,19 @@ fun StoryListScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(HaloCreamCanvas)
+            .background(Color.White)
     ) {
-        // Soft Warm Sky/Cream Top Ambient Gradient
+        // Pure White Canvas with ultra-clean soft top mist fading seamlessly to #FFFFFF
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(270.dp)
+                .height(220.dp)
                 .background(
                     Brush.verticalGradient(
                         colorStops = arrayOf(
-                            0.0f to Color(0xFFFFEBD6),
-                            0.45f to Color(0xFFFFF6EB),
-                            1.0f to HaloCreamCanvas
+                            0.0f to Color(0xFFFFF8F0),
+                            0.45f to Color(0xFFFFFDFA),
+                            1.0f to Color.White
                         )
                     )
                 )
@@ -136,16 +142,15 @@ fun StoryListScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .statusBarsPadding(),
-            contentPadding = PaddingValues(bottom = 124.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            contentPadding = PaddingValues(bottom = 128.dp)
         ) {
             // 1. Top Status Pill Row (Level + Progress | XP + ID/中文)
             item(key = "story_top_status") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 16.dp)
-                        .padding(top = 10.dp),
+                        .padding(horizontal = 22.dp)
+                        .padding(top = 12.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -266,12 +271,13 @@ fun StoryListScreen(
                 }
             }
 
-            // 2. Hero Title ("Cerita") + Subtitle + Mascot Red Panda
+            // 2. Hero Title ("Cerita") + Subtitle + Mascot Red Panda on Branch (flush right)
             item(key = "story_hero_mascot") {
+                Spacer(modifier = Modifier.height(14.dp))
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 16.dp),
+                        .padding(start = 22.dp, end = 6.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -283,7 +289,7 @@ fun StoryListScreen(
                             fontWeight = FontWeight.ExtraBold,
                             color = HaloEspresso
                         )
-                        Spacer(modifier = Modifier.height(2.dp))
+                        Spacer(modifier = Modifier.height(3.dp))
                         Text(
                             text = "Temukan cerita Mandarin favoritmu",
                             fontFamily = NunitoFontFamily,
@@ -292,18 +298,21 @@ fun StoryListScreen(
                             color = HaloMutedInk
                         )
                     }
-                    Spacer(modifier = Modifier.width(12.dp))
+                    Spacer(modifier = Modifier.width(8.dp))
                     Image(
-                        painter = painterResource(id = R.drawable.mascot_red_panda),
-                        contentDescription = "Maskot Red Panda HaloHanzi",
+                        painter = painterResource(id = branchMascotResId),
+                        contentDescription = "Maskot Red Panda di Dahan",
                         contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(88.dp)
+                        modifier = Modifier
+                            .width(148.dp)
+                            .height(96.dp)
                     )
                 }
             }
 
-            // 3. White Pill Search Bar
+            // 3. White Pill Search Bar (Header -> Search Bar: 20.dp)
             item(key = "story_search_bar") {
+                Spacer(modifier = Modifier.height(20.dp))
                 Surface(
                     shape = RoundedCornerShape(50),
                     color = Color.White,
@@ -311,7 +320,7 @@ fun StoryListScreen(
                     shadowElevation = 3.dp,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 16.dp)
+                        .padding(horizontal = 22.dp)
                         .height(50.dp)
                 ) {
                     Row(
@@ -370,13 +379,14 @@ fun StoryListScreen(
                 }
             }
 
-            // 4. Horizontal Filter Pills with Colored Round Icon Badges
+            // 4. Horizontal Filter Pills (Search Bar -> Filter Pills: 18.dp)
             item(key = "story_hsk_filters") {
+                Spacer(modifier = Modifier.height(18.dp))
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
                         .horizontalScroll(rememberScrollState())
-                        .padding(horizontal = 16.dp),
+                        .padding(horizontal = 22.dp),
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     HSK_FILTER_ITEMS.forEach { item ->
@@ -426,12 +436,13 @@ fun StoryListScreen(
                 }
             }
 
-            // 5. Section Header ("Cerita Populer" + "Lihat semua")
+            // 5. Section Header (Filter Pills -> Cerita Populer: 24.dp)
             item(key = "story_section_header") {
+                Spacer(modifier = Modifier.height(24.dp))
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 16.dp),
+                        .padding(horizontal = 22.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -504,8 +515,9 @@ fun StoryListScreen(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 16.dp),
-                        horizontalArrangement = Arrangement.spacedBy(14.dp)
+                            .padding(horizontal = 22.dp)
+                            .padding(top = 18.dp, bottom = 4.dp),
+                        horizontalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         rowStories.forEach { story ->
                             BookCoverStoryCard(

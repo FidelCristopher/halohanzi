@@ -31,10 +31,10 @@ fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
             val h = size.height
             val skyBrush = Brush.verticalGradient(
                 colorStops = arrayOf(
-                    0.0f to CobaltLavenderPath,
-                    0.30f to CobaltLavenderSoft,
-                    0.65f to CobaltCanvas,
-                    1.0f to CobaltCanvas.copy(alpha = 0f)
+                    0.0f to Color(0xFFFFF8F0),
+                    0.35f to Color(0xFFFFFCFA),
+                    0.75f to Color.White,
+                    1.0f to Color.White.copy(alpha = 0f)
                 )
             )
             val sunCenter = Offset(w * 0.64f, h * 0.14f)
