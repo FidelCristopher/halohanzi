@@ -60,8 +60,197 @@ val MutedSlate = Color(0xFF7A6E67)
 val BorderSubtle = Color(0xFFF0E4D7)
 val DashedSlotBorder = Color(0xFFD9C6B2)
 
-val CLEAN_PATH_X_FRACTIONS = listOf(0.68f, 0.56f, 0.34f, 0.42f, 0.64f, 0.48f, 0.36f, 0.54f)
-val CLEAN_NODE_ROW_HEIGHT = 104.dp
+val CLEAN_PATH_X_FRACTIONS = listOf(0.74f, 0.28f, 0.72f, 0.26f, 0.70f, 0.30f, 0.68f, 0.32f)
+val CLEAN_NODE_ROW_HEIGHT = 122.dp
+val CLEAN_NODE_SIZE = 74.dp
+val CLEAN_ACTIVE_NODE_SIZE = 92.dp
+
+/**
+ * Compact clean top bar over Warm Cream canvas (no big hero box!):
+ * Left: SoftYellow avatar + white HSK selector pill | Right: white Streak & XP pills.
+ */
+@Composable
+fun CleanCompactTopBar(
+    selectedHskLevel: Int,
+    xpScore: Int,
+    onHskClick: () -> Unit,
+    hskDropdownContent: @Composable () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .statusBarsPadding()
+            .padding(horizontal = 18.dp, vertical = 12.dp),
+        horizontalArrangement = Arrangement.SpaceBetween,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(36.dp)
+                    .clip(CircleShape)
+                    .background(HaloSoftYellow)
+                    .border(1.5.dp, MascotYellow, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = "H",
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = InkDark
+                )
+            }
+
+            Box {
+                Surface(
+                    shape = RoundedCornerShape(20.dp),
+                    color = Color.White,
+                    border = BorderStroke(1.2.dp, BorderSubtle),
+                    shadowElevation = 2.dp,
+                    modifier = Modifier.bouncyClick { onHskClick() }
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "HSK $selectedHskLevel",
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 13.5.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = HaloOrange
+                        )
+                        Spacer(modifier = Modifier.width(3.dp))
+                        Icon(
+                            imageVector = Icons.Default.KeyboardArrowDown,
+                            contentDescription = "Pilih HSK",
+                            tint = HaloOrange,
+                            modifier = Modifier.size(17.dp)
+                        )
+                    }
+                }
+                hskDropdownContent()
+            }
+        }
+
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Surface(
+                shape = RoundedCornerShape(20.dp),
+                color = Color.White,
+                border = BorderStroke(1.dp, BorderSubtle),
+                shadowElevation = 2.dp
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.LocalFireDepartment,
+                        contentDescription = "Streak",
+                        tint = HaloOrange,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Text(
+                        text = "1",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = InkDark
+                    )
+                }
+            }
+
+            Surface(
+                shape = RoundedCornerShape(20.dp),
+                color = Color.White,
+                border = BorderStroke(1.dp, BorderSubtle),
+                shadowElevation = 2.dp
+            ) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Star,
+                        contentDescription = "XP",
+                        tint = MascotYellow,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Text(
+                        text = "$xpScore",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = InkDark
+                    )
+                }
+            }
+        }
+    }
+}
+
+/**
+ * Slim, clean chapter divider pill (no giant box!) placed above each chapter's winding path.
+ */
+@Composable
+fun CleanChapterPillHeader(
+    unitNumber: Int,
+    title: String,
+    completedCount: Int,
+    totalCount: Int,
+    modifier: Modifier = Modifier
+) {
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(horizontal = 20.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        Surface(
+            shape = RoundedCornerShape(12.dp),
+            color = HaloTeal
+        ) {
+            Text(
+                text = "BAB $unitNumber",
+                fontFamily = NunitoFontFamily,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = Color.White,
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+            )
+        }
+        Text(
+            text = title,
+            fontFamily = NunitoFontFamily,
+            fontSize = 15.5.sp,
+            fontWeight = FontWeight.ExtraBold,
+            color = InkDark,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f)
+        )
+        Surface(
+            shape = RoundedCornerShape(12.dp),
+            color = PathRibbonLavender
+        ) {
+            Text(
+                text = "$completedCount/$totalCount",
+                fontFamily = NunitoFontFamily,
+                fontSize = 11.5.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = HaloOrange,
+                modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+            )
+        }
+    }
+}
 
 /**
  * HaloHanzi Storybook Red Panda Mascot (loads R.drawable.mascot_red_panda).
@@ -449,7 +638,8 @@ fun CleanChapterBannerCard(
 }
 
 /**
- * Smooth lavender winding ribbon path with white dashed centerline (1-to-1 reference.webp).
+ * Wide, organic Soft Peach winding ribbon path (72.dp) with crisp white dashed centerline (4.dp).
+ * Shares exact (x, y) node centers with HomeScreen so every checkpoint sits 100% centered on the path!
  */
 @Composable
 fun CleanWindingPathCanvas(
@@ -472,34 +662,37 @@ fun CleanWindingPathCanvas(
             for (i in 0 until pts.lastIndex) {
                 val p0 = pts[i]
                 val p1 = pts[i + 1]
-                val midY = (p0.y + p1.y) / 2f
-                cubicTo(p0.x, midY, p1.x, midY, p1.x, p1.y)
+                val dy = p1.y - p0.y
+                // Slight organic asymmetry on cubic bezier control points
+                val c1y = p0.y + dy * if (i % 2 == 0) 0.58f else 0.46f
+                val c2y = p0.y + dy * if (i % 2 == 0) 0.42f else 0.54f
+                cubicTo(p0.x, c1y, p1.x, c2y, p1.x, p1.y)
             }
         }
 
-        // Outer lavender ribbon
+        // Outer Soft Peach ribbon (72.dp)
         drawPath(
             path = path,
             color = PathRibbonLavender,
-            style = Stroke(width = 56.dp.toPx(), cap = StrokeCap.Round)
+            style = Stroke(width = 72.dp.toPx(), cap = StrokeCap.Round)
         )
-        // Inner white dashed centerline
+        // Inner crisp white dashed centerline (4.dp)
         drawPath(
             path = path,
             color = Color.White,
             style = Stroke(
-                width = 3.dp.toPx(),
+                width = 4.dp.toPx(),
                 cap = StrokeCap.Round,
-                pathEffect = PathEffect.dashPathEffect(floatArrayOf(14f, 14f), 0f)
+                pathEffect = PathEffect.dashPathEffect(floatArrayOf(18f, 16f), 0f)
             )
         )
 
         // Small 4-point sparkles (#FFC933 & #25B5BD) flanking the winding path
         val sparkles = listOf(
-            Triple(Offset(w * 0.22f, rowH * 0.95f), 7.dp.toPx(), MascotYellow),
-            Triple(Offset(w * 0.84f, rowH * 1.65f), 6.dp.toPx(), HaloTeal),
-            Triple(Offset(w * 0.18f, rowH * 2.55f), 6.5.dp.toPx(), HaloTeal),
-            Triple(Offset(w * 0.82f, rowH * 3.35f), 7.dp.toPx(), MascotYellow)
+            Triple(Offset(w * 0.16f, rowH * 0.85f), 7.dp.toPx(), MascotYellow),
+            Triple(Offset(w * 0.88f, rowH * 1.55f), 6.5.dp.toPx(), HaloTeal),
+            Triple(Offset(w * 0.14f, rowH * 2.55f), 6.5.dp.toPx(), HaloTeal),
+            Triple(Offset(w * 0.86f, rowH * 3.35f), 7.dp.toPx(), MascotYellow)
         )
         sparkles.forEach { (center, r, color) ->
             if (center.y < size.height) {
@@ -518,7 +711,10 @@ fun CleanWindingPathCanvas(
 }
 
 /**
- * Clean Circular Stage Node (Completed = Cobalt Blue + Check, Active = Gold Ring + Blue Star + Side Card, Locked = White + Lock).
+ * Pure Circular Stage Checkpoint (centered 100% on the winding path):
+ * - Completed: 74.dp Halo Orange (#FF7A1A) with 3D bottom lip + bold white check
+ * - Active: 92.dp White + Dashed Gold outer ring + 74.dp Sunny Yellow inner circle + Halo Orange star
+ * - Locked: 74.dp White circle + subtle border + muted lock
  */
 @Composable
 fun CleanStageNode(
@@ -530,35 +726,37 @@ fun CleanStageNode(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Row(
-        modifier = modifier,
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        when {
-            isCurrentActive -> {
-                // Active Golden Circle (68.dp) with 84.dp White + Dashed Gold Outer Ring + Cobalt Star
+    when {
+        isCurrentActive -> {
+            Box(
+                modifier = modifier
+                    .size(CLEAN_ACTIVE_NODE_SIZE)
+                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                contentAlignment = Alignment.Center
+            ) {
+                Canvas(modifier = Modifier.fillMaxSize()) {
+                    drawCircle(color = Color.White, radius = size.minDimension * 0.48f)
+                    drawCircle(
+                        color = MascotYellow,
+                        radius = size.minDimension * 0.48f,
+                        style = Stroke(
+                            width = 3.5.dp.toPx(),
+                            pathEffect = PathEffect.dashPathEffect(floatArrayOf(13f, 8f), 0f)
+                        )
+                    )
+                }
                 Box(
                     modifier = Modifier
-                        .size(84.dp)
-                        .bouncyClick(scaleDown = 0.92f, onClick = onClick),
-                    contentAlignment = Alignment.Center
+                        .size(74.dp)
+                        .shadow(6.dp, CircleShape, ambientColor = MascotYellow, spotColor = MascotYellow)
+                        .clip(CircleShape)
+                        .background(MascotYellowDark),
+                    contentAlignment = Alignment.TopCenter
                 ) {
-                    Canvas(modifier = Modifier.fillMaxSize()) {
-                        drawCircle(color = Color.White, radius = size.minDimension * 0.48f)
-                        drawCircle(
-                            color = MascotYellow,
-                            radius = size.minDimension * 0.48f,
-                            style = Stroke(
-                                width = 3.dp.toPx(),
-                                pathEffect = PathEffect.dashPathEffect(floatArrayOf(12f, 8f), 0f)
-                            )
-                        )
-                    }
                     Box(
                         modifier = Modifier
-                            .size(66.dp)
-                            .shadow(6.dp, CircleShape, ambientColor = MascotYellow, spotColor = MascotYellow)
+                            .fillMaxWidth()
+                            .height(70.dp)
                             .clip(CircleShape)
                             .background(MascotYellow),
                         contentAlignment = Alignment.Center
@@ -566,77 +764,95 @@ fun CleanStageNode(
                         Icon(
                             imageVector = Icons.Default.Star,
                             contentDescription = "Mulai",
-                            tint = CobaltBlue,
-                            modifier = Modifier.size(30.dp)
-                        )
-                    }
-                }
-
-                // Side Start Card ("MULAI / Tahap N · 5 mnt")
-                Surface(
-                    shape = RoundedCornerShape(16.dp),
-                    color = Color.White,
-                    shadowElevation = 4.dp,
-                    border = BorderStroke(1.dp, PathRibbonLavender),
-                    modifier = Modifier.bouncyClick(scaleDown = 0.95f, onClick = onClick)
-                ) {
-                    Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 9.dp)) {
-                        Text(
-                            text = "MULAI",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 12.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = CobaltBlue
-                        )
-                        Text(
-                            text = "Tahap ${stageIndex + 1} · 5 mnt",
-                            fontFamily = AppFontFamily,
-                            fontSize = 11.5.sp,
-                            fontWeight = FontWeight.Medium,
-                            color = MutedSlate
+                            tint = HaloOrange,
+                            modifier = Modifier.size(36.dp)
                         )
                     }
                 }
             }
+        }
 
-            isCompleted -> {
+        isCompleted -> {
+            Box(
+                modifier = modifier
+                    .size(CLEAN_NODE_SIZE)
+                    .shadow(6.dp, CircleShape, ambientColor = HaloOrange, spotColor = HaloOrange)
+                    .clip(CircleShape)
+                    .background(CobaltDark)
+                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                contentAlignment = Alignment.TopCenter
+            ) {
                 Box(
                     modifier = Modifier
-                        .size(56.dp)
-                        .shadow(6.dp, CircleShape, ambientColor = CobaltBlue, spotColor = CobaltBlue)
+                        .fillMaxWidth()
+                        .height(70.dp)
                         .clip(CircleShape)
-                        .background(CobaltBlue)
-                        .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                        .background(HaloOrange),
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(
                         imageVector = Icons.Default.Check,
                         contentDescription = "Selesai",
                         tint = Color.White,
-                        modifier = Modifier.size(26.dp)
+                        modifier = Modifier.size(32.dp)
                     )
                 }
             }
+        }
 
-            else -> {
-                Box(
-                    modifier = Modifier
-                        .size(54.dp)
-                        .shadow(2.dp, CircleShape)
-                        .clip(CircleShape)
-                        .background(Color.White)
-                        .border(1.5.dp, PathRibbonLavender, CircleShape)
-                        .bouncyClick(scaleDown = 0.92f, onClick = onClick),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Lock,
-                        contentDescription = "Terkunci",
-                        tint = MutedSlate,
-                        modifier = Modifier.size(22.dp)
-                    )
-                }
+        else -> {
+            Box(
+                modifier = modifier
+                    .size(CLEAN_NODE_SIZE)
+                    .shadow(3.dp, CircleShape)
+                    .clip(CircleShape)
+                    .background(Color.White)
+                    .border(2.dp, BorderSubtle, CircleShape)
+                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Lock,
+                    contentDescription = "Terkunci",
+                    tint = MutedSlate,
+                    modifier = Modifier.size(28.dp)
+                )
             }
+        }
+    }
+}
+
+/**
+ * Callout card ("MULAI / Tahap N · 5 mnt") positioned beside the active gold node without shifting its center!
+ */
+@Composable
+fun CleanActiveStartCallout(
+    stageIndex: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Surface(
+        shape = RoundedCornerShape(16.dp),
+        color = Color.White,
+        shadowElevation = 4.dp,
+        border = BorderStroke(1.2.dp, PathRibbonLavender),
+        modifier = modifier.bouncyClick(scaleDown = 0.95f, onClick = onClick)
+    ) {
+        Column(modifier = Modifier.padding(horizontal = 13.dp, vertical = 8.dp)) {
+            Text(
+                text = "MULAI",
+                fontFamily = NunitoFontFamily,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = HaloOrange
+            )
+            Text(
+                text = "Tahap ${stageIndex + 1} · 5 mnt",
+                fontFamily = AppFontFamily,
+                fontSize = 11.5.sp,
+                fontWeight = FontWeight.Medium,
+                color = MutedSlate
+            )
         }
     }
 }
