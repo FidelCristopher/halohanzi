@@ -1,5 +1,7 @@
 package com.example.chineselearning.ui.components
 
+import com.example.chineselearning.ui.theme.MutedSlate
+
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
@@ -984,4 +986,3 @@ fun CleanAwningPromptCard(
     }
 }
 
-val MutedSlate = Color(0xFF7B6B63)
