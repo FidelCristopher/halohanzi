@@ -14,10 +14,14 @@ import {
   BushSvg,
   EraIslandLandmarks,
   FlowerClusterSvg,
+  GrassTuftSvg,
   MiniCloudSvg,
+  PebbleClusterSvg,
   PineTreeSvg,
   SailboatSvg,
   SeaRockSvg,
+  SeagullSvg,
+  SteppingStonesSvg,
 } from './IslandPropsSvg';
 import { getExactEraOcean, getExactIslandTheme } from '../lib/islandThemes';
 
@@ -594,6 +598,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
                     scale={0.75}
                   />
                   <FlowerClusterSvg x={isl.cx - 12} y={isl.cy + 10} scale={0.85} />
+                  <GrassTuftSvg x={isl.cx + 8} y={isl.cy - 10} dark={theme.treeDark} scale={0.85} />
+                  <PebbleClusterSvg x={isl.cx - 2} y={isl.cy + 14} scale={0.8} />
                 </g>
               ) : null}
             </g>
@@ -615,33 +621,13 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
             { x: w * 0.08, y: h * 0.52 + (unit.unitNumber % 3) * 14 },
             { x: w * 0.13, y: h * 0.54 + (unit.unitNumber % 3) * 14 },
           ].map((b, bi) => (
-            <path
-              key={`bird-${bi}`}
-              d={`M ${b.x - 5} ${b.y - 1.5} Q ${b.x - 2} ${b.y - 4} ${b.x} ${b.y} Q ${b.x + 2} ${b.y - 4} ${b.x + 5} ${b.y - 1.5}`}
-              fill="none"
-              stroke="rgba(255,255,255,0.88)"
-              strokeWidth="1.6"
-              strokeLinecap="round"
-            />
+            <SeagullSvg key={`bird-${bi}`} x={b.x} y={b.y} scale={0.9} />
           ))}
 
           {/* 2. Wooden bridges & Stepping stones across open water */}
           {bridgeSegments.map((b, i) =>
             i % 2 === 1 ? (
-              <g key={`step-${i}`}>
-                {[1, 2, 3].map((s) => {
-                  const t = 0.34 + s * 0.11;
-                  const sx = b.p0.x + (b.p1.x - b.p0.x) * t;
-                  const sy = b.p0.y + (b.p1.y - b.p0.y) * t;
-                  return (
-                    <g key={s}>
-                      <ellipse cx={sx} cy={sy + 2} rx={8} ry={4} fill="rgba(10,50,77,0.25)" />
-                      <ellipse cx={sx} cy={sy} rx={7.5} ry={3.8} fill="#6F808D" />
-                      <ellipse cx={sx} cy={sy - 1.5} rx={6} ry={2.8} fill="#B5C4CF" />
-                    </g>
-                  );
-                })}
-              </g>
+              <SteppingStonesSvg key={`step-${i}`} from={b.p0} to={b.p1} />
             ) : (
               <g key={`br-${i}`}>
                 <line
