@@ -13,6 +13,9 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.unit.dp
+import com.example.chineselearning.ui.theme.CobaltCanvas
+import com.example.chineselearning.ui.theme.CobaltLavenderPath
+import com.example.chineselearning.ui.theme.CobaltLavenderSoft
 import com.example.chineselearning.ui.theme.OceanMistMid
 import com.example.chineselearning.ui.theme.OceanSkyTop
 
@@ -28,11 +31,10 @@ fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
             val h = size.height
             val skyBrush = Brush.verticalGradient(
                 colorStops = arrayOf(
-                    0.0f to OceanSkyTop,
-                    0.26f to OceanMistMid,
-                    0.58f to Color(0xFFF2FAFF),
-                    0.86f to Color.White,
-                    1.0f to Color.White.copy(alpha = 0f)
+                    0.0f to CobaltLavenderPath,
+                    0.30f to CobaltLavenderSoft,
+                    0.65f to CobaltCanvas,
+                    1.0f to CobaltCanvas.copy(alpha = 0f)
                 )
             )
             val sunCenter = Offset(w * 0.64f, h * 0.14f)

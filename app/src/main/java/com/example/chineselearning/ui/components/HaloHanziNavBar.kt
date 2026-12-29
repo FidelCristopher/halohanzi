@@ -1,10 +1,15 @@
 package com.example.chineselearning.ui.components
 
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandHorizontally
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkHorizontally
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -20,9 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.scale
 import androidx.compose.ui.draw.shadow
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -31,10 +34,10 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.ui.theme.*
 
-// Island Archipelago Azure Floating Pill Navigation Palette (Harmonized with HomeScreen)
-private val ActiveNavColor = OceanDeepNav
-private val InactiveNavColor = Color(0xFF64748B)
-private val FloatingBorderColor = OceanNavBorder
+// Clean Cobalt Indigo Floating Pill Navigation Palette (100% Reference Parity)
+private val ActivePillColor = CobaltPrimary          // #4E62EA
+private val InactiveIconColor = Color(0xFF334155)    // Minimalist dark slate outline
+private val FloatingBorderColor = Color(0xFFE8ECF7)
 
 data class NavTabItem(
     val title: String,
@@ -81,129 +84,113 @@ fun HaloHanziNavBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 16.dp, vertical = 10.dp),
+            .padding(horizontal = 16.dp, vertical = 12.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating white pill surface with subtle ocean-tinted ambient shadow
+        // Floating white pill surface (RoundedCornerShape(32.dp)) with soft ambient shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
                     elevation = 16.dp,
-                    shape = RoundedCornerShape(28.dp),
-                    spotColor = Color(0x220C4A6E),
-                    ambientColor = Color(0x100C4A6E)
+                    shape = RoundedCornerShape(32.dp),
+                    spotColor = Color(0x1F181A2A),
+                    ambientColor = Color(0x10181A2A)
                 ),
-            shape = RoundedCornerShape(28.dp),
-            color = BotanicalSurface,
+            shape = RoundedCornerShape(32.dp),
+            color = Color.White,
             border = BorderStroke(1.dp, FloatingBorderColor)
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 6.dp, vertical = 6.dp)
-                    .height(60.dp),
-                horizontalArrangement = Arrangement.SpaceAround,
+                    .padding(horizontal = 8.dp, vertical = 8.dp)
+                    .height(52.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 tabs.forEachIndexed { index, tab ->
                     val isSelected = selectedTab == index
                     val interactionSource = remember { MutableInteractionSource() }
 
-                    val iconScale by animateFloatAsState(
-                        targetValue = if (isSelected) 1.12f else 1.0f,
-                        animationSpec = spring(
-                            dampingRatio = Spring.DampingRatioMediumBouncy,
-                            stiffness = Spring.StiffnessLow
-                        ),
-                        label = "iconScale"
+                    val bgColor by animateColorAsState(
+                        targetValue = if (isSelected) ActivePillColor else Color.Transparent,
+                        animationSpec = tween(durationMillis = 220),
+                        label = "navPillBg"
                     )
 
-                    val pillAlpha by animateFloatAsState(
-                        targetValue = if (isSelected) 1f else 0f,
-                        animationSpec = tween(durationMillis = 200),
-                        label = "pillAlpha"
+                    val contentTint by animateColorAsState(
+                        targetValue = if (isSelected) Color.White else InactiveIconColor,
+                        animationSpec = tween(durationMillis = 220),
+                        label = "navIconTint"
                     )
 
-                    val activeColor by animateColorAsState(
-                        targetValue = if (isSelected) ActiveNavColor else InactiveNavColor,
-                        animationSpec = tween(durationMillis = 200),
-                        label = "activeColor"
-                    )
-
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center,
+                    Box(
+                        contentAlignment = Alignment.Center,
                         modifier = Modifier
-                            .weight(1f)
-                            .fillMaxHeight()
-                            .clip(RoundedCornerShape(22.dp))
+                            .clip(RoundedCornerShape(999.dp))
+                            .background(bgColor)
                             .clickable(
                                 interactionSource = interactionSource,
                                 indication = null,
                                 onClick = { onTabSelected(index) }
                             )
-                            .padding(vertical = 2.dp)
-                    ) {
-                        Box(
-                            contentAlignment = Alignment.Center,
-                            modifier = Modifier
-                                .height(30.dp)
-                                .width(50.dp)
-                        ) {
-                            if (pillAlpha > 0.01f) {
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxSize()
-                                        .clip(RoundedCornerShape(15.dp))
-                                        .background(
-                                            Brush.verticalGradient(
-                                                listOf(
-                                                    OceanSkyTop.copy(alpha = 0.72f * pillAlpha),
-                                                    OceanSoftBg.copy(alpha = 0.92f * pillAlpha)
-                                                )
-                                            )
-                                        )
-                                        .border(
-                                            width = 1.dp,
-                                            color = OceanSoftBorder.copy(alpha = 0.8f * pillAlpha),
-                                            shape = RoundedCornerShape(15.dp)
-                                        )
+                            .animateContentSize(
+                                animationSpec = spring(
+                                    dampingRatio = Spring.DampingRatioNoBouncy,
+                                    stiffness = Spring.StiffnessMedium
                                 )
+                            )
+                            .padding(
+                                horizontal = if (isSelected) 16.dp else 12.dp,
+                                vertical = 10.dp
+                            )
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.Center
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    painter = painterResource(
+                                        if (isSelected) tab.selectedIconRes else tab.unselectedIconRes
+                                    ),
+                                    contentDescription = tab.title,
+                                    tint = contentTint,
+                                    modifier = Modifier.size(if (isSelected) 20.dp else 22.dp)
+                                )
+
+                                if (tab.hasNotificationDot) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(8.dp)
+                                            .align(Alignment.TopEnd)
+                                            .offset(x = 2.dp, y = (-2).dp)
+                                            .clip(CircleShape)
+                                            .background(RubyCoral)
+                                            .border(1.5.dp, Color.White, CircleShape)
+                                    )
+                                }
                             }
 
-                            Icon(
-                                painter = painterResource(if (isSelected) tab.selectedIconRes else tab.unselectedIconRes),
-                                contentDescription = tab.title,
-                                tint = activeColor,
-                                modifier = Modifier
-                                    .size(23.dp)
-                                    .scale(iconScale)
-                            )
-
-                            if (tab.hasNotificationDot) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(9.dp)
-                                        .align(Alignment.TopEnd)
-                                        .offset(x = (-7).dp, y = 1.dp)
-                                        .clip(CircleShape)
-                                        .background(RubyCoral)
-                                        .border(1.5.dp, Color.White, CircleShape)
-                                )
+                            AnimatedVisibility(
+                                visible = isSelected,
+                                enter = fadeIn(tween(180)) + expandHorizontally(tween(220)),
+                                exit = fadeOut(tween(120)) + shrinkHorizontally(tween(180))
+                            ) {
+                                Row {
+                                    Spacer(modifier = Modifier.width(7.dp))
+                                    Text(
+                                        text = tab.title,
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 13.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        color = Color.White,
+                                        maxLines = 1
+                                    )
+                                }
                             }
                         }
-
-                        Spacer(modifier = Modifier.height(3.dp))
-
-                        Text(
-                            text = tab.title,
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 11.sp,
-                            fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
-                            color = activeColor,
-                            letterSpacing = 0.2.sp
-                        )
                     }
                 }
             }

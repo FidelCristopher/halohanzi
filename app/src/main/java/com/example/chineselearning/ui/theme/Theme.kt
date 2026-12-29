@@ -7,37 +7,37 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
-    primary = LeafGreen,
+    primary = CobaltPrimary,
     onPrimary = Color.White,
-    primaryContainer = LeafSoftBg,
-    onPrimaryContainer = ForestBanner,
-    secondary = ForestBanner,
-    onSecondary = Color.White,
-    secondaryContainer = BotanicalMintMid,
-    onSecondaryContainer = ForestDeep,
-    tertiary = GoldChest,
-    background = BotanicalCanvas,
+    primaryContainer = CobaltLavenderSoft,
+    onPrimaryContainer = CobaltPrimary,
+    secondary = CobaltAccentPink,
+    onSecondary = CobaltDarkInk,
+    secondaryContainer = CobaltLavenderPath,
+    onSecondaryContainer = CobaltDarkInk,
+    tertiary = CobaltAccentGold,
+    background = CobaltCanvas,
     surface = BotanicalSurface,
-    onBackground = DeepNavy,
-    onSurface = DeepNavy,
-    outline = BotanicalBorder
+    onBackground = CobaltDarkInk,
+    onSurface = CobaltDarkInk,
+    outline = CobaltBorder
 )
 
 private val DarkColorScheme = darkColorScheme(
-    primary = LeafGreenBright,
+    primary = CobaltPrimary,
     onPrimary = Color.White,
-    primaryContainer = LeafSoftBg,
-    onPrimaryContainer = ForestBanner,
-    secondary = ForestRich,
-    onSecondary = Color.White,
-    secondaryContainer = BotanicalMintMid,
-    onSecondaryContainer = ForestDeep,
-    tertiary = GoldChest,
-    background = BotanicalCanvas,
+    primaryContainer = CobaltLavenderSoft,
+    onPrimaryContainer = CobaltPrimary,
+    secondary = CobaltAccentPink,
+    onSecondary = CobaltDarkInk,
+    secondaryContainer = CobaltLavenderPath,
+    onSecondaryContainer = CobaltDarkInk,
+    tertiary = CobaltAccentGold,
+    background = CobaltCanvas,
     surface = BotanicalSurface,
-    onBackground = DeepNavy,
-    onSurface = DeepNavy,
-    outline = BotanicalBorder
+    onBackground = CobaltDarkInk,
+    onSurface = CobaltDarkInk,
+    outline = CobaltBorder
 )
 
 @Composable

@@ -560,7 +560,7 @@ fun ProfileScreen() {
                                         color = if (isSelected) OceanDeepNav else LightSlate,
                                         border = BorderStroke(
                                             width = if (isSelected) 1.5.dp else 1.dp,
-                                            color = if (isSelected) Color(0xFF0A3854) else OceanNavBorder
+                                            color = if (isSelected) CobaltPrimaryDark else OceanNavBorder
                                         ),
                                         modifier = Modifier
                                             .weight(1f)
@@ -694,7 +694,7 @@ private fun ProfileHeaderCard(
                 .fillMaxWidth()
                 .background(
                     Brush.linearGradient(
-                        colors = listOf(Color(0xFF0A3854), OceanDeepNav, OceanAccent)
+                        colors = listOf(CobaltPrimaryDark, CobaltPrimary, Color(0xFF6376F2))
                     )
                 )
                 .padding(18.dp)
