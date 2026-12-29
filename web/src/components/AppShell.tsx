@@ -26,22 +26,27 @@ export const AppShell: React.FC<AppShellProps> = ({
   children,
 }) => {
   return (
-    <div className="min-h-screen flex flex-col bg-[#FFFDF8] text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#F8FBF5] text-[#142812]">
       {/* Main Content Area — 100% Full-Width without Left Sidebar */}
       <main
         className={`flex-1 min-w-0 pb-28 ${
-          fullBleed ? 'w-full' : 'max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-8'
+          fullBleed ? 'w-full' : 'max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3.5 pb-28'
         }`}
       >
         {children}
       </main>
 
-      {/* Floating Rounded Pill Bottom Navigation — All Screen Sizes (HP, Tablet, Laptop) */}
+      {/* HaloHanziNavBar — Exact 1-to-1 APK Floating White Pill (28px radius, OceanNavBorder #CCE7F5) */}
       <nav
         aria-label="Navigasi Bawah"
-        className="fixed bottom-0 inset-x-0 z-40 px-3 pb-safe pt-2 pointer-events-none"
+        className="fixed bottom-0 inset-x-0 z-40 px-4 pb-2.5 pt-2 pointer-events-none"
       >
-        <div className="pointer-events-auto max-w-md mx-auto bg-white/95 backdrop-blur-md border border-sky-100 shadow-lg shadow-sky-900/10 rounded-full px-2 py-1.5 flex items-center justify-around">
+        <div
+          className="pointer-events-auto max-w-md mx-auto bg-white border border-[#CCE7F5] rounded-[28px] px-1.5 py-1.5 h-[72px] flex items-center justify-around"
+          style={{
+            boxShadow: '0 8px 24px rgba(12, 74, 110, 0.14), 0 2px 6px rgba(12, 74, 110, 0.06)',
+          }}
+        >
           {NAV_ITEMS.map(({ id, label, icon: Icon }) => {
             const active = activeTab === id;
             return (
@@ -49,12 +54,37 @@ export const AppShell: React.FC<AppShellProps> = ({
                 key={id}
                 type="button"
                 onClick={() => onSelectTab(id)}
-                className={`flex flex-col items-center justify-center gap-0.5 px-3.5 py-1.5 rounded-full transition-all ${
-                  active ? 'bg-[#E0F2FE] text-[#0284C7]' : 'text-slate-500 hover:text-slate-800'
-                }`}
+                className="flex-1 h-full flex flex-col items-center justify-center rounded-[22px] transition-all select-none"
               >
-                <Icon className={`w-5 h-5 ${active ? 'stroke-[2.3]' : 'stroke-[1.8]'}`} />
-                <span className={`text-[11px] leading-tight ${active ? 'font-bold' : 'font-medium'}`}>
+                {/* Icon pill: 50x30px rounded-[15px] with OceanSkyTop -> OceanSoftBg gradient */}
+                <div
+                  className={`w-[50px] h-[30px] rounded-[15px] flex items-center justify-center transition-all duration-200 ${
+                    active
+                      ? 'border border-[#7DD3FC]/80'
+                      : 'border border-transparent'
+                  }`}
+                  style={
+                    active
+                      ? {
+                          background:
+                            'linear-gradient(180deg, rgba(186,230,253,0.72) 0%, rgba(224,242,254,0.92) 100%)',
+                        }
+                      : undefined
+                  }
+                >
+                  <Icon
+                    className={`w-[22px] h-[22px] transition-transform duration-200 ${
+                      active
+                        ? 'text-[#0C4A6E] scale-[1.12] stroke-[2.3]'
+                        : 'text-[#64748B] scale-100 stroke-[1.8]'
+                    }`}
+                  />
+                </div>
+                <span
+                  className={`mt-[3px] text-[11px] leading-tight tracking-[0.2px] transition-colors duration-200 ${
+                    active ? 'font-bold text-[#0C4A6E]' : 'font-medium text-[#64748B]'
+                  }`}
+                >
                   {label}
                 </span>
               </button>
