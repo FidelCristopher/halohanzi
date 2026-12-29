@@ -36,7 +36,6 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -77,11 +76,6 @@ fun StoryListScreen(
     onSearchQueryChange: (String) -> Unit = {},
     onSelectStory: (Story) -> Unit
 ) {
-    val context = LocalContext.current
-    val branchMascotResId = remember(context) {
-        val id = context.resources.getIdentifier("mascot_red_panda_branch", "drawable", context.packageName)
-        if (id != 0) id else R.drawable.mascot_red_panda
-    }
     val coroutineScope = rememberCoroutineScope()
     val allStories = LearningRepository.stories
     val totalXp = remember(LearningRepository.stageProgress.size) {
@@ -300,12 +294,12 @@ fun StoryListScreen(
                     }
                     Spacer(modifier = Modifier.width(8.dp))
                     Image(
-                        painter = painterResource(id = branchMascotResId),
+                        painter = painterResource(id = R.drawable.mascot_red_panda_branch),
                         contentDescription = "Maskot Red Panda di Dahan",
                         contentScale = ContentScale.Fit,
                         modifier = Modifier
-                            .width(148.dp)
-                            .height(96.dp)
+                            .width(152.dp)
+                            .height(98.dp)
                     )
                 }
             }
