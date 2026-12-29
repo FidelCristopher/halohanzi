@@ -447,7 +447,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   }, [unit.unitNumber, unit.stages, safeNodeCount]);
 
   return (
-    <section className="relative w-full overflow-x-clip flex flex-col items-center">
+    <section className="relative w-full flex flex-col items-center">
       {/* 3D IslandChapterSignboard (Exact 1-to-1 APK: Centered, 4px Dark Green Rim, Cream #FBFCEB, 4 Gold Corner Dots) */}
       <div className="relative z-20 mx-auto w-[88%] max-w-[356px] -mb-10">
         {/* Biome Roof Ornament: Pagoda curved eaves (HSK 3) or Snow cap (HSK 1 alpine) */}
@@ -551,7 +551,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
       <div className="relative w-full" style={{ height: `${h}px` }}>
         <svg
           viewBox={`0 0 ${w} ${h}`}
-          className="absolute inset-0 w-full h-full"
+          overflow="visible"
+          className="absolute inset-0 w-full h-full overflow-visible"
         >
           {/* 1. Render all 2.5D layered islands */}
           {islands.map((isl, idx) => (
