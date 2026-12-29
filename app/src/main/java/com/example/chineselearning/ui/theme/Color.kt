@@ -2,22 +2,44 @@ package com.example.chineselearning.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// HaloHanzi Fresh Botanical Lime-Forest Green Theme Palette
-val BotanicalLimeTop = Color(0xFFD9F3A8)       // Soft lime-mint top ambient sky glow
-val BotanicalMintMid = Color(0xFFEBF8CE)       // Soft transitional mint-lime mist
-val BotanicalCanvas = Color(0xFFF8FBF5)        // Clean luminous botanical off-white body
-val BotanicalSurface = Color(0xFFFFFFFF)       // Crisp frosted white card surface
-val BotanicalBorder = Color(0xFFDCECD2)        // Delicate botanical sage hairline border
-val BotanicalCloudTint = Color(0xFFFFFFFF)     // Soft ambient cloud silhouette tint
+// Clean Cobalt Indigo Redesign Palette (100% Reference Parity)
+val CobaltPrimary = Color(0xFF4E62EA)          // Primary vibrant Cobalt Indigo
+val CobaltPrimaryDark = Color(0xFF3A4CD4)      // Deeper Cobalt Indigo for gradients/rims
+val CobaltDark = CobaltPrimaryDark             // Exact Designer token alias
+val CobaltPill = Color(0xFF6B7DF0)             // Soft Cobalt pill surface on primary header
+val CobaltCanvas = Color(0xFFF7F8FC)           // Ultra-clean off-white lavender-tinted canvas
+val CanvasOffWhite = CobaltCanvas              // Exact Designer token alias
+val CobaltLavenderPath = Color(0xFFE4E7FB)     // Soft lavender path & pill surface
+val LavenderPath = CobaltLavenderPath          // Exact Designer token alias
+val SceneCardBg = Color(0xFFDDE2FC)            // Exercise scene card lavender backdrop
+val CobaltLavenderSoft = Color(0xFFEEF0FD)     // Lighter lavender container tint
+val CobaltBorder = Color(0xFFE5E7F0)           // Crisp subtle card hairline border
+val BorderSubtle = CobaltBorder                // Exact Designer token alias
+val CobaltAccentGold = Color(0xFFFFD84D)       // Playful gold accent (stars, XP, streaks)
+val AccentGold = CobaltAccentGold              // Exact Designer token alias
+val CobaltAccentPink = Color(0xFFF3B7F5)       // Soft pastel pink accent (unit pill, badges)
+val SoftPink = CobaltAccentPink                // Exact Designer token alias
+val CobaltDarkInk = Color(0xFF181A2A)          // Deep crisp dark ink for headlines & Hanzi
+val DarkInk = CobaltDarkInk                    // Exact Designer token alias
+val CobaltMuted = Color(0xFF7B819A)            // Clean muted slate for subtitles & pinyin
+val MutedSlate = CobaltMuted                   // Exact Designer token alias
 
-// Island Archipelago Azure Ocean Theme Palette (Harmonized Nav & Secondary Screen Headers)
-val OceanSkyTop = Color(0xFFBAE6FD)            // Sunlit azure ocean top glow matching Home ocean (#29ACE6/#56C9F5)
-val OceanMistMid = Color(0xFFE0F2FE)           // Soft transitional azure sky mist
-val OceanDeepNav = Color(0xFF0C4A6E)           // Deep ocean navy anchor for active nav icons & labels
-val OceanAccent = Color(0xFF0284C7)            // Vibrant ocean azure accent
-val OceanSoftBg = Color(0xFFE0F2FE)            // Soft azure pill background
-val OceanSoftBorder = Color(0xFF7DD3FC)        // Crisp sky-azure pill outline
-val OceanNavBorder = Color(0xFFCCE7F5)         // Delicate azure hairline border for floating bars
+// HaloHanzi Shared Surface & Canvas Aliases (Harmonized to Clean Cobalt Indigo)
+val BotanicalLimeTop = Color(0xFFE4E7FB)       // Soft lavender top ambient glow
+val BotanicalMintMid = Color(0xFFEEF0FD)       // Soft transitional lavender mist
+val BotanicalCanvas = CobaltCanvas             // Clean #F7F8FC body canvas
+val BotanicalSurface = Color(0xFFFFFFFF)       // Crisp white card surface
+val BotanicalBorder = CobaltBorder             // Delicate hairline border
+val BotanicalCloudTint = Color(0xFFFFFFFF)     // Soft ambient tint
+
+// Primary Indigo/Azure Semantic Tokens (Harmonized Nav & Secondary Screen Headers)
+val OceanSkyTop = CobaltLavenderPath           // #E4E7FB top glow
+val OceanMistMid = CobaltLavenderSoft          // #EEF0FD soft mist
+val OceanDeepNav = CobaltPrimary               // #4E62EA primary Cobalt Indigo anchor
+val OceanAccent = CobaltPrimary                // #4E62EA primary accent
+val OceanSoftBg = CobaltLavenderSoft           // #EEF0FD soft pill background
+val OceanSoftBorder = Color(0xFFC7CEFA)        // Soft indigo pill outline
+val OceanNavBorder = CobaltBorder              // Delicate hairline border for floating bars
 
 // Deep Forest Green (Chapter Banners, Hero Cards, Active Navigation)
 val ForestDeep = Color(0xFF1A3B12)             // Deep forest anchor
@@ -109,10 +131,10 @@ val SoftAmber = Color(0xFFFEF3C7)
 val RubyCoral = Color(0xFFF43F5E)
 val SoftRuby = Color(0xFFFFE4E6)
 
-val DeepNavy = Color(0xFF142812)               // Deep botanical charcoal-forest for crisp readability
-val SlateGray = Color(0xFF5D6E5B)              // Harmonized botanical slate gray
-val LightSlate = Color(0xFFF1F6EE)             // Soft botanical neutral fill
-val BorderGray = Color(0xFFDFE8DA)             // Soft botanical neutral divider
+val DeepNavy = CobaltDarkInk                   // #181A2A deep dark ink for crisp readability
+val SlateGray = CobaltMuted                    // #7B819A harmonized muted slate
+val LightSlate = CobaltLavenderSoft            // #EEF0FD soft neutral fill
+val BorderGray = CobaltBorder                  // #E2E6F3 soft neutral divider
 
 val CardBg = BotanicalSurface
 val AppBg = BotanicalCanvas

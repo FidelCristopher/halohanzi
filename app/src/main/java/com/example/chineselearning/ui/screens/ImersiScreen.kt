@@ -214,7 +214,7 @@ private fun ImmersionCatalogView(
                     .fillMaxWidth()
                     .shadow(elevation = 6.dp, shape = RoundedCornerShape(24.dp), spotColor = OceanDeepNav.copy(alpha = 0.25f))
                     .clip(RoundedCornerShape(24.dp))
-                    .background(ForestRim)
+                    .background(CobaltPrimaryDark)
             ) {
                 Column(
                     modifier = Modifier
@@ -223,7 +223,7 @@ private fun ImmersionCatalogView(
                         .clip(RoundedCornerShape(24.dp))
                         .background(
                             Brush.horizontalGradient(
-                                colors = listOf(Color(0xFF0A3854), OceanDeepNav, OceanAccent)
+                                colors = listOf(CobaltPrimaryDark, CobaltPrimary, Color(0xFF6376F2))
                             )
                         )
                         .padding(horizontal = 20.dp, vertical = 18.dp)
