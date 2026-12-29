@@ -1,0 +1,2702 @@
+[
+  {
+    "id": 1,
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "category": "Kata Kerja",
+    "meaning": "mencintai / cinta",
+    "id_meaning": "mencintai / cinta",
+    "en": "to love"
+  },
+  {
+    "id": 2,
+    "hanzi": "八",
+    "pinyin": "bā",
+    "category": "Angka",
+    "meaning": "delapan",
+    "id_meaning": "delapan",
+    "en": "eight"
+  },
+  {
+    "id": 3,
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "category": "Kata Benda",
+    "meaning": "ayah / papa",
+    "id_meaning": "ayah / papa",
+    "en": "dad"
+  },
+  {
+    "id": 4,
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "category": "Partikel",
+    "meaning": "partikel saran / ajakan",
+    "id_meaning": "partikel saran / ajakan",
+    "en": "particle indicating suggestion, confirmation, or hesitation"
+  },
+  {
+    "id": 5,
+    "hanzi": "白天",
+    "pinyin": "báitiān",
+    "category": "Kata Benda",
+    "meaning": "siang hari",
+    "id_meaning": "siang hari",
+    "en": "daytime"
+  },
+  {
+    "id": 6,
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "category": "Angka",
+    "meaning": "seratus / ratus",
+    "id_meaning": "seratus / ratus",
+    "en": "hundred"
+  },
+  {
+    "id": 7,
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "category": "Angka / （adverb）",
+    "meaning": "setengah / separuh",
+    "id_meaning": "setengah / separuh",
+    "en": "half; (half, semi-)"
+  },
+  {
+    "id": 8,
+    "hanzi": "包子",
+    "pinyin": "bāozi",
+    "category": "Kata Benda",
+    "meaning": "bakpao / roti kukus isi",
+    "id_meaning": "bakpao / roti kukus isi",
+    "en": "steamed stuffed bun"
+  },
+  {
+    "id": 9,
+    "hanzi": "杯子",
+    "pinyin": "bēizi",
+    "category": "Kata Benda",
+    "meaning": "cangkir / gelas",
+    "id_meaning": "cangkir / gelas",
+    "en": "cup, glass"
+  },
+  {
+    "id": 10,
+    "hanzi": "本",
+    "pinyin": "běn",
+    "category": "Satuan",
+    "meaning": "buku / jilid (kata bantu)",
+    "id_meaning": "buku / jilid (kata bantu)",
+    "en": "measure word for books"
+  },
+  {
+    "id": 11,
+    "hanzi": "边",
+    "pinyin": "biān",
+    "category": "Kata Benda / Akhiran",
+    "meaning": "sisi / samping",
+    "id_meaning": "sisi / samping",
+    "en": "side; suffix indicating direction"
+  },
+  {
+    "id": 12,
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "category": "Kata Benda / Kata Kerja",
+    "meaning": "sakit / penyakit",
+    "id_meaning": "sakit / penyakit",
+    "en": "illness, disease; to be ill"
+  },
+  {
+    "id": 13,
+    "hanzi": "不",
+    "pinyin": "bù",
+    "category": "Kata Keterangan",
+    "meaning": "tidak / bukan",
+    "id_meaning": "tidak / bukan",
+    "en": "not, no"
+  },
+  {
+    "id": 14,
+    "hanzi": "不客气",
+    "pinyin": "bú kèqi",
+    "category": "Kosakata",
+    "meaning": "sama-sama / kembali",
+    "id_meaning": "sama-sama / kembali",
+    "en": "you’re welcome"
+  },
+  {
+    "id": 15,
+    "hanzi": "不要",
+    "pinyin": "búyào",
+    "category": "Kata Keterangan",
+    "meaning": "jangan / tidak mau",
+    "id_meaning": "jangan / tidak mau",
+    "en": "don’t, not want"
+  },
+  {
+    "id": 16,
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "category": "Kata Benda",
+    "meaning": "sayur / hidangan masakan",
+    "id_meaning": "sayur / hidangan masakan",
+    "en": "vegetable, dish"
+  },
+  {
+    "id": 17,
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "category": "Kata Benda",
+    "meaning": "teh",
+    "id_meaning": "teh",
+    "en": "tea"
+  },
+  {
+    "id": 18,
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "category": "Kata Kerja",
+    "meaning": "menyanyi",
+    "id_meaning": "menyanyi",
+    "en": "to sing"
+  },
+  {
+    "id": 19,
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "category": "Kata Benda",
+    "meaning": "supermarket",
+    "id_meaning": "supermarket",
+    "en": "supermarket"
+  },
+  {
+    "id": 20,
+    "hanzi": "车",
+    "pinyin": "chē",
+    "category": "Kata Benda",
+    "meaning": "kendaraan / mobil",
+    "id_meaning": "kendaraan / mobil",
+    "en": "vehicle, car"
+  },
+  {
+    "id": 21,
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "category": "Kata Kerja",
+    "meaning": "makan",
+    "id_meaning": "makan",
+    "en": "to eat"
+  },
+  {
+    "id": 22,
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "category": "Kata Benda",
+    "meaning": "taksi",
+    "id_meaning": "taksi",
+    "en": "taxi"
+  },
+  {
+    "id": 23,
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "category": "Kata Kerja",
+    "meaning": "dipakai",
+    "id_meaning": "dipakai",
+    "en": "to wear"
+  },
+  {
+    "id": 24,
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "category": "Kosakata",
+    "meaning": "melakukan panggilan telepon",
+    "id_meaning": "melakukan panggilan telepon",
+    "en": "to make a phone call"
+  },
+  {
+    "id": 25,
+    "hanzi": "大",
+    "pinyin": "dà",
+    "category": "Kata Sifat",
+    "meaning": "besar",
+    "id_meaning": "besar",
+    "en": "big"
+  },
+  {
+    "id": 26,
+    "hanzi": "大家",
+    "pinyin": "dàjiā",
+    "category": "Kata Ganti",
+    "meaning": "semua orang",
+    "id_meaning": "semua orang",
+    "en": "everyone"
+  },
+  {
+    "id": 27,
+    "hanzi": "大学",
+    "pinyin": "dàxué",
+    "category": "Kata Benda",
+    "meaning": "universitas",
+    "id_meaning": "universitas",
+    "en": "university"
+  },
+  {
+    "id": 28,
+    "hanzi": "大学生",
+    "pinyin": "dàxuéshēng",
+    "category": "Kata Benda",
+    "meaning": "mahasiswa",
+    "id_meaning": "mahasiswa",
+    "en": "university student"
+  },
+  {
+    "id": 29,
+    "hanzi": "到",
+    "pinyin": "dào",
+    "category": "Kata Kerja",
+    "meaning": "tiba / sampai",
+    "id_meaning": "tiba / sampai",
+    "en": "to arrive"
+  },
+  {
+    "id": 30,
+    "hanzi": "的",
+    "pinyin": "de",
+    "category": "Partikel",
+    "meaning": "partikel kepemilikan (milik/yang)",
+    "id_meaning": "partikel kepemilikan (milik/yang)",
+    "en": "possessive or modifying particle"
+  },
+  {
+    "id": 31,
+    "hanzi": "第",
+    "pinyin": "dì",
+    "category": "Awalan",
+    "meaning": "awalan untuk bilangan urut",
+    "id_meaning": "awalan untuk bilangan urut",
+    "en": "prefix for ordinal numbers"
+  },
+  {
+    "id": 32,
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "category": "Kata Benda",
+    "meaning": "adik laki-laki",
+    "id_meaning": "adik laki-laki",
+    "en": "younger brother"
+  },
+  {
+    "id": 33,
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "category": "Satuan / （noun）",
+    "meaning": "jam (pukul) / titik / sedikit",
+    "id_meaning": "jam (pukul) / titik / sedikit",
+    "en": "measure word for small round things; (point, dot)"
+  },
+  {
+    "id": 34,
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "category": "Kata Benda",
+    "meaning": "berbelanja, menyimpan",
+    "id_meaning": "berbelanja, menyimpan",
+    "en": "shop, store"
+  },
+  {
+    "id": 35,
+    "hanzi": "电话",
+    "pinyin": "diànhuà",
+    "category": "Kata Benda",
+    "meaning": "telepon, panggilan telepon",
+    "id_meaning": "telepon, panggilan telepon",
+    "en": "telephone, phone call"
+  },
+  {
+    "id": 36,
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "category": "Kata Benda",
+    "meaning": "komputer",
+    "id_meaning": "komputer",
+    "en": "computer"
+  },
+  {
+    "id": 37,
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "category": "Kata Benda",
+    "meaning": "televisi",
+    "id_meaning": "televisi",
+    "en": "television"
+  },
+  {
+    "id": 38,
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "category": "Kata Benda",
+    "meaning": "film / bioskop",
+    "id_meaning": "film / bioskop",
+    "en": "movie, film"
+  },
+  {
+    "id": 39,
+    "hanzi": "电影院",
+    "pinyin": "diànyǐngyuàn",
+    "category": "Kata Benda",
+    "meaning": "bioskop",
+    "id_meaning": "bioskop",
+    "en": "cinema"
+  },
+  {
+    "id": 40,
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "category": "Kata Benda",
+    "meaning": "barang / benda",
+    "id_meaning": "barang / benda",
+    "en": "thing, object"
+  },
+  {
+    "id": 41,
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "category": "Kata Keterangan",
+    "meaning": "semua / seluruhnya",
+    "id_meaning": "semua / seluruhnya",
+    "en": "all, both"
+  },
+  {
+    "id": 42,
+    "hanzi": "读",
+    "pinyin": "dú",
+    "category": "Kata Kerja",
+    "meaning": "membaca",
+    "id_meaning": "membaca",
+    "en": "to read"
+  },
+  {
+    "id": 43,
+    "hanzi": "读书",
+    "pinyin": "dúshū",
+    "category": "Kata Kerja",
+    "meaning": "membaca buku",
+    "id_meaning": "membaca buku",
+    "en": "to read a book"
+  },
+  {
+    "id": 44,
+    "hanzi": "对",
+    "pinyin": "duì",
+    "category": "Kata Sifat / Kata Depan / （verb / classifier）",
+    "meaning": "benar / terhadap",
+    "id_meaning": "benar / terhadap",
+    "en": "correct, right; to, toward, for; (to treat; pair)"
+  },
+  {
+    "id": 45,
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "category": "Kata Kerja",
+    "meaning": "maaf",
+    "id_meaning": "maaf",
+    "en": "sorry"
+  },
+  {
+    "id": 46,
+    "hanzi": "多",
+    "pinyin": "duō",
+    "category": "Kata Sifat / Kata Kerja / Kata Ganti / （number / adverb）",
+    "meaning": "banyak",
+    "id_meaning": "banyak",
+    "en": "many, much; to have more; how many, how much; (more, over)"
+  },
+  {
+    "id": 47,
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "category": "Kata Ganti",
+    "meaning": "berapa",
+    "id_meaning": "berapa",
+    "en": "how many, how much"
+  },
+  {
+    "id": 48,
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "category": "Kata Benda",
+    "meaning": "anak laki-laki",
+    "id_meaning": "anak laki-laki",
+    "en": "son"
+  },
+  {
+    "id": 49,
+    "hanzi": "二",
+    "pinyin": "èr",
+    "category": "Angka",
+    "meaning": "dua",
+    "id_meaning": "dua",
+    "en": "two"
+  },
+  {
+    "id": 50,
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "category": "Kata Benda",
+    "meaning": "nasi, makan",
+    "id_meaning": "nasi, makan",
+    "en": "cooked rice, meal"
+  },
+  {
+    "id": 51,
+    "hanzi": "饭店",
+    "pinyin": "fàndiàn",
+    "category": "Kata Benda",
+    "meaning": "restoran / hotel",
+    "id_meaning": "restoran / hotel",
+    "en": "restaurant"
+  },
+  {
+    "id": 52,
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "category": "Kata Benda",
+    "meaning": "ruang",
+    "id_meaning": "ruang",
+    "en": "room"
+  },
+  {
+    "id": 53,
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "category": "Kata Keterangan",
+    "meaning": "sangat, sangat",
+    "id_meaning": "sangat, sangat",
+    "en": "very, extremely"
+  },
+  {
+    "id": 54,
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "category": "Kata Benda",
+    "meaning": "pesawat terbang",
+    "id_meaning": "pesawat terbang",
+    "en": "airplane"
+  },
+  {
+    "id": 55,
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "category": "Satuan / （verb / noun）",
+    "meaning": "menit; (untuk membagi, memisahkan; komponen, bagian)",
+    "id_meaning": "menit; (untuk membagi, memisahkan; komponen, bagian)",
+    "en": "minute; (to divide, to separate; component, part)"
+  },
+  {
+    "id": 56,
+    "hanzi": "分钟",
+    "pinyin": "fēnzhōng",
+    "category": "Satuan",
+    "meaning": "menit",
+    "id_meaning": "menit",
+    "en": "minute"
+  },
+  {
+    "id": 57,
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "category": "Kata Sifat",
+    "meaning": "senang / bahagia",
+    "id_meaning": "senang / bahagia",
+    "en": "happy, glad"
+  },
+  {
+    "id": 58,
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "category": "Kata Benda",
+    "meaning": "lagu",
+    "id_meaning": "lagu",
+    "en": "song"
+  },
+  {
+    "id": 59,
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "category": "Kata Benda",
+    "meaning": "kakak",
+    "id_meaning": "kakak",
+    "en": "older brother"
+  },
+  {
+    "id": 60,
+    "hanzi": "个",
+    "pinyin": "gè",
+    "category": "Satuan",
+    "meaning": "buah / orang (kata bantu umum)",
+    "id_meaning": "buah / orang (kata bantu umum)",
+    "en": "measure word for general objects"
+  },
+  {
+    "id": 61,
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "category": "Kata Kerja / （preposition）",
+    "meaning": "memberi; (untuk, untuk)",
+    "id_meaning": "memberi; (untuk, untuk)",
+    "en": "to give; (to, for)"
+  },
+  {
+    "id": 62,
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "category": "Kata Benda",
+    "meaning": "perusahaan",
+    "id_meaning": "perusahaan",
+    "en": "company"
+  },
+  {
+    "id": 63,
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "category": "Kata Kerja / Kata Benda",
+    "meaning": "bekerja / pekerjaan",
+    "id_meaning": "bekerja / pekerjaan",
+    "en": "work; to work"
+  },
+  {
+    "id": 64,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "category": "Kata Benda",
+    "meaning": "anjing",
+    "id_meaning": "anjing",
+    "en": "dog"
+  },
+  {
+    "id": 65,
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "category": "Kata Sifat",
+    "meaning": "mahal",
+    "id_meaning": "mahal",
+    "en": "expensive"
+  },
+  {
+    "id": 66,
+    "hanzi": "国",
+    "pinyin": "guó",
+    "category": "Kata Benda",
+    "meaning": "negara",
+    "id_meaning": "negara",
+    "en": "country"
+  },
+  {
+    "id": 67,
+    "hanzi": "还",
+    "pinyin": "hái",
+    "category": "Kata Keterangan",
+    "meaning": "tetap saja, juga; lumayan",
+    "id_meaning": "tetap saja, juga; lumayan",
+    "en": "still, also; quite"
+  },
+  {
+    "id": 68,
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "category": "Kata Benda",
+    "meaning": "anak",
+    "id_meaning": "anak",
+    "en": "child"
+  },
+  {
+    "id": 69,
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "category": "Kata Benda",
+    "meaning": "bahasa mandarin",
+    "id_meaning": "bahasa mandarin",
+    "en": "Chinese language"
+  },
+  {
+    "id": 70,
+    "hanzi": "汉字",
+    "pinyin": "Hànzì",
+    "category": "Kata Benda",
+    "meaning": "karakter Cina",
+    "id_meaning": "karakter Cina",
+    "en": "Chinese character"
+  },
+  {
+    "id": 71,
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "category": "Kata Sifat / （adverb） / （verb）",
+    "meaning": "baik / bagus",
+    "id_meaning": "baik / bagus",
+    "en": "good; (well); (to be fond of)"
+  },
+  {
+    "id": 72,
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "category": "Kata Sifat",
+    "meaning": "enak, enak",
+    "id_meaning": "enak, enak",
+    "en": "delicious, tasty"
+  },
+  {
+    "id": 73,
+    "hanzi": "好看",
+    "pinyin": "hǎokàn",
+    "category": "Kata Sifat",
+    "meaning": "tampan",
+    "id_meaning": "tampan",
+    "en": "good-looking"
+  },
+  {
+    "id": 74,
+    "hanzi": "好听",
+    "pinyin": "hǎotīng",
+    "category": "Kata Sifat",
+    "meaning": "enak untuk didengarkan",
+    "id_meaning": "enak untuk didengarkan",
+    "en": "pleasant to listen to"
+  },
+  {
+    "id": 75,
+    "hanzi": "好玩儿",
+    "pinyin": "hǎowánr",
+    "category": "Kata Sifat",
+    "meaning": "menyenangkan, lucu",
+    "id_meaning": "menyenangkan, lucu",
+    "en": "fun, amusing"
+  },
+  {
+    "id": 76,
+    "hanzi": "号",
+    "pinyin": "hào",
+    "category": "Kata Benda / Satuan",
+    "meaning": "nomor / tanggal",
+    "id_meaning": "nomor / tanggal",
+    "en": "number; measure word for people, items"
+  },
+  {
+    "id": 77,
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "category": "Kata Kerja",
+    "meaning": "minum",
+    "id_meaning": "minum",
+    "en": "to drink"
+  },
+  {
+    "id": 78,
+    "hanzi": "和",
+    "pinyin": "hé",
+    "category": "Kata Depan / Kata Sambung",
+    "meaning": "dan / bersama",
+    "id_meaning": "dan / bersama",
+    "en": "and, with"
+  },
+  {
+    "id": 79,
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "category": "Kata Keterangan",
+    "meaning": "sangat",
+    "id_meaning": "sangat",
+    "en": "very"
+  },
+  {
+    "id": 80,
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "category": "Kata Benda",
+    "meaning": "di belakang, nanti",
+    "id_meaning": "di belakang, nanti",
+    "en": "behind, later"
+  },
+  {
+    "id": 81,
+    "hanzi": "回",
+    "pinyin": "huí",
+    "category": "Kata Kerja / （classifier）",
+    "meaning": "kembali / pulang",
+    "id_meaning": "kembali / pulang",
+    "en": "to return; (measure word for times)"
+  },
+  {
+    "id": 82,
+    "hanzi": "会",
+    "pinyin": "huì",
+    "category": "Kata Kerja",
+    "meaning": "bisa / akan / rapat",
+    "id_meaning": "bisa / akan / rapat",
+    "en": "can, to be able to"
+  },
+  {
+    "id": 83,
+    "hanzi": "火车",
+    "pinyin": "huǒchē",
+    "category": "Kata Benda",
+    "meaning": "kereta",
+    "id_meaning": "kereta",
+    "en": "train"
+  },
+  {
+    "id": 84,
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "category": "Kata Benda",
+    "meaning": "telur",
+    "id_meaning": "telur",
+    "en": "egg"
+  },
+  {
+    "id": 85,
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "category": "Kata Ganti / Angka",
+    "meaning": "berapa (angka kecil)",
+    "id_meaning": "berapa (angka kecil)",
+    "en": "how many, a few"
+  },
+  {
+    "id": 86,
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "category": "Kata Benda / Satuan / （suffix）",
+    "meaning": "rumah / keluarga",
+    "id_meaning": "rumah / keluarga",
+    "en": "home, family; measure word for families; (suffix indicating a person specializing in something)"
+  },
+  {
+    "id": 87,
+    "hanzi": "家人",
+    "pinyin": "jiārén",
+    "category": "Kata Benda",
+    "meaning": "anggota keluarga",
+    "id_meaning": "anggota keluarga",
+    "en": "family member"
+  },
+  {
+    "id": 88,
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "category": "Kata Kerja",
+    "meaning": "melihat",
+    "id_meaning": "melihat",
+    "en": "to see"
+  },
+  {
+    "id": 89,
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "category": "Satuan",
+    "meaning": "kata bantu bilangan untuk item",
+    "id_meaning": "kata bantu bilangan untuk item",
+    "en": "measure word for items"
+  },
+  {
+    "id": 90,
+    "hanzi": "饺子",
+    "pinyin": "jiǎozi",
+    "category": "Kata Benda",
+    "meaning": "pangsit",
+    "id_meaning": "pangsit",
+    "en": "dumpling"
+  },
+  {
+    "id": 91,
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "category": "Kata Kerja / （preposition）",
+    "meaning": "bernama / memanggil",
+    "id_meaning": "bernama / memanggil",
+    "en": "to be called, to call; to make; (by)"
+  },
+  {
+    "id": 92,
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "category": "Kata Benda",
+    "meaning": "kakak",
+    "id_meaning": "kakak",
+    "en": "older sister"
+  },
+  {
+    "id": 93,
+    "hanzi": "今年",
+    "pinyin": "jīnnián",
+    "category": "Kata Benda",
+    "meaning": "tahun ini",
+    "id_meaning": "tahun ini",
+    "en": "this year"
+  },
+  {
+    "id": 94,
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "category": "Kata Benda",
+    "meaning": "hari ini",
+    "id_meaning": "hari ini",
+    "en": "today"
+  },
+  {
+    "id": 95,
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "category": "Angka",
+    "meaning": "sembilan",
+    "id_meaning": "sembilan",
+    "en": "nine"
+  },
+  {
+    "id": 96,
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "category": "Kata Kerja",
+    "meaning": "merasakan, berpikir",
+    "id_meaning": "merasakan, berpikir",
+    "en": "to feel, to think"
+  },
+  {
+    "id": 97,
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "category": "Kata Kerja",
+    "meaning": "membuka / menyetir",
+    "id_meaning": "membuka / menyetir",
+    "en": "to open"
+  },
+  {
+    "id": 98,
+    "hanzi": "开车",
+    "pinyin": "kāichē",
+    "category": "Kata Kerja",
+    "meaning": "mengemudi",
+    "id_meaning": "mengemudi",
+    "en": "to drive"
+  },
+  {
+    "id": 99,
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "category": "Kata Kerja",
+    "meaning": "melihat / menonton / membaca",
+    "id_meaning": "melihat / menonton / membaca",
+    "en": "to see, to look"
+  },
+  {
+    "id": 100,
+    "hanzi": "看病",
+    "pinyin": "kànbìng",
+    "category": "Kata Kerja",
+    "meaning": "menemui dokter",
+    "id_meaning": "menemui dokter",
+    "en": "to see a doctor"
+  },
+  {
+    "id": 101,
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "category": "Kata Kerja",
+    "meaning": "melihat / tampak",
+    "id_meaning": "melihat / tampak",
+    "en": "to see"
+  },
+  {
+    "id": 102,
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "category": "Kata Kerja / Kata Sifat",
+    "meaning": "bisa, mungkin; oke baiklah",
+    "id_meaning": "bisa, mungkin; oke baiklah",
+    "en": "can, may; okay, fine"
+  },
+  {
+    "id": 103,
+    "hanzi": "课",
+    "pinyin": "kè",
+    "category": "Kata Benda",
+    "meaning": "kelas, pelajaran",
+    "id_meaning": "kelas, pelajaran",
+    "en": "class, lesson"
+  },
+  {
+    "id": 104,
+    "hanzi": "口",
+    "pinyin": "kǒu",
+    "category": "Kata Benda / Satuan",
+    "meaning": "mulut; kata bantu bilangan untuk anggota keluarga, gigitan",
+    "id_meaning": "mulut; kata bantu bilangan untuk anggota keluarga, gigitan",
+    "en": "mouth; measure word for family members, bites"
+  },
+  {
+    "id": 105,
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "category": "Satuan",
+    "meaning": "yuan (uang) / potong",
+    "id_meaning": "yuan (uang) / potong",
+    "en": "measure word for pieces, chunks, money"
+  },
+  {
+    "id": 106,
+    "hanzi": "来",
+    "pinyin": "lái",
+    "category": "Kata Kerja",
+    "meaning": "datang",
+    "id_meaning": "datang",
+    "en": "to come"
+  },
+  {
+    "id": 107,
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "category": "Kata Benda",
+    "meaning": "guru",
+    "id_meaning": "guru",
+    "en": "teacher"
+  },
+  {
+    "id": 108,
+    "hanzi": "了",
+    "pinyin": "le",
+    "category": "Partikel",
+    "meaning": "partikel perubahan situasi / sudah",
+    "id_meaning": "partikel perubahan situasi / sudah",
+    "en": "particle indicating completed action or change of state"
+  },
+  {
+    "id": 109,
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "category": "Kata Sifat",
+    "meaning": "dingin",
+    "id_meaning": "dingin",
+    "en": "cold"
+  },
+  {
+    "id": 110,
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "category": "Kata Benda",
+    "meaning": "di dalam",
+    "id_meaning": "di dalam",
+    "en": "inside, in, mile"
+  },
+  {
+    "id": 111,
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "category": "Angka",
+    "meaning": "dua",
+    "id_meaning": "dua",
+    "en": "two"
+  },
+  {
+    "id": 112,
+    "hanzi": "零",
+    "pinyin": "líng",
+    "category": "Angka",
+    "meaning": "nol",
+    "id_meaning": "nol",
+    "en": "zero"
+  },
+  {
+    "id": 113,
+    "hanzi": "六",
+    "pinyin": "liù",
+    "category": "Angka",
+    "meaning": "enam",
+    "id_meaning": "enam",
+    "en": "six"
+  },
+  {
+    "id": 114,
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "category": "Kata Benda",
+    "meaning": "ibu / mama",
+    "id_meaning": "ibu / mama",
+    "en": "mom"
+  },
+  {
+    "id": 115,
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "category": "Partikel",
+    "meaning": "apakah (partikel tanya)",
+    "id_meaning": "apakah (partikel tanya)",
+    "en": "question particle"
+  },
+  {
+    "id": 116,
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "category": "Kata Kerja",
+    "meaning": "membeli",
+    "id_meaning": "membeli",
+    "en": "to buy"
+  },
+  {
+    "id": 117,
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "category": "Kata Kerja",
+    "meaning": "menjual",
+    "id_meaning": "menjual",
+    "en": "to sell"
+  },
+  {
+    "id": 118,
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "category": "Kata Sifat / Kata Kerja",
+    "meaning": "sibuk; menjadi sibuk",
+    "id_meaning": "sibuk; menjadi sibuk",
+    "en": "busy; to be busy"
+  },
+  {
+    "id": 119,
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "category": "Kata Benda",
+    "meaning": "kucing",
+    "id_meaning": "kucing",
+    "en": "cat"
+  },
+  {
+    "id": 120,
+    "hanzi": "没关系",
+    "pinyin": "méi guānxi",
+    "category": "Kosakata",
+    "meaning": "tidak apa-apa",
+    "id_meaning": "tidak apa-apa",
+    "en": "never mind, it’s okay"
+  },
+  {
+    "id": 121,
+    "hanzi": "没事",
+    "pinyin": "méishì",
+    "category": "Kata Kerja",
+    "meaning": "tidak melakukan apa pun, itu tidak masalah",
+    "id_meaning": "tidak melakukan apa pun, itu tidak masalah",
+    "en": "to have nothing to do, it doesn’t matter"
+  },
+  {
+    "id": 122,
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "category": "Kata Kerja / Kata Keterangan",
+    "meaning": "tidak memiliki; sudah tidak",
+    "id_meaning": "tidak memiliki; sudah tidak",
+    "en": "to not have; have not"
+  },
+  {
+    "id": 123,
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "category": "Kata Benda",
+    "meaning": "adik",
+    "id_meaning": "adik",
+    "en": "younger sister"
+  },
+  {
+    "id": 124,
+    "hanzi": "们",
+    "pinyin": "men",
+    "category": "Akhiran",
+    "meaning": "akhiran jamak untuk kata ganti dan kata benda",
+    "id_meaning": "akhiran jamak untuk kata ganti dan kata benda",
+    "en": "plural suffix for pronouns and nouns"
+  },
+  {
+    "id": 125,
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "category": "Kata Benda",
+    "meaning": "nasi putih",
+    "id_meaning": "nasi putih",
+    "en": "cooked rice"
+  },
+  {
+    "id": 126,
+    "hanzi": "面包",
+    "pinyin": "miànbāo",
+    "category": "Kata Benda",
+    "meaning": "roti",
+    "id_meaning": "roti",
+    "en": "bread"
+  },
+  {
+    "id": 127,
+    "hanzi": "面条儿",
+    "pinyin": "miàntiáor",
+    "category": "Kata Benda",
+    "meaning": "mie",
+    "id_meaning": "mie",
+    "en": "noodles"
+  },
+  {
+    "id": 128,
+    "hanzi": "明年",
+    "pinyin": "míngnián",
+    "category": "Kata Benda",
+    "meaning": "tahun depan",
+    "id_meaning": "tahun depan",
+    "en": "next year"
+  },
+  {
+    "id": 129,
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "category": "Kata Benda",
+    "meaning": "besok",
+    "id_meaning": "besok",
+    "en": "tomorrow"
+  },
+  {
+    "id": 130,
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "category": "Kata Benda",
+    "meaning": "nama",
+    "id_meaning": "nama",
+    "en": "name"
+  },
+  {
+    "id": 131,
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "category": "Kata Ganti",
+    "meaning": "yang mana",
+    "id_meaning": "yang mana",
+    "en": "which"
+  },
+  {
+    "id": 132,
+    "hanzi": "哪个",
+    "pinyin": "nǎge",
+    "category": "Kata Ganti",
+    "meaning": "yang mana",
+    "id_meaning": "yang mana",
+    "en": "which one"
+  },
+  {
+    "id": 133,
+    "hanzi": "哪里",
+    "pinyin": "nǎlǐ",
+    "category": "Kata Ganti",
+    "meaning": "di mana",
+    "id_meaning": "di mana",
+    "en": "where"
+  },
+  {
+    "id": 134,
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "category": "Kata Ganti",
+    "meaning": "di mana",
+    "id_meaning": "di mana",
+    "en": "where"
+  },
+  {
+    "id": 135,
+    "hanzi": "哪些",
+    "pinyin": "nǎxiē",
+    "category": "Kata Ganti",
+    "meaning": "yang mana",
+    "id_meaning": "yang mana",
+    "en": "which ones"
+  },
+  {
+    "id": 136,
+    "hanzi": "那",
+    "pinyin": "nà",
+    "category": "Kata Ganti / （conjunction）",
+    "meaning": "itu",
+    "id_meaning": "itu",
+    "en": "that; (then)"
+  },
+  {
+    "id": 137,
+    "hanzi": "那边",
+    "pinyin": "nàbiān",
+    "category": "Kata Ganti",
+    "meaning": "di sana",
+    "id_meaning": "di sana",
+    "en": "over there"
+  },
+  {
+    "id": 138,
+    "hanzi": "那个",
+    "pinyin": "nàge",
+    "category": "Kata Ganti",
+    "meaning": "yang itu",
+    "id_meaning": "yang itu",
+    "en": "that one"
+  },
+  {
+    "id": 139,
+    "hanzi": "那里",
+    "pinyin": "nàlǐ",
+    "category": "Kata Ganti",
+    "meaning": "di sana",
+    "id_meaning": "di sana",
+    "en": "there"
+  },
+  {
+    "id": 140,
+    "hanzi": "那儿",
+    "pinyin": "nàr",
+    "category": "Kata Ganti",
+    "meaning": "di sana",
+    "id_meaning": "di sana",
+    "en": "there"
+  },
+  {
+    "id": 141,
+    "hanzi": "那些",
+    "pinyin": "nàxiē",
+    "category": "Kata Ganti",
+    "meaning": "itu",
+    "id_meaning": "itu",
+    "en": "those"
+  },
+  {
+    "id": 142,
+    "hanzi": "男",
+    "pinyin": "nán",
+    "category": "Kata Sifat",
+    "meaning": "pria",
+    "id_meaning": "pria",
+    "en": "male"
+  },
+  {
+    "id": 143,
+    "hanzi": "男朋友",
+    "pinyin": "nánpéngyou",
+    "category": "Kata Benda",
+    "meaning": "pacar",
+    "id_meaning": "pacar",
+    "en": "boyfriend"
+  },
+  {
+    "id": 144,
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "category": "Partikel",
+    "meaning": "bagaimana dengan... (partikel)",
+    "id_meaning": "bagaimana dengan... (partikel)",
+    "en": "question or continuation particle"
+  },
+  {
+    "id": 145,
+    "hanzi": "能",
+    "pinyin": "néng",
+    "category": "Kata Kerja",
+    "meaning": "bisa / dapat / sanggup",
+    "id_meaning": "bisa / dapat / sanggup",
+    "en": "can, be able to"
+  },
+  {
+    "id": 146,
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "category": "Kata Ganti",
+    "meaning": "kamu",
+    "id_meaning": "kamu",
+    "en": "you"
+  },
+  {
+    "id": 147,
+    "hanzi": "你好",
+    "pinyin": "nǐ hǎo",
+    "category": "Kosakata",
+    "meaning": "Halo",
+    "id_meaning": "Halo",
+    "en": "hello"
+  },
+  {
+    "id": 148,
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "category": "Kata Ganti",
+    "meaning": "kamu jamak",
+    "id_meaning": "kamu jamak",
+    "en": "you plural"
+  },
+  {
+    "id": 149,
+    "hanzi": "年",
+    "pinyin": "nián",
+    "category": "Kata Benda / Satuan",
+    "meaning": "tahun",
+    "id_meaning": "tahun",
+    "en": "year; measure word for years"
+  },
+  {
+    "id": 150,
+    "hanzi": "您",
+    "pinyin": "nín",
+    "category": "Kata Ganti",
+    "meaning": "anda",
+    "id_meaning": "anda",
+    "en": "you"
+  },
+  {
+    "id": 151,
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "category": "Kata Benda",
+    "meaning": "susu",
+    "id_meaning": "susu",
+    "en": "milk"
+  },
+  {
+    "id": 152,
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "category": "Kata Sifat",
+    "meaning": "perempuan",
+    "id_meaning": "perempuan",
+    "en": "female"
+  },
+  {
+    "id": 153,
+    "hanzi": "女儿",
+    "pinyin": "nǚ’ér",
+    "category": "Kata Benda",
+    "meaning": "anak perempuan",
+    "id_meaning": "anak perempuan",
+    "en": "daughter"
+  },
+  {
+    "id": 154,
+    "hanzi": "女朋友",
+    "pinyin": "nǚpéngyou",
+    "category": "Kata Benda",
+    "meaning": "pacar perempuan",
+    "id_meaning": "pacar perempuan",
+    "en": "girlfriend"
+  },
+  {
+    "id": 155,
+    "hanzi": "女士",
+    "pinyin": "nǚshì",
+    "category": "Kata Benda",
+    "meaning": "nona, Ny.",
+    "id_meaning": "nona, Ny.",
+    "en": "lady, Ms."
+  },
+  {
+    "id": 156,
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "category": "Kata Benda",
+    "meaning": "teman / sahabat",
+    "id_meaning": "teman / sahabat",
+    "en": "friend"
+  },
+  {
+    "id": 157,
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "category": "Kata Sifat",
+    "meaning": "murah",
+    "id_meaning": "murah",
+    "en": "cheap"
+  },
+  {
+    "id": 158,
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "category": "Kata Sifat",
+    "meaning": "cantik / indah",
+    "id_meaning": "cantik / indah",
+    "en": "beautiful"
+  },
+  {
+    "id": 159,
+    "hanzi": "苹果",
+    "pinyin": "píngguǒ",
+    "category": "Kata Benda",
+    "meaning": "apel",
+    "id_meaning": "apel",
+    "en": "apple"
+  },
+  {
+    "id": 160,
+    "hanzi": "七",
+    "pinyin": "qī",
+    "category": "Angka",
+    "meaning": "tujuh",
+    "id_meaning": "tujuh",
+    "en": "seven"
+  },
+  {
+    "id": 161,
+    "hanzi": "起床",
+    "pinyin": "qǐchuáng",
+    "category": "Kata Kerja",
+    "meaning": "bangun",
+    "id_meaning": "bangun",
+    "en": "to get up"
+  },
+  {
+    "id": 162,
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "category": "Angka",
+    "meaning": "ribu",
+    "id_meaning": "ribu",
+    "en": "thousand"
+  },
+  {
+    "id": 163,
+    "hanzi": "前",
+    "pinyin": "qián",
+    "category": "Kata Benda",
+    "meaning": "depan, sebelumnya",
+    "id_meaning": "depan, sebelumnya",
+    "en": "front, before"
+  },
+  {
+    "id": 164,
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "category": "Kata Benda",
+    "meaning": "uang",
+    "id_meaning": "uang",
+    "en": "money"
+  },
+  {
+    "id": 165,
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "category": "Kata Kerja",
+    "meaning": "silakan / tolong",
+    "id_meaning": "silakan / tolong",
+    "en": "please"
+  },
+  {
+    "id": 166,
+    "hanzi": "请问",
+    "pinyin": "qǐngwèn",
+    "category": "Kata Kerja",
+    "meaning": "bolehkah saya bertanya",
+    "id_meaning": "bolehkah saya bertanya",
+    "en": "may I ask"
+  },
+  {
+    "id": 167,
+    "hanzi": "去",
+    "pinyin": "qù",
+    "category": "Kata Kerja",
+    "meaning": "pergi",
+    "id_meaning": "pergi",
+    "en": "to go"
+  },
+  {
+    "id": 168,
+    "hanzi": "去年",
+    "pinyin": "qùnián",
+    "category": "Kata Benda",
+    "meaning": "tahun lalu",
+    "id_meaning": "tahun lalu",
+    "en": "last year"
+  },
+  {
+    "id": 169,
+    "hanzi": "热",
+    "pinyin": "rè",
+    "category": "Kata Sifat",
+    "meaning": "panas",
+    "id_meaning": "panas",
+    "en": "hot"
+  },
+  {
+    "id": 170,
+    "hanzi": "人",
+    "pinyin": "rén",
+    "category": "Kata Benda",
+    "meaning": "orang / manusia",
+    "id_meaning": "orang / manusia",
+    "en": "person"
+  },
+  {
+    "id": 171,
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "category": "Kata Kerja",
+    "meaning": "mengenal / kenal",
+    "id_meaning": "mengenal / kenal",
+    "en": "to know, to recognize"
+  },
+  {
+    "id": 172,
+    "hanzi": "日",
+    "pinyin": "rì",
+    "category": "Satuan / （noun）",
+    "meaning": "kata bantu bilangan selama berhari-hari; (matahari)",
+    "id_meaning": "kata bantu bilangan selama berhari-hari; (matahari)",
+    "en": "measure word for days; (sun)"
+  },
+  {
+    "id": 173,
+    "hanzi": "三",
+    "pinyin": "sān",
+    "category": "Angka",
+    "meaning": "tiga",
+    "id_meaning": "tiga",
+    "en": "three"
+  },
+  {
+    "id": 174,
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "category": "Kata Benda",
+    "meaning": "toko",
+    "id_meaning": "toko",
+    "en": "store, shop"
+  },
+  {
+    "id": 175,
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "category": "Kata Benda / Kata Kerja",
+    "meaning": "atas / naik",
+    "id_meaning": "atas / naik",
+    "en": "up, above; to go up"
+  },
+  {
+    "id": 176,
+    "hanzi": "上班",
+    "pinyin": "shàngbān",
+    "category": "Kata Kerja",
+    "meaning": "pergi bekerja",
+    "id_meaning": "pergi bekerja",
+    "en": "to go to work"
+  },
+  {
+    "id": 177,
+    "hanzi": "上课",
+    "pinyin": "shàngkè",
+    "category": "Kata Kerja",
+    "meaning": "menghadiri kelas",
+    "id_meaning": "menghadiri kelas",
+    "en": "to attend class"
+  },
+  {
+    "id": 178,
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "category": "Kata Benda",
+    "meaning": "pagi menjelang siang",
+    "id_meaning": "pagi menjelang siang",
+    "en": "morning"
+  },
+  {
+    "id": 179,
+    "hanzi": "上学",
+    "pinyin": "shàngxué",
+    "category": "Kata Kerja",
+    "meaning": "pergi ke sekolah",
+    "id_meaning": "pergi ke sekolah",
+    "en": "to go to school"
+  },
+  {
+    "id": 180,
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "category": "Kata Sifat / Kata Kerja",
+    "meaning": "sedikit",
+    "id_meaning": "sedikit",
+    "en": "few, little; to lack"
+  },
+  {
+    "id": 181,
+    "hanzi": "谁",
+    "pinyin": "shéi/shuí",
+    "category": "Kata Ganti",
+    "meaning": "siapa",
+    "id_meaning": "siapa",
+    "en": "who"
+  },
+  {
+    "id": 182,
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "category": "Kata Ganti",
+    "meaning": "apa",
+    "id_meaning": "apa",
+    "en": "what"
+  },
+  {
+    "id": 183,
+    "hanzi": "生病",
+    "pinyin": "shēngbìng",
+    "category": "Kata Kerja",
+    "meaning": "sakit",
+    "id_meaning": "sakit",
+    "en": "to get sick"
+  },
+  {
+    "id": 184,
+    "hanzi": "十",
+    "pinyin": "shí",
+    "category": "Angka",
+    "meaning": "sepuluh",
+    "id_meaning": "sepuluh",
+    "en": "ten"
+  },
+  {
+    "id": 185,
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "category": "Kata Benda",
+    "meaning": "saat / waktu",
+    "id_meaning": "saat / waktu",
+    "en": "moment, time"
+  },
+  {
+    "id": 186,
+    "hanzi": "时间",
+    "pinyin": "shíjiān",
+    "category": "Kata Benda",
+    "meaning": "waktu",
+    "id_meaning": "waktu",
+    "en": "time"
+  },
+  {
+    "id": 187,
+    "hanzi": "事",
+    "pinyin": "shì",
+    "category": "Kata Benda",
+    "meaning": "penting, hal",
+    "id_meaning": "penting, hal",
+    "en": "matter, thing"
+  },
+  {
+    "id": 188,
+    "hanzi": "是",
+    "pinyin": "shì",
+    "category": "Kata Kerja",
+    "meaning": "adalah / ya",
+    "id_meaning": "adalah / ya",
+    "en": "to be"
+  },
+  {
+    "id": 189,
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "category": "Kata Benda",
+    "meaning": "ponsel",
+    "id_meaning": "ponsel",
+    "en": "cell phone"
+  },
+  {
+    "id": 190,
+    "hanzi": "书",
+    "pinyin": "shū",
+    "category": "Kata Benda",
+    "meaning": "buku",
+    "id_meaning": "buku",
+    "en": "book"
+  },
+  {
+    "id": 191,
+    "hanzi": "书店",
+    "pinyin": "shūdiàn",
+    "category": "Kata Benda",
+    "meaning": "toko buku",
+    "id_meaning": "toko buku",
+    "en": "bookstore"
+  },
+  {
+    "id": 192,
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "category": "Kata Benda",
+    "meaning": "air",
+    "id_meaning": "air",
+    "en": "water"
+  },
+  {
+    "id": 193,
+    "hanzi": "水果",
+    "pinyin": "shuǐguǒ",
+    "category": "Kata Benda",
+    "meaning": "buah-buahan",
+    "id_meaning": "buah-buahan",
+    "en": "fruit"
+  },
+  {
+    "id": 194,
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "category": "Kata Kerja",
+    "meaning": "tidur",
+    "id_meaning": "tidur",
+    "en": "to sleep"
+  },
+  {
+    "id": 195,
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "category": "Kata Kerja",
+    "meaning": "tidur",
+    "id_meaning": "tidur",
+    "en": "to sleep"
+  },
+  {
+    "id": 196,
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "category": "Kata Kerja",
+    "meaning": "berbicara / berkata",
+    "id_meaning": "berbicara / berkata",
+    "en": "to speak, to say"
+  },
+  {
+    "id": 197,
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "category": "Kata Kerja",
+    "meaning": "berbicara",
+    "id_meaning": "berbicara",
+    "en": "to talk"
+  },
+  {
+    "id": 198,
+    "hanzi": "四",
+    "pinyin": "sì",
+    "category": "Angka",
+    "meaning": "empat",
+    "id_meaning": "empat",
+    "en": "four"
+  },
+  {
+    "id": 199,
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "category": "Satuan",
+    "meaning": "tahun (umur)",
+    "id_meaning": "tahun (umur)",
+    "en": "measure word for age"
+  },
+  {
+    "id": 200,
+    "hanzi": "他",
+    "pinyin": "tā",
+    "category": "Kata Ganti",
+    "meaning": "dia (laki-laki)",
+    "id_meaning": "dia (laki-laki)",
+    "en": "he, him"
+  },
+  {
+    "id": 201,
+    "hanzi": "它",
+    "pinyin": "tā",
+    "category": "Kata Ganti",
+    "meaning": "dia",
+    "id_meaning": "dia",
+    "en": "it"
+  },
+  {
+    "id": 202,
+    "hanzi": "她",
+    "pinyin": "tā",
+    "category": "Kata Ganti",
+    "meaning": "dia (perempuan)",
+    "id_meaning": "dia (perempuan)",
+    "en": "she"
+  },
+  {
+    "id": 203,
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "category": "Kata Ganti",
+    "meaning": "mereka",
+    "id_meaning": "mereka",
+    "en": "they"
+  },
+  {
+    "id": 204,
+    "hanzi": "它们",
+    "pinyin": "tāmen",
+    "category": "Kata Ganti",
+    "meaning": "mereka",
+    "id_meaning": "mereka",
+    "en": "they"
+  },
+  {
+    "id": 205,
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "category": "Kata Ganti",
+    "meaning": "mereka",
+    "id_meaning": "mereka",
+    "en": "they"
+  },
+  {
+    "id": 206,
+    "hanzi": "太",
+    "pinyin": "tài",
+    "category": "Kata Keterangan",
+    "meaning": "terlalu / amat",
+    "id_meaning": "terlalu / amat",
+    "en": "too, extremely"
+  },
+  {
+    "id": 207,
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "category": "Kata Benda / Satuan",
+    "meaning": "hari; kata bantu bilangan selama berhari-hari",
+    "id_meaning": "hari; kata bantu bilangan selama berhari-hari",
+    "en": "day; measure word for days"
+  },
+  {
+    "id": 208,
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "category": "Kata Benda",
+    "meaning": "cuaca",
+    "id_meaning": "cuaca",
+    "en": "weather"
+  },
+  {
+    "id": 209,
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "category": "Kata Kerja",
+    "meaning": "mendengar",
+    "id_meaning": "mendengar",
+    "en": "to listen"
+  },
+  {
+    "id": 210,
+    "hanzi": "听见",
+    "pinyin": "tīngjiàn",
+    "category": "Kata Kerja",
+    "meaning": "mendengar",
+    "id_meaning": "mendengar",
+    "en": "to hear"
+  },
+  {
+    "id": 211,
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "category": "Kata Benda",
+    "meaning": "teman sekelas",
+    "id_meaning": "teman sekelas",
+    "en": "classmate"
+  },
+  {
+    "id": 212,
+    "hanzi": "外",
+    "pinyin": "wài",
+    "category": "Kata Benda",
+    "meaning": "luar, eksterior",
+    "id_meaning": "luar, eksterior",
+    "en": "outside, exterior"
+  },
+  {
+    "id": 213,
+    "hanzi": "外边",
+    "pinyin": "wàibian",
+    "category": "Kata Benda",
+    "meaning": "di luar",
+    "id_meaning": "di luar",
+    "en": "outside"
+  },
+  {
+    "id": 214,
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "category": "Kata Kerja",
+    "meaning": "bermain",
+    "id_meaning": "bermain",
+    "en": "to play"
+  },
+  {
+    "id": 215,
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "category": "Kata Sifat",
+    "meaning": "terlambat",
+    "id_meaning": "terlambat",
+    "en": "late"
+  },
+  {
+    "id": 216,
+    "hanzi": "晚饭",
+    "pinyin": "wǎnfàn",
+    "category": "Kata Benda",
+    "meaning": "makan malam",
+    "id_meaning": "makan malam",
+    "en": "dinner"
+  },
+  {
+    "id": 217,
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "category": "Kata Benda",
+    "meaning": "malam",
+    "id_meaning": "malam",
+    "en": "evening"
+  },
+  {
+    "id": 218,
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "category": "Kata Seru",
+    "meaning": "halo (telepon)",
+    "id_meaning": "halo (telepon)",
+    "en": "hello used when answering the phone)"
+  },
+  {
+    "id": 219,
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "category": "Kata Kerja",
+    "meaning": "bertanya",
+    "id_meaning": "bertanya",
+    "en": "to ask"
+  },
+  {
+    "id": 220,
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "category": "Kata Benda",
+    "meaning": "pertanyaan",
+    "id_meaning": "pertanyaan",
+    "en": "question"
+  },
+  {
+    "id": 221,
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "category": "Kata Ganti",
+    "meaning": "saya / aku",
+    "id_meaning": "saya / aku",
+    "en": "I"
+  },
+  {
+    "id": 222,
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "category": "Kata Ganti",
+    "meaning": "kami / kita",
+    "id_meaning": "kami / kita",
+    "en": "we"
+  },
+  {
+    "id": 223,
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "category": "Angka",
+    "meaning": "lima",
+    "id_meaning": "lima",
+    "en": "five"
+  },
+  {
+    "id": 224,
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "category": "Kata Benda",
+    "meaning": "makan siang",
+    "id_meaning": "makan siang",
+    "en": "lunch"
+  },
+  {
+    "id": 225,
+    "hanzi": "喜欢",
+    "pinyin": "xǐhuan",
+    "category": "Kata Kerja",
+    "meaning": "suka / gemar",
+    "id_meaning": "suka / gemar",
+    "en": "to like"
+  },
+  {
+    "id": 226,
+    "hanzi": "下",
+    "pinyin": "xià",
+    "category": "Kata Benda / Kata Kerja / Satuan",
+    "meaning": "bawah / turun",
+    "id_meaning": "bawah / turun",
+    "en": "down, below; to go down; measure word for times"
+  },
+  {
+    "id": 227,
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "category": "Kosakata",
+    "meaning": "hujan",
+    "id_meaning": "hujan",
+    "en": "to rain"
+  },
+  {
+    "id": 228,
+    "hanzi": "下班",
+    "pinyin": "xiàbān",
+    "category": "Kata Kerja",
+    "meaning": "pulang kerja",
+    "id_meaning": "pulang kerja",
+    "en": "to get off work"
+  },
+  {
+    "id": 229,
+    "hanzi": "下课",
+    "pinyin": "xiàkè",
+    "category": "Kata Kerja",
+    "meaning": "menyelesaikan kelas",
+    "id_meaning": "menyelesaikan kelas",
+    "en": "to finish class"
+  },
+  {
+    "id": 230,
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "category": "Kata Benda",
+    "meaning": "sore hari",
+    "id_meaning": "sore hari",
+    "en": "afternoon"
+  },
+  {
+    "id": 231,
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "category": "Kata Benda",
+    "meaning": "tuan / bapak",
+    "id_meaning": "tuan / bapak",
+    "en": "Mr., husband"
+  },
+  {
+    "id": 232,
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "category": "Kata Benda",
+    "meaning": "sekarang",
+    "id_meaning": "sekarang",
+    "en": "now"
+  },
+  {
+    "id": 233,
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "category": "Kata Kerja",
+    "meaning": "ingin / rindu / berpikir",
+    "id_meaning": "ingin / rindu / berpikir",
+    "en": "to think; to want"
+  },
+  {
+    "id": 234,
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "category": "Kata Sifat / Awalan",
+    "meaning": "kecil",
+    "id_meaning": "kecil",
+    "en": "small; prefix indicating small size or endearment"
+  },
+  {
+    "id": 235,
+    "hanzi": "小朋友",
+    "pinyin": "xiǎopéngyǒu",
+    "category": "Kata Benda",
+    "meaning": "teman kecil, Nak",
+    "id_meaning": "teman kecil, Nak",
+    "en": "little friend, child"
+  },
+  {
+    "id": 236,
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "category": "Kata Benda",
+    "meaning": "jam",
+    "id_meaning": "jam",
+    "en": "hour"
+  },
+  {
+    "id": 237,
+    "hanzi": "小学",
+    "pinyin": "xiǎoxué",
+    "category": "Kata Benda",
+    "meaning": "sekolah dasar",
+    "id_meaning": "sekolah dasar",
+    "en": "primary school"
+  },
+  {
+    "id": 238,
+    "hanzi": "小学生",
+    "pinyin": "xiǎoxuéshēng",
+    "category": "Kata Benda",
+    "meaning": "siswa sekolah dasar",
+    "id_meaning": "siswa sekolah dasar",
+    "en": "primary school student"
+  },
+  {
+    "id": 239,
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "category": "Satuan",
+    "meaning": "beberapa",
+    "id_meaning": "beberapa",
+    "en": "measure word for an indefinite amount"
+  },
+  {
+    "id": 240,
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "category": "Kata Kerja",
+    "meaning": "menulis",
+    "id_meaning": "menulis",
+    "en": "to write"
+  },
+  {
+    "id": 241,
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "category": "Kata Kerja",
+    "meaning": "terima kasih",
+    "id_meaning": "terima kasih",
+    "en": "to thank"
+  },
+  {
+    "id": 242,
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "category": "Kata Sifat",
+    "meaning": "baru",
+    "id_meaning": "baru",
+    "en": "new"
+  },
+  {
+    "id": 243,
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "category": "Kata Benda",
+    "meaning": "minggu / pekan",
+    "id_meaning": "minggu / pekan",
+    "en": "week"
+  },
+  {
+    "id": 244,
+    "hanzi": "星期日",
+    "pinyin": "xīngqīrì",
+    "category": "Kata Benda",
+    "meaning": "minggu",
+    "id_meaning": "minggu",
+    "en": "Sunday"
+  },
+  {
+    "id": 245,
+    "hanzi": "星期天",
+    "pinyin": "xīngqītiān",
+    "category": "Kata Benda",
+    "meaning": "minggu",
+    "id_meaning": "minggu",
+    "en": "Sunday"
+  },
+  {
+    "id": 246,
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "category": "Kata Kerja",
+    "meaning": "beristirahat",
+    "id_meaning": "beristirahat",
+    "en": "to rest"
+  },
+  {
+    "id": 247,
+    "hanzi": "学",
+    "pinyin": "xué",
+    "category": "Kata Kerja",
+    "meaning": "belajar, untuk belajar",
+    "id_meaning": "belajar, untuk belajar",
+    "en": "to learn, to study"
+  },
+  {
+    "id": 248,
+    "hanzi": "学生",
+    "pinyin": "xuéshēng",
+    "category": "Kata Benda",
+    "meaning": "murid / siswa",
+    "id_meaning": "murid / siswa",
+    "en": "student"
+  },
+  {
+    "id": 249,
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "category": "Kata Kerja",
+    "meaning": "belajar",
+    "id_meaning": "belajar",
+    "en": "to study"
+  },
+  {
+    "id": 250,
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "category": "Kata Benda",
+    "meaning": "sekolah",
+    "id_meaning": "sekolah",
+    "en": "school"
+  },
+  {
+    "id": 251,
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "category": "Kata Benda",
+    "meaning": "salju",
+    "id_meaning": "salju",
+    "en": "snow"
+  },
+  {
+    "id": 252,
+    "hanzi": "要",
+    "pinyin": "yào",
+    "category": "Kata Kerja",
+    "meaning": "ingin, membutuhkan",
+    "id_meaning": "ingin, membutuhkan",
+    "en": "to want, to need"
+  },
+  {
+    "id": 253,
+    "hanzi": "也",
+    "pinyin": "yě",
+    "category": "Kata Keterangan",
+    "meaning": "juga, juga",
+    "id_meaning": "juga, juga",
+    "en": "also, too"
+  },
+  {
+    "id": 254,
+    "hanzi": "一",
+    "pinyin": "yī",
+    "category": "Angka",
+    "meaning": "satu",
+    "id_meaning": "satu",
+    "en": "one"
+  },
+  {
+    "id": 255,
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "category": "Kata Benda",
+    "meaning": "pakaian / baju",
+    "id_meaning": "pakaian / baju",
+    "en": "clothes"
+  },
+  {
+    "id": 256,
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "category": "Kata Benda",
+    "meaning": "dokter",
+    "id_meaning": "dokter",
+    "en": "doctor"
+  },
+  {
+    "id": 257,
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "category": "Kata Benda",
+    "meaning": "rumah sakit",
+    "id_meaning": "rumah sakit",
+    "en": "hospital"
+  },
+  {
+    "id": 258,
+    "hanzi": "一半",
+    "pinyin": "yíbàn",
+    "category": "Angka",
+    "meaning": "setengah",
+    "id_meaning": "setengah",
+    "en": "half"
+  },
+  {
+    "id": 259,
+    "hanzi": "一下",
+    "pinyin": "yíxià",
+    "category": "numberclassifier / （adverb）",
+    "meaning": "sekali, sedikit; (sebentar lagi)",
+    "id_meaning": "sekali, sedikit; (sebentar lagi)",
+    "en": "once, a little; (in a short while)"
+  },
+  {
+    "id": 260,
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "category": "Kata Benda",
+    "meaning": "kursi",
+    "id_meaning": "kursi",
+    "en": "chair"
+  },
+  {
+    "id": 261,
+    "hanzi": "一点儿",
+    "pinyin": "yìdiǎnr",
+    "category": "number-classifier",
+    "meaning": "sedikit, sedikit",
+    "id_meaning": "sedikit, sedikit",
+    "en": "a little, a bit"
+  },
+  {
+    "id": 262,
+    "hanzi": "一些",
+    "pinyin": "yìxiē",
+    "category": "number-classifier",
+    "meaning": "beberapa, beberapa",
+    "id_meaning": "beberapa, beberapa",
+    "en": "some, a few"
+  },
+  {
+    "id": 263,
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "category": "Kata Kerja",
+    "meaning": "ada / punya",
+    "id_meaning": "ada / punya",
+    "en": "to have, to exist"
+  },
+  {
+    "id": 264,
+    "hanzi": "有的",
+    "pinyin": "yǒude",
+    "category": "Kata Ganti",
+    "meaning": "beberapa di antaranya",
+    "id_meaning": "beberapa di antaranya",
+    "en": "some of them"
+  },
+  {
+    "id": 265,
+    "hanzi": "有点儿",
+    "pinyin": "yǒudiǎnr",
+    "category": "Kata Keterangan",
+    "meaning": "sedikit, sedikit",
+    "id_meaning": "sedikit, sedikit",
+    "en": "a little, slightly"
+  },
+  {
+    "id": 266,
+    "hanzi": "有些",
+    "pinyin": "yǒuxiē",
+    "category": "Kata Ganti / （adverb）",
+    "meaning": "beberapa, beberapa dari; (agak, lebih tepatnya)",
+    "id_meaning": "beberapa, beberapa dari; (agak, lebih tepatnya)",
+    "en": "some, some of; (somewhat, rather)"
+  },
+  {
+    "id": 267,
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "category": "Kata Benda",
+    "meaning": "hujan",
+    "id_meaning": "hujan",
+    "en": "rain"
+  },
+  {
+    "id": 268,
+    "hanzi": "元",
+    "pinyin": "yuán",
+    "category": "Satuan",
+    "meaning": "yuan",
+    "id_meaning": "yuan",
+    "en": "yuan"
+  },
+  {
+    "id": 269,
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "category": "Kata Benda",
+    "meaning": "bulan",
+    "id_meaning": "bulan",
+    "en": "month; moon"
+  },
+  {
+    "id": 270,
+    "hanzi": "再",
+    "pinyin": "zài",
+    "category": "Kata Keterangan",
+    "meaning": "lagi, kalau begitu",
+    "id_meaning": "lagi, kalau begitu",
+    "en": "again, then"
+  },
+  {
+    "id": 271,
+    "hanzi": "在",
+    "pinyin": "zài",
+    "category": "Kata Kerja / Kata Depan / Kata Keterangan",
+    "meaning": "di / sedang",
+    "id_meaning": "di / sedang",
+    "en": "to be at; at; in the middle of"
+  },
+  {
+    "id": 272,
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "category": "Kata Kerja",
+    "meaning": "sampai jumpa",
+    "id_meaning": "sampai jumpa",
+    "en": "goodbye"
+  },
+  {
+    "id": 273,
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "category": "Kata Sifat",
+    "meaning": "lebih awal",
+    "id_meaning": "lebih awal",
+    "en": "early"
+  },
+  {
+    "id": 274,
+    "hanzi": "早饭",
+    "pinyin": "zǎofàn",
+    "category": "Kata Benda",
+    "meaning": "sarapan",
+    "id_meaning": "sarapan",
+    "en": "breakfast"
+  },
+  {
+    "id": 275,
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "category": "Kata Benda",
+    "meaning": "pagi",
+    "id_meaning": "pagi",
+    "en": "morning"
+  },
+  {
+    "id": 276,
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "category": "Kata Ganti",
+    "meaning": "bagaimana",
+    "id_meaning": "bagaimana",
+    "en": "how"
+  },
+  {
+    "id": 277,
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "category": "Kata Ganti",
+    "meaning": "bagaimana keadaannya",
+    "id_meaning": "bagaimana keadaannya",
+    "en": "how about, what do you think"
+  },
+  {
+    "id": 278,
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "category": "Kata Kerja",
+    "meaning": "mencari",
+    "id_meaning": "mencari",
+    "en": "to look for"
+  },
+  {
+    "id": 279,
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "category": "Kata Ganti",
+    "meaning": "ini",
+    "id_meaning": "ini",
+    "en": "this"
+  },
+  {
+    "id": 280,
+    "hanzi": "这边",
+    "pinyin": "zhèbiān",
+    "category": "Kata Ganti",
+    "meaning": "di Sini",
+    "id_meaning": "di Sini",
+    "en": "here"
+  },
+  {
+    "id": 281,
+    "hanzi": "这个",
+    "pinyin": "zhège",
+    "category": "Kata Ganti",
+    "meaning": "yang ini",
+    "id_meaning": "yang ini",
+    "en": "this one"
+  },
+  {
+    "id": 282,
+    "hanzi": "这里",
+    "pinyin": "zhèlǐ",
+    "category": "Kata Ganti",
+    "meaning": "di Sini",
+    "id_meaning": "di Sini",
+    "en": "here"
+  },
+  {
+    "id": 283,
+    "hanzi": "这儿",
+    "pinyin": "zhèr",
+    "category": "Kata Ganti",
+    "meaning": "di sini",
+    "id_meaning": "di sini",
+    "en": "here"
+  },
+  {
+    "id": 284,
+    "hanzi": "这些",
+    "pinyin": "zhèxiē",
+    "category": "Kata Ganti",
+    "meaning": "ini",
+    "id_meaning": "ini",
+    "en": "these"
+  },
+  {
+    "id": 285,
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "category": "Kata Keterangan / （adjective）",
+    "meaning": "sungguh; (BENAR)",
+    "id_meaning": "sungguh; (BENAR)",
+    "en": "really; (true)"
+  },
+  {
+    "id": 286,
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "category": "Kata Keterangan",
+    "meaning": "dalam proses",
+    "id_meaning": "dalam proses",
+    "en": "in the process of"
+  },
+  {
+    "id": 287,
+    "hanzi": "只",
+    "pinyin": "zhī",
+    "category": "Satuan",
+    "meaning": "kata bantu bilangan untuk hewan, salah satu dari pasangan",
+    "id_meaning": "kata bantu bilangan untuk hewan, salah satu dari pasangan",
+    "en": "measure word for animals, one of a pair"
+  },
+  {
+    "id": 288,
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "category": "Kata Kerja",
+    "meaning": "mengetahui",
+    "id_meaning": "mengetahui",
+    "en": "to know"
+  },
+  {
+    "id": 289,
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "category": "Kata Benda",
+    "meaning": "Tiongkok / Cina",
+    "id_meaning": "Tiongkok / Cina",
+    "en": "China"
+  },
+  {
+    "id": 290,
+    "hanzi": "中文",
+    "pinyin": "Zhōngwén",
+    "category": "Kata Benda",
+    "meaning": "bahasa Cina",
+    "id_meaning": "bahasa Cina",
+    "en": "Chinese language"
+  },
+  {
+    "id": 291,
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "category": "Kata Benda",
+    "meaning": "siang hari (tengah hari)",
+    "id_meaning": "siang hari (tengah hari)",
+    "en": "noon"
+  },
+  {
+    "id": 292,
+    "hanzi": "中学",
+    "pinyin": "zhōngxué",
+    "category": "Kata Benda",
+    "meaning": "sekolah menengah",
+    "id_meaning": "sekolah menengah",
+    "en": "middle school"
+  },
+  {
+    "id": 293,
+    "hanzi": "中学生",
+    "pinyin": "zhōngxuéshēng",
+    "category": "Kata Benda",
+    "meaning": "siswa sekolah menengah",
+    "id_meaning": "siswa sekolah menengah",
+    "en": "middle school student"
+  },
+  {
+    "id": 294,
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "category": "Kata Kerja",
+    "meaning": "tinggal / menetap",
+    "id_meaning": "tinggal / menetap",
+    "en": "to live, to reside"
+  },
+  {
+    "id": 295,
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "category": "Kata Benda",
+    "meaning": "meja",
+    "id_meaning": "meja",
+    "en": "table, desk"
+  },
+  {
+    "id": 296,
+    "hanzi": "字",
+    "pinyin": "zì",
+    "category": "Kata Benda",
+    "meaning": "huruf / karakter",
+    "id_meaning": "huruf / karakter",
+    "en": "character, script"
+  },
+  {
+    "id": 297,
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "category": "Kata Benda",
+    "meaning": "kemarin",
+    "id_meaning": "kemarin",
+    "en": "yesterday"
+  },
+  {
+    "id": 298,
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "category": "Kata Kerja",
+    "meaning": "duduk / naik (kendaraan)",
+    "id_meaning": "duduk / naik (kendaraan)",
+    "en": "to sit"
+  },
+  {
+    "id": 299,
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "category": "Kata Kerja",
+    "meaning": "membuat / melakukan",
+    "id_meaning": "membuat / melakukan",
+    "en": "to do, to make"
+  },
+  {
+    "id": 300,
+    "hanzi": "做饭",
+    "pinyin": "zuò fàn",
+    "category": "Kata Kerja",
+    "meaning": "memasak",
+    "id_meaning": "memasak",
+    "en": "to cook"
+  }
+]
