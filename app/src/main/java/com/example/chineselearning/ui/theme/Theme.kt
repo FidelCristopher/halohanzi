@@ -7,37 +7,37 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
-    primary = CobaltPrimary,
+    primary = HaloOrange,
     onPrimary = Color.White,
-    primaryContainer = CobaltLavenderSoft,
-    onPrimaryContainer = CobaltPrimary,
-    secondary = CobaltAccentPink,
-    onSecondary = CobaltDarkInk,
-    secondaryContainer = CobaltLavenderPath,
-    onSecondaryContainer = CobaltDarkInk,
-    tertiary = CobaltAccentGold,
-    background = CobaltCanvas,
+    primaryContainer = HaloSoftPeach,
+    onPrimaryContainer = HaloEspresso,
+    secondary = HaloTeal,
+    onSecondary = Color.White,
+    secondaryContainer = HaloSoftYellow,
+    onSecondaryContainer = HaloEspresso,
+    tertiary = HaloSunnyYellow,
+    background = HaloWarmCream,
     surface = BotanicalSurface,
-    onBackground = CobaltDarkInk,
-    onSurface = CobaltDarkInk,
-    outline = CobaltBorder
+    onBackground = HaloEspresso,
+    onSurface = HaloEspresso,
+    outline = HaloWarmBorder
 )
 
 private val DarkColorScheme = darkColorScheme(
-    primary = CobaltPrimary,
+    primary = HaloOrange,
     onPrimary = Color.White,
-    primaryContainer = CobaltLavenderSoft,
-    onPrimaryContainer = CobaltPrimary,
-    secondary = CobaltAccentPink,
-    onSecondary = CobaltDarkInk,
-    secondaryContainer = CobaltLavenderPath,
-    onSecondaryContainer = CobaltDarkInk,
-    tertiary = CobaltAccentGold,
-    background = CobaltCanvas,
+    primaryContainer = HaloSoftPeach,
+    onPrimaryContainer = HaloEspresso,
+    secondary = HaloTeal,
+    onSecondary = Color.White,
+    secondaryContainer = HaloSoftYellow,
+    onSecondaryContainer = HaloEspresso,
+    tertiary = HaloSunnyYellow,
+    background = HaloWarmCream,
     surface = BotanicalSurface,
-    onBackground = CobaltDarkInk,
-    onSurface = CobaltDarkInk,
-    outline = CobaltBorder
+    onBackground = HaloEspresso,
+    onSurface = HaloEspresso,
+    outline = HaloWarmBorder
 )
 
 @Composable

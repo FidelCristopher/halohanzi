@@ -1,15 +1,10 @@
 package com.example.chineselearning.ui.components
 
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
-import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
-import androidx.compose.animation.expandHorizontally
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkHorizontally
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -25,19 +20,22 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.ui.theme.*
 
-// Clean Cobalt Indigo Floating Pill Navigation Palette (100% Reference Parity)
-private val ActivePillColor = CobaltPrimary          // #4E62EA
-private val InactiveIconColor = Color(0xFF334155)    // Minimalist dark slate outline
-private val FloatingBorderColor = Color(0xFFE8ECF7)
+// HaloHanzi Warm Brand Floating Pill Navigation (100% Reference Parity)
+private val ActiveSoftYellowBg = HaloSoftYellow      // #FFEFB5
+private val ActiveIconOrange = HaloOrange            // #FF7A1A
+private val ActiveLabelEspresso = HaloEspresso       // #2E140B
+private val InactiveSlateGray = Color(0xFF6B7280)    // Clean outline gray
 
 data class NavTabItem(
     val title: String,
@@ -84,29 +82,29 @@ fun HaloHanziNavBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 16.dp),
+            .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 14.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating white pill surface (RoundedCornerShape(50)) with soft ambient shadow
+        // Floating white pill surface (RoundedCornerShape(50)) with soft warm shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
-                    elevation = 12.dp,
+                    elevation = 14.dp,
                     shape = RoundedCornerShape(50),
-                    spotColor = Color(0x18181A2A),
-                    ambientColor = Color(0x10181A2A)
+                    spotColor = Color(0x1F2E140B),
+                    ambientColor = Color(0x102E140B)
                 ),
             shape = RoundedCornerShape(50),
             color = Color.White,
-            border = BorderStroke(1.dp, BorderSubtle)
+            border = BorderStroke(1.dp, HaloWarmBorder)
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(6.dp)
-                    .height(50.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                    .padding(horizontal = 6.dp, vertical = 6.dp)
+                    .height(62.dp),
+                horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 tabs.forEachIndexed { index, tab ->
@@ -114,83 +112,85 @@ fun HaloHanziNavBar(
                     val interactionSource = remember { MutableInteractionSource() }
 
                     val bgColor by animateColorAsState(
-                        targetValue = if (isSelected) ActivePillColor else Color.Transparent,
-                        animationSpec = tween(durationMillis = 220),
-                        label = "navPillBg"
+                        targetValue = if (isSelected) ActiveSoftYellowBg else Color.Transparent,
+                        animationSpec = tween(durationMillis = 200),
+                        label = "navActiveYellowBg"
                     )
 
-                    val contentTint by animateColorAsState(
-                        targetValue = if (isSelected) Color.White else InactiveIconColor,
-                        animationSpec = tween(durationMillis = 220),
+                    val iconTint by animateColorAsState(
+                        targetValue = if (isSelected) ActiveIconOrange else InactiveSlateGray,
+                        animationSpec = tween(durationMillis = 200),
                         label = "navIconTint"
                     )
 
-                    Box(
-                        contentAlignment = Alignment.Center,
+                    val labelColor by animateColorAsState(
+                        targetValue = if (isSelected) ActiveLabelEspresso else InactiveSlateGray,
+                        animationSpec = tween(durationMillis = 200),
+                        label = "navLabelColor"
+                    )
+
+                    val iconScale by animateFloatAsState(
+                        targetValue = if (isSelected) 1.08f else 1.0f,
+                        animationSpec = spring(
+                            dampingRatio = Spring.DampingRatioMediumBouncy,
+                            stiffness = Spring.StiffnessLow
+                        ),
+                        label = "navIconScale"
+                    )
+
+                    // Active tab: soft yellow oval/circle (#FFEFB5) wrapping orange icon + bold espresso label
+                    // Inactive tabs: gray outline icon + gray label
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center,
                         modifier = Modifier
-                            .clip(RoundedCornerShape(999.dp))
+                            .weight(1f)
+                            .fillMaxHeight()
+                            .clip(RoundedCornerShape(28.dp))
                             .background(bgColor)
                             .clickable(
                                 interactionSource = interactionSource,
                                 indication = null,
                                 onClick = { onTabSelected(index) }
                             )
-                            .animateContentSize(
-                                animationSpec = spring(
-                                    dampingRatio = Spring.DampingRatioNoBouncy,
-                                    stiffness = Spring.StiffnessMedium
-                                )
-                            )
-                            .padding(
-                                horizontal = if (isSelected) 16.dp else 12.dp,
-                                vertical = 10.dp
-                            )
+                            .padding(horizontal = 4.dp, vertical = 4.dp)
                     ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.Center
-                        ) {
-                            Box(contentAlignment = Alignment.Center) {
-                                Icon(
-                                    painter = painterResource(
-                                        if (isSelected) tab.selectedIconRes else tab.unselectedIconRes
-                                    ),
-                                    contentDescription = tab.title,
-                                    tint = contentTint,
-                                    modifier = Modifier.size(if (isSelected) 20.dp else 22.dp)
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                painter = painterResource(
+                                    if (isSelected) tab.selectedIconRes else tab.unselectedIconRes
+                                ),
+                                contentDescription = tab.title,
+                                tint = iconTint,
+                                modifier = Modifier
+                                    .size(23.dp)
+                                    .scale(iconScale)
+                            )
+
+                            if (tab.hasNotificationDot) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(8.dp)
+                                        .align(Alignment.TopEnd)
+                                        .offset(x = 2.dp, y = (-2).dp)
+                                        .clip(CircleShape)
+                                        .background(HaloCoralRed)
+                                        .border(1.5.dp, Color.White, CircleShape)
                                 )
-
-                                if (tab.hasNotificationDot) {
-                                    Box(
-                                        modifier = Modifier
-                                            .size(8.dp)
-                                            .align(Alignment.TopEnd)
-                                            .offset(x = 2.dp, y = (-2).dp)
-                                            .clip(CircleShape)
-                                            .background(RubyCoral)
-                                            .border(1.5.dp, Color.White, CircleShape)
-                                    )
-                                }
-                            }
-
-                            AnimatedVisibility(
-                                visible = isSelected,
-                                enter = fadeIn(tween(180)) + expandHorizontally(tween(220)),
-                                exit = fadeOut(tween(120)) + shrinkHorizontally(tween(180))
-                            ) {
-                                Row {
-                                    Spacer(modifier = Modifier.width(6.dp))
-                                    Text(
-                                        text = tab.title,
-                                        fontFamily = NunitoFontFamily,
-                                        fontSize = 13.sp,
-                                        fontWeight = FontWeight.Bold,
-                                        color = Color.White,
-                                        maxLines = 1
-                                    )
-                                }
                             }
                         }
+
+                        Spacer(modifier = Modifier.height(3.dp))
+
+                        Text(
+                            text = tab.title,
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 11.sp,
+                            fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Medium,
+                            color = labelColor,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
                     }
                 }
             }

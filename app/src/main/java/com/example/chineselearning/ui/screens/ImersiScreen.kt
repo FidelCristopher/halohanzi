@@ -223,7 +223,7 @@ private fun ImmersionCatalogView(
                         .clip(RoundedCornerShape(24.dp))
                         .background(
                             Brush.horizontalGradient(
-                                colors = listOf(CobaltPrimaryDark, CobaltPrimary, Color(0xFF6376F2))
+                                colors = listOf(HaloOrangeDark, HaloOrange, HaloCoralRed)
                             )
                         )
                         .padding(horizontal = 20.dp, vertical = 18.dp)

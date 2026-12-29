@@ -2,44 +2,57 @@ package com.example.chineselearning.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Clean Cobalt Indigo Redesign Palette (100% Reference Parity)
-val CobaltPrimary = Color(0xFF4E62EA)          // Primary vibrant Cobalt Indigo
-val CobaltPrimaryDark = Color(0xFF3A4CD4)      // Deeper Cobalt Indigo for gradients/rims
-val CobaltDark = CobaltPrimaryDark             // Exact Designer token alias
-val CobaltPill = Color(0xFF6B7DF0)             // Soft Cobalt pill surface on primary header
-val CobaltCanvas = Color(0xFFF7F8FC)           // Ultra-clean off-white lavender-tinted canvas
-val CanvasOffWhite = CobaltCanvas              // Exact Designer token alias
-val CobaltLavenderPath = Color(0xFFE4E7FB)     // Soft lavender path & pill surface
-val LavenderPath = CobaltLavenderPath          // Exact Designer token alias
-val SceneCardBg = Color(0xFFDDE2FC)            // Exercise scene card lavender backdrop
-val CobaltLavenderSoft = Color(0xFFEEF0FD)     // Lighter lavender container tint
-val CobaltBorder = Color(0xFFE5E7F0)           // Crisp subtle card hairline border
-val BorderSubtle = CobaltBorder                // Exact Designer token alias
-val CobaltAccentGold = Color(0xFFFFD84D)       // Playful gold accent (stars, XP, streaks)
-val AccentGold = CobaltAccentGold              // Exact Designer token alias
-val CobaltAccentPink = Color(0xFFF3B7F5)       // Soft pastel pink accent (unit pill, badges)
-val SoftPink = CobaltAccentPink                // Exact Designer token alias
-val CobaltDarkInk = Color(0xFF181A2A)          // Deep crisp dark ink for headlines & Hanzi
-val DarkInk = CobaltDarkInk                    // Exact Designer token alias
-val CobaltMuted = Color(0xFF7B819A)            // Clean muted slate for subtitles & pinyin
-val MutedSlate = CobaltMuted                   // Exact Designer token alias
+// HaloHanzi Warm Brand Tone Palette (Logo Rebrand: Orange, Coral, Sunny Yellow, Teal, Espresso, Warm Cream)
+val HaloOrange = Color(0xFFFF7A1A)             // Primary Halo Orange
+val HaloOrangeDark = Color(0xFFE5630A)         // Deeper Halo Orange for gradients/rims
+val HaloCoralRed = Color(0xFFF25444)           // Vibrant Coral Red accent
+val HaloSunnyYellow = Color(0xFFFFC933)        // Sunny Yellow (stars, XP, streaks)
+val HaloSoftYellow = Color(0xFFFFEFB5)         // Active Nav Soft Yellow circle/oval pill
+val HaloTeal = Color(0xFF25B5BD)               // Fresh Teal Turquoise accent
+val HaloEspresso = Color(0xFF2E140B)           // Warm Espresso Dark Ink for headlines & Hanzi
+val HaloWarmCream = Color(0xFFFFFDF6)          // Warm Cream Canvas
+val HaloSoftPeach = Color(0xFFFFEBD6)          // Soft Peach Path & container surface
+val HaloSoftPeachLight = Color(0xFFFFF5EA)     // Lighter warm peach tint
+val HaloWarmBorder = Color(0xFFF2E5D5)         // Warm subtle card hairline border
+val HaloMutedInk = Color(0xFF7A685E)           // Warm muted slate for subtitles & pinyin
 
-// HaloHanzi Shared Surface & Canvas Aliases (Harmonized to Clean Cobalt Indigo)
-val BotanicalLimeTop = Color(0xFFE4E7FB)       // Soft lavender top ambient glow
-val BotanicalMintMid = Color(0xFFEEF0FD)       // Soft transitional lavender mist
-val BotanicalCanvas = CobaltCanvas             // Clean #F7F8FC body canvas
+// Harmonized Semantic Aliases (automatically rebrands all screens to HaloHanzi Warm Brand Tone)
+val CobaltPrimary = HaloOrange                 // #FF7A1A
+val CobaltPrimaryDark = HaloOrangeDark         // #E5630A
+val CobaltDark = HaloOrangeDark
+val CobaltPill = Color(0xFFFF984A)             // Soft warm orange pill on primary header
+val CobaltCanvas = HaloWarmCream               // #FFFDF6
+val CanvasOffWhite = HaloWarmCream
+val CobaltLavenderPath = HaloSoftPeach         // #FFEBD6
+val LavenderPath = HaloSoftPeach
+val SceneCardBg = HaloSoftPeach                // #FFEBD6
+val CobaltLavenderSoft = HaloSoftPeachLight    // #FFF5EA
+val CobaltBorder = HaloWarmBorder              // #F2E5D5
+val BorderSubtle = HaloWarmBorder
+val CobaltAccentGold = HaloSunnyYellow         // #FFC933
+val AccentGold = HaloSunnyYellow
+val CobaltAccentPink = HaloCoralRed            // #F25444
+val SoftPink = HaloCoralRed
+val CobaltDarkInk = HaloEspresso               // #2E140B
+val DarkInk = HaloEspresso
+val CobaltMuted = HaloMutedInk                 // #7A685E
+
+// HaloHanzi Shared Surface & Canvas Aliases
+val BotanicalLimeTop = HaloSoftPeach           // Soft peach top ambient glow
+val BotanicalMintMid = HaloSoftPeachLight      // Soft transitional warm cream mist
+val BotanicalCanvas = HaloWarmCream            // #FFFDF6 body canvas
 val BotanicalSurface = Color(0xFFFFFFFF)       // Crisp white card surface
-val BotanicalBorder = CobaltBorder             // Delicate hairline border
+val BotanicalBorder = HaloWarmBorder           // Delicate warm hairline border
 val BotanicalCloudTint = Color(0xFFFFFFFF)     // Soft ambient tint
 
-// Primary Indigo/Azure Semantic Tokens (Harmonized Nav & Secondary Screen Headers)
-val OceanSkyTop = CobaltLavenderPath           // #E4E7FB top glow
-val OceanMistMid = CobaltLavenderSoft          // #EEF0FD soft mist
-val OceanDeepNav = CobaltPrimary               // #4E62EA primary Cobalt Indigo anchor
-val OceanAccent = CobaltPrimary                // #4E62EA primary accent
-val OceanSoftBg = CobaltLavenderSoft           // #EEF0FD soft pill background
-val OceanSoftBorder = Color(0xFFC7CEFA)        // Soft indigo pill outline
-val OceanNavBorder = CobaltBorder              // Delicate hairline border for floating bars
+// Primary Semantic Tokens (Harmonized Nav & Secondary Screen Headers)
+val OceanSkyTop = HaloSoftPeach                // #FFEBD6 top glow
+val OceanMistMid = HaloSoftPeachLight          // #FFF5EA soft mist
+val OceanDeepNav = HaloOrange                  // #FF7A1A primary Halo Orange anchor
+val OceanAccent = HaloTeal                     // #25B5BD Teal Turquoise accent
+val OceanSoftBg = HaloSoftYellow               // #FFEFB5 soft yellow pill background
+val OceanSoftBorder = Color(0xFFFFD88A)        // Warm golden pill outline
+val OceanNavBorder = HaloWarmBorder            // Delicate warm hairline border for floating bars
 
 // Deep Forest Green (Chapter Banners, Hero Cards, Active Navigation)
 val ForestDeep = Color(0xFF1A3B12)             // Deep forest anchor
