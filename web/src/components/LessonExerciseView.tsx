@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { CheckCircle2, Flame, RotateCcw, Trophy, Volume2, X, XCircle } from 'lucide-react';
+import { CheckCircle2, Flame, RotateCcw, Target, Trophy, Volume2, X, XCircle } from 'lucide-react';
 
 export interface WebPictureOption {
   id: string;
@@ -259,53 +259,85 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
 
   const progressPct = ((idx + (submitted ? 1 : 0)) / exercises.length) * 100;
 
+  const friendlyTitle = (() => {
+    if (exercise.instruction && exercise.instruction.trim().length > 0) {
+      return exercise.instruction;
+    }
+    switch (exercise.type) {
+      case 'PICTURE_CHOICE':
+        return 'Pilih gambar yang benar';
+      case 'MATCH_PAIRS':
+        return 'Ketuk pasangan yang sesuai';
+      case 'PINYIN_KEYBOARD':
+        return 'Ketik pinyin yang tepat';
+      case 'SENTENCE_CHOICE':
+        return 'Pilih terjemahan yang tepat';
+      case 'SENTENCE_BUILDER':
+        return 'Susun kalimat berikut';
+      case 'FILL_BLANK':
+        return 'Lengkapi kalimat berikut';
+      default:
+        return 'Jawab pertanyaan berikut';
+    }
+  })();
+
+  const shouldShowTargetTranslation =
+    Boolean(exercise.targetTranslation) &&
+    exercise.type !== 'PICTURE_CHOICE' &&
+    exercise.type !== 'SENTENCE_CHOICE';
+
   return (
-    <div className="fixed inset-0 z-50 bg-slate-50 flex flex-col">
-      {/* Top Bar matching APK LessonExerciseScreen */}
-      <header className="bg-white border-b border-slate-200 px-4 py-3 flex items-center gap-3 max-w-3xl w-full mx-auto">
-        <button
-          type="button"
-          onClick={onClose}
-          className="p-2 rounded-xl text-slate-500 hover:bg-slate-100"
-          aria-label="Tutup"
-        >
-          <X className="w-5 h-5" />
-        </button>
-        <div className="flex-1 flex flex-col gap-1">
-          {combo >= 2 && (
-            <div className="flex justify-center">
-              <span className="inline-flex items-center gap-1 text-xs font-extrabold text-orange-600 bg-orange-50 border border-orange-200 px-2.5 py-0.5 rounded-full">
-                <Flame className="w-3.5 h-3.5 fill-orange-500" />
-                Combo x{combo}!
-              </span>
+    <div className="fixed inset-0 z-50 bg-slate-50 overflow-y-auto flex flex-col">
+      {/* Sticky Top Bar matching APK LessonExerciseScreen */}
+      <header className="sticky top-0 z-20 bg-white border-b border-slate-200 px-4 py-3">
+        <div className="max-w-xl mx-auto flex items-center gap-3">
+          <button
+            type="button"
+            onClick={onClose}
+            className="p-2 rounded-xl text-slate-500 hover:bg-slate-100"
+            aria-label="Tutup"
+          >
+            <X className="w-5 h-5" />
+          </button>
+          <div className="flex-1 flex flex-col gap-1">
+            {combo >= 2 && (
+              <div className="flex justify-center">
+                <span className="inline-flex items-center gap-1 text-xs font-extrabold text-orange-600 bg-orange-50 border border-orange-200 px-2.5 py-0.5 rounded-full">
+                  <Flame className="w-3.5 h-3.5 fill-orange-500" />
+                  Combo x{combo}!
+                </span>
+              </div>
+            )}
+            <div className="h-3.5 bg-slate-200 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-[#58CC02] rounded-full transition-all duration-300"
+                style={{ width: `${progressPct}%` }}
+              />
             </div>
-          )}
-          <div className="h-3.5 bg-slate-200 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-[#58CC02] rounded-full transition-all duration-300"
-              style={{ width: `${progressPct}%` }}
-            />
+          </div>
+          <div className="flex items-center gap-1.5 text-rose-500">
+            <Target className="w-5 h-5" />
+            <span className="text-xs font-extrabold text-slate-500">
+              {idx + 1}/{exercises.length}
+            </span>
           </div>
         </div>
-        <span className="text-xs font-extrabold text-slate-500">
-          {idx + 1}/{exercises.length}
-        </span>
       </header>
 
-      {/* Main Exercise Area */}
-      <main className="flex-1 overflow-y-auto px-4 py-6 max-w-2xl w-full mx-auto">
-        <p className="text-xs font-bold uppercase tracking-wider text-emerald-600">
-          {exercise.instruction || exercise.type.replace('_', ' ')}
-        </p>
+      {/* Main Exercise Area (single scroll container — zero double scrollbar) */}
+      <main className="flex-1 px-4 py-6 max-w-xl w-full mx-auto">
+        <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
+          {friendlyTitle}
+        </h2>
 
         {/* Prompt Header */}
-        {(exercise.targetHanzi || exercise.targetTranslation) && (
+        {(exercise.targetHanzi || shouldShowTargetTranslation) && (
           <div className="mt-3 flex items-start gap-3 bg-white rounded-2xl border border-slate-200 p-4 shadow-xs">
             {exercise.audioToSpeak && (
               <button
                 type="button"
                 onClick={() => speakChinese(exercise.audioToSpeak)}
-                className="shrink-0 w-11 h-11 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow"
+                className="shrink-0 w-11 h-11 rounded-xl bg-[#58CC02] hover:bg-[#4DB800] text-white flex items-center justify-center shadow"
                 aria-label="Dengarkan"
               >
                 <Volume2 className="w-5 h-5" />
@@ -322,7 +354,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                   {exercise.targetHanzi}
                 </p>
               )}
-              {exercise.targetTranslation && exercise.type !== 'SENTENCE_CHOICE' && (
+              {shouldShowTargetTranslation && (
                 <p className="text-sm text-slate-500 mt-1">{exercise.targetTranslation}</p>
               )}
             </div>
@@ -552,9 +584,9 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           )}
       </main>
 
-      {/* Bottom Action & Feedback Bar */}
+      {/* Sticky Bottom Action & Feedback Bar (Full-Width 3D Button matching APK) */}
       <footer
-        className={`border-t px-4 py-4 ${
+        className={`sticky bottom-0 z-20 border-t px-4 py-4 ${
           submitted
             ? isCorrect
               ? 'bg-emerald-50 border-emerald-200'
@@ -562,8 +594,8 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
             : 'bg-white border-slate-200'
         }`}
       >
-        <div className="max-w-2xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          {submitted ? (
+        <div className="max-w-xl mx-auto flex flex-col gap-3">
+          {submitted && (
             <div className="flex items-start gap-2.5">
               {isCorrect ? (
                 <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
@@ -585,15 +617,13 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                 )}
               </div>
             </div>
-          ) : (
-            <div />
           )}
 
           <button
             type="button"
             disabled={!submitted && !canCheck}
             onClick={submitted ? handleNext : handleCheck}
-            className={`w-full sm:w-auto px-8 py-3.5 rounded-2xl border-b-4 font-extrabold uppercase tracking-wide text-white active:translate-y-0.5 transition-all ${
+            className={`w-full py-3.5 rounded-2xl border-b-4 font-extrabold uppercase tracking-wide text-white active:translate-y-0.5 transition-all ${
               submitted
                 ? isCorrect
                   ? 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00]'
