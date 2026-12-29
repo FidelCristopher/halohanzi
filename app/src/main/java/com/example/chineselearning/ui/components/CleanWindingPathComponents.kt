@@ -37,15 +37,18 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 val CobaltBlue = Color(0xFF4E62EA)
-val CobaltBlueLight = Color(0xFF6678F2)
+val CobaltDark = Color(0xFF3A4CD4)
+val CobaltBlueLight = Color(0xFF6B7DF0)
 val LavenderCanvas = Color(0xFFF7F8FC)
 val PathRibbonLavender = Color(0xFFE4E7FB)
 val PromptCardLavender = Color(0xFFDDE2FC)
 val MascotYellow = Color(0xFFFFD84D)
 val MascotYellowDark = Color(0xFFF2BE22)
-val PastelPink = Color(0xFFF6A6D6)
-val InkDark = Color(0xFF14182B)
-val MutedSlate = Color(0xFF6B7280)
+val PastelPink = Color(0xFFF3B7F5)
+val InkDark = Color(0xFF181A2A)
+val MutedSlate = Color(0xFF7B819A)
+val BorderSubtle = Color(0xFFE5E7F0)
+val DashedSlotBorder = Color(0xFFC7CCE0)
 
 val CLEAN_PATH_X_FRACTIONS = listOf(0.68f, 0.56f, 0.34f, 0.42f, 0.64f, 0.48f, 0.36f, 0.54f)
 val CLEAN_NODE_ROW_HEIGHT = 104.dp
@@ -361,7 +364,7 @@ fun CleanHeroHeader(
                     Surface(
                         shape = RoundedCornerShape(12.dp),
                         color = PastelPink,
-                        modifier = Modifier.rotate(-4f)
+                        modifier = Modifier.rotate(-6f)
                     ) {
                         Text(
                             text = "UNIT $unitNumber",
@@ -525,6 +528,27 @@ fun CleanWindingPathCanvas(
                 pathEffect = PathEffect.dashPathEffect(floatArrayOf(14f, 14f), 0f)
             )
         )
+
+        // Small 4-point sparkles (#F3B7F5 & #A5B4FC) flanking the winding path
+        val sparkles = listOf(
+            Triple(Offset(w * 0.22f, rowH * 0.95f), 7.dp.toPx(), PastelPink),
+            Triple(Offset(w * 0.84f, rowH * 1.65f), 6.dp.toPx(), Color(0xFFA5B4FC)),
+            Triple(Offset(w * 0.18f, rowH * 2.55f), 6.5.dp.toPx(), Color(0xFFA5B4FC)),
+            Triple(Offset(w * 0.82f, rowH * 3.35f), 7.dp.toPx(), PastelPink)
+        )
+        sparkles.forEach { (center, r, color) ->
+            if (center.y < size.height) {
+                val sp = Path().apply {
+                    moveTo(center.x, center.y - r)
+                    quadraticTo(center.x, center.y, center.x + r, center.y)
+                    quadraticTo(center.x, center.y, center.x, center.y + r)
+                    quadraticTo(center.x, center.y, center.x - r, center.y)
+                    quadraticTo(center.x, center.y, center.x, center.y - r)
+                    close()
+                }
+                drawPath(sp, color = color)
+            }
+        }
     }
 }
 
@@ -548,20 +572,28 @@ fun CleanStageNode(
     ) {
         when {
             isCurrentActive -> {
-                // Active Golden Circle with White Outer Ring + Cobalt Star
+                // Active Golden Circle (68.dp) with 84.dp White + Dashed Gold Outer Ring + Cobalt Star
                 Box(
                     modifier = Modifier
-                        .size(76.dp)
-                        .shadow(8.dp, CircleShape, ambientColor = MascotYellow, spotColor = MascotYellow)
-                        .clip(CircleShape)
-                        .background(Color.White)
-                        .border(3.dp, MascotYellow, CircleShape)
+                        .size(84.dp)
                         .bouncyClick(scaleDown = 0.92f, onClick = onClick),
                     contentAlignment = Alignment.Center
                 ) {
+                    Canvas(modifier = Modifier.fillMaxSize()) {
+                        drawCircle(color = Color.White, radius = size.minDimension * 0.48f)
+                        drawCircle(
+                            color = MascotYellow,
+                            radius = size.minDimension * 0.48f,
+                            style = Stroke(
+                                width = 3.dp.toPx(),
+                                pathEffect = PathEffect.dashPathEffect(floatArrayOf(12f, 8f), 0f)
+                            )
+                        )
+                    }
                     Box(
                         modifier = Modifier
-                            .size(58.dp)
+                            .size(66.dp)
+                            .shadow(6.dp, CircleShape, ambientColor = MascotYellow, spotColor = MascotYellow)
                             .clip(CircleShape)
                             .background(MascotYellow),
                         contentAlignment = Alignment.Center
