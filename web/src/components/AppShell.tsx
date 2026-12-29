@@ -39,7 +39,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       {/* HaloHanziNavBar — Exact 1-to-1 APK Floating White Pill (grid-cols-5, zero overflow at 412px) */}
       <nav
         aria-label="Navigasi Bawah"
-        className="fixed bottom-3 left-3 right-3 z-40 pointer-events-none"
+        className="fixed bottom-3 inset-x-3 z-40 pointer-events-none"
       >
         <div
           className="pointer-events-auto max-w-[400px] w-full mx-auto bg-white/95 backdrop-blur-md border border-[#CCE7F5] rounded-[28px] px-2 py-1.5 h-[72px] grid grid-cols-5 items-center"

@@ -9,6 +9,12 @@
     height: 100%;
     font-family: 'Nunito', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
   }
+
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
 }
 
 /* Safe area padding for iOS bottom bar */
