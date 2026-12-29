@@ -3,6 +3,14 @@ package com.example.chineselearning.ui.components
 import com.example.chineselearning.ui.theme.MutedSlate
 
 
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -39,6 +47,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
+import com.example.chineselearning.data.model.NodeIconType
 import com.example.chineselearning.data.model.PathNode
 import com.example.chineselearning.ui.theme.AppFontFamily
 import com.example.chineselearning.ui.theme.NunitoFontFamily
@@ -199,8 +208,10 @@ fun CleanCompactTopBar(
 }
 
 /**
- * Sticky Compact Chapter Header (~68.dp, HaloHanzi Orange->Coral gradient) placed constantly
- * below CleanCompactTopBar and animated with shrinkVertically/expandVertically on chapter change.
+ * Sticky Compact Chapter Header (~68.dp):
+ * - Container stays CONSTANT (does not shrink/bounce).
+ * - ONLY inner text (BAB N, title, X/Y) animates with vertical slide + fade.
+ * - Background smoothly transitions between HaloHanzi Orange->Coral (unlocked) and Soft Gray (locked).
  */
 @Composable
 fun CleanStickyChapterHeader(
@@ -209,20 +220,52 @@ fun CleanStickyChapterHeader(
     title: String,
     completedCount: Int,
     totalCount: Int,
+    isUnlocked: Boolean = true,
     modifier: Modifier = Modifier
 ) {
+    val bgStart by animateColorAsState(
+        targetValue = if (isUnlocked) HaloOrange else Color(0xFFE5E7EB),
+        animationSpec = tween(260),
+        label = "stickyBgStart"
+    )
+    val bgEnd by animateColorAsState(
+        targetValue = if (isUnlocked) HaloCoral else Color(0xFFD1D5DB),
+        animationSpec = tween(260),
+        label = "stickyBgEnd"
+    )
+    val pillBg by animateColorAsState(
+        targetValue = if (isUnlocked) HaloTeal else Color(0xFF9CA3AF),
+        animationSpec = tween(260),
+        label = "stickyPillBg"
+    )
+    val contentColor by animateColorAsState(
+        targetValue = if (isUnlocked) Color.White else Color(0xFF4B5563),
+        animationSpec = tween(260),
+        label = "stickyContentColor"
+    )
+    val badgeBg by animateColorAsState(
+        targetValue = if (isUnlocked) Color.White.copy(alpha = 0.22f) else Color(0xFF9CA3AF).copy(alpha = 0.24f),
+        animationSpec = tween(260),
+        label = "stickyBadgeBg"
+    )
+
+    val textTransitionSpec = {
+        (slideInVertically(animationSpec = tween(200)) { it / 2 } + fadeIn(tween(200))) togetherWith
+            (slideOutVertically(animationSpec = tween(150)) { -it / 2 } + fadeOut(tween(150)))
+    }
+
     Surface(
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 4.dp),
         shape = RoundedCornerShape(22.dp),
         color = Color.Transparent,
-        shadowElevation = 5.dp
+        shadowElevation = if (isUnlocked) 5.dp else 2.dp
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(Brush.linearGradient(listOf(HaloOrange, HaloCoral)))
+                .background(Brush.linearGradient(listOf(bgStart, bgEnd)))
                 .padding(horizontal = 16.dp, vertical = 11.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
@@ -230,28 +273,40 @@ fun CleanStickyChapterHeader(
             Column(modifier = Modifier.weight(1f)) {
                 Surface(
                     shape = RoundedCornerShape(8.dp),
-                    color = HaloTeal
+                    color = pillBg
                 ) {
-                    Text(
-                        text = "HSK $hskLevel · BAB $unitNumber",
-                        fontFamily = NunitoFontFamily,
-                        fontSize = 10.sp,
-                        fontWeight = FontWeight.ExtraBold,
-                        letterSpacing = 0.6.sp,
-                        color = Color.White,
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
-                    )
+                    AnimatedContent(
+                        targetState = "HSK $hskLevel · BAB $unitNumber",
+                        transitionSpec = { textTransitionSpec() },
+                        label = "stickyBabLabel"
+                    ) { label ->
+                        Text(
+                            text = label,
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.6.sp,
+                            color = Color.White,
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                        )
+                    }
                 }
                 Spacer(modifier = Modifier.height(4.dp))
-                Text(
-                    text = title,
-                    fontFamily = NunitoFontFamily,
-                    fontSize = 15.5.sp,
-                    fontWeight = FontWeight.ExtraBold,
-                    color = Color.White,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
+                AnimatedContent(
+                    targetState = title,
+                    transitionSpec = { textTransitionSpec() },
+                    label = "stickyBabTitle"
+                ) { currentTitle ->
+                    Text(
+                        text = currentTitle,
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 15.5.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = contentColor,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
             }
 
             Spacer(modifier = Modifier.width(10.dp))
@@ -262,28 +317,34 @@ fun CleanStickyChapterHeader(
             ) {
                 Surface(
                     shape = RoundedCornerShape(12.dp),
-                    color = Color.White.copy(alpha = 0.22f)
+                    color = badgeBg
                 ) {
-                    Text(
-                        text = "$completedCount/$totalCount",
-                        fontFamily = NunitoFontFamily,
-                        fontSize = 12.sp,
-                        fontWeight = FontWeight.ExtraBold,
-                        color = Color.White,
-                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp)
-                    )
+                    AnimatedContent(
+                        targetState = "$completedCount/$totalCount",
+                        transitionSpec = { textTransitionSpec() },
+                        label = "stickyBabProgress"
+                    ) { progressText ->
+                        Text(
+                            text = progressText,
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = contentColor,
+                            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp)
+                        )
+                    }
                 }
                 Box(
                     modifier = Modifier
                         .size(32.dp)
                         .clip(CircleShape)
-                        .background(Color.White.copy(alpha = 0.22f)),
+                        .background(badgeBg),
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(
                         imageVector = Icons.Default.MenuBook,
                         contentDescription = "Panduan Bab",
-                        tint = Color.White,
+                        tint = contentColor,
                         modifier = Modifier.size(17.dp)
                     )
                 }
@@ -899,22 +960,39 @@ fun CleanStageNode(
         }
 
         else -> {
+            // Locked stage: NO lock icon — show normal stage icon grayed out (#E5E7EB face, #D1D5DB bevel, #9CA3AF icon)
+            val stageIcon = when (node.iconType) {
+                NodeIconType.CAP -> Icons.Default.School
+                NodeIconType.DUMBBELL -> Icons.Default.FitnessCenter
+                NodeIconType.SHUFFLE -> Icons.Default.Shuffle
+                NodeIconType.BOOK -> Icons.Default.MenuBook
+                NodeIconType.CHEST -> Icons.Default.EmojiEvents
+                else -> Icons.Default.Star
+            }
             Box(
                 modifier = modifier
                     .size(CLEAN_NODE_SIZE)
                     .shadow(3.dp, CircleShape)
                     .clip(CircleShape)
-                    .background(Color.White)
-                    .border(2.dp, BorderSubtle, CircleShape)
+                    .background(Color(0xFFD1D5DB))
                     .clickable(onClick = onClick),
-                contentAlignment = Alignment.Center
+                contentAlignment = Alignment.TopCenter
             ) {
-                Icon(
-                    imageVector = Icons.Default.Lock,
-                    contentDescription = "Terkunci",
-                    tint = MutedSlate,
-                    modifier = Modifier.size(28.dp)
-                )
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(70.dp)
+                        .clip(CircleShape)
+                        .background(Color(0xFFE5E7EB)),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = stageIcon,
+                        contentDescription = node.title,
+                        tint = Color(0xFF9CA3AF),
+                        modifier = Modifier.size(30.dp)
+                    )
+                }
             }
         }
     }

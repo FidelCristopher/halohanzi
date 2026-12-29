@@ -207,42 +207,24 @@ fun HomeScreen(
                 )
 
                 if (activeStickyUnit != null) {
-                    AnimatedContent(
-                        targetState = activeStickyUnit,
-                        transitionSpec = {
-                            (scaleIn(
-                                initialScale = 0.80f,
-                                animationSpec = tween(240, delayMillis = 120, easing = FastOutSlowInEasing)
-                            ) + expandVertically(
-                                expandFrom = Alignment.CenterVertically,
-                                animationSpec = tween(240, delayMillis = 120)
-                            ) + fadeIn(animationSpec = tween(200, delayMillis = 120))) togetherWith
-                                (scaleOut(
-                                    targetScale = 0.80f,
-                                    animationSpec = tween(160)
-                                ) + shrinkVertically(
-                                    shrinkTowards = Alignment.CenterVertically,
-                                    animationSpec = tween(160)
-                                ) + fadeOut(animationSpec = tween(140)))
-                        },
-                        label = "stickyChapterHeaderAnim"
-                    ) { unit ->
-                        val uNodes = remember(unit.unitNumber) {
-                            unit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
-                        }
-                        val uCompleted = uNodes.count { node ->
-                            val maxP = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
-                            val p = LearningRepository.stageProgress[node.id] ?: if (node.isCompleted) maxP else 0
-                            p >= maxP
-                        }
-                        CleanStickyChapterHeader(
-                            unitNumber = unit.unitNumber,
-                            hskLevel = selectedHskLevel,
-                            title = unit.bannerTitle,
-                            completedCount = uCompleted,
-                            totalCount = uNodes.size.coerceAtLeast(1)
-                        )
+                    val uNodes = remember(activeStickyUnit.unitNumber) {
+                        activeStickyUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
                     }
+                    val uCompleted = uNodes.count { node ->
+                        val maxP = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                        val p = LearningRepository.stageProgress[node.id] ?: if (node.isCompleted) maxP else 0
+                        p >= maxP
+                    }
+                    val isStickyUnlocked = (selectedHskLevel == 1 && activeStickyUnit.unitNumber == 1) ||
+                        uNodes.any { it.isCompleted || (LearningRepository.stageProgress[it.id] ?: 0) > 0 }
+                    CleanStickyChapterHeader(
+                        unitNumber = activeStickyUnit.unitNumber,
+                        hskLevel = selectedHskLevel,
+                        title = activeStickyUnit.bannerTitle,
+                        completedCount = uCompleted,
+                        totalCount = uNodes.size.coerceAtLeast(1),
+                        isUnlocked = isStickyUnlocked
+                    )
                 }
             }
 
