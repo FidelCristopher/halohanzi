@@ -101,7 +101,7 @@ export const LatihanTab: React.FC = () => {
   return (
     <div className="space-y-4">
       {/* BotanicalSkyBackdrop Header + Controls — 1-to-1 SavedVocabScreen.kt */}
-      <div className="relative overflow-visible rounded-[2rem] bg-gradient-to-b from-[#CBE8FF] via-[#EBF6FF] to-[#FFFDF8] border border-sky-100 px-4 sm:px-6 pt-5 pb-4 shadow-sm space-y-3">
+      <div className="relative overflow-visible rounded-[24px] bg-gradient-to-b from-[#BAE6FD] via-[#E0F2FE] to-[#F8FBF5] border border-[#CCE7F5] px-4 sm:px-6 pt-5 pb-4 shadow-sm space-y-3">
         {/* 1. TOP HEADER WITH HSK LEVEL DROPDOWN SELECTOR */}
         <div className="flex items-center justify-between gap-3">
           <div>
@@ -389,7 +389,7 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
       <div className="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <h3 className="font-extrabold text-base text-slate-900">Latihan Menulis Hanzi</h3>
+            <h3 className="font-extrabold text-base text-[#0C4A6E]">Latihan Menulis Hanzi</h3>
             <p className="text-xs text-[#0284C7] font-semibold">
               {word.hanzi} ({word.pinyin}) — {word.id_meaning || word.meaning}
             </p>
@@ -424,7 +424,7 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
         )}
 
         {/* Tianzige (田字格) Writing Pad */}
-        <div className="relative w-64 h-64 mx-auto rounded-2xl border-2 border-sky-300 bg-[#FFFDF8] overflow-hidden select-none touch-none">
+        <div className="relative w-64 h-64 mx-auto rounded-2xl border-2 border-[#7DD3FC] bg-[#F8FBF5] overflow-hidden select-none touch-none">
           {/* Dashed Cross Guide */}
           <div className="pointer-events-none absolute inset-0">
             <div className="absolute top-1/2 inset-x-0 border-t border-dashed border-sky-200" />

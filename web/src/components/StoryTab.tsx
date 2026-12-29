@@ -196,14 +196,14 @@ export const StoryTab: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header Pustaka Cerita Mandarin — Sky-Blue Gradient to Cream-White + Soft Clouds (1-to-1 APK) */}
-      <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-b from-[#CBE8FF] via-[#EBF6FF] to-[#FFFDF8] border border-sky-100 px-5 sm:px-8 pt-7 pb-6 shadow-sm">
+      <div className="relative overflow-hidden rounded-[24px] bg-gradient-to-b from-[#BAE6FD] via-[#E0F2FE] to-[#F8FBF5] border border-[#CCE7F5] px-5 sm:px-8 pt-7 pb-6 shadow-sm">
         {/* Soft Decorative Clouds */}
         <div className="pointer-events-none absolute -top-6 right-8 w-36 h-16 rounded-full bg-white/60 blur-xl" />
         <div className="pointer-events-none absolute top-10 left-12 w-28 h-12 rounded-full bg-white/50 blur-lg" />
 
         <div className="relative z-10 space-y-4">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0C4A6E] tracking-tight">
               Pustaka Cerita Mandarin
             </h2>
             <p className="text-sm text-slate-600 mt-1">
@@ -446,7 +446,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
   return (
     <div className="max-w-3xl mx-auto space-y-5 pb-36">
       {/* Sticky Reader Header — Exact APK Parity (Back + 拼 Pinyin + Translate icon) */}
-      <div className="sticky top-0 z-30 bg-[#FFFDF8]/95 backdrop-blur-md py-3 -mx-2 px-2 flex items-center justify-between gap-2 border-b border-slate-100">
+      <div className="sticky top-0 z-30 bg-[#F8FBF5]/95 backdrop-blur-md py-3 -mx-2 px-2 flex items-center justify-between gap-2 border-b border-[#CCE7F5]">
         <button
           type="button"
           onClick={onBack}
@@ -655,7 +655,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                     let cls = 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100';
                     if (chosen !== undefined) {
                       if (isCorrect) cls = 'bg-jade-50 border-jade-500 text-jade-700 font-semibold';
-                      else if (isSelected) cls = 'bg-brand-50 border-brand-500 text-brand-700';
+                      else if (isSelected) cls = 'bg-[#FFE4E6] border-[#F43F5E] text-[#BE123C]';
                     }
                     return (
                       <button
@@ -682,7 +682,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
 
       {/* Fixed Bottom Audio Player Bar — Exact APK Parity (Centered Full-Width) */}
       <div className="fixed bottom-20 inset-x-0 z-30 px-3 sm:px-6 pointer-events-none">
-        <div className="pointer-events-auto max-w-2xl mx-auto bg-white/95 backdrop-blur-md border border-sky-100 shadow-xl shadow-slate-900/10 rounded-3xl px-4 sm:px-6 py-3 space-y-2.5">
+        <div className="pointer-events-auto max-w-2xl mx-auto bg-white/95 backdrop-blur-md border border-[#CCE7F5] shadow-[0_8px_24px_rgba(12,74,110,0.14)] rounded-[24px] px-4 sm:px-6 py-3 space-y-2.5">
           {/* Light-Blue Progress Bar */}
           <div className="flex items-center gap-3">
             <span className="text-[11px] font-bold text-slate-400 w-9 text-right">
