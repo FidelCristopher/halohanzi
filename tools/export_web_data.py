@@ -624,7 +624,8 @@ def export_stories():
 
 def sync_drawables():
     os.makedirs(WEB_DRAWABLE_DST, exist_ok=True)
-    patterns = ["art_*.webp", "cover_story_*.jpg", "cover_story_*.webp", "cover_story_*.png"]
+    # Copy ALL raster drawables (.webp, .png, .jpg) so Web has 100% parity with APK
+    patterns = ["*.webp", "*.png", "*.jpg", "*.jpeg"]
     copied = 0
     skipped = 0
     for pat in patterns:

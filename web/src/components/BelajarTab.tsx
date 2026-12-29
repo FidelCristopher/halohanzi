@@ -130,18 +130,18 @@ export const BelajarTab: React.FC = () => {
 
   return (
     <div className="relative min-h-screen w-full">
-      {/* Top Floating Bar: Clean HSK 1-6 Dropdown (No bookmark icon, matches APK) + XP badge */}
-      <div className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-4 py-2.5">
+      {/* Top Floating Bar over Ocean: Clean HSK 1-6 Dropdown (No bookmark icon, matches APK) + XP pill */}
+      <div className="sticky top-0 z-30 px-4 py-2.5 pointer-events-none">
         <div className="max-w-2xl mx-auto flex items-center justify-between">
-          <div className="relative">
+          <div className="relative pointer-events-auto">
             <button
               type="button"
               onClick={() => setDropdownOpen((o) => !o)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-extrabold text-sm transition-colors"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-2xl bg-white/92 hover:bg-white backdrop-blur-md border border-white/80 text-slate-900 font-extrabold text-sm shadow-lg transition-all"
             >
               <span>HSK {hskLevel}</span>
               <ChevronDown
-                className={`w-4 h-4 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
+                className={`w-4 h-4 text-slate-600 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
               />
             </button>
 
@@ -172,8 +172,8 @@ export const BelajarTab: React.FC = () => {
             )}
           </div>
 
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold">
-            <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+          <div className="pointer-events-auto inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white/92 backdrop-blur-md border border-white/80 text-amber-700 text-xs font-extrabold shadow-lg">
+            <Sparkles className="w-4 h-4 text-amber-500" />
             <span>{totalXp} XP</span>
           </div>
         </div>
