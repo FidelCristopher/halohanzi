@@ -24,6 +24,7 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -41,10 +42,17 @@ import com.example.chineselearning.data.model.Lesson
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.CobaltBlue
 import com.example.chineselearning.ui.components.HaloHanziAnswerBadge
 import com.example.chineselearning.ui.components.HaloHanziExerciseProgressBar
 import com.example.chineselearning.ui.components.HaloHanziMotionSpecs
 import com.example.chineselearning.ui.components.HaloHanziOptionSparkle
+import com.example.chineselearning.ui.components.InkDark
+import com.example.chineselearning.ui.components.LavenderCanvas
+import com.example.chineselearning.ui.components.MascotYellow
+import com.example.chineselearning.ui.components.MutedSlate
+import com.example.chineselearning.ui.components.PastelPink
+import com.example.chineselearning.ui.components.PathRibbonLavender
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.components.shake
 import com.example.chineselearning.ui.theme.*
@@ -383,107 +391,103 @@ fun LessonExerciseScreen(
     )
 
     Scaffold(
+        containerColor = LavenderCanvas,
         topBar = {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(MaterialTheme.colorScheme.surface)
+                    .background(LavenderCanvas)
                     .statusBarsPadding()
-                    .padding(horizontal = 16.dp, vertical = 8.dp)
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
             ) {
-                // Top Action Icons
+                // Clean 1-to-1 reference.webp top bar: Circular White X | Cobalt Progress + Tilted Yellow Combo | Pink Heart
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    IconButton(onClick = onBackClick) {
-                        Icon(imageVector = Icons.Default.Close, contentDescription = "Tutup", tint = SlateGray)
-                    }
-
-                    // Combo / Encouragement Text with bouncy pop transition
-                    val headerKey = if (isReviewMode) {
-                        "rev_${wrongExercises.size - currentReviewIdx}"
-                    } else {
-                        "main_${mainExercises.size - currentExerciseIdx}_$comboCount"
-                    }
-                    AnimatedContent(
-                        targetState = headerKey,
-                        transitionSpec = { HaloHanziMotionSpecs.comboHeaderTransition() },
-                        label = "comboHeaderMotion"
-                    ) { _ ->
-                        if (isReviewMode) {
-                            val revRemaining = (wrongExercises.size - currentReviewIdx).coerceAtLeast(1)
-                            Text(
-                                text = if (revRemaining <= 1) "Soal perbaikan terakhir!" else "$revRemaining soal perbaikan lagi!",
-                                color = Color(0xFFFF9800),
-                                fontWeight = FontWeight.Bold,
-                                fontStyle = FontStyle.Italic,
-                                fontSize = 13.sp
+                    Surface(
+                        shape = CircleShape,
+                        color = Color.White,
+                        shadowElevation = 2.dp,
+                        border = BorderStroke(1.dp, PathRibbonLavender),
+                        modifier = Modifier
+                            .size(38.dp)
+                            .bouncyClick { onBackClick() }
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = Icons.Default.Close,
+                                contentDescription = "Tutup",
+                                tint = InkDark,
+                                modifier = Modifier.size(18.dp)
                             )
-                        } else {
-                            val remaining = (mainExercises.size - currentExerciseIdx).coerceAtLeast(1)
-                            if (remaining == 1) {
-                                Text(
-                                    text = "Satu lagi!",
-                                    color = Color(0xFFE53935),
-                                    fontWeight = FontWeight.Bold,
-                                    fontStyle = FontStyle.Italic,
-                                    fontSize = 14.sp
+                        }
+                    }
+
+                    Box(
+                        modifier = Modifier.weight(1f),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(10.dp)
+                                    .clip(RoundedCornerShape(8.dp))
+                                    .background(Color.White)
+                                    .border(1.dp, PathRibbonLavender, RoundedCornerShape(8.dp))
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth(animatedProgress.coerceIn(0.05f, 1f))
+                                        .fillMaxHeight()
+                                        .clip(RoundedCornerShape(8.dp))
+                                        .background(CobaltBlue)
                                 )
-                            } else if (remaining <= 3) {
-                                Text(
-                                    text = "$remaining soal lagi sempurna!",
-                                    color = Color(0xFFE53935),
-                                    fontWeight = FontWeight.Bold,
-                                    fontStyle = FontStyle.Italic,
-                                    fontSize = 13.sp
-                                )
-                            } else if (comboCount > 1) {
-                                Text(
-                                    text = "Combo x$comboCount!",
-                                    color = Color(0xFFFF9800),
-                                    fontWeight = FontWeight.Bold,
-                                    fontStyle = FontStyle.Italic,
-                                    fontSize = 14.sp
-                                )
-                            } else {
-                                Text(
-                                    text = "$remaining soal lagi sempurna!",
-                                    color = Color(0xFFE91E63),
-                                    fontWeight = FontWeight.Bold,
-                                    fontStyle = FontStyle.Italic,
-                                    fontSize = 12.sp
-                                )
+                            }
+                            if (comboCount >= 2 || isReviewMode) {
+                                Spacer(modifier = Modifier.height(4.dp))
+                                Surface(
+                                    shape = RoundedCornerShape(10.dp),
+                                    color = MascotYellow,
+                                    modifier = Modifier.rotate(-3f)
+                                ) {
+                                    Text(
+                                        text = if (isReviewMode) "Perbaikan" else "$comboCount berturut-turut!",
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 10.5.sp,
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = InkDark,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                    )
+                                }
                             }
                         }
                     }
 
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Surface(
-                            shape = CircleShape,
-                            color = LeafGreen,
-                            modifier = Modifier.size(26.dp)
-                        ) {
-                            Box(contentAlignment = Alignment.Center) {
-                                Text(text = "“", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 16.sp)
-                            }
-                        }
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Icon(imageVector = Icons.Default.Translate, contentDescription = "Terjemahan", tint = LeafGreen)
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Icon(imageVector = Icons.Default.MoreHoriz, contentDescription = "Menu", tint = SlateGray)
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Favorite,
+                            contentDescription = "Nyawa",
+                            tint = PastelPink,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Text(
+                            text = "${(5 - wrongExercises.size).coerceAtLeast(1)}",
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = InkDark
+                        )
                     }
                 }
-
-                Spacer(modifier = Modifier.height(4.dp))
-
-                // Smooth progress bar with gloss highlight & tip sparkle burst on increment
-                HaloHanziExerciseProgressBar(
-                    progress = animatedProgress,
-                    streakFireTransition = streakFireTransition,
-                    burstTrigger = correctPulseCount
-                )
             }
         },
         bottomBar = {
@@ -648,50 +652,69 @@ fun LessonExerciseScreen(
                         }
                     }
                 } else {
-                    // Default PERIKSA / LANJUTKAN 3D beveled button with tactile Bouncy click
+                    // Clean 1-to-1 reference.webp dual pill buttons: Lewati (white) & Periksa (Cobalt Blue #4E62EA)
                     val isMatchPairsAllDone = exercise.type == ExerciseType.MATCH_PAIRS && matchedPairIds.size == exercise.matchPairs.size
-                    val checkRim = if (canCheck) LeafGreenRim else Color(0xFFCBD4C8)
-                    val checkFace = if (canCheck) LeafGreen else Color(0xFFE3EAE0)
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(54.dp)
-                            .clip(RoundedCornerShape(26.dp))
-                            .background(checkRim)
-                            .then(
-                                if (canCheck) {
-                                    Modifier.bouncyClick {
-                                        if (isMatchPairsAllDone) {
-                                            correctPulseCount++
-                                            if (!isReviewMode && !answeredExerciseIds.contains(exercise.id)) {
-                                                answeredExerciseIds.add(exercise.id)
-                                                if (wrongExercises.none { it.id == exercise.id }) {
-                                                    firstAttemptCorrectCount++
-                                                }
-                                            }
-                                            nextExercise(requireSubmitted = false)
-                                        } else {
-                                            submitAnswer()
-                                        }
-                                    }
-                                } else Modifier
-                            )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Box(
+                        Surface(
+                            shape = RoundedCornerShape(28.dp),
+                            color = Color.White,
+                            border = BorderStroke(1.dp, PathRibbonLavender),
+                            shadowElevation = 2.dp,
                             modifier = Modifier
-                                .fillMaxWidth()
-                                .height(50.dp)
-                                .clip(RoundedCornerShape(26.dp))
-                                .background(checkFace),
-                            contentAlignment = Alignment.Center
+                                .weight(0.42f)
+                                .height(52.dp)
+                                .bouncyClick { nextExercise(requireSubmitted = false) }
                         ) {
-                            Text(
-                                text = if (exercise.type == ExerciseType.MATCH_PAIRS) "LANJUTKAN" else "PERIKSA",
-                                fontWeight = FontWeight.ExtraBold,
-                                fontSize = 16.sp,
-                                color = if (canCheck) Color.White else Color(0xFF8C978A),
-                                letterSpacing = 0.5.sp
-                            )
+                            Box(contentAlignment = Alignment.Center) {
+                                Text(
+                                    text = "Lewati",
+                                    fontFamily = NunitoFontFamily,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 15.sp,
+                                    color = InkDark
+                                )
+                            }
+                        }
+
+                        Surface(
+                            shape = RoundedCornerShape(28.dp),
+                            color = if (canCheck) CobaltBlue else Color(0xFFDCE0F2),
+                            shadowElevation = if (canCheck) 4.dp else 0.dp,
+                            modifier = Modifier
+                                .weight(0.58f)
+                                .height(52.dp)
+                                .then(
+                                    if (canCheck) {
+                                        Modifier.bouncyClick {
+                                            if (isMatchPairsAllDone) {
+                                                correctPulseCount++
+                                                if (!isReviewMode && !answeredExerciseIds.contains(exercise.id)) {
+                                                    answeredExerciseIds.add(exercise.id)
+                                                    if (wrongExercises.none { it.id == exercise.id }) {
+                                                        firstAttemptCorrectCount++
+                                                    }
+                                                }
+                                                nextExercise(requireSubmitted = false)
+                                            } else {
+                                                submitAnswer()
+                                            }
+                                        }
+                                    } else Modifier
+                                )
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Text(
+                                    text = if (exercise.type == ExerciseType.MATCH_PAIRS) "Lanjutkan" else "Periksa",
+                                    fontFamily = NunitoFontFamily,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 15.5.sp,
+                                    color = if (canCheck) Color.White else MutedSlate
+                                )
+                            }
                         }
                     }
                 }

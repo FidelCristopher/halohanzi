@@ -1,33 +1,13 @@
 package com.example.chineselearning.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.IntrinsicSize
-import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxHeight
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.offset
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
@@ -35,100 +15,29 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
-import androidx.compose.material.icons.filled.LocalFireDepartment
-import androidx.compose.material.icons.filled.Star
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.FloatingActionButtonDefaults
-import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.derivedStateOf
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.rotate
-import androidx.compose.ui.draw.shadow
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.PathEffect
-import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.zIndex
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.R
 import com.example.chineselearning.data.model.Lesson
 import com.example.chineselearning.data.model.NodeIconType
-import com.example.chineselearning.data.model.PathNode
 import com.example.chineselearning.data.model.Story
 import com.example.chineselearning.data.model.UnitCourse
 import com.example.chineselearning.data.repository.LearningRepository
-import com.example.chineselearning.ui.components.ARCHIPELAGO_CHAPTER_TOP_MARGIN
-import com.example.chineselearning.ui.components.ARCHIPELAGO_NODE_ROW_HEIGHT
-import com.example.chineselearning.ui.components.ARCHIPELAGO_X_FRACTIONS
-import com.example.chineselearning.ui.components.ArchipelagoChapterCanvas
-import com.example.chineselearning.ui.components.GoldenStagePopup
-import com.example.chineselearning.ui.components.HexagonStageNode
-import com.example.chineselearning.ui.components.IslandChapterSignboard
-import com.example.chineselearning.ui.components.IslandEraSkyOceanBackdrop
-import com.example.chineselearning.ui.components.IslandWorldRegistry
-import com.example.chineselearning.ui.components.bouncyClick
-import com.example.chineselearning.ui.theme.AppFontFamily
-import com.example.chineselearning.ui.theme.BotanicalBorder
-import com.example.chineselearning.ui.theme.BotanicalSurface
-import com.example.chineselearning.ui.theme.DeepNavy
-import com.example.chineselearning.ui.theme.ForestBanner
-import com.example.chineselearning.ui.theme.GoldChest
-import com.example.chineselearning.ui.theme.LeafGreen
-import com.example.chineselearning.ui.theme.LeafGreenRim
-import com.example.chineselearning.ui.theme.LeafSoftBg
-import com.example.chineselearning.ui.theme.NunitoFontFamily
-import com.example.chineselearning.ui.theme.OceanAccent
-import com.example.chineselearning.ui.theme.OceanDeepNav
-import com.example.chineselearning.ui.theme.OceanNavBorder
-import com.example.chineselearning.ui.theme.OceanSoftBg
-import com.example.chineselearning.ui.theme.SlateGray
+import com.example.chineselearning.ui.components.*
+import com.example.chineselearning.ui.theme.*
 import kotlinx.coroutines.launch
-
-/**
- * Concise, clean label for the white pill beneath each hexagonal stage node.
- */
-private fun shortStagePillLabel(node: PathNode, nodeIdx: Int): String {
-    return when (node.iconType) {
-        NodeIconType.BOOK -> "Cerita"
-        NodeIconType.CHEST -> "Review"
-        else -> {
-            val cleaned = node.title
-                .replace(Regex("^(Tahap|Stage|Bab)\\s*\\d+\\s*[:\\-·]?\\s*", RegexOption.IGNORE_CASE), "")
-                .trim()
-            if (cleaned.isNotEmpty() && cleaned.length <= 13) {
-                cleaned
-            } else {
-                "Tahap ${nodeIdx + 1}"
-            }
-        }
-    }
-}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -165,85 +74,48 @@ fun HomeScreen(
     }
     val xpScore = (completedCount * 80) + 120
 
-    val selectedEra = remember(selectedHskLevel) {
-        IslandWorldRegistry.eraForHsk(selectedHskLevel)
+    val firstUnit = currentUnits.firstOrNull()
+    val firstUnitVisibleNodes = remember(firstUnit) {
+        firstUnit?.nodes?.filter { it.iconType != NodeIconType.REST_AREA }.orEmpty()
+    }
+    val firstUnitCompleted = firstUnitVisibleNodes.count {
+        val progress = LearningRepository.stageProgress[it.id] ?: if (it.isCompleted) 2 else 0
+        val maxParts = if (it.iconType == NodeIconType.DUMBBELL) 3 else 2
+        progress >= maxParts || it.isCompleted
     }
 
     val showScrollToTop by remember {
-        derivedStateOf {
-            lazyListState.firstVisibleItemIndex > 2
-        }
+        derivedStateOf { lazyListState.firstVisibleItemIndex > 2 }
     }
 
-    Box(modifier = Modifier.fillMaxSize()) {
-        // 1. Continuous Seamless Flat-Vector Bright Azure Ocean Backdrop
-        IslandEraSkyOceanBackdrop(
-            era = selectedEra,
-            modifier = Modifier.fillMaxSize()
-        )
-
-        // 2. Vertical 2.5D Flat-Vector Archipelago Map (no bottom chapter card overlay!)
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(LavenderCanvas)
+    ) {
         LazyColumn(
             state = lazyListState,
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color.Transparent),
+            modifier = Modifier.fillMaxSize(),
             contentPadding = PaddingValues(bottom = 136.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // RESTORED HALOHANZI TOP BAR (Left White Pill HSK Selector + Right White Pill Streak & Score)
-            item(key = "halohanzi_top_bar", contentType = "top_bar") {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .statusBarsPadding()
-                        .padding(horizontal = 16.dp, vertical = 10.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    // Left: Floating White Pill HSK Level Selector
-                    Box {
-                        val arrowRotation by animateFloatAsState(
-                            targetValue = if (showHskMenu) 180f else 0f,
-                            label = "hskArrow"
-                        )
-
-                        Surface(
-                            shape = RoundedCornerShape(22.dp),
-                            color = BotanicalSurface,
-                            border = BorderStroke(1.dp, OceanNavBorder),
-                            shadowElevation = 3.dp,
-                            modifier = Modifier.bouncyClick { showHskMenu = true }
-                        ) {
-                            Row(
-                                modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp),
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                Text(
-                                    text = "HSK $selectedHskLevel",
-                                    fontFamily = AppFontFamily,
-                                    fontSize = 13.5.sp,
-                                    fontWeight = FontWeight.Bold,
-                                    color = OceanDeepNav
-                                )
-                                Spacer(modifier = Modifier.width(4.dp))
-                                Icon(
-                                    imageVector = Icons.Default.KeyboardArrowDown,
-                                    contentDescription = "Pilih Level HSK",
-                                    modifier = Modifier
-                                        .size(18.dp)
-                                        .rotate(arrowRotation),
-                                    tint = OceanDeepNav
-                                )
-                            }
-                        }
-
+            // 1. Cobalt Blue Rounded Hero Header (1-to-1 reference.webp)
+            item(key = "clean_hero_header", contentType = "hero") {
+                CleanHeroHeader(
+                    selectedHskLevel = selectedHskLevel,
+                    unitNumber = firstUnit?.unitNumber ?: 1,
+                    title = firstUnit?.bannerTitle ?: "Sapaan & Perkenalan Diri",
+                    completedCount = firstUnitCompleted,
+                    totalCount = firstUnitVisibleNodes.size.coerceAtLeast(1),
+                    xpScore = xpScore,
+                    onHskClick = { showHskMenu = true },
+                    hskDropdownContent = {
                         DropdownMenu(
                             expanded = showHskMenu,
                             onDismissRequest = { showHskMenu = false },
                             shape = RoundedCornerShape(20.dp),
-                            containerColor = BotanicalSurface,
-                            border = BorderStroke(1.dp, OceanNavBorder),
+                            containerColor = Color.White,
+                            border = BorderStroke(1.dp, PathRibbonLavender),
                             shadowElevation = 8.dp
                         ) {
                             Text(
@@ -251,13 +123,11 @@ fun HomeScreen(
                                 fontFamily = AppFontFamily,
                                 fontSize = 10.5.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = SlateGray,
+                                color = MutedSlate,
                                 letterSpacing = 0.8.sp,
                                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
                             )
-
-                            HorizontalDivider(color = OceanNavBorder, thickness = 1.dp)
-
+                            HorizontalDivider(color = PathRibbonLavender, thickness = 1.dp)
                             listOf(
                                 1 to Pair("HSK 1: Pemula", "16 Bab - 300 Kosakata"),
                                 2 to Pair("HSK 2: Dasar", "14 Bab - 200 Kosakata"),
@@ -275,7 +145,7 @@ fun HomeScreen(
                                         Surface(
                                             modifier = Modifier.fillMaxWidth(),
                                             shape = RoundedCornerShape(14.dp),
-                                            color = if (isSelected) OceanSoftBg else Color.Transparent
+                                            color = if (isSelected) PathRibbonLavender else Color.Transparent
                                         ) {
                                             Row(
                                                 modifier = Modifier
@@ -287,7 +157,7 @@ fun HomeScreen(
                                                     Icon(
                                                         painter = painterResource(R.drawable.ic_story_quiz_check),
                                                         contentDescription = null,
-                                                        tint = OceanAccent,
+                                                        tint = CobaltBlue,
                                                         modifier = Modifier.size(16.dp)
                                                     )
                                                     Spacer(modifier = Modifier.width(8.dp))
@@ -300,13 +170,13 @@ fun HomeScreen(
                                                         fontFamily = AppFontFamily,
                                                         fontWeight = if (isSelected) FontWeight.Bold else FontWeight.SemiBold,
                                                         fontSize = 13.sp,
-                                                        color = if (isSelected) OceanDeepNav else DeepNavy
+                                                        color = if (isSelected) CobaltBlue else InkDark
                                                     )
                                                     Text(
                                                         text = info.second,
                                                         fontFamily = AppFontFamily,
                                                         fontSize = 11.sp,
-                                                        color = SlateGray
+                                                        color = MutedSlate
                                                     )
                                                 }
                                             }
@@ -316,9 +186,7 @@ fun HomeScreen(
                                         if (level != selectedHskLevel) {
                                             onHskLevelChange(level)
                                             activePopupNodeId = null
-                                            coroutineScope.launch {
-                                                lazyListState.scrollToItem(0)
-                                            }
+                                            coroutineScope.launch { lazyListState.scrollToItem(0) }
                                         }
                                         showHskMenu = false
                                     }
@@ -326,292 +194,183 @@ fun HomeScreen(
                             }
                         }
                     }
-
-                    // Right: Floating White Pill for Streak & XP Score
-                    Surface(
-                        shape = RoundedCornerShape(22.dp),
-                        color = BotanicalSurface,
-                        border = BorderStroke(1.dp, BotanicalBorder),
-                        shadowElevation = 3.dp
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp)
-                        ) {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Icon(
-                                    imageVector = Icons.Default.LocalFireDepartment,
-                                    contentDescription = "Streak",
-                                    tint = Color(0xFFFF6D00),
-                                    modifier = Modifier.size(18.dp)
-                                )
-                                Spacer(modifier = Modifier.width(3.dp))
-                                Text(
-                                    text = "7",
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 13.5.sp,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    color = DeepNavy
-                                )
-                            }
-
-                            Box(
-                                modifier = Modifier
-                                    .width(1.dp)
-                                    .height(14.dp)
-                                    .background(BotanicalBorder)
-                            )
-
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Icon(
-                                    imageVector = Icons.Default.Star,
-                                    contentDescription = "Skor",
-                                    tint = GoldChest,
-                                    modifier = Modifier.size(18.dp)
-                                )
-                                Spacer(modifier = Modifier.width(3.dp))
-                                Text(
-                                    text = "$xpScore",
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 13.5.sp,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    color = DeepNavy
-                                )
-                            }
-                        }
-                    }
-                }
+                )
             }
 
-            if (currentUnits.isEmpty()) {
-                item(key = "empty_hsk_placeholder", contentType = "empty_placeholder") {
-                    Surface(
+            // 2. Clean Winding Path Sections for every chapter
+            itemsIndexed(
+                items = currentUnits,
+                key = { _, unit -> "clean_chapter_${unit.unitNumber}" },
+                contentType = { _, _ -> "clean_chapter" }
+            ) { chapterIdx, chapterUnit ->
+                val visibleNodes = remember(chapterUnit.unitNumber) {
+                    chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
+                }
+                val islandTheme = remember(chapterUnit.unitNumber) {
+                    IslandWorldRegistry.themeForUnit(chapterUnit.unitNumber)
+                }
+                val activeNodeIndex = remember(chapterUnit.unitNumber, LearningRepository.stageProgress.size) {
+                    val firstIncomplete = visibleNodes.indexOfFirst { node ->
+                        val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                        val p = LearningRepository.stageProgress[node.id] ?: if (node.isCompleted) maxParts else 0
+                        p < maxParts
+                    }
+                    if (firstIncomplete == -1) 0 else firstIncomplete
+                }
+                val chapterCompleted = visibleNodes.count { node ->
+                    val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                    val p = LearningRepository.stageProgress[node.id] ?: if (node.isCompleted) maxParts else 0
+                    p >= maxParts
+                }
+
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    if (chapterIdx > 0) {
+                        Spacer(modifier = Modifier.height(10.dp))
+                        CleanChapterBannerCard(
+                            unitNumber = chapterUnit.unitNumber,
+                            hskLevel = selectedHskLevel,
+                            title = chapterUnit.bannerTitle,
+                            completedCount = chapterCompleted,
+                            totalCount = visibleNodes.size.coerceAtLeast(1)
+                        )
+                    } else {
+                        Spacer(modifier = Modifier.height(12.dp))
+                    }
+
+                    val totalHeight = CLEAN_NODE_ROW_HEIGHT * visibleNodes.size.coerceAtLeast(1)
+                    val density = LocalDensity.current
+
+                    BoxWithConstraints(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 20.dp, vertical = 24.dp),
-                        shape = RoundedCornerShape(24.dp),
-                        color = BotanicalSurface,
-                        border = BorderStroke(1.dp, BotanicalBorder),
-                        shadowElevation = 6.dp
+                            .height(totalHeight)
                     ) {
-                        Column(
+                        val containerWidth = maxWidth
+
+                        // Winding lavender ribbon path with white dashed centerline
+                        CleanWindingPathCanvas(
+                            nodeCount = visibleNodes.size,
+                            modifier = Modifier.fillMaxSize()
+                        )
+
+                        // PipMascot + Speech Bubble greeting on the left side of the first row
+                        Row(
                             modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(32.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally
+                                .offset(x = 20.dp, y = 26.dp),
+                            verticalAlignment = Alignment.Top,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_rocket),
-                                contentDescription = "Segera Hadir",
-                                tint = Color.Unspecified,
-                                modifier = Modifier.size(64.dp)
-                            )
-                            Spacer(modifier = Modifier.height(14.dp))
-                            Text(
-                                text = "Materi HSK $selectedHskLevel Segera Hadir!",
-                                fontFamily = NunitoFontFamily,
-                                fontSize = 18.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = ForestBanner
-                            )
-                            Spacer(modifier = Modifier.height(8.dp))
-                            Text(
-                                text = "Kepulauan HSK $selectedHskLevel sedang disiapkan! Sambil menunggu, jelajahi pulau-pulau di HSK 1 hingga HSK 5 terlebih dahulu.",
-                                fontFamily = NunitoFontFamily,
-                                fontSize = 13.sp,
-                                color = SlateGray,
-                                textAlign = TextAlign.Center
-                            )
-                            Spacer(modifier = Modifier.height(20.dp))
-                            Box(
-                                modifier = Modifier
-                                    .shadow(elevation = 4.dp, shape = RoundedCornerShape(22.dp))
-                                    .clip(RoundedCornerShape(22.dp))
-                                    .background(LeafGreenRim)
+                            PipMascot(size = 64.dp)
+                            Surface(
+                                shape = RoundedCornerShape(16.dp),
+                                color = Color.White,
+                                shadowElevation = 3.dp,
+                                border = BorderStroke(1.dp, PathRibbonLavender)
                             ) {
-                                Surface(
-                                    shape = RoundedCornerShape(22.dp),
-                                    color = LeafGreen,
-                                    modifier = Modifier
-                                        .padding(bottom = 4.dp)
-                                        .bouncyClick {
-                                            onHskLevelChange(1)
-                                            activePopupNodeId = null
-                                            coroutineScope.launch {
-                                                lazyListState.scrollToItem(0)
-                                            }
-                                        }
-                                ) {
-                                    Text(
-                                        text = "Kembali ke HSK 1",
-                                        fontFamily = NunitoFontFamily,
-                                        fontWeight = FontWeight.Bold,
-                                        color = Color.White,
-                                        modifier = Modifier.padding(horizontal = 24.dp, vertical = 12.dp)
-                                    )
-                                }
+                                Text(
+                                    text = if (chapterIdx == 0) "Nǐ hǎo! Ayo mulai!" else "Bab ${chapterUnit.unitNumber}!",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = InkDark,
+                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)
+                                )
                             }
                         }
-                    }
-                }
-            } else {
-                itemsIndexed(
-                    items = currentUnits,
-                    key = { _, unit -> "archipelago_chapter_${unit.id}" },
-                    contentType = { _, _ -> "island_chapter" }
-                ) { unitIdx, chapterUnit ->
-                    // Rule 19: Filter out duplicate REST_AREA node; keep single CHEST ("Review & Checkpoint Bab")
-                    val visibleNodes = remember(chapterUnit.id, chapterUnit.nodes) {
-                        chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
-                    }
-                    val activeNodeIndex = remember(visibleNodes, LearningRepository.stageProgress.size) {
-                        visibleNodes.indexOfFirst {
-                            !it.isCompleted && it.iconType != NodeIconType.CHEST
-                        }.let { idx -> if (idx >= 0) idx else 0 }
-                    }
-                    val islandTheme = remember(chapterUnit.unitNumber, chapterUnit.bannerTitle) {
-                        IslandWorldRegistry.themeForUnit(
-                            unitNumber = chapterUnit.unitNumber,
-                            fallbackTitle = chapterUnit.bannerTitle
-                        )
-                    }
 
-                    Box(
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                            // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
-                            // Starts 64dp down so the compact signboard's tall twin posts & turf mounds
-                            // plant solidly onto the upper island headland with generous clearance above "Mulai!".
-                            ArchipelagoChapterCanvas(
-                                theme = islandTheme,
-                                nodeCount = visibleNodes.size,
-                                hasPreviousChapter = unitIdx > 0,
-                                hasNextChapter = unitIdx < currentUnits.lastIndex,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(top = 64.dp)
+                        // Circular Stage Nodes along the winding path
+                        visibleNodes.forEachIndexed { nodeIdx, node ->
+                            val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                            val progressCount = LearningRepository.stageProgress[node.id]
+                                ?: if (node.isCompleted) maxParts else 0
+                            val isCompleted = progressCount >= maxParts
+                            val isCurrentActive = nodeIdx == activeNodeIndex && !isCompleted
+                            val isLocked = nodeIdx > activeNodeIndex && !isCompleted
+                            val isPopupActive = activePopupNodeId == node.id
+
+                            val xFrac = CLEAN_PATH_X_FRACTIONS[nodeIdx % CLEAN_PATH_X_FRACTIONS.size]
+                            val centerX = containerWidth * xFrac
+                            val centerY = CLEAN_NODE_ROW_HEIGHT * nodeIdx + CLEAN_NODE_ROW_HEIGHT * 0.5f
+
+                            val anchorX = if (isCurrentActive) {
+                                (centerX - 38.dp).coerceIn(12.dp, containerWidth - 210.dp)
+                            } else {
+                                (centerX - 28.dp).coerceIn(12.dp, containerWidth - 68.dp)
+                            }
+
+                            Box(
+                                modifier = Modifier.offset(
+                                    x = anchorX,
+                                    y = centerY - (if (isCurrentActive) 38.dp else 28.dp)
+                                )
                             ) {
-                                BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
-                                    val containerWidth = maxWidth
-                                    val density = LocalDensity.current
+                                CleanStageNode(
+                                    node = node,
+                                    stageIndex = nodeIdx,
+                                    isCompleted = isCompleted,
+                                    isCurrentActive = isCurrentActive,
+                                    isLocked = isLocked,
+                                    onClick = {
+                                        activePopupNodeId = if (isPopupActive) null else node.id
+                                    }
+                                )
 
-                                    visibleNodes.forEachIndexed { nodeIdx, node ->
-                                        val displayNode = if (node.iconType == NodeIconType.CHEST) {
-                                            node.copy(title = "Review & Checkpoint Bab ${chapterUnit.unitNumber}")
-                                        } else {
-                                            node
-                                        }
-                                        val xFrac = ARCHIPELAGO_X_FRACTIONS.getOrElse(nodeIdx) { 0.50f }
-                                        val centerX = containerWidth * xFrac
-                                        val centerY = ARCHIPELAGO_CHAPTER_TOP_MARGIN +
-                                            (ARCHIPELAGO_NODE_ROW_HEIGHT * nodeIdx) +
-                                            (ARCHIPELAGO_NODE_ROW_HEIGHT / 2)
-
-                                        val progressCount = LearningRepository.getStageProgress(node.id)
-                                        val isCurrentActiveNode = (unitIdx == 0 && nodeIdx == activeNodeIndex) ||
-                                            (unitIdx > 0 && nodeIdx == 0 && !node.isCompleted)
-                                        val isUpcomingLockedStyle = !node.isCompleted &&
-                                            !isCurrentActiveNode &&
-                                            nodeIdx > activeNodeIndex &&
-                                            node.iconType != NodeIconType.CHEST
-
-                                        val isPopupActive = activePopupNodeId == node.id
-                                        val nodeBoxWidth = 112.dp
-                                        val nodeBoxHeight = 128.dp
-
-                                        Box(
-                                            modifier = Modifier
-                                                .offset(
-                                                    x = centerX - (nodeBoxWidth / 2),
-                                                    y = centerY - (nodeBoxHeight / 2)
-                                                )
-                                                .size(width = nodeBoxWidth, height = nodeBoxHeight),
-                                            contentAlignment = Alignment.Center
-                                        ) {
-                                            HexagonStageNode(
-                                                node = displayNode,
-                                                shortLabel = shortStagePillLabel(displayNode, nodeIdx),
-                                                theme = islandTheme,
-                                                isCurrentActive = isCurrentActiveNode,
-                                                isLockedVisual = isUpcomingLockedStyle,
-                                                isPopupActive = isPopupActive,
-                                                onClick = {
-                                                    activePopupNodeId = if (isPopupActive) null else node.id
+                                if (isPopupActive) {
+                                    val popupOffsetY = remember(density) {
+                                        with(density) { 82.dp.roundToPx() }
+                                    }
+                                    Popup(
+                                        alignment = Alignment.TopCenter,
+                                        offset = IntOffset(0, popupOffsetY),
+                                        onDismissRequest = { activePopupNodeId = null },
+                                        properties = PopupProperties(
+                                            focusable = true,
+                                            dismissOnBackPress = true,
+                                            dismissOnClickOutside = true
+                                        )
+                                    ) {
+                                        GoldenStagePopup(
+                                            node = node,
+                                            xOffset = centerX - (containerWidth / 2),
+                                            progressCount = progressCount,
+                                            theme = islandTheme,
+                                            onStartClick = {
+                                                activePopupNodeId = null
+                                                when (node.iconType) {
+                                                    NodeIconType.CAP,
+                                                    NodeIconType.DUMBBELL,
+                                                    NodeIconType.SHUFFLE -> {
+                                                        val targetLesson = chapterUnit.lessons
+                                                            .find { it.id == node.lessonId }
+                                                            ?: chapterUnit.lessons.first()
+                                                        onSelectLesson(targetLesson, node.id)
+                                                    }
+                                                    NodeIconType.CHEST -> {
+                                                        onSelectChapterReview(chapterUnit, node.id)
+                                                    }
+                                                    NodeIconType.BOOK -> {
+                                                        onSelectStory(chapterUnit.story)
+                                                    }
+                                                    NodeIconType.REST_AREA -> Unit
                                                 }
-                                            )
-
-                                            if (isPopupActive) {
-                                                val popupOffsetY = remember(density) {
-                                                    with(density) { 86.dp.roundToPx() }
-                                                }
-                                                Popup(
-                                                    alignment = Alignment.TopCenter,
-                                                    offset = IntOffset(0, popupOffsetY),
-                                                    onDismissRequest = { activePopupNodeId = null },
-                                                    properties = PopupProperties(
-                                                        focusable = true,
-                                                        dismissOnBackPress = true,
-                                                        dismissOnClickOutside = true
-                                                    )
-                                                ) {
-                                                    GoldenStagePopup(
-                                                        node = displayNode,
-                                                        xOffset = centerX - (containerWidth / 2),
-                                                        progressCount = progressCount,
-                                                        theme = islandTheme,
-                                                        onStartClick = {
-                                                            activePopupNodeId = null
-                                                            when (node.iconType) {
-                                                                NodeIconType.CAP,
-                                                                NodeIconType.DUMBBELL,
-                                                                NodeIconType.SHUFFLE -> {
-                                                                    val targetLesson = chapterUnit.lessons
-                                                                        .find { it.id == node.lessonId }
-                                                                        ?: chapterUnit.lessons.first()
-                                                                    onSelectLesson(targetLesson, node.id)
-                                                                }
-                                                                NodeIconType.CHEST -> {
-                                                                    onSelectChapterReview(chapterUnit, node.id)
-                                                                }
-                                                                NodeIconType.BOOK -> {
-                                                                    onSelectStory(chapterUnit.story)
-                                                                }
-                                                                NodeIconType.REST_AREA -> Unit
-                                                            }
-                                                        },
-                                                        onTogglePartClick = {
-                                                            val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
-                                                            LearningRepository.toggleStageProgress(node.id, maxParts)
-                                                        }
-                                                    )
-                                                }
+                                            },
+                                            onTogglePartClick = {
+                                                LearningRepository.toggleStageProgress(node.id, maxParts)
                                             }
-                                        }
+                                        )
                                     }
                                 }
                             }
-
-                            // 2.5D FLAT-VECTOR THEMATIC ISLAND SIGNBOARD planted firmly on the upper island headland
-                            IslandChapterSignboard(
-                                unitNumber = chapterUnit.unitNumber,
-                                bannerTitle = chapterUnit.bannerTitle,
-                                subtitle = chapterUnit.subtitle,
-                                theme = islandTheme,
-                                onClick = {
-                                    activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
-                                        ?: visibleNodes.firstOrNull()?.id
-                                },
-                                modifier = Modifier
-                                    .align(Alignment.TopCenter)
-                                    .zIndex(2f)
-                            )
+                        }
                     }
                 }
             }
         }
 
-        // 3. Floating Scroll-to-Top FAB in Deep Forest Green
+        // 3. Floating Scroll-to-Top FAB in Cobalt Blue
         AnimatedVisibility(
             visible = showScrollToTop,
             enter = fadeIn() + scaleIn(),
@@ -622,19 +381,12 @@ fun HomeScreen(
                 .padding(end = 20.dp, bottom = 112.dp)
         ) {
             FloatingActionButton(
-                onClick = {
-                    coroutineScope.launch {
-                        lazyListState.animateScrollToItem(0)
-                    }
-                },
+                onClick = { coroutineScope.launch { lazyListState.animateScrollToItem(0) } },
                 modifier = Modifier.size(46.dp),
                 shape = CircleShape,
-                containerColor = ForestBanner,
+                containerColor = CobaltBlue,
                 contentColor = Color.White,
-                elevation = FloatingActionButtonDefaults.elevation(
-                    defaultElevation = 6.dp,
-                    pressedElevation = 8.dp
-                )
+                elevation = FloatingActionButtonDefaults.elevation(defaultElevation = 6.dp)
             ) {
                 Icon(
                     imageVector = Icons.Default.KeyboardArrowUp,
