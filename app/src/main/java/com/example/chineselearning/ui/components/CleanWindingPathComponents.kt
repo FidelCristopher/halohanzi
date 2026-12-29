@@ -45,7 +45,7 @@ val MascotYellow = Color(0xFFFFD84D)
 val MascotYellowDark = Color(0xFFF2BE22)
 val PastelPink = Color(0xFFF6A6D6)
 val InkDark = Color(0xFF14182B)
-val MutedSlate = Color(0xFF6B7280)
+private val MutedSlate = Color(0xFF6B7280)
 
 val CLEAN_PATH_X_FRACTIONS = listOf(0.68f, 0.56f, 0.34f, 0.42f, 0.64f, 0.48f, 0.36f, 0.54f)
 val CLEAN_NODE_ROW_HEIGHT = 104.dp

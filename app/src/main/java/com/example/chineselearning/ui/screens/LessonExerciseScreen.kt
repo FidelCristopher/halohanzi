@@ -50,7 +50,6 @@ import com.example.chineselearning.ui.components.HaloHanziOptionSparkle
 import com.example.chineselearning.ui.components.InkDark
 import com.example.chineselearning.ui.components.LavenderCanvas
 import com.example.chineselearning.ui.components.MascotYellow
-import com.example.chineselearning.ui.components.MutedSlate
 import com.example.chineselearning.ui.components.PastelPink
 import com.example.chineselearning.ui.components.PathRibbonLavender
 import com.example.chineselearning.ui.components.bouncyClick
