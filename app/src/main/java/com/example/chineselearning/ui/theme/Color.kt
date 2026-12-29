@@ -4,15 +4,25 @@ import androidx.compose.ui.graphics.Color
 
 // Clean Cobalt Indigo Redesign Palette (100% Reference Parity)
 val CobaltPrimary = Color(0xFF4E62EA)          // Primary vibrant Cobalt Indigo
-val CobaltPrimaryDark = Color(0xFF3B4ED8)      // Deeper Cobalt Indigo for gradients/rims
+val CobaltPrimaryDark = Color(0xFF3A4CD4)      // Deeper Cobalt Indigo for gradients/rims
+val CobaltDark = CobaltPrimaryDark             // Exact Designer token alias
+val CobaltPill = Color(0xFF6B7DF0)             // Soft Cobalt pill surface on primary header
 val CobaltCanvas = Color(0xFFF7F8FC)           // Ultra-clean off-white lavender-tinted canvas
+val CanvasOffWhite = CobaltCanvas              // Exact Designer token alias
 val CobaltLavenderPath = Color(0xFFE4E7FB)     // Soft lavender path & pill surface
+val LavenderPath = CobaltLavenderPath          // Exact Designer token alias
+val SceneCardBg = Color(0xFFDDE2FC)            // Exercise scene card lavender backdrop
 val CobaltLavenderSoft = Color(0xFFEEF0FD)     // Lighter lavender container tint
-val CobaltBorder = Color(0xFFE2E6F3)           // Crisp subtle card hairline border
+val CobaltBorder = Color(0xFFE5E7F0)           // Crisp subtle card hairline border
+val BorderSubtle = CobaltBorder                // Exact Designer token alias
 val CobaltAccentGold = Color(0xFFFFD84D)       // Playful gold accent (stars, XP, streaks)
+val AccentGold = CobaltAccentGold              // Exact Designer token alias
 val CobaltAccentPink = Color(0xFFF3B7F5)       // Soft pastel pink accent (unit pill, badges)
+val SoftPink = CobaltAccentPink                // Exact Designer token alias
 val CobaltDarkInk = Color(0xFF181A2A)          // Deep crisp dark ink for headlines & Hanzi
+val DarkInk = CobaltDarkInk                    // Exact Designer token alias
 val CobaltMuted = Color(0xFF7B819A)            // Clean muted slate for subtitles & pinyin
+val MutedSlate = CobaltMuted                   // Exact Designer token alias
 
 // HaloHanzi Shared Surface & Canvas Aliases (Harmonized to Clean Cobalt Indigo)
 val BotanicalLimeTop = Color(0xFFE4E7FB)       // Soft lavender top ambient glow

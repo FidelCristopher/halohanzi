@@ -84,28 +84,28 @@ fun HaloHanziNavBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 16.dp, vertical = 12.dp),
+            .padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 16.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating white pill surface (RoundedCornerShape(32.dp)) with soft ambient shadow
+        // Floating white pill surface (RoundedCornerShape(50)) with soft ambient shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
-                    elevation = 16.dp,
-                    shape = RoundedCornerShape(32.dp),
-                    spotColor = Color(0x1F181A2A),
+                    elevation = 12.dp,
+                    shape = RoundedCornerShape(50),
+                    spotColor = Color(0x18181A2A),
                     ambientColor = Color(0x10181A2A)
                 ),
-            shape = RoundedCornerShape(32.dp),
+            shape = RoundedCornerShape(50),
             color = Color.White,
-            border = BorderStroke(1.dp, FloatingBorderColor)
+            border = BorderStroke(1.dp, BorderSubtle)
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 8.dp, vertical = 8.dp)
-                    .height(52.dp),
+                    .padding(6.dp)
+                    .height(50.dp),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -179,7 +179,7 @@ fun HaloHanziNavBar(
                                 exit = fadeOut(tween(120)) + shrinkHorizontally(tween(180))
                             ) {
                                 Row {
-                                    Spacer(modifier = Modifier.width(7.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
                                     Text(
                                         text = tab.title,
                                         fontFamily = NunitoFontFamily,
