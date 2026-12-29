@@ -19,10 +19,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.chineselearning.audio.StoryAudioPlayer
 import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Story
 import com.example.chineselearning.data.model.WordToken
@@ -44,12 +46,22 @@ fun StoryReaderScreen(
     var selectedToken by remember { mutableStateOf<WordToken?>(null) }
 
     // Audio Karaoke State
+    val context = LocalContext.current
+    val storyAudioPlayer = remember(context, ttsManager) {
+        StoryAudioPlayer(context, ttsManager)
+    }
+    DisposableEffect(storyAudioPlayer) {
+        onDispose {
+            storyAudioPlayer.release()
+        }
+    }
+
     var activeSentenceIndex by remember { mutableStateOf(-1) }
     var isPlayingAll by remember { mutableStateOf(false) }
     var isLooping by remember { mutableStateOf(false) }
-    var speedIndex by remember { mutableStateOf(1) } // 0 = 0.7X, 1 = 0.85X (default), 2 = 1.0X, 3 = 1.2X
-    val speedValues = listOf(0.60f, 0.72f, 0.82f, 1.00f)
-    val speedLabels = listOf("0.7X", "0.85X", "1.0X", "1.2X")
+    var speedIndex by remember { mutableStateOf(1) } // 0 = 0.8X, 1 = 1.0X (default, pre-generated -30%), 2 = 1.2X, 3 = 1.4X
+    val speedValues = listOf(0.8f, 1.0f, 1.2f, 1.4f)
+    val speedLabels = listOf("0.8X", "1.0X", "1.2X", "1.4X")
 
     // Comprehension Quiz State
     var showQuiz by remember { mutableStateOf(false) }
@@ -64,7 +76,7 @@ fun StoryReaderScreen(
     val currentSpeed = speedValues[speedIndex]
 
     BackHandler {
-        ttsManager?.stop()
+        storyAudioPlayer.stop()
         onBackClick()
     }
 
@@ -86,8 +98,10 @@ fun StoryReaderScreen(
             listState.animateScrollToItem(index + 1)
         }
 
-        ttsManager?.speak(
-            text = targetSentence.hanzi,
+        storyAudioPlayer.play(
+            storyId = story.id,
+            sentenceId = targetSentence.id,
+            fallbackText = targetSentence.hanzi,
             speedRate = currentSpeed,
             onDone = {
                 if (autoAdvance && isPlayingAll) {
@@ -124,7 +138,7 @@ fun StoryReaderScreen(
                 },
                 navigationIcon = {
                     IconButton(onClick = {
-                        ttsManager?.stop()
+                        storyAudioPlayer.stop()
                         onBackClick()
                     }) {
                         Icon(imageVector = Icons.Default.Close, contentDescription = "Tutup")
@@ -251,7 +265,7 @@ fun StoryReaderScreen(
                             onClick = {
                                 if (isPlayingAll) {
                                     isPlayingAll = false
-                                    ttsManager?.stop()
+                                    storyAudioPlayer.stop()
                                     activeSentenceIndex = -1
                                 } else {
                                     isPlayingAll = true
