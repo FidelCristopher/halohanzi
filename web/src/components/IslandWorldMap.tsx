@@ -16,6 +16,7 @@ import {
   SailboatSvg,
   SeaRockSvg,
 } from './IslandPropsSvg';
+import { getExactEraOcean, getExactIslandTheme } from '../lib/islandThemes';
 
 export interface StageSummary {
   stageId: string;
@@ -172,213 +173,6 @@ const ROUNDED_HEX_PATH = (() => {
   return `${d}Z`;
 })();
 
-interface IslandTheme {
-  eraLabel: string;
-  oceanDeep: string;
-  oceanMid: string;
-  oceanShallow: string;
-  waveColor: string;
-  shallowHalo: string;
-  landHighlight: string;
-  landTop: string;
-  landPatch: string;
-  landDark: string;
-  cliffLight: string;
-  cliffFront: string;
-  cliffShadow: string;
-  roadFill: string;
-  roadBorder: string;
-  roadDash: string;
-  bridgeWood: string;
-  bridgeRail: string;
-  treeLight: string;
-  treeDark: string;
-  frameColor: string;
-  rimColor: string;
-  boardFaceColor: string;
-  postColor: string;
-  isDarkFace: boolean;
-  nodeFace: string;
-  nodeLip: string;
-}
-
-const ERA_THEMES: Record<number, IslandTheme> = {
-  1: {
-    eraLabel: 'ERA I · ALAM MURNI & FAJAR',
-    oceanDeep: '#1E88C7',
-    oceanMid: '#2EA3E0',
-    oceanShallow: '#58C4F2',
-    waveColor: 'rgba(255,255,255,0.22)',
-    shallowHalo: '#7CE4F5',
-    landHighlight: '#9CE368',
-    landTop: '#76CA48',
-    landPatch: '#64B83A',
-    landDark: '#4D9B2A',
-    cliffLight: '#D8AE6E',
-    cliffFront: '#BC8C4B',
-    cliffShadow: '#8B622D',
-    roadFill: '#F7E7C4',
-    roadBorder: '#C7A972',
-    roadDash: '#D4B47B',
-    bridgeWood: '#C98A4B',
-    bridgeRail: '#8B5624',
-    treeLight: '#49B638',
-    treeDark: '#2E8A2A',
-    frameColor: '#3BA338',
-    rimColor: '#256F26',
-    boardFaceColor: '#F6FDEA',
-    postColor: '#7D4B22',
-    isDarkFace: false,
-    nodeFace: '#58CC02',
-    nodeLip: '#3E9A00',
-  },
-  2: {
-    eraLabel: 'ERA II · PERADABAN PURBA',
-    oceanDeep: '#187B8C',
-    oceanMid: '#2498AB',
-    oceanShallow: '#48BDC9',
-    waveColor: 'rgba(255,255,255,0.20)',
-    shallowHalo: '#82E6E2',
-    landHighlight: '#83D9A0',
-    landTop: '#58BA7D',
-    landPatch: '#45A368',
-    landDark: '#318450',
-    cliffLight: '#C49C6B',
-    cliffFront: '#9F7A4D',
-    cliffShadow: '#6F502D',
-    roadFill: '#F2E2BE',
-    roadBorder: '#B99867',
-    roadDash: '#CCA972',
-    bridgeWood: '#B57D46',
-    bridgeRail: '#754921',
-    treeLight: '#36A162',
-    treeDark: '#227545',
-    frameColor: '#2D9C6C',
-    rimColor: '#1B6B48',
-    boardFaceColor: '#EFFBF4',
-    postColor: '#3E9E58',
-    isDarkFace: false,
-    nodeFace: '#2EB872',
-    nodeLip: '#1D844E',
-  },
-  3: {
-    eraLabel: 'ERA III · KEAJAIBAN KLASIK',
-    oceanDeep: '#1A6DA8',
-    oceanMid: '#2989C9',
-    oceanShallow: '#58B1E6',
-    waveColor: 'rgba(255,255,255,0.22)',
-    shallowHalo: '#8CD8FA',
-    landHighlight: '#A8E287',
-    landTop: '#7EC45C',
-    landPatch: '#69B048',
-    landDark: '#519234',
-    cliffLight: '#C99B6D',
-    cliffFront: '#A97C50',
-    cliffShadow: '#7A5430',
-    roadFill: '#F8E9CE',
-    roadBorder: '#C79F70',
-    roadDash: '#DAB382',
-    bridgeWood: '#C25B4A',
-    bridgeRail: '#872D21',
-    treeLight: '#E87A9A',
-    treeDark: '#BD4B6F',
-    frameColor: '#C83E37',
-    rimColor: '#8B211C',
-    boardFaceColor: '#FFF7F2',
-    postColor: '#9E211E',
-    isDarkFace: false,
-    nodeFace: '#1CB0F6',
-    nodeLip: '#117EB3',
-  },
-  4: {
-    eraLabel: 'ERA IV · MARITIM & STEAMPUNK',
-    oceanDeep: '#203E72',
-    oceanMid: '#2C5696',
-    oceanShallow: '#497BBF',
-    waveColor: 'rgba(255,255,255,0.16)',
-    shallowHalo: '#7EB3EB',
-    landHighlight: '#92CC94',
-    landTop: '#6AA86D',
-    landPatch: '#56915A',
-    landDark: '#3E7342',
-    cliffLight: '#A8815B',
-    cliffFront: '#866240',
-    cliffShadow: '#593D23',
-    roadFill: '#E9D6B5',
-    roadBorder: '#9D7B52',
-    roadDash: '#C2A072',
-    bridgeWood: '#A86B38',
-    bridgeRail: '#6B3E18',
-    treeLight: '#4A8E59',
-    treeDark: '#2F653D',
-    frameColor: '#D48A3B',
-    rimColor: '#8C5219',
-    boardFaceColor: '#1E2D45',
-    postColor: '#9E5A27',
-    isDarkFace: true,
-    nodeFace: '#E69A2E',
-    nodeLip: '#A66912',
-  },
-  5: {
-    eraLabel: 'ERA V · METROPOLIS FUTURISTIK',
-    oceanDeep: '#1B2554',
-    oceanMid: '#283878',
-    oceanShallow: '#3F56A6',
-    waveColor: 'rgba(125,211,252,0.18)',
-    shallowHalo: '#60D2F7',
-    landHighlight: '#62ABD0',
-    landTop: '#3C7A9E',
-    landPatch: '#2F6585',
-    landDark: '#214D69',
-    cliffLight: '#506A9E',
-    cliffFront: '#384D7A',
-    cliffShadow: '#233254',
-    roadFill: '#CBEBF7',
-    roadBorder: '#47A3C9',
-    roadDash: '#72CBE8',
-    bridgeWood: '#38BDF8',
-    bridgeRail: '#0284C7',
-    treeLight: '#34D399',
-    treeDark: '#059669',
-    frameColor: '#38BDF8',
-    rimColor: '#0284C7',
-    boardFaceColor: '#0F1B33',
-    postColor: '#0EA5E9',
-    isDarkFace: true,
-    nodeFace: '#38BDF8',
-    nodeLip: '#0369A1',
-  },
-  6: {
-    eraLabel: 'ERA VI · MITOLOGI & KOSMOS',
-    oceanDeep: '#2A1854',
-    oceanMid: '#43257E',
-    oceanShallow: '#653BA8',
-    waveColor: 'rgba(216,180,254,0.18)',
-    shallowHalo: '#C084FC',
-    landHighlight: '#9272CA',
-    landTop: '#6A4C9C',
-    landPatch: '#563B85',
-    landDark: '#412A69',
-    cliffLight: '#644599',
-    cliffFront: '#4B3278',
-    cliffShadow: '#2E1C52',
-    roadFill: '#EFE3FF',
-    roadBorder: '#B78EF2',
-    roadDash: '#C8A5FA',
-    bridgeWood: '#A855F7',
-    bridgeRail: '#6B21A8',
-    treeLight: '#F472B6',
-    treeDark: '#BE185D',
-    frameColor: '#A855F7',
-    rimColor: '#6B21A8',
-    boardFaceColor: '#1B1136',
-    postColor: '#4C3385',
-    isDarkFace: true,
-    nodeFace: '#A855F7',
-    nodeLip: '#7E22CE',
-  },
-};
-
 function getStageIcon(idx: number, total: number, isCompleted: boolean) {
   if (isCompleted) return <Check className="w-7 h-7 stroke-[3.2]" />;
   if (idx === total - 1) return <Trophy className="w-6 h-6" />;
@@ -407,18 +201,18 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
     stage: StageSummary;
   } | null>(null);
 
-  const theme = ERA_THEMES[hskLevel] || ERA_THEMES[1];
+  const eraOcean = getExactEraOcean(hskLevel);
 
   return (
     <div
-      className="min-h-screen w-full relative overflow-x-hidden pb-28"
+      className="min-h-screen w-full relative overflow-x-clip pb-28"
       style={{
-        background: `linear-gradient(180deg, ${theme.oceanShallow} 0%, ${theme.oceanMid} 35%, ${theme.oceanDeep} 100%)`,
+        backgroundColor: eraOcean.oceanColor,
       }}
     >
-      {/* Full-bleed repeating SVG ocean wave ripples */}
+      {/* Full-bleed repeating SVG ocean wave ripples matching APK oceanWaveColor */}
       <svg
-        className="pointer-events-none fixed inset-0 w-full h-full opacity-45"
+        className="pointer-events-none fixed inset-0 w-full h-full opacity-55"
         xmlns="http://www.w3.org/2000/svg"
       >
         <defs>
@@ -426,15 +220,15 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
             <path
               d="M 10 25 Q 35 15 60 25 T 110 25"
               fill="none"
-              stroke={theme.waveColor}
-              strokeWidth="3"
+              stroke={eraOcean.oceanWaveColor}
+              strokeWidth="3.2"
               strokeLinecap="round"
             />
             <path
               d="M 70 68 Q 95 58 120 68 T 160 68"
               fill="none"
-              stroke={theme.waveColor}
-              strokeWidth="2.5"
+              stroke={eraOcean.oceanWaveColor}
+              strokeWidth="2.8"
               strokeLinecap="round"
             />
           </pattern>
@@ -445,17 +239,16 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
       {/* Era Banner Pill */}
       <div className="relative z-10 max-w-md mx-auto px-4 pt-5 pb-2 flex justify-center">
         <span className="px-4 py-1.5 rounded-full text-[11px] font-extrabold tracking-widest uppercase text-white/95 bg-slate-950/25 backdrop-blur-sm border border-white/20 shadow-sm">
-          {theme.eraLabel}
+          {eraOcean.eraLabel}
         </span>
       </div>
 
-      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean */}
+      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean (zero clipping) */}
       <div className="relative z-10 max-w-[420px] mx-auto pt-1 space-y-6">
         {units.map((unit, idx) => (
           <ChapterArchipelagoSection
             key={unit.unitId}
             unit={unit}
-            theme={theme}
             hasPrevious={idx > 0}
             hasNext={idx < units.length - 1}
             completedParts={completedParts}
@@ -546,7 +339,6 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
 interface ChapterArchipelagoSectionProps {
   unit: UnitIndexItem;
-  theme: IslandTheme;
   hasPrevious: boolean;
   hasNext: boolean;
   completedParts: Set<string>;
@@ -555,10 +347,19 @@ interface ChapterArchipelagoSectionProps {
 
 const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   unit,
-  theme,
   completedParts,
   onSelectStage,
 }) => {
+  const theme = useMemo(
+    () => getExactIslandTheme(unit.unitNumber, unit.hskLevel),
+    [unit.unitNumber, unit.hskLevel]
+  );
+  const frameColor = theme.bannerMid;
+  const rimColor = theme.bannerStart;
+  const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#F8FCF6';
+  const postColor = theme.cliffShadow;
+  const nodeFace = theme.bannerEnd;
+  const nodeLip = theme.bannerStart;
   const totalParts = unit.stages.reduce((acc, s) => acc + Math.max(1, s.partIds.length), 0);
   const doneParts = unit.stages.reduce(
     (acc, s) =>
@@ -686,14 +487,14 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
         <div
           className="rounded-2xl p-1"
           style={{
-            backgroundColor: theme.rimColor,
-            boxShadow: `0 6px 0 ${theme.rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
+            backgroundColor: rimColor,
+            boxShadow: `0 6px 0 ${rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
           }}
         >
-          <div className="rounded-[13px] p-1" style={{ backgroundColor: theme.frameColor }}>
+          <div className="rounded-[13px] p-1" style={{ backgroundColor: frameColor }}>
             <div
               className="rounded-[9px] px-4 py-2.5 text-center"
-              style={{ backgroundColor: theme.boardFaceColor }}
+              style={{ backgroundColor: boardFaceColor }}
             >
               <div className="flex items-center justify-center gap-2">
                 <span
@@ -701,8 +502,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
                   style={{
                     backgroundColor: theme.isDarkFace
                       ? 'rgba(255,255,255,0.14)'
-                      : `${theme.frameColor}24`,
-                    color: theme.isDarkFace ? '#FDE68A' : theme.rimColor,
+                      : `${frameColor}24`,
+                    color: theme.isDarkFace ? theme.bannerAccent : rimColor,
                   }}
                 >
                   Bab {unit.unitNumber} · HSK {unit.hskLevel}
@@ -735,22 +536,26 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
         </div>
         {/* Dual support posts */}
         <div className="flex justify-between px-12 -mt-0.5">
-          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: theme.postColor }} />
-          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: theme.postColor }} />
+          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: postColor }} />
+          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: postColor }} />
         </div>
       </div>
 
-      {/* Exact 1-to-1 Multi-Island 2.5D Archipelago SVG */}
+      {/* Exact 1-to-1 Multi-Island 2.5D Archipelago SVG (overflow-visible: 0% edge clipping!) */}
       <div className="relative w-full" style={{ height: `${h}px` }}>
-        <svg viewBox={`0 0 ${w} ${h}`} className="absolute inset-0 w-full h-full">
+        <svg
+          viewBox={`0 0 ${w} ${h}`}
+          overflow="visible"
+          className="absolute inset-0 w-full h-full overflow-visible"
+        >
           {/* 1. Render all 2.5D layered islands */}
           {islands.map((isl, idx) => (
             <g key={idx}>
               {/* Shallow water halo */}
               <path
                 d={buildIslandSvgPath(isl, 1.12, 1.12, isl.cliffDepth * 0.45)}
-                fill={theme.shallowHalo}
-                opacity="0.34"
+                fill={theme.shallowHaloColor}
+                opacity="0.38"
               />
               {/* Ocean foam ring */}
               <path
@@ -789,7 +594,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           <SailboatSvg
             x={unit.unitNumber % 2 === 0 ? 44 : w - 46}
             y={h * 0.48}
-            sailColor={theme.frameColor}
+            sailColor={theme.propPrimary}
           />
           <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? w - 60 : 62} y={76} scale={0.95} />
           <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? 58 : w - 58} y={h * 0.78} scale={0.8} />
@@ -845,8 +650,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           ).length;
           const stageTotal = Math.max(1, stage.partIds.length);
           const stageCompleted = stageDoneCount >= stageTotal;
-          const faceColor = stageCompleted ? '#FFC800' : theme.nodeFace;
-          const lipColor = stageCompleted ? '#CC9A00' : theme.nodeLip;
+          const faceColor = stageCompleted ? '#FFC800' : nodeFace;
+          const lipColor = stageCompleted ? '#CC9A00' : nodeLip;
 
           return (
             <div
