@@ -5,9 +5,9 @@ import {
   ChevronRight,
   Dumbbell,
   GraduationCap,
+  Lock,
   Play,
   Shuffle,
-  Sparkles,
   Trophy,
 } from 'lucide-react';
 import {
@@ -176,14 +176,25 @@ const ROUNDED_HEX_PATH = (() => {
   return `${d}Z`;
 })();
 
-function getStageIcon(idx: number, total: number, isCompleted: boolean) {
-  if (isCompleted) return <Check className="w-7 h-7 stroke-[3.2]" />;
+function getStageIcon(idx: number, total: number, isLocked: boolean) {
+  if (isLocked) return <Lock className="w-6 h-6" />;
   if (idx === total - 1) return <Trophy className="w-6 h-6" />;
   const mod = idx % 4;
   if (mod === 0) return <GraduationCap className="w-7 h-7" />;
   if (mod === 1) return <Dumbbell className="w-6 h-6" />;
   if (mod === 2) return <Shuffle className="w-6 h-6" />;
   return <BookOpen className="w-6 h-6" />;
+}
+
+/** Exact shortStagePillLabel(node, nodeIdx) from HomeScreen.kt */
+function shortStagePillLabel(stage: StageSummary, idx: number, total: number): string {
+  if (idx === total - 1) return 'Review';
+  if (idx % 4 === 3) return 'Cerita';
+  const cleaned = stage.title
+    .replace(/^(Tahap|Stage|Bab)\s*\d+\s*[:\-·]?\s*/i, '')
+    .trim();
+  if (cleaned.length > 0 && cleaned.length <= 13) return cleaned;
+  return `Tahap ${idx + 1}`;
 }
 
 interface IslandWorldMapProps {
@@ -237,15 +248,8 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
         <rect width="100%" height="100%" fill="url(#ocean-ripples)" />
       </svg>
 
-      {/* Era Banner Pill */}
-      <div className="relative z-10 max-w-md mx-auto px-4 pt-5 pb-2 flex justify-center">
-        <span className="px-4 py-1.5 rounded-full text-[11px] font-extrabold tracking-widest uppercase text-white/95 bg-slate-950/25 backdrop-blur-sm border border-white/20 shadow-sm">
-          {eraOcean.eraLabel}
-        </span>
-      </div>
-
-      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean (zero clipping) */}
-      <div className="relative z-10 max-w-[420px] mx-auto pt-1 space-y-6">
+      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean (zero clipping, no era pill — matches APK) */}
+      <div className="relative z-10 max-w-[420px] mx-auto pt-2 space-y-6">
         {units.map((unit, idx) => (
           <ChapterArchipelagoSection
             key={unit.unitId}
@@ -297,7 +301,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   );
   const frameColor = theme.bannerMid;
   const rimColor = theme.bannerStart;
-  const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#F8FCF6';
+  const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#F6FBF2';
   const postColor =
     unit.hskLevel === 1
       ? '#7D4B22'
@@ -310,8 +314,6 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
       : unit.hskLevel === 5
       ? theme.bannerMid
       : '#4C3385';
-  const nodeFace = theme.bannerEnd;
-  const nodeLip = theme.bannerStart;
 
   const firstActiveStageIdx = useMemo(() => {
     const idx = unit.stages.findIndex((s) => {
@@ -322,14 +324,6 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
     });
     return idx === -1 ? 0 : idx;
   }, [unit.stages, unit.unitNumber, completedParts]);
-  const totalParts = unit.stages.reduce((acc, s) => acc + Math.max(1, s.partIds.length), 0);
-  const doneParts = unit.stages.reduce(
-    (acc, s) =>
-      acc +
-      s.partIds.filter((pid) => completedParts.has(`${unit.unitNumber}:${s.stageId}:${pid}`)).length,
-    0
-  );
-  const isUnitDone = totalParts > 0 && doneParts >= totalParts;
 
   const w = 400;
   const safeNodeCount = Math.max(1, unit.stages.length);
@@ -444,8 +438,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
 
   return (
     <section className="relative flex flex-col items-center">
-      {/* 3D IslandChapterSignboard (13 Biome Ornament Styles + Dual Support Posts + Ground Shadows) */}
-      <div className="relative z-20 w-[84%] -mb-10">
+      {/* 3D IslandChapterSignboard (Exact 1-to-1 APK: Left BAB pill + title, Right Book icon badge, Twin Posts) */}
+      <div className="relative z-20 w-[78%] -mb-10">
         {/* Biome Roof Ornament: Pagoda curved eaves (HSK 3) or Snow cap (HSK 1 alpine) */}
         {unit.hskLevel === 3 && (
           <svg viewBox="0 0 320 22" className="w-full h-5 -mb-1.5 overflow-visible">
@@ -492,61 +486,49 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
 
           <div className="rounded-[13px] p-1" style={{ backgroundColor: frameColor }}>
             <div
-              className="rounded-[9px] px-4 py-2.5 text-center"
+              className="rounded-[9px] px-3.5 py-2.5 flex items-center justify-between gap-2.5 text-left"
               style={{ backgroundColor: boardFaceColor }}
             >
-              <div className="flex items-center justify-center gap-2">
+              <div className="min-w-0 flex-1">
                 <span
-                  className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
+                  className="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-[8px]"
                   style={{
                     backgroundColor: theme.isDarkFace
-                      ? 'rgba(255,255,255,0.14)'
-                      : `${frameColor}24`,
+                      ? 'rgba(255,255,255,0.16)'
+                      : `${frameColor}26`,
                     color: theme.isDarkFace ? theme.bannerAccent : rimColor,
                   }}
                 >
-                  Bab {unit.unitNumber} · HSK {unit.hskLevel}
+                  BAB {unit.unitNumber}
                 </span>
-                <span
-                  className="text-[10px] font-extrabold inline-flex items-center gap-1"
-                  style={{ color: theme.isDarkFace ? '#E2E8F0' : '#475569' }}
+                <h2
+                  className="text-[15px] font-extrabold mt-1 leading-snug truncate"
+                  style={{ color: theme.isDarkFace ? '#FFFFFF' : '#183049' }}
                 >
-                  {isUnitDone ? (
-                    <>
-                      <Trophy className="w-3 h-3 text-amber-400" />
-                      Selesai
-                    </>
-                  ) : (
-                    <>
-                      <Sparkles className="w-3 h-3 text-amber-500" />
-                      {doneParts}/{totalParts}
-                    </>
-                  )}
-                </span>
+                  {unit.title}
+                </h2>
               </div>
-              <h2
-                className="text-base font-extrabold mt-1 leading-snug"
-                style={{ color: theme.isDarkFace ? '#FFFFFF' : '#0F172A' }}
+              <div
+                className="w-[34px] h-[34px] rounded-[10px] shrink-0 flex items-center justify-center"
+                style={{
+                  backgroundColor: theme.isDarkFace
+                    ? 'rgba(255,255,255,0.16)'
+                    : `${frameColor}26`,
+                  color: theme.isDarkFace ? theme.bannerAccent : rimColor,
+                }}
               >
-                {unit.title}
-              </h2>
-              {unit.subtitle && (
-                <p
-                  className="text-[11px] mt-0.5 line-clamp-1"
-                  style={{ color: theme.isDarkFace ? '#CBD5E1' : '#475569' }}
-                >
-                  {unit.subtitle}
-                </p>
-              )}
+                <BookOpen className="w-[17px] h-[17px]" />
+              </div>
             </div>
           </div>
         </div>
-        {/* Dual support posts with elliptical ground shadows */}
+        {/* Dual support posts with elliptical ground shadows + island turf base */}
         <div className="flex justify-between px-12 -mt-0.5">
           {[0, 1].map((p) => (
             <div key={p} className="relative flex flex-col items-center">
-              <div className="w-3.5 h-8 rounded-b-md shadow-inner" style={{ backgroundColor: postColor }} />
-              <div className="w-7 h-2 -mt-1 rounded-full bg-black/20" />
+              <div className="w-[11px] h-7 rounded-b-sm shadow-inner" style={{ backgroundColor: postColor }} />
+              <div className="w-7 h-2 -mt-1 rounded-full" style={{ backgroundColor: theme.landDark }} />
+              <div className="w-8 h-1.5 -mt-0.5 rounded-full bg-black/20" />
             </div>
           ))}
         </div>
@@ -617,7 +599,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
             </g>
           ))}
 
-          {/* 1b. Ambient Sea Rocks, Sailboats & Floating Clouds */}
+          {/* 1b. Ambient Sea Rocks, Sailboats, Floating Clouds & Seagulls ('m') */}
           <SeaRockSvg cx={32} cy={h * 0.32} r={14} />
           <SeaRockSvg cx={w - 30} cy={h * 0.68} r={13} />
           <SailboatSvg
@@ -627,30 +609,62 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           />
           <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? w - 60 : 62} y={76} scale={0.95} />
           <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? 58 : w - 58} y={h * 0.78} scale={0.8} />
-
-          {/* 2. Wooden bridges across open water */}
-          {bridgeSegments.map((b, i) => (
-            <g key={`br-${i}`}>
-              <line
-                x1={b.p0.x}
-                y1={b.p0.y}
-                x2={b.p1.x}
-                y2={b.p1.y}
-                stroke={theme.bridgeRail}
-                strokeWidth="30"
-                strokeLinecap="round"
-              />
-              <line
-                x1={b.p0.x}
-                y1={b.p0.y}
-                x2={b.p1.x}
-                y2={b.p1.y}
-                stroke={theme.bridgeWood}
-                strokeWidth="22"
-                strokeDasharray="6 4"
-              />
-            </g>
+          {[
+            { x: w * 0.85, y: h * 0.1 },
+            { x: w * 0.91, y: h * 0.12 },
+            { x: w * 0.08, y: h * 0.52 + (unit.unitNumber % 3) * 14 },
+            { x: w * 0.13, y: h * 0.54 + (unit.unitNumber % 3) * 14 },
+          ].map((b, bi) => (
+            <path
+              key={`bird-${bi}`}
+              d={`M ${b.x - 5} ${b.y - 1.5} Q ${b.x - 2} ${b.y - 4} ${b.x} ${b.y} Q ${b.x + 2} ${b.y - 4} ${b.x + 5} ${b.y - 1.5}`}
+              fill="none"
+              stroke="rgba(255,255,255,0.88)"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+            />
           ))}
+
+          {/* 2. Wooden bridges & Stepping stones across open water */}
+          {bridgeSegments.map((b, i) =>
+            i % 2 === 1 ? (
+              <g key={`step-${i}`}>
+                {[1, 2, 3].map((s) => {
+                  const t = 0.34 + s * 0.11;
+                  const sx = b.p0.x + (b.p1.x - b.p0.x) * t;
+                  const sy = b.p0.y + (b.p1.y - b.p0.y) * t;
+                  return (
+                    <g key={s}>
+                      <ellipse cx={sx} cy={sy + 2} rx={8} ry={4} fill="rgba(10,50,77,0.25)" />
+                      <ellipse cx={sx} cy={sy} rx={7.5} ry={3.8} fill="#6F808D" />
+                      <ellipse cx={sx} cy={sy - 1.5} rx={6} ry={2.8} fill="#B5C4CF" />
+                    </g>
+                  );
+                })}
+              </g>
+            ) : (
+              <g key={`br-${i}`}>
+                <line
+                  x1={b.p0.x}
+                  y1={b.p0.y}
+                  x2={b.p1.x}
+                  y2={b.p1.y}
+                  stroke={theme.bridgeRail}
+                  strokeWidth="30"
+                  strokeLinecap="round"
+                />
+                <line
+                  x1={b.p0.x}
+                  y1={b.p0.y}
+                  x2={b.p1.x}
+                  y2={b.p1.y}
+                  stroke={theme.bridgeWood}
+                  strokeWidth="22"
+                  strokeDasharray="6 4"
+                />
+              </g>
+            )
+          )}
 
           {/* 3. Exact 4-layer cream serpentine road on land */}
           {roadSegments.map((d, i) => (
@@ -671,7 +685,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           ))}
         </svg>
 
-        {/* 4. Exact 6-sided Rounded Hexagon 3D Stage Nodes */}
+        {/* 4. Exact 1-to-1 HexagonStageNode from IslandWorldMapComponents.kt */}
         {unit.stages.map((stage, i) => {
           const pt = nodePoints[i];
           const stageDoneCount = stage.partIds.filter((pid) =>
@@ -679,12 +693,28 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           ).length;
           const stageTotal = Math.max(1, stage.partIds.length);
           const stageCompleted = stageDoneCount >= stageTotal;
-          const faceColor = stageCompleted ? '#FFC800' : nodeFace;
-          const lipColor = stageCompleted ? '#CC9A00' : nodeLip;
           const isCurrentActive = i === firstActiveStageIdx && !stageCompleted;
+          const isLockedVisual = i > firstActiveStageIdx && !stageCompleted;
+          const isChest = i === unit.stages.length - 1;
+          const isGold = (stageCompleted && !isLockedVisual) || (isChest && !isLockedVisual);
+
+          const innerFill = isGold
+            ? '#FFF7DB'
+            : isCurrentActive
+            ? theme.activeHexTint
+            : isLockedVisual
+            ? '#DCE5EE'
+            : '#F3F6FA';
+          const iconColor = isGold
+            ? '#D98200'
+            : isCurrentActive
+            ? theme.activeHexIconTint
+            : isLockedVisual
+            ? '#8393A4'
+            : '#183049';
+
           const stageKey = `${unit.unitNumber}:${stage.stageId}`;
           const isDropdownOpen = openStageKey === stageKey;
-          // Shift bubble horizontally if node is near left/right edge so it stays cleanly centered
           const xFrac = pt.x / w;
           const bubbleShiftClass =
             xFrac < 0.38
@@ -701,39 +731,57 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               }`}
               style={{ left: `${xFrac * 100}%`, top: `${pt.y}px` }}
             >
+              {/* Floating Dark "Mulai!" Bubble above the current active stage (Exact APK!) */}
+              {isCurrentActive && !isDropdownOpen && (
+                <div className="flex flex-col items-center mb-0.5 pointer-events-none">
+                  <div className="px-3 py-1 rounded-[10px] bg-[#2B2438] text-white text-[12px] font-extrabold shadow-md leading-none">
+                    Mulai!
+                  </div>
+                  <div className="w-0 h-0 border-l-[5px] border-l-transparent border-r-[5px] border-r-transparent border-t-[5px] border-t-[#2B2438]" />
+                </div>
+              )}
+
               <button
                 type="button"
                 onClick={(e) => {
                   e.stopPropagation();
                   onToggleStage(stage);
                 }}
-                className="relative w-[72px] h-[76px] flex items-center justify-center active:translate-y-1 transition-transform"
+                className="relative w-[68px] h-[74px] flex items-center justify-center active:scale-95 transition-transform"
               >
-                {isCurrentActive && (
-                  <span className="pointer-events-none absolute -inset-2 rounded-full bg-white/45 animate-ping" />
-                )}
-                <svg viewBox="0 0 100 108" className="absolute inset-0 w-full h-full drop-shadow-md">
-                  {/* 3D Hexagon bottom lip */}
-                  <path d={ROUNDED_HEX_PATH} transform="translate(0, 7)" fill={lipColor} />
-                  {/* Hexagon face */}
-                  <path d={ROUNDED_HEX_PATH} fill={faceColor} />
-                  {/* Specular top rim */}
+                <svg viewBox="0 0 100 108" className="absolute inset-0 w-full h-full">
+                  <defs>
+                    <linearGradient id={`gold-rim-${stage.stageId}`} x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stopColor="#FFE57F" />
+                      <stop offset="50%" stopColor="#FFC107" />
+                      <stop offset="100%" stopColor="#E89B00" />
+                    </linearGradient>
+                  </defs>
+                  {/* Soft 3D drop shadow */}
+                  <path d={ROUNDED_HEX_PATH} transform="translate(0, 6)" fill="rgba(18,51,71,0.21)" />
+                  {/* Thick White (or Gold) Outer Hexagon Border */}
                   <path
                     d={ROUNDED_HEX_PATH}
-                    fill="none"
-                    stroke={isCurrentActive ? '#FFFFFF' : 'rgba(255,255,255,0.42)'}
-                    strokeWidth={isCurrentActive ? '5.5' : '4'}
+                    fill={isGold ? `url(#gold-rim-${stage.stageId})` : '#FFFFFF'}
+                  />
+                  {/* Inner Hexagon Face */}
+                  <path
+                    d={ROUNDED_HEX_PATH}
+                    transform="translate(50, 50) scale(0.85) translate(-50, -50)"
+                    fill={innerFill}
                   />
                 </svg>
-                <span className="relative z-10 text-white -mt-1">
-                  {getStageIcon(i, unit.stages.length, stageCompleted)}
-                </span>
-                <span className="absolute -bottom-1.5 z-20 px-2 py-0.5 rounded-full bg-white text-slate-800 text-[10px] font-extrabold shadow border border-slate-200">
-                  {stageDoneCount}/{stageTotal}
+                <span className="relative z-10 -mt-1" style={{ color: iconColor }}>
+                  {getStageIcon(i, unit.stages.length, isLockedVisual)}
                 </span>
               </button>
-              <span className="mt-1.5 px-2.5 py-0.5 rounded-full bg-white/92 backdrop-blur-xs text-[11px] font-extrabold text-slate-800 shadow-sm border border-white/80 text-center max-w-[160px] truncate">
-                {stage.title}
+
+              {/* Crisp White Pill Label right below Hexagon (Exact APK offset y = -8dp) */}
+              <span className="-mt-2 relative z-20 inline-flex items-center gap-1 px-2.5 py-0.5 rounded-[12px] bg-white text-[11.5px] font-bold text-[#183049] shadow-md max-w-[120px] truncate">
+                {stageCompleted && !isLockedVisual && (
+                  <Check className="w-3 h-3 text-[#7C3AED] stroke-[3] shrink-0" />
+                )}
+                <span className="truncate">{shortStagePillLabel(stage, i, unit.stages.length)}</span>
               </span>
 
               {/* Inline Dropdown / Popover Bubble right below the clicked stage node (matches APK!) */}
