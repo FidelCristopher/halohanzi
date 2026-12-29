@@ -180,20 +180,26 @@ const ROUNDED_HEX_PATH = (() => {
   return `${d}Z`;
 })();
 
-function getStageIcon(idx: number, total: number, isLocked: boolean) {
+function getStageIcon(idx: number, total: number, isLocked: boolean, isCurrentActive: boolean) {
   if (isLocked) return <Lock className="w-6 h-6" />;
   if (idx === total - 1) return <Trophy className="w-6 h-6" />;
   const mod = idx % 4;
-  if (mod === 0) return <GraduationCap className="w-7 h-7" />;
+  if (mod === 0) {
+    return (
+      <GraduationCap
+        className="w-7 h-7"
+        fill={isCurrentActive ? '#8B5CF6' : 'none'}
+      />
+    );
+  }
   if (mod === 1) return <Dumbbell className="w-6 h-6" />;
   if (mod === 2) return <Shuffle className="w-6 h-6" />;
   return <BookOpen className="w-6 h-6" />;
 }
 
-/** Exact shortStagePillLabel(node, nodeIdx) from HomeScreen.kt */
+/** Exact shortStagePillLabel(node, nodeIdx) matching APK screenshot ("Tahap 1".."Tahap 4", "Review") */
 function shortStagePillLabel(stage: StageSummary, idx: number, total: number): string {
   if (idx === total - 1) return 'Review';
-  if (idx % 4 === 3) return 'Cerita';
   const cleaned = stage.title
     .replace(/^(Tahap|Stage|Bab)\s*\d+\s*[:\-·]?\s*/i, '')
     .trim();
@@ -220,7 +226,7 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
   return (
     <div
-      className="min-h-screen w-full relative overflow-x-clip pb-28"
+      className="min-h-screen w-full relative overflow-x-hidden pb-28"
       style={{
         backgroundColor: eraOcean.oceanColor,
       }}
@@ -252,8 +258,8 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
         <rect width="100%" height="100%" fill="url(#ocean-ripples)" />
       </svg>
 
-      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean (zero clipping, no era pill — matches APK) */}
-      <div className="relative z-10 max-w-[420px] mx-auto pt-2 space-y-6">
+      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean (zero overflow, centered at 412px) */}
+      <div className="relative z-10 w-full max-w-[412px] mx-auto pt-14 space-y-6">
         {units.map((unit, idx) => (
           <ChapterArchipelagoSection
             key={unit.unitId}
@@ -305,7 +311,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   );
   const frameColor = theme.bannerMid;
   const rimColor = theme.bannerStart;
-  const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#F6FBF2';
+  const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#FBFCEB';
   const postColor =
     unit.hskLevel === 1
       ? '#7D4B22'
@@ -442,8 +448,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
 
   return (
     <section className="relative flex flex-col items-center">
-      {/* 3D IslandChapterSignboard (Exact 1-to-1 APK: Left BAB pill + title, Right Book icon badge, Twin Posts) */}
-      <div className="relative z-20 w-[78%] -mb-10">
+      {/* 3D IslandChapterSignboard (Exact 1-to-1 APK: Centered, 4px Dark Green Rim, Cream #FBFCEB, 4 Gold Corner Dots) */}
+      <div className="relative z-20 mx-auto w-[90%] max-w-[360px] -mb-10">
         {/* Biome Roof Ornament: Pagoda curved eaves (HSK 3) or Snow cap (HSK 1 alpine) */}
         {unit.hskLevel === 3 && (
           <svg viewBox="0 0 320 22" className="w-full h-5 -mb-1.5 overflow-visible">
@@ -469,60 +475,63 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
         )}
 
         <div
-          className="relative rounded-2xl p-1"
+          className="relative rounded-2xl p-[4px]"
           style={{
             backgroundColor: rimColor,
             boxShadow: theme.isDarkFace
-              ? `0 6px 0 ${rimColor}, 0 0 18px ${theme.bannerAccent}55`
-              : `0 6px 0 ${rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
+              ? `0 4px 0 ${rimColor}, 0 0 18px ${theme.bannerAccent}55`
+              : `0 4px 0 ${rimColor}, 0 8px 16px rgba(0,0,0,0.18)`,
           }}
         >
-          {/* 4-corner rivets (Meadow/Steampunk) or diamonds (Prehistoric/Cosmic) */}
+          {/* 4-corner small gold dots (or diamonds for prehistoric/cosmic) */}
           {['top-2 left-2', 'top-2 right-2', 'bottom-2 left-2', 'bottom-2 right-2'].map((pos) => (
             <span
               key={pos}
-              className={`pointer-events-none absolute ${pos} w-2 h-2 z-10 ${
+              className={`pointer-events-none absolute ${pos} w-1.5 h-1.5 z-10 ${
                 unit.hskLevel === 2 || unit.hskLevel === 6 ? 'rotate-45 rounded-[1px]' : 'rounded-full'
               }`}
-              style={{ backgroundColor: theme.bannerAccent, opacity: 0.9 }}
+              style={{ backgroundColor: theme.isDarkFace ? theme.bannerAccent : '#EAB308', opacity: 0.9 }}
             />
           ))}
 
-          <div className="rounded-[13px] p-1" style={{ backgroundColor: frameColor }}>
-            <div
-              className="rounded-[9px] px-3.5 py-2.5 flex items-center justify-between gap-2.5 text-left"
-              style={{ backgroundColor: boardFaceColor }}
-            >
-              <div className="min-w-0 flex-1">
-                <span
-                  className="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-[8px]"
-                  style={{
-                    backgroundColor: theme.isDarkFace
-                      ? 'rgba(255,255,255,0.16)'
-                      : `${frameColor}26`,
-                    color: theme.isDarkFace ? theme.bannerAccent : rimColor,
-                  }}
-                >
-                  BAB {unit.unitNumber}
-                </span>
-                <h2
-                  className="text-[15px] font-extrabold mt-1 leading-snug truncate"
-                  style={{ color: theme.isDarkFace ? '#FFFFFF' : '#183049' }}
-                >
-                  {unit.title}
-                </h2>
-              </div>
-              <div
-                className="w-[34px] h-[34px] rounded-[10px] shrink-0 flex items-center justify-center"
+          <div
+            className="rounded-[12px] px-4 py-2.5 flex items-center justify-between gap-2.5 text-left"
+            style={{
+              backgroundColor: boardFaceColor,
+              backgroundImage: theme.isDarkFace
+                ? undefined
+                : 'repeating-linear-gradient(0deg, transparent, transparent 7px, rgba(27,94,32,0.035) 7px, rgba(27,94,32,0.035) 8px)',
+            }}
+          >
+            <div className="min-w-0 flex-1">
+              <span
+                className="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-[8px]"
                 style={{
                   backgroundColor: theme.isDarkFace
                     ? 'rgba(255,255,255,0.16)'
-                    : `${frameColor}26`,
+                    : `${frameColor}22`,
                   color: theme.isDarkFace ? theme.bannerAccent : rimColor,
                 }}
               >
-                <BookOpen className="w-[17px] h-[17px]" />
-              </div>
+                BAB {unit.unitNumber}
+              </span>
+              <h2
+                className="text-[15px] font-extrabold mt-1 leading-snug truncate"
+                style={{ color: theme.isDarkFace ? '#FFFFFF' : '#183049' }}
+              >
+                {unit.title}
+              </h2>
+            </div>
+            <div
+              className="w-[34px] h-[34px] rounded-[10px] shrink-0 flex items-center justify-center"
+              style={{
+                backgroundColor: theme.isDarkFace
+                  ? 'rgba(255,255,255,0.16)'
+                  : `${frameColor}22`,
+                color: theme.isDarkFace ? theme.bannerAccent : rimColor,
+              }}
+            >
+              <BookOpen className="w-[17px] h-[17px]" />
             </div>
           </div>
         </div>
@@ -758,7 +767,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
                   />
                 </svg>
                 <span className="relative z-10 -mt-1" style={{ color: iconColor }}>
-                  {getStageIcon(i, unit.stages.length, isLockedVisual)}
+                  {getStageIcon(i, unit.stages.length, isLockedVisual, isCurrentActive)}
                 </span>
               </button>
 
