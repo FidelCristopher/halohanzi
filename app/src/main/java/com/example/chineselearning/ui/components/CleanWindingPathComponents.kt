@@ -53,14 +53,14 @@ val HaloSoftYellow = Color(0xFFFFEFB5)
 val CobaltBlue = HaloOrange
 val CobaltDark = Color(0xFFE06008)
 val CobaltBlueLight = Color(0xFFFF9447)
-val LavenderCanvas = Color(0xFFFFFDF6)
+val LavenderCanvas = Color(0xFFFFFFFF)
 val PathRibbonLavender = Color(0xFFFFEBD6)
 val PromptCardLavender = Color(0xFFFFF4E6)
 val MascotYellow = Color(0xFFFFC933)
 val MascotYellowDark = Color(0xFFE5A910)
 val PastelPink = HaloCoral
 val InkDark = Color(0xFF2E140B)
-val BorderSubtle = Color(0xFFF0E4D7)
+val BorderSubtle = Color(0xFFF0ECE6)
 val DashedSlotBorder = Color(0xFFD9C6B2)
 
 val CLEAN_PATH_X_FRACTIONS = listOf(0.74f, 0.28f, 0.72f, 0.26f, 0.70f, 0.30f, 0.68f, 0.32f)
