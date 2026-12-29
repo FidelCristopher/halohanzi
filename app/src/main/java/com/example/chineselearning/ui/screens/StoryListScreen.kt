@@ -7,6 +7,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -32,9 +33,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
@@ -265,21 +270,86 @@ fun StoryListScreen(
                 }
             }
 
-            // 2. Hero Title ("Cerita") + Subtitle + Mascot Red Panda on Branch (flush right)
+            // 2. Expanded Hero Header ("Cerita" + Large Red Panda on Tree Branch + Soft Foliage Canvas)
             item(key = "story_hero_mascot") {
-                Spacer(modifier = Modifier.height(14.dp))
-                Row(
+                Spacer(modifier = Modifier.height(6.dp))
+                Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(start = 22.dp, end = 6.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
+                        .height(164.dp)
                 ) {
-                    Column(modifier = Modifier.weight(1f)) {
+                    // Soft storybook tree trunk & lush layered green foliage behind/beside the branch
+                    Canvas(
+                        modifier = Modifier
+                            .fillMaxSize()
+                    ) {
+                        val w = size.width
+                        val h = size.height
+
+                        // Soft sunlit foliage canopy clusters on the right
+                        drawCircle(
+                            color = Color(0xFFE8F5E9),
+                            radius = 66.dp.toPx(),
+                            center = Offset(w - 58.dp.toPx(), h * 0.42f)
+                        )
+                        drawCircle(
+                            color = Color(0xFFC8E6C9).copy(alpha = 0.72f),
+                            radius = 48.dp.toPx(),
+                            center = Offset(w - 118.dp.toPx(), h * 0.46f)
+                        )
+                        drawCircle(
+                            color = Color(0xFFA5D6A7).copy(alpha = 0.55f),
+                            radius = 38.dp.toPx(),
+                            center = Offset(w - 22.dp.toPx(), h * 0.28f)
+                        )
+                        drawCircle(
+                            color = Color(0xFF81C784).copy(alpha = 0.42f),
+                            radius = 28.dp.toPx(),
+                            center = Offset(w - 156.dp.toPx(), h * 0.36f)
+                        )
+
+                        // Warm tree trunk & extending branch silhouette anchoring to right edge
+                        val branchPath = Path().apply {
+                            moveTo(w + 6.dp.toPx(), h * 0.92f)
+                            quadraticTo(
+                                w - 26.dp.toPx(), h * 0.72f,
+                                w - 52.dp.toPx(), h * 0.66f
+                            )
+                            quadraticTo(
+                                w - 108.dp.toPx(), h * 0.58f,
+                                w - 168.dp.toPx(), h * 0.68f
+                            )
+                        }
+                        drawPath(
+                            path = branchPath,
+                            color = Color(0xFF8D5B3C).copy(alpha = 0.32f),
+                            style = Stroke(width = 12.dp.toPx(), cap = StrokeCap.Round)
+                        )
+                    }
+
+                    // Large Red Panda Lounging on Tree Branch (220dp x 140dp, flush right)
+                    Image(
+                        painter = painterResource(id = R.drawable.mascot_red_panda_branch),
+                        contentDescription = "Maskot Red Panda di Dahan Pohon",
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .offset(x = 4.dp, y = 2.dp)
+                            .width(220.dp)
+                            .height(140.dp)
+                    )
+
+                    // Left Title & Subtitle positioned slightly lower for airy hierarchy
+                    Column(
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .fillMaxWidth(0.56f)
+                            .padding(start = 22.dp, bottom = 6.dp)
+                    ) {
                         Text(
                             text = "Cerita",
                             fontFamily = NunitoFontFamily,
-                            fontSize = 30.sp,
+                            fontSize = 31.sp,
                             fontWeight = FontWeight.ExtraBold,
                             color = HaloEspresso
                         )
@@ -289,24 +359,16 @@ fun StoryListScreen(
                             fontFamily = NunitoFontFamily,
                             fontSize = 13.5.sp,
                             fontWeight = FontWeight.Medium,
-                            color = HaloMutedInk
+                            color = HaloMutedInk,
+                            lineHeight = 18.sp
                         )
                     }
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Image(
-                        painter = painterResource(id = R.drawable.mascot_red_panda_branch),
-                        contentDescription = "Maskot Red Panda di Dahan",
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier
-                            .width(152.dp)
-                            .height(98.dp)
-                    )
                 }
             }
 
-            // 3. White Pill Search Bar (Header -> Search Bar: 20.dp)
+            // 3. White Pill Search Bar (Header -> Search Bar: 18.dp)
             item(key = "story_search_bar") {
-                Spacer(modifier = Modifier.height(20.dp))
+                Spacer(modifier = Modifier.height(18.dp))
                 Surface(
                     shape = RoundedCornerShape(50),
                     color = Color.White,
