@@ -1,0 +1,22 @@
+{
+  "name": "HaloHanzi — Belajar Mandarin HSK 1-6",
+  "short_name": "HaloHanzi",
+  "description": "Aplikasi belajar Bahasa Mandarin HSK 1-6 interaktif dengan 275 Bab dan 419 Cerita ber-audio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#E53935",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
