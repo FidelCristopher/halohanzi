@@ -2,6 +2,7 @@ package com.example.chineselearning.ui.components
 
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
@@ -20,125 +21,82 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.chineselearning.R
 import com.example.chineselearning.data.model.PathNode
 import com.example.chineselearning.ui.theme.AppFontFamily
 import com.example.chineselearning.ui.theme.NunitoFontFamily
 import kotlin.math.cos
 import kotlin.math.sin
 
-val CobaltBlue = Color(0xFF4E62EA)
-val CobaltDark = Color(0xFF3A4CD4)
-val CobaltBlueLight = Color(0xFF6B7DF0)
-val LavenderCanvas = Color(0xFFF7F8FC)
-val PathRibbonLavender = Color(0xFFE4E7FB)
-val PromptCardLavender = Color(0xFFDDE2FC)
-val MascotYellow = Color(0xFFFFD84D)
-val MascotYellowDark = Color(0xFFF2BE22)
-val PastelPink = Color(0xFFF3B7F5)
-val InkDark = Color(0xFF181A2A)
-val MutedSlate = Color(0xFF7B819A)
-val BorderSubtle = Color(0xFFE5E7F0)
-val DashedSlotBorder = Color(0xFFC7CCE0)
+// HaloHanzi Brand Palette (Orange #FF7A1A -> Coral Red #F25444, Warm Cream #FFFDF6, Soft Peach #FFEBD6, Sunny Yellow #FFC933, Teal #25B5BD, Espresso #2E140B)
+val HaloOrange = Color(0xFFFF7A1A)
+val HaloCoral = Color(0xFFF25444)
+val HaloTeal = Color(0xFF25B5BD)
+val CobaltBlue = HaloOrange
+val CobaltDark = HaloCoral
+val CobaltBlueLight = Color(0xFFFF9640)
+val LavenderCanvas = Color(0xFFFFFDF6)
+val PathRibbonLavender = Color(0xFFFFEBD6)
+val PromptCardLavender = Color(0xFFFFF0DE)
+val MascotYellow = Color(0xFFFFC933)
+val MascotYellowDark = Color(0xFFE5A910)
+val PastelPink = HaloTeal
+val InkDark = Color(0xFF2E140B)
+val MutedSlate = Color(0xFF7D655A)
+val BorderSubtle = Color(0xFFF2E2D2)
+val DashedSlotBorder = Color(0xFFDDC5AE)
 
 val CLEAN_PATH_X_FRACTIONS = listOf(0.68f, 0.56f, 0.34f, 0.42f, 0.64f, 0.48f, 0.36f, 0.54f)
 val CLEAN_NODE_ROW_HEIGHT = 104.dp
 
 /**
- * Cute yellow rounded mascot with pink beret (1-to-1 reference.webp).
+ * HaloHanzi Storybook Red Panda Mascot (loads R.drawable.mascot_red_panda).
+ */
+@Composable
+fun RedPandaMascot(
+    modifier: Modifier = Modifier,
+    size: Dp = 64.dp
+) {
+    Box(
+        modifier = modifier
+            .size(size)
+            .shadow(4.dp, CircleShape)
+            .clip(CircleShape)
+            .background(Color.White)
+            .border(2.dp, Color.White, CircleShape),
+        contentAlignment = Alignment.Center
+    ) {
+        Image(
+            painter = painterResource(id = R.drawable.mascot_red_panda),
+            contentDescription = "Maskot HaloHanzi",
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.fillMaxSize()
+        )
+    }
+}
+
+/**
+ * Alias kept for backward compatibility — delegates directly to [RedPandaMascot].
  */
 @Composable
 fun PipMascot(
     modifier: Modifier = Modifier,
     size: Dp = 64.dp
 ) {
-    Canvas(modifier = modifier.size(size)) {
-        val w = this.size.width
-        val h = this.size.height
-
-        // Soft ground shadow
-        drawOval(
-            color = Color(0x1814182B),
-            topLeft = Offset(w * 0.18f, h * 0.88f),
-            size = Size(w * 0.64f, h * 0.12f)
-        )
-
-        // Yellow rounded body
-        drawRoundRect(
-            color = MascotYellow,
-            topLeft = Offset(w * 0.12f, h * 0.18f),
-            size = Size(w * 0.76f, h * 0.74f),
-            cornerRadius = CornerRadius(w * 0.28f, w * 0.28f)
-        )
-
-        // Subtle warm bottom shading
-        drawRoundRect(
-            color = MascotYellowDark.copy(alpha = 0.28f),
-            topLeft = Offset(w * 0.14f, h * 0.74f),
-            size = Size(w * 0.72f, h * 0.16f),
-            cornerRadius = CornerRadius(w * 0.2f, w * 0.2f)
-        )
-
-        // Pink beret on top
-        drawOval(
-            color = PastelPink,
-            topLeft = Offset(w * 0.26f, h * 0.06f),
-            size = Size(w * 0.50f, h * 0.22f)
-        )
-        drawCircle(
-            color = Color(0xFFE98BC3),
-            radius = w * 0.045f,
-            center = Offset(w * 0.52f, h * 0.06f)
-        )
-
-        // Rosy cheeks
-        drawCircle(
-            color = Color(0xFFFF9E80).copy(alpha = 0.55f),
-            radius = w * 0.065f,
-            center = Offset(w * 0.26f, h * 0.58f)
-        )
-        drawCircle(
-            color = Color(0xFFFF9E80).copy(alpha = 0.55f),
-            radius = w * 0.065f,
-            center = Offset(w * 0.74f, h * 0.58f)
-        )
-
-        // Expressive eyes
-        val leftEye = Offset(w * 0.37f, h * 0.48f)
-        val rightEye = Offset(w * 0.63f, h * 0.48f)
-        drawOval(
-            color = InkDark,
-            topLeft = Offset(leftEye.x - w * 0.045f, leftEye.y - h * 0.065f),
-            size = Size(w * 0.09f, h * 0.13f)
-        )
-        drawOval(
-            color = InkDark,
-            topLeft = Offset(rightEye.x - w * 0.045f, rightEye.y - h * 0.065f),
-            size = Size(w * 0.09f, h * 0.13f)
-        )
-        // Eye highlights
-        drawCircle(Color.White, radius = w * 0.02f, center = Offset(leftEye.x - w * 0.015f, leftEye.y - h * 0.025f))
-        drawCircle(Color.White, radius = w * 0.02f, center = Offset(rightEye.x - w * 0.015f, rightEye.y - h * 0.025f))
-
-        // Happy smile
-        drawArc(
-            color = InkDark,
-            startAngle = 10f,
-            sweepAngle = 160f,
-            useCenter = true,
-            topLeft = Offset(w * 0.41f, h * 0.56f),
-            size = Size(w * 0.18f, h * 0.14f)
-        )
-    }
+    RedPandaMascot(modifier = modifier, size = size)
 }
 
 /**
@@ -214,12 +172,15 @@ fun CleanHeroHeader(
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = RoundedCornerShape(bottomStart = 32.dp, bottomEnd = 32.dp),
-        color = CobaltBlue,
+        color = Color.Transparent,
         shadowElevation = 6.dp
     ) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .background(
+                    Brush.linearGradient(listOf(HaloOrange, HaloCoral))
+                )
                 .statusBarsPadding()
                 .padding(horizontal = 20.dp, vertical = 14.dp)
         ) {
@@ -363,7 +324,7 @@ fun CleanHeroHeader(
                     Spacer(modifier = Modifier.height(6.dp))
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = PastelPink,
+                        color = HaloTeal,
                         modifier = Modifier.rotate(-6f)
                     ) {
                         Text(
@@ -371,7 +332,7 @@ fun CleanHeroHeader(
                             fontFamily = NunitoFontFamily,
                             fontSize = 11.sp,
                             fontWeight = FontWeight.ExtraBold,
-                            color = InkDark,
+                            color = Color.White,
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp)
                         )
                     }
@@ -436,11 +397,14 @@ fun CleanChapterBannerCard(
             .fillMaxWidth()
             .padding(horizontal = 20.dp, vertical = 8.dp),
         shape = RoundedCornerShape(24.dp),
-        color = CobaltBlue,
+        color = Color.Transparent,
         shadowElevation = 4.dp
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 18.dp, vertical = 14.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(Brush.linearGradient(listOf(HaloOrange, HaloCoral)))
+                .padding(horizontal = 18.dp, vertical = 14.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {

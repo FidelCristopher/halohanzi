@@ -256,27 +256,32 @@ fun HomeScreen(
                             modifier = Modifier.fillMaxSize()
                         )
 
-                        // PipMascot + Speech Bubble greeting on the left side of the first row
+                        // RedPandaMascot + compact Speech Bubble placed in safe open space (0% overlap with active gold node!)
+                        val mascotTopY = if (activeNodeIndex == 0 && visibleNodes.size >= 2) {
+                            CLEAN_NODE_ROW_HEIGHT + 18.dp
+                        } else {
+                            18.dp
+                        }
                         Row(
                             modifier = Modifier
-                                .offset(x = 20.dp, y = 26.dp),
-                            verticalAlignment = Alignment.Top,
+                                .offset(x = 14.dp, y = mascotTopY),
+                            verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            PipMascot(size = 64.dp)
+                            RedPandaMascot(size = 58.dp)
                             Surface(
-                                shape = RoundedCornerShape(16.dp),
+                                shape = RoundedCornerShape(14.dp),
                                 color = Color.White,
                                 shadowElevation = 3.dp,
                                 border = BorderStroke(1.dp, PathRibbonLavender)
                             ) {
                                 Text(
-                                    text = if (chapterIdx == 0) "Nǐ hǎo! Ayo mulai!" else "Bab ${chapterUnit.unitNumber}!",
+                                    text = if (chapterIdx == 0) "Nǐ hǎo!" else "Bab ${chapterUnit.unitNumber}!",
                                     fontFamily = NunitoFontFamily,
-                                    fontSize = 12.sp,
-                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 11.5.sp,
+                                    fontWeight = FontWeight.ExtraBold,
                                     color = InkDark,
-                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 )
                             }
                         }
