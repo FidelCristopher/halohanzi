@@ -4,17 +4,20 @@ import androidx.compose.ui.graphics.Color
 
 // HaloHanzi Warm Brand Tone Palette (Logo Rebrand: Orange, Coral, Sunny Yellow, Teal, Espresso, Warm Cream)
 val HaloOrange = Color(0xFFFF7A1A)             // Primary Halo Orange
-val HaloOrangeDark = Color(0xFFE5630A)         // Deeper Halo Orange for gradients/rims
+val HaloOrangeDark = Color(0xFFE06008)         // Deeper Halo Orange for gradients/rims
 val HaloCoralRed = Color(0xFFF25444)           // Vibrant Coral Red accent
 val HaloSunnyYellow = Color(0xFFFFC933)        // Sunny Yellow (stars, XP, streaks)
 val HaloSoftYellow = Color(0xFFFFEFB5)         // Active Nav Soft Yellow circle/oval pill
 val HaloTeal = Color(0xFF25B5BD)               // Fresh Teal Turquoise accent
 val HaloEspresso = Color(0xFF2E140B)           // Warm Espresso Dark Ink for headlines & Hanzi
 val HaloWarmCream = Color(0xFFFFFDF6)          // Warm Cream Canvas
+val HaloCreamCanvas = HaloWarmCream            // Exact Designer token alias
 val HaloSoftPeach = Color(0xFFFFEBD6)          // Soft Peach Path & container surface
+val HaloPeachPath = HaloSoftPeach              // Exact Designer token alias
 val HaloSoftPeachLight = Color(0xFFFFF5EA)     // Lighter warm peach tint
-val HaloWarmBorder = Color(0xFFF2E5D5)         // Warm subtle card hairline border
-val HaloMutedInk = Color(0xFF7A685E)           // Warm muted slate for subtitles & pinyin
+val HaloWarmBorder = Color(0xFFF0E4D7)         // Warm subtle card hairline border
+val HaloBorder = HaloWarmBorder                // Exact Designer token alias
+val HaloMutedInk = Color(0xFF7A6E67)           // Warm muted slate for subtitles & pinyin
 
 // Harmonized Semantic Aliases (automatically rebrands all screens to HaloHanzi Warm Brand Tone)
 val CobaltPrimary = HaloOrange                 // #FF7A1A

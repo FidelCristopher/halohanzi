@@ -35,7 +35,7 @@ import com.example.chineselearning.ui.theme.*
 private val ActiveSoftYellowBg = HaloSoftYellow      // #FFEFB5
 private val ActiveIconOrange = HaloOrange            // #FF7A1A
 private val ActiveLabelEspresso = HaloEspresso       // #2E140B
-private val InactiveSlateGray = Color(0xFF6B7280)    // Clean outline gray
+private val InactiveSlateGray = HaloMutedInk         // #7A6E67 warm outline gray
 
 data class NavTabItem(
     val title: String,
@@ -85,25 +85,25 @@ fun HaloHanziNavBar(
             .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 14.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating white pill surface (RoundedCornerShape(50)) with soft warm shadow
+        // Floating white pill surface (RoundedCornerShape(50), height 68.dp) with soft warm shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
+                .height(68.dp)
                 .shadow(
-                    elevation = 14.dp,
+                    elevation = 12.dp,
                     shape = RoundedCornerShape(50),
-                    spotColor = Color(0x1F2E140B),
-                    ambientColor = Color(0x102E140B)
+                    spotColor = Color(0x142E140B),
+                    ambientColor = Color(0x0D2E140B)
                 ),
             shape = RoundedCornerShape(50),
             color = Color.White,
-            border = BorderStroke(1.dp, HaloWarmBorder)
+            border = BorderStroke(1.dp, HaloBorder)
         ) {
             Row(
                 modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 6.dp, vertical = 6.dp)
-                    .height(62.dp),
+                    .fillMaxSize()
+                    .padding(horizontal = 6.dp, vertical = 5.dp),
                 horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -138,15 +138,15 @@ fun HaloHanziNavBar(
                         label = "navIconScale"
                     )
 
-                    // Active tab: soft yellow oval/circle (#FFEFB5) wrapping orange icon + bold espresso label
-                    // Inactive tabs: gray outline icon + gray label
+                    // Active tab: soft yellow circle/pill (#FFEFB5) wrapping orange icon + bold espresso label
+                    // Inactive tabs: warm gray outline icon (#7A6E67) + label
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center,
                         modifier = Modifier
                             .weight(1f)
                             .fillMaxHeight()
-                            .clip(RoundedCornerShape(28.dp))
+                            .clip(RoundedCornerShape(50))
                             .background(bgColor)
                             .clickable(
                                 interactionSource = interactionSource,
@@ -163,7 +163,7 @@ fun HaloHanziNavBar(
                                 contentDescription = tab.title,
                                 tint = iconTint,
                                 modifier = Modifier
-                                    .size(23.dp)
+                                    .size(22.dp)
                                     .scale(iconScale)
                             )
 
@@ -180,12 +180,12 @@ fun HaloHanziNavBar(
                             }
                         }
 
-                        Spacer(modifier = Modifier.height(3.dp))
+                        Spacer(modifier = Modifier.height(2.dp))
 
                         Text(
                             text = tab.title,
                             fontFamily = NunitoFontFamily,
-                            fontSize = 11.sp,
+                            fontSize = 10.sp,
                             fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Medium,
                             color = labelColor,
                             maxLines = 1,
