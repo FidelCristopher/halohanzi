@@ -1,10 +1,16 @@
 package com.example.chineselearning.ui.screens
 
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -85,6 +91,13 @@ fun HomeScreen(
         progress >= maxParts || it.isCompleted
     }
 
+    val activeChapterIdx by remember(currentUnits) {
+        derivedStateOf {
+            lazyListState.firstVisibleItemIndex.coerceIn(0, (currentUnits.size - 1).coerceAtLeast(0))
+        }
+    }
+    val activeStickyUnit = currentUnits.getOrNull(activeChapterIdx)
+
     val showScrollToTop by remember {
         derivedStateOf { lazyListState.firstVisibleItemIndex > 2 }
     }
@@ -94,14 +107,14 @@ fun HomeScreen(
             .fillMaxSize()
             .background(LavenderCanvas)
     ) {
-        LazyColumn(
-            state = lazyListState,
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = 136.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            // 1. Compact Clean Top Bar over Warm Cream canvas (no big hero box!)
-            item(key = "clean_compact_top_bar", contentType = "top_bar") {
+        Column(modifier = Modifier.fillMaxSize()) {
+            // 1. Constant Sticky Top Bar + Animated Compact Chapter Header (closes & reopens smoothly on chapter change!)
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(LavenderCanvas)
+                    .padding(bottom = 4.dp)
+            ) {
                 CleanCompactTopBar(
                     selectedHskLevel = selectedHskLevel,
                     xpScore = xpScore,
@@ -192,9 +205,50 @@ fun HomeScreen(
                         }
                     }
                 )
+
+                if (activeStickyUnit != null) {
+                    AnimatedContent(
+                        targetState = activeStickyUnit,
+                        transitionSpec = {
+                            (expandVertically(
+                                expandFrom = Alignment.CenterVertically,
+                                animationSpec = tween(220, easing = FastOutSlowInEasing)
+                            ) + fadeIn(animationSpec = tween(200))) togetherWith
+                                (shrinkVertically(
+                                    shrinkTowards = Alignment.CenterVertically,
+                                    animationSpec = tween(200, easing = FastOutSlowInEasing)
+                                ) + fadeOut(animationSpec = tween(160)))
+                        },
+                        label = "stickyChapterHeaderAnim"
+                    ) { unit ->
+                        val uNodes = remember(unit.unitNumber) {
+                            unit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
+                        }
+                        val uCompleted = uNodes.count { node ->
+                            val maxP = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                            val p = LearningRepository.stageProgress[node.id] ?: if (node.isCompleted) maxP else 0
+                            p >= maxP
+                        }
+                        CleanStickyChapterHeader(
+                            unitNumber = unit.unitNumber,
+                            hskLevel = selectedHskLevel,
+                            title = unit.bannerTitle,
+                            completedCount = uCompleted,
+                            totalCount = uNodes.size.coerceAtLeast(1)
+                        )
+                    }
+                }
             }
 
-            // 2. Clean Winding Path Sections for every chapter
+            // 2. Scrollable Clean Winding Path Sections for every chapter (index 0 = Bab 1, so firstVisibleItemIndex tracks active chapter 100% accurately!)
+            LazyColumn(
+                state = lazyListState,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .weight(1f),
+                contentPadding = PaddingValues(bottom = 136.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
             itemsIndexed(
                 items = currentUnits,
                 key = { _, unit -> "clean_chapter_${unit.unitNumber}" },
@@ -392,8 +446,9 @@ fun HomeScreen(
                 }
             }
         }
+        }
 
-        // 3. Floating Scroll-to-Top FAB in Cobalt Blue
+        // 3. Floating Scroll-to-Top FAB in Halo Orange
         AnimatedVisibility(
             visible = showScrollToTop,
             enter = fadeIn() + scaleIn(),
