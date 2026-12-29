@@ -42,7 +42,10 @@ import com.example.chineselearning.data.model.Lesson
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.CleanAwningPromptCard
 import com.example.chineselearning.ui.components.CobaltBlue
+import com.example.chineselearning.ui.components.HaloOrange
+import com.example.chineselearning.ui.components.HaloTeal
 import com.example.chineselearning.ui.components.HaloHanziAnswerBadge
 import com.example.chineselearning.ui.components.HaloHanziExerciseProgressBar
 import com.example.chineselearning.ui.components.HaloHanziMotionSpecs
@@ -786,53 +789,70 @@ fun LessonExerciseScreen(
                 }
             }
 
+            // Clean Uppercase Subtitle + Big Bold Exercise Instruction Title (1-to-1 reference style, HaloHanzi tone)
+            Text(
+                text = "BAGIAN $partNumber · ${lesson.title.uppercase()}",
+                fontFamily = NunitoFontFamily,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.Bold,
+                letterSpacing = 1.sp,
+                color = HaloOrange,
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(modifier = Modifier.height(4.dp))
+
             // Exercise Title
             if (exercise.title.startsWith("Lengkapi percakapan dengan")) {
                 val annotatedTitle = buildAnnotatedString {
-                    withStyle(SpanStyle(color = DeepNavy, fontWeight = FontWeight.Bold, fontSize = 21.sp)) {
+                    withStyle(SpanStyle(color = InkDark, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)) {
                         append("Lengkapi percakapan dengan\n")
                     }
-                    withStyle(SpanStyle(color = Color(0xFF7C4DFF), fontWeight = FontWeight.Bold, fontSize = 21.sp)) {
+                    withStyle(SpanStyle(color = HaloOrange, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)) {
                         append("semua kata")
                     }
                 }
                 Text(
                     text = annotatedTitle,
-                    lineHeight = 27.sp,
+                    fontFamily = NunitoFontFamily,
+                    lineHeight = 30.sp,
                     modifier = Modifier.fillMaxWidth()
                 )
             } else if (exercise.title.startsWith("Buat kalimat menggunakan")) {
                 val annotatedTitle = buildAnnotatedString {
-                    withStyle(SpanStyle(color = DeepNavy, fontWeight = FontWeight.Bold, fontSize = 21.sp)) {
+                    withStyle(SpanStyle(color = InkDark, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)) {
                         append("Buat kalimat menggunakan\n")
                     }
-                    withStyle(SpanStyle(color = Color(0xFF7C4DFF), fontWeight = FontWeight.Bold, fontSize = 21.sp)) {
+                    withStyle(SpanStyle(color = HaloOrange, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)) {
                         append("semua kata ")
                     }
-                    withStyle(SpanStyle(color = DeepNavy, fontWeight = FontWeight.Bold, fontSize = 21.sp)) {
+                    withStyle(SpanStyle(color = InkDark, fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)) {
                         append("berdasarkan\ngambar")
                     }
                 }
                 Text(
                     text = annotatedTitle,
-                    lineHeight = 27.sp,
+                    fontFamily = NunitoFontFamily,
+                    lineHeight = 30.sp,
                     modifier = Modifier.fillMaxWidth()
                 )
             } else if (exercise.title.startsWith("Kamu sudah bekerja")) {
                 Text(
                     text = exercise.title,
-                    fontSize = 17.5.sp,
-                    fontWeight = FontWeight.Normal,
-                    color = DeepNavy,
-                    lineHeight = 25.sp,
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = InkDark,
+                    lineHeight = 27.sp,
                     modifier = Modifier.fillMaxWidth().padding(bottom = 12.dp)
                 )
             } else {
                 Text(
                     text = exercise.title,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = DeepNavy,
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 25.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = InkDark,
+                    lineHeight = 30.sp,
                     modifier = Modifier.fillMaxWidth()
                 )
             }
@@ -841,7 +861,15 @@ fun LessonExerciseScreen(
 
             // EXERCISE TYPE 1: PILIH GAMBAR YANG BENAR
             if (exercise.type == ExerciseType.PICTURE_CHOICE) {
-                // Word prompt with speaker button
+                // Storybook Awning Prompt Card with RedPandaMascot + Teal Audio Button + Hanzi/Pinyin
+                CleanAwningPromptCard(
+                    hanzi = exercise.targetHanzi.ifBlank { exercise.audioToSpeak },
+                    pinyin = exercise.targetPinyin,
+                    onSpeakClick = { ttsManager?.speak(exercise.audioToSpeak) }
+                )
+                Spacer(modifier = Modifier.height(12.dp))
+                // Legacy compact prompt row hidden — replaced cleanly by CleanAwningPromptCard above
+                if (false) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically
@@ -850,7 +878,7 @@ fun LessonExerciseScreen(
                         modifier = Modifier
                             .size(48.dp)
                             .clip(RoundedCornerShape(14.dp))
-                            .background(LeafGreenBright)
+                            .background(HaloTeal)
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
@@ -875,8 +903,9 @@ fun LessonExerciseScreen(
                         ttsManager = ttsManager
                     )
                 }
+                }
 
-                Spacer(modifier = Modifier.height(24.dp))
+                Spacer(modifier = Modifier.height(6.dp))
 
                 // 2x2 Picture Grid with Bouncy feedback
                 Column(

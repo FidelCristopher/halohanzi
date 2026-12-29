@@ -210,14 +210,20 @@ fun HomeScreen(
                     AnimatedContent(
                         targetState = activeStickyUnit,
                         transitionSpec = {
-                            (expandVertically(
+                            (scaleIn(
+                                initialScale = 0.80f,
+                                animationSpec = tween(240, delayMillis = 120, easing = FastOutSlowInEasing)
+                            ) + expandVertically(
                                 expandFrom = Alignment.CenterVertically,
-                                animationSpec = tween(220, easing = FastOutSlowInEasing)
-                            ) + fadeIn(animationSpec = tween(200))) togetherWith
-                                (shrinkVertically(
+                                animationSpec = tween(240, delayMillis = 120)
+                            ) + fadeIn(animationSpec = tween(200, delayMillis = 120))) togetherWith
+                                (scaleOut(
+                                    targetScale = 0.80f,
+                                    animationSpec = tween(160)
+                                ) + shrinkVertically(
                                     shrinkTowards = Alignment.CenterVertically,
-                                    animationSpec = tween(200, easing = FastOutSlowInEasing)
-                                ) + fadeOut(animationSpec = tween(160)))
+                                    animationSpec = tween(160)
+                                ) + fadeOut(animationSpec = tween(140)))
                         },
                         label = "stickyChapterHeaderAnim"
                     ) { unit ->
@@ -278,13 +284,7 @@ fun HomeScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    Spacer(modifier = Modifier.height(if (chapterIdx == 0) 4.dp else 14.dp))
-                    CleanChapterPillHeader(
-                        unitNumber = chapterUnit.unitNumber,
-                        title = chapterUnit.bannerTitle,
-                        completedCount = chapterCompleted,
-                        totalCount = visibleNodes.size.coerceAtLeast(1)
-                    )
+                    Spacer(modifier = Modifier.height(if (chapterIdx == 0) 6.dp else 16.dp))
 
                     val totalHeight = CLEAN_NODE_ROW_HEIGHT * visibleNodes.size.coerceAtLeast(1)
                     val density = LocalDensity.current
