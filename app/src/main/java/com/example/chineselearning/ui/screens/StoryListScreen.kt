@@ -2,7 +2,6 @@ package com.example.chineselearning.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
-import androidx.compose.animation.core.spring
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
@@ -22,13 +21,13 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowForward
-import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.KeyboardArrowUp
+import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.KeyboardArrowUp
+import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.runtime.saveable.rememberSaveable
-import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -40,14 +39,31 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.data.model.Story
 import com.example.chineselearning.data.repository.LearningRepository
-import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.theme.*
+import kotlinx.coroutines.launch
+
+private data class HskFilterMeta(
+    val label: String,
+    val dotColor: Color,
+    val badgeEmoji: String
+)
+
+private val HSK_FILTER_ITEMS = listOf(
+    HskFilterMeta("Semua", HaloOrange, "📚"),
+    HskFilterMeta("HSK 1", HaloTeal, "🌱"),
+    HskFilterMeta("HSK 2", HaloSunnyYellow, "☀️"),
+    HskFilterMeta("HSK 3", HaloCoralRed, "🔥"),
+    HskFilterMeta("HSK 4", Color(0xFF7E22CE), "🚀"),
+    HskFilterMeta("HSK 5", Color(0xFF0284C7), "⭐"),
+    HskFilterMeta("HSK 6", Color(0xFF15803D), "👑")
+)
 
 @Composable
 fun StoryListScreen(
@@ -62,21 +78,10 @@ fun StoryListScreen(
 ) {
     val coroutineScope = rememberCoroutineScope()
     val allStories = LearningRepository.stories
-
-    val hskLevels = listOf("Semua", "HSK 1", "HSK 2", "HSK 3")
-
-    val categories = remember(allStories) {
-        val topicList = mutableListOf("Semua Topik")
-        allStories.forEach { story ->
-            val primaryCategory = story.category.split("&").firstOrNull()?.trim() ?: story.category
-            if (primaryCategory.isNotEmpty() && !topicList.contains(primaryCategory)) {
-                topicList.add(primaryCategory)
-            }
-        }
-        topicList
+    val totalXp = remember(LearningRepository.stageProgress.size) {
+        (LearningRepository.stageProgress.values.sum() * 50).coerceAtLeast(120)
     }
 
-    // Filtered Stories calculation
     val filteredStories = remember(selectedHskFilter, selectedCategoryFilter, searchQuery, allStories) {
         allStories.filter { story ->
             val matchesHsk = when (selectedHskFilter) {
@@ -91,853 +96,634 @@ fun StoryListScreen(
                 true
             } else {
                 story.titleHanzi.contains(searchQuery, ignoreCase = true) ||
-                        story.titlePinyin.contains(searchQuery, ignoreCase = true) ||
-                        story.titleTranslation.contains(searchQuery, ignoreCase = true) ||
-                        story.description.contains(searchQuery, ignoreCase = true)
+                    story.titlePinyin.contains(searchQuery, ignoreCase = true) ||
+                    story.titleTranslation.contains(searchQuery, ignoreCase = true) ||
+                    story.description.contains(searchQuery, ignoreCase = true) ||
+                    story.category.contains(searchQuery, ignoreCase = true)
             }
-
             matchesHsk && matchesCategory && matchesSearch
         }
     }
 
-    // Scroll to top indicator when user has scrolled past item index 2
+    val storyRows = remember(filteredStories) { filteredStories.chunked(2) }
     val showScrollToTop by remember {
-        derivedStateOf {
-            lazyListState.firstVisibleItemIndex > 2
-        }
+        derivedStateOf { lazyListState.firstVisibleItemIndex > 2 }
     }
 
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(BotanicalCanvas)
+            .background(HaloCreamCanvas)
     ) {
-        BotanicalSkyBackdrop(
+        // Soft Warm Sky/Cream Top Ambient Gradient
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(320.dp)
-                .align(Alignment.TopCenter)
+                .height(270.dp)
+                .background(
+                    Brush.verticalGradient(
+                        colorStops = arrayOf(
+                            0.0f to Color(0xFFFFEBD6),
+                            0.45f to Color(0xFFFFF6EB),
+                            1.0f to HaloCreamCanvas
+                        )
+                    )
+                )
         )
 
         LazyColumn(
             state = lazyListState,
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(
-                start = 16.dp,
-                end = 16.dp,
-                top = 16.dp,
-                bottom = 100.dp // Accommodate floating bottom navigation bar
-            ),
+            modifier = Modifier
+                .fillMaxSize()
+                .statusBarsPadding(),
+            contentPadding = PaddingValues(bottom = 124.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-        // --- 1. HERO HEADER SECTION ---
-        item(key = "header_title") {
-            Text(
-                text = "Pustaka Cerita Mandarin",
-                fontFamily = AppFontFamily,
-                fontSize = 24.sp,
-                fontWeight = FontWeight.ExtraBold,
-                color = DeepNavy,
-                modifier = Modifier
-                    .statusBarsPadding()
-                    .padding(top = 4.dp, bottom = 4.dp)
-            )
-        }
-
-        // --- 2. SEARCH BAR ---
-        item(key = "header_search") {
-            StorySearchBar(
-                query = searchQuery,
-                onQueryChange = {
-                    onSearchQueryChange(it)
-                    coroutineScope.launch {
-                        lazyListState.scrollToItem(0)
-                    }
-                },
-                onClearQuery = {
-                    onSearchQueryChange("")
-                    coroutineScope.launch {
-                        lazyListState.scrollToItem(0)
-                    }
-                }
-            )
-        }
-
-        // --- 3. HSK LEVEL FILTER TABS ---
-        item(key = "header_hsk_filter") {
-            Column(modifier = Modifier.fillMaxWidth()) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Text(
-                        text = "Pilih Tingkat Kemampuan (HSK):",
-                        fontFamily = AppFontFamily,
-                        fontSize = 13.5.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = DeepNavy
-                    )
-                    if (selectedHskFilter != "Semua" || selectedCategoryFilter != "Semua Topik" || searchQuery.isNotEmpty()) {
-                        Text(
-                            text = "Reset Filter",
-                            fontFamily = AppFontFamily,
-                            fontSize = 12.sp,
-                            fontWeight = FontWeight.SemiBold,
-                            color = HanziGreenDark,
-                            modifier = Modifier
-                                .clickable {
-                                    onHskFilterChange("Semua")
-                                    onCategoryFilterChange("Semua Topik")
-                                    onSearchQueryChange("")
-                                    coroutineScope.launch {
-                                        lazyListState.scrollToItem(0)
-                                    }
-                                }
-                                .padding(4.dp)
-                        )
-                    }
-                }
-
-                Spacer(modifier = Modifier.height(8.dp))
-
+            // 1. Top Status Pill Row (Level + Progress | XP + ID/中文)
+            item(key = "story_top_status") {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        .padding(horizontal = 16.dp)
+                        .padding(top = 10.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    hskLevels.forEach { level ->
-                        val count = if (level == "Semua") {
-                            allStories.size
-                        } else {
-                            allStories.count { it.level.equals(level, ignoreCase = true) }
-                        }
-                        val isSelected = selectedHskFilter == level
-
-                        HskLevelFilterChip(
-                            label = level,
-                            count = count,
-                            isSelected = isSelected,
-                            onSelect = {
-                                if (selectedHskFilter != level) {
-                                    onHskFilterChange(level)
-                                    coroutineScope.launch {
-                                        lazyListState.scrollToItem(0)
-                                    }
-                                }
-                            }
-                        )
-                    }
-                }
-            }
-        }
-
-        // --- 4. TOPIC / CATEGORY CHIPS ---
-        item(key = "header_topic_filter") {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                categories.forEach { category ->
-                    val isSelected = selectedCategoryFilter == category
-                    TopicFilterChip(
-                        title = category,
-                        isSelected = isSelected,
-                        onSelect = {
-                            if (selectedCategoryFilter != category) {
-                                onCategoryFilterChange(category)
-                                coroutineScope.launch {
-                                    lazyListState.scrollToItem(0)
-                                }
-                            }
-                        }
-                    )
-                }
-            }
-        }
-
-        // --- 5. RESULT COUNT HEADER ---
-        item(key = "header_result_count") {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Text(
-                    text = "Daftar Cerita (${filteredStories.size})",
-                    fontFamily = AppFontFamily,
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = DeepNavy
-                )
-                if (selectedHskFilter != "Semua") {
+                    // Left: HSK Level pill + mini orange progress bar
                     Surface(
-                        color = PastelYellow,
-                        border = BorderStroke(1.dp, PastelYellowBorder),
-                        shape = RoundedCornerShape(12.dp)
+                        shape = RoundedCornerShape(50),
+                        color = Color.White,
+                        border = BorderStroke(1.dp, HaloBorder),
+                        shadowElevation = 2.dp
                     ) {
-                        Text(
-                            text = "Filter: $selectedHskFilter",
-                            fontFamily = AppFontFamily,
-                            fontSize = 11.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = PastelYellowText,
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
-                        )
-                    }
-                }
-            }
-        }
-
-        // --- 6. STORY CARDS OR EMPTY STATE ---
-        if (filteredStories.isEmpty()) {
-            item(key = "empty_state") {
-                StoryEmptyState(
-                    selectedHsk = selectedHskFilter,
-                    selectedCategory = selectedCategoryFilter,
-                    searchQuery = searchQuery,
-                    onResetFilter = {
-                        onHskFilterChange("Semua")
-                        onCategoryFilterChange("Semua Topik")
-                        onSearchQueryChange("")
-                        coroutineScope.launch {
-                            lazyListState.scrollToItem(0)
-                        }
-                    }
-                )
-            }
-        } else {
-            items(filteredStories, key = { "story_${it.id}" }) { story ->
-                ModernStoryCard(
-                    story = story,
-                    onCardClick = { onSelectStory(story) }
-                )
-            }
-        }
-    }
-
-    // Floating small scroll-to-top button
-    AnimatedVisibility(
-        visible = showScrollToTop,
-        enter = fadeIn() + scaleIn(),
-        exit = fadeOut() + scaleOut(),
-        modifier = Modifier
-            .align(Alignment.BottomEnd)
-            .padding(end = 20.dp, bottom = 135.dp)
-    ) {
-        FloatingActionButton(
-            onClick = {
-                coroutineScope.launch {
-                    lazyListState.animateScrollToItem(0)
-                }
-            },
-            modifier = Modifier.size(46.dp),
-            shape = CircleShape,
-            containerColor = OceanDeepNav,
-            contentColor = Color.White,
-            elevation = FloatingActionButtonDefaults.elevation(
-                defaultElevation = 6.dp,
-                pressedElevation = 8.dp
-            )
-        ) {
-            Icon(
-                imageVector = Icons.Default.KeyboardArrowUp,
-                contentDescription = "Scroll ke Atas",
-                modifier = Modifier.size(24.dp)
-            )
-        }
-    }
-}
-}
-
-// -------------------------------------------------------------
-// SUB-COMPONENTS: SEARCH BAR
-// -------------------------------------------------------------
-@Composable
-private fun StorySearchBar(
-    query: String,
-    onQueryChange: (String) -> Unit,
-    onClearQuery: () -> Unit
-) {
-    Surface(
-        modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(16.dp),
-        color = Color.White,
-        border = BorderStroke(1.dp, BorderGray),
-        shadowElevation = 1.dp
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 14.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Icon(
-                painter = painterResource(R.drawable.ic_story_search),
-                contentDescription = "Search",
-                tint = SlateGray,
-                modifier = Modifier.size(18.dp)
-            )
-
-            Spacer(modifier = Modifier.width(10.dp))
-
-            Box(modifier = Modifier.weight(1f)) {
-                if (query.isEmpty()) {
-                    Text(
-                        text = "Cari judul cerita, pinyin, atau topik...",
-                        fontFamily = AppFontFamily,
-                        fontSize = 13.5.sp,
-                        color = SlateGray.copy(alpha = 0.7f)
-                    )
-                }
-                BasicTextField(
-                    value = query,
-                    onValueChange = onQueryChange,
-                    singleLine = true,
-                    textStyle = TextStyle(
-                        fontFamily = AppFontFamily,
-                        fontSize = 13.5.sp,
-                        color = DeepNavy,
-                        fontWeight = FontWeight.Medium
-                    ),
-                    cursorBrush = SolidColor(HanziGreenDark),
-                    modifier = Modifier.fillMaxWidth()
-                )
-            }
-
-            if (query.isNotEmpty()) {
-                Spacer(modifier = Modifier.width(6.dp))
-                Icon(
-                    imageVector = Icons.Default.Close,
-                    contentDescription = "Clear",
-                    tint = SlateGray,
-                    modifier = Modifier
-                        .size(18.dp)
-                        .clickable { onClearQuery() }
-                )
-            }
-        }
-    }
-}
-
-// -------------------------------------------------------------
-// SUB-COMPONENTS: HSK LEVEL FILTER CHIP
-// -------------------------------------------------------------
-@Composable
-private fun HskLevelFilterChip(
-    label: String,
-    count: Int,
-    isSelected: Boolean,
-    onSelect: () -> Unit
-) {
-    val backgroundColor by animateColorAsState(
-        targetValue = if (isSelected) OceanDeepNav else BotanicalSurface,
-        animationSpec = spring(),
-        label = "chipBg"
-    )
-    val contentColor by animateColorAsState(
-        targetValue = if (isSelected) Color.White else DeepNavy,
-        label = "chipContent"
-    )
-    val borderColor = if (isSelected) OceanDeepNav else OceanNavBorder
-
-    Surface(
-        onClick = onSelect,
-        shape = RoundedCornerShape(14.dp),
-        color = backgroundColor,
-        border = BorderStroke(1.2.dp, borderColor)
-    ) {
-        Row(
-            modifier = Modifier.padding(horizontal = 14.dp, vertical = 9.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Icon(
-                painter = painterResource(R.drawable.ic_story_level_badge),
-                contentDescription = null,
-                tint = contentColor,
-                modifier = Modifier.size(14.dp)
-            )
-            Spacer(modifier = Modifier.width(6.dp))
-            Text(
-                text = label,
-                fontFamily = AppFontFamily,
-                fontSize = 13.sp,
-                fontWeight = if (isSelected) FontWeight.Bold else FontWeight.SemiBold,
-                color = contentColor
-            )
-            Spacer(modifier = Modifier.width(6.dp))
-            // Pill count
-            Surface(
-                shape = CircleShape,
-                color = if (isSelected) Color.White.copy(alpha = 0.2f) else LightSlate
-            ) {
-                Text(
-                    text = count.toString(),
-                    fontFamily = AppFontFamily,
-                    fontSize = 11.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = if (isSelected) Color.White else SlateGray,
-                    modifier = Modifier.padding(horizontal = 7.dp, vertical = 1.dp)
-                )
-            }
-        }
-    }
-}
-
-// -------------------------------------------------------------
-// SUB-COMPONENTS: TOPIC FILTER CHIP
-// -------------------------------------------------------------
-@Composable
-private fun TopicFilterChip(
-    title: String,
-    isSelected: Boolean,
-    onSelect: () -> Unit
-) {
-    val backgroundColor = if (isSelected) PastelPink else Color.White
-    val contentColor = if (isSelected) PastelPinkText else SlateGray
-    val borderColor = if (isSelected) PastelPinkBorder else BorderGray
-
-    Surface(
-        onClick = onSelect,
-        shape = RoundedCornerShape(20.dp),
-        color = backgroundColor,
-        border = BorderStroke(1.dp, borderColor)
-    ) {
-        Text(
-            text = title,
-            fontFamily = AppFontFamily,
-            fontSize = 12.sp,
-            fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
-            color = contentColor,
-            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
-        )
-    }
-}
-
-// -------------------------------------------------------------
-// SUB-COMPONENTS: MODERN STORY CARD
-// -------------------------------------------------------------
-@Composable
-private fun ModernStoryCard(
-    story: Story,
-    onCardClick: () -> Unit
-) {
-    Card(
-        onClick = onCardClick,
-        shape = RoundedCornerShape(22.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, OceanNavBorder),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
-        modifier = Modifier.fillMaxWidth()
-    ) {
-        Column(modifier = Modifier.fillMaxWidth()) {
-            // --- TOP BANNER VISUAL (140dp) ---
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(140.dp)
-                    .clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp))
-            ) {
-                if (story.coverImageRes != 0) {
-                    Image(
-                        painter = painterResource(story.coverImageRes),
-                        contentDescription = story.titleHanzi,
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize()
-                    )
-
-                    // Scrim gradient for text contrast
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .background(
-                                Brush.verticalGradient(
-                                    colors = listOf(
-                                        Color.Black.copy(alpha = 0.55f),
-                                        Color.Transparent,
-                                        Color.Black.copy(alpha = 0.65f)
-                                    )
-                                )
-                            )
-                    )
-                } else {
-                    // Stylized Chinese Calligraphic Art Banner (Zero Emoji)
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .background(
-                                Brush.horizontalGradient(
-                                    colors = listOf(
-                                        Color(0xFF0A3854),
-                                        OceanDeepNav,
-                                        OceanAccent
-                                    )
-                                )
-                            )
-                    ) {
-                        // Watermark Hanzi Characters in Background
-                        Text(
-                            text = story.titleHanzi.take(3),
-                            fontFamily = KaiTiFontFamily,
-                            fontSize = 76.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = Color.White.copy(alpha = 0.15f),
-                            modifier = Modifier
-                                .align(Alignment.CenterEnd)
-                                .offset(x = 10.dp)
-                        )
-
-                        // Traditional Seal Emblem Badge on the left
                         Row(
-                            modifier = Modifier
-                                .align(Alignment.CenterStart)
-                                .padding(start = 18.dp),
-                            verticalAlignment = Alignment.CenterVertically
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            Surface(
-                                shape = RoundedCornerShape(10.dp),
-                                color = Color.White.copy(alpha = 0.2f),
-                                border = BorderStroke(1.5.dp, Color.White.copy(alpha = 0.5f))
+                            Box(
+                                modifier = Modifier
+                                    .size(24.dp)
+                                    .clip(CircleShape)
+                                    .background(HaloSunnyYellow),
+                                contentAlignment = Alignment.Center
                             ) {
                                 Text(
-                                    text = story.titleHanzi.firstOrNull()?.toString() ?: "文",
-                                    fontFamily = KaiTiFontFamily,
-                                    fontSize = 28.sp,
-                                    fontWeight = FontWeight.Bold,
-                                    color = Color.White,
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
+                                    text = "1",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = HaloEspresso
                                 )
                             }
-                            Spacer(modifier = Modifier.width(12.dp))
-                            Column {
+                            Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                                 Text(
-                                    text = story.titleHanzi,
-                                    fontFamily = KaiTiFontFamily,
-                                    fontSize = 20.sp,
-                                    fontWeight = FontWeight.Bold,
-                                    color = Color.White
+                                    text = if (selectedHskFilter == "Semua") "HSK 1–3" else selectedHskFilter,
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 11.5.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = HaloEspresso
                                 )
+                                Box(
+                                    modifier = Modifier
+                                        .width(56.dp)
+                                        .height(5.dp)
+                                        .clip(RoundedCornerShape(50))
+                                        .background(HaloPeachPath)
+                                ) {
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxWidth(0.45f)
+                                            .fillMaxHeight()
+                                            .clip(RoundedCornerShape(50))
+                                            .background(HaloOrange)
+                                    )
+                                }
                             }
                         }
                     }
-                }
 
-                // --- TOP OVERLAYS ON BANNER ---
-                // Top-Left: HSK Level Pill (Pastel Tonal Badge per HSK)
-                val (hskBg, hskText, hskBorder) = when {
-                    story.level.contains("1") -> Triple(PastelMint, PastelMintText, PastelMintBorder)
-                    story.level.contains("2") -> Triple(PastelCream, PastelCreamText, PastelCreamBorder)
-                    else -> Triple(PastelLavender, PastelLavenderText, PastelLavenderBorder)
-                }
-                Surface(
-                    color = hskBg,
-                    shape = RoundedCornerShape(10.dp),
-                    border = BorderStroke(1.dp, hskBorder),
-                    modifier = Modifier
-                        .align(Alignment.TopStart)
-                        .padding(12.dp)
-                ) {
+                    // Right: XP Pill + Language Pill
                     Row(
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_story_level_badge),
-                            contentDescription = null,
-                            tint = hskText,
-                            modifier = Modifier.size(11.dp)
-                        )
-                        Spacer(modifier = Modifier.width(4.dp))
-                        Text(
-                            text = story.level,
-                            fontFamily = AppFontFamily,
-                            fontSize = 11.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = hskText
-                        )
-                    }
-                }
-
-                // Top-Right: Category Tag
-                Surface(
-                    color = Color.Black.copy(alpha = 0.6f),
-                    shape = RoundedCornerShape(10.dp),
-                    modifier = Modifier
-                        .align(Alignment.TopEnd)
-                        .padding(12.dp)
-                ) {
-                    Text(
-                        text = story.category,
-                        fontFamily = AppFontFamily,
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Medium,
-                        color = Color.White,
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                    )
-                }
-
-                // Bottom-Right: Estimated Read Time
-                Surface(
-                    color = Color.Black.copy(alpha = 0.6f),
-                    shape = RoundedCornerShape(10.dp),
-                    modifier = Modifier
-                        .align(Alignment.BottomEnd)
-                        .padding(12.dp)
-                ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Icon(
-                            painter = painterResource(R.drawable.ic_story_timer),
-                            contentDescription = null,
-                            tint = Color.White,
-                            modifier = Modifier.size(12.dp)
-                        )
-                        Spacer(modifier = Modifier.width(4.dp))
-                        Text(
-                            text = "${story.estimatedReadMinutes} mnt baca",
-                            fontFamily = AppFontFamily,
-                            fontSize = 11.sp,
+                        Surface(
+                            shape = RoundedCornerShape(50),
                             color = Color.White,
-                            fontWeight = FontWeight.Medium
-                        )
+                            border = BorderStroke(1.dp, HaloBorder),
+                            shadowElevation = 2.dp
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Star,
+                                    contentDescription = "XP",
+                                    tint = HaloSunnyYellow,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Text(
+                                    text = "$totalXp",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = HaloEspresso
+                                )
+                            }
+                        }
+
+                        Surface(
+                            shape = RoundedCornerShape(50),
+                            color = Color.White,
+                            border = BorderStroke(1.dp, HaloBorder),
+                            shadowElevation = 2.dp
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                Text(
+                                    text = "中文",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = HaloOrange
+                                )
+                                Text(
+                                    text = "ID",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 11.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = HaloEspresso
+                                )
+                            }
+                        }
                     }
                 }
             }
 
-            // --- CARD CONTENT BODY ---
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(16.dp)
-            ) {
-                // Chinese Title
-                Text(
-                    text = story.titleHanzi,
-                    fontFamily = KaiTiFontFamily,
-                    fontSize = 21.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = HanziColor
-                )
-
-                Spacer(modifier = Modifier.height(2.dp))
-
-                // Pinyin Title
-                Text(
-                    text = story.titlePinyin,
-                    fontFamily = AppFontFamily,
-                    fontSize = 13.5.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = HanziGreenDark
-                )
-
-                Spacer(modifier = Modifier.height(2.dp))
-
-                // Indonesian Translation Title
-                Text(
-                    text = story.titleTranslation,
-                    fontFamily = AppFontFamily,
-                    fontSize = 12.5.sp,
-                    color = SlateGray,
-                    fontWeight = FontWeight.Medium
-                )
-
-                Spacer(modifier = Modifier.height(8.dp))
-
-                // Story Blurb / Description
-                Text(
-                    text = story.description,
-                    fontFamily = AppFontFamily,
-                    fontSize = 12.5.sp,
-                    color = Color(0xFF475569),
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                    lineHeight = 17.5.sp
-                )
-
-                Spacer(modifier = Modifier.height(12.dp))
-
-                HorizontalDivider(color = Color(0xFFF1F5F9), thickness = 1.dp)
-
-                Spacer(modifier = Modifier.height(12.dp))
-
-                // Bottom Metadata & CTA Action
+            // 2. Hero Title ("Cerita") + Subtitle + Mascot Red Panda
+            item(key = "story_hero_mascot") {
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // Feature badges (Sentences + Quiz count)
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Cerita",
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 30.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = HaloEspresso
+                        )
+                        Spacer(modifier = Modifier.height(2.dp))
+                        Text(
+                            text = "Temukan cerita Mandarin favoritmu",
+                            fontFamily = NunitoFontFamily,
+                            fontSize = 13.5.sp,
+                            fontWeight = FontWeight.Medium,
+                            color = HaloMutedInk
+                        )
+                    }
+                    Spacer(modifier = Modifier.width(12.dp))
+                    Image(
+                        painter = painterResource(id = R.drawable.mascot_red_panda),
+                        contentDescription = "Maskot Red Panda HaloHanzi",
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(88.dp)
+                    )
+                }
+            }
+
+            // 3. White Pill Search Bar
+            item(key = "story_search_bar") {
+                Surface(
+                    shape = RoundedCornerShape(50),
+                    color = Color.White,
+                    border = BorderStroke(1.dp, HaloBorder),
+                    shadowElevation = 3.dp,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp)
+                        .height(50.dp)
+                ) {
                     Row(
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(horizontal = 16.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        // Sentence count
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_story_sentences),
-                                contentDescription = null,
-                                tint = SlateGray,
-                                modifier = Modifier.size(13.dp)
-                            )
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text(
-                                text = "${story.sentences.size} kalimat",
-                                fontFamily = AppFontFamily,
-                                fontSize = 11.5.sp,
-                                color = SlateGray,
-                                fontWeight = FontWeight.Medium
+                        Icon(
+                            imageVector = Icons.Rounded.Search,
+                            contentDescription = "Cari",
+                            tint = HaloEspresso,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(10.dp))
+                        Box(
+                            modifier = Modifier.weight(1f),
+                            contentAlignment = Alignment.CenterStart
+                        ) {
+                            if (searchQuery.isEmpty()) {
+                                Text(
+                                    text = "Cari judul cerita & topik...",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 14.sp,
+                                    color = HaloMutedInk
+                                )
+                            }
+                            BasicTextField(
+                                value = searchQuery,
+                                onValueChange = onSearchQueryChange,
+                                singleLine = true,
+                                textStyle = TextStyle(
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 14.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = HaloEspresso
+                                ),
+                                cursorBrush = SolidColor(HaloOrange),
+                                modifier = Modifier.fillMaxWidth()
                             )
                         }
+                        if (searchQuery.isNotEmpty()) {
+                            IconButton(
+                                onClick = { onSearchQueryChange("") },
+                                modifier = Modifier.size(28.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Close,
+                                    contentDescription = "Hapus pencarian",
+                                    tint = HaloMutedInk,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+            }
 
-                        // Quiz questions
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_story_quiz_check),
-                                contentDescription = null,
-                                tint = HanziGreenDark,
-                                modifier = Modifier.size(13.dp)
-                            )
-                            Spacer(modifier = Modifier.width(4.dp))
+            // 4. Horizontal Filter Pills with Colored Round Icon Badges
+            item(key = "story_hsk_filters") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState())
+                        .padding(horizontal = 16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    HSK_FILTER_ITEMS.forEach { item ->
+                        val isSelected = selectedHskFilter.equals(item.label, ignoreCase = true)
+                        val pillBg by animateColorAsState(
+                            targetValue = if (isSelected) HaloSoftYellow else Color.White,
+                            label = "storyFilterPillBg"
+                        )
+                        val pillBorder by animateColorAsState(
+                            targetValue = if (isSelected) HaloOrange else HaloBorder,
+                            label = "storyFilterPillBorder"
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(50),
+                            color = pillBg,
+                            border = BorderStroke(if (isSelected) 1.5.dp else 1.dp, pillBorder),
+                            shadowElevation = if (isSelected) 3.dp else 1.dp,
+                            modifier = Modifier.clickable { onHskFilterChange(item.label) }
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(start = 6.dp, end = 14.dp, top = 6.dp, bottom = 6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(7.dp)
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(26.dp)
+                                        .clip(CircleShape)
+                                        .background(item.dotColor.copy(alpha = 0.18f)),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Text(
+                                        text = item.badgeEmoji,
+                                        fontSize = 13.sp
+                                    )
+                                }
+                                Text(
+                                    text = item.label,
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 13.sp,
+                                    fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Bold,
+                                    color = HaloEspresso
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            // 5. Section Header ("Cerita Populer" + "Lihat semua")
+            item(key = "story_section_header") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = if (selectedHskFilter == "Semua") {
+                            "Cerita Populer (${filteredStories.size})"
+                        } else {
+                            "Cerita $selectedHskFilter (${filteredStories.size})"
+                        },
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = HaloEspresso
+                    )
+                    Text(
+                        text = "Lihat semua",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = HaloOrangeDark,
+                        textDecoration = TextDecoration.Underline,
+                        modifier = Modifier.clickable {
+                            onHskFilterChange("Semua")
+                            onCategoryFilterChange("Semua Topik")
+                            onSearchQueryChange("")
+                        }
+                    )
+                }
+            }
+
+            // 6. Empty State or 2-Column Book Cover Grid
+            if (storyRows.isEmpty()) {
+                item(key = "story_empty") {
+                    Surface(
+                        shape = RoundedCornerShape(22.dp),
+                        color = Color.White,
+                        border = BorderStroke(1.dp, HaloBorder),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp)
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(28.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            Text(text = "📚", fontSize = 40.sp)
+                            Spacer(modifier = Modifier.height(8.dp))
                             Text(
-                                text = "${story.questions.size} kuis",
-                                fontFamily = AppFontFamily,
-                                fontSize = 11.5.sp,
-                                color = HanziGreenDark,
-                                fontWeight = FontWeight.SemiBold
+                                text = "Belum ada cerita di filter ini",
+                                fontFamily = NunitoFontFamily,
+                                fontSize = 16.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = HaloEspresso
+                            )
+                            Spacer(modifier = Modifier.height(4.dp))
+                            Text(
+                                text = "Coba pilih level HSK lain atau hapus kata pencarian.",
+                                fontFamily = NunitoFontFamily,
+                                fontSize = 13.sp,
+                                color = HaloMutedInk
                             )
                         }
                     }
-
-                    // "Baca Cerita" Action Pill Button
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = OceanSoftBg,
-                        border = BorderStroke(1.dp, OceanSoftBorder)
+                }
+            } else {
+                items(
+                    items = storyRows,
+                    key = { row -> row.joinToString("_") { it.id } }
+                ) { rowStories ->
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp),
+                        horizontalArrangement = Arrangement.spacedBy(14.dp)
                     ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_story_book_open),
-                                contentDescription = null,
-                                tint = OceanDeepNav,
-                                modifier = Modifier.size(13.dp)
+                        rowStories.forEach { story ->
+                            BookCoverStoryCard(
+                                story = story,
+                                onClick = { onSelectStory(story) },
+                                modifier = Modifier.weight(1f)
                             )
-                            Spacer(modifier = Modifier.width(6.dp))
-                            Text(
-                                text = "Baca",
-                                fontFamily = AppFontFamily,
-                                fontSize = 12.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = OceanDeepNav
-                            )
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                                contentDescription = null,
-                                tint = OceanDeepNav,
-                                modifier = Modifier.size(12.dp)
-                            )
+                        }
+                        if (rowStories.size == 1) {
+                            Spacer(modifier = Modifier.weight(1f))
                         }
                     }
                 }
             }
         }
+
+        // Floating Scroll-to-Top Button
+        AnimatedVisibility(
+            visible = showScrollToTop,
+            enter = fadeIn() + scaleIn(),
+            exit = fadeOut() + scaleOut(),
+            modifier = Modifier
+                .align(Alignment.BottomEnd)
+                .navigationBarsPadding()
+                .padding(end = 20.dp, bottom = 96.dp)
+        ) {
+            SmallFloatingActionButton(
+                onClick = {
+                    coroutineScope.launch {
+                        lazyListState.animateScrollToItem(0)
+                    }
+                },
+                shape = CircleShape,
+                containerColor = HaloOrange,
+                contentColor = Color.White
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.KeyboardArrowUp,
+                    contentDescription = "Ke atas"
+                )
+            }
+        }
     }
 }
 
-// -------------------------------------------------------------
-// SUB-COMPONENTS: EMPTY STATE
-// -------------------------------------------------------------
 @Composable
-private fun StoryEmptyState(
-    selectedHsk: String,
-    selectedCategory: String,
-    searchQuery: String,
-    onResetFilter: () -> Unit
+private fun BookCoverStoryCard(
+    story: Story,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
-    Surface(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 20.dp),
-        shape = RoundedCornerShape(22.dp),
-        color = Color.White,
-        border = BorderStroke(1.dp, BorderGray)
+    val coverGradient = remember(story.level, story.id) {
+        when (story.level.uppercase()) {
+            "HSK 1" -> listOf(Color(0xFF25B5BD), Color(0xFF0E7C86))
+            "HSK 2" -> listOf(Color(0xFFFF7A1A), Color(0xFFE05310))
+            "HSK 3" -> listOf(Color(0xFFF25444), Color(0xFFB91C1C))
+            else -> listOf(Color(0xFF7E22CE), Color(0xFF4C1D95))
+        }
+    }
+
+    val bookShape = RoundedCornerShape(
+        topStart = 6.dp,
+        topEnd = 16.dp,
+        bottomEnd = 16.dp,
+        bottomStart = 6.dp
+    )
+
+    Column(
+        modifier = modifier.clickable(onClick = onClick)
     ) {
-        Column(
+        // Vertical Book Cover with Spine Shadow + Top-Right Ribbon Tag
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
+                .aspectRatio(0.76f)
+                .shadow(
+                    elevation = 6.dp,
+                    shape = bookShape,
+                    spotColor = Color(0x282E140B)
+                )
+                .clip(bookShape)
+                .background(Brush.verticalGradient(coverGradient))
+        ) {
+            // Cover Illustration if available
+            if (story.coverImageRes != 0) {
+                Image(
+                    painter = painterResource(id = story.coverImageRes),
+                    contentDescription = story.titleTranslation,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.fillMaxSize()
+                )
+                // Bottom scrim so Hanzi title is always crisp
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .fillMaxHeight(0.48f)
+                        .align(Alignment.BottomCenter)
+                        .background(
+                            Brush.verticalGradient(
+                                colors = listOf(
+                                    Color.Transparent,
+                                    Color(0xCC1E1008)
+                                )
+                            )
+                        )
+                )
+            } else {
+                // Rich fallback cover emoji
+                Text(
+                    text = story.coverEmoji,
+                    fontSize = 46.sp,
+                    modifier = Modifier
+                        .align(Alignment.Center)
+                        .offset(y = (-14).dp)
+                )
+            }
+
+            // Left Book Spine 3D Shadow Strip
+            Box(
+                modifier = Modifier
+                    .fillMaxHeight()
+                    .width(12.dp)
+                    .align(Alignment.CenterStart)
+                    .background(
+                        Brush.horizontalGradient(
+                            colors = listOf(
+                                Color(0x38000000),
+                                Color(0x24FFFFFF),
+                                Color(0x18000000),
+                                Color.Transparent
+                            )
+                        )
+                    )
+            )
+
+            // Top-Right Peach Ribbon Tag (HSK Level)
+            Surface(
+                shape = RoundedCornerShape(topStart = 8.dp, bottomStart = 8.dp),
+                color = Color(0xFFFDE6C4),
+                shadowElevation = 2.dp,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(top = 12.dp)
+            ) {
+                Text(
+                    text = story.level,
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 10.5.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = HaloEspresso,
+                    modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp)
+                )
+            }
+
+            // Large Hanzi Title on Book Cover Bottom
+            Column(
+                modifier = Modifier
+                    .align(Alignment.BottomStart)
+                    .fillMaxWidth()
+                    .padding(start = 14.dp, end = 10.dp, bottom = 10.dp)
+            ) {
+                Text(
+                    text = story.titleHanzi,
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 16.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = Color.White,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    lineHeight = 20.sp
+                )
+            }
+        }
+
+        Spacer(modifier = Modifier.height(8.dp))
+
+        // Indonesian Title Below Cover (Bold, Max 2 Lines)
+        Text(
+            text = story.titleTranslation,
+            fontFamily = NunitoFontFamily,
+            fontSize = 13.5.sp,
+            fontWeight = FontWeight.ExtraBold,
+            color = HaloEspresso,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+            lineHeight = 17.sp
+        )
+
+        Spacer(modifier = Modifier.height(4.dp))
+
+        // Small Icon + Duration / Sentences Subtitle
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(5.dp)
         ) {
             Box(
                 modifier = Modifier
-                    .size(68.dp)
+                    .size(18.dp)
                     .clip(CircleShape)
-                    .background(HanziMint),
+                    .background(HaloSoftYellow),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
-                    painter = painterResource(R.drawable.ic_book),
+                    imageVector = Icons.Rounded.AutoStories,
                     contentDescription = null,
-                    tint = HanziGreenDark,
-                    modifier = Modifier.size(32.dp)
+                    tint = HaloOrange,
+                    modifier = Modifier.size(11.dp)
                 )
             }
-
-            Spacer(modifier = Modifier.height(16.dp))
-
             Text(
-                text = "Belum Ada Cerita Ditemukan",
-                fontFamily = AppFontFamily,
-                fontSize = 17.sp,
-                fontWeight = FontWeight.Bold,
-                color = DeepNavy
+                text = "${story.estimatedReadMinutes} mnt · ${story.sentences.size} kalimat",
+                fontFamily = NunitoFontFamily,
+                fontSize = 11.5.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = HaloMutedInk,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
-
-            Spacer(modifier = Modifier.height(6.dp))
-
-            val explanationText = when {
-                searchQuery.isNotBlank() ->
-                    "Tidak ada cerita yang cocok dengan kata kunci \"$searchQuery\"."
-                selectedHsk != "Semua" ->
-                    "Cerita untuk tingkat $selectedHsk sedang disiapkan. Sementara itu, silakan jelajahi cerita di tingkat lainnya."
-                selectedCategory != "Semua Topik" ->
-                    "Belum ada cerita dengan kategori topik \"$selectedCategory\"."
-                else ->
-                    "Daftar cerita belum tersedia untuk saat ini."
-            }
-
-            Text(
-                text = explanationText,
-                fontFamily = AppFontFamily,
-                fontSize = 13.sp,
-                color = SlateGray,
-                lineHeight = 18.sp,
-                modifier = Modifier.padding(horizontal = 12.dp)
-            )
-
-            Spacer(modifier = Modifier.height(18.dp))
-
-            Button(
-                onClick = onResetFilter,
-                shape = RoundedCornerShape(14.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = HanziGreenDark)
-            ) {
-                Text(
-                    text = "Tampilkan Semua Cerita",
-                    fontFamily = AppFontFamily,
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = Color.White
-                )
-            }
         }
     }
 }

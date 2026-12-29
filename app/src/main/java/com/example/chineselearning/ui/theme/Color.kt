@@ -38,7 +38,8 @@ val CobaltAccentPink = HaloCoralRed            // #F25444
 val SoftPink = HaloCoralRed
 val CobaltDarkInk = HaloEspresso               // #2E140B
 val DarkInk = HaloEspresso
-val CobaltMuted = HaloMutedInk                 // #7A685E
+val CobaltMuted = HaloMutedInk                 // #7A6E67
+val MutedSlate = HaloMutedInk                  // Shared muted slate token
 
 // HaloHanzi Shared Surface & Canvas Aliases
 val BotanicalLimeTop = HaloSoftPeach           // Soft peach top ambient glow
