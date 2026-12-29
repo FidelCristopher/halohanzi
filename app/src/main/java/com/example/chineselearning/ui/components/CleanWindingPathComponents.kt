@@ -1,5 +1,6 @@
 package com.example.chineselearning.ui.components
 
+
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -56,7 +57,6 @@ val MascotYellow = Color(0xFFFFC933)
 val MascotYellowDark = Color(0xFFE5A910)
 val PastelPink = HaloCoral
 val InkDark = Color(0xFF2E140B)
-private val MutedSlate = Color(0xFF7A6E67)
 val BorderSubtle = Color(0xFFF0E4D7)
 val DashedSlotBorder = Color(0xFFD9C6B2)
 
@@ -980,3 +980,5 @@ fun CleanAwningPromptCard(
         }
     }
 }
+
+val MutedSlate = Color(0xFF7B6B63)
