@@ -680,8 +680,8 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
         </section>
       )}
 
-      {/* Fixed Bottom Audio Player Bar — Exact APK Parity */}
-      <div className="fixed bottom-20 md:bottom-4 inset-x-0 md:left-64 lg:left-72 z-30 px-3 sm:px-6 pointer-events-none">
+      {/* Fixed Bottom Audio Player Bar — Exact APK Parity (Centered Full-Width) */}
+      <div className="fixed bottom-20 inset-x-0 z-30 px-3 sm:px-6 pointer-events-none">
         <div className="pointer-events-auto max-w-2xl mx-auto bg-white/95 backdrop-blur-md border border-sky-100 shadow-xl shadow-slate-900/10 rounded-3xl px-4 sm:px-6 py-3 space-y-2.5">
           {/* Light-Blue Progress Bar */}
           <div className="flex items-center gap-3">
