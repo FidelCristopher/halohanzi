@@ -28,6 +28,144 @@ export interface UnitIndexItem {
   stages: StageSummary[];
 }
 
+// ---------------------------------------------------------------------------
+// 1-to-1 Port of IslandWorldMapComponents.kt (APK)
+// ---------------------------------------------------------------------------
+
+type IslandCoastShape =
+  | 'CLASSIC_ROUND'
+  | 'CRESCENT_COVE'
+  | 'STAR_PENINSULA'
+  | 'DIAGONAL_RIDGE'
+  | 'FJORD_BAY'
+  | 'TWIN_LOBED';
+
+interface IslandBody {
+  cx: number;
+  cy: number;
+  rx: number;
+  ry: number;
+  seed: number;
+  cliffDepth: number;
+  coastShape: IslandCoastShape;
+  rotationRad: number;
+}
+
+/** Exact radiusMultiplier(angleRad) from IslandWorldMapComponents.kt */
+function radiusMultiplier(body: IslandBody, angleRad: number): number {
+  const { coastShape, seed } = body;
+  switch (coastShape) {
+    case 'CLASSIC_ROUND':
+      return 1 + 0.08 * Math.sin(angleRad * 3 + seed) + 0.04 * Math.cos(angleRad * 5 - seed * 0.8);
+    case 'CRESCENT_COVE':
+      return Math.min(
+        1.24,
+        Math.max(
+          0.72,
+          1 +
+            0.14 * Math.cos(angleRad - seed) -
+            0.12 * Math.cos(angleRad * 2 - seed) +
+            0.05 * Math.sin(angleRad * 3 + seed)
+        )
+      );
+    case 'STAR_PENINSULA':
+      return Math.min(
+        1.24,
+        Math.max(0.76, 1 + 0.16 * Math.sin(angleRad * 4 + seed) + 0.07 * Math.cos(angleRad * 3 - seed))
+      );
+    case 'DIAGONAL_RIDGE':
+      return Math.min(
+        1.22,
+        Math.max(0.76, 1 + 0.16 * Math.cos(angleRad * 2 + seed) + 0.06 * Math.sin(angleRad * 3))
+      );
+    case 'FJORD_BAY':
+      return Math.min(
+        1.22,
+        Math.max(0.72, 1 - 0.15 * Math.cos(angleRad * 2) + 0.11 * Math.sin(angleRad * 5 + seed))
+      );
+    case 'TWIN_LOBED':
+      return Math.min(
+        1.22,
+        Math.max(0.76, 1 + 0.14 * Math.sin(angleRad * 2 + seed * 0.5) + 0.08 * Math.cos(angleRad * 4 - seed))
+      );
+  }
+}
+
+function boundaryPoint(
+  body: IslandBody,
+  angleRad: number,
+  scaleX = 1,
+  scaleY = 1,
+  offsetY = 0
+): { x: number; y: number } {
+  const m = radiusMultiplier(body, angleRad);
+  const lx = Math.cos(angleRad) * body.rx * scaleX * m;
+  const ly = Math.sin(angleRad) * body.ry * scaleY * m;
+  const cosR = Math.cos(body.rotationRad);
+  const sinR = Math.sin(body.rotationRad);
+  return {
+    x: body.cx + (lx * cosR - ly * sinR),
+    y: body.cy + offsetY + (lx * sinR + ly * cosR),
+  };
+}
+
+function containsPoint(body: IslandBody, pt: { x: number; y: number }, marginScale = 1.02): boolean {
+  const dx = pt.x - body.cx;
+  const dy = pt.y - body.cy;
+  const cosR = Math.cos(-body.rotationRad);
+  const sinR = Math.sin(-body.rotationRad);
+  const lx = dx * cosR - dy * sinR;
+  const ly = dx * sinR + dy * cosR;
+  const angle = Math.atan2(ly / body.ry, lx / body.rx);
+  const m = radiusMultiplier(body, angle) * marginScale;
+  const nx = lx / (body.rx * m);
+  const ny = ly / (body.ry * m);
+  return nx * nx + ny * ny <= 1;
+}
+
+function buildIslandSvgPath(body: IslandBody, scaleX = 1, scaleY = 1, offsetY = 0): string {
+  const steps = 64;
+  let d = '';
+  for (let i = 0; i < steps; i++) {
+    const a = (i / steps) * Math.PI * 2;
+    const pt = boundaryPoint(body, a, scaleX, scaleY, offsetY);
+    d += `${i === 0 ? 'M' : 'L'} ${pt.x.toFixed(1)} ${pt.y.toFixed(1)} `;
+  }
+  return `${d}Z`;
+}
+
+/** Exact ARCHIPELAGO_X_FRACTIONS from IslandWorldMapComponents.kt */
+const ARCHIPELAGO_X_FRACTIONS = [0.58, 0.34, 0.52, 0.70, 0.36, 0.60, 0.48, 0.50];
+const ARCHIPELAGO_NODE_ROW_HEIGHT = 116;
+const ARCHIPELAGO_CHAPTER_TOP_MARGIN = 64;
+const ARCHIPELAGO_CHAPTER_BOTTOM_MARGIN = 28;
+
+/** Exact 6-sided vertical-pointy RoundedHexagonShape SVG path (0..100 viewBox) */
+const ROUNDED_HEX_PATH = (() => {
+  const cx = 50;
+  const cy = 50;
+  const rx = 47;
+  const ry = 48;
+  const verts = Array.from({ length: 6 }, (_, i) => {
+    const a = ((-90 + i * 60) * Math.PI) / 180;
+    return { x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+  });
+  const cf = 0.18;
+  let d = '';
+  for (let i = 0; i < 6; i++) {
+    const prev = verts[(i + 5) % 6];
+    const curr = verts[i];
+    const next = verts[(i + 1) % 6];
+    const sx = curr.x + (prev.x - curr.x) * cf;
+    const sy = curr.y + (prev.y - curr.y) * cf;
+    const ex = curr.x + (next.x - curr.x) * cf;
+    const ey = curr.y + (next.y - curr.y) * cf;
+    d += i === 0 ? `M ${sx.toFixed(1)} ${sy.toFixed(1)} ` : `L ${sx.toFixed(1)} ${sy.toFixed(1)} `;
+    d += `Q ${curr.x.toFixed(1)} ${curr.y.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)} `;
+  }
+  return `${d}Z`;
+})();
+
 interface IslandTheme {
   eraLabel: string;
   oceanDeep: string;
@@ -35,14 +173,18 @@ interface IslandTheme {
   oceanShallow: string;
   waveColor: string;
   shallowHalo: string;
-  sandColor: string;
-  landTop: string;
   landHighlight: string;
+  landTop: string;
+  landPatch: string;
+  landDark: string;
+  cliffLight: string;
   cliffFront: string;
   cliffShadow: string;
-  roadBorder: string;
   roadFill: string;
+  roadBorder: string;
   roadDash: string;
+  bridgeWood: string;
+  bridgeRail: string;
   treeLight: string;
   treeDark: string;
   frameColor: string;
@@ -62,14 +204,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#58C4F2',
     waveColor: 'rgba(255,255,255,0.22)',
     shallowHalo: '#7CE4F5',
-    sandColor: '#F5DFB0',
-    landTop: '#74C947',
-    landHighlight: '#9BE066',
-    cliffFront: '#C89B5B',
-    cliffShadow: '#9B723A',
-    roadBorder: '#C7A972',
+    landHighlight: '#9CE368',
+    landTop: '#76CA48',
+    landPatch: '#64B83A',
+    landDark: '#4D9B2A',
+    cliffLight: '#D8AE6E',
+    cliffFront: '#BC8C4B',
+    cliffShadow: '#8B622D',
     roadFill: '#F7E7C4',
-    roadDash: '#D9BC84',
+    roadBorder: '#C7A972',
+    roadDash: '#D4B47B',
+    bridgeWood: '#C98A4B',
+    bridgeRail: '#8B5624',
     treeLight: '#49B638',
     treeDark: '#2E8A2A',
     frameColor: '#3BA338',
@@ -87,14 +233,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#48BDC9',
     waveColor: 'rgba(255,255,255,0.20)',
     shallowHalo: '#82E6E2',
-    sandColor: '#F1D8A8',
-    landTop: '#56B87A',
-    landHighlight: '#7FD49B',
-    cliffFront: '#A98456',
-    cliffShadow: '#7A5B36',
-    roadBorder: '#B99867',
+    landHighlight: '#83D9A0',
+    landTop: '#58BA7D',
+    landPatch: '#45A368',
+    landDark: '#318450',
+    cliffLight: '#C49C6B',
+    cliffFront: '#9F7A4D',
+    cliffShadow: '#6F502D',
     roadFill: '#F2E2BE',
+    roadBorder: '#B99867',
     roadDash: '#CCA972',
+    bridgeWood: '#B57D46',
+    bridgeRail: '#754921',
     treeLight: '#36A162',
     treeDark: '#227545',
     frameColor: '#2D9C6C',
@@ -112,14 +262,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#58B1E6',
     waveColor: 'rgba(255,255,255,0.22)',
     shallowHalo: '#8CD8FA',
-    sandColor: '#F3DFBA',
+    landHighlight: '#A8E287',
     landTop: '#7EC45C',
-    landHighlight: '#A6DF84',
-    cliffFront: '#B6895B',
-    cliffShadow: '#855E38',
-    roadBorder: '#C79F70',
+    landPatch: '#69B048',
+    landDark: '#519234',
+    cliffLight: '#C99B6D',
+    cliffFront: '#A97C50',
+    cliffShadow: '#7A5430',
     roadFill: '#F8E9CE',
+    roadBorder: '#C79F70',
     roadDash: '#DAB382',
+    bridgeWood: '#C25B4A',
+    bridgeRail: '#872D21',
     treeLight: '#E87A9A',
     treeDark: '#BD4B6F',
     frameColor: '#C83E37',
@@ -137,14 +291,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#497BBF',
     waveColor: 'rgba(255,255,255,0.16)',
     shallowHalo: '#7EB3EB',
-    sandColor: '#DEC293',
+    landHighlight: '#92CC94',
     landTop: '#6AA86D',
-    landHighlight: '#8EC78F',
-    cliffFront: '#8F6A47',
-    cliffShadow: '#614328',
-    roadBorder: '#9D7B52',
+    landPatch: '#56915A',
+    landDark: '#3E7342',
+    cliffLight: '#A8815B',
+    cliffFront: '#866240',
+    cliffShadow: '#593D23',
     roadFill: '#E9D6B5',
+    roadBorder: '#9D7B52',
     roadDash: '#C2A072',
+    bridgeWood: '#A86B38',
+    bridgeRail: '#6B3E18',
     treeLight: '#4A8E59',
     treeDark: '#2F653D',
     frameColor: '#D48A3B',
@@ -162,14 +320,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#3F56A6',
     waveColor: 'rgba(125,211,252,0.18)',
     shallowHalo: '#60D2F7',
-    sandColor: '#8EA8D6',
+    landHighlight: '#62ABD0',
     landTop: '#3C7A9E',
-    landHighlight: '#5AA0C4',
+    landPatch: '#2F6585',
+    landDark: '#214D69',
+    cliffLight: '#506A9E',
     cliffFront: '#384D7A',
     cliffShadow: '#233254',
-    roadBorder: '#47A3C9',
     roadFill: '#CBEBF7',
+    roadBorder: '#47A3C9',
     roadDash: '#72CBE8',
+    bridgeWood: '#38BDF8',
+    bridgeRail: '#0284C7',
     treeLight: '#34D399',
     treeDark: '#059669',
     frameColor: '#38BDF8',
@@ -187,14 +349,18 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     oceanShallow: '#653BA8',
     waveColor: 'rgba(216,180,254,0.18)',
     shallowHalo: '#C084FC',
-    sandColor: '#D4B8F0',
+    landHighlight: '#9272CA',
     landTop: '#6A4C9C',
-    landHighlight: '#8B6BC2',
+    landPatch: '#563B85',
+    landDark: '#412A69',
+    cliffLight: '#644599',
     cliffFront: '#4B3278',
     cliffShadow: '#2E1C52',
-    roadBorder: '#B78EF2',
     roadFill: '#EFE3FF',
+    roadBorder: '#B78EF2',
     roadDash: '#C8A5FA',
+    bridgeWood: '#A855F7',
+    bridgeRail: '#6B21A8',
     treeLight: '#F472B6',
     treeDark: '#BE185D',
     frameColor: '#A855F7',
@@ -206,49 +372,6 @@ const ERA_THEMES: Record<number, IslandTheme> = {
     nodeLip: '#7E22CE',
   },
 };
-
-/** Generate an organic sculpted SVG island path matching APK IslandCoastShape */
-function buildOrganicIslandPath(
-  cx: number,
-  cy: number,
-  rx: number,
-  ry: number,
-  seed: number,
-  shapeVariant: number
-): string {
-  const steps = 48;
-  const pts: [number, number][] = [];
-  for (let i = 0; i < steps; i++) {
-    const a = (i / steps) * Math.PI * 2;
-    let mul = 1;
-    switch (shapeVariant % 6) {
-      case 0:
-        mul = 1 + 0.07 * Math.sin(a * 3 + seed) + 0.04 * Math.cos(a * 5 - seed);
-        break;
-      case 1:
-        mul = 1 + 0.11 * Math.cos(a - seed) - 0.08 * Math.cos(a * 2 - seed) + 0.04 * Math.sin(a * 3);
-        break;
-      case 2:
-        mul = 1 + 0.08 * Math.sin(a * 4 + seed) + 0.04 * Math.cos(a * 2);
-        break;
-      case 3:
-        mul = 1 + 0.09 * Math.sin(a * 2 + seed) + 0.05 * Math.cos(a * 3 - seed);
-        break;
-      case 4:
-        mul = 1 + 0.08 * Math.cos(a * 3 + seed) + 0.04 * Math.sin(a * 5);
-        break;
-      default:
-        mul = 1 + 0.06 * Math.sin(a * 2 - seed) + 0.06 * Math.cos(a * 4 + seed);
-        break;
-    }
-    pts.push([cx + Math.cos(a) * rx * mul, cy + Math.sin(a) * ry * mul]);
-  }
-  return (
-    pts
-      .map(([x, y], i) => `${i === 0 ? 'M' : 'L'} ${x.toFixed(1)} ${y.toFixed(1)}`)
-      .join(' ') + ' Z'
-  );
-}
 
 function getStageIcon(idx: number, total: number, isCompleted: boolean) {
   if (isCompleted) return <Check className="w-7 h-7 stroke-[3.2]" />;
@@ -314,19 +437,21 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
       </svg>
 
       {/* Era Banner Pill */}
-      <div className="relative z-10 max-w-2xl mx-auto px-4 pt-5 pb-2 flex justify-center">
+      <div className="relative z-10 max-w-md mx-auto px-4 pt-5 pb-2 flex justify-center">
         <span className="px-4 py-1.5 rounded-full text-[11px] font-extrabold tracking-widest uppercase text-white/95 bg-slate-950/25 backdrop-blur-sm border border-white/20 shadow-sm">
           {theme.eraLabel}
         </span>
       </div>
 
-      {/* Centered Responsive Archipelago Column */}
-      <div className="relative z-10 max-w-xl mx-auto px-3 sm:px-6 pt-2 space-y-12">
-        {units.map((unit) => (
-          <ChapterIslandSection
+      {/* Centered Phone-Proportioned Archipelago Column inside Full-Bleed Ocean */}
+      <div className="relative z-10 max-w-[420px] mx-auto pt-1 space-y-6">
+        {units.map((unit, idx) => (
+          <ChapterArchipelagoSection
             key={unit.unitId}
             unit={unit}
             theme={theme}
+            hasPrevious={idx > 0}
+            hasNext={idx < units.length - 1}
             completedParts={completedParts}
             onSelectStage={(stage) => {
               if (stage.partIds.length <= 1) {
@@ -413,14 +538,16 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
   );
 };
 
-interface ChapterIslandSectionProps {
+interface ChapterArchipelagoSectionProps {
   unit: UnitIndexItem;
   theme: IslandTheme;
+  hasPrevious: boolean;
+  hasNext: boolean;
   completedParts: Set<string>;
   onSelectStage: (stage: StageSummary) => void;
 }
 
-const ChapterIslandSection: React.FC<ChapterIslandSectionProps> = ({
+const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   unit,
   theme,
   completedParts,
@@ -435,78 +562,136 @@ const ChapterIslandSection: React.FC<ChapterIslandSectionProps> = ({
   );
   const isUnitDone = totalParts > 0 && doneParts >= totalParts;
 
-  // Compute proportional island height & SVG organic paths
-  const nodeCount = Math.max(1, unit.stages.length);
-  const svgW = 420;
-  const svgH = Math.max(380, nodeCount * 118 + 120);
-  const cx = svgW / 2;
-  const cy = svgH / 2 + 12;
-  const rx = 186;
-  const ry = svgH * 0.44;
-  const seed = unit.unitNumber * 1.37;
+  const w = 400;
+  const safeNodeCount = Math.max(1, unit.stages.length);
+  const h =
+    ARCHIPELAGO_CHAPTER_TOP_MARGIN +
+    safeNodeCount * ARCHIPELAGO_NODE_ROW_HEIGHT +
+    ARCHIPELAGO_CHAPTER_BOTTOM_MARGIN;
 
-  const { haloPath, foamPath, cliffPath, sandPath, landPath, highlightPath, nodeCoords, roadPath } =
-    useMemo(() => {
-      const v = unit.unitNumber;
-      const halo = buildOrganicIslandPath(cx, cy + 8, rx + 20, ry + 18, seed, v);
-      const foam = buildOrganicIslandPath(cx, cy + 4, rx + 10, ry + 9, seed, v);
-      const cliff = buildOrganicIslandPath(cx, cy + 16, rx + 2, ry + 2, seed, v);
-      const sand = buildOrganicIslandPath(cx, cy + 2, rx + 2, ry + 2, seed, v);
-      const land = buildOrganicIslandPath(cx, cy - 2, rx - 10, ry - 10, seed, v);
-      const hi = buildOrganicIslandPath(cx - 8, cy - 10, rx - 46, ry - 44, seed + 0.5, v);
+  const { islands, nodePoints, roadSegments, bridgeSegments } = useMemo(() => {
+    // 1. Exact node positions from ARCHIPELAGO_X_FRACTIONS
+    const pts = unit.stages.map((_, i) => ({
+      x: w * ARCHIPELAGO_X_FRACTIONS[i % ARCHIPELAGO_X_FRACTIONS.length],
+      y: ARCHIPELAGO_CHAPTER_TOP_MARGIN + i * ARCHIPELAGO_NODE_ROW_HEIGHT + ARCHIPELAGO_NODE_ROW_HEIGHT * 0.5,
+    }));
 
-      // S-curve coordinates for stage nodes inside the island
-      const coords = unit.stages.map((_, i) => {
-        const y = 96 + i * 112;
-        const xOffset = Math.sin(i * 1.15 + (unit.unitNumber % 2) * 0.8) * 68;
-        return { x: cx + xOffset, y };
-      });
+    // 2. Exact multi-island archipelago cluster from IslandWorldMapComponents.kt
+    const signboardPromontory: IslandBody = {
+      cx: w * 0.5,
+      cy: 44,
+      rx: w * 0.43,
+      ry: 38,
+      seed: unit.unitNumber * 0.9 + 0.3,
+      cliffDepth: 18,
+      coastShape: 'CLASSIC_ROUND',
+      rotationRad: 0,
+    };
 
-      let road = '';
-      if (coords.length > 1) {
-        road = `M ${coords[0].x} ${coords[0].y}`;
-        for (let i = 1; i < coords.length; i++) {
-          const prev = coords[i - 1];
-          const curr = coords[i];
-          const midY = (prev.y + curr.y) / 2;
-          road += ` C ${prev.x} ${midY}, ${curr.x} ${midY}, ${curr.x} ${curr.y}`;
-        }
+    const upPts = pts.slice(0, Math.min(2, pts.length));
+    const upperIsland: IslandBody = {
+      cx: Math.min(w * 0.54, Math.max(w * 0.42, upPts.reduce((s, p) => s + p.x, 0) / upPts.length)),
+      cy: upPts.reduce((s, p) => s + p.y, 0) / upPts.length,
+      rx: w * 0.41,
+      ry: ARCHIPELAGO_NODE_ROW_HEIGHT * 0.96,
+      seed: unit.unitNumber * 1.1 + 0.4,
+      cliffDepth: 24,
+      coastShape: unit.unitNumber % 2 === 0 ? 'FJORD_BAY' : 'DIAGONAL_RIDGE',
+      rotationRad: unit.unitNumber % 2 === 0 ? 0.08 : -0.14,
+    };
+
+    const sideIslet: IslandBody = {
+      cx: unit.unitNumber % 2 === 0 ? w * 0.88 : w * 0.12,
+      cy: ARCHIPELAGO_CHAPTER_TOP_MARGIN + ARCHIPELAGO_NODE_ROW_HEIGHT * 2.55,
+      rx: w * 0.17,
+      ry: ARCHIPELAGO_NODE_ROW_HEIGHT * 0.36,
+      seed: unit.unitNumber * 1.9,
+      cliffDepth: 19,
+      coastShape: 'STAR_PENINSULA',
+      rotationRad: 0,
+    };
+
+    const midIsland: IslandBody | null =
+      safeNodeCount >= 4
+        ? {
+            cx: (pts[2].x + pts[3].x) / 2,
+            cy: (pts[2].y + pts[3].y) / 2,
+            rx: w * 0.36,
+            ry: ARCHIPELAGO_NODE_ROW_HEIGHT * 0.94,
+            seed: unit.unitNumber * 2.3,
+            cliffDepth: 22,
+            coastShape: 'TWIN_LOBED',
+            rotationRad: 0.16,
+          }
+        : null;
+
+    const lowerIsland: IslandBody | null =
+      safeNodeCount >= 5
+        ? (() => {
+            const lowPts = pts.slice(4);
+            return {
+              cx: w * 0.48,
+              cy: (lowPts[0].y + lowPts[lowPts.length - 1].y) / 2,
+              rx: w * 0.44,
+              ry:
+                (lowPts[lowPts.length - 1].y - lowPts[0].y) / 2 +
+                ARCHIPELAGO_NODE_ROW_HEIGHT * 0.58,
+              seed: unit.unitNumber * 3.1,
+              cliffDepth: 25,
+              coastShape: 'CRESCENT_COVE' as IslandCoastShape,
+              rotationRad: 0.1,
+            };
+          })()
+        : null;
+
+    const allIslands: IslandBody[] = [signboardPromontory, upperIsland, sideIslet];
+    if (midIsland) allIslands.push(midIsland);
+    if (lowerIsland) allIslands.push(lowerIsland);
+
+    // 3. Separate land roads vs open-water wooden bridges
+    const roads: string[] = [];
+    const bridges: { p0: { x: number; y: number }; p1: { x: number; y: number } }[] = [];
+
+    for (let i = 0; i < pts.length - 1; i++) {
+      const p0 = pts[i];
+      const p1 = pts[i + 1];
+      const mid = { x: (p0.x + p1.x) / 2, y: (p0.y + p1.y) / 2 };
+      const onLand = allIslands.some((isl) => containsPoint(isl, mid, 1.02));
+      if (onLand) {
+        const midY = (p0.y + p1.y) / 2;
+        roads.push(`M ${p0.x} ${p0.y} C ${p0.x} ${midY}, ${p1.x} ${midY}, ${p1.x} ${p1.y}`);
+      } else {
+        bridges.push({ p0, p1 });
       }
+    }
 
-      return {
-        haloPath: halo,
-        foamPath: foam,
-        cliffPath: cliff,
-        sandPath: sand,
-        landPath: land,
-        highlightPath: hi,
-        nodeCoords: coords,
-        roadPath: road,
-      };
-    }, [cx, cy, rx, ry, seed, unit.unitNumber, unit.stages]);
+    return {
+      islands: allIslands,
+      nodePoints: pts,
+      roadSegments: roads,
+      bridgeSegments: bridges,
+    };
+  }, [unit.unitNumber, unit.stages, safeNodeCount]);
 
   return (
     <section className="relative flex flex-col items-center">
-      {/* 3D IslandChapterSignboard with Dual Support Posts planted into the island */}
-      <div className="relative z-20 w-[86%] sm:w-[78%] -mb-7">
+      {/* 3D IslandChapterSignboard planted into signboardPromontory */}
+      <div className="relative z-20 w-[82%] -mb-10">
         <div
-          className="rounded-2xl p-1 shadow-xl"
+          className="rounded-2xl p-1"
           style={{
             backgroundColor: theme.rimColor,
-            boxShadow: `0 6px 0 ${theme.rimColor}, 0 12px 24px rgba(0,0,0,0.22)`,
+            boxShadow: `0 6px 0 ${theme.rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
           }}
         >
-          <div
-            className="rounded-[14px] p-1"
-            style={{ backgroundColor: theme.frameColor }}
-          >
+          <div className="rounded-[13px] p-1" style={{ backgroundColor: theme.frameColor }}>
             <div
-              className="rounded-[10px] px-4 py-3 text-center"
+              className="rounded-[9px] px-4 py-2.5 text-center"
               style={{ backgroundColor: theme.boardFaceColor }}
             >
               <div className="flex items-center justify-center gap-2">
                 <span
-                  className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
+                  className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full"
                   style={{
                     backgroundColor: theme.isDarkFace
                       ? 'rgba(255,255,255,0.14)'
@@ -517,150 +702,164 @@ const ChapterIslandSection: React.FC<ChapterIslandSectionProps> = ({
                   Bab {unit.unitNumber} · HSK {unit.hskLevel}
                 </span>
                 <span
-                  className="text-[11px] font-extrabold inline-flex items-center gap-1"
+                  className="text-[10px] font-extrabold inline-flex items-center gap-1"
                   style={{ color: theme.isDarkFace ? '#E2E8F0' : '#475569' }}
                 >
                   {isUnitDone ? (
                     <>
-                      <Trophy className="w-3.5 h-3.5 text-amber-400" />
+                      <Trophy className="w-3 h-3 text-amber-400" />
                       Selesai
                     </>
                   ) : (
                     <>
-                      <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                      <Sparkles className="w-3 h-3 text-amber-500" />
                       {doneParts}/{totalParts}
                     </>
                   )}
                 </span>
               </div>
               <h2
-                className="text-base sm:text-lg font-extrabold mt-1 leading-snug"
+                className="text-base font-extrabold mt-1 leading-snug"
                 style={{ color: theme.isDarkFace ? '#FFFFFF' : '#0F172A' }}
               >
                 {unit.title}
               </h2>
-              {unit.subtitle && (
-                <p
-                  className="text-xs mt-0.5 line-clamp-1"
-                  style={{ color: theme.isDarkFace ? '#CBD5E1' : '#475569' }}
-                >
-                  {unit.subtitle}
-                </p>
-              )}
             </div>
           </div>
         </div>
-        {/* Dual wooden/biome support posts */}
+        {/* Dual support posts */}
         <div className="flex justify-between px-12 -mt-0.5">
-          <div
-            className="w-3.5 h-7 rounded-b-md shadow-inner"
-            style={{ backgroundColor: theme.postColor }}
-          />
-          <div
-            className="w-3.5 h-7 rounded-b-md shadow-inner"
-            style={{ backgroundColor: theme.postColor }}
-          />
+          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: theme.postColor }} />
+          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: theme.postColor }} />
         </div>
       </div>
 
-      {/* Organic 2.5D Sculpted Island + Winding Road + 3D Stage Nodes */}
-      <div className="relative w-full" style={{ height: `${svgH}px` }}>
-        <svg
-          viewBox={`0 0 ${svgW} ${svgH}`}
-          preserveAspectRatio="none"
-          className="absolute inset-0 w-full h-full drop-shadow-xl"
-        >
-          {/* Shallow water turquoise halo */}
-          <path d={haloPath} fill={theme.shallowHalo} opacity="0.35" />
-          {/* White surf foam */}
-          <path d={foamPath} fill="#FFFFFF" opacity="0.45" />
-          {/* 2.5D Cliff extrusion */}
-          <path d={cliffPath} fill={theme.cliffShadow} />
-          <path d={sandPath} fill={theme.sandColor} />
-          {/* Main green/biome island top */}
-          <path d={landPath} fill={theme.landTop} />
-          {/* Inner highland highlight */}
-          <path d={highlightPath} fill={theme.landHighlight} opacity="0.65" />
-
-          {/* Decorative trees inside the island */}
-          {[
-            { x: cx - 125, y: cy - ry * 0.42, r: 16 },
-            { x: cx + 128, y: cy - ry * 0.28, r: 14 },
-            { x: cx - 118, y: cy + ry * 0.35, r: 15 },
-            { x: cx + 120, y: cy + ry * 0.4, r: 17 },
-          ].map((t, i) => (
-            <g key={i}>
-              <ellipse cx={t.x} cy={t.y + t.r * 0.85} rx={t.r * 0.7} ry={t.r * 0.35} fill="rgba(0,0,0,0.14)" />
-              <circle cx={t.x} cy={t.y} r={t.r} fill={theme.treeDark} />
-              <circle cx={t.x - 3} cy={t.y - 4} r={t.r * 0.72} fill={theme.treeLight} />
+      {/* Exact 1-to-1 Multi-Island 2.5D Archipelago SVG */}
+      <div className="relative w-full" style={{ height: `${h}px` }}>
+        <svg viewBox={`0 0 ${w} ${h}`} className="absolute inset-0 w-full h-full">
+          {/* 1. Render all 2.5D layered islands */}
+          {islands.map((isl, idx) => (
+            <g key={idx}>
+              {/* Shallow water halo */}
+              <path
+                d={buildIslandSvgPath(isl, 1.12, 1.12, isl.cliffDepth * 0.45)}
+                fill={theme.shallowHalo}
+                opacity="0.34"
+              />
+              {/* Ocean foam ring */}
+              <path
+                d={buildIslandSvgPath(isl, 1.05, 1.05, isl.cliffDepth * 0.3)}
+                fill="#FFFFFF"
+                opacity="0.45"
+              />
+              {/* 2.5D Cliff shadow + front */}
+              <path d={buildIslandSvgPath(isl, 1.0, 1.0, isl.cliffDepth)} fill={theme.cliffShadow} />
+              <path
+                d={buildIslandSvgPath(isl, 1.0, 1.0, isl.cliffDepth * 0.55)}
+                fill={theme.cliffFront}
+              />
+              {/* Main land top + highland highlight */}
+              <path d={buildIslandSvgPath(isl, 1.0, 1.0, 0)} fill={theme.landTop} />
+              <path d={buildIslandSvgPath(isl, 0.82, 0.78, -4)} fill={theme.landHighlight} opacity="0.6" />
+              {/* Flat-vector trees inside larger islands */}
+              {isl.rx > 90 && (
+                <>
+                  <g transform={`translate(${isl.cx - isl.rx * 0.58}, ${isl.cy - isl.ry * 0.25})`}>
+                    <ellipse cx="0" cy="10" rx="9" ry="4" fill="rgba(0,0,0,0.16)" />
+                    <circle cx="0" cy="0" r="12" fill={theme.treeDark} />
+                    <circle cx="-2.5" cy="-3" r="8.5" fill={theme.treeLight} />
+                  </g>
+                  <g transform={`translate(${isl.cx + isl.rx * 0.56}, ${isl.cy + isl.ry * 0.22})`}>
+                    <ellipse cx="0" cy="10" rx="8" ry="3.5" fill="rgba(0,0,0,0.16)" />
+                    <circle cx="0" cy="0" r="11" fill={theme.treeDark} />
+                    <circle cx="-2" cy="-3" r="7.5" fill={theme.treeLight} />
+                  </g>
+                </>
+              )}
             </g>
           ))}
 
-          {/* S-curve stepping stone road */}
-          {roadPath && (
-            <>
-              <path
-                d={roadPath}
-                fill="none"
-                stroke={theme.roadBorder}
+          {/* 2. Wooden bridges across open water */}
+          {bridgeSegments.map((b, i) => (
+            <g key={`br-${i}`}>
+              <line
+                x1={b.p0.x}
+                y1={b.p0.y}
+                x2={b.p1.x}
+                y2={b.p1.y}
+                stroke={theme.bridgeRail}
+                strokeWidth="30"
+                strokeLinecap="round"
+              />
+              <line
+                x1={b.p0.x}
+                y1={b.p0.y}
+                x2={b.p1.x}
+                y2={b.p1.y}
+                stroke={theme.bridgeWood}
                 strokeWidth="22"
-                strokeLinecap="round"
+                strokeDasharray="6 4"
               />
+            </g>
+          ))}
+
+          {/* 3. Exact 4-layer cream serpentine road on land */}
+          {roadSegments.map((d, i) => (
+            <g key={`rd-${i}`}>
+              <path d={d} fill="none" stroke="rgba(0,0,0,0.12)" strokeWidth="38" strokeLinecap="round" />
+              <path d={d} fill="none" stroke={theme.roadBorder} strokeWidth="34" strokeLinecap="round" />
+              <path d={d} fill="none" stroke={theme.roadFill} strokeWidth="28" strokeLinecap="round" />
               <path
-                d={roadPath}
-                fill="none"
-                stroke={theme.roadFill}
-                strokeWidth="16"
-                strokeLinecap="round"
-              />
-              <path
-                d={roadPath}
+                d={d}
                 fill="none"
                 stroke={theme.roadDash}
-                strokeWidth="3"
-                strokeDasharray="8 10"
+                strokeWidth="2.6"
+                strokeDasharray="9 10"
                 strokeLinecap="round"
+                opacity="0.72"
               />
-            </>
-          )}
+            </g>
+          ))}
         </svg>
 
-        {/* Interactive 3D Stage Nodes overlaid at exact S-curve coordinates */}
+        {/* 4. Exact 6-sided Rounded Hexagon 3D Stage Nodes */}
         {unit.stages.map((stage, i) => {
-          const coord = nodeCoords[i];
+          const pt = nodePoints[i];
           const stageDoneCount = stage.partIds.filter((pid) =>
             completedParts.has(`${unit.unitNumber}:${stage.stageId}:${pid}`)
           ).length;
           const stageTotal = Math.max(1, stage.partIds.length);
           const stageCompleted = stageDoneCount >= stageTotal;
-          const leftPct = (coord.x / svgW) * 100;
-          const topPx = coord.y;
+          const faceColor = stageCompleted ? '#FFC800' : theme.nodeFace;
+          const lipColor = stageCompleted ? '#CC9A00' : theme.nodeLip;
 
           return (
             <div
               key={stage.stageId}
               className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center z-10"
-              style={{ left: `${leftPct}%`, top: `${topPx}px` }}
+              style={{ left: `${(pt.x / w) * 100}%`, top: `${pt.y}px` }}
             >
               <button
                 type="button"
                 onClick={() => onSelectStage(stage)}
-                className="group relative w-16 h-16 sm:w-[68px] sm:h-[68px] rounded-full flex items-center justify-center text-white active:translate-y-1 transition-transform"
-                style={{
-                  backgroundColor: stageCompleted ? '#FFC800' : theme.nodeFace,
-                  boxShadow: stageCompleted
-                    ? '0 6px 0 #CC9A00, 0 10px 18px rgba(0,0,0,0.22)'
-                    : `0 6px 0 ${theme.nodeLip}, 0 10px 18px rgba(0,0,0,0.22)`,
-                }}
+                className="relative w-[70px] h-[74px] flex items-center justify-center active:translate-y-1 transition-transform"
               >
-                {/* Top specular highlight */}
-                <span className="pointer-events-none absolute top-1.5 left-3 right-3 h-2.5 rounded-full bg-white/30" />
-                {getStageIcon(i, unit.stages.length, stageCompleted)}
-                <span className="absolute -bottom-2 px-2 py-0.5 rounded-full bg-white text-slate-800 text-[10px] font-extrabold shadow border border-slate-200">
+                <svg viewBox="0 0 100 108" className="absolute inset-0 w-full h-full drop-shadow-md">
+                  {/* 3D Hexagon bottom lip */}
+                  <path d={ROUNDED_HEX_PATH} transform="translate(0, 7)" fill={lipColor} />
+                  {/* Hexagon face */}
+                  <path d={ROUNDED_HEX_PATH} fill={faceColor} />
+                  {/* Specular top rim */}
+                  <path d={ROUNDED_HEX_PATH} fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="4" />
+                </svg>
+                <span className="relative z-10 text-white -mt-1">
+                  {getStageIcon(i, unit.stages.length, stageCompleted)}
+                </span>
+                <span className="absolute -bottom-1.5 z-20 px-2 py-0.5 rounded-full bg-white text-slate-800 text-[10px] font-extrabold shadow border border-slate-200">
                   {stageDoneCount}/{stageTotal}
                 </span>
               </button>
-              <span className="mt-2.5 px-2.5 py-0.5 rounded-full bg-white/92 backdrop-blur-xs text-[11px] font-extrabold text-slate-800 shadow-sm border border-white/80 text-center max-w-[165px] truncate">
+              <span className="mt-1.5 px-2.5 py-0.5 rounded-full bg-white/92 backdrop-blur-xs text-[11px] font-extrabold text-slate-800 shadow-sm border border-white/80 text-center max-w-[160px] truncate">
                 {stage.title}
               </span>
             </div>
