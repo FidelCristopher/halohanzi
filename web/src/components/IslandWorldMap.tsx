@@ -199,10 +199,7 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
   completedParts,
   onStartPart,
 }) => {
-  const [selectedStage, setSelectedStage] = useState<{
-    unit: UnitIndexItem;
-    stage: StageSummary;
-  } | null>(null);
+  const [openStageKey, setOpenStageKey] = useState<string | null>(null);
 
   const eraOcean = getExactEraOcean(hskLevel);
 
@@ -212,6 +209,7 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
       style={{
         backgroundColor: eraOcean.oceanColor,
       }}
+      onClick={() => setOpenStageKey(null)}
     >
       {/* Full-bleed repeating SVG ocean wave ripples matching APK oceanWaveColor */}
       <svg
@@ -255,87 +253,23 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
             hasPrevious={idx > 0}
             hasNext={idx < units.length - 1}
             completedParts={completedParts}
-            onSelectStage={(stage) => {
+            openStageKey={openStageKey}
+            onToggleStage={(stage) => {
               if (stage.partIds.length <= 1) {
+                setOpenStageKey(null);
                 onStartPart(unit.unitNumber, stage.stageId, stage.partIds[0] || 'part1');
               } else {
-                setSelectedStage({ unit, stage });
+                const key = `${unit.unitNumber}:${stage.stageId}`;
+                setOpenStageKey((prev) => (prev === key ? null : key));
               }
+            }}
+            onStartPart={(stageId, partId) => {
+              setOpenStageKey(null);
+              onStartPart(unit.unitNumber, stageId, partId);
             }}
           />
         ))}
       </div>
-
-      {/* Part Selector Modal */}
-      {selectedStage && (
-        <div
-          className="fixed inset-0 z-50 bg-slate-950/55 backdrop-blur-xs flex items-end sm:items-center justify-center p-4"
-          onClick={() => setSelectedStage(null)}
-        >
-          <div
-            className="bg-white rounded-3xl w-full max-w-md p-6 shadow-2xl border border-slate-200"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-600">
-              Bab {selectedStage.unit.unitNumber} · {selectedStage.unit.title}
-            </p>
-            <h3 className="text-xl font-extrabold text-slate-900 mt-1">
-              {selectedStage.stage.title}
-            </h3>
-            {selectedStage.stage.subtitle && (
-              <p className="text-sm text-slate-500 mt-1">{selectedStage.stage.subtitle}</p>
-            )}
-
-            <div className="mt-5 space-y-2.5">
-              {selectedStage.stage.partIds.map((pid, i) => {
-                const key = `${selectedStage.unit.unitNumber}:${selectedStage.stage.stageId}:${pid}`;
-                const isDone = completedParts.has(key);
-                return (
-                  <button
-                    key={pid}
-                    type="button"
-                    onClick={() => {
-                      const uNum = selectedStage.unit.unitNumber;
-                      const sId = selectedStage.stage.stageId;
-                      setSelectedStage(null);
-                      onStartPart(uNum, sId, pid);
-                    }}
-                    className={`w-full flex items-center justify-between px-4 py-3.5 rounded-2xl border-2 font-bold transition-all ${
-                      isDone
-                        ? 'bg-amber-50 border-amber-300 text-amber-900'
-                        : 'bg-emerald-50/70 border-emerald-200 hover:border-emerald-400 text-slate-800'
-                    }`}
-                  >
-                    <span className="flex items-center gap-3">
-                      <span
-                        className={`w-8 h-8 rounded-full flex items-center justify-center text-white ${
-                          isDone ? 'bg-amber-400' : 'bg-emerald-500'
-                        }`}
-                      >
-                        {isDone ? (
-                          <Check className="w-4 h-4 stroke-[3]" />
-                        ) : (
-                          <Play className="w-4 h-4 fill-white" />
-                        )}
-                      </span>
-                      <span>Bagian {i + 1}</span>
-                    </span>
-                    <ChevronRight className="w-5 h-5 text-slate-400" />
-                  </button>
-                );
-              })}
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setSelectedStage(null)}
-              className="mt-4 w-full py-2.5 rounded-xl text-sm font-bold text-slate-500 hover:bg-slate-100"
-            >
-              Tutup
-            </button>
-          </div>
-        </div>
-      )}
     </div>
   );
 };
@@ -345,13 +279,17 @@ interface ChapterArchipelagoSectionProps {
   hasPrevious: boolean;
   hasNext: boolean;
   completedParts: Set<string>;
-  onSelectStage: (stage: StageSummary) => void;
+  openStageKey: string | null;
+  onToggleStage: (stage: StageSummary) => void;
+  onStartPart: (stageId: string, partId: string) => void;
 }
 
 const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   unit,
   completedParts,
-  onSelectStage,
+  openStageKey,
+  onToggleStage,
+  onStartPart,
 }) => {
   const theme = useMemo(
     () => getExactIslandTheme(unit.unitNumber, unit.hskLevel),
@@ -744,16 +682,31 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           const faceColor = stageCompleted ? '#FFC800' : nodeFace;
           const lipColor = stageCompleted ? '#CC9A00' : nodeLip;
           const isCurrentActive = i === firstActiveStageIdx && !stageCompleted;
+          const stageKey = `${unit.unitNumber}:${stage.stageId}`;
+          const isDropdownOpen = openStageKey === stageKey;
+          // Shift bubble horizontally if node is near left/right edge so it stays cleanly centered
+          const xFrac = pt.x / w;
+          const bubbleShiftClass =
+            xFrac < 0.38
+              ? 'left-0 -translate-x-4'
+              : xFrac > 0.62
+              ? 'right-0 translate-x-4'
+              : 'left-1/2 -translate-x-1/2';
 
           return (
             <div
               key={stage.stageId}
-              className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center z-10"
-              style={{ left: `${(pt.x / w) * 100}%`, top: `${pt.y}px` }}
+              className={`absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center ${
+                isDropdownOpen ? 'z-40' : 'z-10'
+              }`}
+              style={{ left: `${xFrac * 100}%`, top: `${pt.y}px` }}
             >
               <button
                 type="button"
-                onClick={() => onSelectStage(stage)}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onToggleStage(stage);
+                }}
                 className="relative w-[72px] h-[76px] flex items-center justify-center active:translate-y-1 transition-transform"
               >
                 {isCurrentActive && (
@@ -782,6 +735,62 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               <span className="mt-1.5 px-2.5 py-0.5 rounded-full bg-white/92 backdrop-blur-xs text-[11px] font-extrabold text-slate-800 shadow-sm border border-white/80 text-center max-w-[160px] truncate">
                 {stage.title}
               </span>
+
+              {/* Inline Dropdown / Popover Bubble right below the clicked stage node (matches APK!) */}
+              {isDropdownOpen && (
+                <div
+                  onClick={(e) => e.stopPropagation()}
+                  className={`absolute top-full mt-2.5 ${bubbleShiftClass} w-64 rounded-2xl bg-white shadow-2xl border-2 border-slate-200/90 p-3.5 text-left`}
+                >
+                  {/* Upward pointer arrow */}
+                  <div
+                    className={`absolute -top-2 w-3.5 h-3.5 bg-white border-t-2 border-l-2 border-slate-200/90 rotate-45 ${
+                      xFrac < 0.38
+                        ? 'left-10'
+                        : xFrac > 0.62
+                        ? 'right-10'
+                        : 'left-1/2 -translate-x-1/2'
+                    }`}
+                  />
+                  <p className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600">
+                    Bab {unit.unitNumber} · Stage {i + 1}
+                  </p>
+                  <h4 className="text-sm font-extrabold text-slate-900 mt-0.5 leading-snug">
+                    {stage.title}
+                  </h4>
+                  {stage.subtitle && (
+                    <p className="text-xs text-slate-500 mt-0.5 line-clamp-2">{stage.subtitle}</p>
+                  )}
+                  <div className="mt-3 space-y-1.5">
+                    {stage.partIds.map((pid, pIdx) => {
+                      const pKey = `${unit.unitNumber}:${stage.stageId}:${pid}`;
+                      const isDone = completedParts.has(pKey);
+                      return (
+                        <button
+                          key={pid}
+                          type="button"
+                          onClick={() => onStartPart(stage.stageId, pid)}
+                          className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl border-2 border-b-4 text-xs font-extrabold active:translate-y-0.5 transition-all ${
+                            isDone
+                              ? 'bg-amber-50 border-amber-300 text-amber-900'
+                              : 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00] text-white'
+                          }`}
+                        >
+                          <span className="flex items-center gap-2">
+                            {isDone ? (
+                              <Check className="w-4 h-4 stroke-[3] text-amber-600" />
+                            ) : (
+                              <Play className="w-3.5 h-3.5 fill-white" />
+                            )}
+                            <span>Bagian {pIdx + 1}</span>
+                          </span>
+                          <ChevronRight className={`w-4 h-4 ${isDone ? 'text-amber-500' : 'text-white/90'}`} />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
             </div>
           );
         })}
