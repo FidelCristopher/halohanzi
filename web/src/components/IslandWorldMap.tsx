@@ -10,6 +10,12 @@ import {
   Sparkles,
   Trophy,
 } from 'lucide-react';
+import {
+  EraIslandLandmarks,
+  MiniCloudSvg,
+  SailboatSvg,
+  SeaRockSvg,
+} from './IslandPropsSvg';
 
 export interface StageSummary {
   stageId: string;
@@ -761,23 +767,32 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               {/* Main land top + highland highlight */}
               <path d={buildIslandSvgPath(isl, 1.0, 1.0, 0)} fill={theme.landTop} />
               <path d={buildIslandSvgPath(isl, 0.82, 0.78, -4)} fill={theme.landHighlight} opacity="0.6" />
-              {/* Flat-vector trees inside larger islands */}
-              {isl.rx > 90 && (
-                <>
-                  <g transform={`translate(${isl.cx - isl.rx * 0.58}, ${isl.cy - isl.ry * 0.25})`}>
-                    <ellipse cx="0" cy="10" rx="9" ry="4" fill="rgba(0,0,0,0.16)" />
-                    <circle cx="0" cy="0" r="12" fill={theme.treeDark} />
-                    <circle cx="-2.5" cy="-3" r="8.5" fill={theme.treeLight} />
-                  </g>
-                  <g transform={`translate(${isl.cx + isl.rx * 0.56}, ${isl.cy + isl.ry * 0.22})`}>
-                    <ellipse cx="0" cy="10" rx="8" ry="3.5" fill="rgba(0,0,0,0.16)" />
-                    <circle cx="0" cy="0" r="11" fill={theme.treeDark} />
-                    <circle cx="-2" cy="-3" r="7.5" fill={theme.treeLight} />
-                  </g>
-                </>
+              {/* Rich Era-specific Landmarks + Micro-Terrain Details inside larger islands */}
+              {isl.rx > 100 && (
+                <EraIslandLandmarks
+                  hskLevel={unit.hskLevel}
+                  unitNumber={unit.unitNumber + idx}
+                  cx={isl.cx}
+                  cy={isl.cy}
+                  rx={isl.rx}
+                  ry={isl.ry}
+                  treeLight={theme.treeLight}
+                  treeDark={theme.treeDark}
+                />
               )}
             </g>
           ))}
+
+          {/* 1b. Ambient Sea Rocks, Sailboats & Floating Clouds */}
+          <SeaRockSvg cx={32} cy={h * 0.32} r={14} />
+          <SeaRockSvg cx={w - 30} cy={h * 0.68} r={13} />
+          <SailboatSvg
+            x={unit.unitNumber % 2 === 0 ? 44 : w - 46}
+            y={h * 0.48}
+            sailColor={theme.frameColor}
+          />
+          <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? w - 60 : 62} y={76} scale={0.95} />
+          <MiniCloudSvg x={unit.unitNumber % 2 === 0 ? 58 : w - 58} y={h * 0.78} scale={0.8} />
 
           {/* 2. Wooden bridges across open water */}
           {bridgeSegments.map((b, i) => (
