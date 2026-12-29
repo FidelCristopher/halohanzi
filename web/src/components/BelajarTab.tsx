@@ -1,7 +1,16 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ChevronDown, Sparkles } from 'lucide-react';
+import { ArrowUp, Check, ChevronDown, Flame, Star } from 'lucide-react';
 import { IslandWorldMap, type UnitIndexItem } from './IslandWorldMap';
 import { LessonExerciseView, type WebExercise } from './LessonExerciseView';
+
+const HSK_META: Record<number, { label: string; sub: string }> = {
+  1: { label: 'HSK 1: Pemula', sub: '16 Bab - 300 Kosakata' },
+  2: { label: 'HSK 2: Dasar', sub: '14 Bab - 200 Kosakata' },
+  3: { label: 'HSK 3: Menengah', sub: '25 Bab - 500 Kosakata' },
+  4: { label: 'HSK 4: Menengah Atas', sub: '50 Bab - 1000 Kosakata' },
+  5: { label: 'HSK 5: Lanjutan', sub: '80 Bab - 1600 Kosakata' },
+  6: { label: 'HSK 6: Mahir', sub: '90 Bab - 1800 Kosakata' },
+};
 
 interface LoadedLesson {
   id: string;
@@ -44,6 +53,13 @@ export const BelajarTab: React.FC = () => {
 
   const [completedParts, setCompletedParts] = useState<Set<string>>(() => loadCompletedParts());
   const [totalXp, setTotalXp] = useState<number>(() => loadXp());
+  const [showScrollTop, setShowScrollTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowScrollTop(window.scrollY > 360);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const [activeSession, setActiveSession] = useState<{
     unitNumber: number;
@@ -130,54 +146,87 @@ export const BelajarTab: React.FC = () => {
 
   return (
     <div className="relative min-h-screen w-full">
-      {/* Top Floating Bar over Ocean: Clean HSK 1-6 Dropdown (No bookmark icon, matches APK) + XP pill */}
+      {/* Top Floating Bar over Ocean: Exact 1-to-1 HomeScreen.kt (Left White Pill HSK Selector + Right White Pill Streak & XP) */}
       <div className="sticky top-0 z-30 px-4 py-2.5 pointer-events-none">
-        <div className="max-w-2xl mx-auto flex items-center justify-between">
+        <div className="max-w-[420px] mx-auto flex items-center justify-between">
           <div className="relative pointer-events-auto">
             <button
               type="button"
               onClick={() => setDropdownOpen((o) => !o)}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-2xl bg-white/92 hover:bg-white backdrop-blur-md border border-white/80 text-slate-900 font-extrabold text-sm shadow-lg transition-all"
+              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-[22px] bg-[#FAFDF8] hover:bg-white border border-[#CCE4F7] text-[#0F4C81] font-bold text-[13.5px] shadow-md transition-all"
             >
               <span>HSK {hskLevel}</span>
               <ChevronDown
-                className={`w-4 h-4 text-slate-600 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
+                className={`w-4 h-4 text-[#0F4C81] transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
               />
             </button>
 
             {dropdownOpen && (
-              <div className="absolute left-0 mt-2 w-40 rounded-2xl bg-white shadow-xl border border-slate-200 py-1.5 z-40">
-                {[1, 2, 3, 4, 5, 6].map((lvl) => (
-                  <button
-                    key={lvl}
-                    type="button"
-                    onClick={() => {
-                      setHskLevel(lvl);
-                      setDropdownOpen(false);
-                      window.scrollTo({ top: 0, behavior: 'smooth' });
-                    }}
-                    className={`w-full text-left px-4 py-2 text-sm font-bold flex items-center justify-between ${
-                      hskLevel === lvl
-                        ? 'bg-emerald-50 text-emerald-700'
-                        : 'text-slate-700 hover:bg-slate-50'
-                    }`}
-                  >
-                    <span>HSK {lvl}</span>
-                    <span className="text-xs text-slate-400">
-                      {index.filter((u) => u.hskLevel === lvl).length} Bab
-                    </span>
-                  </button>
-                ))}
+              <div className="absolute left-0 mt-2 w-60 rounded-[20px] bg-[#FAFDF8] shadow-xl border border-[#CCE4F7] py-1.5 z-40">
+                <p className="px-4 py-2 text-[10.5px] font-bold tracking-wider uppercase text-slate-500 border-b border-[#CCE4F7]">
+                  PILIH TINGKAT KEMAMPUAN
+                </p>
+                <div className="p-1.5 space-y-0.5">
+                  {[1, 2, 3, 4, 5, 6].map((lvl) => {
+                    const isSelected = hskLevel === lvl;
+                    const info = HSK_META[lvl];
+                    return (
+                      <button
+                        key={lvl}
+                        type="button"
+                        onClick={() => {
+                          setHskLevel(lvl);
+                          setDropdownOpen(false);
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }}
+                        className={`w-full text-left px-2.5 py-2 rounded-[14px] flex items-center gap-2 transition-colors ${
+                          isSelected ? 'bg-[#EAF5FF]' : 'hover:bg-slate-100/80'
+                        }`}
+                      >
+                        <span className="w-4 flex items-center justify-center shrink-0">
+                          {isSelected && <Check className="w-4 h-4 text-[#1E88E5] stroke-[3]" />}
+                        </span>
+                        <div>
+                          <div
+                            className={`text-[13px] leading-tight ${
+                              isSelected ? 'font-bold text-[#0F4C81]' : 'font-semibold text-[#183049]'
+                            }`}
+                          >
+                            {info.label}
+                          </div>
+                          <div className="text-[11px] text-slate-500">{info.sub}</div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
             )}
           </div>
 
-          <div className="pointer-events-auto inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white/92 backdrop-blur-md border border-white/80 text-amber-700 text-xs font-extrabold shadow-lg">
-            <Sparkles className="w-4 h-4 text-amber-500" />
-            <span>{totalXp} XP</span>
+          <div className="pointer-events-auto inline-flex items-center gap-3 px-3.5 py-1.5 rounded-[22px] bg-[#FAFDF8] border border-[#DDE7D8] text-[#183049] font-extrabold text-[13px] shadow-md">
+            <span className="inline-flex items-center gap-1">
+              <Flame className="w-4 h-4 text-[#FF6D00] fill-[#FF6D00]" />
+              <span>1</span>
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Star className="w-4 h-4 text-[#FFB800] fill-[#FFB800]" />
+              <span>{totalXp + 120}</span>
+            </span>
           </div>
         </div>
       </div>
+
+      {showScrollTop && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          aria-label="Scroll ke Atas"
+          className="fixed right-5 bottom-24 z-30 w-11 h-11 rounded-full bg-[#1F6A3B] hover:bg-[#17552E] text-white shadow-lg flex items-center justify-center transition-transform active:scale-95"
+        >
+          <ArrowUp className="w-5 h-5" />
+        </button>
+      )}
 
       {loading && (
         <div className="min-h-[70vh] flex items-center justify-center bg-sky-50">
