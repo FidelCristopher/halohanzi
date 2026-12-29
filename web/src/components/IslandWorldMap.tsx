@@ -11,8 +11,11 @@ import {
   Trophy,
 } from 'lucide-react';
 import {
+  BushSvg,
   EraIslandLandmarks,
+  FlowerClusterSvg,
   MiniCloudSvg,
+  PineTreeSvg,
   SailboatSvg,
   SeaRockSvg,
 } from './IslandPropsSvg';
@@ -357,9 +360,30 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   const frameColor = theme.bannerMid;
   const rimColor = theme.bannerStart;
   const boardFaceColor = theme.isDarkFace ? theme.bannerStart : '#F8FCF6';
-  const postColor = theme.cliffShadow;
+  const postColor =
+    unit.hskLevel === 1
+      ? '#7D4B22'
+      : unit.hskLevel === 2
+      ? '#69503C'
+      : unit.hskLevel === 3
+      ? '#9E211E'
+      : unit.hskLevel === 4
+      ? '#9E5A27'
+      : unit.hskLevel === 5
+      ? theme.bannerMid
+      : '#4C3385';
   const nodeFace = theme.bannerEnd;
   const nodeLip = theme.bannerStart;
+
+  const firstActiveStageIdx = useMemo(() => {
+    const idx = unit.stages.findIndex((s) => {
+      const done = s.partIds.filter((pid) =>
+        completedParts.has(`${unit.unitNumber}:${s.stageId}:${pid}`)
+      ).length;
+      return done < Math.max(1, s.partIds.length);
+    });
+    return idx === -1 ? 0 : idx;
+  }, [unit.stages, unit.unitNumber, completedParts]);
   const totalParts = unit.stages.reduce((acc, s) => acc + Math.max(1, s.partIds.length), 0);
   const doneParts = unit.stages.reduce(
     (acc, s) =>
@@ -482,15 +506,52 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
 
   return (
     <section className="relative flex flex-col items-center">
-      {/* 3D IslandChapterSignboard planted into signboardPromontory */}
-      <div className="relative z-20 w-[82%] -mb-10">
+      {/* 3D IslandChapterSignboard (13 Biome Ornament Styles + Dual Support Posts + Ground Shadows) */}
+      <div className="relative z-20 w-[84%] -mb-10">
+        {/* Biome Roof Ornament: Pagoda curved eaves (HSK 3) or Snow cap (HSK 1 alpine) */}
+        {unit.hskLevel === 3 && (
+          <svg viewBox="0 0 320 22" className="w-full h-5 -mb-1.5 overflow-visible">
+            <path
+              d="M 8 20 Q 38 2 70 6 L 250 6 Q 282 2 312 20 L 296 22 L 24 22 Z"
+              fill={rimColor}
+            />
+            <path
+              d="M 18 18 Q 44 6 72 9 L 248 9 Q 276 6 302 18 Z"
+              fill={theme.bannerAccent}
+              opacity="0.85"
+            />
+          </svg>
+        )}
+        {unit.hskLevel === 1 && unit.unitNumber % 4 === 3 && (
+          <svg viewBox="0 0 320 14" className="w-full h-3.5 -mb-1 overflow-visible">
+            <path
+              d="M 20 14 Q 60 0 110 8 Q 160 0 210 7 Q 260 0 300 14 Z"
+              fill="#FFFFFF"
+              opacity="0.95"
+            />
+          </svg>
+        )}
+
         <div
-          className="rounded-2xl p-1"
+          className="relative rounded-2xl p-1"
           style={{
             backgroundColor: rimColor,
-            boxShadow: `0 6px 0 ${rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
+            boxShadow: theme.isDarkFace
+              ? `0 6px 0 ${rimColor}, 0 0 18px ${theme.bannerAccent}55`
+              : `0 6px 0 ${rimColor}, 0 12px 22px rgba(0,0,0,0.22)`,
           }}
         >
+          {/* 4-corner rivets (Meadow/Steampunk) or diamonds (Prehistoric/Cosmic) */}
+          {['top-2 left-2', 'top-2 right-2', 'bottom-2 left-2', 'bottom-2 right-2'].map((pos) => (
+            <span
+              key={pos}
+              className={`pointer-events-none absolute ${pos} w-2 h-2 z-10 ${
+                unit.hskLevel === 2 || unit.hskLevel === 6 ? 'rotate-45 rounded-[1px]' : 'rounded-full'
+              }`}
+              style={{ backgroundColor: theme.bannerAccent, opacity: 0.9 }}
+            />
+          ))}
+
           <div className="rounded-[13px] p-1" style={{ backgroundColor: frameColor }}>
             <div
               className="rounded-[9px] px-4 py-2.5 text-center"
@@ -531,13 +592,25 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               >
                 {unit.title}
               </h2>
+              {unit.subtitle && (
+                <p
+                  className="text-[11px] mt-0.5 line-clamp-1"
+                  style={{ color: theme.isDarkFace ? '#CBD5E1' : '#475569' }}
+                >
+                  {unit.subtitle}
+                </p>
+              )}
             </div>
           </div>
         </div>
-        {/* Dual support posts */}
+        {/* Dual support posts with elliptical ground shadows */}
         <div className="flex justify-between px-12 -mt-0.5">
-          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: postColor }} />
-          <div className="w-3.5 h-8 rounded-b-md" style={{ backgroundColor: postColor }} />
+          {[0, 1].map((p) => (
+            <div key={p} className="relative flex flex-col items-center">
+              <div className="w-3.5 h-8 rounded-b-md shadow-inner" style={{ backgroundColor: postColor }} />
+              <div className="w-7 h-2 -mt-1 rounded-full bg-black/20" />
+            </div>
+          ))}
         </div>
       </div>
 
@@ -572,8 +645,8 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               {/* Main land top + highland highlight */}
               <path d={buildIslandSvgPath(isl, 1.0, 1.0, 0)} fill={theme.landTop} />
               <path d={buildIslandSvgPath(isl, 0.82, 0.78, -4)} fill={theme.landHighlight} opacity="0.6" />
-              {/* Rich Era-specific Landmarks + Micro-Terrain Details inside larger islands */}
-              {isl.rx > 100 && (
+              {/* Rich Era-specific Landmarks + Micro-Terrain Details inside all islands (>55px) */}
+              {isl.rx > 100 ? (
                 <EraIslandLandmarks
                   hskLevel={unit.hskLevel}
                   unitNumber={unit.unitNumber + idx}
@@ -584,7 +657,25 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
                   treeLight={theme.treeLight}
                   treeDark={theme.treeDark}
                 />
-              )}
+              ) : isl.rx > 55 ? (
+                <g>
+                  <PineTreeSvg
+                    x={isl.cx - 8}
+                    y={isl.cy - 6}
+                    light={theme.treeLight}
+                    dark={theme.treeDark}
+                    scale={0.85}
+                  />
+                  <BushSvg
+                    x={isl.cx + 12}
+                    y={isl.cy + 6}
+                    light={theme.treeLight}
+                    dark={theme.treeDark}
+                    scale={0.75}
+                  />
+                  <FlowerClusterSvg x={isl.cx - 12} y={isl.cy + 10} scale={0.85} />
+                </g>
+              ) : null}
             </g>
           ))}
 
@@ -652,6 +743,7 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
           const stageCompleted = stageDoneCount >= stageTotal;
           const faceColor = stageCompleted ? '#FFC800' : nodeFace;
           const lipColor = stageCompleted ? '#CC9A00' : nodeLip;
+          const isCurrentActive = i === firstActiveStageIdx && !stageCompleted;
 
           return (
             <div
@@ -662,15 +754,23 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
               <button
                 type="button"
                 onClick={() => onSelectStage(stage)}
-                className="relative w-[70px] h-[74px] flex items-center justify-center active:translate-y-1 transition-transform"
+                className="relative w-[72px] h-[76px] flex items-center justify-center active:translate-y-1 transition-transform"
               >
+                {isCurrentActive && (
+                  <span className="pointer-events-none absolute -inset-2 rounded-full bg-white/45 animate-ping" />
+                )}
                 <svg viewBox="0 0 100 108" className="absolute inset-0 w-full h-full drop-shadow-md">
                   {/* 3D Hexagon bottom lip */}
                   <path d={ROUNDED_HEX_PATH} transform="translate(0, 7)" fill={lipColor} />
                   {/* Hexagon face */}
                   <path d={ROUNDED_HEX_PATH} fill={faceColor} />
                   {/* Specular top rim */}
-                  <path d={ROUNDED_HEX_PATH} fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="4" />
+                  <path
+                    d={ROUNDED_HEX_PATH}
+                    fill="none"
+                    stroke={isCurrentActive ? '#FFFFFF' : 'rgba(255,255,255,0.42)'}
+                    strokeWidth={isCurrentActive ? '5.5' : '4'}
+                  />
                 </svg>
                 <span className="relative z-10 text-white -mt-1">
                   {getStageIcon(i, unit.stages.length, stageCompleted)}

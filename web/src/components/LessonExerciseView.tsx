@@ -261,7 +261,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-50 flex flex-col">
-      {/* Top Bar */}
+      {/* Top Bar matching APK LessonExerciseScreen */}
       <header className="bg-white border-b border-slate-200 px-4 py-3 flex items-center gap-3 max-w-3xl w-full mx-auto">
         <button
           type="button"
@@ -271,19 +271,23 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
         >
           <X className="w-5 h-5" />
         </button>
-        <div className="flex-1 h-3 bg-slate-200 rounded-full overflow-hidden">
-          <div
-            className="h-full bg-emerald-500 rounded-full transition-all duration-300"
-            style={{ width: `${progressPct}%` }}
-          />
+        <div className="flex-1 flex flex-col gap-1">
+          {combo >= 2 && (
+            <div className="flex justify-center">
+              <span className="inline-flex items-center gap-1 text-xs font-extrabold text-orange-600 bg-orange-50 border border-orange-200 px-2.5 py-0.5 rounded-full">
+                <Flame className="w-3.5 h-3.5 fill-orange-500" />
+                Combo x{combo}!
+              </span>
+            </div>
+          )}
+          <div className="h-3.5 bg-slate-200 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-[#58CC02] rounded-full transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
         </div>
-        {combo >= 2 && (
-          <span className="flex items-center gap-1 text-xs font-extrabold text-orange-600 bg-orange-50 px-2.5 py-1 rounded-full">
-            <Flame className="w-3.5 h-3.5 fill-orange-500" />
-            {combo}x
-          </span>
-        )}
-        <span className="text-xs font-bold text-slate-500">
+        <span className="text-xs font-extrabold text-slate-500">
           {idx + 1}/{exercises.length}
         </span>
       </header>
@@ -346,7 +350,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                   type="button"
                   disabled={submitted}
                   onClick={() => setSelectedPictureId(opt.id)}
-                  className={`rounded-2xl border-2 p-3 flex flex-col items-center justify-between transition-all ${borderClass}`}
+                  className={`rounded-2xl border-2 border-b-4 p-3 flex flex-col items-center justify-between active:translate-y-0.5 transition-all ${borderClass}`}
                 >
                   <div className="w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
                     {opt.imageRes ? (
@@ -385,12 +389,12 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                       setSelectedLeft(pair.id);
                       speakChinese(pair.hanzi);
                     }}
-                    className={`w-full rounded-2xl border-2 px-3 py-3 text-left transition-all ${
+                    className={`w-full rounded-2xl border-2 border-b-4 px-3 py-3 text-left active:translate-y-0.5 transition-all ${
                       isMatched
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-60'
                         : isSel
-                        ? 'border-emerald-500 bg-emerald-50 ring-2 ring-emerald-200'
-                        : 'border-slate-200 bg-white hover:border-emerald-300'
+                        ? 'border-[#2563EB] bg-blue-50 ring-2 ring-blue-200'
+                        : 'border-slate-200 bg-white hover:border-blue-300'
                     }`}
                   >
                     <p className="text-xs font-semibold text-emerald-700">{pair.pinyin}</p>
@@ -426,12 +430,12 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                         setSelectedLeft(null);
                       }
                     }}
-                    className={`w-full rounded-2xl border-2 px-3 py-4 text-sm font-bold text-center transition-all ${
+                    className={`w-full rounded-2xl border-2 border-b-4 px-3 py-4 text-sm font-bold text-center active:translate-y-0.5 transition-all ${
                       isMatched
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-60'
                         : wrongPairFlash
                         ? 'border-rose-400 bg-rose-50'
-                        : 'border-slate-200 bg-white hover:border-emerald-300 text-slate-800'
+                        : 'border-slate-200 bg-white hover:border-[#2563EB] text-slate-800'
                     }`}
                   >
                     {pair.translation}
@@ -589,17 +593,17 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
             type="button"
             disabled={!submitted && !canCheck}
             onClick={submitted ? handleNext : handleCheck}
-            className={`w-full sm:w-auto px-8 py-3.5 rounded-2xl font-extrabold text-white shadow transition-all ${
+            className={`w-full sm:w-auto px-8 py-3.5 rounded-2xl border-b-4 font-extrabold uppercase tracking-wide text-white active:translate-y-0.5 transition-all ${
               submitted
                 ? isCorrect
-                  ? 'bg-emerald-600 hover:bg-emerald-700'
-                  : 'bg-rose-600 hover:bg-rose-700'
+                  ? 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00]'
+                  : 'bg-rose-500 hover:bg-rose-600 border-rose-700'
                 : canCheck
-                ? 'bg-emerald-600 hover:bg-emerald-700'
-                : 'bg-slate-300 cursor-not-allowed'
+                ? 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00]'
+                : 'bg-slate-300 border-slate-400 cursor-not-allowed'
             }`}
           >
-            {submitted ? (idx + 1 >= exercises.length ? 'Selesai' : 'Lanjut') : 'Periksa'}
+            {submitted ? (idx + 1 >= exercises.length ? 'SELESAI' : 'LANJUTKAN') : 'PERIKSA'}
           </button>
         </div>
       </footer>

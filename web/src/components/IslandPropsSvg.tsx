@@ -275,49 +275,53 @@ export const EraIslandLandmarks: React.FC<{
 
       {hskLevel === 1 && (
         <>
-          {variant === 0 && <CabinSvg x={leftX} y={topY} />}
-          {variant === 1 && <WindmillSvg x={leftX} y={topY} />}
-          {variant === 2 && <LighthouseSvg x={leftX} y={topY} />}
-          <PineTreeSvg x={rightX} y={topY + 12} light={treeLight} dark={treeDark} />
-          <WoodenFenceSvg x={rightX - 8} y={botY} />
+          {variant === 0 && <CabinSvg x={leftX} y={topY} scale={1.2} />}
+          {variant === 1 && <WindmillSvg x={leftX} y={topY} scale={1.2} />}
+          {variant === 2 && <LighthouseSvg x={leftX} y={topY} scale={1.18} />}
+          <PineTreeSvg x={rightX} y={topY + 12} light={treeLight} dark={treeDark} scale={1.12} />
+          <WoodenFenceSvg x={rightX - 8} y={botY} scale={1.08} />
         </>
       )}
 
       {hskLevel === 2 && (
         <>
-          {variant % 2 === 0 ? <PyramidSvg x={leftX} y={topY} /> : <VolcanoSvg x={leftX} y={topY} />}
-          <PineTreeSvg x={rightX} y={botY} light={treeLight} dark={treeDark} />
+          {variant % 2 === 0 ? (
+            <PyramidSvg x={leftX} y={topY} scale={1.2} />
+          ) : (
+            <VolcanoSvg x={leftX} y={topY} scale={1.2} />
+          )}
+          <PineTreeSvg x={rightX} y={botY} light={treeLight} dark={treeDark} scale={1.12} />
         </>
       )}
 
       {hskLevel === 3 && (
         <>
-          <PagodaSvg x={leftX} y={topY} />
-          <SakuraTreeSvg x={rightX} y={topY + 10} />
-          <SakuraTreeSvg x={leftX + 10} y={botY} scale={0.85} />
+          <PagodaSvg x={leftX} y={topY} scale={1.22} />
+          <SakuraTreeSvg x={rightX} y={topY + 10} scale={1.16} />
+          <SakuraTreeSvg x={leftX + 10} y={botY} scale={0.95} />
         </>
       )}
 
       {hskLevel === 4 && (
         <>
-          <LighthouseSvg x={leftX} y={topY} />
-          <BrassGearSvg x={rightX} y={botY} />
-          <ZeppelinSvg x={rightX - 4} y={topY - 12} scale={0.85} />
+          <LighthouseSvg x={leftX} y={topY} scale={1.18} />
+          <BrassGearSvg x={rightX} y={botY} scale={1.15} />
+          <ZeppelinSvg x={rightX - 4} y={topY - 12} scale={1.0} />
         </>
       )}
 
       {hskLevel === 5 && (
         <>
-          <FutureDomeSvg x={leftX} y={topY} />
-          <RocketPadSvg x={rightX} y={botY} />
+          <FutureDomeSvg x={leftX} y={topY} scale={1.2} />
+          <RocketPadSvg x={rightX} y={botY} scale={1.18} />
         </>
       )}
 
       {hskLevel === 6 && (
         <>
-          <CrystalSpireSvg x={leftX} y={topY} />
-          <CrystalSpireSvg x={rightX} y={botY} scale={0.85} />
-          <StarSparkleSvg x={rightX - 10} y={topY - 8} />
+          <CrystalSpireSvg x={leftX} y={topY} scale={1.22} />
+          <CrystalSpireSvg x={rightX} y={botY} scale={1.0} />
+          <StarSparkleSvg x={rightX - 10} y={topY - 8} scale={1.15} />
         </>
       )}
     </g>
