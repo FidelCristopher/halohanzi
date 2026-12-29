@@ -6,6 +6,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -107,11 +108,11 @@ fun CleanCompactTopBar(
 
             Box {
                 Surface(
+                    onClick = onHskClick,
                     shape = RoundedCornerShape(20.dp),
                     color = Color.White,
                     border = BorderStroke(1.2.dp, BorderSubtle),
-                    shadowElevation = 2.dp,
-                    modifier = Modifier.bouncyClick { onHskClick() }
+                    shadowElevation = 2.dp
                 ) {
                     Row(
                         modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
@@ -731,7 +732,8 @@ fun CleanStageNode(
             Box(
                 modifier = modifier
                     .size(CLEAN_ACTIVE_NODE_SIZE)
-                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                    .clip(CircleShape)
+                    .clickable(onClick = onClick),
                 contentAlignment = Alignment.Center
             ) {
                 Canvas(modifier = Modifier.fillMaxSize()) {
@@ -779,7 +781,7 @@ fun CleanStageNode(
                     .shadow(6.dp, CircleShape, ambientColor = HaloOrange, spotColor = HaloOrange)
                     .clip(CircleShape)
                     .background(CobaltDark)
-                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                    .clickable(onClick = onClick),
                 contentAlignment = Alignment.TopCenter
             ) {
                 Box(
@@ -808,7 +810,7 @@ fun CleanStageNode(
                     .clip(CircleShape)
                     .background(Color.White)
                     .border(2.dp, BorderSubtle, CircleShape)
-                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                    .clickable(onClick = onClick),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
@@ -832,11 +834,12 @@ fun CleanActiveStartCallout(
     modifier: Modifier = Modifier
 ) {
     Surface(
+        onClick = onClick,
         shape = RoundedCornerShape(16.dp),
         color = Color.White,
         shadowElevation = 4.dp,
         border = BorderStroke(1.2.dp, PathRibbonLavender),
-        modifier = modifier.bouncyClick(scaleDown = 0.95f, onClick = onClick)
+        modifier = modifier
     ) {
         Column(modifier = Modifier.padding(horizontal = 13.dp, vertical = 8.dp)) {
             Text(

@@ -27,6 +27,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.R
@@ -244,7 +245,9 @@ fun HomeScreen(
                         // Wide organic Soft Peach winding path (72.dp) with white dashed centerline (4.dp)
                         CleanWindingPathCanvas(
                             nodeCount = visibleNodes.size,
-                            modifier = Modifier.fillMaxSize()
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .zIndex(0f)
                         )
 
                         // RedPandaMascot + compact Speech Bubble placed in guaranteed 100% open space (0% overlap!)
@@ -260,7 +263,8 @@ fun HomeScreen(
                         }
                         Row(
                             modifier = Modifier
-                                .offset(x = mascotX, y = mascotY),
+                                .offset(x = mascotX, y = mascotY)
+                                .zIndex(1f),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
@@ -297,30 +301,34 @@ fun HomeScreen(
                             val centerY = CLEAN_NODE_ROW_HEIGHT * nodeIdx + CLEAN_NODE_ROW_HEIGHT * 0.5f
                             val nodeSize = if (isCurrentActive) CLEAN_ACTIVE_NODE_SIZE else CLEAN_NODE_SIZE
 
-                            // Sibling callout card for active node (placed on the wider open side so node stays 100% centered!)
+                            // Sibling callout card for active node (offset on parent Box BEFORE clickable + high zIndex!)
                             if (isCurrentActive) {
                                 val calloutX = if (xFrac >= 0.5f) {
                                     (centerX - nodeSize / 2 - 134.dp).coerceAtLeast(12.dp)
                                 } else {
                                     (centerX + nodeSize / 2 + 10.dp).coerceAtMost(containerWidth - 138.dp)
                                 }
-                                CleanActiveStartCallout(
-                                    stageIndex = nodeIdx,
-                                    onClick = {
-                                        activePopupNodeId = if (isPopupActive) null else node.id
-                                    },
-                                    modifier = Modifier.offset(
-                                        x = calloutX,
-                                        y = centerY - 26.dp
+                                Box(
+                                    modifier = Modifier
+                                        .offset(x = calloutX, y = centerY - 26.dp)
+                                        .zIndex(6f)
+                                ) {
+                                    CleanActiveStartCallout(
+                                        stageIndex = nodeIdx,
+                                        onClick = {
+                                            activePopupNodeId = if (isPopupActive) null else node.id
+                                        }
                                     )
-                                )
+                                }
                             }
 
                             Box(
-                                modifier = Modifier.offset(
-                                    x = centerX - nodeSize / 2,
-                                    y = centerY - nodeSize / 2
-                                )
+                                modifier = Modifier
+                                    .offset(
+                                        x = centerX - nodeSize / 2,
+                                        y = centerY - nodeSize / 2
+                                    )
+                                    .zIndex(5f)
                             ) {
                                 CleanStageNode(
                                     node = node,
