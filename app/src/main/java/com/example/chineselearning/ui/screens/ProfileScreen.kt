@@ -694,7 +694,7 @@ private fun ProfileHeaderCard(
                 .fillMaxWidth()
                 .background(
                     Brush.linearGradient(
-                        colors = listOf(CobaltPrimaryDark, CobaltPrimary, Color(0xFF6376F2))
+                        colors = listOf(HaloOrangeDark, HaloOrange, HaloCoralRed)
                     )
                 )
                 .padding(18.dp)
