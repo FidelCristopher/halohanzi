@@ -14,3 +14,5 @@ __pycache__/
 *.pyc
 web/node_modules/
 web/dist/
+web/public/data/
+web/public/assets/

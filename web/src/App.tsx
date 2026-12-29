@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { AppShell, type NavTab } from './components/AppShell';
+import { BelajarTab } from './components/BelajarTab';
 import { StoryTab } from './components/StoryTab';
 
 const PlaceholderTab: React.FC<{ emoji: string; title: string; subtitle: string }> = ({
@@ -19,17 +20,7 @@ export const App: React.FC = () => {
 
   return (
     <AppShell activeTab={activeTab} onSelectTab={setActiveTab} fullBleed={activeTab === 'belajar'}>
-      {activeTab === 'belajar' && (
-        <div className="min-h-[80vh] bg-gradient-to-b from-sky-500 via-sky-600 to-ocean-700 p-6 sm:p-10 flex items-center justify-center">
-          <div className="bg-white/95 backdrop-blur rounded-3xl p-8 max-w-lg text-center shadow-xl">
-            <p className="text-5xl mb-3">🏝️</p>
-            <h2 className="text-2xl font-extrabold text-slate-900">Peta Pulau Belajar (HSK 1–6)</h2>
-            <p className="text-sm text-slate-600 mt-2">
-              275 Bab kurikulum interaktif siap dihubungkan ke <code>/data/curriculum_index.json</code> pada Stage 2.
-            </p>
-          </div>
-        </div>
-      )}
+      {activeTab === 'belajar' && <BelajarTab />}
       {activeTab === 'latihan' && (
         <PlaceholderTab
           emoji="🎯"
