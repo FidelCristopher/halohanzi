@@ -145,9 +145,9 @@ export const BelajarTab: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen w-full overflow-x-hidden">
-      {/* Top Floating Bar over Ocean: 100% Transparent over Ocean, Exact 1-to-1 HomeScreen.kt */}
-      <div className="fixed top-0 left-0 right-0 z-30 px-4 pt-3 pointer-events-none">
+    <div className="relative min-h-screen w-full max-w-full overflow-x-clip">
+      {/* Top Floating Bar over Ocean: 100% Transparent over Ocean (-mb-14 = 0 flow height), zero right-edge clipping at 360-412px */}
+      <div className="sticky top-0 z-30 -mb-14 w-full px-3.5 pt-3 pointer-events-none box-border">
         <div className="w-full max-w-[412px] mx-auto flex items-center justify-between gap-2">
           <div className="relative pointer-events-auto">
             <button

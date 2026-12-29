@@ -226,7 +226,7 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
   return (
     <div
-      className="min-h-screen w-full relative overflow-x-hidden pb-28"
+      className="min-h-screen w-full max-w-full relative overflow-x-clip pb-28"
       style={{
         backgroundColor: eraOcean.oceanColor,
       }}
@@ -447,9 +447,9 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
   }, [unit.unitNumber, unit.stages, safeNodeCount]);
 
   return (
-    <section className="relative flex flex-col items-center">
+    <section className="relative w-full overflow-x-clip flex flex-col items-center">
       {/* 3D IslandChapterSignboard (Exact 1-to-1 APK: Centered, 4px Dark Green Rim, Cream #FBFCEB, 4 Gold Corner Dots) */}
-      <div className="relative z-20 mx-auto w-[90%] max-w-[360px] -mb-10">
+      <div className="relative z-20 mx-auto w-[88%] max-w-[356px] -mb-10">
         {/* Biome Roof Ornament: Pagoda curved eaves (HSK 3) or Snow cap (HSK 1 alpine) */}
         {unit.hskLevel === 3 && (
           <svg viewBox="0 0 320 22" className="w-full h-5 -mb-1.5 overflow-visible">
@@ -547,12 +547,11 @@ const ChapterArchipelagoSection: React.FC<ChapterArchipelagoSectionProps> = ({
         </div>
       </div>
 
-      {/* Exact 1-to-1 Multi-Island 2.5D Archipelago SVG (overflow-visible: 0% edge clipping!) */}
+      {/* Exact 1-to-1 Multi-Island 2.5D Archipelago SVG (responsive w-full, zero horizontal overflow at 360-412px) */}
       <div className="relative w-full" style={{ height: `${h}px` }}>
         <svg
           viewBox={`0 0 ${w} ${h}`}
-          overflow="visible"
-          className="absolute inset-0 w-full h-full overflow-visible"
+          className="absolute inset-0 w-full h-full"
         >
           {/* 1. Render all 2.5D layered islands */}
           {islands.map((isl, idx) => (
