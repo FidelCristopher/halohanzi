@@ -99,14 +99,10 @@ fun HomeScreen(
             contentPadding = PaddingValues(bottom = 136.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // 1. Cobalt Blue Rounded Hero Header (1-to-1 reference.webp)
-            item(key = "clean_hero_header", contentType = "hero") {
-                CleanHeroHeader(
+            // 1. Compact Clean Top Bar over Warm Cream canvas (no big hero box!)
+            item(key = "clean_compact_top_bar", contentType = "top_bar") {
+                CleanCompactTopBar(
                     selectedHskLevel = selectedHskLevel,
-                    unitNumber = firstUnit?.unitNumber ?: 1,
-                    title = firstUnit?.bannerTitle ?: "Sapaan & Perkenalan Diri",
-                    completedCount = firstUnitCompleted,
-                    totalCount = firstUnitVisibleNodes.size.coerceAtLeast(1),
                     xpScore = xpScore,
                     onHskClick = { showHskMenu = true },
                     hskDropdownContent = {
@@ -227,18 +223,13 @@ fun HomeScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    if (chapterIdx > 0) {
-                        Spacer(modifier = Modifier.height(10.dp))
-                        CleanChapterBannerCard(
-                            unitNumber = chapterUnit.unitNumber,
-                            hskLevel = selectedHskLevel,
-                            title = chapterUnit.bannerTitle,
-                            completedCount = chapterCompleted,
-                            totalCount = visibleNodes.size.coerceAtLeast(1)
-                        )
-                    } else {
-                        Spacer(modifier = Modifier.height(12.dp))
-                    }
+                    Spacer(modifier = Modifier.height(if (chapterIdx == 0) 4.dp else 14.dp))
+                    CleanChapterPillHeader(
+                        unitNumber = chapterUnit.unitNumber,
+                        title = chapterUnit.bannerTitle,
+                        completedCount = chapterCompleted,
+                        totalCount = visibleNodes.size.coerceAtLeast(1)
+                    )
 
                     val totalHeight = CLEAN_NODE_ROW_HEIGHT * visibleNodes.size.coerceAtLeast(1)
                     val density = LocalDensity.current
@@ -250,38 +241,48 @@ fun HomeScreen(
                     ) {
                         val containerWidth = maxWidth
 
-                        // Winding lavender ribbon path with white dashed centerline
+                        // Wide organic Soft Peach winding path (72.dp) with white dashed centerline (4.dp)
                         CleanWindingPathCanvas(
                             nodeCount = visibleNodes.size,
                             modifier = Modifier.fillMaxSize()
                         )
 
-                        // PipMascot + Speech Bubble greeting on the left side of the first row
+                        // RedPandaMascot + compact Speech Bubble placed in guaranteed 100% open space (0% overlap!)
+                        val mascotX = if (activeNodeIndex == 0 && visibleNodes.size >= 2) {
+                            (containerWidth - 156.dp).coerceAtLeast(16.dp)
+                        } else {
+                            16.dp
+                        }
+                        val mascotY = if (activeNodeIndex == 0 && visibleNodes.size >= 2) {
+                            CLEAN_NODE_ROW_HEIGHT + 28.dp
+                        } else {
+                            26.dp
+                        }
                         Row(
                             modifier = Modifier
-                                .offset(x = 20.dp, y = 26.dp),
-                            verticalAlignment = Alignment.Top,
+                                .offset(x = mascotX, y = mascotY),
+                            verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            PipMascot(size = 64.dp)
+                            RedPandaMascot(size = 58.dp)
                             Surface(
-                                shape = RoundedCornerShape(16.dp),
+                                shape = RoundedCornerShape(14.dp),
                                 color = Color.White,
                                 shadowElevation = 3.dp,
                                 border = BorderStroke(1.dp, PathRibbonLavender)
                             ) {
                                 Text(
-                                    text = if (chapterIdx == 0) "Nǐ hǎo! Ayo mulai!" else "Bab ${chapterUnit.unitNumber}!",
+                                    text = if (chapterIdx == 0) "Nǐ hǎo!" else "Bab ${chapterUnit.unitNumber}!",
                                     fontFamily = NunitoFontFamily,
-                                    fontSize = 12.sp,
-                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 11.5.sp,
+                                    fontWeight = FontWeight.ExtraBold,
                                     color = InkDark,
-                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 7.dp)
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 )
                             }
                         }
 
-                        // Circular Stage Nodes along the winding path
+                        // Circular Stage Nodes 100% centered on the exact winding path centerline!
                         visibleNodes.forEachIndexed { nodeIdx, node ->
                             val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
                             val progressCount = LearningRepository.stageProgress[node.id]
@@ -294,17 +295,31 @@ fun HomeScreen(
                             val xFrac = CLEAN_PATH_X_FRACTIONS[nodeIdx % CLEAN_PATH_X_FRACTIONS.size]
                             val centerX = containerWidth * xFrac
                             val centerY = CLEAN_NODE_ROW_HEIGHT * nodeIdx + CLEAN_NODE_ROW_HEIGHT * 0.5f
+                            val nodeSize = if (isCurrentActive) CLEAN_ACTIVE_NODE_SIZE else CLEAN_NODE_SIZE
 
-                            val anchorX = if (isCurrentActive) {
-                                (centerX - 38.dp).coerceIn(12.dp, containerWidth - 210.dp)
-                            } else {
-                                (centerX - 28.dp).coerceIn(12.dp, containerWidth - 68.dp)
+                            // Sibling callout card for active node (placed on the wider open side so node stays 100% centered!)
+                            if (isCurrentActive) {
+                                val calloutX = if (xFrac >= 0.5f) {
+                                    (centerX - nodeSize / 2 - 134.dp).coerceAtLeast(12.dp)
+                                } else {
+                                    (centerX + nodeSize / 2 + 10.dp).coerceAtMost(containerWidth - 138.dp)
+                                }
+                                CleanActiveStartCallout(
+                                    stageIndex = nodeIdx,
+                                    onClick = {
+                                        activePopupNodeId = if (isPopupActive) null else node.id
+                                    },
+                                    modifier = Modifier.offset(
+                                        x = calloutX,
+                                        y = centerY - 26.dp
+                                    )
+                                )
                             }
 
                             Box(
                                 modifier = Modifier.offset(
-                                    x = anchorX,
-                                    y = centerY - (if (isCurrentActive) 38.dp else 28.dp)
+                                    x = centerX - nodeSize / 2,
+                                    y = centerY - nodeSize / 2
                                 )
                             ) {
                                 CleanStageNode(
