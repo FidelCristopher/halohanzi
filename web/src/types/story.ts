@@ -30,7 +30,8 @@ export interface Story {
   category: string;
   description: string;
   coverEmoji: string;
-  coverImageName?: string; // e.g. "cover_story_hsk3_two_letters"
+  coverImage?: string; // e.g. "/assets/drawable/cover_story_hsk3_two_letters.jpg"
+  coverImageName?: string; // legacy fallback
   estimatedReadMinutes: number;
   sentences: Sentence[];
   questions: StoryQuestion[];
