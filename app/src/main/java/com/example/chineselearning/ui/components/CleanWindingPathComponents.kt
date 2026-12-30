@@ -7,6 +7,11 @@ import com.example.chineselearning.ui.theme.MutedSlate
 
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -41,6 +46,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -387,29 +393,84 @@ fun CleanChapterPillHeader(
 }
 
 /**
- * HaloHanzi Storybook Red Panda Mascot (loads R.drawable.mascot_red_panda).
+ * HaloHanzi Transparent Red Panda Mascot (NO white circle frame!) with 4 lively organic animated poses:
+ * - Pose 0 (Cheerful Wave): gentle breathing translationY + cheerful sway -4..4 deg
+ * - Pose 1 (Curious Tilt): head tilt -8..2 deg + subtle scale pulse 0.97..1.03
+ * - Pose 2 (Happy Bounce): bouncy hop -8..0f + optional horizontal flip facing the path
+ * - Pose 3 (Cozy Chill): mascot_red_panda_branch + relaxed sway -3..3 deg
  */
 @Composable
 fun RedPandaMascot(
     modifier: Modifier = Modifier,
-    size: Dp = 64.dp
+    size: Dp = 112.dp,
+    poseIndex: Int = 0,
+    faceLeft: Boolean = false
 ) {
-    Box(
+    val pose = ((poseIndex % 4) + 4) % 4
+    val infinite = rememberInfiniteTransition(label = "redPandaPose_$pose")
+
+    val animTranslateY = when (pose) {
+        0 -> infinite.animateFloat(
+            initialValue = -4f,
+            targetValue = 4f,
+            animationSpec = infiniteRepeatable(tween(1500, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "waveY"
+        ).value
+        2 -> infinite.animateFloat(
+            initialValue = -10f,
+            targetValue = 0f,
+            animationSpec = infiniteRepeatable(tween(680, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "bounceY"
+        ).value
+        else -> 0f
+    }
+
+    val animRotation = when (pose) {
+        0 -> infinite.animateFloat(
+            initialValue = -4f,
+            targetValue = 4f,
+            animationSpec = infiniteRepeatable(tween(1700, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "waveRot"
+        ).value
+        1 -> infinite.animateFloat(
+            initialValue = -8f,
+            targetValue = 2f,
+            animationSpec = infiniteRepeatable(tween(1900, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "tiltRot"
+        ).value
+        3 -> infinite.animateFloat(
+            initialValue = -3f,
+            targetValue = 3f,
+            animationSpec = infiniteRepeatable(tween(2200, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "chillRot"
+        ).value
+        else -> 0f
+    }
+
+    val animScale = if (pose == 1) {
+        infinite.animateFloat(
+            initialValue = 0.97f,
+            targetValue = 1.03f,
+            animationSpec = infiniteRepeatable(tween(1400, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "tiltScale"
+        ).value
+    } else 1f
+
+    val drawableRes = if (pose == 3) R.drawable.mascot_red_panda_branch else R.drawable.mascot_red_panda
+
+    Image(
+        painter = painterResource(id = drawableRes),
+        contentDescription = "Maskot HaloHanzi",
+        contentScale = ContentScale.Fit,
         modifier = modifier
             .size(size)
-            .shadow(4.dp, CircleShape)
-            .clip(CircleShape)
-            .background(Color.White)
-            .border(2.dp, Color.White, CircleShape),
-        contentAlignment = Alignment.Center
-    ) {
-        Image(
-            painter = painterResource(id = R.drawable.mascot_red_panda),
-            contentDescription = "Maskot HaloHanzi",
-            contentScale = ContentScale.Crop,
-            modifier = Modifier.fillMaxSize()
-        )
-    }
+            .graphicsLayer {
+                translationY = animTranslateY
+                rotationZ = animRotation
+                scaleX = (if (faceLeft) -1f else 1f) * animScale
+                scaleY = animScale
+            }
+    )
 }
 
 /**
